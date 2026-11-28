@@ -10,7 +10,7 @@ tags:
   - 层/导航
 ---
 
-# 脑科学森林（Brain Science Forest）
+# 脑科学森林（The Brain Forest）
 
 > **从问题出发，以证据为边界，在不同尺度上理解大脑。**
 
