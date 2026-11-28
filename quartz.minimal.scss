@@ -480,3 +480,47 @@ body {
     transition: none;
   }
 }
+
+
+// ==========================================
+// The Brain Forest | Brand Identity
+// ==========================================
+
+.page-title > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  line-height: 1.35;
+}
+
+// Website Logo
+.page-title > a::before {
+  content: "";
+  display: block;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  background-image: url("/static/icon.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+
+// Dark Mode
+:root[saved-theme="dark"] .page-title > a::before {
+  background-color: #e9eee5;
+  background-size: 86%;
+  border-radius: 8px;
+}
+
+// Mobile
+@media (max-width: 600px) {
+  .page-title > a {
+    gap: 6px;
+  }
+
+  .page-title > a::before {
+    width: 36px;
+    height: 36px;
+  }
+}
