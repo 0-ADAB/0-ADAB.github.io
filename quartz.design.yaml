@@ -1,8 +1,8 @@
 # Quartz v5 · Brain Forest — Minimal Reading Edition
 # This is the design source. The deployment workflow copies it to quartz.config.yaml.
 configuration:
-  pageTitle: 系统神经科学
-  pageTitleSuffix: "· the Brain Forest"
+  pageTitle: "脑科学森林"
+  pageTitleSuffix: " · The Brain Forest"
   enableSPA: true
   enablePopovers: true
   analytics:
