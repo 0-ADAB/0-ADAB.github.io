@@ -764,14 +764,14 @@ a.tbf-language-switch {
   // 保持顶部栏高度，仅减少左侧留白
   .page[data-frame="default"]
   .center .page-header > header {
-    padding-left: 5px;
+    padding-left: 15px;
   }
 
   // Logo 外框与顶部栏近乎等高
   .page[data-frame="default"]
   .page-title > a::before {
-    width: calc(var(--bf-nav-height) - 8px);
-    height: calc(var(--bf-nav-height) - 8px);
+    width: calc(var(--bf-nav-height) - 15px);
+    height: calc(var(--bf-nav-height) - 15px);
     flex-shrink: 0;
 
     background-size: 112%;
@@ -782,7 +782,7 @@ a.tbf-language-switch {
   // Logo 与品牌标题间距
   .page[data-frame="default"]
   .page-title > a {
-    gap: 10px;
+    gap: 20px;
     align-items: center;
   }
 
