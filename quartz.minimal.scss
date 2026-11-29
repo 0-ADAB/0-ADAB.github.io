@@ -770,8 +770,8 @@ a.tbf-language-switch {
   // Logo 外框与顶部栏近乎等高
   .page[data-frame="default"]
   .page-title > a::before {
-    width: calc(var(--bf-nav-height) - 5px);
-    height: calc(var(--bf-nav-height) - 5px);
+    width: calc(var(--bf-nav-height) - 8px);
+    height: calc(var(--bf-nav-height) - 8px);
     flex-shrink: 0;
 
     background-size: 112%;
@@ -792,5 +792,98 @@ a.tbf-language-switch {
   .page-title > a::before {
     background-size: 112%;
     border-radius: 6px;
+  }
+}
+
+// ==========================================
+// The Brain Forest | Vertical language switch
+// ==========================================
+
+.tbf-language-switch {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.22rem;
+
+  margin-right: 14px;   // 和暗黑模式按钮拉开距离
+  margin-top: -4px;     // 整体稍微上移一点
+
+  flex: 0 0 auto;
+}
+
+.tbf-language-switch .tbf-lang-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 2.4rem;
+  height: 1.35rem;
+  padding: 0 0.45rem;
+
+  border: 1px solid var(--lightgray);
+  border-radius: 999px;
+
+  font-size: 0.76rem;
+  font-weight: 700;
+  line-height: 1;
+  text-decoration: none;
+  letter-spacing: 0.03em;
+
+  background: transparent;
+  color: var(--secondary);
+
+  transition: background-color 0.18s ease,
+              border-color 0.18s ease,
+              color 0.18s ease,
+              transform 0.18s ease;
+}
+
+.tbf-language-switch .tbf-lang-link:hover {
+  background: var(--highlight);
+  border-color: var(--tertiary);
+  color: var(--dark);
+}
+
+.tbf-language-switch .tbf-lang-link.active {
+  background: color-mix(in srgb, var(--tertiary) 16%, white);
+  border-color: var(--tertiary);
+  color: var(--darkgreen, var(--dark));
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--tertiary) 10%, transparent);
+}
+
+:root[saved-theme="dark"] .tbf-language-switch .tbf-lang-link {
+  border-color: color-mix(in srgb, var(--lightgray) 60%, transparent);
+  color: var(--light);
+}
+
+:root[saved-theme="dark"] .tbf-language-switch .tbf-lang-link:hover {
+  background: color-mix(in srgb, var(--highlight) 35%, transparent);
+  color: white;
+}
+
+:root[saved-theme="dark"] .tbf-language-switch .tbf-lang-link.active {
+  background: color-mix(in srgb, var(--tertiary) 28%, transparent);
+  border-color: var(--tertiary);
+  color: white;
+}
+
+// 保证顶部按钮区域垂直居中，但语言块允许独立上移
+.page[data-frame="default"] .center .page-header > header .darkmode {
+  margin-left: 0;
+}
+
+@media (max-width: 800px) {
+  .tbf-language-switch {
+    margin-right: 10px;
+    margin-top: -2px;
+    gap: 0.18rem;
+  }
+
+  .tbf-language-switch .tbf-lang-link {
+    min-width: 2.15rem;
+    height: 1.25rem;
+    font-size: 0.72rem;
+    padding: 0 0.35rem;
   }
 }
