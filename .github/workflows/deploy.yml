@@ -2,8 +2,9 @@ name: Deploy Quartz site to GitHub Pages
 
 on:
   push:
-    branches:
-      - main
+    branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -12,7 +13,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: "pages"
+  group: ${{ github.event_name == 'pull_request' && format('pages-check-{0}', github.ref) || 'pages' }}
   cancel-in-progress: false
 
 jobs:
@@ -23,12 +24,10 @@ jobs:
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
-
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
           node-version: 22
-
       - name: Cache npm
         uses: actions/cache@v4
         with:
@@ -36,34 +35,117 @@ jobs:
           key: ${{ runner.os }}-node-${{ hashFiles('**/package-lock.json') }}
           restore-keys: |
             ${{ runner.os }}-node-
-
       - name: Install dependencies
         run: npm ci
-        
       - name: Apply Brain Forest design
         run: |
           cp quartz.design.yaml quartz.config.yaml
           cp quartz.minimal.scss quartz/styles/custom.scss
-
-
       - name: Install Quartz plugins
         run: |
           sed -i '/name: quartz-themes/,/enabled:/s/ref: main/ref: master/' quartz.config.yaml
           npm run install-plugins
-  
 
-      - name: Build Quartz
-        run: node ./quartz/bootstrap-cli.mjs build
+      - name: Build and validate bilingual site
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -d content
+          if [[ -d "content/#en" || -d "content/-en" || -d "content/EN" || -d content-en ]]; then
+            echo "::error::Use content/en/ as the only English source directory."
+            exit 1
+          fi
+
+          base_config="$(mktemp)"
+          cp quartz.config.yaml "$base_config"
+          trap 'cp "$base_config" quartz.config.yaml; rm -f "$base_config"' EXIT
+          export TBF_BASE_CONFIG="$base_config"
+
+          configure_language() {
+            TBF_LANG="$1" node --input-type=module <<'JS'
+          import fs from "node:fs";
+          import YAML from "yaml";
+          const config = YAML.parse(fs.readFileSync(process.env.TBF_BASE_CONFIG, "utf8"));
+          const c = config.configuration;
+          if (!c) throw new Error("Missing configuration");
+          if (process.env.TBF_LANG === "zh") {
+            c.locale = "zh-CN";
+            c.baseUrl = "0-adab.github.io";
+            c.ignorePatterns = [...new Set([...(c.ignorePatterns ?? []), "en", "en/**"])];
+          } else if (process.env.TBF_LANG === "en") {
+            c.pageTitle = "The Brain Forest";
+            c.pageTitleSuffix = " · The Brain Forest";
+            c.locale = "en-US";
+            c.baseUrl = "0-adab.github.io/en";
+          } else {
+            throw new Error("Unknown language");
+          }
+          fs.writeFileSync("quartz.config.yaml", YAML.stringify(config));
+          console.log("Building", c.locale, c.baseUrl);
+          JS
+          }
+
+          configure_language zh
+          node ./quartz/bootstrap-cli.mjs build --directory content --output public
+          test -s public/index.html
+          test -s public/static/contentIndex.json
+
+          node --input-type=module <<'JS'
+          import fs from "node:fs";
+          const index = JSON.parse(fs.readFileSync("public/static/contentIndex.json", "utf8"));
+          const keys = Object.keys(index);
+          if (!keys.length) throw new Error("Empty Chinese search index");
+          if (keys.some(k => k === "en" || k.startsWith("en/"))) {
+            throw new Error("English routes in Chinese search index");
+          }
+          console.log("Chinese indexed pages:", keys.length);
+          JS
+
+          if [[ ! -d content/en ]]; then
+            echo "::warning::English content not available yet; publishing Chinese only."
+            exit 0
+          fi
+
+          if [[ ! -f content/en/index.md ]]; then
+            echo "::error::Missing content/en/index.md (lowercase, one .md extension)."
+            exit 1
+          fi
+
+          configure_language en
+          node ./quartz/bootstrap-cli.mjs build --directory content/en --output public-en
+          test -s public-en/index.html
+          test -s public-en/static/contentIndex.json
+
+          node --input-type=module <<'JS'
+          import fs from "node:fs";
+          const index = JSON.parse(fs.readFileSync("public-en/static/contentIndex.json", "utf8"));
+          if (!Object.keys(index).length) throw new Error("Empty English search index");
+          console.log("English indexed pages:", Object.keys(index).length);
+          JS
+
+          if [[ -e public/en || -L public/en || -e public/en.html ]]; then
+            echo "::error::The Chinese build already owns the /en route."
+            exit 1
+          fi
+          mkdir public/en
+          cp -a public-en/. public/en/
+          test -s public/index.html
+          test -s public/en/index.html
+          test -s public/static/contentIndex.json
+          test -s public/en/static/contentIndex.json
+          echo "Bilingual outputs merged successfully."
 
       - name: Setup Pages
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/configure-pages@v4
-
       - name: Upload artifact
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
           path: public
 
   deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     needs: build
     runs-on: ubuntu-latest
     environment:
