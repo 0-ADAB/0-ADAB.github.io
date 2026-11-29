@@ -752,3 +752,45 @@ a.tbf-language-switch {
   font-size: 0.875rem;
   line-height: 1.5;
 }
+
+
+// ==========================================
+// The Brain Forest | Full-height Brand Logo
+// ==========================================
+
+@media screen and (min-width: 801px)
+  and (hover: hover) and (pointer: fine) {
+
+  // 保持顶部栏高度，仅减少左侧留白
+  .page[data-frame="default"]
+  .center .page-header > header {
+    padding-left: 5px;
+  }
+
+  // Logo 外框与顶部栏近乎等高
+  .page[data-frame="default"]
+  .page-title > a::before {
+    width: calc(var(--bf-nav-height) - 1px);
+    height: calc(var(--bf-nav-height) - 1px);
+    flex-shrink: 0;
+
+    background-size: 112%;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+
+  // Logo 与品牌标题间距
+  .page[data-frame="default"]
+  .page-title > a {
+    gap: 8px;
+    align-items: center;
+  }
+
+  // 夜间模式同步放大 Logo
+  :root[saved-theme="dark"]
+  .page[data-frame="default"]
+  .page-title > a::before {
+    background-size: 112%;
+    border-radius: 6px;
+  }
+}
