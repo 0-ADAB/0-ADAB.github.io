@@ -770,8 +770,8 @@ a.tbf-language-switch {
   // Logo 外框与顶部栏近乎等高
   .page[data-frame="default"]
   .page-title > a::before {
-    width: calc(var(--bf-nav-height) - 1px);
-    height: calc(var(--bf-nav-height) - 1px);
+    width: calc(var(--bf-nav-height) - 5px);
+    height: calc(var(--bf-nav-height) - 5px);
     flex-shrink: 0;
 
     background-size: 112%;
@@ -782,7 +782,7 @@ a.tbf-language-switch {
   // Logo 与品牌标题间距
   .page[data-frame="default"]
   .page-title > a {
-    gap: 8px;
+    gap: 10px;
     align-items: center;
   }
 
