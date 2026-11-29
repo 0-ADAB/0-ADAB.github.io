@@ -524,3 +524,148 @@ body {
     height: 36px;
   }
 }
+
+// The Brain Forest | Compact bilingual navigation
+// Append to quartz.minimal.scss; retain existing styles.
+
+:root {
+  --tbf-header-bg: #F0F2EC;
+}
+:root[saved-theme="dark"] {
+  --tbf-header-bg: #202A24;
+}
+
+a.tbf-language-switch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  box-sizing: border-box;
+  min-width: 2.4rem;
+  min-height: 2rem;
+  padding: 0.2rem 0.45rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--secondary);
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+}
+a.tbf-language-switch:hover {
+  background: var(--highlight);
+  border-color: var(--tertiary);
+}
+a.tbf-language-switch:focus-visible {
+  outline: 2px solid var(--tertiary);
+  outline-offset: 2px;
+}
+
+// Compact article tags.
+.page #quartz-body .center :is(ul.tags, .tag-list) {
+  gap: 0.35rem 0.45rem;
+  margin-bottom: 1rem;
+}
+.page #quartz-body .center :is(.tags, .tag-list) a {
+  padding: 0.15rem 0.5rem;
+  background: color-mix(in srgb, var(--light) 35%, var(--lightgray));
+}
+
+@media screen and (min-width: 801px) and (hover: hover) and (pointer: fine) {
+  .page[data-frame="default"] {
+    --bf-nav-height: 64px;
+    --bf-drawer-width: min(240px, calc(100vw - 36px));
+    --bf-drawer-top: clamp(96px, 16vh, 160px);
+    --tbf-drawer-max-height: max(0px, min(72vh, 610px, calc(100dvh - var(--bf-drawer-top) - 16px)));
+    --tbf-drawer-min-height: min(176px, var(--tbf-drawer-max-height));
+  }
+
+  .page[data-frame="default"] .center > .page-header {
+    padding-top: calc(var(--bf-nav-height) + 20px);
+  }
+
+  .page[data-frame="default"] .center .page-header > header {
+    background: var(--tbf-header-bg);
+    min-height: var(--bf-nav-height);
+    gap: 0.75rem;
+    padding-inline: clamp(16px, 2.5vw, 42px);
+  }
+
+  .page[data-frame="default"] .center .page-header > header :is(h1, h2) {
+    font-size: clamp(1.15rem, 2.2vw, 1.55rem);
+  }
+
+  .page[data-frame="default"] .page-title > a::before {
+    width: 36px;
+    height: 36px;
+  }
+
+  html {
+    scroll-padding-top: 84px;
+  }
+
+  .page[data-frame="default"] .center article :is(h2, h3) {
+    scroll-margin-top: 0.75rem;
+  }
+
+  // Both hover drawers use the same minimum and maximum dimensions.
+  .page[data-frame="default"] > #quartz-body > .sidebar.left,
+  .page[data-frame="default"] > #quartz-body > .sidebar.right > .toc {
+    width: var(--bf-drawer-width);
+    min-height: var(--tbf-drawer-min-height);
+    max-height: var(--tbf-drawer-max-height);
+  }
+
+  .page[data-frame="default"] .sidebar.left .explorer {
+    flex: 1 1 auto;
+    min-height: 0;
+    max-height: none;
+  }
+
+  .page[data-frame="default"] .sidebar.left .explorer:not(.collapsed) > .explorer-content {
+    height: auto !important;
+    min-height: min(5rem, max(0px, calc(var(--tbf-drawer-max-height) - 68px)));
+    max-height: max(0px, calc(var(--tbf-drawer-max-height) - 68px));
+    flex: 1 1 auto;
+    overflow-x: hidden;
+    overflow-y: auto;
+    visibility: visible;
+    pointer-events: auto;
+  }
+
+  // Respect Quartz's native collapsed state.
+  .page[data-frame="default"] .sidebar.left .explorer.collapsed {
+    flex: 0 0 auto;
+  }
+
+  .page[data-frame="default"] .sidebar.left .explorer.collapsed > .explorer-content {
+    height: 0 !important;
+    min-height: 0;
+    flex: 0 0 auto;
+    padding: 0;
+    overflow: hidden;
+    visibility: hidden;
+    pointer-events: none;
+  }
+
+  .page[data-frame="default"] .sidebar.left .explorer-content a {
+    pointer-events: auto;
+    cursor: pointer;
+    overflow-wrap: anywhere;
+  }
+
+  .page[data-frame="default"] .sidebar.left .explorer-content .folder-container > div {
+    min-width: 0;
+  }
+
+  // Translate the custom drawer handles too.
+  html[data-tbf-language="en"] .page[data-frame="default"] > #quartz-body > .sidebar.left::after {
+    content: "Files";
+  }
+
+  html[data-tbf-language="en"] .page[data-frame="default"] > #quartz-body > .sidebar.right > .toc::before {
+    content: "On this page";
+  }
+}
