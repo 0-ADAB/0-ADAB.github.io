@@ -51,7 +51,7 @@ def build_switch_html(english: bool) -> str:
 
     return f'''
 <div class="tbf-language-switch" aria-label="Language switch">
-  <a class="{zh_class}" href="/" hreflang="zh-CN" data-router-ignore="" title="切换到中文首页">ZH</a>
+  <a class="{zh_class}" href="/" hreflang="zh-CN" data-router-ignore="" title="切换到中文首页">中</a>
   <a class="{en_class}" href="/en/" hreflang="en" data-router-ignore="" title="Switch to English homepage">EN</a>
 </div>
 '''.strip()
