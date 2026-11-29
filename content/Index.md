@@ -82,20 +82,20 @@ tags:
 
 ## 最近更新的知识节点
 
-| 知识节点                                                                 | 所属轴   | 主题       | 最近修改       |
-| -------------------------------------------------------------------- | ----- | -------- | ---------- |
-| [[05_应用与转化轴/诊断与生物标志物/阿尔茨海默病脑脊液与血液标志物.md\|阿尔茨海默病脑脊液与血液标志物]] | 应用与转化 | 诊断与生物标志物 | 2026-11-28 |
-| [[05_应用与转化轴/诊断与生物标志物/阿尔茨海默病的空间导航评估.md\|阿尔茨海默病的空间导航评估]]     | 应用与转化 | 诊断与生物标志物 | 2026-11-28 |
-| [[05_应用与转化轴/诊断与生物标志物/意识障碍评估.md\|意识障碍评估]]                   | 应用与转化 | 诊断与生物标志物 | 2026-11-28 |
-| [[05_应用与转化轴/神经工程/神经形态计算.md\|神经形态计算]]                       | 应用与转化 | 神经工程     | 2026-11-28 |
-| [[05_应用与转化轴/神经工程/手写与打字脑机接口.md\|手写与打字脑机接口]]                 | 应用与转化 | 神经工程     | 2026-11-28 |
-| [[05_应用与转化轴/法律与政策/神经数据治理与隐私法规.md\|神经数据治理与隐私法规]]            | 应用与转化 | 法律与政策    | 2026-11-28 |
-| [[05_应用与转化轴/治疗与神经调控/抗淀粉样蛋白单克隆抗体.md\|抗淀粉样蛋白单克隆抗体]]          | 应用与转化 | 治疗与神经调控  | 2026-11-28 |
-| [[05_应用与转化轴/治疗与神经调控/帕金森病的深部脑刺激.md\|帕金森病的深部脑刺激]]            | 应用与转化 | 治疗与神经调控  | 2026-11-28 |
-| [[05_应用与转化轴/伦理与社会/认知增强的伦理边界.md\|认知增强的伦理边界]]                | 应用与转化 | 伦理与社会    | 2026-11-28 |
-| [[05_应用与转化轴/伦理与社会/脑机接口中的知情同意.md\|脑机接口中的知情同意]]              | 应用与转化 | 伦理与社会    | 2026-11-28 |
-| [[04_证据与推理轴/跨主题证据档案/自我损耗效应的跨实验室矛盾.md\|自我损耗效应的跨实验室矛盾]]      | 证据与推理 | 跨主题证据档案  | 2026-11-28 |
-| [[04_证据与推理轴/跨主题证据档案/社会科学重复项目.md\|社会科学重复项目]]                | 证据与推理 | 跨主题证据档案  | 2026-11-28 |
+| 知识节点                                                                                                                                                                                                       | 所属轴                          | 主题                                         | 最近修改       |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------- | ------------------------------------------ | ---------- |
+| [[en/01_Scientific Questions/Development Aging and Disease Mechanisms/How Is Synaptic Pruning Guided by Experience.md\|How Is Synaptic Pruning Guided by Experience]]                            | Scientific Questions         | Development, Aging, and Disease Mechanisms | 2026-11-29 |
+| [[en/01_Scientific Questions/Development Aging and Disease Mechanisms/How Do Neural Circuits Form During Development.md\|How Do Neural Circuits Form During Development]]                        | Scientific Questions         | Development, Aging, and Disease Mechanisms | 2026-11-29 |
+| [[en/04_Evidence and Reasoning/Cross-Topic Evidence Files/Controversy over Mirror Neuron Function.md\|Controversy over Mirror Neuron Function]]                                                  | Evidence and Reasoning       | Cross-Topic Evidence Files                 | 2026-11-29 |
+| [[en/05_Applications and Translation/Law and Policy/Admissibility of Neuroscientific Evidence in Court.md\|Admissibility of Neuroscientific Evidence in Court]]                                  | Applications and Translation | Law and Policy                             | 2026-11-29 |
+| [[en/05_Applications and Translation/Law and Policy/Anti-Doping Rules for Cognitive Enhancement.md\|Anti-Doping Rules for Cognitive Enhancement]]                                                | Applications and Translation | Law and Policy                             | 2026-11-29 |
+| [[en/05_Applications and Translation/Law and Policy/Neurotechnology Regulation.md\|Neurotechnology Regulation]]                                                                                  | Applications and Translation | Law and Policy                             | 2026-11-29 |
+| [[en/05_Applications and Translation/Law and Policy/Neurorights.md\|Neurorights]]                                                                                                                | Applications and Translation | Law and Policy                             | 2026-11-29 |
+| [[en/05_Applications and Translation/Law and Policy/Medical Device Approval Pathway.md\|Medical Device Approval Pathway]]                                                                        | Applications and Translation | Law and Policy                             | 2026-11-29 |
+| [[en/05_Applications and Translation/Law and Policy/Neural Data Governance and Privacy Regulations.md\|Neural Data Governance and Privacy Regulations]]                                          | Applications and Translation | Law and Policy                             | 2026-11-29 |
+| [[en/05_Applications and Translation/Law and Policy/Dual-Use Neurotechnology Regulation.md\|Dual-Use Neurotechnology Regulation]]                                                                | Applications and Translation | Law and Policy                             | 2026-11-29 |
+| [[en/05_Applications and Translation/Law and Policy/Fairness in Clinical Artificial Intelligence.md\|Fairness in Clinical Artificial Intelligence]]                                              | Applications and Translation | Law and Policy                             | 2026-11-29 |
+| [[en/05_Applications and Translation/Treatment and Neuromodulation/Repetitive Transcranial Magnetic Stimulation for Depression.md\|Repetitive Transcranial Magnetic Stimulation for Depression]] | Applications and Translation | Treatment and Neuromodulation              | 2026-11-29 |
 
 ## 我们如何对待证据？
 
@@ -111,4 +111,4 @@ adil5968@126.com
 
 ---
 
-_Brain Science Forest · 持续生长的脑科学知识网络_
+\*The Brain Forest · 持续生长的脑科学知识网络

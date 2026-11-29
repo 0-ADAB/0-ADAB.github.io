@@ -1,0 +1,188 @@
+---
+publish: true
+type: concept
+title: "Marr's Three Levels of Analysis"
+axis: Evidence and Reasoning
+category: "Types of Inference"
+core: false
+description: "A methodological framework that distinguishes the computational, representational-and-algorithmic, and implementation levels of an information-processing system, explaining what questions each level answers, how constraints pass between levels, and common level confusions and boundaries of generalization."
+aliases:
+  - Marr's Three Levels
+  - Marr's Three Levels of Analysis
+  - Marr's three levels
+  - Three Levels of Analysis
+  - Levels-of-Analysis Framework
+  - Computational and Algorithmic Levels
+  - Computational Theory Level
+tags:
+  - Type/Concept
+  - Layer/World
+review_status: needs_review
+agent: "DeepSeek-V4.1-Flash"
+---
+
+# Marr's Three Levels of Analysis
+
+> **One-sentence definition:** Marr's three levels of analysis is a methodological convention that splits an information-processing system into three **levels of analysis** for separate questioning—the computational level asks what problem the system is solving and why it needs solving; the representation and algorithm level asks what representation is used and by what steps the computation is carried out; the implementation level asks by what physical process it is built. Its value lies in separating "what and why," "how," and "with what," so that different research approaches are each testable; it is not an empirical discovery about brain structure, nor can it be directly confirmed or refuted by a single experiment.
+
+## Quick Understanding
+
+The core judgment can first be summarized in one sentence: **the three levels are three positions for asking questions, not three tiers of tissue organization, nor a ranking of three grades of evidential strength.**
+
+For readers unfamiliar with the framework, three points need attention.
+
+1. **It comes from vision research, not from a single experiment.** The formulation was first proposed by Marr and Poggio (1976, MIT AI Memo 357) and took shape in Marr's monograph _Vision_ (1982, Vision). The original technical report actually listed **four** levels (nature of the computation, algorithm, specific mechanism, hardware implementation); these were merged into three in the book, and this chronological difference is a common source of citation confusion in the literature.
+2. **It provides an order of questioning, not a guarantee of answers.** Marr argued that the computational problem should be clarified before mechanisms are discussed, on the grounds that "one cannot explain how a system does something without knowing what it is doing" (Marr, 1982, Vision). This claim itself can be questioned: later arguments hold that constraints at the computational level are often insufficient to support derivation at the algorithmic level (Love, 2015, Top Cogn Sci).
+3. **It yields no separate, falsifiable prediction.** The empirical content of the framework is dispersed across the specific models at each level. Asking "are the three levels correct?" is therefore itself a problematic formulation; what is testable are specific claims at a given level, such as whether a neuron's response can be predicted by a given algorithm (Carandini et al., 2005, J Neurosci).
+
+## Conceptual Definition and Boundaries
+
+### What Each Level Specifies
+
+| Level | Chinese and English Names | Question Answered | Typical Objects of Study | Within-Level Output | Common Errors |
+| --- | --- | --- | --- | --- | --- |
+| Computational level | Computational Theory Level (computational level) | What problem the system is solving, and why it needs solving | Task structure, environmental constraints, and the mapping between inputs and outputs | Formalization of the problem, constraints, optimality criteria | Insufficient constraints, making the model a post hoc narrative; treating a description of the problem as an explanation |
+| Representation and algorithm level | Algorithmic Level (representation and algorithm level) | What representation is used and by what steps the computation is accomplished | Representation format, algorithms, timing and storage costs | Executable algorithms and testable predictions | Blurred boundary with the implementation level; treating the fit of simulation results as mechanistic evidence |
+| Implementation level | Hardware Implementation Level (implementation level) | By what physical process the algorithm is implemented | Cells, synapses, conductances, circuits and network dynamics | Physiological mechanisms and results of causal interventions | Inferring function directly from local physiological details |
+
+### A Set of Concepts That Must Be Distinguished
+
+**Levels of analysis and levels of organization are not the same thing.** The former means that the same object can be described at different degrees of abstraction; the latter refers to the compositional relation between wholes and parts. One analysis notes that what Marr discusses is the former, so he does not address questions such as "how higher-level properties emerge from lower-level parts" (Bechtel & Shagrir, 2015, Top Cogn Sci). The corresponding boundary is: this page does not discuss scale hierarchies (molecule–cell–circuit–system), nor the metaphysical dispute over reduction and emergence.
+
+| Adjacent Term | Meaning | Relation to This Page |
+| --- | --- | --- |
+| Mechanistic explanation | Explaining how a phenomenon arises through parts and the operations of parts | The implementation and algorithmic levels are often included in such explanations, but whether the computational level counts as mechanistic is disputed (Bechtel & Shagrir, 2015, Top Cogn Sci) |
+| Multiple realizability | The same function can be implemented by different physical structures | Directly connected to "the same computation can be implemented by different algorithms and hardware"; a setting premise of the framework (Marr, 1982, Vision) |
+| Level confusion | Answering a question appropriate to one level at an adjacent level | One of the framework's main uses is identifying such confusions (Marr & Poggio, 1976, MIT AI Memo 357) |
+| Standard model | A quantitative model of a processing stage that is widely accepted | A specific product at the algorithmic level, distinct from the framework itself; early vision still lacks an accepted standard model (Carandini et al., 2005, J Neurosci) |
+
+**Out of scope for this page:** assignment of mechanisms to a specific brain region or circuit; mathematical details and implementation code of a particular modeling method; engineering performance evaluation of machine-learning models.
+
+### Constraint Relations Within the Framework
+
+Marr did not claim that the three levels are completely independent of one another. The original text gives two statements together: the nature of the computation is determined by the problem to be solved, but **the choice of algorithm depends on the available mechanisms** (Marr, 1982, Vision). Thus "the three levels are independent" is a simplified attribution in later literature rather than the original formulation (Eliasmith & Kolbeck, 2015, Top Cogn Sci). The more consistent current reading is: the three are separable in questioning and transmit constraints to one another.
+
+## Structure and Mechanism (Where Applicable)
+
+This page is a concept node; "structure" here refers to the framework's internal composition and inferential method, not neural structure.
+
+**Direction of inference.** Starting from the computational problem, determine the quantity that needs to be solved, then seek an algorithm executable on the given hardware, and finally settle on a specific mechanism; the reverse path (inferring computation and algorithm from activity data) does not automatically hold within the same framework and requires additional argument.
+
+**Constituent elements of the framework itself.**
+
+1. **Question positions**: the three levels correspond to the three kinds of questions "why and what," "how," and "with what"; mixing answers across levels obscures disagreements.
+2. **Where environmental constraints enter**: the account at the computational level must invoke the environment and task the system is in, indicating why the computation is needed; it therefore cannot be closed within the system (Bechtel & Shagrir, 2015, Top Cogn Sci).
+3. **Substitutability setting**: the same computation permits multiple algorithms and multiple implementations, and the same implementation can carry different computations; when this setting does not hold, the practical value of the level distinction declines.
+4. **Plasticity in the number of levels**: the number of levels is not fixed. Besides the four levels (Marr & Poggio, 1976, MIT AI Memo 357) and the three levels (Marr, 1982, Vision), there are approaches that add an intermediate level between computation and algorithm (Griffiths et al., 2015, Top Cogn Sci) and approaches that treat the algorithmic level as the site of integration (Love, 2015, Top Cogn Sci).
+
+**One constraint in research design.** If the framework is put into concrete research, claims at each level need their own criteria and tests: computational-level claims concern whether the setting of environment and task holds; algorithmic-level claims concern the ability to predict data or conditions not used in fitting; implementation-level claims concern the direction and specificity of effects after intervention. Mixing the three levels makes it undecidable "which level the evidence actually supports" (Carandini, 2012, Nat Neurosci).
+
+## Key Research and Reproducibility
+
+This section is stratified by the nature of the sources. One point needs stating first: **the framework itself is a methodological claim and has no such metric as a "replication rate"; what can be linked to reproducibility are the specific models and empirical conclusions at each level.** The following therefore lists original research, methodological assessments, and negative results separately, and does not place philosophical analysis alongside experimental evidence.
+
+### Origin of the Framework and Original Applications in Vision
+
+- Marr and Poggio (1976, MIT AI Memo 357) used Fourier analysis as an example to show that the same computation can be accomplished by a serial fast algorithm or an optical parallel algorithm, with the choice depending on available hardware; this is the original argumentative source for the setting that "levels are separable but constrained."
+- Marr (1976, Philos Trans R Soc B) gave an executable scheme for early vision, proposed the "primal sketch" and described images with a vocabulary of intensity changes; this is the first systematic application of the three levels in vision.
+- Marr and Hildreth (1980, Proc R Soc B) constructed an edge-detection algorithm from zero crossings of the Gaussian–Laplacian operator (∇²G) and compared the results with psychophysical and physiological data, demonstrating how the algorithmic level lands in specific neural hypotheses.
+- Marr and Ullman (1981, Proc R Soc B) used the time derivative at zero crossings to constrain local motion direction and proposed implementation models of X/Y cells and cortical simple cells, an example of inference from the algorithmic level to the implementation level.
+- Marr (1982, Vision) integrated the above work into three levels—computation, representation and algorithm, and implementation—and made explicit the qualification that "algorithm choice may depend on hardware."
+
+### Methodological and Philosophical Tests of Level Relations
+
+The evidence in these sources consists of argument, textual analysis and position statements, not experimental data; they should be located accordingly when cited.
+
+- Bechtel and Shagrir (2015, Top Cogn Sci) argue that each of the three levels has an irreplaceable explanatory role and clarify the distinction between levels of analysis and levels of organization.
+- Peebles and Cooper (2015, Top Cogn Sci) note that the framework was still widely used thirty years after publication, while reporting that the intermediate level (representation and algorithm) continued to be weakened or eliminated by two approaches: bottom-up (reductionist neuroscience) and top-down (Bayesian computational level).
+- Eliasmith and Kolbeck (2015, Top Cogn Sci), through examination of the original texts, argue that Marr intended to oppose reductionism and vagueness rather than to assert the independence of levels.
+- Love (2015, Top Cogn Sci) points out that computational-level constraints are insufficient to support top-down level integration and argues for the algorithmic level as the site of integration.
+- Griffiths, Lieder, and Goodman (2015, Top Cogn Sci) propose "resource-rational analysis," defining an intermediate level between computation and algorithm that connects the two ends via computational-cost constraints.
+
+### Assessment of Algorithmic-Level Predictive Power
+
+- Carandini et al. (2005, J Neurosci) systematically assessed the predictive power of early-vision models for arbitrary stimuli (including natural scenes) and concluded that models based only on linear receptive fields are insufficient and that nonlinear mechanisms controlling responsiveness must be included; the paper also notes that no accepted standard model for each stage had yet emerged. This is direct evidence that the algorithmic level remains unfinished.
+
+### Negative Results and Methodological Boundaries
+
+- Jonas and Kording (2017, PLoS Comput Biol) applied common neuroscience analysis pipelines to a microprocessor whose structure was fully known at every level and failed to reconstruct its information-processing levels. This suggests that data-driven methods alone may be insufficient to obtain an understanding of hierarchical structure even when data are abundant. Its limitation is that analogizing a processor to a brain itself requires argument, and the authors did not exhaust all available methods.
+- Carandini (2012, Nat Neurosci) argues that the span between circuits and behavior is too large and that "neural computation" is needed as an intermediate level; this is a direct challenge to "the implementation level can directly explain behavior."
+- Krakauer et al. (2017, Neuron) and Niv (2021, Behav Neurosci) argue that behavioral and task decomposition should precede research on neural implementation, on the grounds that the same behavior can be implemented by different circuits and the same activity pattern can participate in different behaviors; Gomez-Marin et al. (2014, Nat Neurosci) argue along three dimensions—degree of experimental constraint, data dimensionality, and level of description—that behavioral description is itself independent foundational work. All three are position papers.
+- Brette (2019, Behav Brain Sci) argues that the "neural coding" formulation depends on experimental conditions and presupposes an external source of meaning, and that the practice of carrying representation via coding variables is limited; this critique targets representational assumptions at the algorithmic level, not the framework's level division itself.
+
+### Reformulations in Modeling Practice
+
+- Kriegeskorte and Douglas (2018, Nat Neurosci) argue that models capable of performing tasks connect computational hypotheses with neural data, giving computational-level hypotheses a testable form.
+- Saxe, Nelli, and Summerfield (2021, Nat Rev Neurosci) discuss that deep networks used as theories of brain computation must specify "which level the question being asked corresponds to," and point out the respective methodological requirements of three kinds of comparison: behavior, learning dynamics, and neural representations.
+- Doerig et al. (2023, Nat Rev Neurosci) argue for "neuroconnectionism" as a language for expressing testable theories of brain computation and for assessing its progress by the standards of a research programme rather than judging individual networks one by one.
+
+## Relatively Stable Current Understandings
+
+1. **The three levels are levels of analysis, not levels of organization, nor equivalent to scale hierarchies.** This is a point of relatively consistent usage in the literature and the point most often needing clarification when using the framework (Bechtel & Shagrir, 2015, Top Cogn Sci).
+2. **The distinctive role of the computational level is to introduce environmental and task constraints, explaining "why this computation is needed."** If only an input–output correspondence is given without explaining the constraints in the environment, the level does not perform its unique function (Bechtel & Shagrir, 2015, Top Cogn Sci).
+3. **Constraints are transmitted between levels rather than being strictly independent.** The original text explicitly states that algorithm choice may depend on available hardware, and later analyses also regard "level independence" as a simplified attribution of Marr's position (Marr, 1982, Vision; Eliasmith & Kolbeck, 2015, Top Cogn Sci).
+4. **"The same computation can be implemented by different algorithms and different hardware" is a setting premise of the framework.** This premise is directly related to multiple realizability and is the condition that makes level-separated questioning possible (Marr & Poggio, 1976, MIT AI Memo 357; Marr, 1982, Vision).
+5. **The intermediate level has long been at the center of controversy.** Thirty years after publication, the representation-and-algorithm level was still being weakened or eliminated by two opposing approaches, which relates to the framework's origin in vision research (Peebles & Cooper, 2015, Top Cogn Sci).
+6. **There is no unique scheme for the number of levels.** There are four-level, three-level, added-intermediate-level-between-computation-and-algorithm, and algorithmic-level-as-integration-site treatments; the choice depends on the object of study and the accepted source of constraints (Marr & Poggio, 1976, MIT AI Memo 357; Marr, 1982, Vision; Griffiths et al., 2015, Top Cogn Sci; Love, 2015, Top Cogn Sci).
+7. **The framework cannot replace empirical research at each level itself.** In early vision, for example, there is still no accepted standard model at the algorithmic level, showing that adopting the framework and solving algorithmic-level problems are two different things (Carandini et al., 2005, J Neurosci).
+
+## Controversies and Boundaries of Inference
+
+**Controversy 1: Are the three levels independent of one another?** The prevailing attribution holds that Marr asserted independence, but examination of the original text shows this claim does not match the text, which retains statements of dependence between levels (Eliasmith & Kolbeck, 2015, Top Cogn Sci; Marr, 1982, Vision). Therefore, when citing "Marr held that the three levels are independent," one should note that this is a later simplified formulation.
+
+**Controversy 2: Does the computational level have explanatory power and testability?** One position holds that the computational level introduces environmental constraints and is an irreplaceable explanation (Bechtel & Shagrir, 2015, Top Cogn Sci); another holds that its constraints are insufficient to provide a reliable basis for level integration (Love, 2015, Top Cogn Sci). The two address different sides of the same question: the former asks whether the level can pose the right question, the latter whether it can derive an algorithm. This disagreement has not been settled by experiment.
+
+**Controversy 3: Do the levels need augmentation or merging?** Some proposals add an intermediate level (Griffiths et al., 2015, Top Cogn Sci), some use a single level as the site of integration (Love, 2015, Top Cogn Sci), and others argue that level integration is itself feasible and demonstrate it with large-scale models (Eliasmith & Kolbeck, 2015, Top Cogn Sci). These proposals rest on different objects of study, and there is no unified conclusion.
+
+**Controversy 4: The validity of reverse-engineering approaches.** Results on systems with known ground truth show that conventional data-driven analyses failed to reconstruct information-processing levels (Jonas & Kording, 2017, PLoS Comput Biol). The boundary of generalization of this conclusion must be stated: microprocessors and brains differ markedly in intervenability, degeneracy and observability, and the authors did not exhaust existing methods; the result therefore supports "methods need careful evaluation" rather than "reverse engineering is infeasible."
+
+**Controversy 5: Which comes first, behavioral or neural research?** The behavioral-priority view holds that decomposition of tasks and behavior precedes research on neural implementation (Krakauer et al., 2017, Neuron; Niv, 2021, Behav Neurosci; Gomez-Marin et al., 2014, Nat Neurosci). These sources are positional arguments and case syntheses, not controlled experiments; they are not mutually exclusive with "intervention experiments test causality," and their testable part lies in whether behavioral decomposition can impose additional constraints on computational and mechanistic models.
+
+**Controversy 6: Whether the representational assumption itself holds.** Critiques of the "neural coding" formulation target the premises of the algorithmic level (Brette, 2019, Behav Brain Sci). If the representational assumption fails, the way this level is formulated needs reconstruction; but the critique itself has opponents and no consensus has been reached.
+
+**Boundaries of generalization and limits of source types.**
+
+- **Species and system boundaries**: The framework originated in vision research in humans and animals, and its computational-level constraints depend on specific tasks and environmental settings; when transferred to cognitive, social or clinical applications, the available environmental constraints are weaker and the framework easily degenerates into vague statements—precisely the situation Marr himself explicitly opposed (Eliasmith & Kolbeck, 2015, Top Cogn Sci).
+- **Cross-method boundaries**: One level can correspond to multiple measurement methods, and the method changes how testable claims at that level are; results obtained by imaging, electrophysiology or behavioral methods do not constitute independent replications within the same level (Carandini et al., 2005, J Neurosci; Carandini, 2012, Nat Neurosci).
+- **Source-type boundaries**: Among the claims cited on this page, only a few come from original research; most are opinion articles, special-issue introductions and philosophical analyses. The two should not be listed as evidence of equal strength; their support scope is given in the last column of the "Key Literature and Sources" table.
+- **Open items**: This page does not judge the relative merits of the three levels versus later "neuroconnectionism" proposals, nor does it address variant uses of the framework in linguistics, psychiatry and other fields.
+
+## Related Nodes
+
+- [[04_Evidence and Reasoning|Evidence and Reasoning Axis]]: the place of inference types, inference boundaries and evidence quality in the overall framework.
+- [[Reproducibility|Reproducibility]]: the framework itself is not subject to replication-rate criteria; only specific claims within each level need separate testing.
+- [[03_Methods and Models|Methods and Models Axis]]: measurement and modeling methods relied upon by the algorithmic and implementation levels.
+- [[02_Research Objects and Scales|Research Objects and Scales Axis]]: entities and scales involved at the implementation level, to be distinguished from levels of analysis.
+- [[01_Scientific Questions|Scientific Questions Axis]]: the scientific questions the computational level ultimately answers.
+- [[05_Applications and Translation|Applications and Translation Axis]]: specific consequences of level confusion in clinical and translational research.
+
+**Same-category and adjacent nodes (already in the vault but not yet published, so listed here as plain text without wikilinks)**: Mechanism and Function, Mechanistic Explanation, Description and Explanation, Reduction and Emergence, Multiple Realizability, Necessity and Sufficiency, Correlation and Causation, Prediction and Explanation, Localization Is Not a Functional Explanation, The Boundary from Correlation to Causation, Activation Is Not Coding, Successful Decoding Does Not Prove a Mechanism, The Limits of Reverse Inference, A Correlated Brain Region Is Not a Necessary Brain Region.
+
+## Key Literature and Sources
+
+**Editorial note:** In-text citations in the main text use a unified "author–year–journal abbreviation" format: parenthetical citations are written `(Author et al., Year, Journal)`, and narrative citations in prose are written "Author et al. (Year, Journal)". Three or more authors use `et al.`, two authors use `&`, and a single author uses the single surname. The table below is sorted in ascending order of publication year (within a year, by alphabetical order of the first author's surname), and the "In-text citation" column gives the corresponding parenthetical form. This node contains 22 sources in total: 6 original studies and technical reports, 2 methodological assessments and empirical studies, 9 reviews and position papers, and 5 philosophical and framework analyses; for monographs, the "Journal/volume/pages" column is filled in the non-journal-source style. Bibliographic information was checked against publisher pages, DOI resolution and PubMed/Europe PMC records; this table does not imply that the original data were recalculated for each paper. The number of papers is not equal to the number of independent replications.
+
+| In-text Citation | Authors, Year and Paper Title | Journal/Volume/Pages | DOI/Permanent Entry | Nature of Evidence | Main Support and Limitations |
+| --- | --- | --- | --- | --- | --- |
+| (Marr, 1976, Philos Trans R Soc B) | Marr D. (1976). Early processing of visual information. | Philos Trans R Soc B 275(942):483–519 | [Original entry](https://doi.org/10.1098/rstb.1976.0090) | Original research, early visual computational scheme | Proposed the primal sketch and an implementable scheme for early visual processing, an early application instance of the three levels in vision; its algorithmic details were repeatedly revised in later models and cannot serve as empirical evidence for the framework itself. |
+| (Marr & Poggio, 1976, MIT AI Memo) | Marr D; Poggio T. (1976). From understanding computation to understanding neural circuitry. | MIT Artificial Intelligence Laboratory (A.I. Memo 357) | [Original entry](https://dspace.mit.edu/handle/1721.1/5782) | Technical report, original formulation of the framework | Used Fourier analysis as an example to show that the same computation can be accomplished by different algorithms and hardware, arguing that levels are only loosely related and that reductionism is not equivalent to constructivism; this paper lists four levels, differing from the three in the 1982 book. |
+| (Marr, 1977, Artif Intell) | Marr D. (1977). Artificial intelligence—a personal view. | Artif Intell 9(1):37–48 | [Original entry](https://doi.org/10.1016/0004-3702\(77\)90013-3) | Opinion article, methodology | Distinguished two kinds of theory—those concerned with the computational problem itself and those concerned with implementing mechanisms—providing a methodological premise for the later division into levels; did not give a specific division of levels. |
+| (Marr & Hildreth, 1980, Proc R Soc B) | Marr D; Hildreth E. (1980). Theory of edge detection. | Proc R Soc B 207(1167):187–217 | [Original entry](https://doi.org/10.1098/rspb.1980.0020) | Original research, algorithmic-level model | Constructed an edge-detection algorithm from zero crossings of the Gaussian–Laplacian operator and compared it with psychophysical and physiological data; an algorithmic-level claim of its time whose physiological correspondence was a model prediction. |
+| (Marr & Ullman, 1981, Proc R Soc B) | Marr D; Ullman S. (1981). Directional selectivity and its use in early visual processing. | Proc R Soc B 211(1183):151–180 | [Original entry](https://doi.org/10.1098/rspb.1981.0001) | Original research, algorithm–mechanism bridge | Used the time derivative at zero crossings to constrain local motion direction and proposed implementation models of X/Y cells and simple cells; demonstrates inference from the algorithmic to the implementation level, with specific physiological correspondences still predictions. |
+| (Marr, 1982, Vision) | Marr D. (1982). Vision: A Computational Investigation into the Human Representation and Processing of Visual Information. | W. H. Freeman (reprinted by MIT Press in 2010) | [Original entry](https://doi.org/10.7551/mitpress/9780262514620.001.0001) | Monograph, framework formalized | The source of the standard three-level formulation; also states that algorithm choice may depend on hardware, so the attribution "levels are independent" must be judged in the original context. |
+| (Churchland & Sejnowski, 1992, The Computational Brain) | Churchland P S; Sejnowski T J. (1992). The Computational Brain. | MIT Press (Bradford Books) | [Original entry](https://doi.org/10.7551/mitpress/2010.001.0001) | Monograph, computational neuroscience programme | Argued for linking computational concepts to behavioral data with models of neuronal populations, treating the implementation level as one source of constraints on computational hypotheses; reflects an early extended use of the framework in neuroscience. |
+| (Carandini et al., 2005, J Neurosci) | Carandini M; Demb J B; Mante V; Tolhurst D J; Dan Y; Olshausen B A; Gallant J L; Rust N C. (2005). Do we know what the early visual system does? | J Neurosci 25(46):10577–10597 | [Original entry](https://doi.org/10.1523/JNEUROSCI.3726-05.2005) | Review, assessment of algorithmic-level predictive power | Pointed out that models based only on linear receptive fields cannot predict neural responses to natural stimuli, that nonlinear mechanisms must be included, and that no accepted standard model existed at the time; direct evidence that the algorithmic level remains unfinished. |
+| (Carandini, 2012, Nat Neurosci) | Carandini M. (2012). From circuits to behavior: a bridge too far? | Nat Neurosci 15(4):507–509 | [Original entry](https://doi.org/10.1038/nn.3043) | Opinion article, gap between levels | Argued that the span between circuits and behavior is too large and that neural computation is needed as an intermediate level; an explicit challenge to "the implementation level can directly explain behavior." |
+| (Gomez-Marin et al., 2014, Nat Neurosci) | Gomez-Marin A; Paton J J; Kampff A R; Costa R M; Mainen Z F. (2014). Big behavioral data: psychology, ethology and the foundations of neuroscience. | Nat Neurosci 17(11):1455–1462 | [Original entry](https://doi.org/10.1038/nn.3812) | Opinion article, behavioral level | Discussed behavioral data along three dimensions—degree of experimental constraint, data dimensionality and level of description—arguing that behavioral description is itself independent foundational work; opposed to "behavior is merely a readout of the implementation level." |
+| (Bechtel & Shagrir, 2015, Top Cogn Sci) | Bechtel W; Shagrir O. (2015). The non-redundant contributions of Marr's three levels of analysis for explaining information-processing mechanisms. | Top Cogn Sci 7(2):312–322 | [Original entry](https://doi.org/10.1111/tops.12141) | Philosophical analysis, defense of the framework | Argued that each of the three levels has an irreplaceable explanatory role and distinguished levels of analysis from levels of organization; the main argument for "levels cannot be merged." |
+| (Eliasmith & Kolbeck, 2015, Top Cogn Sci) | Eliasmith C; Kolbeck C. (2015). Marr's attacks: On reductionism and vagueness. | Top Cogn Sci 7(2):323–335 | [Original entry](https://doi.org/10.1111/tops.12133) | Philosophical analysis, textual examination and modeling case | Held that Marr intended to oppose both reductionism and vagueness rather than to assert level independence, using his large-scale functional brain model to show that level integration is feasible; disputes the prevailing attribution of "level independence." |
+| (Griffiths et al., 2015, Top Cogn Sci) | Griffiths T L; Lieder F; Goodman N D. (2015). Rational use of cognitive resources: Levels of analysis between the computational and the algorithmic. | Top Cogn Sci 7(2):217–229 | [Original entry](https://doi.org/10.1111/tops.12142) | Theoretical proposal, level bridging | Proposed resource-rational analysis, defining an intermediate level between computation and algorithm linked by computational-cost constraints; shows that the three levels need not be separated by scale and can be further subdivided. |
+| (Love, 2015, Top Cogn Sci) | Love B C. (2015). The algorithmic level is the bridge between computation and brain. | Top Cogn Sci 7(2):230–242 | [Original entry](https://doi.org/10.1111/tops.12131) | Theoretical proposal, level integration | Argued that computational-level constraints are insufficient to support top-down level integration and proposed the algorithmic level as the site of integration; an explicit objection to "primacy of the computational level." |
+| (Peebles & Cooper, 2015, Top Cogn Sci) | Peebles D; Cooper R P. (2015). Thirty years after Marr's Vision: Levels of analysis in cognitive science. | Top Cogn Sci 7(2):187–190 | [Original entry](https://doi.org/10.1111/tops.12137) | Special-issue introduction, current status of the framework | Recorded that the framework was still widely used thirty years later and noted that the intermediate level continued to be weakened or eliminated by bottom-up and top-down approaches; a direct statement of "enduring but contested." |
+| (Jonas & Kording, 2017, PLoS Comput Biol) | Jonas E; Kording K P. (2017). Could a neuroscientist understand a microprocessor? | PLoS Comput Biol 13(1):e1005268 | [Original entry](https://doi.org/10.1371/journal.pcbi.1005268) | Methodological empirical study, system with known ground truth | Applied common neuroscience analysis pipelines to a microprocessor whose structure was fully known and failed to reconstruct its information-processing levels; the boundary of generalization lies in differences between processors and brains in intervenability, degeneracy and observability, and existing methods were not exhausted. |
+| (Krakauer et al., 2017, Neuron) | Krakauer J W; Ghazanfar A A; Gomez-Marin A; MacIver M A; Poeppel D. (2017). Neuroscience needs behavior: Correcting a reductionist bias. | Neuron 93(3):480–490 | [Original entry](https://doi.org/10.1016/j.neuron.2016.12.041) | Opinion article, methodology | Argued for obtaining understanding through behavioral and task decomposition before studying neural implementation, because the same behavior can be implemented by different circuits; a positional argument, not a controlled experiment. |
+| (Kriegeskorte & Douglas, 2018, Nat Neurosci) | Kriegeskorte N; Douglas P K. (2018). Cognitive computational neuroscience. | Nat Neurosci 21(9):1148–1160 | [Original entry](https://doi.org/10.1038/s41593-018-0210-5) | Review, programme-level | Argued for connecting cognitive computational hypotheses with neural data via models that can perform tasks, giving computational-level hypotheses a testable form; represents one operationalization of the framework in modern modeling practice. |
+| (Brette, 2019, Behav Brain Sci) | Brette R. (2019). Is coding a relevant metaphor for the brain? | Behav Brain Sci 42:e215 | [Original entry](https://doi.org/10.1017/S0140525X19000049) | Theoretical critique, with open peer commentary | Argued that the neural coding formulation implies dependence on experimental conditions and problems about the source of meaning, and that carrying representation via coding variables is limited; targets representational assumptions at the algorithmic level, and the critique itself has opponents. |
+| (Niv, 2021, Behav Neurosci) | Niv Y. (2021). The primacy of behavioral research for understanding the brain. | Behav Neurosci 135(5):601–609 | [Original entry](https://doi.org/10.1037/bne0000471) | Opinion article, methodology | Used several examples to argue that behavioral experiments often outperform neural measurements in answering "what the brain is doing" and in imposing constraints on computational and mechanistic models; a positional argument. |
+| (Saxe et al., 2021, Nat Rev Neurosci) | Saxe A; Nelli S; Summerfield C. (2021). If deep learning is the answer, what is the question? | Nat Rev Neurosci 22(1):55–67 | [Original entry](https://doi.org/10.1038/s41583-020-00395-8) | Review, methodological roadmap | Discussed the objects of comparison and tests when deep networks serve as theories of brain computation, emphasizing the need to specify which level the question asked corresponds to; shows that the framework needs its correspondence relations redefined under deep-learning methods. |
+| (Doerig et al., 2023, Nat Rev Neurosci) | Doerig A; Sommers R P; Seeliger K; Richards B; Ismael J; Lindsay G W; Kording K P; Konkle T; van Gerven M A J; Kriegeskorte N; Kietzmann T C. (2023). The neuroconnectionist research programme. | Nat Rev Neurosci 24(7):431–450 | [Original entry](https://doi.org/10.1038/s41583-023-00705-w) | Opinion article, research programme | Argued for neuroconnectionism as a language for expressing testable theories of brain computation and for assessing progress by the standards of a research programme; a recent alternative account of "how the computational level should be formulated."
