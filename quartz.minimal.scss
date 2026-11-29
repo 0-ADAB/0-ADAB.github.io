@@ -669,3 +669,86 @@ a.tbf-language-switch:focus-visible {
     content: "On this page";
   }
 }
+
+
+// ==========================================
+// The Brain Forest | Typography System
+// GitHub-inspired reading typography
+// ==========================================
+
+:root {
+  --tbf-font-body: 1rem;
+  --tbf-font-ui: 0.875rem;
+  --tbf-font-small: 0.75rem;
+}
+
+// 正文
+.page #quartz-body .center article {
+  font-size: var(--tbf-font-body);
+  line-height: 1.75;
+}
+
+.page #quartz-body .center article :is(p, li) {
+  font-size: var(--tbf-font-body);
+  line-height: 1.75;
+}
+
+// 标题层级
+.page #quartz-body .center article {
+  h1 {
+    font-size: 2rem;
+    line-height: 1.25;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+    line-height: 1.3;
+  }
+
+  h3 {
+    font-size: 1.25rem;
+    line-height: 1.4;
+  }
+
+  h4 {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+}
+
+// 表格与 Dataview 查询结果
+.page #quartz-body .center article table {
+  font-size: var(--tbf-font-body);
+  line-height: 1.6;
+}
+
+// 左侧文件目录与右侧本页目录
+.page[data-frame="default"] .sidebar.left
+.explorer-content :is(a, .folder-title,
+.folder-container, .nav-file-title),
+
+.page[data-frame="default"] .sidebar.left
+.explorer > button.desktop-explorer,
+
+.page[data-frame="default"] .sidebar.right
+.toc a {
+  font-size: var(--tbf-font-ui);
+  line-height: 1.65;
+}
+
+// 标签
+.page #quartz-body .center :is(.tags, .tag-list) a {
+  font-size: var(--tbf-font-ui);
+  line-height: 1.5;
+}
+
+// 语言切换按钮
+a.tbf-language-switch {
+  font-size: var(--tbf-font-ui);
+}
+
+// 代码块
+.page #quartz-body .center article pre {
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
