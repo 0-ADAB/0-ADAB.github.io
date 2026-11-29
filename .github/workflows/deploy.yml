@@ -135,6 +135,9 @@ jobs:
           test -s public/en/static/contentIndex.json
           echo "Bilingual outputs merged successfully."
 
+      - name: Add language switch
+        run: python3 scripts/tbf-language-switch.py public
+        
       - name: Setup Pages
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/configure-pages@v4
