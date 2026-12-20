@@ -937,3 +937,150 @@ a.tbf-language-switch {
   flex-shrink: 0;
   margin: 0;
 }
+
+// ==========================================
+// The Brain Forest | Main site / BCI switch
+// ==========================================
+
+.page .center .page-header > header > .tbf-site-switch {
+  display: inline-flex;
+  align-items: center;
+  align-self: center;
+  flex: 0 0 auto;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0.2rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--lightgray) 32%, transparent);
+  font-family: var(--bodyFont);
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.page .center .page-header > header .tbf-site-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  min-height: 1.9rem;
+  padding: 0.34rem 0.68rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  color: var(--darkgray);
+  font-size: 0.78rem;
+  font-weight: 650;
+  line-height: 1.15;
+  letter-spacing: 0.01em;
+  text-decoration: none;
+  transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+
+.page .center .page-header > header a.tbf-site-link:hover {
+  border-color: var(--lightgray);
+  background: var(--highlight);
+  color: var(--dark);
+  text-decoration: none;
+}
+
+.page .center .page-header > header a.tbf-site-link:focus-visible,
+.page .center .page-header > header .tbf-lang-link:focus-visible {
+  outline: 2px solid var(--tertiary);
+  outline-offset: 2px;
+}
+
+.page .center .page-header > header .tbf-site-link.active {
+  border-color: var(--tertiary);
+  background: color-mix(in srgb, var(--tertiary) 16%, white);
+  color: var(--darkgreen, var(--dark));
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--tertiary) 10%, transparent);
+}
+
+.page .center .page-header > header .tbf-site-link.disabled {
+  border-color: transparent;
+  background: transparent;
+  color: var(--gray);
+  cursor: not-allowed;
+}
+
+.page .center .page-header > header .tbf-nav-status {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.12rem 0.38rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--lightgray) 55%, transparent);
+  color: var(--gray);
+  font-size: 0.64rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+}
+
+.page .center .page-header > header .tbf-lang-link.disabled {
+  border-style: dashed;
+  color: var(--gray);
+  cursor: not-allowed;
+  opacity: 0.68;
+}
+
+:root[saved-theme="dark"] .page .center .page-header > header > .tbf-site-switch {
+  border-color: color-mix(in srgb, var(--lightgray) 65%, transparent);
+  background: color-mix(in srgb, var(--lightgray) 32%, transparent);
+}
+
+:root[saved-theme="dark"] .page .center .page-header > header .tbf-site-link {
+  color: var(--darkgray);
+}
+
+:root[saved-theme="dark"] .page .center .page-header > header a.tbf-site-link:hover {
+  border-color: var(--gray);
+  background: var(--highlight);
+  color: white;
+}
+
+:root[saved-theme="dark"] .page .center .page-header > header .tbf-site-link.active {
+  border-color: var(--tertiary);
+  background: color-mix(in srgb, var(--tertiary) 28%, transparent);
+  color: white;
+}
+
+:root[saved-theme="dark"] .page .center .page-header > header .tbf-site-link.disabled {
+  color: var(--gray);
+}
+
+@media (min-width: 801px) and (hover: hover) and (pointer: fine) {
+  .page[data-frame="default"] .center .page-header > header > .tbf-site-switch {
+    margin-left: -0.65rem;
+  }
+}
+
+@media (max-width: 800px) {
+  .page .center .page-header > header > .tbf-site-switch {
+    gap: 0.15rem;
+    padding: 0.14rem;
+  }
+
+  .page .center .page-header > header .tbf-site-link {
+    min-height: 1.72rem;
+    padding: 0.28rem 0.48rem;
+    font-size: 0.72rem;
+    gap: 0.25rem;
+  }
+
+  .page .center .page-header > header .tbf-nav-status {
+    padding: 0.08rem 0.28rem;
+    font-size: 0.58rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .page .center .page-header > header {
+    flex-wrap: wrap;
+    row-gap: 0.4rem;
+  }
+
+  .page .center .page-header > header > .tbf-site-switch {
+    order: 3;
+    margin-top: -0.15rem;
+  }
+}
