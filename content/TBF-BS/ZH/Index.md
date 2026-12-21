@@ -82,20 +82,20 @@ tags:
 
 ## 最近更新的知识节点
 
-| 知识节点                                                                          | 所属轴 | 主题 | 最近修改       |
-| ----------------------------------------------------------------------------- | --- | -- | ---------- |
-| [[TBF-BCI/ZH/03_知识导航/06_关键问题/BCI 关键问题.md\|BCI 关键问题]]                | -  | - | 2026-12-20 |
-| [[TBF-BCI/ZH/03_知识导航/05_评估与转化/BCI 评估与转化.md\|BCI 评估与转化]]             | -  | - | 2026-12-20 |
-| [[TBF-BCI/ZH/03_知识导航/04_应用场景/BCI 应用场景.md\|BCI 应用场景]]                | -  | - | 2026-12-20 |
-| [[TBF-BCI/ZH/03_知识导航/03_技术探索/BCI 技术探索.md\|BCI 技术探索]]                | -  | - | 2026-12-20 |
-| [[TBF-BCI/ZH/03_知识导航/02_系统与流程/BCI 系统与流程.md\|BCI 系统与流程]]             | -  | - | 2026-12-20 |
-| [[TBF-BCI/ZH/03_知识导航/01_科学基础/BCI 科学基础.md\|BCI 科学基础]]                | -  | - | 2026-12-20 |
-| [[TBF-BCI/ZH/03_知识导航/知识库总入口.md\|知识库总入口]]                            | -  | - | 2026-12-20 |
-| [[TBF-BCI/ZH/03_知识导航/BCI 学习路径.md\|BCI 学习路径]]                        | -  | - | 2026-12-20 |
-| [[TBF-BCI/ZH/02_知识策展/02_专题综述/BCI 策展索引 专题综述.md\|BCI 策展索引 专题综述]]      | -  | - | 2026-12-20 |
-| [[TBF-BCI/ZH/02_知识策展/BCI 知识策展总览.md\|BCI 知识策展总览]]                    | -  | - | 2026-12-20 |
-| [[TBF-BCI/ZH/01_知识节点/05_system· 系统与产品/Index_系统与产品.md\|Index_系统与产品]] | -  | - | 2026-12-20 |
-| [[TBF-BCI/ZH/01_知识节点/BCI 知识节点总览.md\|BCI 知识节点总览]]                    | -  | - | 2026-12-20 |
+| 知识节点                                                                                                                                                                                                                                             | 所属轴 | 主题 | 最近修改       |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --- | -- | ---------- |
+| [[TBF-BCI/EN/01_Knowledge Nodes/03_Methods and Technologies/Output Mapping and Assistive Execution/Virtual Environment Command Mapping.md\|Virtual Environment Command Mapping]]                                                       | -  | - | 2026-12-21 |
+| [[TBF-BCI/EN/01_Knowledge Nodes/03_Methods and Technologies/Output Mapping and Assistive Execution/Brain-Controlled Exoskeleton Gait State Machine.md\|Brain-Controlled Exoskeleton Gait State Machine]]                               | -  | - | 2026-12-21 |
+| [[TBF-BCI/EN/01_Knowledge Nodes/03_Methods and Technologies/Output Mapping and Assistive Execution/Selection Confirmation and Dwell-Time Control.md\|Selection Confirmation and Dwell-Time Control]]                                   | -  | - | 2026-12-21 |
+| [[TBF-BCI/EN/01_Knowledge Nodes/03_Methods and Technologies/Output Mapping and Assistive Execution/Safety Limits and Emergency Stop for Brain-Controlled Commands.md\|Safety Limits and Emergency Stop for Brain-Controlled Commands]] | -  | - | 2026-12-21 |
+| [[TBF-BCI/EN/01_Knowledge Nodes/03_Methods and Technologies/Preprocessing and Artifact Handling/Index_Preprocessing and Artifact Handling.md\|Index_Preprocessing and Artifact Handling]]                                              | -  | - | 2026-12-21 |
+| [[TBF-BCI/EN/01_Knowledge Nodes/03_Methods and Technologies/Output Mapping and Assistive Execution/Robotic Arm Inverse Kinematics and BCI Command Mapping.md\|Robotic Arm Inverse Kinematics and BCI Command Mapping]]                 | -  | - | 2026-12-21 |
+| [[TBF-BCI/EN/01_Knowledge Nodes/03_Methods and Technologies/Output Mapping and Assistive Execution/Text Error Correction and Word Completion.md\|Text Error Correction and Word Completion]]                                           | -  | - | 2026-12-21 |
+| [[TBF-BCI/EN/01_Knowledge Nodes/03_Methods and Technologies/Output Mapping and Assistive Execution/Real-Time Speech Synthesis.md\|Real-Time Speech Synthesis]]                                                                         | -  | - | 2026-12-21 |
+| [[TBF-BCI/EN/01_Knowledge Nodes/03_Methods and Technologies/Output Mapping and Assistive Execution/Functional Electrical Stimulation (FES) Command Mapping.md\|Functional Electrical Stimulation (FES) Command Mapping]]               | -  | - | 2026-12-21 |
+| [[TBF-BCI/EN/01_Knowledge Nodes/03_Methods and Technologies/Output Mapping and Assistive Execution/Shared Autonomy Control Algorithms and Assistive Strategies.md\|Shared Autonomy Control Algorithms and Assistive Strategies]]       | -  | - | 2026-12-21 |
+| [[TBF-BCI/EN/01_Knowledge Nodes/03_Methods and Technologies/Output Mapping and Assistive Execution/Cursor Trajectory Mapping and Gain Adjustment.md\|Cursor Trajectory Mapping and Gain Adjustment]]                                   | -  | - | 2026-12-21 |
+| [[TBF-BCI/EN/01_Knowledge Nodes/03_Methods and Technologies/Output Mapping and Assistive Execution/Index_Output Mapping and Assistive Execution.md\|Index_Output Mapping and Assistive Execution]]                                     | -  | - | 2026-12-21 |
 
 ## 我们如何对待证据？
 
