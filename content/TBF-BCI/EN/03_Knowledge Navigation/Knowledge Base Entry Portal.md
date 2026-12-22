@@ -1,34 +1,34 @@
 ---
 publish: true
 title: Knowledge Base Entry Portal
-description: "The first page for readers entering the BCI knowledge base: enter curation by question first, then drill down by path or node group."
+description: "The first page readers enter when accessing the BCI knowledge base: enter curation by question first, then drill down by path or node grouping."
 created: 2026-12-19T06:26:16.154Z
 ---
 
 # Knowledge Base Entry Portal
 
-> The knowledge base is organized in this order: **curation (questions) first, node groups (building blocks) second.** Readers first identify the problem they want to solve, then look at the editorial organization of those problems (curation), and finally follow the curation down to node groups and nodes.
+> The organizational order of this knowledge base is: **curation (questions) first, node groupings (building blocks) second**. Readers first identify what problem they want to solve, then look at the editorial organization of those problems (curation), and finally move from curation to node groupings and individual nodes.
 
-## I. Enter Curation by Question
+## 1. Enter Curation by Question
 
-Curation is the editorial organization of existing evidence and knowledge nodes, 70 pieces in total, divided into three categories:
+Curation is the editorial organization of existing evidence and knowledge nodes. There are 70 documents in three categories:
 
-| Scope | Pieces | Index | When to use |
+| Scope | Count | Index | When to use |
 | --- | --- | --- | --- |
-| Technology comparisons | 20 | [[TBF-BCI/EN/02_Knowledge Curation/01_Technology Comparisons/BCI Curation Index - Technology Comparisons\|BCI Curation Index - Technology Comparisons]] | When you need to compare the differences between two technical routes, devices, modalities, methods, or tasks |
-| Topic reviews | 38 | [[TBF-BCI/EN/02_Knowledge Curation/02_Topic Reviews/BCI Curation Index - Topic Reviews\|BCI Curation Index - Topic Reviews]] | When you need a systematic overview of a class of problems (disciplinary foundations, applications, industry, deployment) |
-| Problem reviews | 12 | [[TBF-BCI/EN/02_Knowledge Curation/03_Problem Reviews/BCI Curation Index - Problem Reviews\|BCI Curation Index - Problem Reviews]] | When you need to understand limitations, gaps, evidence gaps, and controversies |
+| Technology Comparisons | 20 | [[TBF-BCI/EN/02_Knowledge Curation/01_Technology Comparisons/BCI Curation Index - Technology Comparisons\|BCI Curation Index - Technology Comparisons]] | When you need to compare differences between two technological routes, devices, modalities, methods, or tasks |
+| Topic Reviews | 38 | [[TBF-BCI/EN/02_Knowledge Curation/02_Topic Reviews/BCI Curation Index - Topic Reviews\|BCI Curation Index - Topic Reviews]] | When you need a systematic overview of a class of topics (disciplinary foundations, applications, industry, deployment) |
+| Problem Reviews | 12 | [[TBF-BCI/EN/02_Knowledge Curation/03_Problem Reviews/BCI Curation Index - Problem Reviews\|BCI Curation Index - Problem Reviews]] | When you need to understand limitations, gaps, evidence gaps, and controversies |
 
 > [!warning] Status
-> None of the 70 curation pieces currently has a "covered nodes list", so drilling down from curation to nodes is not yet available (0/70). This is currently the largest routing gap in the knowledge base.
+> None of the 70 curation documents currently has a "covered-node list", so drilling down from curation to nodes is not yet available (0/70). This is the largest routing gap in the knowledge base at present.
 
-## II. Read by Path
+## 2. Read by Path
 
-Read according to the reader's background or goal; the sites are node groups and curation: see [[TBF-BCI/EN/03_Knowledge Navigation/BCI Learning Path|BCI Learning Path]].
+To read according to reader background or goals, where sites are node groupings and curation: see [[TBF-BCI/EN/03_Knowledge Navigation/BCI Learning Path|BCI Learning Path]].
 
-## III. Browse by Group (Node Groups)
+## 3. Browse by Grouping (Node Groupings)
 
-There are 49 node groups in total, the sole storage partition for knowledge points (building blocks). Groups that do not appear in curation are also entered from here:
+There are 49 node groupings, which constitute the sole storage division for knowledge points (building blocks). Groupings that do not appear in curation are also entered from here:
 
 > [!note]- 01\_concept · Concepts and Principles (10 groups)
 >
@@ -43,15 +43,15 @@ There are 49 node groups in total, the sole storage partition for knowledge poin
 > - [[TBF-BCI/EN/01_Knowledge Nodes/01_Concepts and Principles/Neural Cells and Electrophysiology/Index_Neural Cells and Electrophysiology|Neural Cells and Electrophysiology]]
 > - [[TBF-BCI/EN/01_Knowledge Nodes/01_Concepts and Principles/Signal and Statistical Foundations/Index_Signal and Statistical Foundations|Signal and Statistical Foundations]]
 
-> [!note]- 02\_signal · Neural Signals (5 groups)
+> [!note]- 02\_signal· Neural Signals (5 groups)
 >
-> - [[TBF-BCI/EN/01_Knowledge Nodes/02_Signals/Magnetic Hemodynamic and Optical Signals/Index_Magnetic Hemodynamic and Optical Signals|Magnetic, Hemodynamic and Optical Signals]]
+> - [[TBF-BCI/EN/01_Knowledge Nodes/02_Signals/Magnetic Hemodynamic and Optical Signals/Index_Magnetic Hemodynamic and Optical Signals|Magnetic, Hemodynamic, and Optical Signals]]
 > - [[TBF-BCI/EN/01_Knowledge Nodes/02_Signals/Auxiliary Physiological and Interference Signals/Index_Auxiliary Physiological and Interference Signals|Auxiliary Physiological and Interference Signals]]
 > - [[TBF-BCI/EN/01_Knowledge Nodes/02_Signals/Rhythms and Frequency Bands/Index_Rhythms and Frequency Bands|Rhythms and Frequency Bands]]
 > - [[TBF-BCI/EN/01_Knowledge Nodes/02_Signals/Recording Scales of Neural Electrical Activity/Index_Recording Scales of Neural Electrical Activity|Recording Scales of Neural Electrical Activity]]
 > - [[TBF-BCI/EN/01_Knowledge Nodes/02_Signals/Event-Related and Evoked Signals/Index_Event-Related and Evoked Signals|Event-Related and Evoked Signals]]
 
-> [!note]- 03\_method · Methods and Technologies (12 groups)
+> [!note]- 03\_method· Methods and Technologies (12 groups)
 >
 > - [[TBF-BCI/EN/01_Knowledge Nodes/03_Methods and Technologies/Traditional Decoding and Continuous Estimation/Index_Traditional Decoding and Continuous Estimation|Traditional Decoding and Continuous Estimation]]
 > - [[TBF-BCI/EN/01_Knowledge Nodes/03_Methods and Technologies/Brain Signal Acquisition and Localization/Index_Brain Signal Acquisition and Localization|Brain Signal Acquisition and Localization]]
@@ -74,11 +74,11 @@ There are 49 node groups in total, the sole storage partition for knowledge poin
 > - [[TBF-BCI/EN/01_Knowledge Nodes/04_Devices and Hardware/Signal Chain and Implant Packaging/Index_Signal Chain and Implant Packaging|Signal Chain and Implant Packaging]]
 > - [[TBF-BCI/EN/01_Knowledge Nodes/04_Devices and Hardware/Implanted and Endovascular Devices/Index_Implanted and Endovascular Devices|Implanted and Endovascular Devices]]
 
-> [!note]- 05\_system · Systems and Products (3 groups)
+> [!note]- 05\_system· Systems and Products (3 groups)
 >
 > - Non-invasive and software platforms
 > - [[TBF-BCI/EN/01_Knowledge Nodes/05_Systems and Products/Representative Implementations for Communication, Movement and Closed-Loop/Index_Representative Implementations for Communication, Movement and Closed-Loop|Representative Implementations for Communication, Movement and Closed-Loop]]
-> - Typical invasive and endovascular systems
+> - Representative invasive and endovascular systems
 
 > [!note]- 06\_application · Application Scenarios (7 groups)
 >
@@ -100,18 +100,18 @@ There are 49 node groups in total, the sole storage partition for knowledge poin
 > - [[TBF-BCI/EN/01_Knowledge Nodes/07_Scientific and Technological Questions/Real-Time Performance and Human-Machine Collaboration/Index_Real-Time Performance and Human-Machine Collaboration|Real-Time Performance and Human-Machine Collaboration]]
 > - [[TBF-BCI/EN/01_Knowledge Nodes/07_Scientific and Technological Questions/Long-Term Stability and Generalization/Index_Long-Term Stability and Generalization|Long-Term Stability and Generalization]]
 
-## IV. Terminology and Overview
+## 4. Terminology and Panorama
 
-- Terminology and concept concordance: [[TBF-BCI/EN/03_Knowledge Navigation/BCI Terminology Index|BCI Terminology Index]]
+- Terminology and concept comparison: [[TBF-BCI/EN/03_Knowledge Navigation/BCI Terminology Index|BCI Terminology Index]]
 - Knowledge panorama: BCI Knowledge Panorama
 
 ## Status and Maintenance
 
-- Curation: 70 pieces, covered nodes list 0/70 (to be built)
-- Node groups: 49 group indexes (the sole authoritative list)
-- 47 perspective group pages (F01–Q09) have been archived to `03_知识导航/_归档_视角分组页/` and no longer participate in routing; their content is retained for reference
-- 6 scope summary pages (Scientific Foundations / Systems and Workflows / Technology Exploration / Application Scenarios / Evaluation and Translation / Key Questions) remain in place for now, neither linked nor referenced
+- Curation: 70 documents, covered-node lists 0/70 (to be built)
+- Node groupings: 49 grouping indexes (the sole authoritative list)
+- 47 perspective-grouping pages (F01–Q09) have been archived to `03_知识导航/_归档_视角分组页/` and no longer participate in routing; their content is retained for reference
+- 6 scope summary pages (Scientific Foundations / Systems and Workflows / Technology Exploration / Application Scenarios / Evaluation and Translation / Key Questions) remain in place for now, unlinked and uncited
 
 ## Change Log
 
-- v1.0 2026-12-12: Rebuilt the entry portal on the principle of "curation first, groups second"; the 55-level navigation collapsed into curation (70) + groups (49)
+- v1.0 2026-12-12: Rebuilt the entry portal under "curation first, groupings second"; 55 navigation layers collapsed into curation (70) + groupings (49)
