@@ -1,15 +1,17 @@
 ---
 publish: true
-aliases:
-  - Microwire electrode array
-  - Microwire neural array
-  - Intracortical microwire array
-  - Microwire bundle
-  - Microwire neural electrode array
-  - Micro-wire electrode array
+type: hardware
 title: Microwire Electrode Arrays
 description: Neural electrode arrays composed of multiple independent microscale conductive wires together with their insulation, support, and connection structures, covering single wires, multifilament bundles, chronic neural recording, and microwire–CMOS high-density integration.
-created: 2026-12-19T06:26:15.254Z
+aliases:
+- Microwire electrode array
+- Microwire neural array
+- Intracortical microwire array
+- Microwire bundle
+- Microwire neural electrode array
+- Micro-wire electrode array
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Microwire Electrode Arrays
@@ -262,8 +264,8 @@ The FDA 2021 implanted BCI guidance provides recommendations for nonclinical val
 
 ## Related nodes
 
-- [[TBF-BCI/ZH/01_知识节点/04_hardware · 器件与硬件/植入与血管内器件/Michigan 硅探针]]、[[TBF-BCI/ZH/01_知识节点/04_hardware · 器件与硬件/植入与血管内器件/Utah 微电极阵列]]: Other penetrating recording configurations.
-- [[TBF-BCI/ZH/01_知识节点/04_hardware · 器件与硬件/植入与血管内器件/可伸缩与软组织匹配神经电极]]: Compliance and tissue mechanical mismatch.
+- Michigan 硅探针、Utah 微电极阵列: Other penetrating recording configurations.
+- 可伸缩与软组织匹配神经电极: Compliance and tissue mechanical mismatch.
 - Flexible polymer intracortical electrodes: thin-film multisite probes, distinguished from independent wire configurations.
 - Microelectrode materials and surface coatings: electrochemical mechanisms at exposed tips.
 - Deep EEG and stimulation electrodes: macro contacts combined with microwires in deep interfaces.

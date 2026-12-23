@@ -108,8 +108,8 @@ These paths serve different reading needs; numbers correspond to the index above
 
 ## Relationship to Other Curation Groups
 
-- [[Index_专题综述|Topical Reviews]]: provides coherent explanations of scientific foundations, system workflows, technologies, and applications.
-- [[Index_问题综述|Question Reviews]]: organizes existing research, evidence disagreements, and limitations around cross-node difficulties.
+- [[TBF-BCI/EN/02_Knowledge Curation/02_Topic Reviews/BCI Curation Index - Topic Reviews|Topical Reviews]]: provides coherent explanations of scientific foundations, system workflows, technologies, and applications.
+- [[TBF-BCI/EN/02_Knowledge Curation/03_Problem Reviews/BCI Curation Index - Problem Reviews|Question Reviews]]: organizes existing research, evidence disagreements, and limitations around cross-node difficulties.
 
 For example, when studying differences between EEG and immersive recording, one can first read R-16 and R-17 in Topical Reviews to understand each system, then read the conditional comparisons in D-01, D-04, and D-05; if the question extends to long-term signal stability, turn to P-03 and P-04. This order is only a reading suggestion, not a technology-selection conclusion.
 

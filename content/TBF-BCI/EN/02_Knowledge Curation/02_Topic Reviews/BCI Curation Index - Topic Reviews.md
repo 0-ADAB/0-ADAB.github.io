@@ -126,8 +126,8 @@ These paths serve different reading needs; the numbers correspond to the index a
 
 ## Relationship to Other Curation Groups
 
-- [[Index_技术对照|Technology Comparisons]]: compares technologies around common questions, unified definitions, and applicable conditions.
-- [[Index_问题综述|Question Reviews]]: organizes existing research, disagreements in evidence, and limitations around cross-node difficult questions.
+- [[TBF-BCI/EN/02_Knowledge Curation/01_Technology Comparisons/BCI Curation Index - Technology Comparisons|Technology Comparisons]]: compares technologies around common questions, unified definitions, and applicable conditions.
+- [[TBF-BCI/EN/02_Knowledge Curation/03_Problem Reviews/BCI Curation Index - Problem Reviews|Question Reviews]]: organizes existing research, disagreements in evidence, and limitations around cross-node difficult questions.
 
 For example, when reading about brain-controlled speech systems, one can obtain background on neural representation from R-03, then understand models and output through R-11 and R-23, and use R-33 to check evaluation definitions; if interested in the contribution of language assistance, proceed further to D-13 and P-02. This path is a reading arrangement and does not presuppose research conclusions.
 

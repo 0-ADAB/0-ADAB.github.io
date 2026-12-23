@@ -100,8 +100,8 @@ These paths serve different reading needs; numbers correspond to the index above
 
 ## Relation to Other Curation Groups
 
-- [[Index_技术对照|Technology Comparisons]]: compares technologies around common questions, unified definitions, and applicable conditions.
-- [[Index_专题综述|Topical Reviews]]: provides coherent explanations of scientific foundations, system workflows, technologies, and applications.
+- [[TBF-BCI/EN/02_Knowledge Curation/01_Technology Comparisons/BCI Curation Index - Technology Comparisons|Technology Comparisons]]: compares technologies around common questions, unified definitions, and applicable conditions.
+- [[TBF-BCI/EN/02_Knowledge Curation/02_Topic Reviews/BCI Curation Index - Topic Reviews|Topical Reviews]]: provides coherent explanations of scientific foundations, system workflows, technologies, and applications.
 
 For example, when discussing long-term implant signal degradation, one may first read R-17 and R-34 to understand interfaces and engineering validation, then consult the comparison scope of D-04 and D-17, and finally turn to P-03 and P-04 to synthesize actual failure and generalization evidence. This is not a presupposed judgment about the cause of failure.
 

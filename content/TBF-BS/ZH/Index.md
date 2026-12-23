@@ -82,20 +82,20 @@ tags:
 
 ## 最近更新的知识节点
 
-| 知识节点                                                                                                                                                                                                                                  | 所属轴 | 主题 | 最近修改       |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- | -- | ---------- |
-| [[TBF-BCI/EN/03_Knowledge Navigation/BCI Terminology Index.md\|BCI Terminology Index]]                                                                                                                                      | -  | - | 2026-12-23 |
-| [[TBF-BCI/EN/02_Knowledge Curation/03_Problem Reviews/Neural Data Security, Privacy and Cognitive Liberty.md\|Neural Data Security, Privacy and Cognitive Liberty]]                                                         | -  | - | 2026-12-23 |
-| [[TBF-BCI/EN/02_Knowledge Curation/03_Problem Reviews/Decodability of Neural Intention and Contributions of Language Models.md\|Decodability of Neural Intention and Contributions of Language Models]]                     | -  | - | 2026-12-23 |
-| [[TBF-BCI/EN/02_Knowledge Curation/03_Problem Reviews/Neural Writing, Sensory Coding and Stimulation-Recording Coexistence.md\|Neural Writing, Sensory Coding and Stimulation-Recording Coexistence]]                       | -  | - | 2026-12-23 |
-| [[TBF-BCI/EN/02_Knowledge Curation/03_Problem Reviews/Observability of Neural Information and Attribution of Signal Sources.md\|Observability of Neural Information and Attribution of Signal Sources]]                     | -  | - | 2026-12-23 |
-| [[TBF-BCI/EN/02_Knowledge Curation/03_Problem Reviews/Cost, Accessibility, Liability and Technology Equity.md\|Cost, Accessibility, Liability and Technology Equity]]                                                       | -  | - | 2026-12-23 |
-| [[TBF-BCI/EN/02_Knowledge Curation/03_Problem Reviews/Low Latency, Reliability and Natural Continuous Control.md\|Low Latency, Reliability and Natural Continuous Control]]                                                 | -  | - | 2026-12-23 |
-| [[TBF-BCI/EN/02_Knowledge Curation/03_Problem Reviews/Barriers to Deployment from the Laboratory to Real Homes.md\|Barriers to Deployment from the Laboratory to Real Homes]]                                               | -  | - | 2026-12-23 |
-| [[TBF-BCI/EN/02_Knowledge Curation/03_Problem Reviews/Human-Machine Co-adaptation, User Autonomy and Cognitive Load.md\|Human-Machine Co-adaptation, User Autonomy and Cognitive Load]]                                     | -  | - | 2026-12-23 |
-| [[TBF-BCI/EN/02_Knowledge Curation/03_Problem Reviews/BCI Curation Index - Problem Reviews.md\|BCI Curation Index - Problem Reviews]]                                                                                       | -  | - | 2026-12-23 |
-| [[TBF-BCI/EN/02_Knowledge Curation/03_Problem Reviews/BCI Functional Improvement, Assistive Replacement and the Clinical Evidence Gap.md\|BCI Functional Improvement, Assistive Replacement and the Clinical Evidence Gap]] | -  | - | 2026-12-23 |
-| [[TBF-BCI/EN/02_Knowledge Curation/02_Topic Reviews/Non-medical Interaction, Gaming and Augmentation Research.md\|Non-medical Interaction, Gaming and Augmentation Research]]                                               | -  | - | 2026-12-23 |
+| 知识节点                                                                                                                                                                 | 所属轴 | 主题 | 最近修改       |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- | -- | ---------- |
+| [[TBF-BCI/ZH/03_知识导航/BCI 学习路径.md\|BCI 学习路径]]                                                                                                               | -  | - | 2026-12-23 |
+| [[TBF-BCI/ZH/02_知识策展/03_问题综述/BCI 策展索引 问题综述.md\|BCI 策展索引 问题综述]]                                                                                             | -  | - | 2026-12-23 |
+| [[TBF-BCI/ZH/02_知识策展/02_专题综述/BCI 策展索引 专题综述.md\|BCI 策展索引 专题综述]]                                                                                             | -  | - | 2026-12-23 |
+| [[TBF-BCI/ZH/02_知识策展/01_技术对照/BCI 策展索引 技术对照.md\|BCI 策展索引 技术对照]]                                                                                             | -  | - | 2026-12-23 |
+| [[TBF-BCI/EN/03_Knowledge Navigation/BCI Learning Path.md\|BCI Learning Path]]                                                                             | -  | - | 2026-12-23 |
+| [[TBF-BCI/EN/02_Knowledge Curation/03_Problem Reviews/BCI Curation Index - Problem Reviews.md\|BCI Curation Index - Problem Reviews]]                      | -  | - | 2026-12-23 |
+| [[TBF-BCI/EN/02_Knowledge Curation/02_Topic Reviews/BCI Curation Index - Topic Reviews.md\|BCI Curation Index - Topic Reviews]]                            | -  | - | 2026-12-23 |
+| [[TBF-BCI/EN/02_Knowledge Curation/01_Technology Comparisons/BCI Curation Index - Technology Comparisons.md\|BCI Curation Index - Technology Comparisons]] | -  | - | 2026-12-23 |
+| [[TBF-BCI/ZH/03_知识导航/知识库总入口.md\|知识库总入口]]                                                                                                                   | -  | - | 2026-12-23 |
+| [[TBF-BCI/ZH/01_知识节点/01_concept · 概念与原理/Index.md\|Index]]                                                                                                  | -  | - | 2026-12-23 |
+| [[TBF-BCI/ZH/01_知识节点/BCI 知识节点总览.md\|BCI 知识节点总览]]                                                                                                           | -  | - | 2026-12-23 |
+| [[TBF-BCI/ZH/01_知识节点/07_question · 科学与技术问题/Index.md\|Index]]                                                                                               | -  | - | 2026-12-23 |
 
 ## 我们如何对待证据？
 
