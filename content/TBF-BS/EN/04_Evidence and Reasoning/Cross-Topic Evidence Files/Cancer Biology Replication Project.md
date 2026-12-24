@@ -36,14 +36,14 @@ confidence: unassessed
 
 # Cancer Biology Replication Project
 
-> **What was observed:** The Reproducibility Project: Cancer Biology planned to replicate 193 experiments and actually completed 50 experiments from 23 papers, yielding 158 effects (136 positive, 22 null). Of the 112 effects to which binary criteria applied, only 46% (51/112) met three or more of the five criteria; the median replication effect size of positive effects was 85% smaller than the original, and 92% of replication effect sizes were smaller than the originals (Errington et al., 2021, eLife). This is consistent in direction with earlier internal validation at Amgen and Bayer (Begley & Ellis, 2012, Nature; Prinz et al., 2011, Nat Rev Drug Discov).
+> **What was observed:** The [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] Project: Cancer Biology planned to replicate 193 experiments and actually completed 50 experiments from 23 papers, yielding 158 effects (136 positive, 22 null). Of the 112 effects to which binary criteria applied, only 46% (51/112) met three or more of the five criteria; the median replication effect size of positive effects was 85% smaller than the original, and 92% of replication effect sizes were smaller than the originals (Errington et al., 2021, eLife). This is consistent in direction with earlier internal validation at Amgen and Bayer (Begley & Ellis, 2012, Nature; Prinz et al., 2011, Nat Rev Drug Discov).
 
 ## Original Study Information
 
 This node brings together two kinds of evidence: industry replication validation reports and an open replication project.
 
 - **Internal industry validation (early signals)**: Begley and Ellis (2012, Nature) reported that Amgen scientists attempted to confirm 53 "landmark" oncology preclinical studies; Prinz et al. (2011, Nat Rev Drug Discov) reported Bayer's assessment of 67 internal projects.
-- **Open replication project (protocol)**: Errington et al. (2014, eLife) published the open registration and methodological protocol of the Cancer Biology Reproducibility Project.
+- **Open replication project (protocol)**: Errington et al. (2014, eLife) published the open registration and methodological protocol of the Cancer Biology [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] Project.
 - **Open replication project (results)**: Errington et al. (2021, eLife) reported the actual execution results and effect-size analysis.
 
 ## Experimental Design and Subjects
@@ -70,7 +70,7 @@ This node brings together two kinds of evidence: industry replication validation
 
 ## Evidence Quality
 
-- **Design transparency is the main strength of this category.** Preregistration of the protocol, materials from the original authors, multiple criteria in parallel, and effect-size reporting meant that the limitation "criterion choice affects conclusions" was handled explicitly rather than hidden (Errington et al., 2021, eLife).
+- **Design transparency is the main strength of this category.** [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Preregistration|Preregistration]] of the protocol, materials from the original authors, multiple criteria in parallel, and effect-size reporting meant that the limitation "criterion choice affects conclusions" was handled explicitly rather than hidden (Errington et al., 2021, eLife).
 - **Completion bias cannot be ignored.** Only 50 of 193 planned experiments were completed; the relationship between uncompleted experiments and characteristics of the original papers may bias the results in a particular direction — the project reported on this but could not fully rule it out.
 - **Industry validation criteria were opaque.** The Amgen and Bayer reports did not publish item-by-item criteria or raw data, and the operational definitions of "confirmation" and "consistency" could not be externally verified (Begley & Ellis, 2012, Nature; Prinz et al., 2011, Nat Rev Drug Discov).
 - **Cross-project comparisons require caution.** Industry validation and the open replication project differ greatly in selection, criteria, and reporting standards; placing them side by side serves only to show consistency in direction and cannot support quantitative pooling.
@@ -80,7 +80,7 @@ This node brings together two kinds of evidence: industry replication validation
 1. **One cannot treat 46% as "the replication rate of cancer biology papers."** This number is a proportion under a particular combination of criteria and within the completable subset; the project itself used multiple assessment methods and described the limitations of each (Errington et al., 2021, eLife).
 2. **One cannot treat the industry-reported 11% and 20%–25% as field-wide estimates.** Both were internal projects without systematic sampling, biased toward studies that were "important and questionable" (Begley & Ellis, 2012, Nature; Prinz et al., 2011, Nat Rev Drug Discov).
 3. **One cannot infer fraud in the original data from replication failure.** Effect-size inflation, publication bias, and protocol sensitivity (cell lines, reagent batches, lack of blinding) can all produce the same pattern of results.
-4. **One cannot transfer specific numbers across disciplines.** Replication rates in psychology and economics come from different designs and samples and can only serve as directional comparisons (see the published node "Reproducibility").
+4. **One cannot transfer specific numbers across disciplines.** Replication rates in psychology and economics come from different designs and samples and can only serve as directional comparisons (see the published node "[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]]").
 
 ## Related Nodes
 

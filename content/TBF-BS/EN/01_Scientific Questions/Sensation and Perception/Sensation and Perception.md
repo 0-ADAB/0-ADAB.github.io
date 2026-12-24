@@ -24,15 +24,15 @@ tags:
 
 | Node | Type |
 | --- | --- |
-| [[TBF-BS/EN/01_Scientific Questions/Sensation and Perception/How Does the Brain Integrate Visual and Auditory Information]] | question |
-| [[TBF-BS/EN/01_Scientific Questions/Sensation and Perception/What Statistical Principles Does Multisensory Integration Follow]] | question |
-| [[TBF-BS/EN/01_Scientific Questions/Sensation and Perception/How Does the Visual Cortex Construct Object Constancy]] | question |
-| [[TBF-BS/EN/01_Scientific Questions/Sensation and Perception/Does Perception Depend on Prediction Error]] | question |
-| [[TBF-BS/EN/01_Scientific Questions/Sensation and Perception/How Do Top-Down Expectations Shape Perception]] | question |
+| [[TBF-BS/EN/01_Scientific Questions/Sensation and Perception/How Does the Brain Integrate Visual and Auditory Information\|How Does the Brain Integrate Visual and Auditory Information]] | question |
+| [[TBF-BS/EN/01_Scientific Questions/Sensation and Perception/What Statistical Principles Does Multisensory Integration Follow\|What Statistical Principles Does Multisensory Integration Follow]] | question |
+| [[TBF-BS/EN/01_Scientific Questions/Sensation and Perception/How Does the Visual Cortex Construct Object Constancy\|How Does the Visual Cortex Construct Object Constancy]] | question |
+| [[TBF-BS/EN/01_Scientific Questions/Sensation and Perception/Does Perception Depend on Prediction Error\|Does Perception Depend on Prediction Error]] | question |
+| [[TBF-BS/EN/01_Scientific Questions/Sensation and Perception/How Do Top-Down Expectations Shape Perception\|How Do Top-Down Expectations Shape Perception]] | question |
 
 ## Adjacent Categories
 
-- Neural Coding and Representation: this category handles crossmodal combination and expectation modulation; the coding formats and population representations of single modalities are handled by that category.
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Neural Coding|Neural Coding]] and Representation: this category handles crossmodal combination and expectation modulation; the coding formats and population representations of single modalities are handled by that category.
 - Emotion and Brain State: the influence of states such as arousal, attention, and motivation on perceptual thresholds is handled by that category; this category concerns only the pathway of expectation.
 
 ## Cross-Axis Entrances

@@ -1,16 +1,21 @@
 ---
 publish: true
+type: concept
+title: "Grid Cell"
+axis: Research Objects and Scales
+category: "Functional Neuronal Populations"
+core: false
+description: "Grid cells are a functional neuronal population observed mainly in the medial entorhinal cortex and adjacent regions, firing repetitively at approximately hexagonal periodic locations as an animal explores two-dimensional space."
 aliases:
-  - grid cell
-  - grid cells
-  - Grid Cell
-  - Hexagonal Grid Cell
-title: Grid Cell
-description: Grid cells are a functional neuronal population observed mainly in the medial entorhinal cortex and adjacent regions, firing repetitively at approximately hexagonal periodic locations as an animal explores two-dimensional space.
-created: 2026-11-29T01:54:57.509Z
+  - "grid cell"
+  - "grid cells"
+  - "Grid Cell"
+  - "Hexagonal Grid Cell"
 tags:
   - Type/Concept
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Grid Cells
@@ -85,7 +90,7 @@ A 2022 study simultaneously recorded many grid cells and applied topological dat
 
 ### 4. Oscillatory Interference Theory and Its Limits
 
-The **oscillatory interference model** holds that frequency differences or phase interference between oscillations modulated by different speeds/directions can produce spatial periodicity. An association between subthreshold theta oscillations in entorhinal cells and the dorsoventral grid-scale gradient once provided experimental motivation for this line of thinking. (Burgess et al., 2007, Hippocampus; Giocomo et al., 2007, Science)
+The **oscillatory interference model** holds that frequency differences or phase interference between oscillations modulated by different speeds/directions can produce spatial periodicity. An association between subthreshold theta oscillations in entorhinal cells and the dorsoventral grid-scale gradient once provided experimental motivation for this line of thinking. (Burgess et al., 2007, [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Hippocampus|Hippocampus]]; Giocomo et al., 2007, Science)
 
 But this is **not the only or universally necessary generative explanation**: on one hand, two independent rat experiments found reducing medial-septal-related theta activity impaired grid spatial periodicity; on the other, bat MEC grid cells were recorded without ongoing theta rhythm or clear theta spike modulation. Rat septal manipulations may simultaneously alter synaptic input, network state, and multiple neuromodulators; the bat results rule out **ongoing theta rhythm** as a cross-species universal necessary condition. (Koenig et al., 2011, Science; Brandon et al., 2011, Science; Yartsev et al., 2011, Nature)
 
@@ -113,7 +118,7 @@ In a 2024 mouse place-memory task, when external visual cues were absent and beh
 
 ### Discovery and Independent Definition
 
-**2004–2007: From multipeaked firing to grid computation.** In 2004, multipeaked spatial fields in rat MEC were reported; 2005 systematically discovered hexagonal grids and spatial-scale gradients; 2006 described joint information with direction and speed; 2007 tested grid dependence on the external world using environmental geometry and context changes. In parallel, feedforward/attractor and oscillatory-interference models offered different generative routes. (Fyhn et al., 2004, Science; Hafting et al., 2005, Nature; Sargolini et al., 2006, Science; McNaughton et al., 2006, Nat Rev Neurosci; Fyhn et al., 2007, Nature; Barry et al., 2007, Nat Neurosci; Burgess et al., 2007, Hippocampus)
+**2004–2007: From multipeaked firing to grid computation.** In 2004, multipeaked spatial fields in rat MEC were reported; 2005 systematically discovered hexagonal grids and spatial-scale gradients; 2006 described joint information with direction and speed; 2007 tested grid dependence on the external world using environmental geometry and context changes. In parallel, feedforward/attractor and oscillatory-interference models offered different generative routes. (Fyhn et al., 2004, Science; Hafting et al., 2005, Nature; Sargolini et al., 2006, Science; McNaughton et al., 2006, Nat Rev Neurosci; Fyhn et al., 2007, Nature; Barry et al., 2007, Nat Neurosci; Burgess et al., 2007, [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Hippocampus|Hippocampus]])
 
 ### Cross-Team, Cross-Task, and Developmental Evidence
 
@@ -180,7 +185,7 @@ In a 2024 mouse place-memory task, when external visual cues were absent and beh
 | (McNaughton et al., 2006, Nat Rev Neurosci) | McNaughton BL; Battaglia FP; Jensen O; Moser EI; Moser M-B. **Path integration and the neural basis of the 'cognitive map'.** | Nat Rev Neurosci 7:663–678 | [10.1038/nrn1932](https://doi.org/10.1038/nrn1932) | Mechanistic theoretical review | Integrated classic reasoning on path integration and the cognitive map; a review is not added independent experiment. |
 | (Fyhn et al., 2007, Nature) | Fyhn M; Hafting T; Treves A; Moser M-B; Moser EI. **Hippocampal remapping and grid realignment in entorhinal cortex.** | Nature 446:190–194 | [10.1038/nature05601](https://doi.org/10.1038/nature05601) | Original rat MEC and hippocampus environment-switch recording | Coordinated grid realignment related to hippocampal place-cell remapping; not proof of unidirectional causality. |
 | (Barry et al., 2007, Nat Neurosci) | Barry C; Hayman R; Burgess N; Jeffery KJ. **Experience-dependent rescaling of entorhinal grids.** | Nat Neurosci 10:682–684 | [10.1038/nn1905](https://doi.org/10.1038/nn1905) | Original environmental-size manipulation | Grid scale can stretch with familiar-environment resizing; does not support lattice scale being absolutely independent of the outside world. |
-| (Burgess et al., 2007, Hippocampus) | Burgess N; Barry C; O'Keefe J. **An oscillatory interference model of grid cell firing.** | Hippocampus 17:801–812 | [10.1002/hipo.20327](https://doi.org/10.1002/hipo.20327) | Oscillatory-interference computational model | Proposed a link between speed-modulated oscillations and spatial periodicity; bat lack of ongoing theta gives an important limitation. |
+| (Burgess et al., 2007, [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Hippocampus\|Hippocampus]]) | Burgess N; Barry C; O'Keefe J. **An oscillatory interference model of grid cell firing.** | [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Hippocampus\|Hippocampus]] 17:801–812 | [10.1002/hipo.20327](https://doi.org/10.1002/hipo.20327) | Oscillatory-interference computational model | Proposed a link between speed-modulated oscillations and spatial periodicity; bat lack of ongoing theta gives an important limitation. |
 | (Giocomo et al., 2007, Science) | Giocomo LM; Zilli EA; Fransén E; Hasselmo ME. **Temporal frequency of subthreshold oscillations scales with entorhinal grid cell field spacing.** | Science 315:1719–1722 | [10.1126/science.1139207](https://doi.org/10.1126/science.1139207) | Original slice membrane-potential study and correlation | Subthreshold oscillation frequency varies along the dorsoventral axis; correlation with grid-scale gradient is not direct proof of a generative mechanism. |
 | (Derdikman et al., 2009, Nat Neurosci) | Derdikman D; Whitlock JR; Tsao A; Fyhn M; Hafting T; Moser M-B; Moser EI. **Fragmentation of grid cell maps in a multicompartment environment.** | Nat Neurosci 12:1325–1332 | [10.1038/nn.2396](https://doi.org/10.1038/nn.2396) | Original multicompartment maze manipulation | Repeated submaps observed in hairpin mazes; a fixed grid map is not seamlessly continuous in every environment. |
 | (Burak & Fiete, 2009, PLoS Comput Biol) | Burak Y; Fiete IR. **Accurate path integration in continuous attractor network models of grid cells.** | PLoS Comput Biol 5:e1000291 | [10.1371/journal.pcbi.1000291](https://doi.org/10.1371/journal.pcbi.1000291) | Quantitative continuous-attractor model | Tested relationships among noise, network size, and path-integration precision; simulation ceiling is not measured animal navigation accuracy. |
@@ -197,7 +202,7 @@ In a 2024 mouse place-memory task, when external visual cues were absent and beh
 | (Yoon et al., 2013, Nat Neurosci) | Yoon K; Buice MA; Barry C; Hayman R; Burgess N; Fiete IR. **Specific evidence of low-dimensional continuous attractor dynamics in grid cells.** | Nat Neurosci 16:1077–1084 | [10.1038/nn.3450](https://doi.org/10.1038/nn.3450) | Rat multi-unit recording and population statistics | Relative phases and low-dimensional relationships of same-module cells are stable, supporting attractor theory; most analyses are not selective circuit interventions. |
 | (Bonnevie et al., 2013, Nat Neurosci) | Bonnevie T; Dunn B; Fyhn M; Hafting T; Derdikman D; Kubie JL; Roudi Y; Moser EI; Moser M-B. **Grid cells require excitatory drive from the hippocampus.** | Nat Neurosci 16:309–317 | [10.1038/nn.3311](https://doi.org/10.1038/nn.3311) | Rat hippocampal temporary inactivation and MEC recording | Hippocampal inactivation progressively disrupted grid activity, supporting feedback input importance; not a specific manipulation of a single grid circuit. |
 | (Jacobs et al., 2013, Nat Neurosci) | Jacobs J; Weidemann CT; Miller JF; Solway A; Burke JF; Wei X-X; Suthana N; Sperling MR; Sharan AD; Fried I; Kahana MJ. **Direct recordings of grid-like neuronal activity in human spatial navigation.** | Nat Neurosci 16:1188–1190 | [10.1038/nn.3466](https://doi.org/10.1038/nn.3466) | Original clinical human intracranial single-neuron recording | Grid-like unit responses seen during virtual navigation; limited clinical samples and virtual-space tasks do not represent all healthy-human MEC. |
-| (Tang et al., 2014, Neuron) | Tang Q; Burgalossi A; Ebbesen CL; Ray S; Naumann R; Schmidt H; Spicher D; Brecht M. **Pyramidal and Stellate Cell Specificity of Grid and Border Representations in Layer 2 of Medial Entorhinal Cortex.** | Neuron 84:1191–1197 | [10.1016/j.neuron.2014.11.009](https://doi.org/10.1016/j.neuron.2014.11.009) | Original rat juxtap cellular labeling and classification inference | Some recordings support grid responses biased toward putative pyramidal cells; small sample and theta-based cell-identity judgment have limits. |
+| (Tang et al., 2014, Neuron) | Tang Q; Burgalossi A; Ebbesen CL; Ray S; Naumann R; Schmidt H; Spicher D; Brecht M. **Pyramidal and Stellate Cell Specificity of Grid and Border Representations in Layer 2 of Medial [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Entorhinal Cortex\|Entorhinal Cortex]].** | Neuron 84:1191–1197 | [10.1016/j.neuron.2014.11.009](https://doi.org/10.1016/j.neuron.2014.11.009) | Original rat juxtap cellular labeling and classification inference | Some recordings support grid responses biased toward putative pyramidal cells; small sample and theta-based cell-identity judgment have limits. |
 | (Stensola et al., 2015, Nature) | Stensola T; Stensola H; Moser M-B; Moser EI. **Shearing-induced asymmetry in entorhinal grid cells.** | Nature 518:207–212 | [10.1038/nature14151](https://doi.org/10.1038/nature14151) | Original rat square-environment and deformation analysis | Grid principal axes affected by wall geometry and experience, with shear distortion; hexagonal patterns cannot be regarded as fixed rigid lattices. |
 | (Krupic et al., 2015, Nature) | Krupic J; Bauza M; Burton S; Barry C; O'Keefe J. **Grid cell symmetry is shaped by environmental geometry.** | Nature 518:232–235 | [10.1038/nature14153](https://doi.org/10.1038/nature14153) | Independent lab rat environmental-geometry manipulation | Trapezoid-like environments can disrupt ideal hexagonal symmetry; geometry and internal periodic mechanisms act jointly. |
 | (Hardcastle et al., 2015, Neuron) | Hardcastle K; Ganguli S; Giocomo LM. **Environmental boundaries as an error correction mechanism for grid cells.** | Neuron 86:827–839 | [10.1016/j.neuron.2015.03.039](https://doi.org/10.1016/j.neuron.2015.03.039) | Rat recording combined with attractor model | Boundary contact reduces accumulated grid error; border cells as a concrete correction source still involves mechanistic inference. |

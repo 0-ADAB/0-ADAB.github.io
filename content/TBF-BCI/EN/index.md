@@ -25,37 +25,37 @@ You do not need to read in a fixed order. You may start from a scientific questi
 
 Six reading perspectives leading to the same knowledge system.
 
-### 01 · [[TBF-BCI/EN/03_Knowledge Navigation/01_Scientific Foundations/BCI Scientific Foundations|Scientific Foundations]]
+### 01 · [[TBF-BCI/EN/Knowledge Navigation/Scientific Foundations/index|Scientific Foundations]]
 
 _Foundations · On what scientific foundations are brain–computer interfaces built?_
 
 Starting from neural activity and neural representation, explore electrophysiology, biosignals, cognition and behavior, mathematics and statistics, physics and materials, and medical and rehabilitation foundations.
 
-### 02 · [[TBF-BCI/EN/03_Knowledge Navigation/02_Systems and Workflows/BCI Systems and Workflows|Systems and Workflows]]
+### 02 · [[TBF-BCI/EN/Knowledge Navigation/Systems and Workflows/index|Systems and Workflows]]
 
 _Systems · How does a brain–computer interface system work?_
 
 Read along the stages of neural signals, acquisition, preprocessing, decoding, output, feedback, and evaluation, and further explore system integration and the brain–machine–environment loop.
 
-### 03 · [[TBF-BCI/EN/03_Knowledge Navigation/03_Technology Exploration/BCI Technology Exploration|Technology Exploration]]
+### 03 · [[TBF-BCI/EN/Knowledge Navigation/Technology Exploration/index|Technology Exploration]]
 
 _Technologies · What technological routes and implementation approaches exist?_
 
 Starting from interface location, physical measurement mechanisms, neural signals, interaction direction, and paradigms, explore signal processing, decoding methods, device hardware, and representative systems.
 
-### 04 · [[TBF-BCI/EN/03_Knowledge Navigation/04_Application Scenarios/BCI Application Scenarios|Application Scenarios]]
+### 04 · [[TBF-BCI/EN/Knowledge Navigation/Application Scenarios/index|Application Scenarios]]
 
 _Applications · What real-world needs do brain–computer interfaces address?_
 
 Explore knowledge related to communication and expression, movement and functional substitution, rehabilitation, sensory restoration, neural state regulation, cognitive sensing, interaction enhancement, and basic scientific research.
 
-### 05 · [[TBF-BCI/EN/03_Knowledge Navigation/05_Evaluation and Translation/BCI Evaluation and Translation|Evaluation and Translation]]
+### 05 · [[TBF-BCI/EN/Knowledge Navigation/Evaluation and Translation/index|Evaluation and Translation]]
 
 _Evaluation & Translation · How are technologies evaluated, validated, and translated?_
 
 Starting from scientific research design, technical performance, system safety, and human-factors evaluation, further understand clinical evidence, real-world deployment, ethics and regulation, and industry and products.
 
-### 06 · [[TBF-BCI/EN/03_Knowledge Navigation/06_Key Questions/BCI Key Questions|Key Questions]]
+### 06 · [[TBF-BCI/EN/Knowledge Navigation/Key Questions/index|Key Questions]]
 
 _Challenges · Which key questions merit continued inquiry?_
 
@@ -75,9 +75,9 @@ Depending on your background and reading goals, choose freely how to enter the k
 | Delve into scientific and engineering research questions | Key Questions → Scientific Foundations or Technology Exploration → Evaluation and Translation |
 | Learn about industry and societal impact | Evaluation and Translation → Key Questions |
 
-**[[TBF-BCI/EN/03_Knowledge Navigation/BCI Learning Path|View the Learning Path]]** · Organizes a more systematic reading process around learning goals.
+**[[TBF-BCI/EN/Knowledge Navigation/BCI Learning Path|View the Learning Path]]** · Organizes a more systematic reading process around learning goals.
 
-**[[TBF-BCI/EN/03_Knowledge Navigation/BCI Terminology Index|Enter the Terminology Index]]** · Find related knowledge by technical name, abbreviation, or concept.
+**[[TBF-BCI/EN/Knowledge Navigation/BCI Terminology Index|Enter the Terminology Index]]** · Find related knowledge by technical name, abbreviation, or concept.
 
 ---
 

@@ -1,15 +1,20 @@
 ---
 publish: true
+type: concept
+title: "CA3区"
+axis: 研究对象与尺度
+category: "脑区与核团"
+core: false
+description: "海马阿蒙角的CA3亚区，以苔藓纤维输入、广泛而稀疏的局部循环兴奋连接及CA1投射为特征，参与情境与空间表征的快速形成、联想检索和网络状态切换。"
 aliases:
-  - CA3
-  - 海马CA3
-  - Cornu ammonis area 3
-title: CA3区
-description: 海马阿蒙角的CA3亚区，以苔藓纤维输入、广泛而稀疏的局部循环兴奋连接及CA1投射为特征，参与情境与空间表征的快速形成、联想检索和网络状态切换。
-created: 2026-10-15T10:52:38.382Z
+  - "CA3"
+  - "海马CA3"
+  - "Cornu ammonis area 3"
 tags:
   - 类型/概念
   - 层/世界
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # CA3区
@@ -18,14 +23,14 @@ tags:
 
 ## 快速理解
 
-可以把CA3想作一个**既能快速建立新关联、又能借不完整线索恢复既有活动模式的网络**。不过，这只是有一定实验支持的计算解释，不能把它当作CA3每一时刻唯一在执行的功能，也不能把“CA3=模式完成、齿状回=模式分离”当作绝对分工。(Marr, 1971, Philos Trans R Soc Lond B Biol Sci; Treves & Rolls, 1994, Hippocampus; S. Leutgeb & J. K. Leutgeb, 2007, Learn Mem; Leutgeb et al., 2007, Science; Neunuebel & Knierim, 2014, Neuron)
+可以把CA3想作一个**既能快速建立新关联、又能借不完整线索恢复既有活动模式的网络**。不过，这只是有一定实验支持的计算解释，不能把它当作CA3每一时刻唯一在执行的功能，也不能把“CA3=模式完成、[[TBF-BS/ZH/02_研究对象与尺度轴/脑区与核团/齿状回|齿状回]]=模式分离”当作绝对分工。(Marr, 1971, Philos Trans R Soc Lond B Biol Sci; Treves & Rolls, 1994, Hippocampus; S. Leutgeb & J. K. Leutgeb, 2007, Learn Mem; Leutgeb et al., 2007, Science; Neunuebel & Knierim, 2014, Neuron)
 
 - **接收什么？** 齿状回颗粒细胞经苔藓纤维提供稀疏、活动依赖性强的输入；内嗅皮层还可通过穿通路直接影响CA3；CA3细胞彼此经联络／联合纤维相连。苔藓纤维既联系锥体细胞，也大量联系抑制性中间神经元，因此不是单纯的“强力兴奋线”。(Acsády et al., 1998, J Neurosci; Henze et al., 2000, Neuroscience; Henze et al., 2002, Nat Neurosci; Rebola et al., 2017, Nat Rev Neurosci)
 - **输出到哪里？** CA3锥体细胞通过Schaffer侧支联系CA1，也经局部循环和跨侧投射影响海马网络。它位于经典三突触链的中段，但该链并非海马信息流的唯一通道。(Ishizuka et al., 1990, J Comp Neurol; Li et al., 1994, J Comp Neurol; Nakashiba et al., 2008, Science)
 - **主要研究功能是什么？** 快速一次性编码、线索不全时的群体恢复（模式完成）、相似环境下的分辨或重映射、事件之间的联结，以及与尖波和离线重放有关的活动；各项证据强度并不相同。(Nakazawa et al., 2002, Science; Nakazawa et al., 2003, Neuron; Leutgeb et al., 2004, Science; Oishi et al., 2019, Mol Brain; Csicsvari et al., 2000, Neuron)
 - **为什么重要？** CA3的“局部可塑性＋抑制性门控＋多路外部输入”使它成为连接细胞生理、记忆理论和行为因果实验的重要研究对象。2024年的在体细胞记录及2025年的人类组织研究也提示，CA3的实际编码机制与物种差异比早期简单吸引子图景更丰富。(Li et al., 2024, Cell; Watson et al., 2025, Cell)
 
-**一句提醒：** 位置细胞、时间顺序、记忆印迹与“存储的记忆”不是同一个操作性概念。仅看到一个CA3神经元的放电与某个环境相关，尚不足以证明这枚细胞的活动对回忆必需。
+**一句提醒：** [[TBF-BS/ZH/02_研究对象与尺度轴/功能性神经元群体/位置细胞|位置细胞]]、时间顺序、记忆印迹与“存储的记忆”不是同一个操作性概念。仅看到一个CA3神经元的放电与某个环境相关，尚不足以证明这枚细胞的活动对回忆必需。
 
 ## 概念界定与边界
 
@@ -37,10 +42,10 @@ tags:
 
 ### 2. 与相邻脑区的区别
 
-- **齿状回（DG）**：颗粒细胞及其苔藓纤维是CA3的重要输入之一；DG的稀疏表征和分离样响应有独立的遗传与群体记录证据，但“DG负责全部模式分离”并不成立。(McHugh et al., 2007, Science; Leutgeb et al., 2007, Science)
+- **[[TBF-BS/ZH/02_研究对象与尺度轴/脑区与核团/齿状回|齿状回]]（DG）**：颗粒细胞及其苔藓纤维是CA3的重要输入之一；DG的稀疏表征和分离样响应有独立的遗传与群体记录证据，但“DG负责全部模式分离”并不成立。(McHugh et al., 2007, Science; Leutgeb et al., 2007, Science)
 - **CA2区**：与CA3邻接，具有不同连接、分子标记和网络作用；近远轴功能呈梯度，SWR发生也不能完全归功于CA3。(Lu et al., 2015, Neuron; Oliva et al., 2016, Neuron)
-- **CA1区**：是CA3的重要下游，但也直接获得内嗅皮层等输入；两区在小型空间场景内有时看似相似，在环境改变或大尺度空间中则可能呈现不同群体编码。(Lee et al., 2004, Nature; Lee et al., 2004, Neuron; Maimon et al., 2026, Nature)
-- **内嗅皮层**：不仅是经DG抵达CA3的上游，还提供直接进入CA3的信息；“三突触环路”只是海马多条并行路线中的一条简化表述。(Rebola et al., 2017, Nat Rev Neurosci; Li et al., 2024, Cell)
+- **[[TBF-BS/ZH/02_研究对象与尺度轴/脑区与核团/CA1区|CA1区]]**：是CA3的重要下游，但也直接获得内嗅皮层等输入；两区在小型空间场景内有时看似相似，在环境改变或大尺度空间中则可能呈现不同群体编码。(Lee et al., 2004, Nature; Lee et al., 2004, Neuron; Maimon et al., 2026, Nature)
+- **[[TBF-BS/ZH/02_研究对象与尺度轴/脑区与核团/内嗅皮层|内嗅皮层]]**：不仅是经DG抵达CA3的上游，还提供直接进入CA3的信息；“三突触环路”只是海马多条并行路线中的一条简化表述。(Rebola et al., 2017, Nat Rev Neurosci; Li et al., 2024, Cell)
 
 ### 3. 四个不能相互替代的概念
 
@@ -56,7 +61,7 @@ CA3锥体细胞位于**锥体细胞层（stratum pyramidale）**。其树突分�
 
 1. **DG → CA3：苔藓纤维（mossy fibers, MF）**。具有大终末、小突触和丝状延伸等多种结构形式；单次颗粒细胞脉冲通常不易驱动目标，而高频串发在一定条件下可强烈募集CA3锥体细胞或中间神经元。(Acsády et al., 1998, J Neurosci; Henze et al., 2002, Nat Neurosci)
 2. **CA3 ↔ CA3：联络／联合循环连接**。轴突分枝可广泛分布，但实际单元连接概率仍可较低；循环网络受局部GABA能细胞控制，强兴奋不代表缺少抑制。(Ishizuka et al., 1990, J Comp Neurol; Le Duigou et al., 2014, Front Cell Neurosci; Watson et al., 2025, Cell)
-3. **内嗅皮层 → CA3：直接皮质输入**。可与DG输入、循环兴奋协同或竞争影响锥体细胞状态；其影响依赖行为状态及树突整合。(Rebola et al., 2017, Nat Rev Neurosci; Eom et al., 2025, J Physiol; Li et al., 2024, Cell)
+3. **[[TBF-BS/ZH/02_研究对象与尺度轴/脑区与核团/内嗅皮层|内嗅皮层]] → CA3：直接皮质输入**。可与DG输入、循环兴奋协同或竞争影响锥体细胞状态；其影响依赖行为状态及树突整合。(Rebola et al., 2017, Nat Rev Neurosci; Eom et al., 2025, J Physiol; Li et al., 2024, Cell)
 4. **CA3 → CA1：Schaffer侧支**。CA3输出是CA1的重要驱动来源之一，但阻断其输出与阻断CA1整个活动不是同一操作，尤其不能由此忽略内嗅皮层直达CA1的通道。(Ishizuka et al., 1990, J Comp Neurol; Nakashiba et al., 2008, Science)
 
 2026年小鼠电镜连接组显示，MF输入数及突触组织具有明显的近远轴和细胞亚型差异，并识别出选择性前馈抑制回路；它加强了解剖异质性认识，但局部重建不应被外推为整个人类海马的连接矩阵。(Zheng et al., 2026, Nat Neurosci)
@@ -173,11 +178,11 @@ CA3爆发活动可推动CA1尖波相关群体事件，CA2也可参与触发，�
 
 ## 相关节点
 
-- **所属脑区与邻接：** 海马；齿状回；CA1区；CA2区；内嗅皮层；下托。
+- **所属脑区与邻接：** 海马；[[TBF-BS/ZH/02_研究对象与尺度轴/脑区与核团/齿状回|齿状回]]；[[TBF-BS/ZH/02_研究对象与尺度轴/脑区与核团/CA1区|CA1区]]；CA2区；[[TBF-BS/ZH/02_研究对象与尺度轴/脑区与核团/内嗅皮层|内嗅皮层]]；下托。
 - **输入与局部微回路：** 苔藓纤维；Schaffer侧支；穿通路；CA3锥体细胞；GABA能中间神经元；前馈抑制；反馈抑制；循环联络网络；近端—远端轴。
-- **分子与突触机制：** AMPA受体；NMDA受体；mGluR1；突触前释放；cAMP；Npas4；Kv1.2；LTP；LTD；短时易化；BTSP；固有兴奋性可塑性。
-- **功能性神经元群体与科学问题：** 位置细胞；记忆印迹细胞；模式分离；模式完成；吸引子网络；重映射；快速一次性学习；情境记忆；事件顺序记忆；尖波—涟漪；神经元群体重放。
-- **方法与证据：** 在体多电极记录；细胞内膜电位记录；光遗传；条件性基因敲除；电子显微镜连接组；高分辨率fMRI；因果推断；可重复性。
+- **分子与突触机制：** [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/AMPA受体|AMPA受体]]；[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/NMDA受体|NMDA受体]]；mGluR1；突触前释放；cAMP；Npas4；Kv1.2；LTP；LTD；短时易化；BTSP；固有兴奋性可塑性。
+- **功能性神经元群体与科学问题：** [[TBF-BS/ZH/02_研究对象与尺度轴/功能性神经元群体/位置细胞|位置细胞]]；记忆印迹细胞；模式分离；模式完成；吸引子网络；重映射；快速一次性学习；情境记忆；事件顺序记忆；尖波—涟漪；神经元群体重放。
+- **方法与证据：** 在体多电极记录；细胞内膜电位记录；光遗传；条件性基因敲除；电子显微镜连接组；高分辨率fMRI；因果推断；[[TBF-BS/ZH/04_证据与推理轴/证据质量/可重复性|可重复性]]。
 
 ## 关键文献与资料
 

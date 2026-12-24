@@ -1,16 +1,21 @@
 ---
 publish: true
+type: concept
+title: "Endocannabinoid"
+axis: Research Objects and Scales
+category: "Molecules and Neurotransmitters"
+core: false
+description: "Endocannabinoids are lipid messengers produced by the body itself that can modulate cannabinoid receptors and related signaling targets, represented by AEA and 2-AG, and participate in synaptic transmission, plasticity, and stress-related processes."
 aliases:
   - Endocannabinoids
   - endocannabinoids
   - eCBs
   - eCB
-title: Endocannabinoid
-description: Endocannabinoids are lipid messengers produced by the body itself that can modulate cannabinoid receptors and related signaling targets, represented by AEA and 2-AG, and participate in synaptic transmission, plasticity, and stress-related processes.
-created: 2026-11-28T19:49:14.511Z
 tags:
   - Type/Concept
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Endocannabinoid
@@ -19,7 +24,7 @@ tags:
 
 ## Quick Understanding
 
-Ordinary neurotransmitters are often likened to "messages" sent from front to back along a synapse. Endocannabinoids provide an important feedback loop: after certain neurons become active, they generate 2-AG from membrane lipid precursors; 2-AG travels back to nearby presynaptic terminals and activates **CB1 receptors**, causing that terminal to release less glutamate or GABA for a period of time. Because the affected terminals differ, the effect on the entire neural circuit may also differ: suppressing glutamate release tends to reduce local excitatory input, while reducing GABA release can cause **disinhibition**. (Katona et al., 1999, J Neurosci; Wilson & Nicoll, 2001, Nature; Ohno-Shosaku et al., 2001, Neuron; Kreitzer & Regehr, 2001, Neuron; Katona & Freund, 2012, Annu Rev Neurosci; Castillo et al., 2012, Neuron)
+Ordinary neurotransmitters are often likened to "messages" sent from front to back along a synapse. Endocannabinoids provide an important feedback loop: after certain neurons become active, they generate 2-AG from membrane lipid precursors; 2-AG travels back to nearby presynaptic terminals and activates **CB1 receptors**, causing that terminal to release less glutamate or [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA|GABA]] for a period of time. Because the affected terminals differ, the effect on the entire neural circuit may also differ: suppressing glutamate release tends to reduce local excitatory input, while reducing [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA|GABA]] release can cause **disinhibition**. (Katona et al., 1999, J Neurosci; Wilson & Nicoll, 2001, Nature; Ohno-Shosaku et al., 2001, Neuron; Kreitzer & Regehr, 2001, Neuron; Katona & Freund, 2012, Annu Rev Neurosci; Castillo et al., 2012, Neuron)
 
 This pattern is called **retrograde signaling**; it is typical in many brain regions examined but is not the entirety of eCB signaling: there is also tonic tone, non-retrograde, or cellular-autonomous/paracrine actions. A 2024 in vivo study in active mice further observed rapid behavior-related retrograde modulation. (Kano et al., 2009, Physiol Rev; Castillo et al., 2012, Neuron; Dudok et al., 2024, Science)
 
@@ -84,7 +89,7 @@ Note in particular: **DSI is not "endocannabinoids increase inhibition."** It we
 
 ### 4. Spatial localization, in vivo signaling, and research tools
 
-- 1999 immunoelectron microscopy and GABA release experiments on hippocampal interneurons showed CB1 is concentrated at the axon terminals of **some** interneurons, not all inhibitory synapses. (Katona et al., 1999, J Neurosci)
+- 1999 immunoelectron microscopy and [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA|GABA]] release experiments on hippocampal interneurons showed CB1 is concentrated at the axon terminals of **some** interneurons, not all inhibitory synapses. (Katona et al., 1999, J Neurosci)
 - 2001 hippocampal culture systems, brain slices, and cerebellar synapse experiments supported retrograde action through different paired recordings, calcium imaging, and pharmacological approaches. (Wilson & Nicoll, 2001, Nature; Ohno-Shosaku et al., 2001, Neuron; Kreitzer & Regehr, 2001, Neuron) In 2010 two research teams strengthened the molecular causal identification of 2-AG using DAGL knockout. (Tanimura et al., 2010, Neuron; Gao et al., 2010, J Neurosci)
 - The 2022 **GRABeCB2.0** fluorescent sensor can measure local eCB-related dynamics in living organisms; 2024 in vivo studies showed rapid signaling at inhibitory synapses in the hippocampus of active mice and cell-type-specific CB1 deletion effects, so research is no longer limited to ex vivo slices. (Dong et al., 2022, Nat Biotechnol; Dudok et al., 2024, Science)
 - **Fluorescence is not chemical structure identification.** GRABeCB2.0 is designed based on CB1, and subsequent pharmacological validation found it may also respond to AEA, certain closely related lipids, THC, and other ligands; therefore attribution is best combined with lipid mass spectrometry, genetic intervention, and pharmacological controls, and one cannot assert from sensor fluorescence alone that "what is released here must be 2-AG." (Dong et al., 2022, Nat Biotechnol; Singh et al., 2024, Cannabis Cannabinoid Res)
@@ -125,7 +130,7 @@ Note in particular: **DSI is not "endocannabinoids increase inhibition."** It we
 ## Controversies and Inference Boundaries
 
 - **"AEA and 2-AG are interchangeable" does not hold.** They belong to different lipid classes with different synthesis and degradation enzymes. DAGLα knockout experiments show that several classic retrograde synaptic suppressions mainly depend on 2-AG; this is neither a denial of all physiological roles of AEA nor does it mean that every CB1 activation allows inference of its source. (Devane et al., 1992, Science; Mechoulam et al., 1995, Biochem Pharmacol; Okamoto et al., 2004, J Biol Chem; Tanimura et al., 2010, Neuron; Gao et al., 2010, J Neurosci)
-- **"Endocannabinoids necessarily suppress neuronal activity" is a level confusion.** Inhibiting presynaptic GABA release can disinhibit postsynaptic cells; if the target is glutamate terminals, excitatory input may be weakened, and the final behavioral direction also depends on network structure and timing. (Katona et al., 1999, J Neurosci; Wilson & Nicoll, 2001, Nature; Kreitzer & Regehr, 2001, Neuron; Chevaleyre & Castillo, 2003, Neuron)
+- **"Endocannabinoids necessarily suppress neuronal activity" is a level confusion.** Inhibiting presynaptic [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA|GABA]] release can disinhibit postsynaptic cells; if the target is glutamate terminals, excitatory input may be weakened, and the final behavioral direction also depends on network structure and timing. (Katona et al., 1999, J Neurosci; Wilson & Nicoll, 2001, Nature; Kreitzer & Regehr, 2001, Neuron; Chevaleyre & Castillo, 2003, Neuron)
 - **"AEA is all produced by NAPE-PLD" lacks comprehensive evidence.** The 2004 cloning experiment supported the enzyme's role; 2006/2008 studies provided alternative pathways. It is therefore more appropriate to label it a representative pathway rather than the sole rate-limiting step in all tissues. (Okamoto et al., 2004, J Biol Chem; Liu et al., 2006, PNAS; Liu et al., 2008, Neuropharmacology)
 - **"The longer MAGL is blocked, the better" does not hold.** Chronic blockade in mice causes CB1 desensitization, cross-tolerance, and synaptic plasticity problems, and MAGL metabolites also feed into the prostaglandin synthesis network; acute/chronic, dose, and non-CB pathways must be distinguished. (Schlosburg et al., 2010, Nat Neurosci; Nomura et al., 2011, Science)
 - **The precise location and abundance of CB2 in the brain still require caution.** CNR2 mRNA, immunohistochemistry, and proteomics cannot unconditionally substitute for one another; antibodies need KO/epitope controls, and cell subtypes and inflammatory states need separate verification. Resolving the CB2 structure does not equal confirming a brain-region map. (Li et al., 2019, Cell; Grabon et al., 2023, CNS Neurosci Ther)
@@ -140,7 +145,7 @@ Note in particular: **DSI is not "endocannabinoids increase inhibition."** It we
 
 - **Direct core:** cannabinoid receptors CB1, CB2, CNR1, CNR2, AEA (arachidonoyl ethanolamide), 2-AG, endocannabinoid system, lipid signaling.
 - **Enzymes and metabolism:** DAGLα, DAGLβ, NAPE-PLD, FAAH, MAGL, ABHD6, ABHD12, PLC, arachidonic acid, prostaglandins, TRPV1.
-- **Synapses and circuits:** retrograde signaling, presynaptic release probability, calcium channels, short-term synaptic plasticity, DSI, DSE, eCB-LTD, GABA, glutamate, disinhibition, hippocampus, amygdala, cerebellar Purkinje cells, CCK+ interneurons.
+- **Synapses and circuits:** retrograde signaling, presynaptic release probability, calcium channels, short-term synaptic plasticity, DSI, DSE, eCB-LTD, [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA|GABA]], glutamate, disinhibition, hippocampus, amygdala, cerebellar Purkinje cells, CCK+ interneurons.
 - **Tools and applications:** lipidomics (LC–MS/MS), GRABeCB2.0, biosensors, patch clamp, gene knockout, aversive memory extinction, pain, psychotropic drug side effects, pharmacological selectivity, clinical randomized trials.
 
 ## Key Literature and Resources
@@ -180,10 +185,10 @@ Note in particular: **DSI is not "endocannabinoids increase inhibition."** It we
 
 | In-text citation | Authors, year, and paper title | Journal / volume:pages | DOI / permanent link | Evidence nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
-| (Katona et al., 1999, J Neurosci) | Katona I, et al. (1999). Presynaptically Located CB1 Cannabinoid Receptors Regulate GABA Release from Axon Terminals of Specific Hippocampal Interneurons | J Neurosci 19:4544–4558 | [Original source](https://doi.org/10.1523/JNEUROSCI.19-11-04544.1999) | Original research / immunoelectron microscopy and GABA release experiments. **Support and limitations:** CB1 localization at terminals of some CCK+ interneurons; should not be extrapolated to all GABA terminals. | — |
+| (Katona et al., 1999, J Neurosci) | Katona I, et al. (1999). Presynaptically Located CB1 Cannabinoid Receptors Regulate [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA\|GABA]] Release from Axon Terminals of Specific Hippocampal Interneurons | J Neurosci 19:4544–4558 | [Original source](https://doi.org/10.1523/JNEUROSCI.19-11-04544.1999) | Original research / immunoelectron microscopy and [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA\|GABA]] release experiments. **Support and limitations:** CB1 localization at terminals of some CCK+ interneurons; should not be extrapolated to all [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA\|GABA]] terminals. | — |
 | (Zygmunt et al., 1999, Nature) | Zygmunt PM, et al. (1999). Vanilloid receptors on sensory nerves mediate the vasodilator action of anandamide | Nature 400:452–457 | [Original source](https://doi.org/10.1038/22761) | Original research / vascular and sensory nerve pharmacology. **Support and limitations:** AEA can act via TRPV1-related mechanisms, suggesting functional targets beyond CB1/CB2. | — |
-| (Kreitzer & Regehr, 2001, Neuron) | Kreitzer AC, Regehr WG (2001). Retrograde Inhibition of Presynaptic Calcium Influx by Endogenous Cannabinoids at Excitatory Synapses onto Purkinje Cells | Neuron 29:717–727 | [Original source](https://doi.org/10.1016/S0896-6273\(01\)00246-X) | Original research / cerebellar optical calcium imaging and electrophysiology. **Support and limitations:** CB1-dependent depolarization-induced suppression of excitatory transmission (DSE) and reduced presynaptic calcium influx. | — |
-| (Ohno-Shosaku et al., 2001, Neuron) | Ohno-Shosaku T, Maejima T, Kano M (2001). Endogenous Cannabinoids Mediate Retrograde Signals from Depolarized Postsynaptic Neurons to Presynaptic Terminals | Neuron 29:729–738 | [Original source](https://doi.org/10.1016/S0896-6273\(01\)00247-1) | Original research / paired cultured-neuron recordings. **Support and limitations:** another team verified retrograde signaling from postsynaptic depolarization to reduced presynaptic GABA release. | — |
+| (Kreitzer & Regehr, 2001, Neuron) | Kreitzer AC, Regehr WG (2001). Retrograde Inhibition of Presynaptic Calcium Influx by Endogenous Cannabinoids at Excitatory Synapses onto [[TBF-BS/EN/02_Research Objects and Scales/Cell Types/Purkinje Cells\|Purkinje Cells]] | Neuron 29:717–727 | [Original source](https://doi.org/10.1016/S0896-6273\(01\)00246-X) | Original research / cerebellar optical calcium imaging and electrophysiology. **Support and limitations:** CB1-dependent depolarization-induced suppression of excitatory transmission (DSE) and reduced presynaptic calcium influx. | — |
+| (Ohno-Shosaku et al., 2001, Neuron) | Ohno-Shosaku T, Maejima T, Kano M (2001). Endogenous Cannabinoids Mediate Retrograde Signals from Depolarized Postsynaptic Neurons to Presynaptic Terminals | Neuron 29:729–738 | [Original source](https://doi.org/10.1016/S0896-6273\(01\)00247-1) | Original research / paired cultured-neuron recordings. **Support and limitations:** another team verified retrograde signaling from postsynaptic depolarization to reduced presynaptic [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA\|GABA]] release. | — |
 | (Wilson & Nicoll, 2001, Nature) | Wilson RI, Nicoll RA (2001). Endogenous cannabinoids mediate retrograde signalling at hippocampal synapses | Nature 410:588–592 | [Original source](https://doi.org/10.1038/35069076) | Original research / hippocampal slices and pharmacological electrophysiology. **Support and limitations:** CB1-dependent depolarization-induced suppression of inhibitory transmission (DSI), with a corrigendum publishing supplementary citations the same year. | — |
 | (Marsicano et al., 2002, Nature) | Marsicano G, et al. (2002). The endogenous cannabinoid system controls extinction of aversive memories | Nature 418:530–534 | [Original source](https://doi.org/10.1038/nature00839) | Original research / mouse gene knockout and behavioral learning. **Support and limitations:** importance of the CB1/eCB system in a specific aversive memory extinction paradigm; not equal to human PTSD efficacy. | — |
 | (Chevaleyre & Castillo, 2003, Neuron) | Chevaleyre V, Castillo PE (2003). Heterosynaptic LTD of hippocampal GABAergic synapses: a novel role of endocannabinoids in regulating excitability | Neuron 38:461–472 | [Original source](https://doi.org/10.1016/S0896-6273\(03\)00235-6) | Original research / long-term synaptic plasticity in hippocampal slices. **Support and limitations:** group I mGlu receptor-triggered, eCB-mediated heterosynaptic LTD of GABAergic synapses. | — |

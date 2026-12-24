@@ -1,16 +1,21 @@
 ---
 publish: true
+type: concept
+title: "Statistical Power"
+axis: Evidence and Reasoning
+category: "Evidence Quality"
+core: false
+description: "Statistical power is the conditional probability that a study can reject the corresponding null hypothesis given a true effect, study design, significance criterion, and test model; its assessment should be carried out jointly with sample size, effect magnitude, error structure, and inferential purpose."
 aliases:
   - Test power
   - Statistical test power
   - Statistical power
   - Power analysis
-title: Statistical Power
-description: Statistical power is the conditional probability that a study can reject the corresponding null hypothesis given a true effect, study design, significance criterion, and test model; its assessment should be carried out jointly with sample size, effect magnitude, error structure, and inferential purpose.
-created: 2026-11-29T04:33:36.536Z
 tags:
   - Type/Concept
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Statistical Power
@@ -52,7 +57,7 @@ Here $T$ is the test statistic and $R$ is the decision rule for rejecting the nu
 | Smallest effect size of interest (SESOI) | The smallest effect important enough for a specific theory, decision, or practical use | "Simply applying Cohen's small/medium/large effects determines significance" |
 | Test significance (p-value) | The probability of observing data at least as extreme under the null hypothesis and model | "The smaller $p$ is, the higher the a priori power must be" |
 | Estimation precision | The uncertainty range of an effect estimate, e.g., confidence interval width | "High power guarantees a narrow interval or guarantees significance" |
-| Reproducibility (replicability) | Whether an independent new study obtains results compatible with the claim | "Reaching 80% power guarantees replication" |
+| [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility\|Reproducibility]] (replicability) | Whether an independent new study obtains results compatible with the claim | "Reaching 80% power guarantees replication" |
 
 Type I error rate, power, confidence intervals, and hypothesis prior probabilities must not be conflated; the ASA statement on statistical interpretation specifically opposes treating the significance threshold as a truth-verdict machine (Wasserstein & Lazar, 2016, Am Stat).
 
@@ -223,7 +228,7 @@ If a design lacks adequate ability to detect the target effect, nonsignificance 
 | How was data noise estimated? | Variance, repeated-measure correlations, missingness, site and batch effects | Inability to account for the standard deviation or correlation used in the power calculation |
 | What effect size can a negative result exclude? | Confidence interval, SESOI, equivalence bounds where appropriate | Claiming "no effect has been proved" solely from $p>0.05$ |
 | Are positive results reliable? | Effect estimate and interval, independent validation, control of selective reporting | $p<0.05$ but an implausibly large effect inconsistent with domain experience |
-| Is there cross-method or cross-team evidence? | Preregistration/data and code, independent replication, external prediction tests | "Repeated validation" only within the same dataset, pipeline, and population |
+| Is there cross-method or cross-team evidence? | [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Preregistration\|Preregistration]]/data and code, independent replication, external prediction tests | "Repeated validation" only within the same dataset, pipeline, and population |
 
 **Review and design advice:** When using this checklist, reformulate "is power sufficient?" into the more precise question: **sufficient for which meaningful effect, which primary analysis, and under which statistical and sampling conditions?** For questions that cannot be answered, mark "insufficient evidence to judge" rather than automatically declaring the study invalid.
 
@@ -261,7 +266,7 @@ If a design lacks adequate ability to detect the target effect, nonsignificance 
 | (Poldrack et al., 2017, Nat Rev Neurosci) | Poldrack, R. A., Baker, C. I., Durnez, J., et al. (2017). Scanning the horizon: Towards transparent and reproducible neuroimaging research. | Nat Rev Neurosci 18:115–126 | [Permanent entry](https://doi.org/10.1038/nrn.2016.167) | Methods review / transparency and replication | Analysis transparency, accessible data, and advance plans improve auditability; open practices cannot replace validity and adequate power. |
 | (Turner et al., 2018, Commun Biol) | Turner, B. O., Paul, E. J., Miller, M. B., & Barbey, A. K. (2018). Small sample sizes reduce the replicability of task-based fMRI studies. | Commun Biol 1:62 | [Permanent entry](https://doi.org/10.1038/s42003-018-0073-z) | Independent large-sample resampling / task fMRI | Typical small samples show limited replication across tasks and metrics; results depend on task and replication definitions. |
 | (Albers & Lakens, 2018, J Exp Soc Psychol) | Albers, C., & Lakens, D. (2018). When power analyses based on pilot data are biased: Inaccurate effect size estimators and follow-up bias. | J Exp Soc Psychol 74:187–195 | [Permanent entry](https://doi.org/10.1016/j.jesp.2017.09.004) | Simulation / a priori planning bias | Estimating effects from significant pilot results leads to inappropriate sample-size planning; conservative scenarios and uncertainty analyses are required. |
-| (Elliott et al., 2020, Psychol Sci) | Elliott, M. L., Knodt, A. R., Ireland, D., et al. (2020). What Is the Test-Retest Reliability of Common Task-Functional MRI Measures? New Empirical Evidence and a Meta-Analysis. | Psychol Sci 31:792–806 | [Permanent entry](https://doi.org/10.1177/0956797620916786) | Original test–retest + meta-analysis | Some task-fMRI individual-difference measures have limited reliability, potentially weakening brain–behavior associations; does not mean group-mean experimental effects are invalid. |
+| (Elliott et al., 2020, Psychol Sci) | Elliott, M. L., Knodt, A. R., Ireland, D., et al. (2020). What Is the Test-Retest [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability\|Reliability]] of Common Task-Functional MRI Measures? New Empirical Evidence and a [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Meta-Analysis\|Meta-Analysis]]. | Psychol Sci 31:792–806 | [Permanent entry](https://doi.org/10.1177/0956797620916786) | Original test–retest + meta-analysis | Some task-fMRI individual-difference measures have limited reliability, potentially weakening brain–behavior associations; does not mean group-mean experimental effects are invalid. |
 | (Szucs & Ioannidis, 2020, NeuroImage) | Szucs, D., & Ioannidis, J. P. A. (2020). Sample size evolution in neuroimaging research: An evaluation of highly-cited studies (1990–2012) and of latest practices (2017–2018) in high-impact journals. | NeuroImage 221:117164 | [Permanent entry](https://doi.org/10.1016/j.neuroimage.2020.117164) | Sampling audit of neuroimaging papers | Shows historical problems with sample size and a priori power justification; does not directly estimate the true detection rate for each design. |
 | (Saravanan et al., 2020, Neuron Behav Data Anal Theory) | Saravanan, V., Berman, G. J., & Sober, S. J. (2020). Application of the hierarchical bootstrap to multi-level data in neuroscience. | Neuron Behav Data Anal Theory 3(5): article 13927 | [Permanent entry](https://nbdt.scholasticahq.com/article/13927-application-of-the-hierarchical-bootstrap-to-multi-level-data-in-neuroscience) | Simulation + animal behavior data / hierarchical resampling | Examines error control across the animal → neuron → trial hierarchy; one cannot claim hierarchical bootstrap outperforms mixed models for all data structures. |
 | (Percie du Sert et al., 2020, PLoS Biol) | Percie du Sert, N., Hurst, V., Ahluwalia, A., et al. (2020). The ARRIVE guidelines 2.0: Updated guidelines for reporting animal research. | PLoS Biol 18:e3000410 | [Permanent entry](https://doi.org/10.1371/journal.pbio.3000410) | Reporting standard / expert consensus on animal research | Recommends reporting experimental units, sample-size justification, exclusion rules, and statistical methods; reporting guidelines are not effect-size proof for all studies. |
@@ -271,7 +276,7 @@ If a design lacks adequate ability to detect the target effect, nonsignificance 
 | (Tervo-Clemmens et al., 2023, Nature) | Tervo-Clemmens, B., Marek, S., Chauvin, R. J., et al. (2023). Reply to: Multivariate BWAS can be replicable with moderate sample sizes. | Nature 615:E8–E12 | [Permanent entry](https://doi.org/10.1038/s41586-023-05746-w) | Methodological debate / targeted reply | Explains key differences in sample splitting, model training, and independent validation for multivariate BWAS; the two sides are not strict replications of each other. |
 | (Kang et al., 2024, Nature) | Kang, K., Seidlitz, J., Bethlehem, R. A. I., et al. (2024). Study design features increase replicability in brain-wide association studies. | Nature 636:719–727 | [Permanent entry](https://doi.org/10.1038/s41586-024-08260-9) | Large multi-cohort meta-research / longitudinal and cross-sectional comparison | Improved sampling variability and longitudinal models can strengthen stable associations; optimized designs do not guarantee removal of all bias. |
 | (Marek & Laumann, 2025, Neuropsychopharmacology) | Marek, S., & Laumann, T. O. (2025). Replicability and generalizability in population psychiatric neuroimaging. | Neuropsychopharmacology 50:52–57 | [Permanent entry](https://doi.org/10.1038/s41386-024-01960-w) | Methods perspective / field benchmark | Emphasizes that large-sample replication does not equal external population generalization or construct validity; published online in 2024, formal issue in 2025, with a correction. |
-| (Wacker et al., 2026, Psychophysiology) | Wacker, J., Paul, K., & Scharfenecker, A. (2026). Brain Association Studies in 2024: A Systematic Review of Sample Sizes and Preregistrations. | Psychophysiology 63:e70365 | [Permanent entry](https://doi.org/10.1111/psyp.70365) | Systematic review / analysis of 2024 literature sample sizes | Brain–individual-difference association studies published in 2024 were often not preregistered and had limited sample sizes; the reported proportions are not measured false-discovery rates. |
+| (Wacker et al., 2026, Psychophysiology) | Wacker, J., Paul, K., & Scharfenecker, A. (2026). Brain Association Studies in 2024: A [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Systematic Review\|Systematic Review]] of Sample Sizes and Preregistrations. | Psychophysiology 63:e70365 | [Permanent entry](https://doi.org/10.1111/psyp.70365) | Systematic review / analysis of 2024 literature sample sizes | Brain–individual-difference association studies published in 2024 were often not preregistered and had limited sample sizes; the reported proportions are not measured false-discovery rates. |
 
 - **Computational verification:** The example applies only to a two-sided, equal-variance, independent, balanced two-sample $t$ test, solving for sample size using the noncentral $t$ distribution and back-checking: the integer number in each row of the table reaches the target power, while reducing the per-group number by one falls below it. No assumption was made that experimental trial counts can replace independent subjects.
 - **Nature of sources:** The collection covers classical statistical methods, professional statements, animal reporting standards, neuroscience meta-research, neuroimaging sample resampling, the 2023 debate with mutual replies, and a formally published 2026 systematic review; methodological debates, systematic reviews, guidelines, and original experiments are not counted as mutually independent strict replications.

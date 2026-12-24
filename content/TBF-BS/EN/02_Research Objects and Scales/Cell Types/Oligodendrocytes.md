@@ -1,14 +1,20 @@
 ---
 publish: true
+type: concept
+title: "Oligodendrocytes"
+axis: Research Objects and Scales
+category: "Cell Types"
+core: false
+description: "Oligodendrocytes are the myelinating glial cells of the central nervous system; they regulate axonal function through myelin structure, metabolic support, and activity-related plasticity, and their precursor and mature states must be distinguished."
 aliases:
   - oligodendrocyte
   - oligodendroglia
-title: Oligodendrocytes
-description: Oligodendrocytes are the myelinating glial cells of the central nervous system; they regulate axonal function through myelin structure, metabolic support, and activity-related plasticity, and their precursor and mature states must be distinguished.
-created: 2026-11-29T02:19:05.521Z
+  - oligodendroglia
 tags:
   - Type/concept
   - Layer/world
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Oligodendrocytes
@@ -120,7 +126,7 @@ A 2026 brain-wide imaging atlas of mice described spatial differences in oligode
 
 ## Key Studies and Reproducibility
 
-| Evidence tier | Traceable studies | Support obtained | Reproducibility and interpretive limits |
+| Evidence tier | Traceable studies | Support obtained | [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility\|Reproducibility]] and interpretive limits |
 | --- | --- | --- | --- |
 | Cell lineage and adult sources | Mouse forebrain fate mapping, adult NG2 lineage tracing (Kessaris et al., 2006, Nat Neurosci; Rivers et al., 2008, Nat Neurosci) | OPCs have multiple developmental origins; some adult mouse OPCs can keep generating oligodendrocytes | Non-human genetic tracing; local sources and renewal rates highly condition-dependent |
 | Subcellular mechanisms of myelination | Inner-tongue polarized growth, actin reorganization, wrapping of artificial fibers (Snaidero et al., 2014, Cell; Zuchero et al., 2015, Dev Cell; Bechler et al., 2015, Curr Biol) | Myelin generation involves active membrane rearrangement and cell-intrinsic regulation | Ex vivo or intervention systems alone cannot determine all in vivo axonal internode lengths |
@@ -131,7 +137,7 @@ A 2026 brain-wide imaging atlas of mice described spatial differences in oligode
 | Human drug trials | Randomized crossover physiological endpoint, negative randomized phase II result, safety observation in progressive disease (Green et al., 2017, Lancet; Cadavid et al., 2019, Lancet Neurol; Kocot et al., 2025, J Clin Invest) | Clinical signals are mixed; major gaps remain between physiological measures, efficacy, and safety | Different populations, endpoints, blinding, and sample sizes cannot be compared without adjustment |
 | Spatial and recent mechanisms | Mouse visual cortex genetic intervention, 2025 zebrafish synapse-like structures, 2026 mouse brain-wide atlas (Xin et al., 2024, Nature; Masson et al., 2025, iScience; Xu et al., 2026, Cell) | Myelin combines circuit-stabilizing roles with regional and molecular heterogeneity | Recent results need verification across research groups, species, and specific functional interventions |
 
-**Reproducibility stratification:**
+**[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] stratification:**
 
 - **Well supported by multiple methods:** OPCs can generate oligodendrocytes, mature oligodendrocytes can form CNS myelin, and there is a metabolic link beyond electrical insulation between oligodendrocytes and axons (Rivers et al., 2008, Nat Neurosci; Snaidero et al., 2014, Cell; Lee et al., 2012, Nature).
 - **Multiple direct experiments but context-dependent:** Activity-dependent myelin changes and oligodendrocyte generation in some learning tasks (Gibson et al., 2014, Science; Mitew et al., 2018, Nat Commun; Hughes et al., 2018, Nat Neurosci; Pan et al., 2024, Nat Neurosci).
@@ -185,7 +191,7 @@ A 2026 brain-wide imaging atlas of mice described spatial differences in oligode
 | (Simons & Nave, 2016, Cold Spring Harb Perspect Biol) | Simons M. & Nave K.-A. (2016). Oligodendrocytes: Myelination and Axonal Support | Cold Spring Harb Perspect Biol 8:a020479 | [DOI](https://doi.org/10.1101/cshperspect.a020479) | Review / myelin and axonal support | Systematically summarizes myelin structure and metabolic support; online 2015, formal volume 2016, not an original replication. |
 | (Snaidero et al., 2014, Cell) | Snaidero N. et al. (2014). Myelin membrane wrapping of CNS axons by PI(3,4,5)P3-dependent polarized growth at the inner tongue | Cell 156:277–290 | [DOI](https://doi.org/10.1016/j.cell.2013.11.044) | Ultrastructure / polarized growth mechanism | Supports dominant membrane addition and wrapping at the inner tongue; specific molecular manipulations come from model experiments. |
 | (Zuchero et al., 2015, Dev Cell) | Zuchero J. B. et al. (2015). CNS Myelin Wrapping Is Driven by Actin Disassembly | Dev Cell 34:152–167 | [DOI](https://doi.org/10.1016/j.devcel.2015.06.011) | Cytoskeletal intervention / original research | Distinguishes early process extension from subsequent actin-disassembly-driven myelin wrapping; an author-name corrigendum exists but does not change the core experiments described. |
-| (Bechler et al., 2015, Curr Biol) | Bechler M. E. et al. (2015). CNS Myelin Sheath Lengths Are an Intrinsic Property of Oligodendrocytes | Curr Biol 25:2411–2416 | [DOI](https://doi.org/10.1016/j.cub.2015.07.056) | Artificial fibers / ex vivo comparison | Shows some sheath-length differences are oligodendrocyte-intrinsic and also influenced by fiber diameter; not evidence that axonal signals have no in vivo role. |
+| (Bechler et al., 2015, Curr Biol) | Bechler M. E. et al. (2015). CNS [[TBF-BS/EN/02_Research Objects and Scales/Subcellular Structures and Synapses/Myelin Sheath\|Myelin Sheath]] Lengths Are an Intrinsic Property of Oligodendrocytes | Curr Biol 25:2411–2416 | [DOI](https://doi.org/10.1016/j.cub.2015.07.056) | Artificial fibers / ex vivo comparison | Shows some sheath-length differences are oligodendrocyte-intrinsic and also influenced by fiber diameter; not evidence that axonal signals have no in vivo role. |
 | (Wake et al., 2011, Science) | Wake H. et al. (2011). Control of local protein synthesis and initial events in myelination by action potentials | Science 333:1647–1651 | [DOI](https://doi.org/10.1126/science.1206998) | Culture and myelin initiation experiments | Neural electrical activity can affect local protein synthesis in the oligodendroglial lineage and myelin initiation; in vitro mechanisms do not cover all in vivo circuits. |
 | (Gibson et al., 2014, Science) | Gibson E. M. et al. (2014). Neuronal Activity Promotes Oligodendrogenesis and Adaptive Myelination in the Mammalian Brain | Science 344:1252304 | [DOI](https://doi.org/10.1126/science.1252304) | Mouse optogenetics / original research | Under manipulation of neural activity in specific circuits, OPC proliferation, differentiation, and myelin-related adaptation were observed; cannot imply all activity necessarily increases myelin. |
 | (McKenzie et al., 2014, Science) | McKenzie I. A. et al. (2014). Motor skill learning requires active central myelination | Science 346:318–322 | [DOI](https://doi.org/10.1126/science.1254960) | Mouse genetic intervention + behavior | Some motor-skill learning depends on new oligodendrocyte formation; genetic intervention and task conditions must be preserved. |

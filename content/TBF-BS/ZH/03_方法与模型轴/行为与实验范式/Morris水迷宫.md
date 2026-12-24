@@ -1,17 +1,22 @@
 ---
 publish: true
+type: method
+title: "Morris水迷宫"
+axis: 方法与模型
+category: "行为与实验范式"
+core: false
+description: "让啮齿类在不透明水池中依靠池外远端线索寻找位置固定但不可见的平台，用逃避过程与探针搜索分布推断空间参考记忆；成绩受水温、应激、物种品系与所选指标制约。"
 aliases:
   - Morris water maze
   - MWM
   - Morris水迷宫
   - 莫里斯水迷宫
   - 水迷宫
-title: Morris水迷宫
-description: 让啮齿类在不透明水池中依靠池外远端线索寻找位置固定但不可见的平台，用逃避过程与探针搜索分布推断空间参考记忆；成绩受水温、应激、物种品系与所选指标制约。
-created: 2026-10-14T12:57:30.980Z
 tags:
   - 类型/方法
   - 层/观测
+review_status: needs_review
+agent: "DeepSeek-V4.1-Flash"
 ---
 
 # Morris水迷宫
@@ -59,7 +64,7 @@ tags:
 
 **能回答的。** 第一，在平台位置固定的条件下，动物能否把某一位置与远端线索绑定，并在无强化物的探针中表现出对该位置的偏好。第二，不同年龄、品系、基因型或脑区操纵条件下该能力的组间差异。第三，动物能否在反转阶段更新已建立的关联，以及在每日更换位置的变体中能否形成一次性（单试次）空间记忆——大鼠在该变体上可表现出单试次学习，小鼠则不能 (Whishaw, 1995, Physiol Behav)。
 
-**不能回答的。** 第一，不能把「潜伏期长」直接读作「记忆差」：运动速度、探索动机与应激水平都进入同一数字。第二，不能在没有策略分类的情况下区分空间学习与串行搜索：贴壁游泳、绕池扫描与逐个区域试错都能产生看似「在学习」的曲线，而贴壁程度本身是焦虑指标，受致焦虑与抗焦虑药物双向调节 (Simon et al., 1994, Behav Brain Res)。第三，不能由行为成绩反推海马参与：海马、纹状体、基底前脑、小脑与新皮层的损伤都可损害该任务成绩，切断脑区之间的连接同样可以造成损害 (D'Hooge & De Deyn, 2001, Brain Res Rev)。第四，不能跨实验室比较绝对数值：在装置、协议与环境被严格统一的条件下，三个实验室对同一批品系仍得到系统性差异，且遗传效应的大小依赖具体实验室 (Crabbe et al., 1999, Science; Wahlsten et al., 2003, J Neurobiol)。
+**不能回答的。** 第一，不能把「潜伏期长」直接读作「记忆差」：运动速度、探索动机与应激水平都进入同一数字。第二，不能在没有策略分类的情况下区分空间学习与串行搜索：贴壁游泳、绕池扫描与逐个区域试错都能产生看似「在学习」的曲线，而贴壁程度本身是焦虑指标，受致焦虑与抗焦虑药物双向调节 (Simon et al., 1994, Behav Brain Res)。第三，不能由行为成绩反推海马参与：海马、[[TBF-BS/ZH/02_研究对象与尺度轴/脑区与核团/纹状体|纹状体]]、基底前脑、小脑与新皮层的损伤都可损害该任务成绩，切断脑区之间的连接同样可以造成损害 (D'Hooge & De Deyn, 2001, Brain Res Rev)。第四，不能跨实验室比较绝对数值：在装置、协议与环境被严格统一的条件下，三个实验室对同一批品系仍得到系统性差异，且遗传效应的大小依赖具体实验室 (Crabbe et al., 1999, Science; Wahlsten et al., 2003, J Neurobiol)。
 
 **海马依赖性的证据梯度。** 较强的一端是损伤与失活：不同方式的海马损伤（电解、海人藻酸损毁 CA3–CA4、秋水仙素损毁齿状回）中，除单侧 CA3 损伤组外均出现定位缺陷 (Sutherland et al., 1983, Behav Brain Res)；背侧海马吸除损伤需超过海马总体积的 20% 才延长最终逃避潜伏期，而获得速率与探针精度对更小的背侧损伤即敏感，腹侧损伤除非几乎全部去除否则不出现缺陷 (Moser et al., 1993, J Neurosci)；用 AMPA/海人藻酸受体拮抗剂可逆关闭背侧海马突触传递，会同时影响空间记忆的编码与提取，以及巩固或长期存储 (Riedel et al., 1999, Nat Neurosci)。在品系比较中，C57BL/6J 与 B6D2F1 小鼠海马损伤后无法学会该任务，而 DBA/2J 的对照组本身就没学会，形成地板效应 (Logue et al., 1997, Behav Neurosci)。
 
@@ -123,9 +128,9 @@ tags:
 
 - [[TBF-BS/ZH/04_证据与推理轴/证据质量/可重复性|可重复性]]
 
-- Barnes迷宫（同轴同分类，已交付但未发布，与本节点构成干地／水池对照）
+- [[TBF-BS/ZH/03_方法与模型轴/行为与实验范式/Barnes迷宫|Barnes迷宫]]（同轴同分类，已交付但未发布，与本节点构成干地／水池对照）
 
-- Go-No-Go任务（同轴同分类，反应抑制范式，与本节点的「策略与抑制」讨论互补）
+- [[TBF-BS/ZH/03_方法与模型轴/行为与实验范式/Go-No-Go任务|Go-No-Go任务]]（同轴同分类，反应抑制范式，与本节点的「策略与抑制」讨论互补）
 
 - 放射臂迷宫、情境恐惧条件化、海马位置细胞、长时程增强、可逆失活与化学遗传学
 
@@ -162,14 +167,14 @@ tags:
 | (Riedel et al., 1999, Nat Neurosci) | Riedel G; Micheau J; Lam AGM; Roloff EVL; Martin SJ; Bridge H; de Hoz L; Poeschel B; McCulloch J; Morris RGM (1999). Reversible neural inactivation reveals hippocampal participation in several memory processes. | Nat Neurosci 2(10):898–905 | [原文入口](https://doi.org/10.1038/13202) | 原始实验（可逆失活） | 支持背侧海马活动参与编码与提取，以及巩固或长期存储；药物扩散范围与时间窗决定结论粒度 |
 | (Steele & Morris, 1999, Hippocampus) | Steele RJ; Morris RGM (1999). Delay-dependent impairment of a matching-to-place task with chronic and intrahippocampal infusion of the NMDA-antagonist D-AP5. | Hippocampus 9(2):118–136 | [原文入口](https://doi.org/10.1002/%28sici%291098-1063%281999%299:2%3C118::aid-hipo4%3E3.0.co;2-8) | 原始实验 | 支持 D-AP5 造成延迟依赖的记忆缺陷（间隔 15 秒至 2 小时），并在海马内给药时重现；单试次变体的统计功效有限 |
 | (Dalm et al., 2000, Behav Res Methods Instrum Comput) | Dalm S; Grootendorst J; De Kloet ER; Oitzl MS (2000). Quantification of swim patterns in the Morris water maze. | Behav Res Methods Instrum Comput 32(1):134–139 | [原文入口](https://doi.org/10.3758/bf03200795) | 方法学原始文献 | 支持累积接近度与象限时间相关、与潜伏期和穿越次数不相关；样本为小鼠，策略分类依赖预设规则 |
-| (Wolfer & Lipp, 2000, Exp Physiol) | Wolfer DP; Lipp HP (2000). Dissecting the behaviour of transgenic mice: is it the mutation, the genetic background, or the environment? | Exp Physiol 85(6):627–634 | [原文入口](https://doi.org/10.1111/j.1469-445x.2000.02095.x) | 原始分析＋荟萃分析 | 支持背景与环境即可覆盖多数行为变量的变异范围；基于标准化协议下的 3003 只小鼠，实验室外推需谨慎 |
+| (Wolfer & Lipp, 2000, Exp Physiol) | Wolfer DP; Lipp HP (2000). Dissecting the behaviour of transgenic mice: is it the mutation, the genetic background, or the environment? | Exp Physiol 85(6):627–634 | [原文入口](https://doi.org/10.1111/j.1469-445x.2000.02095.x) | 原始分析＋[[TBF-BS/ZH/04_证据与推理轴/研究设计/荟萃分析\|荟萃分析]] | 支持背景与环境即可覆盖多数行为变量的变异范围；基于标准化协议下的 3003 只小鼠，实验室外推需谨慎 |
 | (D'Hooge & De Deyn, 2001, Brain Res Rev) | D'Hooge R; De Deyn PP (2001). Applications of the Morris water maze in the study of learning and memory. | Brain Res Rev 36(1):60–90 | [原文入口](https://doi.org/10.1016/s0165-0173%2801%2900067-4) | 同行评议综述 | 支持多脑区损伤与连接切断均可损害成绩，且成绩受性别、物种品系、年龄、营养、应激与感染影响；综述未做定量合并 |
 | (Gerlai, 2001, Behav Brain Res) | Gerlai R (2001). Behavioral tests of hippocampal function: simple paradigms complex problems. | Behav Brain Res 125(1–2):269–277 | [原文入口](https://doi.org/10.1016/s0166-4328%2801%2900296-0) | 方法学评述 | 支持突变类型与参数组合可产生假阳性或假阴性；结论以论证为主，未提供新数据 |
 | (Wolfer et al., 2001, Physiol Behav) | Wolfer DP; Madani R; Valenti P; Lipp HP (2001). Extended analysis of path data from mutant mice using the public domain software Wintrack. | Physiol Behav 73(5):745–753 | [原文入口](https://doi.org/10.1016/s0031-9384%2801%2900531-5) | 方法学原始文献（工具） | 支持对路径数据做超出常规指标的扩展分析；工具效度依赖追踪系统精度与参数设置 |
 | (Graziano et al., 2003, J Neurosci Methods) | Graziano A; Petrosini L; Bartoletti A (2003). Automatic recognition of explorative strategies in the Morris water maze. | J Neurosci Methods 130(1):33–44 | [原文入口](https://doi.org/10.1016/s0165-0270%2803%2900187-0) | 方法学原始文献 | 支持搜索策略可被自动分类（识别率约 98%，新路径约 96%）；类别体系由研究者预设，跨实验室需重新校准 |
 | (Iivonen et al., 2003, Behav Brain Res) | Iivonen H; Nurminen L; Harri M; Tanila H; Puoliväli J (2003). Hypothermia in mice tested in Morris water maze. | Behav Brain Res 141(2):207–213 | [原文入口](https://doi.org/10.1016/s0166-4328%2802%2900369-8) | 原始实验 | 支持 20 °C 下五次 45 秒游泳可致核心温度下降达 9 °C，水温与试次间隔共同决定降温；仅小鼠数据 |
 | (Wahlsten et al., 2003, J Neurobiol) | Wahlsten D; Metten P; Phillips TJ; Boehm SL; Burkhart-Kasch S; Dorow J; Doerksen S; Downing C; Fogarty J; Rodd-Henricks K; Hen R; McKinnon CS; Merrill CM; Nolte C; Schalomon M; Schlumbohm JP; Sibert JR; Wenger CD; Wolfer DP; Crabbe JC (2003). Different data from different labs: lessons from studies of gene-environment interaction. | J Neurobiol 54(1):283–311 | [原文入口](https://doi.org/10.1002/neu.10173) | 多中心原始实验 | 支持基因型与实验室的交互作用；六项行为中仅含可见平台水逃逸，不等同于隐蔽平台空间任务 |
-| (Jonasson, 2005, Neurosci Biobehav Rev) | Jonasson Z (2005). Meta-analysis of sex differences in rodent models of learning and memory: a review of behavioral and biological data. | Neurosci Biobehav Rev 28(8):811–825 | [原文入口](https://doi.org/10.1016/j.neubiorev.2004.10.006) | 荟萃分析 | 支持大鼠存在稳定雄性优势、预训练缩小该优势、小鼠模式不同；纳入未发表数据，存在发表偏倚控制不确定性 |
+| (Jonasson, 2005, Neurosci Biobehav Rev) | Jonasson Z (2005). Meta-analysis of sex differences in rodent models of learning and memory: a review of behavioral and biological data. | Neurosci Biobehav Rev 28(8):811–825 | [原文入口](https://doi.org/10.1016/j.neubiorev.2004.10.006) | [[TBF-BS/ZH/04_证据与推理轴/研究设计/荟萃分析\|荟萃分析]] | 支持大鼠存在稳定雄性优势、预训练缩小该优势、小鼠模式不同；纳入未发表数据，存在发表偏倚控制不确定性 |
 | (Vorhees & Williams, 2006, Nat Protoc) | Vorhees CV; Williams MT (2006). Morris water maze: procedures for assessing spatial and related forms of learning and memory. | Nat Protoc 1(2):848–858 | [原文入口](https://doi.org/10.1038/nprot.2006.116) | 方法学协议 | 提供参考记忆、反转与移位、可见平台对照的标准流程；协议性建议，不等于对所有品系的实证最优参数 |
 | (Garthe et al., 2009, PLoS ONE) | Garthe A; Behr J; Kempermann G (2009). Adult-generated hippocampal neurons allow the flexible use of spatially precise learning strategies. | PLoS ONE 4(5):e5464 | [原文入口](https://doi.org/10.1371/journal.pone.0005464) | 原始实验 | 支持抑制成体神经发生后出现高度特异的反转阶段缺陷；替莫唑胺存在脱靶效应，需与遗传学抑制互证 |
 | (Harrison et al., 2009, Behav Brain Res) | Harrison FE; Hosseini AH; McDonald MP (2009). Endogenous anxiety and stress responses in water maze and Barnes maze spatial memory tasks. | Behav Brain Res 198(1):247–251 | [原文入口](https://doi.org/10.1016/j.bbr.2008.10.015) | 原始实验 | 支持水迷宫训练后皮质酮升幅大于环形平台，且仅水迷宫中成绩与皮质酮负相关；小鼠数据，30 分钟单时间点取样 |

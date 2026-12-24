@@ -1,16 +1,21 @@
 ---
 publish: true
+type: concept
+title: "Convergence of Evidence"
+axis: Evidence and Reasoning
+category: "Evidence Quality"
+core: false
+description: "Convergence of evidence compares the support and counterevidence that different study designs, measurement scales, and analytical methods provide for the same scientific proposition, examining in particular whether sources of bias are independent, whether inferential targets are consistent, and whether agreement or disagreement can rule out competing explanations."
 aliases:
   - Converging evidence
   - Evidence convergence
   - Evidence triangulation
   - Cross-method convergence of evidence
-title: Convergence of Evidence
-description: Convergence of evidence compares the support and counterevidence that different study designs, measurement scales, and analytical methods provide for the same scientific proposition, examining in particular whether sources of bias are independent, whether inferential targets are consistent, and whether agreement or disagreement can rule out competing explanations.
-created: 2026-11-29T04:34:19.525Z
 tags:
   - Type/Concept
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Convergence of Evidence
@@ -312,7 +317,7 @@ In-text citations use **`(Author et al., Year, Journal abbreviation)`**; two aut
 | (Munafò & Davey Smith, 2018, Nature) | Munafò M. R.; Davey Smith G. (2018). _Robust research needs many lines of evidence_ | Nature · 553:399–401 | [DOI](https://doi.org/10.1038/d41586-018-01023-3) | Commentary on evidence triangulation | Beyond independent replication, evidence with different bias patterns should be included; a methodological commentary, not an independent causal experiment |
 | (Müller et al., 2018, Neurosci Biobehav Rev) | Müller V. I.; Cieslik E. C.; Laird A. R.; et al. (2018). _Ten simple rules for neuroimaging meta-analysis_ | Neurosci Biobehav Rev · 84:151–161 | [DOI](https://doi.org/10.1016/j.neubiorev.2017.11.012) | Review of best practices in neuroimaging meta-analysis | Emphasizes inclusion criteria, coordinate information, statistical models, and study independence; not a new neural-function experiment |
 | (Silberzahn et al., 2018, Adv Methods Pract Psychol Sci) | Silberzahn R.; Uhlmann E. L.; Martin D. P.; et al. (2018). _Many analysts, one data set: Making transparent how variations in analytic choices affect results_ | Adv Methods Pract Psychol Sci · 1(3):337–356 | [DOI](https://doi.org/10.1177/2515245917747646) | Multiple teams analyzing the same dataset / with correction | Reasonable analytic choices by professionals can still yield different estimates; the number of teams is not the number of independent samples |
-| (NASEM, 2019, NAP Report) | National Academies of Sciences, Engineering, and Medicine (2019). _Reproducibility and Replicability in Science_ | NAP Report · National Academies Press | [DOI](https://doi.org/10.17226/25303) | National Academies consensus report | Distinguishes computational reproducibility with the same data from independent replication with new data; terminology may differ across disciplines |
+| (NASEM, 2019, NAP Report) | National Academies of Sciences, Engineering, and Medicine (2019). _[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility\|Reproducibility]] and Replicability in Science_ | NAP Report · National Academies Press | [DOI](https://doi.org/10.17226/25303) | National Academies consensus report | Distinguishes computational reproducibility with the same data from independent replication with new data; terminology may differ across disciplines |
 | (Sterne et al., 2019, BMJ) | Sterne J. A. C.; Savović J.; Page M. J.; et al. (2019). _RoB 2: A revised tool for assessing risk of bias in randomised trials_ | BMJ · 366:l4898 | [DOI](https://doi.org/10.1136/bmj.l4898) | Bias tool for randomized trials | Helps judge risk by randomization, deviations from protocol, missing data, and selective reporting; not a universal credibility number |
 | (Botvinik-Nezer et al., 2020, Nature) | Botvinik-Nezer R.; Holzmeister F.; Camerer C. F.; et al. (2020). _Variability in the analysis of a single neuroimaging dataset by many teams_ | Nature · 582:84–88 | [DOI](https://doi.org/10.1038/s41586-020-2314-9) | Meta-research on multiple analysis teams in neuroimaging | The same raw fMRI data can yield different statistical conclusions; not an assessment of all teams' motivations |
 | (Page et al., 2021, BMJ) | Page M. J.; McKenzie J. E.; Bossuyt P. M.; et al. (2021). _The PRISMA 2020 statement: An updated guideline for reporting systematic reviews_ | BMJ · 372:n71 | [DOI](https://doi.org/10.1136/bmj.n71) | Reporting standard for systematic reviews | Enhances transparency of literature screening and analysis; PRISMA compliance does not guarantee bias has been eliminated |

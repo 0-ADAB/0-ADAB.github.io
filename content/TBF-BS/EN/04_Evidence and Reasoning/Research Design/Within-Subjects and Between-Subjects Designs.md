@@ -1,5 +1,11 @@
 ---
 publish: true
+type: concept
+title: "Within-Subjects and Between-Subjects Designs"
+axis: Evidence and Reasoning
+category: "Research Design"
+core: false
+description: "The distinction between two types of experimental design — the same participants receiving all levels of a condition versus different participants each taking one level — determines the composition of the error term, the required sample size, and the type of conclusions that can be generalized."
 aliases:
   - within-subject design
   - between-subject design
@@ -7,13 +13,13 @@ aliases:
   - within-groups design
   - between-groups design
   - crossover design
+  - crossover design
   - Latin square design
-title: Within-Subjects and Between-Subjects Designs
-description: The distinction between two types of experimental design — the same participants receiving all levels of a condition versus different participants each taking one level — determines the composition of the error term, the required sample size, and the type of conclusions that can be generalized.
-created: 2026-11-29T04:27:58.038Z
 tags:
   - Type/Concept
   - Layer/World
+review_status: needs_review
+agent: "space-bunny"
 ---
 
 # Within-Subjects and Between-Subjects Designs
@@ -154,7 +160,7 @@ The analysis options for within-subjects designs (task, design type, statistical
 | (White & Forsyth, 2018, Psychol Assess) | White N; Forsyth B; et al. (2018). Repeated computerized cognitive testing: Performance shifts and test-retest reliability in healthy young adults. | Psychol Assess 30(4):539-549 | [Original entry](https://doi.org/10.1037/pas0000503) | Original study | Measured performance drift and test–retest reliability of repeated computerized cognitive testing in healthy young adults, providing direct evidence of drift under repeated administration; healthy young sample with a limited range of test types |
 | (Zwaan, 2018, Psychon Bull Rev) | Zwaan RA; Pecher D (2018). Participant Nonnaiveté and the reproducibility of cognitive psychology. | Psychon Bull Rev 25(5):1968-1972 | [Original entry](https://doi.org/10.3758/s13423-017-1348-y) | Original study (replication study) | Tested the reproducibility of nine famous effects in cognitive psychology in online settings and with non-naive participants, finding no decline in effect sizes and providing counterexamples to "order effects are necessarily severe"; effect domains limited to three areas of cognition |
 | (Alberton, 2020, NeuroImage) | Alberton BAV; Nichols TE (2020). Multiple testing correction over contrasts for brain imaging. | NeuroImage 216:116760 | [Original entry](https://doi.org/10.1016/j.neuroimage.2020.116760) | Original methodological analysis and argument | Points out the multiplicity problem for multiple contrasts in the general linear model, compares several correction schemes, and argues for the accuracy and flexibility of permutation methods; a methodological argument with no experimental data |
-| (Elliott et al., 2020, Psychol Sci) | Elliott ML; Knodt AR; et al. (2020). What Is the Test-Retest Reliability of Common Task-Functional MRI Measures? New Empirical Evidence and a Meta-Analysis. | Psychol Sci 31(7):792-806 | [Original entry](https://doi.org/10.1177/0956797620916786) | Meta-analysis/original study | Pools test–retest reliability of commonly used task fMRI metrics and provides new empirical evidence, showing marked differences in reliability across metrics; limited by the designs and measurement parameters of included studies |
+| (Elliott et al., 2020, Psychol Sci) | Elliott ML; Knodt AR; et al. (2020). What Is the Test-Retest [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability\|Reliability]] of Common Task-Functional MRI Measures? New Empirical Evidence and a [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Meta-Analysis\|Meta-Analysis]]. | Psychol Sci 31(7):792-806 | [Original entry](https://doi.org/10.1177/0956797620916786) | Meta-analysis/original study | Pools test–retest reliability of commonly used task fMRI metrics and provides new empirical evidence, showing marked differences in reliability across metrics; limited by the designs and measurement parameters of included studies |
 | (Lakens & Caldwell, 2021, Adv Methods Pract Psychol Sci) | Lakens D; Caldwell AR (2021). Simulation-Based Power Analysis for Factorial Analysis of Variance Designs. | Adv Methods Pract Psychol Sci 4(1):2515245920951503 | [Original entry](https://doi.org/10.1177/2515245920951503) | Methodological teaching | Gives a simulation-based power-analysis workflow for factorial designs, the recommended approach for judging "whether within-subjects or between-subjects uses fewer participants"; results depend on simulation settings rather than universal numbers |
 | (Lakens, 2022, Collabra) | Lakens D (2022). Sample Size Justification. | Collabra Psychol 8(1):33267 | [Original entry](https://doi.org/10.1525/collabra.33267) | Methodological review | Reviews multiple bases and common problems of sample-size justification and supports "replacing post hoc power with simulation or theoretical justification"; a review |
 | (Marek et al., 2022, Nature) | Marek S; Tervo-Clemmens B; et al. (2022). Reproducible brain-wide association studies require thousands of individuals. | Nature 603(7902):654-660 | [Original entry](https://doi.org/10.1038/s41586-022-04492-9) | Original study (large sample) | Uses three large neuroimaging datasets to show that brain-wide association studies need samples in the thousands to reach reproducible levels, far exceeding the median of about 25; conclusions apply to brain-wide association studies and should not be generalized to all designs |

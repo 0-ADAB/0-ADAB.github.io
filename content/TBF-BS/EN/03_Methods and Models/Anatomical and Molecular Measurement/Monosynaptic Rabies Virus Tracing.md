@@ -1,15 +1,20 @@
 ---
 publish: true
+type: method
+title: "Monosynaptic Rabies Virus Tracing"
+axis: Methods and Models
+category: "Anatomical and Molecular Measurement"
+core: false
+description: "Uses spread-restricted retrograde transneuronal rabies virus labeling to map candidate direct presynaptic inputs and their distribution for a defined population of starter neurons, while making explicit the limits of labeling efficiency and functional inference."
 aliases:
-  - Monosynaptic RV Tracing
-  - Monosynaptic Retrograde Rabies Virus Tracing
-  - monosynaptic rabies tracing
-title: Monosynaptic Rabies Virus Tracing
-description: Uses spread-restricted retrograde transneuronal rabies virus labeling to map candidate direct presynaptic inputs and their distribution for a defined population of starter neurons, while making explicit the limits of labeling efficiency and functional inference.
-created: 2026-11-29T04:07:51.301Z
+  - "Monosynaptic RV Tracing"
+  - "Monosynaptic Retrograde Rabies Virus Tracing"
+  - "monosynaptic rabies tracing"
 tags:
   - Type/Method
   - Layer/Observation
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Monosynaptic Rabies Virus Tracing
@@ -24,7 +29,7 @@ This map has three limitations to keep in mind immediately:
 
 1. **What is labeled is "candidate inputs successfully sampled by the system", not all inputs.** Absence of labeling cannot prove the absence of a connection. (Callaway & Luo, 2015, J Neurosci; Patiño et al., 2023, eLife)
 2. **The number of labeled neurons is not the number of synapses, still less synaptic strength.** Cross-experiment comparisons are also affected by starter cell number, viral system, and analysis methods. (Tran-Van-Minh et al., 2023, PLOS One; Rogers & Beier, 2021, J Neurosci Methods)
-3. **"Monosynaptic" is an operational restriction supported by experimental design and controls.** The exact microscopic contact conditions under which the virus transfers still require caution; unexpected labeling in specific contexts must be ruled out. (Rogers & Beier, 2021, J Neurosci Methods; Ruigrok, 2026, Cerebellum)
+3. **"Monosynaptic" is an operational restriction supported by experimental design and controls.** The exact microscopic contact conditions under which the virus transfers still require caution; unexpected labeling in specific contexts must be ruled out. (Rogers & Beier, 2021, J Neurosci Methods; Ruigrok, 2026, [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Cerebellum|Cerebellum]])
 
 **Reading convention:** starter cells are the target cells experimentally selected that receive the initial infection and can support restricted spread; input cells are the subsequently labeled candidate direct presynaptic cells. For population experiments with multiple starter cells, the labeling of one input cell **cannot by itself indicate which starter cell it is connected to**. (Wickersham et al., 2007b, Neuron; Zhang et al., 2024, eLife)
 
@@ -92,7 +97,7 @@ Low-toxicity / long-term labeling should also be viewed separately: initial repo
 
 ### A. Incorrect Starter Cell Definition
 
-- **Impure cell types or localization offset:** genetic driver expression does not necessarily equal a strictly single cell type; confounding by neighboring cell populations, fibers of passage, and projection-defined cells changes the understanding of "who is the starting point". (Beier et al., 2015, Cell; Ruigrok, 2026, Cerebellum)
+- **Impure cell types or localization offset:** genetic driver expression does not necessarily equal a strictly single cell type; confounding by neighboring cell populations, fibers of passage, and projection-defined cells changes the understanding of "who is the starting point". (Beier et al., 2015, Cell; Ruigrok, 2026, [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Cerebellum|Cerebellum]])
 - **Confusion of starter cells with local inputs:** within the same brain region there may be both genuine local presynaptic neurons and non-target infected cells; independent evidence distinguishing initial infection from spread products should be used rather than judging from a single fluorescence channel. (Wall et al., 2010, PNAS; Lavin et al., 2019, J Chem Neuroanat)
 
 ### B. False Positives and "Beyond First Order" Misjudgments
@@ -112,7 +117,7 @@ Low-toxicity / long-term labeling should also be viewed separately: initial repo
 
 ### E. Image and Statistical Analysis Biases
 
-- Check brain-region atlas registration, section / imaging coverage, manual boundary decisions, duplicate counting, and blinding; report starter cell scale, distribution, and analysis inclusion criteria for each sample. (Ährlund-Richter et al., 2019, Nat Neurosci; Ruigrok, 2026, Cerebellum)
+- Check brain-region atlas registration, section / imaging coverage, manual boundary decisions, duplicate counting, and blinding; report starter cell scale, distribution, and analysis inclusion criteria for each sample. (Ährlund-Richter et al., 2019, Nat Neurosci; Ruigrok, 2026, [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Cerebellum|Cerebellum]])
 - Report not only input percentages but also raw input cell counts and starter cell counts, between-animal differences, data exclusion rules, and assess whether conclusions hold under other normalization schemes. (Tran-Van-Minh et al., 2023, PLOS One)
 - Although new barcode and transcriptomic joint measurements enhance subtype resolution, issues of viral infection, nuclei extraction, sequence assignment, regional errors, and lack of exact single-cell pairing must still be handled. (Zhang et al., 2024, eLife; Patiño et al., 2024, Neuron)
 
@@ -195,7 +200,7 @@ The "main support and limitations" in the table below refer to **the purpose for
 | (Patiño et al., 2024, Neuron) | Patiño M et al. (2024). _Transcriptomic cell-type specificity of local cortical circuits._ | Neuron 112:3851–3866.e4 | [DOI](https://doi.org/10.1016/j.neuron.2024.09.003) | Original omics integration study | START combines monosynaptic labeling with single-nucleus transcriptomics to identify input cell subtypes; infection and subtyping quality must be checked. |
 | (Bartas et al., 2026, eLife) | Bartas K et al. (2026). _Drug-induced changes in connectivity to midbrain dopamine cells revealed by rabies monosynaptic tracing._ | eLife 13:RP93664 | [DOI](https://doi.org/10.7554/eLife.93664) | Re-analysis / partial new experiments | Drug- or anesthesia-related differences in labeling distribution suggest state confounding; insufficient to prove synapse formation / elimination from counts alone. |
 | (Boldogkői et al., 2026, Front Neural Circuits) | Boldogkői Z et al. (2026). _Transsynaptic viral tools in neural circuit analysis: from anatomical mapping to functional interrogation._ | Front Neural Circuits 20:1893057 | [DOI](https://doi.org/10.3389/fncir.2026.1893057) | Comprehensive methods review | Compares monosynaptic and polysynaptic tools, different viral tools, and validation approaches; not an independent replication experiment. |
-| (Ruigrok, 2026, Cerebellum) | Ruigrok TJH (2026). _Viral tracing gone viral: expanded possibilities call for increased caution in describing cerebellar network connections._ | Cerebellum 25:147 | [DOI](https://doi.org/10.1007/s12311-026-02089-w) | Critical methodological review | Emphasizes caution regarding unexpected labeling and interpretation of neural networks; focused on the cerebellum, and specific examples cannot be mechanically generalized. |
+| (Ruigrok, 2026, [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Cerebellum\|Cerebellum]]) | Ruigrok TJH (2026). _Viral tracing gone viral: expanded possibilities call for increased caution in describing cerebellar network connections._ | [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Cerebellum\|Cerebellum]] 25:147 | [DOI](https://doi.org/10.1007/s12311-026-02089-w) | Critical methodological review | Emphasizes caution regarding unexpected labeling and interpretation of neural networks; focused on the cerebellum, and specific examples cannot be mechanically generalized. |
 
 - **Relatively stable:** with appropriate starter restrictions and controls, monosynaptic RV tracing can provide maps of candidate first-order presynaptic inputs at the brain-region / cell-type level; input labeling is not complete. (Wickersham et al., 2007b, Neuron; Callaway & Luo, 2015, J Neurosci; Patiño et al., 2023, eLife)
 - **Clearly method-dependent:** starter cell number, helper system, viral strain, and transsynaptic efficiency change the number and proportion of labeled cells; methodological "improvements" cannot be treated as genuine increases in biological connectivity without calibration. (Reardon et al., 2016, Neuron; Lavin et al., 2020, Front Synaptic Neurosci; Tran-Van-Minh et al., 2023, PLOS One)

@@ -1,16 +1,22 @@
 ---
 publish: true
+type: method
+title: "Multiple Comparisons Correction"
+axis: Methods and Models
+category: "Data Analysis"
+core: false
+description: "Multiple comparisons correction is the practice, when testing many statistical hypotheses simultaneously, of controlling the family-wise error rate or false discovery rate and related metrics within an explicit test family, and of delimiting the scope of statistical inference that significant results can support."
 aliases:
   - Multiple Testing Correction
   - Multiple Hypothesis Testing
   - Multiple Comparisons Correction
+  - Multiple Testing Correction
   - MCC
-title: Multiple Comparisons Correction
-description: Multiple comparisons correction is the practice, when testing many statistical hypotheses simultaneously, of controlling the family-wise error rate or false discovery rate and related metrics within an explicit test family, and of delimiting the scope of statistical inference that significant results can support.
-created: 2026-11-29T03:39:47.937Z
 tags:
   - Type/Method
   - Layer/Observation
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Multiple Comparisons Correction
@@ -133,7 +139,7 @@ This classification reflects methodological logic; it does not mean that differe
 11. **Ignoring one- versus two-sided and directional inference.** The FDR of the full two-sided discovery set cannot be directly taken as the FDR of its positive subset or its negative subset individually. Directional handling requires separate explanation; some related recent work is still preprint evidence. (Winkler et al., 2024, arXiv)
 12. **Reporting only thresholds without the complete analysis process.** The full set of raw and corrected statistical maps, the actual number of tests, software version, permutation rules, and negative results should be retained; share analysis code or parameters so that others can verify. (Nichols et al., 2017, Nat Neurosci; Frossard & Renaud, 2021, J Stat Softw)
 
-### Stable Conclusions, Methodological Controversies, and Items Pending Verification
+### Stable Conclusions, Methodological Controversies, and Evidence Boundaries
 
 **Relatively stable:** different correction targets control different error types; methods such as Holm can strongly control FWER given valid p values; the dependence conditions of BH/BY have rigorous statistical theory; permutation relies on valid randomization or exchangeability; traditional cluster-level tests do not support point-wise localization. (Holm, 1979, Scand J Stat; Benjamini & Hochberg, 1995, J R Stat Soc B; Benjamini & Yekutieli, 2001, Ann Stat; Nichols & Holmes, 2002, Hum Brain Mapp; Sassenhagen & Draschkow, 2019, Psychophysiology)
 
@@ -174,15 +180,15 @@ Alberton et al. showed that multiple comparisons in brain imaging occur not only
 | Functional MRI, MEG/EEG | Provide large numbers of high-dimensional test objects, suitable for voxel, peak, cluster, time–frequency, or max-stat inference | Spatiotemporal resolution comes from measurement; correction methods do not improve the raw measurement resolution |
 | ROI/small-volume correction | Can control error rates within an independent, a priori specified small family | An ROI cannot be selected based on whole-brain significant results and then claimed as a prespecified small family |
 | Network-based statistic (NBS) | Uses connectivity graph topology to form cluster-level statistical objects | Subnetwork significance cannot substitute for edge-level conclusions |
-| Reproducibility and open science | Analysis plans, complete reporting, shared code, and null results help reveal instability caused by correction choices | Corrected significance does not equal reproducibility in an independent experiment |
-| Effect size and confidence intervals | Describe effect magnitude and uncertainty, complementing binary significance decisions | If intervals with **simultaneous coverage** are needed, the corresponding multiple inference must be considered; conventional single-test intervals may not suffice |
+| [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility\|Reproducibility]] and open science | Analysis plans, complete reporting, shared code, and null results help reveal instability caused by correction choices | Corrected significance does not equal reproducibility in an independent experiment |
+| [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Effect Size and Confidence Interval\|Effect size and confidence intervals]] | Describe effect magnitude and uncertainty, complementing binary significance decisions | If intervals with **simultaneous coverage** are needed, the corresponding multiple inference must be considered; conventional single-test intervals may not suffice |
 
 See (Winkler et al., 2014, NeuroImage; Kriegeskorte et al., 2009, Nat Neurosci; Nichols et al., 2017, Nat Neurosci; Alberton et al., 2020, NeuroImage; Fields & Kuperberg, 2020, Psychophysiology).
 
 ## Related Nodes
 
 - **Representational similarity analysis (RSA):** multiplicity issues in searchlight statistical maps, multi-model RDM comparison, and cross-time statistics.
-- **Reproducibility:** effects on correction thresholds, researcher degrees of freedom, unreported analyses, and independent verification.
+- **[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]]:** effects on correction thresholds, researcher degrees of freedom, unreported analyses, and independent verification.
 - **Functional MRI (fMRI):** voxel/cluster-level inference, parametric random fields, and permutation correction.
 - **EEG, MEG, event-related potential (ERP):** time–frequency points, spatial sensors, and cluster permutation inference.
 - **Neural signal decoding, multivariate pattern analysis (MVPA), encoding models:** multi-model, multi-region, multi-time-point comparison and cross-validation.

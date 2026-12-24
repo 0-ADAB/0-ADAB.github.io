@@ -1,15 +1,20 @@
 ---
 publish: true
+type: application
+title: "Neuroprosthetic Control"
+axis: Applications and Translation
+category: "Neuroengineering"
+core: false
+description: "A neuroengineering application that uses neural or muscle activity to estimate movement intention, drive an external prosthesis or a damaged limb, and can improve operation with sensory feedback."
 aliases:
   - Neural Control of Prostheses
   - Motor Neuroprosthesis
   - Neuroprosthetic control
-title: Neuroprosthetic Control
-description: A neuroengineering application that uses neural or muscle activity to estimate movement intention, drive an external prosthesis or a damaged limb, and can improve operation with sensory feedback.
-created: 2026-11-29T04:43:44.333Z
 tags:
   - Type/Application
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Neuroprosthetic Control
@@ -161,7 +166,7 @@ Below is a **framework for research and clinical translation processes**, not an
 | `(Chandrasekaran et al., 2026, Nat Med)` | Chandrasekaran et al. (2026). _A neuroprosthesis for restoring hand movement and sensation in a person with complete tetraplegia_. Nat Med 32:2591–2601. | [DOI](https://doi.org/10.1038/s41591-026-04498-0) | Human single-case composite neural bypass | Cortical decoding, sensory cortex stimulation, and spinal modulation combined; cannot be attributed to a single subsystem, and no group randomized validation. |
 | `(Biddiss & Chau, 2007, Prosthet Orthot Int)` | Biddiss & Chau (2007). _Upper limb prosthesis use and abandonment: a survey of the last 25 years_. Prosthet Orthot Int 31:236–257. | [DOI](https://doi.org/10.1080/03093640600994581) | Literature review | Examines upper-limb prosthesis abandonment and satisfaction; involves historical technologies and heterogeneous cohorts. |
 | `(Biddiss & Chau, 2007, Am J Phys Med Rehabil)` | Biddiss & Chau (2007). _Upper-limb prosthetics: critical factors in device abandonment_. Am J Phys Med Rehabil 86:977–987. | [DOI](https://doi.org/10.1097/PHM.0b013e3181587f6c) | Questionnaire survey | Abandonment-related factors among 242 respondents; self-selected sample, cross-sectional study. |
-| `(FDA, 2021, Guidance)` | FDA (2021). _Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation: Non-clinical Testing and Clinical Considerations_. U.S. FDA final guidance, 2021-05. | [Official link](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing) | Regulatory guidance | Gives recommendations for IDE feasibility and pivotal clinical trials; issuing guidance is not marketing approval for any specific BCI. |
+| `(FDA, 2021, Guidance)` | FDA (2021). _Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation: Non-clinical Testing and Clinical Considerations_. U.S. FDA final guidance, 2021-05. | [Official link](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing) | Regulatory guidance | Gives recommendations for IDE feasibility and pivotal clinical trials; issuing guidance is not marketing approval for any specific BCI. |
 | `(FDA, 2014, De Novo)` | FDA (2014). _DEKA Arm System — De Novo DEN120016_. U.S. FDA database, decision date 2014-05-09. | [Official link](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?id=DEN120016) | Official regulatory record | Classification clearance for a multi-degree-of-freedom upper-limb prosthesis controlled by surface EMG; cannot be extended to approval of invasive cortical BCI. |
 | `(ClinicalTrials.gov, 2026, Registry)` | ClinicalTrials.gov (2026). _BrainGate2: Feasibility Study of an Intracortical Neural Interface System for Persons With Tetraplegia, NCT00912041_. ClinicalTrials.gov registration record, accessed 2026-10. | [Official link](https://clinicaltrials.gov/study/NCT00912041) | Official registration information | Reflects the safety and feasibility study nature of an intracortical interface; registration status should follow the live page. |
 | `(FDA, n.d., COA)` | FDA (n.d.). _Clinical Outcome Assessments in Composite Endpoint for Upper Extremity Prosthetics_. U.S. FDA official endpoint assessment note, publication date not stated. | [Official link](https://www.fda.gov/about-fda/division-patient-centered-development/clinical-outcome-assessments-composite-endpoint-upper-extremity-prosthetics) | Official methodology note | Measures clinical benefit jointly through performance and patient reports; not a new device efficacy trial. |

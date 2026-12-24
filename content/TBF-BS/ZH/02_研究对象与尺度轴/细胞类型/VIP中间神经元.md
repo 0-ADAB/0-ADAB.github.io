@@ -1,17 +1,22 @@
 ---
 publish: true
+type: concept
+title: "VIP中间神经元"
+axis: 研究对象与尺度
+category: "细胞类型"
+core: false
+description: "VIP中间神经元是一组以血管活性肠肽表达为分子标记、通常采用GABA能传递的异质性抑制神经元，可通过亚型及状态依赖的直接抑制与去抑制调节感觉、学习和局部网络活动。"
 aliases:
   - VIP阳性中间神经元
   - VIP神经元
   - Vasoactive intestinal peptide interneurons
   - Vasoactive intestinal polypeptide interneurons
   - VIP-expressing interneurons
-title: VIP中间神经元
-description: VIP中间神经元是一组以血管活性肠肽表达为分子标记、通常采用GABA能传递的异质性抑制神经元，可通过亚型及状态依赖的直接抑制与去抑制调节感觉、学习和局部网络活动。
-created: 2026-10-16T08:22:04.376Z
 tags:
   - 类型/概念
   - 层/世界
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # VIP中间神经元
@@ -20,7 +25,7 @@ tags:
 
 ## 快速理解
 
-神经回路中，“抑制一个抑制者”有时会**间接增加**兴奋性神经元的输出。典型 VIP–SST 微回路可以这样理解：VIP 神经元释放 GABA，抑制某些负责树突抑制的 SST 中间神经元；SST 神经元输出减弱后，锥体神经元原先受到的部分抑制得到解除。这种机制称为**去抑制（disinhibition）**。它是帮助解释 VIP 细胞功能的经典起点，但不是 VIP 细胞的唯一功能。(Pi et al., 2013, Nature) (Lee et al., 2013, Nat Neurosci) (Pfeffer et al., 2013, Nat Neurosci)
+神经回路中，“抑制一个抑制者”有时会**间接增加**兴奋性神经元的输出。典型 VIP–SST 微回路可以这样理解：VIP 神经元释放 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]，抑制某些负责树突抑制的 SST 中间神经元；SST 神经元输出减弱后，锥体神经元原先受到的部分抑制得到解除。这种机制称为**去抑制（disinhibition）**。它是帮助解释 VIP 细胞功能的经典起点，但不是 VIP 细胞的唯一功能。(Pi et al., 2013, Nature) (Lee et al., 2013, Nat Neurosci) (Pfeffer et al., 2013, Nat Neurosci)
 
 理解这一类细胞，建议先区分四个层次：
 
@@ -33,9 +38,9 @@ tags:
 
 ### 1. VIP神经肽、VIP阳性细胞与去抑制效应不是一回事
 
-- **VIP 神经肽：** 血管活性肠肽属于 VIP/PACAP 相关肽系统；经典 VIP 受体 **VPAC1/VPAC2** 属于代谢型 G 蛋白偶联受体。研究 VIP 肽及其受体时，不能直接替代研究 VIP⁺ 细胞的 GABA 能突触。(Harmar et al., 2012, Br J Pharmacol)
-- **VIP⁺ 中间神经元：** 指经 VIP 蛋白、Vip 基因转录本或遗传驱动工具识别的细胞群。在经典大鼠新皮层免疫共定位研究中，大多数 VIP 阳性细胞也有 GABA 标记；这支持其抑制性身份，但**不能仅靠同位标记证明一次细胞激活时究竟释放了多少 VIP 肽**。(Bayraktar et al., 1997, Brain Res)
-- **VIP相关“去抑制”：** 其快速回路效应通常首先来自 GABA 对其他 GABA 能中间神经元的作用。若要归因于**VIP肽—VPAC受体**，需另有肽释放、受体阻断、遗传去除或适当药理对照。(Pi et al., 2013, Nature) (Harmar et al., 2012, Br J Pharmacol)
+- **VIP 神经肽：** 血管活性肠肽属于 VIP/PACAP 相关肽系统；经典 VIP 受体 **VPAC1/VPAC2** 属于代谢型 G 蛋白偶联受体。研究 VIP 肽及其受体时，不能直接替代研究 VIP⁺ 细胞的 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 能突触。(Harmar et al., 2012, Br J Pharmacol)
+- **VIP⁺ 中间神经元：** 指经 VIP 蛋白、Vip 基因转录本或遗传驱动工具识别的细胞群。在经典大鼠新皮层免疫共定位研究中，大多数 VIP 阳性细胞也有 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 标记；这支持其抑制性身份，但**不能仅靠同位标记证明一次细胞激活时究竟释放了多少 VIP 肽**。(Bayraktar et al., 1997, Brain Res)
+- **VIP相关“去抑制”：** 其快速回路效应通常首先来自 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 对其他 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 能中间神经元的作用。若要归因于**VIP肽—VPAC受体**，需另有肽释放、受体阻断、遗传去除或适当药理对照。(Pi et al., 2013, Nature) (Harmar et al., 2012, Br J Pharmacol)
 
 在 Obsidian 的知识关系中，**“VIP中间神经元”是细胞类型**；“VIP/血管活性肠肽”宜作为独立的**分子与递质**候选节点，不要把两者合并成一种分子。
 
@@ -43,7 +48,7 @@ tags:
 
 | 常见皮层类群 | 一种经典功能倾向 | 必须避免的过度概括 |
 | --- | --- | --- |
-| PV相关中间神经元 | 多数经典亚型以快速、较近胞体的 GABA 抑制影响时序 | “所有 PV 只能抑制锥体细胞，不能抑制 SST” |
+| PV相关中间神经元 | 多数经典亚型以快速、较近胞体的 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA\|GABA]] 抑制影响时序 | “所有 PV 只能抑制锥体细胞，不能抑制 SST” |
 | SST相关中间神经元 | 许多亚型靶向树突，也可抑制其他中间神经元 | “SST 全部等于 Martinotti 细胞” |
 | VIP相关中间神经元 | 部分 VIP 群体优先抑制 SST 等中间神经元 | “所有 VIP 都不接触锥体细胞，且只负责去抑制” |
 | 5-HT3aR相关非VIP细胞 | 可包含神经胶质样等具有不同靶区与放电表型的细胞 | “所有 5-HT3aR 阳性细胞都属于 VIP 群体” |
@@ -60,7 +65,7 @@ tags:
 
 ### 4. 胚胎来源和发育身份
 
-许多皮层 VIP 神经元属于\*\*尾侧神经节隆起（caudal ganglionic eminence, CGE）\*\*衍生的 GABA 能神经元，但 CGE 同时产生多个非 VIP 类群。命运追踪支持 CGE 产生多样的浅层抑制神经元，而其皮层层次定位还受出生后分层排序影响；因此“CGE来源＝VIP”与“VIP细胞一出生就具有成人连接模式”都不成立。(Miyoshi et al., 2010, J Neurosci) (Miyoshi & Fishell, 2011, Cereb Cortex)
+许多皮层 VIP 神经元属于\*\*尾侧神经节隆起（caudal ganglionic eminence, CGE）\*\*衍生的 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 能神经元，但 CGE 同时产生多个非 VIP 类群。命运追踪支持 CGE 产生多样的浅层抑制神经元，而其皮层层次定位还受出生后分层排序影响；因此“CGE来源＝VIP”与“VIP细胞一出生就具有成人连接模式”都不成立。(Miyoshi et al., 2010, J Neurosci) (Miyoshi & Fishell, 2011, Cereb Cortex)
 
 ### 5. 遗传工具与实际表达存在差距
 
@@ -76,11 +81,11 @@ tags:
 
 ### A. 经典VIP→SST→锥体细胞去抑制微回路
 
-局部实验支持典型 VIP–SST 通路中：VIP⁺ GABA 神经元抑制 SST⁺ 神经元，而 SST⁺ 细胞原本对锥体细胞施加抑制。因此当第二段 SST→锥体细胞的抑制因第一段输入而减小时，锥体细胞可能表现为去抑制。Pfeffer 等的连接图谱、Pi 等的细胞功能与奖惩信号、Lee 等的运动→躯体感觉皮层反馈提供了不同方法与行为情境下的支持。(Pfeffer et al., 2013, Nat Neurosci) (Pi et al., 2013, Nature) (Lee et al., 2013, Nat Neurosci)
+局部实验支持典型 VIP–SST 通路中：VIP⁺ [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 神经元抑制 SST⁺ 神经元，而 SST⁺ 细胞原本对锥体细胞施加抑制。因此当第二段 SST→锥体细胞的抑制因第一段输入而减小时，锥体细胞可能表现为去抑制。Pfeffer 等的连接图谱、Pi 等的细胞功能与奖惩信号、Lee 等的运动→躯体感觉皮层反馈提供了不同方法与行为情境下的支持。(Pfeffer et al., 2013, Nat Neurosci) (Pi et al., 2013, Nature) (Lee et al., 2013, Nat Neurosci)
 
 但需要明确**三个不同的可测量量**：
 
-1. **VIP→SST 的连接：** 测得 SST 的 GABA\_A 突触后电流、膜电位或放电降低，是对“连接存在及作用”的证据。
+1. **VIP→SST 的连接：** 测得 SST 的 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_A 突触后电流、膜电位或放电降低，是对“连接存在及作用”的证据。
 2. **SST→锥体的变化：** SST 输出下降不意味着其所有突触一定等幅减少，也不等于所有主细胞同步被解除抑制。
 3. **锥体细胞最终输出：** 其实际放电受到直接抑制、其他抑制细胞、兴奋性输入、背景状态和短时突触塑性的共同影响。
 
@@ -138,7 +143,7 @@ VIP 细胞可在一定条件下对真实视觉/听觉刺激发放，并非仅在
 
 CA1 的 VIP 细胞至少存在不同连接和活动群体。在小鼠觅食及目标导向奖励任务中，对 VIP 神经元的纵向钙成像与光遗传操纵表明它们与目标导向学习及锥体细胞群体活动重组有关。这是特定回路和任务的因果证据，不能将 VIP 直接描述成“生成所有位置细胞”的必要条件。(Turi et al., 2019, Neuron)
 
-2026 年小鼠虚拟现实奖励位置变换实验进一步区分了**位置细胞（place cells）**与相对于奖励位置活动的**奖励细胞（reward cells）**。VIP 群体的抑制/激活改变奖励细胞形成、目标相关表征和任务表现，而所测位置细胞数量与位置解码没有出现同方向的整体变化。这是对“VIP 去抑制普遍增加整个空间地图精度”的重要限制，也是一篇尚需独立重复的新近研究。(Dhanerawala et al., 2026, Curr Biol)
+2026 年小鼠虚拟现实奖励位置变换实验进一步区分了\*\*[[TBF-BS/ZH/02_研究对象与尺度轴/功能性神经元群体/位置细胞|位置细胞]]（place cells）**与相对于奖励位置活动的**奖励细胞（reward cells）\*\*。VIP 群体的抑制/激活改变奖励细胞形成、目标相关表征和任务表现，而所测位置细胞数量与位置解码没有出现同方向的整体变化。这是对“VIP 去抑制普遍增加整个空间地图精度”的重要限制，也是一篇尚需独立重复的新近研究。(Dhanerawala et al., 2026, Curr Biol)
 
 同在 2026 年，另一个 CA1 研究结合路径选择性电生理、光遗传、化学遗传与免疫染色发现：VIP 细胞既可向浅层和深层锥体细胞提供**直接抑制**，也可根据 CA3 Schaffer 侧支或内嗅皮层 temporoammonic 输入及主细胞亚层进行不同程度的**间接去抑制**。故“CA1 VIP 激活必然解除所有 CA1 主细胞抑制”不成立。(Iloun et al., 2026, J Physiol)
 
@@ -146,7 +151,7 @@ CA1 的 VIP 细胞至少存在不同连接和活动群体。在小鼠觅食及�
 
 在基底外侧杏仁核厌恶性条件学习中，VIP 神经元可在惩罚性显著事件期间被招募并抑制其他中间神经元，其活动还随事件预期变化；特定时间窗口的干预证明此回路与该范式的联想学习有关。(Krabbe et al., 2019, Nat Neurosci)
 
-2025 年的自由活动动物微型显微镜成像则观察到，杏仁核 VIP 与 SST 等抑制细胞在获取、表达及消退过程中发生**异质性群体重塑**：VIP 群体偏向显著外部事件，SST 群体还与内部状态变量相关。两项研究从不同角度提供互补证据，不能说“杏仁核 VIP 所有细胞都只表示恐惧预测误差”。(Favila et al., 2025, Nat Commun)
+2025 年的自由活动动物微型显微镜成像则观察到，[[TBF-BS/ZH/02_研究对象与尺度轴/脑区与核团/杏仁核|杏仁核]] VIP 与 SST 等抑制细胞在获取、表达及消退过程中发生**异质性群体重塑**：VIP 群体偏向显著外部事件，SST 群体还与内部状态变量相关。两项研究从不同角度提供互补证据，不能说“[[TBF-BS/ZH/02_研究对象与尺度轴/脑区与核团/杏仁核|杏仁核]] VIP 所有细胞都只表示恐惧预测误差”。(Favila et al., 2025, Nat Commun)
 
 ### K. 胚胎后成熟、神经发育障碍与疾病解释
 
@@ -158,13 +163,13 @@ CA1 的 VIP 细胞至少存在不同连接和活动群体。在小鼠觅食及�
 
 ### L. 神经肽释放、受体作用与血流的推断限制
 
-VIP 最初作为具有血管活性等作用的肽被识别，其 VPAC 受体的激活可产生慢性调制；然而**命名为“血管活性肠肽中间神经元”不表示每个相关脑电、血流或 BOLD 效应均由 VIP 肽直接释放造成**。主流 VIP–SST 光遗传/电生理证据多首先支持 GABA 能的局部抑制连接。若研究问题明确针对 VIP 肽，须另做肽释放量、受体亚型与细胞来源控制。(Harmar et al., 2012, Br J Pharmacol) (Bayraktar et al., 1997, Brain Res) (Pfeffer et al., 2013, Nat Neurosci)
+VIP 最初作为具有血管活性等作用的肽被识别，其 VPAC 受体的激活可产生慢性调制；然而**命名为“血管活性肠肽中间神经元”不表示每个相关脑电、血流或 BOLD 效应均由 VIP 肽直接释放造成**。主流 VIP–SST 光遗传/电生理证据多首先支持 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 能的局部抑制连接。若研究问题明确针对 VIP 肽，须另做肽释放量、受体亚型与细胞来源控制。(Harmar et al., 2012, Br J Pharmacol) (Bayraktar et al., 1997, Brain Res) (Pfeffer et al., 2013, Nat Neurosci)
 
 ## 关键研究与可重复性
 
 ### 证据链一：从分子标记到细胞类型
 
-早期免疫组化支持 VIP 与 GABA 共定位；胚胎命运追踪确认 CGE 来源的多样神经元谱系；VIP-Cre 的在位杂交/蛋白验证进一步确认其使用边界。转录组和 Patch-seq 则揭示同一 VIP 粗类内部具有可细分的亚型特征。**这是跨方法的相互支持，不应称为同一协议的完全独立复制。**(Bayraktar et al., 1997, Brain Res) (Miyoshi et al., 2010, J Neurosci) (Prönneke et al., 2015, Cereb Cortex) (Paul et al., 2017, Cell) (Tasic et al., 2018, Nature) (Gouwens et al., 2020, Cell)
+早期免疫组化支持 VIP 与 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 共定位；胚胎命运追踪确认 CGE 来源的多样神经元谱系；VIP-Cre 的在位杂交/蛋白验证进一步确认其使用边界。转录组和 Patch-seq 则揭示同一 VIP 粗类内部具有可细分的亚型特征。**这是跨方法的相互支持，不应称为同一协议的完全独立复制。**(Bayraktar et al., 1997, Brain Res) (Miyoshi et al., 2010, J Neurosci) (Prönneke et al., 2015, Cereb Cortex) (Paul et al., 2017, Cell) (Tasic et al., 2018, Nature) (Gouwens et al., 2020, Cell)
 
 此外，遗传驱动工具有自身选择性与发育表达历史问题；He 等 2016 年的交叉遗传工具论文附有后续 Erratum，核验时不能忽略修订记录。(Taniguchi et al., 2011, Neuron) (He et al., 2016, Neuron) (Machold & Rudy, 2024, Front Cell Neurosci)
 
@@ -196,7 +201,7 @@ VIP 特异性 ErbB4 发育干预与 Scn1a-Dravet 细胞特异干预支持某些�
 
 ## 当前较稳定的认识
 
-1. **VIP中间神经元通常是中枢 GABA 能抑制细胞中的异质性亚群，不能只凭 VIP 染色或单一 Cre 系确定完整细胞型身份。** 胚胎来源、层次、膜电和转录组均存在可研究的差异。(Bayraktar et al., 1997, Brain Res) (Prönneke et al., 2015, Cereb Cortex) (Paul et al., 2017, Cell) (Gouwens et al., 2020, Cell)
+1. **VIP中间神经元通常是中枢 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 能抑制细胞中的异质性亚群，不能只凭 VIP 染色或单一 Cre 系确定完整细胞型身份。** 胚胎来源、层次、膜电和转录组均存在可研究的差异。(Bayraktar et al., 1997, Brain Res) (Prönneke et al., 2015, Cereb Cortex) (Paul et al., 2017, Cell) (Gouwens et al., 2020, Cell)
 2. **VIP→SST 是部分皮层中得到多方法验证的常见抑制性连接，可以在适当条件下促成锥体细胞去抑制。** 它不排除 PV→SST 或 VIP→PV、VIP→锥体等其他连接，更不保证净输出方向恒定。(Pfeffer et al., 2013, Nat Neurosci) (Lee et al., 2013, Nat Neurosci) (Walker et al., 2016, Nat Commun) (Iloun et al., 2026, J Physiol)
 3. **VIP细胞活动与感觉、运动/觉醒、神经调质和反馈信号存在情境依赖联系。** 感觉刺激偏好及任务注意效应不能全部归为一个统一去抑制模型。(Fu et al., 2014, Cell) (Ibrahim et al., 2016, Neuron) (Millman et al., 2020, eLife) (Myers-Joseph et al., 2024, Neuron)
 4. **特定 VIP 回路能够因果性影响部分学习、可塑性与记忆任务。** 具体效应依脑区、行为范式、干预时间窗口和亚型而异。(Kamigaki & Dan, 2017, Nat Neurosci) (Williams & Holtmaat, 2019, Neuron) (Turi et al., 2019, Neuron) (Krabbe et al., 2019, Nat Neurosci)
@@ -204,7 +209,7 @@ VIP 特异性 ErbB4 发育干预与 Scn1a-Dravet 细胞特异干预支持某些�
 
 ## 争议与推断边界
 
-- **“VIP 是兴奋性神经元”是术语错误。** 典型皮层 VIP⁺ 神经元以 GABA 能方式抑制目标细胞；它们对锥体细胞产生的“兴奋效果”在经典回路中通常是**去抑制的间接结果**。(Bayraktar et al., 1997, Brain Res) (Pi et al., 2013, Nature)
+- **“VIP 是兴奋性神经元”是术语错误。** 典型皮层 VIP⁺ 神经元以 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 能方式抑制目标细胞；它们对锥体细胞产生的“兴奋效果”在经典回路中通常是**去抑制的间接结果**。(Bayraktar et al., 1997, Brain Res) (Pi et al., 2013, Nature)
 - **“VIP只抑制SST、不抑制锥体”不成立。** 最近 CA1 路径/亚层实验直接记录了 VIP→锥体抑制，并揭示同一 VIP 大类的净作用可随输入路径改变；皮层亚型直接抑制主细胞的更细分类仍需审查同行评议证据。(Iloun et al., 2026, J Physiol) (Dellal et al., 2025, bioRxiv)
 - **“PV负责输出控制、VIP只负责输入控制”的强二分受限。** 在特定 SST 放电干预实验中单个 PV 或 VIP 输入均足以改变后突触动作电位输出，尽管其单位突触特性不同。(Walker et al., 2016, Nat Commun) (Preuss et al., 2026, Commun Biol)
 - **VIP活动不能替代注意、奖赏或觉醒的专一指标。** 奖惩与跑动可招募 VIP，但某些跨模态声音输入抑制 VIP，特定跨模态注意任务的调节模式和 VIP 操纵模式也可以正交。(Pi et al., 2013, Nature) (Fu et al., 2014, Cell) (Ibrahim et al., 2016, Neuron) (Myers-Joseph et al., 2024, Neuron)
@@ -217,9 +222,9 @@ VIP 特异性 ErbB4 发育干预与 Scn1a-Dravet 细胞特异干预支持某些�
 
 ## 相关节点
 
-- **同属细胞类型：** PV中间神经元；SST中间神经元；Martinotti细胞；VIP/CR中间神经元；VIP/CCK中间神经元；锥体神经元；海马中间神经元。
-- **分子与递质：** VIP（血管活性肠肽）；GABA；GABA\_A受体；GABA\_B受体；VPAC1/VPAC2受体；PACAP；乙酰胆碱与烟碱型乙酰胆碱受体；5-HT3A受体；Calb2（Calretinin）；CCK；NRG1–ErbB4；SCN1A/Nav1.1。
-- **神经通路与网络：** VIP–SST去抑制微回路；兴奋—抑制平衡；神经调质；皮层反馈通路；运动皮层→躯体感觉皮层；前扣带→视觉皮层；丘脑POm→桶状皮层；海马CA1回路；杏仁核联想学习回路；中央执行网络。
+- **同属细胞类型：** [[TBF-BS/ZH/02_研究对象与尺度轴/细胞类型/PV中间神经元|PV中间神经元]]；[[TBF-BS/ZH/02_研究对象与尺度轴/细胞类型/SST中间神经元|SST中间神经元]]；Martinotti细胞；VIP/CR中间神经元；VIP/CCK中间神经元；[[TBF-BS/ZH/02_研究对象与尺度轴/细胞类型/锥体神经元|锥体神经元]]；海马中间神经元。
+- **分子与递质：** VIP（血管活性肠肽）；[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]；[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_A受体；[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_B受体；VPAC1/VPAC2受体；PACAP；乙酰胆碱与烟碱型乙酰胆碱受体；5-HT3A受体；Calb2（Calretinin）；CCK；NRG1–ErbB4；SCN1A/Nav1.1。
+- **神经通路与网络：** VIP–SST去抑制微回路；兴奋—抑制平衡；神经调质；皮层反馈通路；运动皮层→躯体感觉皮层；前扣带→[[TBF-BCI/ZH/知识节点/概念与原理/脑区与功能组织/视觉皮层|视觉皮层]]；丘脑POm→桶状皮层；海马CA1回路；杏仁核联想学习回路；[[TBF-BS/ZH/02_研究对象与尺度轴/神经通路与网络/中央执行网络|中央执行网络]]。
 - **科学问题与功能：** 增益控制；注意与情境依赖处理；感觉选择性；皮层LTP门控；工作记忆；位置细胞与奖励细胞；目标导向学习；恐惧学习和消退；神经发育疾病模型。
 - **跨尺度关系：** VIP 微回路可以成为解释局部视觉、注意和前额叶任务调节的候选机制，但**局部小鼠 VIP 干预不等于已经证明人类中央执行网络（CEN）等大尺度脑网络的总体因果生成机制**。
 
@@ -229,7 +234,7 @@ VIP 特异性 ErbB4 发育干预与 Scn1a-Dravet 细胞特异干预支持某些�
 
 | 正文引用 | 作者、年份与论文题名 | 期刊卷页／文章号 | DOI／永久链接 | 资料性质 | 主要支持与限制 |
 | --- | --- | --- | --- | --- | --- |
-| (Bayraktar et al., 1997, Brain Res) | Bayraktar, T. et al. (1997) — _Co-localization of vasoactive intestinal polypeptide, gamma-aminobutyric acid and choline acetyltransferase in neocortical interneurons of the adult rat_ | Brain Res 757: 209–217 | [10.1016/S0006-8993(97)00218-7](https://doi.org/10.1016/S0006-8993\(97\)00218-7) | 原始研究·免疫共定位 | 大鼠新皮层 VIP 标记细胞大多同时有 GABA 免疫信号；部分 ChAT 共表达不能据此推断实际乙酰胆碱共释放。 |
+| (Bayraktar et al., 1997, Brain Res) | Bayraktar, T. et al. (1997) — _Co-localization of vasoactive intestinal polypeptide, gamma-aminobutyric acid and choline acetyltransferase in neocortical interneurons of the adult rat_ | Brain Res 757: 209–217 | [10.1016/S0006-8993(97)00218-7](https://doi.org/10.1016/S0006-8993\(97\)00218-7) | 原始研究·免疫共定位 | 大鼠新皮层 VIP 标记细胞大多同时有 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA\|GABA]] 免疫信号；部分 ChAT 共表达不能据此推断实际乙酰胆碱共释放。 |
 | (Rudy et al., 2011, Dev Neurobiol) | Rudy, B. et al. (2011) — _Three groups of interneurons account for nearly 100% of neocortical GABAergic neurons_ | Dev Neurobiol 71: 45–61 | [10.1002/dneu.20853](https://doi.org/10.1002/dneu.20853) | 分类综述 | PV、SST、5HT3aR 大类分类主要建立于啮齿动物新皮层，VIP 属于 5HT3aR 相关细胞中的部分亚群。 |
 | (Tremblay et al., 2016, Neuron) | Tremblay, R., Lee, S. & Rudy, B. (2016) — _GABAergic Interneurons in the Neocortex: From Cellular Properties to Circuits_ | Neuron 91: 260–292 | [10.1016/j.neuron.2016.06.033](https://doi.org/10.1016/j.neuron.2016.06.033) | 领域综述 | 涵盖抑制性神经元的身份、连接与状态作用；非新的实验重复。 |
 | (Machold & Rudy, 2024, Front Cell Neurosci) | Machold, R. & Rudy, B. (2024) — _Genetic approaches to elucidating cortical and hippocampal GABAergic interneuron diversity_ | Front Cell Neurosci 18: 1414955 | [10.3389/fncel.2024.1414955](https://doi.org/10.3389/fncel.2024.1414955) | 方法与遗传工具综述 | 讨论 VIP 亚群、交叉遗传工具、品系及报告基因局限；不等同于证明所有标记对应完全功能纯净细胞。 |
@@ -251,7 +256,7 @@ VIP 特异性 ErbB4 发育干预与 Scn1a-Dravet 细胞特异干预支持某些�
 | (Cottam et al., 2013, J Neurosci) | Cottam, J. C. H., Smith, S. L. & Häusser, M. (2013) — _Target-Specific Effects of Somatostatin-Expressing Interneurons on Neocortical Visual Processing_ | J Neurosci 33: 19567–19578 | [10.1523/JNEUROSCI.2624-13.2013](https://doi.org/10.1523/JNEUROSCI.2624-13.2013) | 原始研究·抑制亚类靶点差异 | SST 对不同细胞的抑制效应不一致，VIP 回路净效应需依靶细胞和状态判断。 |
 | (Walker et al., 2016, Nat Commun) | Walker, F. et al. (2016) — _Parvalbumin- and vasoactive intestinal polypeptide-expressing neocortical interneurons impose differential inhibition on Martinotti cells_ | Nat Commun 7: 13664 | [10.1038/ncomms13664](https://doi.org/10.1038/ncomms13664) | 原始研究·配对记录/短时突触塑性 | 所测 PV→SST 与 VIP→SST 的单位连接动力学不同；主要是小鼠桶状皮层 Martinotti 亚群。 |
 | (Preuss et al., 2026, Commun Biol) | Preuss, F. et al. (2026) — _Cortical PV and VIP interneurons similarly influence SST neuron output despite distinct unitary properties_ | Commun Biol 9: 756 | [10.1038/s42003-026-10418-2](https://doi.org/10.1038/s42003-026-10418-2) | 原始研究·单位连接对 SST 放电输出 | 小鼠桶状皮层配对记录表明两类输入都能减少 SST 放电；不代表全脑同一空间计算。 |
-| (Karnani et al., 2016, Neuron) | Karnani, M. M. et al. (2016) — _Cooperative Subnetworks of Molecularly Similar Interneurons in Mouse Neocortex_ | Neuron 90: 86–100 | [10.1016/j.neuron.2016.02.037](https://doi.org/10.1016/j.neuron.2016.02.037) | 原始研究·群体协同与电/化学连接 | VIP/SST 细胞同类群体能出现协同活跃；并非每个同类细胞都以强直接 GABA 突触连接。 |
+| (Karnani et al., 2016, Neuron) | Karnani, M. M. et al. (2016) — _Cooperative Subnetworks of Molecularly Similar Interneurons in Mouse Neocortex_ | Neuron 90: 86–100 | [10.1016/j.neuron.2016.02.037](https://doi.org/10.1016/j.neuron.2016.02.037) | 原始研究·群体协同与电/化学连接 | VIP/SST 细胞同类群体能出现协同活跃；并非每个同类细胞都以强直接 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA\|GABA]] 突触连接。 |
 | (Karnani et al., 2016, J Neurosci) | Karnani, M. M. et al. (2016) — _Opening Holes in the Blanket of Inhibition: Localized Lateral Disinhibition by VIP Interneurons_ | J Neurosci 36: 3471–3480 | [10.1523/JNEUROSCI.3646-15.2016](https://doi.org/10.1523/JNEUROSCI.3646-15.2016) | 原始研究·在体单细胞双光子光遗传 | 局部 VIP 激活可产生空间限制的 SST 抑制；此处正向网络结果依空间和刺激条件。 |
 | (Jackson et al., 2016, J Neurophysiol) | Jackson, J. et al. (2016) — _VIP+ interneurons control neocortical activity across brain states_ | J Neurophysiol 115: 3008–3017 | [10.1152/jn.01124.2015](https://doi.org/10.1152/jn.01124.2015) | 原始研究·脑状态变化/双光子成像 | VIP 活动与状态变化有关，也可影响静息/活动时网络；不同脑状态与操作时点必须分开。 |
 | (Mesik et al., 2015, Front Neural Circuits) | Mesik, L. et al. (2015) — _Functional response properties of VIP-expressing inhibitory neurons in mouse visual and auditory cortex_ | Front Neural Circuits 9: 22 | [10.3389/fncir.2015.00022](https://doi.org/10.3389/fncir.2015.00022) | 原始研究·V1/A1 感觉生理 | 某些 VIP 视觉/听觉反应宽调谐，证明它们不是仅由“觉醒”驱动且对刺激毫无响应。 |
@@ -269,7 +274,7 @@ VIP 特异性 ErbB4 发育干预与 Scn1a-Dravet 细胞特异干预支持某些�
 | (Dhanerawala et al., 2026, Curr Biol) | Dhanerawala, Z. et al. (2026) — _VIP+ interneuron control of the hippocampal cognitive map_ | Curr Biol 36: 4399–4414.e9 | [10.1016/j.cub.2026.07.050](https://doi.org/10.1016/j.cub.2026.07.050) | 原始研究·虚拟现实奖励位置变更/光遗传 | 所测 VIP 操作影响 CA1 奖励细胞及任务行为、未同样改变位置细胞数和位置解码；尚缺独立重复。 |
 | (Iloun et al., 2026, J Physiol) | Iloun, P. et al. (2026) — _Sublayer- and pathway-specific control of CA1 input processing by VIP interneurons_ | J Physiol 604: 7890–7910 | [10.1113/JP291223](https://doi.org/10.1113/JP291223) | 原始研究·CA1 亚层/传入路径电生理 | VIP 可直接抑制锥体细胞，也能以路径/亚层依赖方式去抑制；不能简化为净激活。 |
 | (Batista-Brito et al., 2017, Neuron) | Batista-Brito, R. et al. (2017) — _Developmental Dysfunction of VIP Interneurons Impairs Cortical Circuits_ | Neuron 95: 884–895.e9 | [10.1016/j.neuron.2017.07.034](https://doi.org/10.1016/j.neuron.2017.07.034) | 原始研究·VIP 特异 ErbB4 发育干预 | 小鼠特定发育期改变 VIP 生理与感觉回路，成熟后行为缺陷不应解读为细胞死亡或临床因果。 |
-| (Goff et al., 2023, Cell Rep) | Goff, K. M. et al. (2023) — _VIP interneuron impairment promotes in vivo circuit dysfunction and autism-related behaviors in Dravet syndrome_ | Cell Rep 42: 112628 | [10.1016/j.celrep.2023.112628](https://doi.org/10.1016/j.celrep.2023.112628) | 原始研究·Scn1a 小鼠模型/细胞特异干预 | VIP 细胞选择性 Scn1a 缺失出现部分 ASD 相关行为但非完整癫痫表型；不能外推患者致病唯一原因。 |
+| (Goff et al., 2023, Cell Rep) | Goff, K. M. et al. (2023) — _VIP interneuron impairment promotes in vivo circuit dysfunction and autism-related behaviors in Dravet syndrome_ | Cell Rep 42: 112628 | [10.1016/j.celrep.2023.112628](https://doi.org/10.1016/j.celrep.2023.112628) | 原始研究·Scn1a [[TBF-BS/ZH/02_研究对象与尺度轴/研究对象与模型系统/小鼠模型\|小鼠模型]]/细胞特异干预 | VIP 细胞选择性 Scn1a 缺失出现部分 ASD 相关行为但非完整癫痫表型；不能外推患者致病唯一原因。 |
 | (Simacek et al., 2025, Acta Physiol) | Simacek, C. A. et al. (2025) — _Postnatal development of vasoactive intestinal polypeptide-expressing GABAergic interneurons in mouse somatosensory cortex_ | Acta Physiol 241: e14265 | [10.1111/apha.14265](https://doi.org/10.1111/apha.14265) | 原始研究·出生后膜电与突触输入发育 | 小鼠 vS1 的 VIP 细胞膜特性与兴抑输入随年龄变化；不同发育期的 E/I 定义不能任意跨实验比较。 |
 | (Dellal et al., 2025, bioRxiv) | Dellal, S. et al. (2025) — _Inhibitory and disinhibitory VIP IN-mediated circuits in neocortex_ | bioRxiv 2025.02.26.640383 (v2) | [10.1101/2025.02.26.640383](https://doi.org/10.1101/2025.02.26.640383) | 预印本·未经过期刊同行评议 | 小鼠 vS1 VIP/CR、VIP/CCK 等交叉标记分群提示存在直接抑制型与去抑制型；暂不能视为同行评议共识。 |
 

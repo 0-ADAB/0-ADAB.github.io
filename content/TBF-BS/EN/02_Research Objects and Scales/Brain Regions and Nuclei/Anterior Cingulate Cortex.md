@@ -158,7 +158,7 @@ A 2026 rodent model study also tested deep stimulation targeting social changes 
 - **Cellular and molecular mechanisms:** glutamatergic projection neurons, GABAergic interneurons, cholecystokinin (CCK), μ opioid receptor, Caᵥ1.2 calcium channel, Galntl6, neurotransmitters and synaptic plasticity.
 - **Research methods:** functional MRI (fMRI), resting-state functional connectivity, EEG / ERN, intracranial / single-unit recording, PET, optogenetics, chemogenetics, fiber tracing, deep brain stimulation, transcranial focused ultrasound, computational models.
 - **Clinical associations (not direct diagnosis):** chronic pain, treatment-resistant depression, obsessive-compulsive disorder, stress-related symptoms, white matter tract neuromodulation.
-- **Existing draft candidates pending review:** nucleus accumbens, hippocampus, dentate gyrus, primary visual cortex, inferior temporal cortex, and AMPA receptors were drafted in earlier rounds, but their real paths and publication status must be checked before establishing wikilinks.
+- **Related candidate nodes:** [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Nucleus Accumbens|nucleus accumbens]], hippocampus, [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Dentate Gyrus|dentate gyrus]], [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Primary Visual Cortex|primary visual cortex]], inferior temporal cortex, and AMPA receptors were drafted in earlier rounds; they are currently listed as plain text without wikilinks.
 
 ## Key Literature and Resources
 

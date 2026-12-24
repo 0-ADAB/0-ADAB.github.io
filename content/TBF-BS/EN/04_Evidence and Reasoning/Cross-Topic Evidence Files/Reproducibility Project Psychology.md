@@ -94,7 +94,7 @@ Whether a replication succeeded was better predicted by the **strength of the or
 ## What Cannot Be Inferred?
 
 1. **One cannot treat 36% as meaning "64% of psychology conclusions are false."** This number is the proportion significant under a specific criterion and in a specific sample; combined analysis and subjective judgment give 68% and 39%, with the differences arising entirely from criteria rather than data (Open Science Collaboration, 2015, Science).
-2. **One cannot extrapolate RP:P's estimate to other disciplines or other branches of psychology.** The sample is limited to three journals in 2008; neuroscience lacks a direct replication project of comparable scale, and the specific numbers cannot be transferred (see the published node "Reproducibility").
+2. **One cannot extrapolate RP:P's estimate to other disciplines or other branches of psychology.** The sample is limited to three journals in 2008; neuroscience lacks a direct replication project of comparable scale, and the specific numbers cannot be transferred (see the published node "[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]]").
 3. **One cannot treat Many Labs' "10/13 consistent replications" as evidence contradicting RP:P.** The two estimate different objects: the former is cross-sample robustness of the same effect, the latter is the performance of the literature as a whole under stringent replication.
 4. **One cannot treat the adoption of TOP Guidelines or registered reports as evidence that replication rates have improved.** These are normative measures whose effects require prospective validation (Nosek et al., 2015, Science).
 

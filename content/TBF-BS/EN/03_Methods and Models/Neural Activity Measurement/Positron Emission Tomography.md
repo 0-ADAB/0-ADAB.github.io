@@ -1,16 +1,21 @@
 ---
 publish: true
+type: method
+title: "Positron Emission Tomography"
+axis: Methods and Models
+category: "Neural Activity Measurement"
+core: false
+description: "Positron emission tomography (PET) uses positron-emitting radionuclide-labeled tracers and coincidence detection to reconstruct the in vivo distribution of radioactivity, enabling the study of brain metabolism, perfusion, molecular binding, and related pathology; the specific physiological meaning depends on the tracer and the quantitative model."
 aliases:
   - PET
   - Positron emission tomography
   - Positron emission tomographic imaging
   - Positron tomography
-title: Positron Emission Tomography
-description: Positron emission tomography (PET) uses positron-emitting radionuclide-labeled tracers and coincidence detection to reconstruct the in vivo distribution of radioactivity, enabling the study of brain metabolism, perfusion, molecular binding, and related pathology; the specific physiological meaning depends on the tracer and the quantitative model.
-created: 2026-11-29T03:59:07.297Z
 tags:
   - Type/Method
   - Layer/Observation
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Positron Emission Tomography
@@ -55,7 +60,7 @@ where $T_{1/2}$ is the physical half-life of the nuclide; real PET brain-tissue 
 | \[¹⁵O]H₂O and other ^15O labeling schemes | Different physiological quantities such as perfusion and oxygen utilization, requiring specific tracer combinations and models | Studies of regional cerebral blood flow and the blood flow–metabolism relationship | Perfusion is not oxidative metabolism, still less FDG glucose utilization (Fox & Raichle, 1986, PNAS) |
 | \[¹¹C]PiB / applicable ^18F-Aβ ligands | Brain binding associated with Aβ deposits recognizable by the tracer | Detection and study of AD-related Aβ pathology and specific clinical decisions | Aβ positivity alone does not explain all causes of cognitive symptoms, nor guarantee later dementia (Klunk et al., 2004, Ann Neurol; Clark et al., 2011, JAMA; Pike et al., 2007, Brain) |
 | \[¹⁸F]flortaucipir, \[¹⁸F]MK-6240 and other Tau ligands | Binding to specific pathological Tau conformations and nonspecific/off-target retention | Studies of AD-related Tau burden and spatial distribution | Ligands differ in specificity and off-target distribution; one cannot look only at "hot spots" or simply compare SUVRs (Schöll et al., 2016, Neuron; Gogola et al., 2022, J Nucl Med) |
-| \[¹¹C]raclopride and other receptor ligands | Ligand availability and competitive binding at specific receptor systems | Dopamine receptor studies, drug occupancy, pharmacological challenge | Changes in binding may mix receptor availability, endogenous ligand competition, and other kinetic changes (Volkow et al., 1994, Synapse; Laruelle, 2000, J Cereb Blood Flow Metab) |
+| \[¹¹C]raclopride and other receptor ligands | Ligand availability and competitive binding at specific receptor systems | [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/Dopamine\|Dopamine]] receptor studies, drug occupancy, pharmacological challenge | Changes in binding may mix receptor availability, endogenous ligand competition, and other kinetic changes (Volkow et al., 1994, Synapse; Laruelle, 2000, J Cereb Blood Flow Metab) |
 | \[¹¹C]UCB-J and other SV2A ligands | Binding related to the synaptic vesicle protein SV2A | Studies of in vivo synapse-related markers | The signal cannot be converted directly into an absolute synapse count without validation (Finnema et al., 2016, Sci Transl Med; Chen et al., 2018, JAMA Neurol) |
 | \[¹¹C]PBR28 and other TSPO ligands | TSPO-related binding, which can be affected by genotype and various cell states | Studies of some neuroinflammation-related processes | **Not a microglia-specific "inflammation meter"**; some ligands require handling of genetic binding classes (Owen et al., 2012, J Cereb Blood Flow Metab) |
 
@@ -321,7 +326,7 @@ The 2022 EANM guidelines for brain FDG-PET standardized patient preparation, tec
 | (Ossenkoppele et al., 2016, Brain) | Ossenkoppele R, Schonhaut DR, Schöll M, et al. (2016). Tau PET patterns mirror clinical and neuroanatomical variability in Alzheimer's disease. | Brain 139(5):1551–1567 | [DOI/Original entry](https://doi.org/10.1093/brain/aww027) | Independent clinical-phenotype–PET observational study | Tau PET patterns are associated with clinical phenotype differences; correlation and tracer physical limitations must be distinguished. |
 | (Schöll et al., 2016, Neuron) | Schöll M, Lockhart SN, Schonhaut DR, et al. (2016). PET Imaging of Tau Deposition in the Aging Human Brain. | Neuron 89(5):971–982 | [DOI/Original entry](https://doi.org/10.1016/j.neuron.2016.01.028) | Original human Tau PET study | Shows Tau-related radioactivity distribution associated with age and cognitive status; cannot avoid off-target binding and pathological validation. |
 | (Lammertsma, 2017, J Nucl Med) | Lammertsma AA. (2017). Forward to the Past: The Case for Quantitative PET Imaging. | J Nucl Med 58(7):1019–1024 | [DOI/Original entry](https://doi.org/10.2967/jnumed.116.188029) | Perspective/review on PET quantification methods | Argues for the respective applicability of dynamic quantification and simplified uptake ratios; SUV cannot be treated as a tracer kinetic parameter. |
-| (Chen et al., 2018, JAMA Neurol) | Chen MK, Mecca AP, Naganawa M, et al. (2018). Assessing Synaptic Density in Alzheimer Disease With Synaptic Vesicle Glycoprotein 2A Positron Emission Tomographic Imaging. | JAMA Neurol 75(10):1215–1224 | [DOI/Original entry](https://doi.org/10.1001/jamaneurol.2018.1836) | Original clinical SV2A case–control study | Reduced UCB-J binding in some regions of the AD sample; an SV2A-related index, not a direct measurement of synapse number. |
+| (Chen et al., 2018, JAMA Neurol) | Chen MK, Mecca AP, Naganawa M, et al. (2018). Assessing Synaptic Density in Alzheimer Disease With [[TBF-BS/EN/02_Research Objects and Scales/Subcellular Structures and Synapses/Synaptic Vesicle\|Synaptic Vesicle]] Glycoprotein 2A Positron Emission Tomographic Imaging. | JAMA Neurol 75(10):1215–1224 | [DOI/Original entry](https://doi.org/10.1001/jamaneurol.2018.1836) | Original clinical SV2A case–control study | Reduced UCB-J binding in some regions of the AD sample; an SV2A-related index, not a direct measurement of synapse number. |
 | (Dienel, 2019, Physiol Rev) | Dienel GA. (2019). Brain Glucose Metabolism: Integration of Energetics with Function. | Physiol Rev 99(1):949–1045 | [DOI/Original entry](https://doi.org/10.1152/physrev.00062.2017) | Systems physiology review / competing models | Both neurons and glia participate in glucose metabolism, and the specific substrate-transport mechanisms are debated; FDG cannot distinguish cellular sources by itself. |
 | (Rabinovici et al., 2019, JAMA) | Rabinovici GD, Gatsonis C, Apgar C, et al. (2019). Association of Amyloid Positron Emission Tomography With Subsequent Change in Clinical Management Among Medicare Beneficiaries With Mild Cognitive Impairment or Dementia. | JAMA 321(13):1286–1294 | [DOI/Original entry](https://doi.org/10.1001/jama.2019.2000) | IDEAS multicenter before–after observational study | Scan results were associated with subsequent changes in clinical management plans; the single-arm design cannot prove better long-term patient outcomes. |
 | (Fleisher et al., 2020, JAMA Neurol) | Fleisher AS, Pontecorvo MJ, Devous MD Sr, et al. (2020). Positron Emission Tomography Imaging With \[18F]flortaucipir and Postmortem Assessment of Alzheimer Disease Neuropathologic Changes. | JAMA Neurol 77(7):829–839 | [DOI/Original entry](https://doi.org/10.1001/jamaneurol.2020.0528) | Tau PET–postmortem pathology validation | Supports identifying certain AD tau pathology grades in specific cases and under specific reading rules; there was a 2023 figure/table erratum, and extrapolation to early disease stages is limited. |

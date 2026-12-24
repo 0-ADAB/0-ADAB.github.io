@@ -1,15 +1,21 @@
 ---
 publish: true
+type: concept
+title: "Drosophila Model"
+axis: Research Objects and Scales
+category: "Research Subjects and Model Systems"
+core: false
+description: "A model system that mainly takes Drosophila melanogaster as the research subject, using genetic manipulation, neural activity measurement, behavioral experiments, and connectome resources to study nervous system development and function, and to explore disease-related mechanisms under clearly defined species and experimental boundaries."
 aliases:
   - Drosophila melanogaster model
   - Drosophila animal model
   - Drosophila model
-title: Drosophila Model
-description: A model system that mainly takes Drosophila melanogaster as the research subject, using genetic manipulation, neural activity measurement, behavioral experiments, and connectome resources to study nervous system development and function, and to explore disease-related mechanisms under clearly defined species and experimental boundaries.
-created: 2026-11-29T02:00:46.538Z
+  - Drosophila melanogaster model
 tags:
   - Type/Concept
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Drosophila Model
@@ -133,7 +139,7 @@ However, flies lack many cellular and system-level conditions of human disease. 
 | Do directional signals fit a ring attractor model? | Central complex directional signals (Seelig & Jayaraman, 2015, Nature) | Ring-attractor-related perturbation experiments (Kim et al., 2017, Science) | Supports stable heading dynamics of specific neural groups; cannot be generalized to all spatial behavior |
 | Is the connectome close to a "whole system"? | Partial adult brain, larval brain, and adult whole-brain EM (Scheffer et al., 2020, eLife; Winding et al., 2023, Science; Dorkenwald et al., 2024, Nature) | Cross-connectome cell-type comparison and brain–nerve-cord extension (Schlegel et al., 2024, Nature; Bates et al., 2026, Nature) | Wiring coverage keeps improving, but the function of connections requires independent validation |
 | Can the connectome predict behavior-related function? | Algorithmic prediction of neurotransmitter class (Eckstein et al., 2024, Cell) | Computational models and partial in vivo functional validation (Shiu et al., 2024, Nature) | Has predictive power for some sensorimotor circuits; not a sufficient explanation of all behavior |
-| How can disease models avoid misjudgment? | α-synuclein, Tau, Aβ, ataxin-1 transgene phenotypes (Feany & Bender, 2000, Nature; Wittmann et al., 2001, Science; Iijima et al., 2004, PNAS; Fernandez-Funez et al., 2000, Nature) | Reproducibility limitations raised by dopamine-cell staining/counting methods (Drobysheva et al., 2008, J Histochem Cytochem) | Need to separate true degeneration, measurement bias, overexpression, and their relation to patient disease |
+| How can disease models avoid misjudgment? | α-synuclein, Tau, Aβ, ataxin-1 transgene phenotypes (Feany & Bender, 2000, Nature; Wittmann et al., 2001, Science; Iijima et al., 2004, PNAS; Fernandez-Funez et al., 2000, Nature) | [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility\|Reproducibility]] limitations raised by dopamine-cell staining/counting methods (Drobysheva et al., 2008, J Histochem Cytochem) | Need to separate true degeneration, measurement bias, overexpression, and their relation to patient disease |
 
 ### 2. "Replication" is not a single tier
 
@@ -238,7 +244,7 @@ Drosophila are generally not subject to the same experimental-animal regulatory 
 | Rhythms and sleep | (Konopka & Benzer, 1971, PNAS) | Konopka RJ, Benzer S. Clock mutants of Drosophila melanogaster | PNAS 68:2112–2116 (1971) | [DOI: 10.1073/pnas.68.9.2112](https://doi.org/10.1073/pnas.68.9.2112) | Original clock mutant study | per-related mutations alter eclosion and activity rhythms; cannot by itself derive all mammalian clock networks. |
 | Rhythms and sleep | (Hardin et al., 1990, Nature) | Hardin PE, Hall JC, Rosbash M. Feedback of the Drosophila period gene product on circadian cycling of its messenger RNA levels | Nature 343:536–540 (1990) | [DOI: 10.1038/343536a0](https://doi.org/10.1038/343536a0) | Original molecular rhythm mechanism | Important evidence for negative feedback of per expression; not a complete list of all clock components and circuits. |
 | Rhythms and sleep | (Hendricks et al., 2000, Neuron) | Hendricks JC, Finn SM, Panckeri KA, et al. Rest in Drosophila is a sleep-like state | Neuron 25:129–138 (2000) | [DOI: 10.1016/S0896-6273(00)80877-6](https://doi.org/10.1016/S0896-6273\(00\)80877-6) | Behavior and arousal threshold experiment | Quiescence accompanied by changes in arousal threshold and rebound; not human EEG sleep staging. |
-| Rhythms and sleep | (Shaw et al., 2000, Science) | Shaw PJ, Cirelli C, Greenspan RJ, Tononi G. Correlates of sleep and waking in Drosophila melanogaster | Science 287:1834–1837 (2000) | [DOI: 10.1126/science.287.5459.1834](https://doi.org/10.1126/science.287.5459.1834) | Sleep-like state study by an independent group | Arousal threshold, homeostasis, and pharmacological correlates support sleep-like behavior; prolonged quiescence cannot simply be assumed to be sleep. |
+| Rhythms and sleep | (Shaw et al., 2000, Science) | Shaw PJ, Cirelli C, Greenspan RJ, Tononi G. Correlates of sleep and waking in Drosophila melanogaster | Science 287:1834–1837 (2000) | [DOI: 10.1126/science.287.5459.1834](https://doi.org/10.1126/science.287.5459.1834) | Sleep-like state study by an independent group | [[TBF-BS/EN/02_Research Objects and Scales/Whole-Brain States and Physiological Processes/Arousal\|Arousal]] threshold, homeostasis, and pharmacological correlates support sleep-like behavior; prolonged quiescence cannot simply be assumed to be sleep. |
 | Navigation and connectome | (Seelig & Jayaraman, 2015, Nature) | Seelig JD, Jayaraman V. Neural dynamics for landmark orientation and angular path integration | Nature 521:186–191 (2015) | [DOI: 10.1038/nature14446](https://doi.org/10.1038/nature14446) | Original in vivo calcium imaging and navigation experiment | Central complex and heading-related population dynamics; experiments have fixed conditions and visual/motor constraints. |
 | Navigation and connectome | (Kim et al., 2017, Science) | Kim SS, Rouault H, Druckmann S, Jayaraman V. Ring attractor dynamics in the Drosophila central brain | Science 356:849–853 (2017) | [DOI: 10.1126/science.aal4835](https://doi.org/10.1126/science.aal4835) | Imaging and optogenetic circuit intervention | Evidence for ring attractor dynamics of angular representation; a mechanism under specific circuits and environmental conditions. |
 | Navigation and connectome | (Scheffer et al., 2020, eLife) | Scheffer LK, Xu CS, Januszewski M, et al. A connectome and analysis of the adult Drosophila central brain | eLife 9:e57443 (2020) | [DOI: 10.7554/eLife.57443](https://doi.org/10.7554/eLife.57443) | Partial adult brain EM connectome / resource | hemibrain high-resolution connection reconstruction; not a complete adult brain, nor a functional causal map. |

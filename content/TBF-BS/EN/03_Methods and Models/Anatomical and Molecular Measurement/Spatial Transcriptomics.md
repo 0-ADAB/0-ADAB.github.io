@@ -1,16 +1,21 @@
 ---
 publish: true
+type: method
+title: "Spatial Transcriptomics"
+axis: Methods and Models
+category: "Anatomical and Molecular Measurement"
+core: false
+description: "Measuring the spatial distribution of RNA while preserving tissue coordinates and morphological context as much as possible, used to study cell types, molecular states, and their spatial organization in brain tissue, but proximity and co-expression alone cannot prove functional connections between cells."
 aliases:
   - Spatial transcriptomics
   - Spatial RNA sequencing
   - spatial transcriptomics
   - spatially resolved transcriptomics
-title: Spatial Transcriptomics
-description: Measuring the spatial distribution of RNA while preserving tissue coordinates and morphological context as much as possible, used to study cell types, molecular states, and their spatial organization in brain tissue, but proximity and co-expression alone cannot prove functional connections between cells.
-created: 2026-11-29T04:09:16.566Z
 tags:
   - Type/Method
   - Layer/Observation
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Spatial Transcriptomics
@@ -117,7 +122,7 @@ Common neuroscience samples include mouse brain tissue sections, developing brai
 - **Technology:** actual platform version, gene set / panel used for analysis, spatial capture / imaging unit, readout limitations, and tissue coverage.
 - **QC:** spatial-location quality maps, tissue damage and outlier regions, local background, detected genes and signal intensity, exclusion criteria; do not give only a single global pass rate.
 - **Computation:** image registration, cell segmentation / deconvolution, source of the reference single-cell atlas, normalization, spatial statistics and neighborhood settings, parameter sensitivity.
-- **Reproducibility:** use biological samples as the basic unit of comparison; report within-section and between-sample variation, and attempt independent verification of key spatial patterns with another technology.
+- **[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]]:** use biological samples as the basic unit of comparison; report within-section and between-sample variation, and attempt independent verification of key spatial patterns with another technology.
 - **Inference:** state separately the actually measured RNA, model-predicted cell identities, and unverified communication / functional hypotheses. (You et al., 2024, Nat Methods; Totty et al., 2025, Nat Methods; Li et al., 2023, Nat Commun)
 
 ## Representative Experiments and Applications
@@ -137,7 +142,7 @@ Common neuroscience samples include mouse brain tissue sections, developing brai
 | **Primate transcript isoforms** | A new full-length single-cell spatial sequencing study resolved transcript isoform distributions in specific cell types and locations in primate brain. (Liu et al., 2026, Nat Methods) | A capability of a specific new protocol; not something all conventional 3′-biased spatial sequencing can yield full-length isoforms |
 | **Primate cortical RNA editing** | Used spatial RNA sequencing and a dedicated analysis framework to study A-to-I RNA editing associated with cortical layers and cell types in macaque cortex. (Chen et al., 2026, Nat Commun) | RNA editing site inference must exclude genomic variation and coverage effects; disease-related exploration in the study cannot be written as established etiology |
 
-**Reproducibility assessment:** spatial measurement of RNA location has been achieved by multiple technical systems and independent studies and is a relatively robust methodological capability; but whether the exact number of a cell subtype, the spatial domain boundaries of a brain region, or a candidate cell–communication relationship are strictly identical across platforms / species must be verified item by item and cannot be inferred directly from broad platform use. (Moffitt et al., 2018, Science; Yao et al., 2023, Nature; You et al., 2024, Nat Methods; Yuan et al., 2024, Nat Methods)
+**[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] assessment:** spatial measurement of RNA location has been achieved by multiple technical systems and independent studies and is a relatively robust methodological capability; but whether the exact number of a cell subtype, the spatial domain boundaries of a brain region, or a candidate cell–communication relationship are strictly identical across platforms / species must be verified item by item and cannot be inferred directly from broad platform use. (Moffitt et al., 2018, Science; Yao et al., 2023, Nature; You et al., 2024, Nat Methods; Yuan et al., 2024, Nat Methods)
 
 ## Relationships with Other Methods
 
@@ -145,10 +150,10 @@ Common neuroscience samples include mouse brain tissue sections, developing brai
 | --- | --- | --- |
 | **Single-cell RNA sequencing (scRNA-seq) and single-nucleus RNA sequencing (snRNA-seq)** | Generally more flexible transcriptome coverage and cell classification; spatial technology restores tissue addresses and can use reference atlases to aid mapping. (Biancalani et al., 2021, Nat Methods; Yao et al., 2023, Nature) | Matching sc/snRNA-seq reference categories to spatial signals is model inference; tissue dissociation and nuclear sampling introduce different biases |
 | **Conventional FISH, RNAscope-like targeted RNA in situ detection** | More focused independent localization checks for key spatially differential genes; high-throughput in situ methods are themselves an extension of FISH technology development. (Lubeck et al., 2014, Nat Methods; Chen et al., 2015, Science) | Targeted gene validation is insufficient to prove unbiased genome-wide accuracy |
-| **Immunohistochemistry, spatial proteomics** | Compare RNA and protein locations, cell morphology, and activation markers | mRNA and protein are not in one-to-one correspondence, nor can protein colocalization automatically be read as functional interaction |
+| **[[TBF-BS/EN/03_Methods and Models/Anatomical and Molecular Measurement/Immunohistochemistry\|Immunohistochemistry]], spatial proteomics** | Compare RNA and protein locations, cell morphology, and activation markers | mRNA and protein are not in one-to-one correspondence, nor can protein colocalization automatically be read as functional interaction |
 | **Neuronal morphological reconstruction, electron-microscopy connectomics** | Further test whether spatially adjacent cells form structural contacts and synapses | RNA maps lack complete cell-level axon / dendrite connectivity; EM also does not automatically provide activity strength |
 | **AAV viral vector tracing, monosynaptic rabies virus tracing** | Viral tracing delineates projections or candidate presynaptic inputs; spatial transcriptomics adds cell class and tissue microenvironment | Positive signals from RNA typing and from projection / synaptic tracing answer different questions; combining them also requires excluding vector / sampling biases |
-| **Optogenetics-assisted electrophysiology, in vivo calcium imaging, behavioral intervention** | Test whether localized cell populations have corresponding activity, synaptic effects, or behavioral causal functions | Spatial expression and cell adjacency alone are insufficient to prove synaptic direction, network dynamics, or causal necessity |
+| **[[TBF-BS/EN/03_Methods and Models/Causal Interventions/Optogenetics\|Optogenetics]]-assisted electrophysiology, in vivo calcium imaging, behavioral intervention** | Test whether localized cell populations have corresponding activity, synaptic effects, or behavioral causal functions | Spatial expression and cell adjacency alone are insufficient to prove synaptic direction, network dynamics, or causal necessity |
 | **Spatial multi-omics and long-read / full-length spatial transcriptomics** | Supplement protein, chromatin, transcript isoform, and other molecular layers. (Liu et al., 2020, Cell; Liu et al., 2026, Nat Methods) | Spatial precision, detection range, and statistical error must be reported separately for each modality |
 
 **Recommended evidence combination:** first use spatial transcriptomics to identify candidate brain regions / cell types and local expression patterns, then verify with independent in situ labeling and other structural, protein, or physiological measurements. When using viral tracing to test candidate projections / inputs and electrophysiology or intervention to test function, report what each method actually observes separately; do not automatically stack multiple indirect indicators into "causal mechanism confirmed". (Moffitt et al., 2018, Science; Zhang et al., 2023, Nature)

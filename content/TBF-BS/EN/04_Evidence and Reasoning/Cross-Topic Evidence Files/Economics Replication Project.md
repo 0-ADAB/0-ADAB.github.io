@@ -63,7 +63,7 @@ This node brings together direct replication evidence in economics and assessmen
 ## Which Scientific Claims Are Relevant?
 
 - **"Published effect sizes in experimental economics are systematically inflated"**: supported jointly by the two figures 61% and 66%; classified as **fairly certain**.
-- **"Reproducibility is higher in economics than in psychology"**: the apparent 61% vs. 36% difference is jointly affected by topic selection, journals, criteria, and design differences; classified as **a directional indication rather than a strict comparison**.
+- **"[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] is higher in economics than in psychology"**: the apparent 61% vs. 36% difference is jointly affected by topic selection, journals, criteria, and design differences; classified as **a directional indication rather than a strict comparison**.
 - **"Peers can anticipate reproducibility"**: supported by the prediction-market results; classified as **fairly certain**.
 
 ## Evidence Quality

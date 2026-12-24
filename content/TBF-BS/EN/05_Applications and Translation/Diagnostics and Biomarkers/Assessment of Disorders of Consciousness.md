@@ -1,16 +1,21 @@
 ---
 publish: true
+type: application
+title: "Assessment of Disorders of Consciousness"
+axis: Applications and Translation
+category: "Diagnostics and Biomarkers"
+core: false
+description: "In patients with acquired brain injury, judges arousal and consciousness-related capacities through serial standardized behavioral examinations and, where appropriate, multimodal evidence such as EEG and functional imaging, with cautious stratified diagnosis and prognosis communication."
 aliases:
   - Assessment of Consciousness States
   - Diagnosis of Disorders of Consciousness
   - DoC Assessment
   - Assessment of Disorders of Consciousness
-title: Assessment of Disorders of Consciousness
-description: In patients with acquired brain injury, judges arousal and consciousness-related capacities through serial standardized behavioral examinations and, where appropriate, multimodal evidence such as EEG and functional imaging, with cautious stratified diagnosis and prognosis communication.
-created: 2026-11-29T04:45:56.605Z
 tags:
   - Type/Application
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Assessment of disorders of consciousness
@@ -184,9 +189,9 @@ All of these issues can cause "good-looking detection rates" to diverge from the
 ## Related Nodes
 
 - **Scales and clinical states:** Coma, unresponsive wakefulness syndrome, minimally conscious state, locked-in syndrome, Coma Recovery Scale–Revised, Glasgow Coma Scale, FOUR score.
-- **Measurement methods:** Electroencephalography, task-based functional MRI, resting-state functional connectivity, FDG-PET, TMS–EEG, perturbation complexity index, sleep spindles.
+- **Measurement methods:** [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography|Electroencephalography]], task-based functional MRI, resting-state functional connectivity, FDG-PET, TMS–EEG, perturbation complexity index, sleep spindles.
 - **Core scientific propositions:** Neural correlates of consciousness, arousal and awareness, neuroplasticity, cognitive–motor dissociation, diagnostic accuracy, reproducibility, prognosis prediction.
-- **Applications and translation directions:** Neurocritical care, neurorehabilitation, motor brain–computer interface, bidirectional brain–computer interface, clinical decision support, neurodata ethics.
+- **Applications and translation directions:** Neurocritical care, neurorehabilitation, [[TBF-BS/EN/05_Applications and Translation/Neuroengineering/Motor Brain-Computer Interface|motor brain–computer interface]], [[TBF-BS/EN/05_Applications and Translation/Neuroengineering/Bidirectional Brain-Computer Interface|bidirectional brain–computer interface]], clinical decision support, neurodata ethics.
 
 Special note: the **FDG-PET (cerebral glucose metabolism)** mentioned in this node and the already-compiled **amyloid PET (β-amyloid pathology)** are completely different in tracer and clinical question; a "synonymous" or "interchangeable" relationship should not be established merely because both are PET (Stender et al., 2014, Lancet; Kondziella et al., 2020, Eur J Neurol).
 
@@ -224,7 +229,7 @@ Special note: the **FDG-PET (cerebral glucose metabolism)** mentioned in this no
 | `(Greer et al., 2023, Neurology)` | Greer DM et al. Pediatric and Adult Brain Death/Death by Neurologic Criteria Consensus Guideline | Neurology. 2023;101(24):1112–1132. | [Original entry](https://doi.org/10.1212/WNL.0000000000207740) | **Independent brain death determination guideline in a different domain:** Brain death / death by neurologic criteria and DoC diagnosis differ in objectives, procedures, and legal consequences; the formal version has subsequent clarifications and corrections. |
 | `(Bodien et al., 2024, N Engl J Med)` | Bodien YG et al. Cognitive Motor Dissociation in Disorders of Consciousness | N Engl J Med. 2024;391:598–608. | [Original entry](https://doi.org/10.1056/NEJMoa2400645) | **Six-center prospective convenience-sample study:** Of 353 people, 241 had no bedside command response, of whom 60 were EEG/fMRI positive; many behaviorally command-following individuals still tested negative, indicating a high false-negative risk. |
 | `(Carroll et al., 2025, Nat Med)` | Carroll EE et al. Sleep spindles as a predictor of cognitive motor dissociation and recovery of consciousness after acute brain injury | Nat Med. 2025;31:1578–1585. | [Original entry](https://doi.org/10.1038/s41591-025-03578-x) | **Prospective observational study in acute brain injury:** A 226-person study suggested that complete N2 sleep spindles were associated with CMD and recovery; not proof of active consciousness, nor a standalone threshold for withdrawing treatment. |
-| `(Laigaard et al., 2026, Eur J Neurol)` | Laigaard PP et al. Cognitive Motor Dissociation in Disorders of Consciousness: An Individual Participant Data Meta-Analysis | Eur J Neurol. 2026;33(8):e70713. | [Original entry](https://doi.org/10.1111/ene.70713) | **Individual participant data meta-analysis:** 56 studies, 1,248 participants; CMD detection varied with etiology and behavioral grouping, and the pooled detection rate cannot be interpreted as an unselected overall incidence. |
+| `(Laigaard et al., 2026, Eur J Neurol)` | Laigaard PP et al. Cognitive Motor Dissociation in Disorders of Consciousness: An Individual Participant Data [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Meta-Analysis\|Meta-Analysis]] | Eur J Neurol. 2026;33(8):e70713. | [Original entry](https://doi.org/10.1111/ene.70713) | **Individual participant data meta-analysis:** 56 studies, 1,248 participants; CMD detection varied with etiology and behavioral grouping, and the pooled detection rate cannot be interpreted as an unselected overall incidence. |
 
 **Relatively stable understanding:** Behavioral assessment must be standardized and repeated when feasible; a single negative behavioral examination cannot exclude covert consciousness; in some individuals without behavioral command responses, task-based EEG/fMRI can reveal voluntary command-related brain activity; etiology and arousal state affect detection; multimodal results should be interpreted jointly (Giacino et al., 2004, Arch Phys Med Rehabil; Wannez et al., 2017, Ann Neurol; Giacino et al., 2018, Neurology; Kondziella et al., 2020, Eur J Neurol; Bodien et al., 2024, N Engl J Med; Laigaard et al., 2026, Eur J Neurol).
 

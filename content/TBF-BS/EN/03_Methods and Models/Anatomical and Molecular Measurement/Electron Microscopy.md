@@ -1,15 +1,21 @@
 ---
 publish: true
+type: method
+title: "Electron Microscopy"
+axis: Methods and Models
+category: "Anatomical and Molecular Measurement"
+core: false
+description: "A family of measurement techniques that use the interaction of an electron beam with a sample to generate nanoscale structural images, studying the ultrastructure of neural cells, synaptic morphology, and candidate structural connections obtained through three-dimensional reconstruction."
 aliases:
-  - Electron microscopy
-  - Electron microscope
-  - EM
-title: Electron Microscopy
-description: A family of measurement techniques that use the interaction of an electron beam with a sample to generate nanoscale structural images, studying the ultrastructure of neural cells, synaptic morphology, and candidate structural connections obtained through three-dimensional reconstruction.
-created: 2026-11-29T04:17:11.463Z
+  - "Electron microscopy"
+  - "Electron microscope"
+  - "Electron microscopy"
+  - "EM"
 tags:
   - Type/Method
   - Layer/Observation
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Electron Microscopy
@@ -238,7 +244,7 @@ Januszewski et al. previously proposed flood-filling network segmentation; Buhma
 | **Neural tracing** | Dyes, AAV, or other tracers provide information on the origin, termination, and cell-type selectivity of long-range axons | Tracer positivity alone cannot determine each chemical synapse; a local EM synaptic map may not cover an entire long-range projection |
 | **AAV viral vector tracing** | Provides genetic conditional labeling and projection restriction, which can be correlated with pre-EM fluorescence localization | Conventional AAV is not a naturally transsynaptic tool for EM synapse determination |
 | **CLEM: correlative light and electron microscopy** | Links fluorescent identity and in vivo experimental records to ultrastructure in the same sample or a corresponding registrable area | Registration errors and identity mismatches from different preparations must be verified separately |
-| **Optogenetics / patch-clamp electrophysiology** | Tests whether a structural circuit produces functional synaptic responses under defined stimulation and cell conditions | Current amplitude correlates with, but is not equivalent to, structural synapse number, and tissue-slice conditions can affect functional readouts |
+| **[[TBF-BS/EN/03_Methods and Models/Causal Interventions/Optogenetics\|Optogenetics]] / patch-clamp electrophysiology** | Tests whether a structural circuit produces functional synaptic responses under defined stimulation and cell conditions | Current amplitude correlates with, but is not equivalent to, structural synapse number, and tissue-slice conditions can affect functional readouts |
 | **In vivo calcium imaging / functional imaging** | Labels cellular responses to stimuli and behavioral conditions, which can later be registered with part of an EM atlas | Calcium signals are proxies of activity; fixed EM itself contains no continuous functional time series |
 | **Single-cell RNA sequencing / spatial transcriptomics** | Provides clues to cell type, gene expression, and molecular identity, helping analyze connection types | RNA profiles do not directly describe genuine ultrastructural synapses between cells; EM appearance does not necessarily imply transmitter gene expression |
 | **Immuno-EM / array tomography** | Adds molecular localization of specific proteins within limited structural regions | Antibody specificity, epitope preservation, and localization error determine whether a density can be assigned to a particular molecule |
@@ -255,7 +261,7 @@ Januszewski et al. previously proposed flood-filling network segmentation; Buhma
 - **Previously related method nodes:** neural tracing, AAV viral vector tracing, tissue clearing and light-sheet imaging, single-cell RNA sequencing.
 - **Structure and scale:** synapse, presynaptic active zone, postsynaptic density, synaptic vesicle, dendritic spine, myelin, mitochondrion, structural connectome, neuronal morphological reconstruction.
 - **Data processing and evidence:** brain-region segmentation, three-dimensional image registration, deep-learning neuron segmentation, manual proofreading, synapse identification, data version management, false positives and false negatives, reproducibility, measurement validity.
-- **Cross-evidence associations:** AMPA receptor, functional connectivity, optogenetics, patch clamp, in vivo calcium imaging, correlation and causation.
+- **Cross-evidence associations:** AMPA receptor, functional connectivity, optogenetics, patch clamp, in vivo calcium imaging, [[TBF-BS/EN/04_Evidence and Reasoning/Types of Inference/Correlation and Causation|correlation and causation]].
 
 ## References
 

@@ -1,15 +1,20 @@
 ---
 publish: true
+type: question
+title: "How Do Synaptic Vesicles Mediate Quantal Release"
+axis: Scientific Question
+category: "Synaptic Transmission and Plasticity"
+core: false
+description: "Explains how chemical synapses generate discrete transmitter release events through vesicle fusion, and how calcium signaling, the fusion machinery, release sites, and vesicle recycling regulate quantal number and amplitude."
 aliases:
-  - Mechanism of quantal neurotransmitter release
-  - Quantal release from synaptic vesicles
-  - Quantal neurotransmitter release
-title: How Do Synaptic Vesicles Mediate Quantal Release
-description: Explains how chemical synapses generate discrete transmitter release events through vesicle fusion, and how calcium signaling, the fusion machinery, release sites, and vesicle recycling regulate quantal number and amplitude.
-created: 2026-11-28T19:30:33.869Z
+  - "Mechanism of quantal neurotransmitter release"
+  - "Quantal release from synaptic vesicles"
+  - "Quantal neurotransmitter release"
 tags:
   - Type/Scientific Question
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # How Do Synaptic Vesicles Mediate Quantal Release
@@ -95,7 +100,7 @@ These formulas are experimental statistical models, not claims that every biolog
 
 **Claim.** Even if all release events use vesicles as the elementary unit, one action potential can release multiple vesicles from multiple release sites; at some locations **multivesicular release near the same functional site** can occur. This phenomenon can regulate the local peak glutamate concentration and receptor occupancy.
 
-**Key evidence.** Cultured hippocampus, cerebellar climbing fiber–Purkinje cell synapses, and hippocampal Schaffer collateral–CA1 synapses have each provided electrophysiological/pharmacological inferences of multivesicular release; quick freezing in mouse hippocampus also observed multiple fusion events at the same active zone. A 2025 cryo-electron tomography study again observed multi-fusion structures (Tong & Jahr, 1994, Neuron; Wadiche & Jahr, 2001, Neuron; Christie & Jahr, 2006, J Neurosci; Kusick et al., 2020, Nat Neurosci; Kroll et al., 2025, Nat Commun).
+**Key evidence.** Cultured hippocampus, cerebellar climbing fiber–Purkinje cell synapses, and hippocampal Schaffer collateral–[[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/CA1|CA1]] synapses have each provided electrophysiological/pharmacological inferences of multivesicular release; quick freezing in mouse hippocampus also observed multiple fusion events at the same active zone. A 2025 cryo-electron tomography study again observed multi-fusion structures (Tong & Jahr, 1994, Neuron; Wadiche & Jahr, 2001, Neuron; Christie & Jahr, 2006, J Neurosci; Kusick et al., 2020, Nat Neurosci; Kroll et al., 2025, Nat Commun).
 
 **Alternative explanations and controls.** Low-affinity antagonists are sensitive to peak glutamate concentration, but spillover from neighboring synapses, transmission distance, receptor saturation, and differing release-site density can also change pharmacological readouts; one must combine low-stimulus/single-synapse localization, structural and control experiments, and cannot judge multivesicular release from a single EPSC amplitude alone (Wadiche & Jahr, 2001, Neuron; Christie & Jahr, 2006, J Neurosci; Tang et al., 2016, Nature).
 
@@ -150,12 +155,12 @@ These formulas are experimental statistical models, not claims that every biolog
 | Ca²⁺ cooperativity and active-zone coupling regulate evoked release | **Strong** | cross-system support from neuromuscular junction/calyx of Held and RIM genetics; specific exponents and distances are not universal (Dodge & Rahamimoff, 1967, J Physiol; Schneggenburger & Neher, 2000, Nature; Kaeser et al., 2011, Cell; Han et al., 2011, Neuron) |
 | SNARE is the central machinery for fast fusion | **Strong** | supported by multiple methods: biochemical, structural, reconstitution, and genetic; "SNARE alone can mediate synchronous release in vivo" does not hold (Söllner et al., 1993, Nature; Sutton et al., 1998, Nature; Weber et al., 1998, Cell; Schoch et al., 2001, Science) |
 | Docking, functional RRP, and priming are fully synonymous | **Should not be asserted generally** | a 2014 study showed a significant association in the same preparation; RRP and docking criteria differ in other systems, and docking can be rapidly reversed (Rosenmund & Stevens, 1996, Neuron; Imig et al., 2014, Neuron; Kusick et al., 2020, Nat Neurosci) |
-| At most one vesicle is released per synapse per action potential | **Clear counterexamples exist** | multivesicular release observed/inferred in cultured hippocampus, cerebellum, CA1, and at the EM structural level (Tong & Jahr, 1994, Neuron; Wadiche & Jahr, 2001, Neuron; Christie & Jahr, 2006, J Neurosci; Kusick et al., 2020, Nat Neurosci; Kroll et al., 2025, Nat Commun) |
+| At most one vesicle is released per synapse per action potential | **Clear counterexamples exist** | multivesicular release observed/inferred in cultured hippocampus, cerebellum, [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/CA1\|CA1]], and at the EM structural level (Tong & Jahr, 1994, Neuron; Wadiche & Jahr, 2001, Neuron; Christie & Jahr, 2006, J Neurosci; Kusick et al., 2020, Nat Neurosci; Kroll et al., 2025, Nat Commun) |
 | Spontaneous and evoked vesicle pools are completely isolated | **Insufficient evidence to generalize** | multiple studies show preference or separation, but shared VAMP/Syt/Complexin pathways and condition dependence limit absolutization (Sara et al., 2005, Neuron; Fredj & Burrone, 2009, Nat Neurosci; Schoch et al., 2001, Science; Wang et al., 2025, PLOS Biol) |
 | kiss-and-run or full-collapse is the only universal retrieval mode | **Neither can claim exclusivity** | different probes and time resolutions support different pathways; the new 2025 structural pathways await replication and cross-validation with functional data (Aravanis et al., 2003, Nature; Gandhi & Stevens, 2003, Nature; Watanabe et al., 2013, Nature; Tao et al., 2025, Science; Kroll et al., 2025, Nat Commun) |
 | 2025 fusion pore structural classifications correspond strictly one-to-one with each transmitter quantum | **Direct matching remains to be established** | cryo-ET morphological snapshots cannot simultaneously and precisely quantify molecules released per single fusion pore and single postsynaptic current (Tao et al., 2025, Science; Kroll et al., 2025, Nat Commun) |
 
-**Reproducibility and methodological limitations must be made explicit:**
+**[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] and methodological limitations must be made explicit:**
 
 - **Independence of evidence.** 1950s electrophysiology, 1970s morphology, 1990s–2000s genetics/reconstitution, and 2010s–2025 quick-freezing and nanostructure data form a cross-method chain; multiple microscopic readouts within the same paper cannot mechanically be counted as multiple independent laboratory replications.
 - **Identifiability of current statistics.** `n`, `p`, and `q` are often highly coupled; using only mean/CV/failure cannot automatically and uniquely determine the true number of release sites. One should check recording thresholds, receptor silence, crosstalk, nonlinearity, and electrode access resistance.
@@ -213,7 +218,7 @@ These formulas are experimental statistical models, not claims that every biolog
 | (Aravanis et al., 2003, Nature) | Aravanis AM; Pyle JL; Tsien RW. _Single synaptic vesicles fusing transiently and successively without loss of identity_ | Nature 423:643–647 (2003) | [DOI](https://doi.org/10.1038/nature01686) | Original single-vesicle optical imaging | supports transient pore opening and repeated release under some conditions; optical probes have interpretive limitations |
 | (Gandhi & Stevens, 2003, Nature) | Gandhi SP; Stevens CF. _Three modes of synaptic vesicular recycling revealed by single-vesicle imaging_ | Nature 423:607–613 (2003) | [DOI](https://doi.org/10.1038/nature01677) | Original single-vesicle imaging | retrieval signals at different timescales; the pH response alone cannot uniquely identify fusion pore geometry |
 | (Sara et al., 2005, Neuron) | Sara Y; Virmani T; Deák F; Liu X; Kavalali ET. _An isolated pool of vesicles recycles at rest and drives spontaneous neurotransmission_ | Neuron 45:563–573 (2005) | [DOI](https://doi.org/10.1016/j.neuron.2004.12.056) | Original multi-probe experiment | reported partial separation of spontaneous and evoked release vesicle pools; tracer selectivity affects interpretation |
-| (Christie & Jahr, 2006, J Neurosci) | Christie JM; Jahr CE. _Multivesicular release at Schaffer collateral–CA1 hippocampal synapses_ | J Neurosci 26:210–216 (2006) | [DOI](https://doi.org/10.1523/JNEUROSCI.4307-05.2006) | Original brain-slice pharmacology/electrophysiology | SC–CA1 synapses can release multiple vesicles at specific release probabilities; must distinguish sites from the whole synapse |
+| (Christie & Jahr, 2006, J Neurosci) | Christie JM; Jahr CE. _Multivesicular release at Schaffer collateral–[[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/CA1\|CA1]] hippocampal synapses_ | J Neurosci 26:210–216 (2006) | [DOI](https://doi.org/10.1523/JNEUROSCI.4307-05.2006) | Original brain-slice pharmacology/electrophysiology | SC–[[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/CA1\|CA1]] synapses can release multiple vesicles at specific release probabilities; must distinguish sites from the whole synapse |
 | (Xue et al., 2008, PNAS) | Xue M; Stradomska A; Chen H; et al.. _Complexins facilitate neurotransmitter release at excitatory and inhibitory synapses in mammalian central nervous system_ | PNAS 105:7875–7880 (2008) | [DOI](https://doi.org/10.1073/pnas.0803012105) | Original genetics/electrophysiology | Complexin has a facilitatory role at the mammalian synapses tested; does not exclude an inhibitory component in specific states |
 | (Fredj & Burrone, 2009, Nat Neurosci) | Ben Fredj N; Burrone J. _A resting pool of vesicles is responsible for spontaneous vesicle fusion at the synapse_ | Nat Neurosci 12:751–758 (2009) | [DOI](https://doi.org/10.1038/nn.2317) | Original labeling imaging | differentiation of spontaneous release from the active vesicle pool; "complete isolation" is not universal across experiments |
 | (Kaeser et al., 2011, Cell) | Kaeser PS; Deng L; Wang Y; et al.. _RIM proteins tether Ca2+ channels to presynaptic active zones via a direct PDZ-domain interaction_ | Cell 144:282–295 (2011) | [DOI](https://doi.org/10.1016/j.cell.2010.12.029) | Original biochemistry/conditional genetics | RIM regulates both Ca²⁺ channel localization and priming; causal variables cannot be seen only from total Ca²⁺ flux |

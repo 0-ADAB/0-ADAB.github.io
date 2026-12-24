@@ -1,15 +1,20 @@
 ---
 publish: true
+type: concept
+title: "Histamine"
+axis: Research Objects and Scales
+category: "Molecules and Neurotransmitters"
+core: false
+description: "Histamine is an endogenous biogenic amine produced by the decarboxylation of histidine; it can serve as a hypothalamic neuromodulator and a peripheral local mediator, and through H1–H4 receptors it participates in arousal, gastric acid secretion, and immune-inflammatory processes."
 aliases:
   - Histamine
   - histamine
-  - HA
-title: Histamine
-description: Histamine is an endogenous biogenic amine produced by the decarboxylation of histidine; it can serve as a hypothalamic neuromodulator and a peripheral local mediator, and through H1–H4 receptors it participates in arousal, gastric acid secretion, and immune-inflammatory processes.
-created: 2026-11-29T02:41:12.922Z
+  - "HA"
 tags:
   - Type/Concept
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Histamine
@@ -61,9 +66,9 @@ This table describes **typical signaling preferences**; the unified excitatory o
 **Posterior hypothalamic TMN histaminergic neurons → broad projections to cortex/thalamus/other arousal-promoting regions → H1/H2/H3-related cellular and synaptic modulation → changes in arousal state and information processing** can serve as an interpretive framework, but "the necessity of a single brain region/receptor for a behavior" within it must be tested separately with intervention experiments. (Panula et al., 1984, PNAS; Haas & Panula, 2003, Nat Rev Neurosci; Haas et al., 2008, Physiol Rev; Yoshikawa et al., 2021, Br J Pharmacol)
 
 - **Orexin/histamine interaction:** In 2001, two groups of brain slice studies separately found that orexin/hypocretin can directly excite TMN histaminergic neurons, supporting functional connectivity between arousal-promoting systems, but **not all symptoms of narcolepsy are caused solely by histamine deficiency**. (Eriksson et al., 2001, J Neurosci; Bayer et al., 2001, Eur J Neurosci; Dauvilliers, 2019, Sleep)
-- **Arousal-promoting and sleep-suppressing circuits:** A 2014 optogenetic release study supported feedback between the TMN and the ventrolateral preoptic area (VLPO); a 2017 functional study of preoptic GABA neurons projecting to the TMN complemented the circuit from the sleep-promoting side. These are complementary causal experiments at different nodes, not sufficient proof that "all sleep is controlled by a single switch." (Williams et al., 2014, J Neurosci; Chung et al., 2017, Nature)
+- **[[TBF-BS/EN/02_Research Objects and Scales/Whole-Brain States and Physiological Processes/Arousal|Arousal]]-promoting and sleep-suppressing circuits:** A 2014 optogenetic release study supported feedback between the TMN and the ventrolateral preoptic area (VLPO); a 2017 functional study of preoptic [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA|GABA]] neurons projecting to the TMN complemented the circuit from the sleep-promoting side. These are complementary causal experiments at different nodes, not sufficient proof that "all sleep is controlled by a single switch." (Williams et al., 2014, J Neurosci; Chung et al., 2017, Nature)
 - **Key negative result:** In 2002, Hdc-deficient mice did **not necessarily show a significantly reduced total amount of baseline spontaneous wakefulness across the whole day**, but had defects in arousal stability near novel environments or light–dark transitions. Therefore "without brain histamine one cannot be awake at all" does not match the experimental results. (Parmentier et al., 2002, J Neurosci)
-- **Acting together with other neuromodulators:** Circuits involving orexin, GABA, acetylcholine, norepinephrine, dopamine, and serotonin interact with histamine; a pharmacological intervention that changes only one transmitter may affect multiple behavioral measures through the network. (Haas & Panula, 2003, Nat Rev Neurosci; Haas et al., 2008, Physiol Rev; Panula & Nuutinen, 2013, Nat Rev Neurosci; Yoshikawa et al., 2021, Br J Pharmacol)
+- **Acting together with other neuromodulators:** Circuits involving orexin, [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA|GABA]], acetylcholine, norepinephrine, dopamine, and serotonin interact with histamine; a pharmacological intervention that changes only one transmitter may affect multiple behavioral measures through the network. (Haas & Panula, 2003, Nat Rev Neurosci; Haas et al., 2008, Physiol Rev; Panula & Nuutinen, 2013, Nat Rev Neurosci; Yoshikawa et al., 2021, Br J Pharmacol)
 
 ### 4. Human brain observations and the boundaries of "multimodal correspondence"
 
@@ -95,7 +100,7 @@ This table describes **typical signaling preferences**; the unified excitatory o
 | **Immune pathways and emergency boundaries** | MRGPRX2 non-IgE mast cell activation (McNeil et al., 2015, Nature) | Urticaria guideline (Zuberbier et al., 2022, Allergy), WAO anaphylaxis guideline (Cardona et al., 2020, World Allergy Organ J) | Histamine is part of a multi-mediator network; antihistamines do not replace emergency epinephrine |
 | **Rare genetic association** | Familial HDC truncating variant co-segregating with Tourette (Ercan-Sencicek et al., 2010, N Engl J Med) | 2013 neural network review proposing supplementary evidence (Panula & Nuutinen, 2013, Nat Rev Neurosci) | There are genetic mechanistic clues for specific families; cannot be generalized to "histamine deficiency" |
 
-**Reproducibility wording:** Compatible effects in two brain slice studies can be called cross-study support; gene knockout and PET provide different levels of causal or occupancy evidence, but cannot be treated as replicated trials showing that "a treatment is already effective in humans." The primary endpoints, study populations, safety, and official prescribing information of clinical RCTs must be retained separately. (Parmentier et al., 2002, J Neurosci; Eriksson et al., 2001, J Neurosci; Bayer et al., 2001, Eur J Neurosci; Martins et al., 2026, Nat Ment Health; Yanai et al., 1995, Br J Pharmacol; Dauvilliers et al., 2013, Lancet Neurol; Szakacs et al., 2017, Lancet Neurol; Dauvilliers et al., 2023, Lancet Neurol; US National Library of Medicine / DailyMed, 2026, DailyMed（NLM/FDA）; Murata et al., 2015, J Dermatol; Werfel et al., 2019, J Allergy Clin Immunol)
+**[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] wording:** Compatible effects in two brain slice studies can be called cross-study support; gene knockout and PET provide different levels of causal or occupancy evidence, but cannot be treated as replicated trials showing that "a treatment is already effective in humans." The primary endpoints, study populations, safety, and official prescribing information of clinical RCTs must be retained separately. (Parmentier et al., 2002, J Neurosci; Eriksson et al., 2001, J Neurosci; Bayer et al., 2001, Eur J Neurosci; Martins et al., 2026, Nat Ment Health; Yanai et al., 1995, Br J Pharmacol; Dauvilliers et al., 2013, Lancet Neurol; Szakacs et al., 2017, Lancet Neurol; Dauvilliers et al., 2023, Lancet Neurol; US National Library of Medicine / DailyMed, 2026, DailyMed（NLM/FDA）; Murata et al., 2015, J Dermatol; Werfel et al., 2019, J Allergy Clin Immunol)
 
 ## Currently Relatively Stable Knowledge
 
@@ -123,7 +128,7 @@ This table describes **typical signaling preferences**; the unified excitatory o
 ## Related Nodes
 
 - **Molecules and metabolism:** L-histidine, histidine decarboxylase (HDC), histamine N-methyltransferase (HNMT), diamine oxidase (DAO/AOC1), VMAT2, histamine H1 receptor, H2 receptor, H3 receptor, H4 receptor.
-- **Neural networks:** tuberomammillary nucleus (TMN), hypothalamus, orexin/hypocretin, sleep–wake regulation, VLPO, preoptic area, cortical arousal, acetylcholine, GABA, norepinephrine, serotonin, dopamine.
+- **Neural networks:** tuberomammillary nucleus (TMN), hypothalamus, orexin/hypocretin, sleep–wake regulation, VLPO, preoptic area, cortical arousal, acetylcholine, [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA|GABA]], norepinephrine, serotonin, dopamine.
 - **Peripheral physiology/immunity:** mast cells, basophils, eosinophils, gastrointestinal ECL cells, gastric acid secretion, IgE–FcεRI, MRGPRX2, urticaria, anaphylaxis, atopic dermatitis, food-related adverse reactions.
 - **Methods and translation:** receptor PET, quantification of histamine metabolites, sleep EEG/EMG, optogenetics, Hdc gene knockout, pitolisant, H1 antihistamines, H2 receptor blockers, randomized controlled trials, placebo-controlled food challenge.
 
@@ -168,8 +173,8 @@ This table describes **typical signaling preferences**; the unified excitatory o
 | (Bayer et al., 2001, Eur J Neurosci) | Bayer L, et al. (2001). Orexins (hypocretins) directly excite tuberomammillary neurons | Eur J Neurosci 14:1571–1575 | [Original entry](https://doi.org/10.1046/j.0953-816x.2001.01777.x) | Independent original electrophysiology. **Support and limitations:** different research groups support orexin excitation of the TMN; cannot directly infer patient efficacy. | — |
 | (Eriksson et al., 2001, J Neurosci) | Eriksson KS, et al. (2001). Orexin/Hypocretin Excites the Histaminergic Neurons of the Tuberomammillary Nucleus | J Neurosci 21:9273–9279 | [Original entry](https://doi.org/10.1523/JNEUROSCI.21-23-09273.2001) | Original slice electrophysiology. **Support and limitations:** orexin can directly excite the histaminergic neurons examined, suggesting sleep–wake system connectivity. | — |
 | (Parmentier et al., 2002, J Neurosci) | Parmentier R, et al. (2002). Anatomical, Physiological, and Pharmacological Characteristics of Histidine Decarboxylase Knock-Out Mice: Evidence for the Role of Brain Histamine in Behavioral and Sleep–Wake Control | J Neurosci 22:7695–7711 | [Original entry](https://doi.org/10.1523/JNEUROSCI.22-17-07695.2002) | Original Hdc knockout/EEG/behavior. **Support and limitations:** maintenance of arousal is context-dependent; total daily spontaneous wakefulness can be largely preserved while arousal in novel environments is impaired. | — |
-| (Williams et al., 2014, J Neurosci) | Williams RH, et al. (2014). Optogenetic-Mediated Release of Histamine Reveals Distal and Autoregulatory Mechanisms for Controlling Arousal | J Neurosci 34:6023–6029 | [Original entry](https://doi.org/10.1523/JNEUROSCI.4838-13.2014) | Original optogenetic/brain slice paired circuit study. **Support and limitations:** histamine feedback and disinhibition in the TMN/VLPO; this study is mainly at the in vitro circuit level. | — |
-| (Chung et al., 2017, Nature) | Chung S, et al. (2017). Identification of preoptic sleep neurons using retrograde labelling and gene profiling | Nature 545:477–481 | [Original entry](https://doi.org/10.1038/nature22350) | Original circuit tracing/optogenetics/omics. **Support and limitations:** POA GABA neurons projecting to the TMN have a sleep-promoting effect; not equivalent to all TMN cells being histaminergic. | — |
+| (Williams et al., 2014, J Neurosci) | Williams RH, et al. (2014). Optogenetic-Mediated Release of Histamine Reveals Distal and Autoregulatory Mechanisms for Controlling [[TBF-BS/EN/02_Research Objects and Scales/Whole-Brain States and Physiological Processes/Arousal\|Arousal]] | J Neurosci 34:6023–6029 | [Original entry](https://doi.org/10.1523/JNEUROSCI.4838-13.2014) | Original optogenetic/brain slice paired circuit study. **Support and limitations:** histamine feedback and disinhibition in the TMN/VLPO; this study is mainly at the in vitro circuit level. | — |
+| (Chung et al., 2017, Nature) | Chung S, et al. (2017). Identification of preoptic sleep neurons using retrograde labelling and gene profiling | Nature 545:477–481 | [Original entry](https://doi.org/10.1038/nature22350) | Original circuit tracing/optogenetics/omics. **Support and limitations:** POA [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA\|GABA]] neurons projecting to the TMN have a sleep-promoting effect; not equivalent to all TMN cells being histaminergic. | — |
 | (Yoshikawa et al., 2021, Br J Pharmacol) | Yoshikawa T, Nakamura T, Yanai K (2021). Histaminergic neurons in the tuberomammillary nucleus as a control centre for wakefulness | Br J Pharmacol 178:750–769 | [Original entry](https://doi.org/10.1111/bph.15220) | Sleep–wake mechanism review. **Support and limitations:** integration of histaminergic TMN circuits, chemical/optogenetic techniques, and arousal evidence. | — |
 | (Martins et al., 2026, Nat Ment Health) | Martins D, et al. (2026). Mapping histamine pathway networks in the human brain across cognition and psychiatric disorders | Nat Ment Health 4:816–828 | [Original entry](https://doi.org/10.1038/s44220-026-00637-1) | Original multimodal integration of public human data. **Support and limitations:** cross-data correlations among transcriptome, PET, and structural changes in psychiatric disorders; not causal proof that histamine causes disease. | — |
 

@@ -1,15 +1,21 @@
 ---
 publish: true
+type: method
+title: "Immunohistochemistry"
+axis: Methods and Models
+category: "Anatomical and Molecular Measurement"
+core: false
+description: "A method that uses antibodies validated under the conditions of application to recognize antigen epitopes in tissue, combined with chromogenic or fluorescence imaging, to localize and compare protein-related signals in cells and tissue."
 aliases:
-  - Immunohistochemistry
-  - IHC
-  - Tissue Immunofluorescence
-title: Immunohistochemistry
-description: A method that uses antibodies validated under the conditions of application to recognize antigen epitopes in tissue, combined with chromogenic or fluorescence imaging, to localize and compare protein-related signals in cells and tissue.
-created: 2026-11-29T04:06:56.621Z
+  - "Immunohistochemistry"
+  - "IHC"
+  - "Immunohistochemistry"
+  - "Tissue Immunofluorescence"
 tags:
   - Type/Method
   - Layer/Observation
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Immunohistochemistry
@@ -242,7 +248,7 @@ Chitsaz and colleagues developed batch-processable multiplex immunofluorescence 
 | **Neural tracing, AAV viral vector tracing** | Tracing defines projection direction; IHC supplies the molecular identity of traced cells | Double positivity does not directly prove synaptic or functional connections |
 | **Electron microscopy / correlative light and electron microscopy** | Examines candidate cellular contacts and subcellular ultrastructure | IF spatial proximity cannot directly substitute for nanometer-scale synaptic confirmation |
 | **Proteomics / Western blot** | Helps check protein identity, relative abundance, and anomalous antibody results | Homogenates lack single-cell spatial localization and may also have epitope and detection biases |
-| **Optogenetics / patch clamp / in vivo calcium imaging** | Tests functional interpretations of activity markers from real-time signals and interventions | IEG positivity and immediate electrophysiological activity are not the same readout |
+| **[[TBF-BS/EN/03_Methods and Models/Causal Interventions/Optogenetics\|Optogenetics]] / patch clamp / in vivo calcium imaging** | Tests functional interpretations of activity markers from real-time signals and interventions | IEG positivity and immediate electrophysiological activity are not the same readout |
 | **Cell-type genetic reporters and knockout** | Validates antibody recognition or cell identity | Reporter systems themselves also have expression and manipulation biases |
 | **CyCIF, CODEX and other multiplex protein imaging** | Expands the number of comparable markers on the same tissue | Cross-round registration, antigen loss, and batch effects must be controlled |
 | **Fiji, CellProfiler, QuPath, Cellpose, mViSE** | Provide computational methods from pixels to cell / region statistics | No algorithm can compensate for undetected antigens or a failed primary antibody validation |
@@ -256,7 +262,7 @@ Chitsaz and colleagues developed batch-processable multiplex immunofluorescence 
 - **Adjacent methods already discussed**: single-cell RNA sequencing, tissue clearing and light-sheet imaging, neural tracing, AAV viral vector tracing, electron microscopy.
 - **Technical subtopics that can be split out**: antibody validation, tissue immunofluorescence, antigen retrieval, immunochromogenesis, TSA signal amplification, multiplex immunohistochemistry, cyclic immunofluorescence, immunoelectron microscopy, design-based stereology.
 - **Common molecules and indicators**: NeuN / RBFOX3, GFAP, Iba1, TMEM119, c-Fos, TH, MBP, MAP2, PSD-95, synaptophysin, AMPA receptor.
-- **Measurement and evidence themes**: cell markers, protein abundance, spatial colocalization, epitope accessibility, autofluorescence, tissue processing artifacts, false positives and false negatives, reproducibility, correlation and causation.
+- **Measurement and evidence themes**: cell markers, protein abundance, spatial colocalization, epitope accessibility, autofluorescence, tissue processing artifacts, false positives and false negatives, reproducibility, [[TBF-BS/EN/04_Evidence and Reasoning/Types of Inference/Correlation and Causation|correlation and causation]].
 
 ## References
 
@@ -279,7 +285,7 @@ Chitsaz and colleagues developed batch-processable multiplex immunofluorescence 
 | `(Jost & Waters, 2019, J Cell Biol)` | Jost AP-T, Waters JC (2019). Designing a rigorous microscopy experiment: Validating methods and avoiding bias. | J Cell Biol 218:1452–1466 | [DOI](https://doi.org/10.1083/jcb.201812109) | Review of microscopy experiment quality | Argues for acquisition, blinding, and method validation; not a performance evaluation of a specific brain primary antibody. |
 | `(Mullen et al., 1992, Development)` | Mullen RJ, Buck CR, Smith AM (1992). NeuN, a neuronal specific nuclear protein in vertebrates. | Development 116:201–211 | [DOI](https://doi.org/10.1242/dev.116.1.201) | Original NeuN marker study | Most mature neurons are positive, with negative exceptions such as Purkinje cells documented. |
 | `(Kim et al., 2009, J Biol Chem)` | Kim KK, Adelstein RS, Kawamoto S (2009). Identification of neuronal nuclei (NeuN) as Fox-3, a new member of the Fox-1 gene family of splicing factors. | J Biol Chem 284:31052–31061 | [DOI](https://doi.org/10.1074/jbc.M109.052969) | Original study of NeuN antigen identity | Identifies RBFOX3 / Fox-3; does not guarantee detectability in all tissue states. |
-| `(Ito et al., 1998, Brain Res Mol Brain Res)` | Ito D, Imai Y, Ohsawa K, et al. (1998). Microglia-specific localisation of a novel calcium binding protein, Iba1. | Brain Res Mol Brain Res 57:1–9 | [DOI](https://doi.org/10.1016/S0169-328X\(98\)00040-0) | Original microglial marker study | Supports Iba1 labeling in the brain; cannot exclude expression in infiltrating myeloid cells. |
+| `(Ito et al., 1998, Brain Res Mol Brain Res)` | Ito D, Imai Y, Ohsawa K, et al. (1998). [[TBF-BS/EN/02_Research Objects and Scales/Cell Types/Microglia\|Microglia]]-specific localisation of a novel calcium binding protein, Iba1. | Brain Res Mol Brain Res 57:1–9 | [DOI](https://doi.org/10.1016/S0169-328X\(98\)00040-0) | Original microglial marker study | Supports Iba1 labeling in the brain; cannot exclude expression in infiltrating myeloid cells. |
 | `(Bennett et al., 2016, PNAS)` | Bennett ML, Bennett FC, Liddelow SA, et al. (2016). New tools for studying microglia in the mouse and human CNS. | PNAS 113:E1738–E1746 | [DOI](https://doi.org/10.1073/pnas.1525528113) | Original study of microglial identity tools | TMEM119 and related markers can supplement cell-origin determination, still subject to state and species limitations. |
 | `(Escartin et al., 2021, Nat Neurosci)` | Escartin C, Galea E, Lakatos A, et al. (2021). Reactive astrocyte nomenclature, definitions, and future directions. | Nat Neurosci 24:312–325 | [DOI](https://doi.org/10.1038/s41593-020-00783-4) | Expert consensus on astrocytes | GFAP and morphology alone are insufficient to determine reactive states; multiple indicators are advocated. |
 | `(Sagar et al., 1988, Science)` | Sagar SM, Sharp FR, Curran T (1988). Expression of c-fos protein in brain: metabolic mapping at the cellular level. | Science 240:1328–1331 | [DOI](https://doi.org/10.1126/science.3131879) | Original c-Fos neural stimulation study | An activity-related historical signal, not a real-time action potential measurement. |

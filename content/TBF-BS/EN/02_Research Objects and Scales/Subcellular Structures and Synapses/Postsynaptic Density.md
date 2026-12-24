@@ -1,17 +1,22 @@
 ---
 publish: true
+type: concept
+title: "Postsynaptic Density"
+axis: Research Objects and Scales
+category: "Subcellular Structures and Synapses"
+core: false
+description: "The postsynaptic density (PSD) is a dynamic molecular organization beneath the postsynaptic membrane of most glutamatergic excitatory synapses, enriched in receptors, scaffolds, and signaling proteins; its structure supports synaptic transmission and plasticity."
 aliases:
-  - Postsynaptic density material
-  - Postsynaptic density
-  - Postsynaptic dense zone
-  - postsynaptic density
-  - PSD
-title: Postsynaptic Density
-description: The postsynaptic density (PSD) is a dynamic molecular organization beneath the postsynaptic membrane of most glutamatergic excitatory synapses, enriched in receptors, scaffolds, and signaling proteins; its structure supports synaptic transmission and plasticity.
-created: 2026-11-28T19:37:03.353Z
+  - "Postsynaptic density material"
+  - "Postsynaptic density"
+  - "Postsynaptic dense zone"
+  - "postsynaptic density"
+  - "PSD"
 tags:
   - Type/Concept
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Postsynaptic Density
@@ -73,7 +78,7 @@ But PSD-95 **should not be written as the sole receptor anchor**. PSD-93, SAP102
 
 AMPAR synaptic localization can be indirectly linked to PSD-95 through the C-terminal PDZ-binding motif of the TARP auxiliary subunit stargazin (γ-2). Intervention/complementation experiments support that this interaction changes the number of synaptic AMPARs, showing the PSD scaffold is not a static base "only responsible for NMDARs" (Schnell et al., 2002, PNAS).
 
-In some neuronal models, CaMKII phosphorylation of stargazin can increase the transient immobilization of mobile membrane AMPARs at synapses; the contribution of different MAGUKs to recruitment also changes across maturation. **"Total membrane AMPAR number" differs from "number of AMPARs inside the synapse," the latter more directly determining the relevant synaptic current** (Opazo et al., 2010, Neuron; Elias et al., 2006, Neuron).
+In some neuronal models, [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/CaMKII|CaMKII]] phosphorylation of stargazin can increase the transient immobilization of mobile membrane AMPARs at synapses; the contribution of different MAGUKs to recruitment also changes across maturation. **"Total membrane AMPAR number" differs from "number of AMPARs inside the synapse," the latter more directly determining the relevant synaptic current** (Opazo et al., 2010, Neuron; Elias et al., 2006, Neuron).
 
 ### 4. The GKAP–Shank–Homer scaffold extending into the cytoplasm
 
@@ -85,7 +90,7 @@ In some neuronal models, CaMKII phosphorylation of stargazin can increase the tr
 
 **SynGAP** is a RasGAP that can bind PSD95/SAP102 and alter small-GTPase-related signaling. Single-spine LTP imaging and genetic/biochemical interventions show that after stimulation SynGAP can rapidly disperse from its enriched region in spines under certain conditions, associated with Ras activation, AMPAR recruitment, and spine-head enlargement (Kim et al., 1998, Neuron; Araki et al., 2015, Neuron).
 
-CaMKII is one important node of synaptic Ca²⁺ signaling, but from Ca²⁺ influx through NMDARs to PSD molecular rearrangement, not all conditions follow the same sortable "linear reaction." During single-spine LTP, actin reorganization, Homer, PSD-95, receptor trapping, and stable PSD expansion may occur in different time windows; seeing spine-head enlargement first does not mean PSD95 has grown proportionally (Bosch et al., 2014, Neuron; Meyer et al., 2014, Neuron).
+[[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/CaMKII|CaMKII]] is one important node of synaptic Ca²⁺ signaling, but from Ca²⁺ influx through NMDARs to PSD molecular rearrangement, not all conditions follow the same sortable "linear reaction." During single-spine LTP, actin reorganization, Homer, PSD-95, receptor trapping, and stable PSD expansion may occur in different time windows; seeing spine-head enlargement first does not mean PSD95 has grown proportionally (Bosch et al., 2014, Neuron; Meyer et al., 2014, Neuron).
 
 ### 6. Trans-synaptic adhesion and "nanocolumn" alignment
 
@@ -187,7 +192,7 @@ Currently there is strong convergent support across labs and methods for "the PS
 
 - **Components and neighboring structures:** chemical synapse, dendritic spine, postsynaptic membrane, postsynaptic density material, presynaptic active zone, axon terminal, synaptic cleft, excitatory synapse, inhibitory synapse.
 - **Receptors and scaffolds:** AMPA receptor, NMDA receptor, PSD-95/DLG4, PSD-93/DLG2, SAP102/DLG3, SAP97/DLG1, GKAP/SAPAP, Shank, Homer, TARP/stargazin, Neuroligin-1, Neurexin, MAGI-2.
-- **Signaling mechanisms:** SynGAP, Ras signaling, CaMKII, palmitoylation, ubiquitination, actin remodeling, receptor lateral diffusion, liquid–liquid phase separation, synaptic molecular condensates, long-term potentiation (LTP), long-term depression (LTD), homeostatic synaptic scaling.
+- **Signaling mechanisms:** SynGAP, Ras signaling, [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/CaMKII|CaMKII]], palmitoylation, ubiquitination, actin remodeling, receptor lateral diffusion, liquid–liquid phase separation, synaptic molecular condensates, long-term potentiation (LTP), long-term depression (LTD), homeostatic synaptic scaling.
 - **Research methods and evidence:** proteomics, PSD fractions, electron tomography (ET), cryo-focused ion beam (cryo-FIB), cryo-ET, PALM/STORM, single-particle tracking, two-photon glutamate uncaging, in vivo endogenous protein labeling, protein interactions, functional rescue, structure–function inference, reproducibility.
 - **Associations and disease candidates:** SHANK3-related neurodevelopmental disorders, SYNGAP1-related disorders, synaptopathy, circuit plasticity, animal-model extrapolation. These are knowledge-classification relations only and do not constitute diagnosis or a sufficient condition for any disease.
 
@@ -219,9 +224,9 @@ Currently there is strong convergent support across labs and methods for "the PS
 | `(Sheng & Hoogenraad, 2007, Annu Rev Biochem)` | Sheng M, Hoogenraad CC. The postsynaptic architecture of excitatory synapses: a more quantitative view. | Annu Rev Biochem 76:823–847 | [10.1146/annurev.biochem.76.060805.160029](https://doi.org/10.1146/annurev.biochem.76.060805.160029) | Classic comprehensive review | Organizes evidence on PSD layering, scaffolds, copy number, and proteome; not new experimental replication. |
 | `(Chen et al., 2008, PNAS)` | Chen X, Winters C, Azzam R, et al. Organization of the core structure of the postsynaptic density. | PNAS 105(11):4453–4458 | [10.1073/pnas.0800897105](https://doi.org/10.1073/pnas.0800897105) | Original research / EM tomography and immunogold labeling | Observed membrane-perpendicular filamentous structures associated with PSD-95; sample and imaging resolution limit precise molecular assignment. |
 | `(Elias et al., 2008, PNAS)` | Elias GM, Elias LAB, Apostolides PF, Kriegstein AR, Nicoll RA. Differential trafficking of AMPA and NMDA receptors by SAP102 and PSD-95 underlies synapse development. | PNAS 105(52):20953–20958 | [10.1073/pnas.0811025106](https://doi.org/10.1073/pnas.0811025106) | Original research / in vivo electroporation, developmental electrophysiology | SAP102 in early and PSD-95 in late receptor recruitment play different roles; depends on the developmental window and test system. |
-| `(Carlisle et al., 2008, J Physiol)` | Carlisle HJ, Fink AE, Grant SGN, O'Dell TJ. Opposing effects of PSD-93 and PSD-95 on long-term potentiation and spike timing-dependent plasticity. | J Physiol 586(24):5885–5900 | [10.1113/jphysiol.2008.163469](https://doi.org/10.1113/jphysiol.2008.163469) | Original research / mouse genetics and multiple stimulation paradigms | PSD-93 and PSD-95 are not equivalent for CA1 plasticity; MAGUK functions cannot be unified. |
+| `(Carlisle et al., 2008, J Physiol)` | Carlisle HJ, Fink AE, Grant SGN, O'Dell TJ. Opposing effects of PSD-93 and PSD-95 on long-term potentiation and spike timing-dependent plasticity. | J Physiol 586(24):5885–5900 | [10.1113/jphysiol.2008.163469](https://doi.org/10.1113/jphysiol.2008.163469) | Original research / mouse genetics and multiple stimulation paradigms | PSD-93 and PSD-95 are not equivalent for [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/CA1\|CA1]] plasticity; MAGUK functions cannot be unified. |
 | `(Noritake et al., 2009, J Cell Biol)` | Noritake J, Fukata Y, Iwanaga T, et al. Mobile DHHC palmitoylating enzyme mediates activity-sensitive synaptic targeting of PSD-95. | J Cell Biol 186(1):147–160 | [10.1083/jcb.200903101](https://doi.org/10.1083/jcb.200903101) | Original research / DHHC2 manipulation and imaging | DHHC2 regulates PSD-95 palmitoylation and localization in response to activity; specific cultured neuron conditions. |
-| `(Opazo et al., 2010, Neuron)` | Opazo P, Labrecque S, Tigaret CM, et al. CaMKII triggers the diffusional trapping of surface AMPARs through phosphorylation of stargazin. | Neuron 67(2):239–252 | [10.1016/j.neuron.2010.06.007](https://doi.org/10.1016/j.neuron.2010.06.007) | Original research / single-particle tracking, phosphorylation intervention | The CaMKII–stargazin–PDZ complex regulates AMPAR surface trapping; not every form of plasticity requires the same route. |
+| `(Opazo et al., 2010, Neuron)` | Opazo P, Labrecque S, Tigaret CM, et al. [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/CaMKII\|CaMKII]] triggers the diffusional trapping of surface AMPARs through phosphorylation of stargazin. | Neuron 67(2):239–252 | [10.1016/j.neuron.2010.06.007](https://doi.org/10.1016/j.neuron.2010.06.007) | Original research / single-particle tracking, phosphorylation intervention | The [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/CaMKII\|CaMKII]]–stargazin–PDZ complex regulates AMPAR surface trapping; not every form of plasticity requires the same route. |
 | `(Chen et al., 2011, J Neurosci)` | Chen X, Nelson CD, Li X, et al. PSD-95 is required to sustain the molecular organization of the postsynaptic density. | J Neurosci 31(17):6329–6338 | [10.1523/JNEUROSCI.5968-10.2011](https://doi.org/10.1523/JNEUROSCI.5968-10.2011) | Original research / RNAi, electron tomography | PSD95 knockdown accompanies loss of PSD protein network patches and reduced putative AMPAR structures; molecular assignment has morphological inference components. |
 | `(Sun & Turrigiano, 2011, J Neurosci)` | Sun Q, Turrigiano GG. PSD-95 and PSD-93 play critical but distinct roles in synaptic scaling up and down. | J Neurosci 31(18):6800–6808 | [10.1523/JNEUROSCI.5616-10.2011](https://doi.org/10.1523/JNEUROSCI.5616-10.2011) | Original research / homeostatic scaling and scaffold intervention | PSD95/PSD93 differ for up- and down-scaling; changing PSD95 level alone is not sufficient to drive scaling. |
 | `(Peça et al., 2011, Nature)` | Peça J, Feliciano C, Ting JT, et al. Shank3 mutant mice display autistic-like behaviours and striatal dysfunction. | Nature 472:437–442 | [10.1038/nature09965](https://doi.org/10.1038/nature09965) | Original research / mouse genetics, striatal synapses and behavior | Shank3 variants can cause specific circuit and behavioral abnormalities; cannot directly explain all human autism. |

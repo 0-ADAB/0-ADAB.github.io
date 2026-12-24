@@ -1,14 +1,20 @@
 ---
 publish: true
+type: concept
+title: "Rat Model"
+axis: Research Objects and Scales
+category: "Research Subjects and Model Systems"
+core: false
+description: "Using the laboratory rat as an intact animal system, combining genetic manipulation, brain circuit recording and intervention, and behavioral measurement to test neural function and disease mechanisms, but model conclusions are limited by strain, experimental context, and cross-species differences."
 aliases:
   - Laboratory rat model
   - Rat animal model
-title: Rat Model
-description: Using the laboratory rat as an intact animal system, combining genetic manipulation, brain circuit recording and intervention, and behavioral measurement to test neural function and disease mechanisms, but model conclusions are limited by strain, experimental context, and cross-species differences.
-created: 2026-11-29T02:00:57.540Z
+  - Laboratory rat model
 tags:
   - Type/Concept
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Rat Model
@@ -215,7 +221,7 @@ The following resources are arranged in the order "early neuroscience findings �
 | (Sena et al., 2010, PLoS Biol) | Sena ES et al. (2010). Publication bias in reports of animal stroke studies leads to major overstatement of efficacy. | PLoS Biol 8:e1000344 | <https://doi.org/10.1371/journal.pbio.1000344> | Systematic review of animal stroke research / publication bias | Points out selective publication can inflate efficacy estimates; pooled studies do not directly quantify real efficacy of any new drug in rats. |
 | (Fisher et al., 2009, Stroke) | Fisher M et al. (2009). Update of the stroke therapy academic industry roundtable preclinical recommendations. | Stroke 40:2244–2250 | <https://doi.org/10.1161/STROKEAHA.108.541128> | STAIR preclinical recommendations / expert consensus | Recommends blinding, randomization, validation across ages/sexes and comorbidities; research design advice, not experimental proof all studies implemented them. |
 | (Percie du Sert et al., 2020, PLoS Biol) | Percie du Sert N et al. (2020). The ARRIVE guidelines 2.0: Updated guidelines for reporting animal research. | PLoS Biol 18:e3000410 | <https://doi.org/10.1371/journal.pbio.3000410> | Animal research reporting standard / guideline | Requires explicit design, allocation, blinding, exclusion, sample size, and statistics; improves transparency but does not certify truthfulness of specific results. |
-| (Voelkl et al., 2020, Nat Rev Neurosci) | Voelkl B et al. (2020). Reproducibility of animal research in light of biological variation. | Nat Rev Neurosci 21:384–393 | <https://doi.org/10.1038/s41583-020-0313-3> | Reproducibility discussion / perspective and methods framework | Advocates moderate inclusion of biological variation to improve external validity; a design framework, not direct independent validation in every rat field. |
+| (Voelkl et al., 2020, Nat Rev Neurosci) | Voelkl B et al. (2020). [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility\|Reproducibility]] of animal research in light of biological variation. | Nat Rev Neurosci 21:384–393 | <https://doi.org/10.1038/s41583-020-0313-3> | [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility\|Reproducibility]] discussion / perspective and methods framework | Advocates moderate inclusion of biological variation to improve external validity; a design framework, not direct independent validation in every rat field. |
 | (Sorge et al., 2014, Nat Methods) | Sorge RE et al. (2014). Olfactory exposure to males, including men, causes stress and related analgesia in rodents. | Nat Methods 11:629–632 | <https://doi.org/10.1038/nmeth.2935> | Original experiment / rats and mice | Observed male-experimenter-associated odors affect stress and pain sensitivity measurements; not an effect observed only in rats nor universal across tasks. |
 | (Beery & Zucker, 2011, Neurosci Biobehav Rev) | Beery AK, Zucker I (2011). Sex bias in neuroscience and biomedical research. | Neurosci Biobehav Rev 35:565–572 | <https://doi.org/10.1016/j.neubiorev.2010.07.002> | Cross-disciplinary literature survey / review | Shows sex inclusion bias in animal research; single-sex results cannot assert species-wide laws. |
 | (National Research Council, 2011, NAP Guide) | National Research Council (2011). Guide for the Care and Use of Laboratory Animals: Eighth Edition. | National Academies Press, 8th ed. | <https://doi.org/10.17226/12910> | Animal welfare and ethical standards / official guide | Sets out the 3Rs, research animal care, and institutional oversight framework; normative requirements do not mean all experiments comply, nor do they replace local regulations. |

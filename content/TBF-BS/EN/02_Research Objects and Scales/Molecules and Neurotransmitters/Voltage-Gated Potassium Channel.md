@@ -1,16 +1,21 @@
 ---
 publish: true
+type: concept
+title: "Voltage-Gated Potassium Channel"
+axis: Research Objects and Scales
+category: "Molecules and Neurotransmitters"
+core: false
+description: "Voltage-gated potassium channels (Kv) are a family of K⁺-selective channels regulated by membrane potential; through subunit assembly, gating, inactivation, and intracellular localization they regulate neuronal firing, and are associated with a variety of neurological and cardiac diseases."
 aliases:
-  - Kv Channel
-  - Voltage-Dependent Potassium Channel
-  - Voltage-gated potassium channels
-  - Kv channels
-title: Voltage-Gated Potassium Channel
-description: Voltage-gated potassium channels (Kv) are a family of K⁺-selective channels regulated by membrane potential; through subunit assembly, gating, inactivation, and intracellular localization they regulate neuronal firing, and are associated with a variety of neurological and cardiac diseases.
-created: 2026-11-28T19:50:22.628Z
+  - "Kv Channel"
+  - "Voltage-Dependent Potassium Channel"
+  - "Voltage-gated potassium channels"
+  - "Kv channels"
 tags:
   - Type/Concept
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Voltage-Gated Potassium Channel
@@ -95,7 +100,7 @@ Here (g\_K) is the effective potassium conductance that changes with voltage and
 
 **Fast-spiking interneurons (Kv3).** The function of Kv3 in some fast-spiking cells is not simply "shutting the neuron off." It opens rapidly in the more positive voltage range of the action potential to speed repolarization, then closes quickly, allowing the next action potential and recovery of ion channels. Therefore locally reducing certain Kv3 currents may **lower** the sustainable firing frequency, not make the cell indefinitely more excitable. (Erisir et al., 1999, J Neurophysiol; Rudy & McBain, 2001, Trends Neurosci)
 
-**Dendrites (Kv4).** Hoffman et al. early on measured a substantial A-type current in dendrites of rat CA1 cells and found it limited backpropagating action potentials. (Hoffman et al., 1997, Nature) Chen et al., using mouse Kv4.2 knockout, genetically linked the dendritic A-type current, backpropagating Ca²⁺ responses, and the induction threshold of some CA1-LTP. (Chen et al., 2006, J Neurosci) The two lines of research cross-methodologically support the claim that "dendritic K⁺ currents can regulate local synaptic plasticity conditions," but do not show that Kv4.2 has the same function or is an essential factor in all brain regions and all forms of memory.
+**Dendrites (Kv4).** Hoffman et al. early on measured a substantial A-type current in dendrites of rat [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/CA1|CA1]] cells and found it limited backpropagating action potentials. (Hoffman et al., 1997, Nature) Chen et al., using mouse Kv4.2 knockout, genetically linked the dendritic A-type current, backpropagating Ca²⁺ responses, and the induction threshold of some [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/CA1|CA1]]-LTP. (Chen et al., 2006, J Neurosci) The two lines of research cross-methodologically support the claim that "dendritic K⁺ currents can regulate local synaptic plasticity conditions," but do not show that Kv4.2 has the same function or is an essential factor in all brain regions and all forms of memory.
 
 **Subthreshold regulation (Kv7/M-current).** Brown and Adams discovered a slow K⁺ current suppressed by muscarinic acetylcholine receptors and named it the M-current; Wang et al. further identified Kv7.2/Kv7.3 as important molecular components of the native M-current. (Brown & Adams, 1980, Nature; Wang et al., 1998, Science) The M-current is active in the membrane potential range near the action potential threshold, regulating repetitive firing and input responses, but not all Kv7 members carry the same M-current function.
 
@@ -204,7 +209,7 @@ Fox and Kirmiz et al., through clustering, mutants, and ER–PM contact imaging,
 ## Related Nodes
 
 - **Directly related molecules:** Potassium ion, potassium equilibrium potential, NaV channels, CaV channels, Kv1, Kv2, Kv3, Kv4, Kv7, Kv11, KCNQ2, KCNH2, KChIP, DPP6, Kvβ, PIP₂.
-- **Neurons and cellular locations:** Axon initial segment, juxtaparanode of the node of Ranvier, dendrite, hippocampal CA1 pyramidal cell, fast-spiking inhibitory interneuron, presynaptic terminal, endoplasmic-reticulum–plasma-membrane contact site.
+- **Neurons and cellular locations:** Axon initial segment, juxtaparanode of the node of Ranvier, dendrite, hippocampal [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/CA1|CA1]] pyramidal cell, fast-spiking inhibitory interneuron, presynaptic terminal, endoplasmic-reticulum–plasma-membrane contact site.
 - **Mechanisms and scientific questions:** Action potential, repolarization, subthreshold excitability, frequency adaptation, firing reliability, dendritic integration, backpropagating action potential, long-term potentiation, N-type inactivation, C-type inactivation, selectivity filter.
 - **Methods and evidence:** Voltage clamp, patch clamp, tail current, ion substitution, gene knockout and rescue, site-directed mutagenesis, cryo-EM, crystallography, molecular dynamics simulation, independent replication, drug off-target effects.
 - **Diseases and translation:** KCNQ2-related epilepsy, KCNA1-related episodic ataxia, KCNB1-related neurodevelopmental disorder, KCNC1-related myoclonus epilepsy, long QT syndrome type 2, hERG drug safety, multiple sclerosis, 4-aminopyridine.
@@ -227,7 +232,7 @@ Fox and Kirmiz et al., through clustering, mutants, and ER–PM contact imaging,
 | (Rettig et al., 1994, Nature) | Rettig et al. (1994). Inactivation properties of voltage-gated K+ channels altered by presence of beta-subunit | Nature | [Original entry](https://doi.org/10.1038/369289a0) | Original Kvβ1 cloning and co-expression | Fast inactivation of Kv1 channels can be conferred by an auxiliary β subunit |
 | (Curran et al., 1995, Cell) | Curran et al. (1995). A molecular basis for cardiac arrhythmia: HERG mutations cause long QT syndrome | Cell | [Original entry](https://doi.org/10.1016/0092-8674\(95\)90358-5) | Original human families and gene identification | KCNH2/hERG associated with long QT syndrome type 2 |
 | (Sanguinetti et al., 1995, Cell) | Sanguinetti et al. (1995). A mechanistic link between an inherited and an acquired cardiac arrhythmia: HERG encodes the IKr potassium channel | Cell | [Original entry](https://doi.org/10.1016/0092-8674\(95\)90340-2) | Original expression and cardiac electrophysiology | hERG corresponds to the cardiac rapid delayed rectifier I\_Kr, with drug-safety significance |
-| (Hoffman et al., 1997, Nature) | Hoffman et al. (1997). K+ channel regulation of signal propagation in dendrites of hippocampal pyramidal neurons | Nature | [Original entry](https://doi.org/10.1038/43119) | Original dendritic patch clamp and pharmacology | CA1 dendritic A-type current regulates backpropagating action potentials |
+| (Hoffman et al., 1997, Nature) | Hoffman et al. (1997). K+ channel regulation of signal propagation in dendrites of hippocampal pyramidal neurons | Nature | [Original entry](https://doi.org/10.1038/43119) | Original dendritic patch clamp and pharmacology | [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/CA1\|CA1]] dendritic A-type current regulates backpropagating action potentials |
 | (Doyle et al., 1998, Science) | Doyle et al. (1998). The structure of the potassium channel: molecular basis of K+ conduction and selectivity | Science | [Original entry](https://doi.org/10.1126/science.280.5360.69) | Original bacterial KcsA crystal structure | Selectivity filter and K⁺ selectivity; KcsA is not a voltage-gated Kv |
 | (Singh et al., 1998, Nat Genet) | Singh et al. (1998). A novel potassium channel gene, KCNQ2, is mutated in an inherited epilepsy of newborns | Nat Genet | [Original entry](https://doi.org/10.1038/ng0198-25) | Original human family genetics | KCNQ2 associated with self-limiting familial neonatal epilepsy |
 | (Wang et al., 1998, Science) | Wang et al. (1998). KCNQ2 and KCNQ3 potassium channel subunits: molecular correlates of the M-channel | Science | [Original entry](https://doi.org/10.1126/science.282.5395.1890) | Original heterologous expression/pharmacology/localization | Kv7.2/Kv7.3 are important components of the neuronal M-current |
@@ -238,7 +243,7 @@ Fox and Kirmiz et al., through clustering, mutants, and ER–PM contact imaging,
 | (Zhang et al., 2003, Neuron) | Zhang et al. (2003). PIP(2) activates KCNQ channels, and its hydrolysis underlies receptor-mediated inhibition of M currents | Neuron | [Original entry](https://doi.org/10.1016/S0896-6273\(03\)00125-9) | Original biochemical/pharmacological work from a different team | Supports PIP₂ regulation of Kv7 channel activity and receptor-mediated inhibition |
 | (Long et al., 2005, Science) | Long, Campbell & MacKinnon (2005). Crystal structure of a mammalian voltage-dependent Shaker family K+ channel | Science | [Original entry](https://doi.org/10.1126/science.1116269) | Original Kv1.2 crystal structure | Voltage-sensing domain and pore layout of a eukaryotic voltage-gated channel |
 | (Wuttke et al., 2005, Mol Pharmacol) | Wuttke et al. (2005). The new anticonvulsant retigabine favors voltage-dependent opening of the Kv7.2 (KCNQ2) channel by binding to its activation gate | Mol Pharmacol | [Original entry](https://doi.org/10.1124/mol.104.010793) | Original receptor pharmacology and site mutation | Kv7.2 can be positively modulated; cannot automatically infer the whole Kv family can be safely activated |
-| (Chen et al., 2006, J Neurosci) | Chen et al. (2006). Deletion of Kv4.2 Gene Eliminates Dendritic A-Type K+ Current and Enhances Induction of Long-Term Potentiation in Hippocampal CA1 Pyramidal Neurons | J Neurosci | [Original entry](https://doi.org/10.1523/JNEUROSCI.2667-06.2006) | Original gene knockout and hippocampal electrophysiology | Under specific conditions Kv4.2 alters A-type current, bAP, and LTP induction threshold |
+| (Chen et al., 2006, J Neurosci) | Chen et al. (2006). Deletion of Kv4.2 Gene Eliminates Dendritic A-Type K+ Current and Enhances Induction of Long-Term Potentiation in Hippocampal [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/CA1\|CA1]] [[TBF-BS/EN/02_Research Objects and Scales/Cell Types/Pyramidal Neurons\|Pyramidal Neurons]] | J Neurosci | [Original entry](https://doi.org/10.1523/JNEUROSCI.2667-06.2006) | Original gene knockout and hippocampal electrophysiology | Under specific conditions Kv4.2 alters A-type current, bAP, and LTP induction threshold |
 | (Kole et al., 2007, Neuron) | Kole, Letzkus & Stuart (2007). Axon initial segment Kv1 channels control axonal action potential waveform and synaptic efficacy | Neuron | [Original entry](https://doi.org/10.1016/j.neuron.2007.07.031) | Original local axonal electrophysiology | Link between AIS Kv1 distribution, pulse width, and synaptic release |
 | (Long et al., 2007, Nature) | Long et al. (2007). Atomic structure of a voltage-dependent K+ channel in a lipid membrane-like environment | Nature | [Original entry](https://doi.org/10.1038/nature06265) | Original Kv1.2/Kv2.1 chimera structure | Structural model of voltage-sensing–pore coupling in a membrane-like environment; construct is a chimera |
 | (Covarrubias et al., 2008, Neurochem Res) | Covarrubias et al. (2008). The neuronal Kv4 channel complex | Neurochem Res | [Original entry](https://doi.org/10.1007/s11064-008-9650-8) | Mechanistic review | Assembly of Kv4 with KChIP and DPP6/DPP10 auxiliary components |

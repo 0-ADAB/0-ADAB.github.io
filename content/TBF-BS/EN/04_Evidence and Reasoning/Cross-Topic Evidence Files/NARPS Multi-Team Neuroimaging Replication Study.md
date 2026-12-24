@@ -74,7 +74,7 @@ This node brings together multi-team analysis studies and their methodological b
 - **The design directly measured the target quantities.** The space of analysis choices, between-team divergence, and meta-analytic consensus were all available simultaneously, which is impossible in single-team studies (Botvinik-Nezer et al., 2020, Nature).
 - **Limitation of a single dataset.** Only one dataset, one type of task (risky decision-making), and one set of acquisition parameters were used; on datasets with different tasks or different signal-to-noise ratios, the magnitude of analytic flexibility's impact may differ.
 - **Teams self-selected rather than being randomly assigned.** Each team used its preferred pipeline, so what was measured was variation in "actual field practice," not a uniform sample of "all possible analyses"; the magnitude of divergence is therefore a lower-bound estimate for actual workflows.
-- **The data-acquisition side was not tested.** Effects of acquisition parameters, scanners, and participant state were outside the project's scope; multi-site studies (such as the ABCD project) address a different kind of variation (see "ABCD Multi-Site Brain Network Replication.md" in this directory).
+- **The data-acquisition side was not tested.** Effects of acquisition parameters, scanners, and participant state were outside the project's scope; multi-site studies (such as the ABCD project) address a different kind of variation (see "[[TBF-BS/EN/04_Evidence and Reasoning/Cross-Topic Evidence Files/ABCD Multi-Site Brain Network Replication|ABCD Multi-Site Brain Network Replication]].md" in this directory).
 
 ## What Cannot Be Concluded?
 
@@ -89,7 +89,7 @@ This node brings together multi-team analysis studies and their methodological b
 - [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]]: the distinction between computational reproducibility, independent replication, and cross-context generalization; the place of analytic flexibility in the overall framework.
 - [[TBF-BS/EN/03_Methods and Models/03_Methods and Models|Methods and Models Axis]]: inference boundaries of functional MRI and data-analysis methods.
 
-**Related file in the same directory (not yet published, so no invalid wikilink is added):** "Cautionary Case of Multiple Comparisons in fMRI.md"—multiple-comparison correction is a specific source within the space of analysis choices and complements this node's evidence on analytic flexibility.
+**Related file in the same directory (not yet published, so no invalid wikilink is added):** "[[TBF-BS/EN/04_Evidence and Reasoning/Cross-Topic Evidence Files/Cautionary Case of Multiple Comparisons in fMRI|Cautionary Case of Multiple Comparisons in fMRI]].md"—multiple-comparison correction is a specific source within the space of analysis choices and complements this node's evidence on analytic flexibility.
 
 ## Key Literature and Resources
 

@@ -1,15 +1,20 @@
 ---
 publish: true
+type: concept
+title: "Salience Network"
+axis: Research Objects and Scales
+category: "Neural Pathways and Networks"
+core: false
+description: "The salience network (SN) is a large-scale functional network with the anterior insula and anterior/dorsal anterior cingulate–pregenual/midcingulate cortex as key nodes; it is involved in processing behaviorally relevant events, internal bodily states, and cognitive control demands, and may regulate the dynamic cooperation of other brain networks."
 aliases:
-  - Salience Network
-  - salience network
-  - SN
-title: Salience Network
-description: The salience network (SN) is a large-scale functional network with the anterior insula and anterior/dorsal anterior cingulate–pregenual/midcingulate cortex as key nodes; it is involved in processing behaviorally relevant events, internal bodily states, and cognitive control demands, and may regulate the dynamic cooperation of other brain networks.
-created: 2026-11-29T02:04:57.864Z
+  - "Salience Network"
+  - "salience network"
+  - "SN"
 tags:
   - Type/Concept
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Salience Network
@@ -76,7 +81,7 @@ These definitions overlap, but "able to attract the eye" is not fully equivalent
 | **Anterior insula/frontoinsula (aINS/FIC)** | Integrates bodily, emotional, and behaviorally relevant cues, related to cross-region modulation | Dorsal and ventral anterior insula may belong to different networks; left and right hemispheres are not fully symmetric |
 | **dACC / aMCC** | Action preparation, task demands, and activity related to salient events | Boundaries of "dorsal anterior cingulate" and "anterior midcingulate" differ across atlases; should not be assumed to only do error monitoring |
 | **Adjacent opercular and frontal regions** | Task maintenance, cognitive control, and network junctions around the frontoinsula | Often cross the SN/CON boundary; precise ROIs must be reported |
-| **Amygdala, ventral striatum, and some thalamic/brainstem structures** | Emotion, motivation, and interoception-related information linked to broad homeostatic networks | Which regions count as "internal nodes" of SN varies with imaging network definition; cannot all be lumped into an undifferentiated fixed core |
+| **[[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Amygdala\|Amygdala]], ventral striatum, and some thalamic/brainstem structures** | Emotion, motivation, and interoception-related information linked to broad homeostatic networks | Which regions count as "internal nodes" of SN varies with imaging network definition; cannot all be lumped into an undifferentiated fixed core |
 
 Classic SN studies and reviews usually treat the anterior insula–anterior cingulate region as the key cortical nodes, while discussing connections of some limbic and subcortical structures. (Seeley et al., 2007, J Neurosci; Uddin, 2015, Nat Rev Neurosci; Seeley, 2019, J Neurosci)
 
@@ -142,7 +147,7 @@ A 2026 analysis of two longitudinal aging datasets reported that the SN-A subnet
 
 | Evidence stage | Representative studies | What it can support | Remaining limitations |
 | --- | --- | --- | --- |
-| **Functional network discovery** | (Seeley et al., 2007, J Neurosci; Dosenbach et al., 2007, PNAS) | Insula–cingulate vicinity and executive control systems can be distinguished in network analysis | Network names and boundaries cannot be simply one-to-one mapped |
+| **Functional network discovery** | (Seeley et al., 2007, J Neurosci; Dosenbach et al., 2007, PNAS) | [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Insula\|Insula]]–cingulate vicinity and executive control systems can be distinguished in network analysis | Network names and boundaries cannot be simply one-to-one mapped |
 | **Internal heterogeneity** | (Kurth et al., 2010, Brain Struct Funct; Deen et al., 2011, Cereb Cortex) | The insula has different task and connectivity patterns | Whole-insula signal cannot represent SN |
 | **Switching-related and directional models** | (Sridharan et al., 2008, PNAS; Goulden et al., 2014, NeuroImage) | Multiple paradigms and independent datasets support SN's modulatory position | Granger/dynamic causal modeling constrained by model and hemodynamic conditions |
 | **Clinical lesion constraints** | (Jilka et al., 2014, J Neurosci) | Degree of SN damage correlates with DMN modulation abnormalities | Lesion distributions cannot be randomly controlled; not neuron-level selective lesions |
@@ -250,7 +255,7 @@ The table uses the same **(author et al., year, journal abbreviation)** lookup k
 | (Power et al., 2012, NeuroImage) | Power, J. D.; Barnes, K. A.; Snyder, A. Z.; et al. (2012). _Spurious but systematic correlations in functional connectivity MRI networks arise from subject motion_ | NeuroImage 59(3):2142–2154 | [10.1016/j.neuroimage.2011.10.018](https://doi.org/10.1016/j.neuroimage.2011.10.018) | Resting-state fMRI head-motion artifact study | Small head motions can systematically affect inter-regional coupling; motion control and sensitivity analyses must be reported. |
 | (Cole et al., 2013, Nat Neurosci) | Cole, M. W.; Reynolds, J. R.; Power, J. D.; et al. (2013). _Multi-task connectivity reveals flexible hubs for adaptive task control_ | Nat Neurosci 16:1348–1355 | [10.1038/nn.3470](https://doi.org/10.1038/nn.3470) | Multi-task connectivity dynamics original study | The frontoparietal control network also has flexible hubs that reconfigure with tasks; limits the narrative that SN is the sole whole-brain switching switch. |
 | (Goulden et al., 2014, NeuroImage) | Goulden, N.; Khusnulina, A.; Davis, N. J.; et al. (2014). _The salience network is responsible for switching between the default mode network and the central executive network: replication from DCM_ | NeuroImage 99:180–190 | [10.1016/j.neuroimage.2014.05.052](https://doi.org/10.1016/j.neuroimage.2014.05.052) | DCM/ICA analysis of two independent datasets | Model directionality reproduced across samples; still depends on DCM and hemodynamic-signal assumptions. |
-| (Jilka et al., 2014, J Neurosci) | Jilka, S. R.; Scott, G.; Ham, T.; et al. (2014). _Damage to the Salience Network and Interactions with the Default Mode Network_ | J Neurosci 34(33):10798–10807 | [10.1523/jneurosci.0518-14.2014](https://doi.org/10.1523/jneurosci.0518-14.2014) | Traumatic brain injury structural/functional imaging and behavior | Salience network damage is associated with DMN modulation difficulty; non-random lesions cannot isolate all intermediate mechanisms. |
+| (Jilka et al., 2014, J Neurosci) | Jilka, S. R.; Scott, G.; Ham, T.; et al. (2014). _Damage to the Salience Network and Interactions with the [[TBF-BS/EN/02_Research Objects and Scales/Neural Pathways and Networks/Default Mode Network\|Default Mode Network]]_ | J Neurosci 34(33):10798–10807 | [10.1523/jneurosci.0518-14.2014](https://doi.org/10.1523/jneurosci.0518-14.2014) | Traumatic brain injury structural/functional imaging and behavior | Salience network damage is associated with DMN modulation difficulty; non-random lesions cannot isolate all intermediate mechanisms. |
 | (Barrett & Simmons, 2015, Nat Rev Neurosci) | Barrett, L. F.; Simmons, W. K. (2015). _Interoceptive predictions in the brain_ | Nat Rev Neurosci 16:419–429 | [10.1038/nrn3950](https://doi.org/10.1038/nrn3950) | Interoceptive predictive-mechanism review | Prediction–visceral interaction can influence insula/cingulate systems; not experimental proof that SN alone predicts all behavior. |
 | (Farrant & Uddin, 2015, Dev Cogn Neurosci) | Farrant, K.; Uddin, L. Q. (2015). _Asymmetric development of dorsal and ventral attention networks in the human brain_ | Dev Cogn Neurosci 12:165–174 | [10.1016/j.dcn.2015.02.001](https://doi.org/10.1016/j.dcn.2015.02.001) | Resting-network comparison in children and adults | Age-related differences in ventral attention/salience network segregation; cross-sectional comparison is not a longitudinal developmental trajectory. |
 | (Goodkind et al., 2015, JAMA Psychiatry) | Goodkind, M.; Eickhoff, S. B.; Oathes, D. J.; et al. (2015). _Identification of a Common Neurobiological Substrate for Mental Illness_ | JAMA Psychiatry 72(4):305–315 | [10.1001/jamapsychiatry.2014.2206](https://doi.org/10.1001/jamapsychiatry.2014.2206) | Cross-diagnostic structural imaging meta-analysis | Convergence of cross-diagnostic gray-matter differences in anterior insula/dorsal cingulate and other regions; cannot directly prove SN dysfunction is a common cause. |

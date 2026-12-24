@@ -1,16 +1,21 @@
 ---
 publish: true
+type: method
+title: "AAV Viral Vector Tracing"
+axis: Methods and Models
+category: "Anatomical and Molecular Measurement"
+core: false
+description: "A neural circuit anatomy method that uses recombinant adeno-associated virus to deliver detectable reporter molecules and conditionally label selected neurons and their axonal projections or sources of projection."
 aliases:
-  - AAV Tracing
-  - Adeno-associated Viral Vector Tracing
-  - AAV-mediated tracing
-  - rAAV Neural Circuit Tracing
-title: AAV Viral Vector Tracing
-description: A neural circuit anatomy method that uses recombinant adeno-associated virus to deliver detectable reporter molecules and conditionally label selected neurons and their axonal projections or sources of projection.
-created: 2026-11-29T04:05:35.789Z
+  - "AAV Tracing"
+  - "Adeno-associated Viral Vector Tracing"
+  - "AAV-mediated tracing"
+  - "rAAV Neural Circuit Tracing"
 tags:
   - Type/Method
   - Layer/Observation
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # AAV Viral Vector Tracing
@@ -83,9 +88,9 @@ This is a **research design and verification pathway**, not a standardized injec
 
 - **Direct readouts**: the number, location, shape, and fluorescence signal of reporter-positive somata, fibers, and terminal-like structures in tissue sections or cleared samples.
 - **Proxies**: positive axon length, projection volume, terminal field density, and counts of retrogradely positive somata per region. These depend on transduction, expression, microscopic sampling, background subtraction, and segmentation algorithms and cannot be used directly across experiments as "connection strength".
-- **Inferential layer**: candidate anatomical projections from brain area A to B, and characteristics of the projecting population; exact synaptic pairing between A and B or behavioral causality requires additional evidence. (Oh et al., 2014, Nature; Harris et al., 2019, Nature; Ruigrok, 2026, Cerebellum)
+- **Inferential layer**: candidate anatomical projections from brain area A to B, and characteristics of the projecting population; exact synaptic pairing between A and B or behavioral causality requires additional evidence. (Oh et al., 2014, Nature; Harris et al., 2019, Nature; Ruigrok, 2026, [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Cerebellum|Cerebellum]])
 
-**Key non-equivalences:** "axons appearing in area B ≠ verified synapses formed with specified neurons in area B"; "no retrograde labeling ≠ absolutely no input"; "more labeling ≠ necessarily a stronger physiological effect"; "Cre-dependence ≠ absolutely zero leaky expression". (Cushnie et al., 2020, J Neurosci Methods; Botterill et al., 2021, eNeuro; Ruigrok, 2026, Cerebellum)
+**Key non-equivalences:** "axons appearing in area B ≠ verified synapses formed with specified neurons in area B"; "no retrograde labeling ≠ absolutely no input"; "more labeling ≠ necessarily a stronger physiological effect"; "Cre-dependence ≠ absolutely zero leaky expression". (Cushnie et al., 2020, J Neurosci Methods; Botterill et al., 2021, eNeuro; Ruigrok, 2026, [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Cerebellum|Cerebellum]])
 
 ## Spatial and Temporal Scales and Applicable Subjects
 
@@ -135,7 +140,7 @@ The "verification actions" in the table below are **quality-control recommendati
 
 ### Recommended Minimum Reporting Set
 
-Record at least: animal species and strain, age range, sex, brain regions and anatomical boundaries, capsid identity, reporter payload and promoter, recombinase driver line, injection method / extent, expression observation window, histological and imaging methods, data filtering thresholds, sample and batch hierarchy, negative / positive controls, and criteria for excluding abnormal samples. This checklist is intended to promote **methodological transparency and re-checkability** and is not equivalent to any society-certified standard. (Haery et al., 2019, Front Neuroanat; Ruigrok, 2026, Cerebellum)
+Record at least: animal species and strain, age range, sex, brain regions and anatomical boundaries, capsid identity, reporter payload and promoter, recombinase driver line, injection method / extent, expression observation window, histological and imaging methods, data filtering thresholds, sample and batch hierarchy, negative / positive controls, and criteria for excluding abnormal samples. This checklist is intended to promote **methodological transparency and re-checkability** and is not equivalent to any society-certified standard. (Haery et al., 2019, Front Neuroanat; Ruigrok, 2026, [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Cerebellum|Cerebellum]])
 
 ## Representative Experiments or Applications
 
@@ -169,7 +174,7 @@ Zingg and colleagues used AAV1-mediated anterograde transneuronal labeling in co
 
 ### 6. Methodological negative results, generalization tests, and new tools
 
-Fischer and Botterill and colleagues reported leaky expression of recombinase-dependent AAV using different approaches; Hordeaux and colleagues used cross-strain / cross-species data to show that the advantages of capsids for systemic delivery are not universal. In 2025 Rivera and colleagues proposed ATLAS, which is delivered by AAV but relies mainly on **engineered proteins** to achieve anterograde transsynaptic labeling, suggesting that "using AAV as the vector" does not mean "the AAV particles themselves cross the synapse." A 2026 review emphasizes broader misreadings of viral tracing and the need for cautious re-checking. (Fischer et al., 2019, PNAS; Botterill et al., 2021, eNeuro; Hordeaux et al., 2018, Mol Ther; Rivera et al., 2025, Nat Methods; Ruigrok, 2026, Cerebellum)
+Fischer and Botterill and colleagues reported leaky expression of recombinase-dependent AAV using different approaches; Hordeaux and colleagues used cross-strain / cross-species data to show that the advantages of capsids for systemic delivery are not universal. In 2025 Rivera and colleagues proposed ATLAS, which is delivered by AAV but relies mainly on **engineered proteins** to achieve anterograde transsynaptic labeling, suggesting that "using AAV as the vector" does not mean "the AAV particles themselves cross the synapse." A 2026 review emphasizes broader misreadings of viral tracing and the need for cautious re-checking. (Fischer et al., 2019, PNAS; Botterill et al., 2021, eNeuro; Hordeaux et al., 2018, Mol Ther; Rivera et al., 2025, Nat Methods; Ruigrok, 2026, [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Cerebellum|Cerebellum]])
 
 **Supported**: multiple independent methods reveal limits of targeting precision, directionality, and generalization. **Limitations**: ATLAS still has boundaries of applicability and efficiency; a methodological commentary is not a new independent replication experiment.
 
@@ -180,7 +185,7 @@ Fischer and Botterill and colleagues reported leaky expression of recombinase-de
 | **Conventional non-viral anterograde / retrograde tracers** (e.g., CTB, fluorescent microspheres, PHA-L) | Cross-validate injection sites and projection sources with different uptake and transport mechanisms; rule out viral transduction biases | Any non-viral label also has its own uptake biases and is not an absolute gold standard |
 | **Glycoprotein-deleted rabies virus and single-step retrograde transsynaptic tools** | With appropriate helper systems, address candidate presynaptic inputs; closer than conventional AAV retrograde transduction to the question of "first-order presynaptic cells" | Viral replication, helper systems, and sample windows introduce different selection biases; a "retrograde virus" is not always a transsynaptic virus |
 | **ATLAS and other engineered-protein transsynaptic labeling** | Provides an anterograde single-step transsynaptic candidate scheme within defined experimental systems | Although it can be expressed via AAV, the protein transsynaptic mechanism differs from viral particle spread; cell-type applicability must be assessed |
-| **Optogenetics-assisted patch clamp / CRACM** | Measures postsynaptic currents evoked by stimulation of source-area axons, supplying physiological connectivity evidence that structural labeling alone cannot provide | Optical stimulation can produce indirect network effects, requiring specific blockade and cell-localization controls |
+| **[[TBF-BS/EN/03_Methods and Models/Causal Interventions/Optogenetics\|Optogenetics]]-assisted patch clamp / CRACM** | Measures postsynaptic currents evoked by stimulation of source-area axons, supplying physiological connectivity evidence that structural labeling alone cannot provide | Optical stimulation can produce indirect network effects, requiring specific blockade and cell-localization controls |
 | **Electron microscopy / synaptic ultrastructure reconstruction** | Provides finer levels of synaptic morphological verification for specific cellular contacts | Sampling volume, time cost, and cross-scale registration limit whole-brain coverage |
 | **Tissue clearing, whole-brain serial imaging, computational registration** | Extends local AAV reporters into continuous axonal maps and comparable region-level resources | Image continuity and fluorescence clarity do not automatically confer evidence of synaptic transmission |
 | **Molecular cell atlases / single-cell sequencing** | Assigns transcriptional identity to projecting populations and links connection morphology to molecular type | RNA identity is not the actual axon termination location, nor behavioral causality |
@@ -194,7 +199,7 @@ Fischer and Botterill and colleagues reported leaky expression of recombinase-de
 - **Tracing direction and connectivity**: anterograde tracing, retrograde tracing, transsynaptic tracing, neural circuit anatomical connectivity, structural connectome, synaptic connections, axonal transport.
 - **Vectors and targeting principles**: adeno-associated virus (AAV), viral capsid serotype, AAV2-retro, AAV11, Cre-loxP system, Flp-FRT system, cell-type-specific promoter.
 - **Complementary measurement methods**: optogenetics, patch-clamp recording, monosynaptic rabies virus tracing, tissue clearing, light-sheet microscopy, brain atlas registration, electron microscopy connectomics.
-- **Evidence and bias**: reproducibility, false negatives, measurement validity, selection bias, correlation and causation, cross-validation.
+- **Evidence and bias**: reproducibility, false negatives, measurement validity, selection bias, [[TBF-BS/EN/04_Evidence and Reasoning/Types of Inference/Correlation and Causation|correlation and causation]], cross-validation.
 
 ## References
 
@@ -231,7 +236,7 @@ Fischer and Botterill and colleagues reported leaky expression of recombinase-de
 | `(Wickersham et al., 2007, Nat Methods)` | Wickersham IR, Finke S, Conzelmann KK, Callaway EM (2007). Retrograde neuronal tracing with a deletion-mutant rabies virus. | Nat Methods 4:47–49 | [DOI](https://doi.org/10.1038/nmeth999) | Retrograde viral tracing method | Deletion-mutant rabies virus can serve as a retrograde morphological label; should not be confused with monosynaptic transsynaptic rabies tracing with a helper system. |
 | `(Petreanu et al., 2007, Nat Neurosci)` | Petreanu L, Huber D, Sobczyk A, Svoboda K (2007). Channelrhodopsin-2-assisted circuit mapping of long-range callosal projections. | Nat Neurosci 10:663–668 | [DOI](https://doi.org/10.1038/nn1891) | Functional connectivity method | Optical axonal stimulation combined with patch clamp verifies functional input; distinct from structural accessibility, requiring control of stimulation spread and polysynaptic effects. |
 | `(Murakami et al., 2018, Nat Neurosci)` | Murakami TC, Mano T, Saikawa S, et al. (2018). A three-dimensional single-cell-resolution whole-brain atlas using CUBIC-X expansion microscopy and tissue clearing. | Nat Neurosci 21:625–637 | [DOI](https://doi.org/10.1038/s41593-018-0109-1) | Imaging complement / original method | Demonstrates tissue clearing expansion and whole-brain observation capability; not a direct replication performed specifically for AAV projections. |
-| `(Ruigrok, 2026, Cerebellum)` | Ruigrok TJH (2026). Viral Tracing Gone Viral: Expanded Possibilities Call for Increased Caution in Describing Cerebellar Network Connections. | Cerebellum 25:147 | [DOI](https://doi.org/10.1007/s12311-026-02089-w) | Recent critical methodological review | Emphasizes directionality, artifacts, and risks of misinterpreting connectivity in viral tracing; evidence comes mainly from cerebellar circuits, not an independent AAV vector performance test. |
+| `(Ruigrok, 2026, Cerebellum)` | Ruigrok TJH (2026). Viral Tracing Gone Viral: Expanded Possibilities Call for Increased Caution in Describing Cerebellar Network Connections. | [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Cerebellum\|Cerebellum]] 25:147 | [DOI](https://doi.org/10.1007/s12311-026-02089-w) | Recent critical methodological review | Emphasizes directionality, artifacts, and risks of misinterpreting connectivity in viral tracing; evidence comes mainly from cerebellar circuits, not an independent AAV vector performance test. |
 
 ### Notes on Literature Use and Verification
 

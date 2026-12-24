@@ -1,5 +1,11 @@
 ---
 publish: true
+type: concept
+title: "Ventral Visual Stream"
+axis: Research Objects and Scales
+category: "Neural Pathways and Networks"
+core: false
+description: "A distributed visual network extending from occipital visual cortex through occipitotemporal regions to inferior temporal cortex, especially involved in representing object shape, category, and identity, and interacting with memory, action, and language systems."
 aliases:
   - Ventral visual stream
   - Ventral visual pathway
@@ -8,12 +14,11 @@ aliases:
   - ventral visual stream
   - ventral visual pathway
   - occipitotemporal visual pathway
-title: Ventral Visual Stream
-description: A distributed visual network extending from occipital visual cortex through occipitotemporal regions to inferior temporal cortex, especially involved in representing object shape, category, and identity, and interacting with memory, action, and language systems.
-created: 2026-11-29T02:06:05.290Z
 tags:
   - Type/Concept
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Ventral Visual Stream
@@ -143,19 +148,19 @@ Human and macaque higher-order visual category representations have comparable s
 
 The 1972 macaque IT recordings, the 1981 IT/amygdala lesions, and the 1983 two-stream framework provide evidence at the levels of single cells, behavioral lesions, and theoretical integration, respectively (Gross et al., 1972, J Neurophysiol; Spiegler & Mishkin, 1981, Behav Brain Res; Mishkin et al., 1983, Trends Neurosci)。 The 1991–1992 complex-shape-feature recordings, the DF case, and the perception–action model expanded the testable questions: How exactly does inferior temporal cortex form identity information, and can it be dissociated from visually guided action mechanisms? (Tanaka et al., 1991, J Neurophysiol; Goodale et al., 1991, Nature; Goodale & Milner, 1992, Trends Neurosci)。
 
-**Reproducibility judgment:** Both "IT is involved in complex visual recognition" and "the two streams have different functional biases" have accumulated across methods; but **retesting the same DF patient across papers is not replication in multiple independent cases**, and theoretical reviews should not be counted by the number of original experiments.
+**[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] judgment:** Both "IT is involved in complex visual recognition" and "the two streams have different functional biases" have accumulated across methods; but **retesting the same DF patient across papers is not replication in multiple independent cases**, and theoretical reviews should not be counted by the number of original experiments.
 
 ### B. Category Preferences: Converging Evidence from Localization and Distributed Coding
 
 The classic localization of human LOC, FFA, PPA, body-preferring regions, and VWFA arose from different research questions and stimulus materials; Haxby et al.'s multi-category distributed representations show that compressing all objects into non-overlapping "category centers" is unreasonable (Malach et al., 1995, PNAS; Kanwisher et al., 1997, J Neurosci; Epstein & Kanwisher, 1998, Nature; Cohen et al., 2000, Brain; Haxby et al., 2001, Science; Downing et al., 2001, Science)。
 
-**Reproducibility judgment:** Relative category preferences and distributed patterns do not conflict; they can be observations of the same system at different spatial grains. Functional ROI thresholds, tasks, individual localization, image statistics, and participant experience affect results; no single fMRI finding can be used to claim that every cell is category-specific.
+**[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] judgment:** Relative category preferences and distributed patterns do not conflict; they can be observations of the same system at different spatial grains. Functional ROI thresholds, tasks, individual localization, image statistics, and participant experience affect results; no single fMRI finding can be used to claim that every cell is category-specific.
 
 ### C. Macaque Neural Populations, Face Networks, and Causal Interventions
 
 Macaque IT population readouts, recordings within face patches, face-patch connectivity, and viewpoint generalization studies form a cellular-to-network evidence chain; human TMS and intracranial electrical stimulation provide interventional evidence for some category judgments and face perception (Hung et al., 2005, Science; Tsao et al., 2006, Science; Moeller et al., 2008, Science; Pitcher et al., 2009, Curr Biol; Freiwald & Tsao, 2010, Science; Parvizi et al., 2012, J Neurosci)。
 
-**Reproducibility judgment:** Face-related preferences and multi-region involvement have cross-species support; but the coverage and manipulable targets of recorded cells, imaging voxels, TMS, and intracranial stimulation are not the same and cannot be pooled into "a single unified effect size of one FFA for face recognition."
+**[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] judgment:** Face-related preferences and multi-region involvement have cross-species support; but the coverage and manipulable targets of recorded cells, imaging voxels, TMS, and intracranial stimulation are not the same and cannot be pooled into "a single unified effect size of one FFA for face recognition."
 
 ### D. Invariance, Hierarchy, and Computational Models: Support and Hard Cases Must Be Listed Together
 
@@ -163,13 +168,13 @@ Human–macaque higher-order object representations, IT population readouts, and
 
 But the 2019 study of later IT recognition signals, the 2024 dissociation of perception–memory codes, and the 2025 model comparison on hard images all require that we not **smuggle "feedforward models can simulate a class of fast tasks" into "all object recognition does not require recurrent computation"** (Kar et al., 2019, Nat Neurosci; She et al., 2024, Nature; Maniquet et al., 2025, Sci Rep)。
 
-**Reproducibility judgment:** Multiple models can describe brain representations on some benchmark tasks; models differ in data preprocessing, training experience, hard-example stimuli, and evaluation metrics. This node has not carried out code reproduction or unified score comparisons.
+**[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] judgment:** Multiple models can describe brain representations on some benchmark tasks; models differ in data preprocessing, training experience, hard-example stimuli, and evaluation metrics. This node has not carried out code reproduction or unified score comparisons.
 
 ### E. Where Does Specialization Come From: Faces, Experience, Size, and Category Maps
 
 FFA localization, holistic face processing theory, and greebles expertise-training studies together show that category specialization can be studied at least from two angles: **stable preferences** and **experience-dependent modifiability**; the two answer different questions (Kanwisher et al., 1997, J Neurosci; Farah et al., 1998, Psychol Rev; Gauthier et al., 1999, Nat Neurosci)。 Ventral cortex may also show broader organizational gradients by real-world size and animacy, and 2023 human–macaque cross-species feature maps further demonstrated high-dimensional spatial relationships (Konkle & Oliva, 2012, Neuron; Konkle & Caramazza, 2013, J Neurosci; Yao et al., 2023, Nat Commun)。
 
-**Reproducibility judgment:** Different methods from multiple teams support the coexistence of "relative category preferences, spatial organization, and distributed structure"; whether this arises from innate connectivity biases, visual statistics, task optimization, or experience competition cannot be determined as a single unified cause from any one training or modeling study.
+**[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] judgment:** Different methods from multiple teams support the coexistence of "relative category preferences, spatial organization, and distributed structure"; whether this arises from innate connectivity biases, visual statistics, task optimization, or experience competition cannot be determined as a single unified cause from any one training or modeling study.
 
 ### F. 2023–2026: Development, Two-Stream Interactions, and Finer Human Experiments
 
@@ -202,7 +207,7 @@ Longitudinal child studies and 2026 awake-infant imaging observe different devel
 - **"DNNs predict brain responses = the brain runs a DNN" is a methodological inference error.** Representational similarity can arise from shared visual statistics and task objectives; the emergence of category selectivity in self-supervised models is insufficient to prove that human training processes are the same as the model's (Cadieu et al., 2014, PLoS Comput Biol; Muttenthaler et al., 2025, Nature; Janini & Cichy, 2026, Commun Biol)。
 - **Is category selectivity innate or learned?** Two-month-old infants show category-related cortical patterns, while reading/face differentiation in children and adults shows continuing experience effects; current evidence supports a multifactorial explanation, and one cannot choose only "entirely innate" or "entirely produced by training" (Dehaene et al., 2010, Science; Nordt et al., 2023, Nat Commun; O'Doherty et al., 2026, Nat Neurosci)。
 - **The number of visual hierarchy levels cannot be rigidly aligned across humans, macaques, and tree shrews.** The computational capabilities of IT, ventral temporal ROIs, and tree shrew V2 may be partly similar, but anatomical locations, visual acuity, eye-movement behavior, and experimental paradigms differ; identical names or similar decoding accuracies across species do not guarantee the same neural mechanism (Kriegeskorte et al., 2008, Neuron; Lanfranchi et al., 2025, Nature)。
-- **Intracranial EEG, single cells, TMS, lesions, neurofeedback, and fMRI correspond to different levels of causality.** The intracranial population signals used in the 2026 human VTC study must not be mislabeled as VTC single-unit firing; the single cells in the same study came from the MTL. Neurofeedback may also alter larger network states (Cao et al., 2026, Nat Commun; Peek et al., 2026, Nat Commun)。
+- **Intracranial EEG, single cells, TMS, lesions, neurofeedback, and fMRI correspond to different levels of causality.** The intracranial population signals used in the 2026 human VTC study must not be mislabeled as VTC single-unit firing; the single cells in the same study came from the MTL. [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback|Neurofeedback]] may also alter larger network states (Cao et al., 2026, Nat Commun; Peek et al., 2026, Nat Commun)。
 - **Visual form agnosia, face agnosia, and reading disorders cannot simply point to one another.** They involve different abilities and lesion/developmental processes, and individual examination must be supported by corresponding clinical assessments and task evidence, not summarized merely by "ventral stream damage" (Goodale et al., 1991, Nature; Cohen et al., 2000, Brain; Parvizi et al., 2012, J Neurosci)。
 - **The causal direction between active gaze and ventral specialization is unresolved.** People who more often look at faces or words may build stronger representations through experience, or may have prior preferences that influence gaze choice; existing cross-individual correlational data cannot determine a single pathway (Kollenda et al., 2026, Nat Hum Behav)。
 

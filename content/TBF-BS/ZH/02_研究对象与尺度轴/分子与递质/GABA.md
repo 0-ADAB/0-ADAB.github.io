@@ -1,16 +1,21 @@
 ---
 publish: true
+type: concept
+title: "GABA"
+axis: 研究对象与尺度
+category: "分子与递质"
+core: false
+description: "GABA（γ-氨基丁酸）是成年哺乳动物中枢神经系统重要的抑制性神经递质，通过离子型 GABA_A 和代谢型 GABA_B 受体调节细胞及网络活动，其作用方向依赖氯稳态、受体和发育情境。"
 aliases:
   - γ-氨基丁酸
   - γ-Aminobutyric acid
   - gamma-aminobutyric acid
   - 4-氨基丁酸
-title: GABA
-description: GABA（γ-氨基丁酸）是成年哺乳动物中枢神经系统重要的抑制性神经递质，通过离子型 GABA_A 和代谢型 GABA_B 受体调节细胞及网络活动，其作用方向依赖氯稳态、受体和发育情境。
-created: 2026-10-15T05:56:56.247Z
 tags:
   - 类型/概念
   - 层/世界
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # GABA
@@ -23,7 +28,7 @@ tags:
 
 最常见的机制路线可写成：
 
-**谷氨酸 —\[GAD65/GAD67]→ GABA —\[VGAT/VIAAT]→ 突触囊泡 → 活动依赖性释放 → GABA\_A 或 GABA\_B 受体 → 电生理及回路效应 → GAT 转运体清除/再利用或 GABA 旁路代谢。**
+**[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/谷氨酸|谷氨酸]] —\[GAD65/GAD67]→ GABA —\[VGAT/VIAAT]→ 突触囊泡 → 活动依赖性释放 → GABA\_A 或 GABA\_B 受体 → 电生理及回路效应 → GAT 转运体清除/再利用或 GABA 旁路代谢。**
 
 这是**经典 GABA 能神经末梢的工作模型**，并非所有释放 GABA 的神经元都必须由自身 GAD65/GAD67 合成它；有些中脑多巴胺神经元可以利用膜转运体摄取外源 GABA 再参与共释放。(Asada et al., 1997, PNAS; Kash et al., 1997, PNAS; Guastella et al., 1990, Science; McIntire et al., 1997, Nature; Zhu et al., 2023, Nat Struct Mol Biol; Bak et al., 2006, J Neurochem; Tritsch et al., 2012, Nature; Tritsch et al., 2014, eLife)
 
@@ -104,7 +109,7 @@ GABA 能中间神经元并非只做“关闭开关”：部分细胞实施前馈
 | 常见测量 | 实际读出 | 应重点核查的限制 |
 | --- | --- | --- |
 | GAD1/GAD2、VGAT 或相关免疫标记 | 某些 GABA 相关合成/包装蛋白、细胞类型标志 | 不直接测定当下释放量；非经典共释放及发育/损伤状态可能出现例外(Asada et al., 1997, PNAS; Kash et al., 1997, PNAS; Guastella et al., 1990, Science; McIntire et al., 1997, Nature; Tritsch et al., 2012, Nature; Tritsch et al., 2014, eLife) |
-| 膜片钳 IPSC / tonic current | 受体介导的电流或基线电导 | 电极内 Cl⁻、电压钳质量、空间钳制、受体亚型和药理选择性、是否有 GABA\_B 贡献(Stell & Mody, 2002, J Neurosci; Glykys & Mody, 2007, J Physiol; Farrant & Nusser, 2005, Nat Rev Neurosci; Ben-Ari et al., 1989, J Physiol; Staley et al., 1995, Science; Rivera et al., 1999, Nature; Rivera et al., 2004, J Neurosci; Glykys et al., 2014, Science; Kirmse et al., 2015, Nat Commun; Tyzio et al., 2006, Science; Rheims et al., 2009, J Neurochem; Kaila et al., 2014, Nat Rev Neurosci) |
+| [[TBF-BS/ZH/03_方法与模型轴/神经活动测量/膜片钳\|膜片钳]] IPSC / tonic current | 受体介导的电流或基线电导 | 电极内 Cl⁻、电压钳质量、空间钳制、受体亚型和药理选择性、是否有 GABA\_B 贡献(Stell & Mody, 2002, J Neurosci; Glykys & Mody, 2007, J Physiol; Farrant & Nusser, 2005, Nat Rev Neurosci; Ben-Ari et al., 1989, J Physiol; Staley et al., 1995, Science; Rivera et al., 1999, Nature; Rivera et al., 2004, J Neurosci; Glykys et al., 2014, Science; Kirmse et al., 2015, Nat Commun; Tyzio et al., 2006, Science; Rheims et al., 2009, J Neurochem; Kaila et al., 2014, Nat Rev Neurosci) |
 | 受体激动/拮抗、遗传/光遗传操纵 | 具体分子或细胞群干预后的读出 | 脑区、剂量、配体选择性、发育补偿与离靶效应；不能把回路操作直接归为 GABA 分子浓度改变(Cardin et al., 2009, Nature; Sohal et al., 2009, Nature; Tremblay et al., 2016, Neuron; Tritsch et al., 2012, Nature; Tritsch et al., 2014, eLife; Rudolph et al., 1999, Nature; Löw et al., 2000, Science) |
 | 体内质子磁共振波谱（¹H-MRS/MEGA-PRESS） | 较大体素中 GABA 相关代谢波谱，有时报告 **GABA+** | **不直接测量突触释放**；大分子共编辑、频率漂移、组织分割、定量参照、谱拟合和扫描协议均影响结果(Puts & Edden, 2012, Prog Nucl Magn Reson Spectrosc; Mullins et al., 2014, NeuroImage) |
 | 血液、食物/补充剂中的 GABA | 外周可检出的 GABA 或摄入量 | 不自动代表脑内浓度、靶受体作用、血脑屏障通透或症状疗效(Boonstra et al., 2015, Front Psychol; Hepsomali et al., 2020, Front Neurosci; Strandwitz et al., 2019, Nat Microbiol) |
@@ -149,7 +154,7 @@ GABA 信号与癫痫的联系具有突触、离子、网络和药理层面的支
 
 - **分子层级：** GABA 浓度、GAD1/2、GAT、受体亚型、受体占据/磷酸化、Cl⁻ 转运各是不同的操作变量。
 - **样本层级：** 物种、年龄、脑区、细胞类型、患者疾病与用药史、是否混合样本。
-- **测量层级：** MRS/生化/染色/光遗传/膜片钳/行为分属不同证据等级；至少同时测生理终点，避免仅由单一代理指标得出机制结论。
+- **测量层级：** MRS/生化/染色/光遗传/[[TBF-BS/ZH/03_方法与模型轴/神经活动测量/膜片钳|膜片钳]]/行为分属不同证据等级；至少同时测生理终点，避免仅由单一代理指标得出机制结论。
 - **电生理层级：** 内外 Cl⁻、HCO₃⁻、记录方法、V\_m 与 E\_GABA、放电阈值、药理特异性、刺激时序、空间位置与状态依赖性。(Farrant & Nusser, 2005, Nat Rev Neurosci; Staley et al., 1995, Science; Kirmse et al., 2015, Nat Commun; Kaila et al., 2014, Nat Rev Neurosci; Puts & Edden, 2012, Prog Nucl Magn Reson Spectrosc; Mullins et al., 2014, NeuroImage)
 
 ## 当前较稳定的认识
@@ -176,10 +181,10 @@ GABA 信号与癫痫的联系具有突触、离子、网络和药理层面的支
 
 ## 相关节点
 
-- **分子与受体：** 谷氨酸、GAD65/GAD67、PLP、VGAT/VIAAT、GAT1/GAT3、GABA-T、SSADH、GABA\_A 受体、GABA\_B 受体、GABA\_A-ρ（历史 GABA\_C）、苯二氮䓬类、神经甾体、甘氨酸受体。
+- **分子与受体：** [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/谷氨酸|谷氨酸]]、GAD65/GAD67、PLP、VGAT/VIAAT、GAT1/GAT3、GABA-T、SSADH、GABA\_A 受体、GABA\_B 受体、GABA\_A-ρ（历史 GABA\_C）、苯二氮䓬类、神经甾体、甘氨酸受体。
 - **离子与发育：** NKCC1、KCC2、Cl⁻/HCO₃⁻、E\_GABA、分流性抑制、去极化性 GABA、兴奋性/抑制性平衡、神经元成熟、神经发育。
-- **细胞与回路：** PV、SST、VIP 中间神经元、前馈抑制、反馈抑制、去抑制、突触前抑制、海马、新皮层、纹状体、gamma 振荡、突触可塑性。
-- **测量和证据：** GABA MRS、MEGA-PRESS、GABA+、膜片钳、氯离子成像、光遗传、基因敲除、结构生物学、可重复性、脑–肠轴、营养补充剂证据。
+- **细胞与回路：** PV、SST、VIP 中间神经元、前馈抑制、反馈抑制、去抑制、突触前抑制、海马、新皮层、[[TBF-BS/ZH/02_研究对象与尺度轴/脑区与核团/纹状体|纹状体]]、gamma 振荡、突触可塑性。
+- **测量和证据：** GABA MRS、MEGA-PRESS、GABA+、[[TBF-BS/ZH/03_方法与模型轴/神经活动测量/膜片钳|膜片钳]]、氯离子成像、光遗传、基因敲除、结构生物学、[[TBF-BS/ZH/04_证据与推理轴/证据质量/可重复性|可重复性]]、脑–肠轴、营养补充剂证据。
 
 ## 关键文献与资料
 
@@ -210,9 +215,9 @@ GABA 信号与癫痫的联系具有突触、离子、网络和药理层面的支
 | (Treiman, 2001, Epilepsia) | Treiman (2001). GABAergic mechanisms in epilepsy | Epilepsia | [原文入口](https://doi.org/10.1046/j.1528-1157.2001.042suppl.3008.x) | 癫痫机制综述 | GABA 受体、氯导电与神经网络兴奋性的关联；不是癫痫病因一元解释 |
 | (Stell & Mody, 2002, J Neurosci) | Stell & Mody (2002). Receptors with different affinities mediate phasic and tonic GABA(A) conductances in hippocampal neurons | J Neurosci | [原文入口](https://doi.org/10.1523/JNEUROSCI.22-10-j0003.2002) | 海马电生理原始研究 | 特定海马神经元中相位性和紧张性 GABA\_A 电导的药理差异 |
 | (Bettler et al., 2004, Physiol Rev) | Bettler et al. (2004). Molecular structure and physiological functions of GABA(B) receptors | Physiol Rev | [原文入口](https://doi.org/10.1152/physrev.00036.2003) | 系统机制综述 | GABA\_B 的突触前后作用、Gi/o 耦联及多细胞类型功能 |
-| (Rivera et al., 2004, J Neurosci) | Rivera et al. (2004). Mechanism of activity-dependent downregulation of the neuron-specific K-Cl cotransporter KCC2 | J Neurosci | [原文入口](https://doi.org/10.1523/JNEUROSCI.5265-03.2004) | 活动依赖转运体原始研究 | 海马切片持续类癫痫活动、BDNF/TrkB、KCC2 下调与 Cl⁻ 排出能力变化 |
+| (Rivera et al., 2004, J Neurosci) | Rivera et al. (2004). Mechanism of activity-dependent downregulation of the neuron-specific K-Cl cotransporter KCC2 | J Neurosci | [原文入口](https://doi.org/10.1523/JNEUROSCI.5265-03.2004) | 活动依赖转运体原始研究 | 海马切片持续类癫痫活动、[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/BDNF\|BDNF]]/TrkB、KCC2 下调与 Cl⁻ 排出能力变化 |
 | (Farrant & Nusser, 2005, Nat Rev Neurosci) | Farrant & Nusser (2005). Variations on an inhibitory theme: phasic and tonic activation of GABAA receptors | Nat Rev Neurosci | [原文入口](https://doi.org/10.1038/nrn1625) | 综合综述 | 相位性抑制、紧张性抑制、突触与突触外受体的框架和限制 |
-| (Bak et al., 2006, J Neurochem) | Bak, Schousboe & Waagepetersen (2006). The glutamate/GABA–glutamine cycle: aspects of transport, neurotransmitter homeostasis and ammonia transfer | J Neurochem | [原文入口](https://doi.org/10.1111/j.1471-4159.2006.03913.x) | 机制综述 | 神经元–胶质细胞之间 GABA/谷氨酸–谷氨酰胺循环及氮代谢 |
+| (Bak et al., 2006, J Neurochem) | Bak, Schousboe & Waagepetersen (2006). The glutamate/GABA–glutamine cycle: aspects of transport, neurotransmitter homeostasis and ammonia transfer | J Neurochem | [原文入口](https://doi.org/10.1111/j.1471-4159.2006.03913.x) | 机制综述 | 神经元–胶质细胞之间 GABA/[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/谷氨酸\|谷氨酸]]–谷氨酰胺循环及氮代谢 |
 | (Tyzio et al., 2006, Science) | Tyzio et al. (2006). Maternal oxytocin triggers a transient inhibitory switch in GABA signaling in the fetal brain during delivery | Science | [原文入口](https://doi.org/10.1126/science.1133212) | 围产期啮齿类原始研究 | 特定分娩条件下 GABA 信号暂时变化的实验；不能作为人类出生时刻普遍规则 |
 | (Glykys & Mody, 2007, J Physiol) | Glykys & Mody (2007). The main source of ambient GABA responsible for tonic inhibition in the mouse hippocampus | J Physiol | [原文入口](https://doi.org/10.1113/jphysiol.2007.134460) | 小鼠海马原始研究 | 研究条件下囊泡释放可能对海马环境 GABA 与紧张性电流有主要贡献；不可普遍化 |
 | (Cardin et al., 2009, Nature) | Cardin et al. (2009). Driving fast-spiking cells induces gamma rhythm and controls sensory responses | Nature | [原文入口](https://doi.org/10.1038/nature08002) | 小鼠在体光遗传原始研究 | 特定皮层 PV/快放电抑制细胞驱动 gamma 节律及感觉反应时序 |

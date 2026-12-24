@@ -74,7 +74,7 @@ BDNF 以具有前体区的多肽形式合成。前体加工可在细胞内发生
 
 ### 4. 突触可塑性：分泌位置和受体活化时间
 
-在若干海马模型中，BDNF 缺失或 TrkB 缺失使特定 CA1-LTP 方案受损。(Korte et al., 1995, PNAS; Minichiello et al., 1999, Neuron) Hartmann 等在培养的谷氨酸能突触系统中观察到高频刺激后的 BDNF 分泌。(Hartmann et al., 2001, EMBO J) Harward 等利用双光子成像、TrkB 活性传感器和局部刺激，在**培养的海马脑片单个树突棘**上记录到 NMDA 受体、CaMKII 相关的突触后 BDNF 释放与 TrkB 活化，支持局部自分泌信号参与特定结构性与功能性可塑性。(Harward et al., 2016, Nature)
+在若干海马模型中，BDNF 缺失或 TrkB 缺失使特定 CA1-LTP 方案受损。(Korte et al., 1995, PNAS; Minichiello et al., 1999, Neuron) Hartmann 等在培养的谷氨酸能突触系统中观察到高频刺激后的 BDNF 分泌。(Hartmann et al., 2001, EMBO J) Harward 等利用双光子成像、TrkB 活性传感器和局部刺激，在**培养的海马脑片单个树突棘**上记录到 NMDA 受体、[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/CaMKII|CaMKII]] 相关的突触后 BDNF 释放与 TrkB 活化，支持局部自分泌信号参与特定结构性与功能性可塑性。(Harward et al., 2016, Nature)
 
 这些结果相互补充，说明 BDNF 不只是“脑组织中有多少蛋白”，其**信号来源（突触前/后）、微区定位、刺激时间和受体所在区室**也可能决定功能。(An et al., 2008, Cell; Hartmann et al., 2001, EMBO J; Korte et al., 1995, PNAS; Minichiello et al., 1999, Neuron; Harward et al., 2016, Nature)
 
@@ -177,10 +177,10 @@ Bekinschtein 等（2007、2008）在**特定大鼠学习任务**中通过时间�
 
 ## 相关节点
 
-- **分子与受体候选：** TrkB / NTRK2、proBDNF、成熟 BDNF、p75NTR / NGFR、sortilin、NGF、NT-3、NT-4、神经营养因子、钙调蛋白、CaMKII、ERK、PI3K–Akt、PLCγ、CREB。
-- **突触与细胞候选：** NMDA受体、AMPA受体、树突棘、局部蛋白质合成、活动依赖性分泌、突触可塑性、长时程增强（LTP）、长时程抑制（LTD）、海马、神经发生。
+- **分子与受体候选：** TrkB / NTRK2、proBDNF、成熟 BDNF、p75NTR / NGFR、sortilin、NGF、NT-3、NT-4、神经营养因子、钙调蛋白、[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/CaMKII|CaMKII]]、ERK、PI3K–Akt、PLCγ、[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/CREB|CREB]]。
+- **突触与细胞候选：** [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/NMDA受体|NMDA受体]]、[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/AMPA受体|AMPA受体]]、[[TBF-BS/ZH/02_研究对象与尺度轴/亚细胞结构与突触/树突棘|树突棘]]、局部蛋白质合成、活动依赖性分泌、突触可塑性、长时程增强（LTP）、长时程抑制（LTD）、海马、神经发生。
 - **科学问题候选：** 学习与记忆、记忆巩固、认知个体差异、抑郁症的神经生物学、运动与神经可塑性。
-- **方法/证据候选：** 基因敲除、蛋白酶剪切、双光子成像、免疫印迹、ELISA、外周生物标志物验证、孟德尔随机化、人群关联研究、荟萃分析、测量效度、可重复性。
+- **方法/证据候选：** 基因敲除、蛋白酶剪切、双光子成像、免疫印迹、ELISA、外周生物标志物验证、孟德尔随机化、人群关联研究、[[TBF-BS/ZH/04_证据与推理轴/研究设计/荟萃分析|荟萃分析]]、测量效度、[[TBF-BS/ZH/04_证据与推理轴/证据质量/可重复性|可重复性]]。
 - **需要核查的既有同义词：** BDNF、脑源性神经营养因子、brain-derived neurotrophic factor、Val66Met、rs6265。存在对应规范文件后，再按实际路径手工加双链。
 
 ## 关键文献与资料
@@ -206,7 +206,7 @@ Bekinschtein 等（2007、2008）在**特定大鼠学习任务**中通过时间�
 | (Bekinschtein et al., 2008, PNAS) | Bekinschtein et al. (2008). BDNF is essential to promote persistence of long-term memory storage. | PNAS | [原文入口](https://doi.org/10.1073/pnas.0711863105) | 同团队后续原始行为研究 | 补充记忆持续阶段证据，但非独立实验室复现 |
 | (Matsumoto et al., 2008, Nat Neurosci) | Matsumoto et al. (2008). Biosynthesis and processing of endogenous BDNF: CNS neurons store and secrete BDNF, not pro-BDNF. | Nat Neurosci | [原文入口](https://doi.org/10.1038/nn2038) | 原始生化研究 | 在所测小鼠神经元条件下以内源成熟 BDNF 储存/释放为主 |
 | (Yang et al., 2009, Nat Neurosci) | Yang et al. (2009). Neuronal release of proBDNF. | Nat Neurosci | [原文入口](https://doi.org/10.1038/nn.2244) | 原始分泌检测研究 | 在另一实验条件下检测到神经元释放 proBDNF |
-| (Bocchio-Chiavetto et al., 2010, World J Biol Psychiatry) | Bocchio-Chiavetto et al. (2010). Serum and plasma BDNF levels in major depression: a replication study and meta-analyses. | World J Biol Psychiatry | [原文入口](https://doi.org/10.3109/15622971003611319) | 复核研究+荟萃分析 | 血清与血浆发现不一致及抑郁组间差异 |
+| (Bocchio-Chiavetto et al., 2010, World J Biol Psychiatry) | Bocchio-Chiavetto et al. (2010). Serum and plasma BDNF levels in major depression: a replication study and meta-analyses. | World J Biol Psychiatry | [原文入口](https://doi.org/10.3109/15622971003611319) | 复核研究+[[TBF-BS/ZH/04_证据与推理轴/研究设计/荟萃分析\|荟萃分析]] | 血清与血浆发现不一致及抑郁组间差异 |
 | (Autry et al., 2011, Nature) | Autry et al. (2011). NMDA receptor blockade at rest triggers rapid behavioural antidepressant responses. | Nature | [原文入口](https://doi.org/10.1038/nature10130) | 小鼠机制与行为原始实验 | 特定快速抗抑郁样行为与 BDNF 翻译相关 |
 | (Klein et al., 2011, Int J Neuropsychopharmacol) | Klein et al. (2011). Blood BDNF concentrations reflect brain-tissue BDNF levels across species. | Int J Neuropsychopharmacol | [原文入口](https://doi.org/10.1017/S1461145710000738) | 跨物种相关性原始研究 | 在大鼠/猪的特定分析中血和脑组织 BDNF 存在相关性 |
 | (Kambeitz et al., 2012, Neurosci Biobehav Rev) | Kambeitz et al. (2012). Effect of BDNF val(66)met polymorphism on declarative memory and its neural substrate: a meta-analysis. | Neurosci Biobehav Rev | [原文入口](https://doi.org/10.1016/j.neubiorev.2012.07.002) | 领域特定荟萃分析 | 陈述性记忆及海马指标出现统计关联的相对支持证据 |
@@ -219,7 +219,7 @@ Bekinschtein 等（2007、2008）在**特定大鼠学习任务**中通过时间�
 | (Tsuchimine et al., 2014, Neuropsychobiology) | Tsuchimine et al. (2014). Preanalysis storage conditions influence the measurement of brain-derived neurotrophic factor levels in peripheral blood. | Neuropsychobiology | [原文入口](https://doi.org/10.1159/000358061) | 原始采样方法对照 | 温度、储存时间、抗凝剂影响血浆检测 |
 | (Lim et al., 2015, J Neurochem) | Lim, Zhong & Zhou (2015). Development of mature BDNF-specific sandwich ELISA. | J Neurochem | [原文入口](https://doi.org/10.1111/jnc.13108) | 检测方法原始研究 | ELISA 对 mBDNF 与 proBDNF 的交叉反应问题 |
 | (Polyakova et al., 2015, J Affect Disord) | Polyakova et al. (2015). BDNF as a biomarker for successful treatment of mood disorders: a systematic & quantitative meta-analysis. | J Affect Disord | [原文入口](https://doi.org/10.1016/j.jad.2014.11.044) | 系统评价与荟萃分析 | 治疗反应和血清 BDNF 变化的群体关联，不能直接作个体诊断 |
-| (Harward et al., 2016, Nature) | Harward et al. (2016). Autocrine BDNF-TrkB signalling within a single dendritic spine. | Nature | [原文入口](https://doi.org/10.1038/nature19766) | 原始单树突棘成像与功能操作 | NMDAR/CaMKII 相关的局部 BDNF 自分泌-TrkB 信号 |
+| (Harward et al., 2016, Nature) | Harward et al. (2016). Autocrine BDNF-TrkB signalling within a single dendritic spine. | Nature | [原文入口](https://doi.org/10.1038/nature19766) | 原始单树突棘成像与功能操作 | NMDAR/[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/CaMKII\|CaMKII]] 相关的局部 BDNF 自分泌-TrkB 信号 |
 | (Naegelin et al., 2018, eNeuro) | Naegelin et al. (2018). Measuring and Validating the Levels of Brain-Derived Neurotrophic Factor in Human Serum. | eNeuro | [原文入口](https://doi.org/10.1523/ENEURO.0419-17.2018) | 原始人群方法验证 | 血小板来源、血清测量的稳定性与队列规模要求 |
 | (Gejl et al., 2019, Sci Rep) | Gejl et al. (2019). Associations between serum and plasma brain-derived neurotrophic factor and influence of storage time and centrifugation strategy. | Sci Rep | [原文入口](https://doi.org/10.1038/s41598-019-45976-5) | 小样本分析前方法实验 | 凝血时间与离心方案影响不同基质的测定 |
 | (Casarotto et al., 2021, Cell) | Casarotto et al. (2021). Antidepressant drugs act by directly binding to TRKB neurotrophin receptors. | Cell | [原文入口](https://doi.org/10.1016/j.cell.2021.01.034) | 原始蛋白结合、模拟、突变与动物实验 | 提出部分抗抑郁药直接结合 TrkB 的分子机制假说 |

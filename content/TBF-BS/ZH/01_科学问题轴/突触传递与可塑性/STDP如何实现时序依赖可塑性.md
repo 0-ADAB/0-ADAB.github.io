@@ -1,15 +1,20 @@
 ---
 publish: true
+type: question
+title: "STDP如何实现时序依赖可塑性"
+axis: 科学问题
+category: "突触传递与可塑性"
+core: false
+description: "STDP 将突触前活动与突触后放电的相对时间转化为长期突触效能变化，但其方向取决于受体、局部树突信号、放电模式、发育状态和神经调质，并非唯一固定时间窗。"
 aliases:
   - 时序依赖性突触可塑性
   - Spike-timing-dependent plasticity
   - 脉冲时间依赖性可塑性
-title: STDP如何实现时序依赖可塑性
-description: STDP 将突触前活动与突触后放电的相对时间转化为长期突触效能变化，但其方向取决于受体、局部树突信号、放电模式、发育状态和神经调质，并非唯一固定时间窗。
-created: 2026-10-17T14:22:41.076Z
 tags:
   - 类型/科学问题
   - 层/世界
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # STDP如何实现时序依赖可塑性
@@ -58,7 +63,7 @@ A\_+ e^{-\Delta t/\tau\_+}, & \Delta t>0\\
 | bAP 与局部树突尖峰 | 为突触后输入提供局部去极化/钙信号 | 胞体放电不是所有突触可塑性所必需或充分的事件 |
 | 三因子/奖励调制学习 | 在局部活动外加入多巴胺等第三信号 | 不是每一篇 STDP 研究都证明了行为奖赏学习 |
 
-对抑制性 GABA 突触，还需要另外界定“强度”：IPSC 幅度、氯离子平衡电位及抑制效能并不总能相互替换 (Woodin et al., 2003, Neuron; Haas et al., 2006, J Neurophysiol)。
+对抑制性 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 突触，还需要另外界定“强度”：IPSC 幅度、氯离子平衡电位及抑制效能并不总能相互替换 (Woodin et al., 2003, Neuron; Haas et al., 2006, J Neurophysiol)。
 
 ## 主要假说与竞争性解释
 
@@ -92,7 +97,7 @@ A\_+ e^{-\Delta t/\tau\_+}, & \Delta t>0\\
 
 ### 假说五：t-LTD、逆 Hebb 与抑制性突触需另有“专用”规则
 
-**解释：** 某些新皮层 t-LTD 通过突触后内源性大麻素释放与突触前机制表达；某些纹状体规则可与经典时间符号相反；一些 GABA 突触的可塑性通过氯转运改变抑制效率而非谷氨酸受体插入/移除 (Sjöström et al., 2003, Neuron; Fino et al., 2005, J Neurosci; Woodin et al., 2003, Neuron; Haas et al., 2006, J Neurophysiol)。
+**解释：** 某些新皮层 t-LTD 通过突触后内源性大麻素释放与突触前机制表达；某些纹状体规则可与经典时间符号相反；一些 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 突触的可塑性通过氯转运改变抑制效率而非谷氨酸受体插入/移除 (Sjöström et al., 2003, Neuron; Fino et al., 2005, J Neurosci; Woodin et al., 2003, Neuron; Haas et al., 2006, J Neurophysiol)。
 
 **支持：** 在不同皮层连接和纹状体测到的可塑性符号/需要的通路不同；基于逆 Hebb 时序规则的模拟也能学到特定 spike 序列 (Pawlak & Kerr, 2008, J Neurosci; Vignoud et al., 2024, Commun Biol)。
 
@@ -116,7 +121,7 @@ A\_+ e^{-\Delta t/\tau\_+}, & \Delta t>0\\
 | LTD 和 LTP 的巧合检测器是否相同？ | mGluR/eCB/CB1、突触前 NMDAR 操纵及配对 (Sjöström et al., 2003, Neuron; Bender et al., 2006, J Neurosci) | 一些皮层 t-LTD 有独立于 t-LTP 的机制 | 药理选择性、pre/post 表达位点判定 |
 | 复杂序列能否用两脉冲窗预测？ | 自然脉冲列、不同配对频率/数目 (Sjöström et al., 2001, Neuron; Froemke & Dan, 2002, Nature; Wittenberg & Wang, 2006, J Neurosci) | 频率、历史与协同性不可忽略 | 全细胞记录洗脱、阈值/饱和、输入招募 |
 | 树突位置是否改变规则？ | 远/近端激活、树突局部去极化、bAP 传播测量 (Sjöström & Häusser, 2006, Neuron; Letzkus et al., 2006, J Neurosci) | 位置及树突协同性改变权重变化的符号 | 必须配对测局部而非仅胞体电位 |
-| 抑制性与纹状体突触怎样不同？ | GABA IPSC/氯转运；纹状体配对与多巴胺阻断 (Woodin et al., 2003, Neuron; Haas et al., 2006, J Neurophysiol; Fino et al., 2005, J Neurosci; Pawlak & Kerr, 2008, J Neurosci) | 规则、极性、表达部位/门控条件多样 | 动力学与释放概率混杂、疾病/药物影响 |
+| 抑制性与纹状体突触怎样不同？ | [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA\|GABA]] IPSC/氯转运；纹状体配对与多巴胺阻断 (Woodin et al., 2003, Neuron; Haas et al., 2006, J Neurophysiol; Fino et al., 2005, J Neurosci; Pawlak & Kerr, 2008, J Neurosci) | 规则、极性、表达部位/门控条件多样 | 动力学与释放概率混杂、疾病/药物影响 |
 | STDP 与在体感觉表征有多近？ | 在体视觉刺激配对单细胞脉冲；视顶盖移动刺激 (Meliza & Dan, 2006, Neuron; Mu & Poo, 2006, Neuron) | 特定感受野随时间配对出现预测性改变 | 感受野≠单个已定位突触；发育期特异 |
 | 调质能否改变配对结果？ | 受体药理、嗅觉强化、树突棘成像和追溯性 DA (Seol et al., 2007, Neuron; Cassenaer & Laurent, 2012, Nature; Yagishita et al., 2014, Science; Brzosko et al., 2015, eLife) | 第三因素改变诱导方向、窗口及资格痕迹 | 调质有广泛兴奋性效应；昆虫到哺乳类不能一概外推 |
 | 规则是否随发育与细胞类型而变？ | 关键期前后桶状皮层、VIP 连接与胶质信号干预 (Itami & Kimura, 2012, J Neurosci; McFarlan et al., 2024, Front Cell Neurosci; Andrade-Talavera et al., 2024, J Neurosci; Itami & Kimura, 2025, Cells) | all-LTP、双顺序 LTP、特定 t-LTD 机制各异 | 不能混淆发育阶段、突触几何、受体组合 |
@@ -178,14 +183,14 @@ A\_+ e^{-\Delta t/\tau\_+}, & \Delta t>0\\
 4. **STDP 如何在持续活动中避免权重跑向饱和？** 比较稳态抑制性可塑性、突触缩放与局部竞争是否在生理时间尺度上共同工作，而不是仅靠模拟参数边界 (Song et al., 2000, Nat Neurosci; Clopath et al., 2010, Nat Neurosci; Vogels et al., 2011, Science)。
 5. **局部毫秒配对如何连接数百毫秒至秒级的奖励反馈？** 同步测突触结构、生理和延时多巴胺，在自由行为中区分瞬间配对与追溯调质效应 (Yagishita et al., 2014, Science; Brzosko et al., 2015, eLife; Brzosko et al., 2019, Neuron)。
 6. **现有在体结果能否证明特定 STDP 规则对真实学习具有因果必要性？** 需要保持基础放电和传递不变、仅选择性破坏突触时间规则，并检测行为学习和感受野可塑性 (Meliza & Dan, 2006, Neuron; Mu & Poo, 2006, Neuron; Cassenaer & Laurent, 2012, Nature)。
-7. **抑制性和胶质细胞参与的可塑性该如何统一测量？** 需要并行记录 GABA 反转电位、释放概率、胶质 D-丝氨酸、胞体/树突电压，而非统一用 EPSP 幅度量化 (Woodin et al., 2003, Neuron; Haas et al., 2006, J Neurophysiol; Andrade-Talavera et al., 2024, J Neurosci)。
+7. **抑制性和胶质细胞参与的可塑性该如何统一测量？** 需要并行记录 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 反转电位、释放概率、胶质 D-丝氨酸、胞体/树突电压，而非统一用 EPSP 幅度量化 (Woodin et al., 2003, Neuron; Haas et al., 2006, J Neurophysiol; Andrade-Talavera et al., 2024, J Neurosci)。
 8. **何时应该放弃单一脑区学习规则，改用功能性回路模型？** 在相同动作序列或感觉输入上对比经典时序模型与纹状体逆 Hebb 模型的独立预测，避免因模型“能学会”就反推“真实脑正这样学” (Vignoud et al., 2024, Commun Biol; Morrison et al., 2008, Biol Cybern)。
 
 ## 相关节点
 
 **候选科学问题节点：** 为什么突触活动会形成长时程增强或减弱、学习中的奖励延迟如何影响突触更新、发育关键期如何重塑皮层连接、时序可塑性如何改变神经元群体编码。
 
-**候选概念节点：** NMDA受体、树突棘、反向传播动作电位、CaMKII、内源性大麻素、长时程增强、长时程抑制、多巴胺、星形胶质细胞。
+**候选概念节点：** [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/NMDA受体|NMDA受体]]、[[TBF-BS/ZH/02_研究对象与尺度轴/亚细胞结构与突触/树突棘|树突棘]]、反向传播动作电位、[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/CaMKII|CaMKII]]、[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/内源性大麻素|内源性大麻素]]、长时程增强、长时程抑制、[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/多巴胺|多巴胺]]、[[TBF-BS/ZH/02_研究对象与尺度轴/细胞类型/星形胶质细胞|星形胶质细胞]]。
 
 **候选方法与模型节点：** 配对全细胞膜片钳、双光子钙成像、STDP学习窗口、三脉冲STDP模型、电压依赖可塑性模型、钙阈值模型、闭环光遗传。
 
@@ -205,7 +210,7 @@ A\_+ e^{-\Delta t/\tau\_+}, & \Delta t>0\\
 | (Sjöström et al., 2001, Neuron) | Sjöström P. J.; Turrigiano G. G.; Nelson S. B. (2001). _Rate, timing, and cooperativity jointly determine cortical synaptic plasticity_ | Neuron 32(6):1149–1164 | [DOI](https://doi.org/10.1016/S0896-6273\(01\)00542-6) | 原始实验＋定量建模 | 频率、时序和协同性共同决定可塑性；固定成对窗口不可通吃 |
 | (Froemke & Dan, 2002, Nature) | Froemke R. C.; Dan Y. (2002). _Spike-timing-dependent synaptic modification induced by natural spike trains_ | Nature 416:433–438 | [DOI](https://doi.org/10.1038/416433a) | 原始实验／脉冲列 | 前序 spike 改变后续配对贡献；简单配对项相加可能失败 |
 | (Shouval et al., 2002, PNAS) | Shouval H. Z.; Bear M. F.; Cooper L. N. (2002). _A unified model of NMDA receptor-dependent bidirectional synaptic plasticity_ | PNAS 99(16):10831–10836 | [DOI](https://doi.org/10.1073/pnas.152343099) | 理论模型／钙阈值 | 钙动力学能解释部分 LTP/LTD；未证明仅由平均钙幅度决定全部规则 |
-| (Sjöström et al., 2003, Neuron) | Sjöström P. J.; Turrigiano G. G.; Nelson S. B. (2003). _Neocortical LTD via coincident activation of presynaptic NMDA and cannabinoid receptors_ | Neuron 39(4):641–654 | [DOI](https://doi.org/10.1016/S0896-6273\(03\)00476-8) | 原始实验／突触前 t-LTD | 内源性大麻素、突触前 NMDAR 参与特定皮层 t-LTD；未证明其他脑区相同 |
+| (Sjöström et al., 2003, Neuron) | Sjöström P. J.; Turrigiano G. G.; Nelson S. B. (2003). _Neocortical LTD via coincident activation of presynaptic NMDA and cannabinoid receptors_ | Neuron 39(4):641–654 | [DOI](https://doi.org/10.1016/S0896-6273\(03\)00476-8) | 原始实验／突触前 t-LTD | [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/内源性大麻素\|内源性大麻素]]、突触前 NMDAR 参与特定皮层 t-LTD；未证明其他脑区相同 |
 | (Woodin et al., 2003, Neuron) | Woodin M. A.; Ganguly K.; Poo M.-M. (2003). _Coincident pre- and postsynaptic activity modifies GABAergic synapses by postsynaptic changes in Cl− transporter activity_ | Neuron 39(5):807–820 | [DOI](https://doi.org/10.1016/S0896-6273\(03\)00507-5) | 原始实验／抑制性突触 | 抑制性突触可通过氯转运改变有效强度；不属于 AMPA EPSP 的简单 LTP/LTD |
 | (Dan & Poo, 2004, Neuron) | Dan Y.; Poo M.-M. (2004). _Spike timing-dependent plasticity of neural circuits_ | Neuron 44(1):23–30 | [DOI](https://doi.org/10.1016/j.neuron.2004.09.007) | 综述／理论背景 | 梳理学习规则及网络推断；不能作为单项机制的独立重复 |
 | (Fino et al., 2005, J Neurosci) | Fino E.; Glowinski J.; Venance L. (2005). _Bidirectional activity-dependent plasticity at corticostriatal synapses_ | J Neurosci 25(49):11279–11287 | [DOI](https://doi.org/10.1523/JNEUROSCI.4476-05.2005) | 原始实验／纹状体对照 | 皮层—纹状体配对可出现双向可塑性；规则依输入和记录条件 |
@@ -214,7 +219,7 @@ A\_+ e^{-\Delta t/\tau\_+}, & \Delta t>0\\
 | (Haas et al., 2006, J Neurophysiol) | Haas J. S.; Nowotny T.; Abarbanel H. D. I. (2006). _Spike-timing-dependent plasticity of inhibitory synapses in the entorhinal cortex_ | J Neurophysiol 96(6):3305–3313 | [DOI](https://doi.org/10.1152/jn.00551.2006) | 原始实验／抑制性回路 | 内嗅皮层抑制性连接呈自身的非对称时序规则；不适用兴奋性突触模板 |
 | (Letzkus et al., 2006, J Neurosci) | Letzkus J. J.; Kampa B. M.; Stuart G. J. (2006). _Learning rules for spike timing-dependent plasticity depend on dendritic synapse location_ | J Neurosci 26(41):10420–10429 | [DOI](https://doi.org/10.1523/JNEUROSCI.2650-06.2006) | 原始实验／树突位置 | 局部位置及树突尖峰影响时间窗；不能用胞体时序替代局部电压 |
 | (Meliza & Dan, 2006, Neuron) | Meliza C. D.; Dan Y. (2006). _Receptive-field modification in rat visual cortex induced by paired visual stimulation and single-cell spiking_ | Neuron 49(2):183–189 | [DOI](https://doi.org/10.1016/j.neuron.2005.12.009) | 在体单细胞配对实验 | 在体感受野变化与时序预期一致；感受野变化≠逐突触机制被完全定位 |
-| (Mu & Poo, 2006, Neuron) | Mu Y.; Poo M.-M. (2006). _Spike timing-dependent LTP/LTD mediates visual experience-dependent plasticity in a developing retinotectal system_ | Neuron 50(1):115–125 | [DOI](https://doi.org/10.1016/j.neuron.2006.03.009) | 在体发育回路／机制干预 | 蝌蚪视觉体验配对及 BDNF/NO 操纵联系 STDP 与回路调整；物种和发育期特异 |
+| (Mu & Poo, 2006, Neuron) | Mu Y.; Poo M.-M. (2006). _Spike timing-dependent LTP/LTD mediates visual experience-dependent plasticity in a developing retinotectal system_ | Neuron 50(1):115–125 | [DOI](https://doi.org/10.1016/j.neuron.2006.03.009) | 在体发育回路／机制干预 | 蝌蚪视觉体验配对及 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/BDNF\|BDNF]]/NO 操纵联系 STDP 与回路调整；物种和发育期特异 |
 | (Nevian & Sakmann, 2006, J Neurosci) | Nevian T.; Sakmann B. (2006). _Spine Ca2+ signaling in spike-timing-dependent plasticity_ | J Neurosci 26(43):11001–11013 | [DOI](https://doi.org/10.1523/JNEUROSCI.1749-06.2006) | 原始实验／钙模型反例 | 总体树突棘钙瞬变幅度不足以唯一预测增益符号；需考虑空间/分子下游 |
 | (Pfister & Gerstner, 2006, J Neurosci) | Pfister J.-P.; Gerstner W. (2006). _Triplets of spikes in a model of spike timing-dependent plasticity_ | J Neurosci 26(38):9673–9682 | [DOI](https://doi.org/10.1523/JNEUROSCI.1425-06.2006) | 计算模型／高阶 spike | 三脉冲模型可拟合复杂脉冲列和频率效应；不等于已识别唯一生物分子机制 |
 | (Sjöström & Häusser, 2006, Neuron) | Sjöström P. J.; Häusser M. (2006). _A cooperative switch determines the sign of synaptic plasticity in distal dendrites of neocortical pyramidal neurons_ | Neuron 51(2):227–238 | [DOI](https://doi.org/10.1016/j.neuron.2006.06.017) | 原始实验／树突机制 | 远端树突 bAP 衰减及协同性可反转可塑性符号；依细胞形态与局部激活 |

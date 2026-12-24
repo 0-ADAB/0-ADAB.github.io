@@ -1,14 +1,19 @@
 ---
 publish: true
+type: question
+title: "How Does the Cerebellum Contribute to Motor Learning"
+axis: Scientific Question
+category: "Movement and Action"
+core: false
+description: "How does the cerebellum use sensory feedback, prediction discrepancies, and experience-dependent circuit changes to support motor adaptation, conditioning, and the acquisition, timing, and retention of skills?"
 aliases:
   - Cerebellar Motor Learning
   - cerebellar motor learning
-title: How Does the Cerebellum Contribute to Motor Learning
-description: How does the cerebellum use sensory feedback, prediction discrepancies, and experience-dependent circuit changes to support motor adaptation, conditioning, and the acquisition, timing, and retention of skills?
-created: 2026-11-28T19:28:46.577Z
 tags:
   - Type/Scientific Question
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # How Does the Cerebellum Contribute to Motor Learning
@@ -133,7 +138,7 @@ There are finer coding questions as well: climbing fibers may reflect not only s
 | Question and representative study | Design / observation | What it can support | What it cannot directly support |
 | --- | --- | --- | --- |
 | Does conjunctive input induce synaptic LTD? (Ito & Kano, 1982, Neurosci Lett) | Conjunctive stimulation of parallel fibers and climbing fibers in rabbit cerebellar cortex, measuring subsequent synaptic responses | PF–PC transmission can undergo relatively long-lasting depression | That this LTD is the sole storage mechanism for every kind of motor learning |
-| Can human lesions disrupt motor adaptation? (Martin et al., 1996, Brain; Smith & Shadmehr, 2005, J Neurophysiol) | Prism throwing or mechanical perturbation, comparing patients with controls | Cerebellum-related tissue contributes importantly to several adaptation paradigms | That lesion effects necessarily occur at a particular single-cell synapse |
+| Can human lesions disrupt motor adaptation? (Martin et al., 1996, Brain; Smith & Shadmehr, 2005, J Neurophysiol) | Prism throwing or mechanical perturbation, comparing patients with controls | [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Cerebellum\|Cerebellum]]-related tissue contributes importantly to several adaptation paradigms | That lesion effects necessarily occur at a particular single-cell synapse |
 | Do single cells form learnable eyeblink timing? (Jirenhed et al., 2007, J Neurosci; Johansson et al., 2014, PNAS) | Record Purkinje cell simple spikes during conditioning, analyzing acquisition, extinction, and response latency | Cortical output can develop task-related pauses with associative learning | Explaining all behavior and long-term storage by the cortex alone |
 | Do climbing fiber events predict subsequent learning? (Medina & Lisberger, 2008, Nat Neurosci) | Macaque smooth pursuit, comparing trials with and without complex spikes and subsequent simple spike changes | Can track the association of across-trial teaching signals with output changes | That complex spikes have been proven necessary for this behavior by single-cell manipulation |
 | Can learning occur without visible climbing fiber teaching modulation? (Ke et al., 2009, Nat Neurosci) | Macaque VOR, using special stimuli to separate simple-spike- and complex-spike-related information | Under the conditions tested, classic climbing fiber teaching modulation is not always necessary | That eliminating climbing fiber activity altogether allows learning without cost |
@@ -241,7 +246,7 @@ Perform simultaneous **simple spike / complex spike recording, granule cell acti
 | (Suvrathan et al., 2016, Neuron) | Suvrathan, A., Payne, H. L., & Raymond, J. L. (2016). Timing Rules for Synaptic Plasticity Matched to Behavioral Function. | Neuron 92:959–967 | [DOI](https://doi.org/10.1016/j.neuron.2016.10.022) | Original research / plasticity time windows | Floccular and vermis LTD timing windows differ, matched to behavioral function; includes a figure-axis erratum that does not change the conclusion. |
 | (Morehead et al., 2017, J Cogn Neurosci) | Morehead, J. R., Taylor, J. A., Parvin, D. E., & Ivry, R. B. (2017). Characteristics of Implicit Sensorimotor Adaptation Revealed by Task-irrelevant Clamped Feedback. | J Cogn Neurosci 29:1061–1074 | [DOI](https://doi.org/10.1162/jocn_a_01108) | Original research / healthy human feedback clamp | Demonstrates a readout of implicit adaptation more readily separated from explicit strategies; alone cannot prove cerebellar neural necessity. |
 | (Wagner et al., 2017, Nature) | Wagner, M. J., Kim, T. H., Savall, J., Schnitzer, M. J., & Luo, L. (2017). Cerebellar granule cells encode the expectation of reward. | Nature 544:96–100 | [DOI](https://doi.org/10.1038/nature21726) | Original research / mouse granule cell calcium imaging | Granule cells encode not only sensorimotor context but also reward expectation; correlational readout is not a complete algorithmic proof. |
-| (Gutierrez-Castellanos et al., 2017, Neuron) | Gutierrez-Castellanos, N., Da Silva-Matos, C. M., Zhou, K., et al. (2017). Motor Learning Requires Purkinje Cell Synaptic Potentiation through Activation of AMPA-Receptor Subunit GluA3. | Neuron 93:409–424.e5 | [DOI](https://doi.org/10.1016/j.neuron.2016.11.046) | Original research / mouse genetics and behavior | GluA3-dependent synaptic potentiation is important in the learning tested; not proof that LTP is necessary for all learning. |
+| (Gutierrez-Castellanos et al., 2017, Neuron) | Gutierrez-Castellanos, N., Da Silva-Matos, C. M., Zhou, K., et al. (2017). [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Learning\|Motor Learning]] Requires Purkinje Cell Synaptic Potentiation through Activation of AMPA-Receptor Subunit GluA3. | Neuron 93:409–424.e5 | [DOI](https://doi.org/10.1016/j.neuron.2016.11.046) | Original research / mouse genetics and behavior | GluA3-dependent synaptic potentiation is important in the learning tested; not proof that LTP is necessary for all learning. |
 | (Heffley et al., 2018, Nat Neurosci) | Heffley, W., Song, E. Y., Xu, Z., et al. (2018). Coordinated cerebellar climbing fiber activity signals learned sensorimotor predictions. | Nat Neurosci 21:1431–1441 | [DOI](https://doi.org/10.1038/s41593-018-0228-8) | Original research / mouse population calcium imaging | Complex spike synchrony correlates with correct timing and outcome expectation; not a simple movement-error indicator. |
 | (Kostadinov et al., 2019, Nat Neurosci) | Kostadinov, D., Beau, M., Blanco-Pozo, M., & Häusser, M. (2019). Predictive and reactive reward signals conveyed by climbing fiber inputs to cerebellar Purkinje cells. | Nat Neurosci 22:950–962 | [DOI](https://doi.org/10.1038/s41593-019-0381-8) | Original research / mouse calcium imaging and electrophysiology | Climbing fibers can represent reward expectation, delivery, and omission; cannot be generalized as the only reward signal in the whole cerebellum. |
 | (Ikezoe et al., 2023, Commun Biol) | Ikezoe, K., Hidaka, N., Manita, S., et al. (2023). Cerebellar climbing fibers multiplex movement and reward signals during a voluntary movement task in mice. | Commun Biol 6:924 | [DOI](https://doi.org/10.1038/s42003-023-05309-9) | Original research / mouse two-photon calcium imaging | Single climbing-fiber-related activity may mix movement, licking, and reward variables; inference from calcium activity to spike firing is limited. |

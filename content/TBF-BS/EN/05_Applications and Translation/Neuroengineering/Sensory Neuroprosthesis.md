@@ -1,16 +1,21 @@
 ---
 publish: true
+type: application
+title: "Sensory Neuroprosthesis"
+axis: Applications and Translation
+category: "Neuroengineering"
+core: false
+description: "Inputting information into damaged sensory pathways through sensing, coding, and neural interfaces to help specific populations recover partial hearing, vision, somatosensation, or vestibular function; clinical maturity varies by channel and device."
 aliases:
   - Sensory neural prosthesis
   - Sensory neuroprosthesis
   - sensory neuroprosthesis
   - sensory neuroprostheses
-title: Sensory Neuroprosthesis
-description: Inputting information into damaged sensory pathways through sensing, coding, and neural interfaces to help specific populations recover partial hearing, vision, somatosensation, or vestibular function; clinical maturity varies by channel and device.
-created: 2026-11-29T04:45:29.883Z
 tags:
   - Type/Application
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Sensory Neuroprosthesis
@@ -92,7 +97,7 @@ A general model can be written as: **external or artificial sensor → feature e
 - **Key translation counterexample: approval does not mean continued availability.** Argus II obtained US **HDE (Humanitarian Device Exemption)** in 2013, with indications strictly limited to eligible adults with severe retinitis pigmentosa. Manufacturer's public filings show it later **stopped selling and withdrew from the market**; therefore the historical HDE must not be miswritten as "Argus II still routinely implantable in 2026" (FDA, 2013, HDE; Second Sight, 2021, SEC 10-K).
 - **PRIMA photovoltaic retinal prosthesis:** Early proof of concept and 4-year follow-up support that some patients with geographic atrophy (geographic atrophy, GA) can use external image-projection glasses to obtain measurable central visual information. The 2026 _New England Journal of Medicine_ paper (**published online 2025-10-20, journal volume/issue 2026**) reports the PRIMAvera multicenter **nonrandomized, single-arm** study with **38** people implanted and **32** completing the 12-month evaluation, of whom **26/32** met the study-defined clinically meaningful visual acuity improvement (about **81%**); the study recorded **26 serious adverse events in 19 participants**. The results are important, but the 6 lost to follow-up, surgery-related events, open design, dedicated projection glasses, and manufacturer involvement all limit extrapolations of the "natural vision restored" kind (Palanker et al., 2020, Ophthalmology; Muqit et al., 2024, Ophthalmol Sci; Holz et al., 2026, N Engl J Med; ClinicalTrials.gov, 2026, PRIMAvera Registry).
 - **Visual cortex prostheses:** Dynamic cortical stimulation can enable some sighted or blind participants to recognize simple shapes; a single-person 96-electrode cortical study also reported reproducible visual percepts. These are **human sensory-evocation and task proof of concept**, not mature therapies for independent travel on open roads or natural reading; macaque cortical array studies should be labeled animal mechanistic evidence (Beauchamp et al., 2020, Cell; Fernández et al., 2021, J Clin Invest; Chen et al., 2020, Science).
-- **Boundary comparison:** Optogenetics with specialized light stimulation produced partial visual function recovery in individual cases; the evidence should not be mixed into the "replicated success" count of electrode-implanted retinal prostheses (Sahel et al., 2021, Nat Med).
+- **Boundary comparison:** [[TBF-BS/EN/03_Methods and Models/Causal Interventions/Optogenetics|Optogenetics]] with specialized light stimulation produced partial visual function recovery in individual cases; the evidence should not be mixed into the "replicated success" count of electrode-implanted retinal prostheses (Sahel et al., 2021, Nat Med).
 
 ### 3. Touch, Pressure, and Proprioception: Human Evidence Exists, but Scale and Daily-Life Generalization Remain Limited
 
@@ -155,7 +160,7 @@ Here "mature" does not mean the same accessibility in every region, age group, e
 | Tactile feedback, peripheral nerve interface, somatosensory cortex microstimulation | Artificial touch and somatosensory coding | To be verified whether a node already exists |
 | Vestibular prosthesis, vestibulo-ocular reflex (VOR) | Posture/gaze stabilization and motion sensation | To be verified whether a node already exists |
 | Brain-computer interface (BCI), closed-loop neuromodulation | Sensing, decoding, and feedback control; conceptually overlapping but not identical | To be verified whether a node already exists |
-| Neuroplasticity, sensory coding, body ownership | Neural basis and user experience | To be verified whether a node already exists |
+| [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Neuroplasticity\|Neuroplasticity]], sensory coding, body ownership | Neural basis and user experience | To be verified whether a node already exists |
 | Randomized controlled trial, reproducibility, medical device regulation | Evidence strength and translation constraints | To be verified whether a node already exists |
 | Neuroethics, disability rights, assistive technology | Equity, cultural autonomy, long-term accessibility | To be verified whether a node already exists |
 
@@ -186,7 +191,7 @@ Here "mature" does not mean the same accessibility in every region, age group, e
 | (Palanker et al., 2020, Ophthalmology) | Palanker D. et al. (2020). Photovoltaic Restoration of Central Vision in Atrophic Age-Related Macular Degeneration. _Ophthalmology_ 127:1097–1104. | [DOI／Official entry](https://doi.org/10.1016/j.ophtha.2020.02.024) | Visual / PRIMA early human proof of concept | Can produce task-specific central vision; early small cohort using an external projection device |
 | (Muqit et al., 2024, Ophthalmol Sci) | Muqit M.M.K. et al. (2024). Prosthetic Visual Acuity with the PRIMA Subretinal Microchip in Patients with Atrophic Age-Related Macular Degeneration at 4 Years Follow-up. _Ophthalmol Sci_ 4:100510. | [DOI／Official entry](https://doi.org/10.1016/j.xops.2024.100510) | Visual / PRIMA pilot long follow-up (5 people) | Clues to long-term device performance; same research system as the early trial, not a large independent replication |
 | (Holz et al., 2026, N Engl J Med) | Holz F.G. et al. (2026; published online 2025-10-20). Subretinal Photovoltaic Implant to Restore Vision in Geographic Atrophy Due to AMD. _N Engl J Med_ 394:232–242. | [DOI／Official entry](https://doi.org/10.1056/NEJMoa2501396) | Visual / PRIMAvera multicenter single-arm clinical study | 38 implanted, 32 followed, 26 improved, with SAEs; nonrandomized, cannot assert normal vision |
-| (Beauchamp et al., 2020, Cell) | Beauchamp M.S. et al. (2020). Dynamic Stimulation of Visual Cortex Produces Form Vision in Sighted and Blind Humans. _Cell_ 181:774–783.e5. | [DOI／Official entry](https://doi.org/10.1016/j.cell.2020.04.033) | Visual / human stimulation-pattern experiment | Dynamic cortical stimulation can present simple shapes; not normal vision in daily scenes |
+| (Beauchamp et al., 2020, Cell) | Beauchamp M.S. et al. (2020). Dynamic Stimulation of [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Visual Cortex\|Visual Cortex]] Produces Form Vision in Sighted and Blind Humans. _Cell_ 181:774–783.e5. | [DOI／Official entry](https://doi.org/10.1016/j.cell.2020.04.033) | Visual / human stimulation-pattern experiment | Dynamic cortical stimulation can present simple shapes; not normal vision in daily scenes |
 | (Fernández et al., 2021, J Clin Invest) | Fernández E. et al. (2021). Visual percepts evoked with an intracortical 96-channel microelectrode array inserted in human occipital cortex. _J Clin Invest_ 131:e151331. | [DOI／Official entry](https://doi.org/10.1172/JCI151331) | Visual / single-case intracortical electrode study | Verified evoked perception and experimental tasks; very limited numbers and long-term use |
 | (Chen et al., 2020, Science) | Chen X. et al. (2020). Shape perception via a high-channel-count neuroprosthesis in monkey visual cortex. _Science_ 370:1191–1196. | [DOI／Official entry](https://doi.org/10.1126/science.abd7435) | Visual / nonhuman primate study | Feasibility of neural coding of spatial shapes; not counted as human clinical efficacy |
 | (Sahel et al., 2021, Nat Med) | Sahel J.-A. et al. (2021). Partial recovery of visual function in a blind patient after optogenetic therapy. _Nat Med_ 27:1223–1229. | [DOI／Official entry](https://doi.org/10.1038/s41591-021-01351-4) | Visual / single case of a different route | Demonstration of partial recovery with optogenetics plus external visual aids; not a replication of electrode-implanted prostheses |

@@ -77,7 +77,7 @@ This node brings together the social science replication project at top journals
 1. **One cannot treat 62% as "the proportion of true social science experiments."** It is the proportion significant in the same direction under a specific criterion; supplementary criteria give 57%–67% and the Bayesian true-positive rate gives 67%, so the number varies with the criterion (Camerer et al., 2018, Nat Hum Behav).
 2. **One cannot directly compare replication rates across fields.** The differences in selection and design among the three projects are described above; placing 36% and 62% side by side to conclude that "psychology is less reliable than social science" lacks a basis.
 3. **One cannot treat "peers can predict" as a reason that "the original studies are more credible."** Predictive power indicates that the field has discriminative judgment; it does not change the strength of evidence for any individual effect.
-4. **One cannot extrapolate from this case to natural science or neuroscience.** Neuroscience lacks a direct replication project of comparable scale (see the published node "Reproducibility").
+4. **One cannot extrapolate from this case to natural science or neuroscience.** Neuroscience lacks a direct replication project of comparable scale (see the published node "[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]]").
 
 ## Related Nodes
 

@@ -1,15 +1,20 @@
 ---
 publish: true
+type: question
+title: "How Does the Brain Select Actions"
+axis: Scientific Question
+category: "Movement and Action"
+core: false
+description: "How does the brain form preferences among multiple feasible actions based on sensory evidence, goals, reward history, and internal state, suppress competing actions, and translate the choice into concrete movements?"
 aliases:
   - Action selection
   - Action choice
   - action selection
-title: How Does the Brain Select Actions
-description: How does the brain form preferences among multiple feasible actions based on sensory evidence, goals, reward history, and internal state, suppress competing actions, and translate the choice into concrete movements?
-created: 2026-11-28T19:30:26.507Z
 tags:
   - Type/Scientific Question
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # How Does the Brain Select Actions
@@ -95,7 +100,7 @@ A 2025 experiment comparing similar reach-and-pull actions in mice while simulta
 
 ### Hypothesis F: Whether to initiate, waiting, and action strength have partially independent regulatory dimensions
 
-Spontaneous actions and hesitation are not necessarily equivalent to choosing among multiple goals. Dopamine neurons in some mouse tasks can influence future action initiation and vigor without providing highly specific encoding of action type (da Silva et al., 2018, Nature); activity and manipulation of the dorsomedial striatal indirect pathway can affect hesitation under uncertainty (Geramita et al., 2026, Nat Neurosci). Another 2026 study of lever-press counting and turning shows that direct/indirect pathways can respectively influence action-sequence progression and direction control, suggesting tight coupling between "discrete choice" and "continuous regulation" (Fallon et al., 2026, Nat Neurosci). These two new studies are **primary evidence from specific mouse tasks** and cannot yet claim cross-species, cross-task universal conclusions.
+Spontaneous actions and hesitation are not necessarily equivalent to choosing among multiple goals. [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/Dopamine|Dopamine]] neurons in some mouse tasks can influence future action initiation and vigor without providing highly specific encoding of action type (da Silva et al., 2018, Nature); activity and manipulation of the dorsomedial striatal indirect pathway can affect hesitation under uncertainty (Geramita et al., 2026, Nat Neurosci). Another 2026 study of lever-press counting and turning shows that direct/indirect pathways can respectively influence action-sequence progression and direction control, suggesting tight coupling between "discrete choice" and "continuous regulation" (Fallon et al., 2026, Nat Neurosci). These two new studies are **primary evidence from specific mouse tasks** and cannot yet claim cross-species, cross-task universal conclusions.
 
 ## Key Experiments and Research Designs
 
@@ -148,7 +153,7 @@ The key criterion is whether an intervention **can specifically change choice co
 
 **Evidence-evaluation rule:** Here "cross-method support" is not a strict independent-replication rate statistic, nor is it a systematic review. Multiple labs obtaining partly compatible results increases credibility, but the same optogenetic operation may share biases; consecutive papers from the same team cannot be counted as fully independent replications. Conversely, different results may arise from different tasks, brain regions, behavioral readouts, and intervention times; one must first determine whether the same falsifiable proposition was really tested.
 
-**Reproducibility and bias risks:** One should check animals/humans as the statistical unit, the hierarchical structure of trial-by-trial and neuron-by-neuron data, preprocessing flexibility, temporal alignment of neural signals with fine movements, nonspecific changes caused by stimulation, trial history, and post hoc model selection. For "negative results," one must distinguish well-powered null evidence, technical intervention failure, and non-reporting; this node does not write "no evidence yet" as "proven absent."
+**[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] and bias risks:** One should check animals/humans as the statistical unit, the hierarchical structure of trial-by-trial and neuron-by-neuron data, preprocessing flexibility, temporal alignment of neural signals with fine movements, nonspecific changes caused by stimulation, trial history, and post hoc model selection. For "negative results," one must distinguish well-powered null evidence, technical intervention failure, and non-reporting; this node does not write "no evidence yet" as "proven absent."
 
 ## Unresolved Questions
 
@@ -197,7 +202,7 @@ The key criterion is whether an intervention **can specifically change choice co
 | (Samejima et al., 2005, Science) | Samejima, K., Ueda, Y., Doya, K., & Kimura, M. (2005). Representation of action-specific reward values in the striatum. | Science 310:1337–1340 | [DOI](https://doi.org/10.1126/science.1115270) | Original research / monkey striatal recording | Action-value-related coding; neural correlation is not causal proof of value comparison. |
 | (Tai et al., 2012, Nat Neurosci) | Tai, L.-H., Lee, A. M., Benavidez, N., et al. (2012). Transient stimulation of distinct subpopulations of striatal neurons mimics changes in action value. | Nat Neurosci 15:1281–1289 | [DOI](https://doi.org/10.1038/nn.3188) | Original research / mouse closed-loop manipulation | Choice-stage pathway operation biases probability, mimicking action-value changes; time-window and history dependent. |
 | (Schultz et al., 1997, Science) | Schultz, W., Dayan, P., & Montague, P. R. (1997). A neural substrate of prediction and reward. | Science 275:1593–1599 | [DOI](https://doi.org/10.1126/science.275.5306.1593) | Original research / theoretical interpretation | The classic reward prediction error signal; does not prove all dopamine cells encode only value. |
-| (da Silva et al., 2018, Nature) | Alves da Silva, J., Tecuapetla, F., Paixão, V., & Costa, R. M. (2018). Dopamine neuron activity before action initiation gates and invigorates future movements. | Nature 554:244–248 | [DOI](https://doi.org/10.1038/nature25457) | Original research / mouse dopamine intervention | Shows regulation of initiation and action strength; not action-type-specific choice. |
+| (da Silva et al., 2018, Nature) | Alves da Silva, J., Tecuapetla, F., Paixão, V., & Costa, R. M. (2018). [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/Dopamine\|Dopamine]] neuron activity before action initiation gates and invigorates future movements. | Nature 554:244–248 | [DOI](https://doi.org/10.1038/nature25457) | Original research / mouse dopamine intervention | Shows regulation of initiation and action strength; not action-type-specific choice. |
 | (Coddington & Dudman, 2018, Nat Neurosci) | Coddington, L. T., & Dudman, J. T. (2018). The timing of action determines reward prediction signals in identified midbrain dopamine neurons. | Nat Neurosci 21:1563–1573 | [DOI](https://doi.org/10.1038/s41593-018-0245-7) | Original research / mouse cell recording | Action timing interacts with reward-related responses; avoid judging all related activity as pure reward. |
 | (Daw et al., 2006, Nature) | Daw, N. D., O'Doherty, J. P., Dayan, P., et al. (2006). Cortical substrates for exploratory decisions in humans. | Nature 441:876–879 | [DOI](https://doi.org/10.1038/nature04766) | Original research / human fMRI + model | Cortical correlates of explore–exploit decisions; imaging correlation rather than regional causal necessity. |
 | (Yin et al., 2004, Eur J Neurosci) | Yin, H. H., Knowlton, B. J., & Balleine, B. W. (2004). Lesions of dorsolateral striatum preserve outcome expectancy but disrupt habit formation in instrumental learning. | Eur J Neurosci 19:181–189 | [DOI](https://doi.org/10.1111/j.1460-9568.2004.03095.x) | Original research / rat lesions | Dorsolateral striatum is linked to habit formation; depends on training and definitions of devaluation. |
@@ -211,7 +216,7 @@ The key criterion is whether an intervention **can specifically change choice co
 | (Felsen & Mainen, 2008, Neuron) | Felsen, G., & Mainen, Z. F. (2008). Neural substrates of sensory-guided locomotor decisions in the rat superior colliculus. | Neuron 60:137–148 | [DOI](https://doi.org/10.1016/j.neuron.2008.09.019) | Original research / rat recording + intervention | Superior colliculus participates in odor-guided spatial choice; the category of orienting actions. |
 | (Lee & Sabatini, 2021, Nature) | Lee, J., & Sabatini, B. L. (2021). Striatal indirect pathway mediates exploration via collicular competition. | Nature 599:645–649 | [DOI](https://doi.org/10.1038/s41586-021-04055-4) | Original research / mouse circuit intervention | Striatal indirect pathway–superior colliculus participates in inhibition and exploration; left/right licking choice. |
 | (Schurger et al., 2012, PNAS) | Schurger, A., Sitt, J. D., & Dehaene, S. (2012). An accumulator model for spontaneous neural activity prior to self-initiated movement. | PNAS 109:E2904–E2913 | [DOI](https://doi.org/10.1073/pnas.1210467109) | Model / behavioral and EEG interpretation | An accumulation explanation of the readiness potential; not a conclusion on the free-will proposition. |
-| (Klaus et al., 2019, Annu Rev Neurosci) | Klaus, A., Alves da Silva, J., & Costa, R. M. (2019). What, If, and When to Move: Basal Ganglia Circuits and Self-Paced Action Initiation. | Annu Rev Neurosci 42:459–483 | [DOI](https://doi.org/10.1146/annurev-neuro-072116-031033) | Synthetic review | Summarizes what/if/when to move and basal ganglia circuits; synthesis is not strict replication. |
+| (Klaus et al., 2019, Annu Rev Neurosci) | Klaus, A., Alves da Silva, J., & Costa, R. M. (2019). What, If, and When to Move: [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Basal Ganglia\|Basal Ganglia]] Circuits and Self-Paced Action Initiation. | Annu Rev Neurosci 42:459–483 | [DOI](https://doi.org/10.1146/annurev-neuro-072116-031033) | Synthetic review | Summarizes what/if/when to move and basal ganglia circuits; synthesis is not strict replication. |
 | (Yttri & Dudman, 2016, Nature) | Yttri, E. A., & Dudman, J. T. (2016). Opponent and bidirectional control of movement velocity in the basal ganglia. | Nature 533:402–406 | [DOI](https://doi.org/10.1038/nature17639) | Original research / mouse causal | Movement velocity can be bidirectionally regulated by striatal pathways; a reminder not to confuse choice with vigor. |
 
 - **Bibliographic entry:** DOIs all point to resolvable stable identifier entry points; some publisher full texts may require subscription. Titles, years, journals, and DOIs were checked against public journal / PubMed records, and citation counts were not treated as evidence strength.

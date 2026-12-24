@@ -1,23 +1,51 @@
 ---
 publish: true
+type: question
+title: "How Do Neural Circuits Form During Development"
+axis: Scientific Questions
+category: "Development, Aging, and Disease Mechanisms"
+core: false
+description: "Using the mammalian retina—midbrain/thalamus—primary visual cortex pathway as the main model, this note traces the assembly of neural circuits from neurogenesis, axon pathfinding, and topographic map formation, through refinement by spontaneous activity, to the selective elimination of overproduced synapses, and distinguishes the strength of evidence for two classes of mechanisms: molecular prespecification and neural activity."
 aliases:
   - circuit assembly during development
   - neural circuit development
   - mechanisms of circuit formation
   - axon pathfinding and topographic map formation
-title: How Do Neural Circuits Form During Development
-description: "Using the mammalian retina—midbrain/thalamus—primary visual cortex pathway as the main model, this note traces the assembly of neural circuits from neurogenesis, axon pathfinding, and topographic map formation, through refinement by spontaneous activity, to the selective elimination of overproduced synapses, and distinguishes the strength of evidence for two classes of mechanisms: molecular prespecification and neural activity."
-created: 2026-12-19T13:03:22.792Z
 tags:
   - Type/Scientific Question
   - Layer/World
+review_status: needs_review
+objects:
+  - retinal ganglion cells
+  - superior colliculus
+  - thalamus
+  - primary visual cortex
+  - growth cone
+  - microglia
+  - astrocytes
+scales:
+  - molecular
+  - synaptic
+  - cellular
+  - circuit
+  - whole organism
+methods:
+  - gene knockout and knockin
+  - pharmacological intervention
+  - calcium imaging
+  - patch clamp
+  - neural tracing
+  - electron microscopy
+  - single-cell RNA sequencing
+knowledge_status: partially answered
+agent: "hy4-preview"
 ---
 
 # How Do Neural Circuits Form During Development
 
 > **Core question:** Restricted to the mammalian central nervous system (central nervous system, CNS), using the retina → superior colliculus (superior colliculus, SC) / dorsal lateral geniculate nucleus (dorsal lateral geniculate nucleus, dLGN) → primary visual cortex (primary visual cortex, V1) pathway as the principal source of evidence; the time window extends from embryonic neurogenesis to circuit stabilization (which in human prefrontal cortex can continue into the third decade of life (Petanjek et al., 2011, PNAS)). This question asks "how does a group of neurons progressively build, from scattered precursor cells, an ordered network with specific projection targets, topographic order, eye-specific layering, and connection strengths," and breaks it into six separately testable stages: neurogenesis and regional prespecification → axon pathfinding → establishment of a coarse topographic map → refinement driven by spontaneous correlated activity → refinement driven by sensory experience → selective elimination and stabilization after synaptic overproduction.
 >
-> **Boundary:** For the question of how adult plasticity is limited by molecular brakes and can be reopened, see the sister node [[TBF-BS/EN/01_Scientific Questions/Development Aging and Disease Mechanisms/What Are the Molecular Brakes on Critical Period Plasticity|What Are the Molecular Brakes on Critical Period Plasticity]]; for "the specific rules by which experience guides pruning," see this vault's node "How Is Synaptic Pruning Guided by Experience" (not yet published). This node does not discuss axon regeneration, transplantation, or artificial compensation.
+> **Boundary:** For the question of how adult plasticity is limited by molecular brakes and can be reopened, see the sister node [[TBF-BS/EN/01_Scientific Questions/Development Aging and Disease Mechanisms/What Are the Molecular Brakes on Critical Period Plasticity|What Are the Molecular Brakes on Critical Period Plasticity]]; for "the specific rules by which experience guides pruning," see this vault's node "[[TBF-BS/EN/01_Scientific Questions/Development Aging and Disease Mechanisms/How Is Synaptic Pruning Guided by Experience|How Is Synaptic Pruning Guided by Experience]]" (not yet published). This node does not discuss axon regeneration, transplantation, or artificial compensation.
 
 ## Why Does It Matter?
 
@@ -84,7 +112,7 @@ Supporting evidence:
 - **The source of activity.** The developing mammalian retina exhibits spontaneous correlated firing before vision begins: simultaneous recording of up to 100 ganglion cells in isolated newborn ferret and fetal cat retina revealed near-synchronous bursts lasting seconds, separated by 1–2 minutes of silence; each burst is a wave of excitation roughly hundreds of micrometers wide sweeping across the retina at about 100 μm/s (Meister et al., 1991, Science). Such waves are spatially composed of a mosaic of localized activity domains; their generation requires synaptic activation of nicotinic acetylcholine receptors on ganglion cells, and the sole cholinergic source is a uniformly distributed population of bistratified starburst amacrine cells (Feller et al., 1996, Science).
 - **Unfolding through successive relay levels.** In living newborn mice, these spontaneous waves propagate throughout the visual system before eye opening, depend on cholinergic transmission, and preferentially originate in the retina corresponding to the binocular visual field; they are the main activity source for the midbrain and V1, whereas in secondary visual areas they only modulate already-existing activity (Ackman et al., 2012, Nature).
 - **Quantification at the synaptic level.** Each geniculate cell continues to receive >20 retinal inputs for a considerable period after eye-specific layering has formed; over the 3 weeks spanning eye opening, all but 1–3 of these inputs are eliminated, while the surviving input's strength increases about 50-fold, contributed mainly by an increase in the number of release sites, partly by an increase in quantum size, with no significant contribution from changes in release probability (Chen & Regehr, 2000, Neuron).
-- **The executors of elimination.** C1q, the initiating protein of the classical complement cascade, is expressed by postnatal neurons under induction by immature astrocytes and localizes to synapses; mice deficient in C1q or downstream C3 show persistent defects in central synapse elimination, including failure of anatomical refinement of retina–geniculate connections (Stevens et al., 2007, Cell). Microglia engulf presynaptic inputs during the peak of pruning, and this engulfment depends on neural activity and the microglia-specific complement receptor 3 / C3 pathway (Schafer et al., 2012, Neuron).
+- **The executors of elimination.** C1q, the initiating protein of the classical complement cascade, is expressed by postnatal neurons under induction by immature astrocytes and localizes to synapses; mice deficient in C1q or downstream C3 show persistent defects in central synapse elimination, including failure of anatomical refinement of retina–geniculate connections (Stevens et al., 2007, Cell). [[TBF-BS/EN/02_Research Objects and Scales/Cell Types/Microglia|Microglia]] engulf presynaptic inputs during the peak of pruning, and this engulfment depends on neural activity and the microglia-specific complement receptor 3 / C3 pathway (Schafer et al., 2012, Neuron).
 - **The rules of competition.** Genetic evidence shows that **relative** synaptic efficacy, not absolute efficacy, determines the outcome of competition (Buffelli et al., 2003, Nature); in vivo time-lapse imaging directly recorded a single motor axon progressively "taking over" original synaptic sites on a muscle fiber (Walsh & Lichtman, 2003, Neuron).
 - **Parallel confirmation across relay levels.** Beyond dLGN, independent evidence in the superior colliculus supports an instructive role of retinal activity in topographic map refinement (Chandrasekaran et al., 2005, J Neurosci).
 
@@ -181,11 +209,11 @@ The first two hypotheses tend to treat spontaneous activity as a generic correla
   - [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] (general framework for evaluating evidence strength)
   - [[TBF-BS/EN/01_Scientific Questions/Development Aging and Disease Mechanisms/What Are the Molecular Brakes on Critical Period Plasticity|What Are the Molecular Brakes on Critical Period Plasticity]] (downstream of this node: why adult plasticity is limited)
 - **Candidate related nodes (already in the vault, not yet published):**
-  - Scientific question: How Is Synaptic Pruning Guided by Experience
-  - Objects: retinal ganglion cells, growth cone, superior colliculus, thalamus, primary visual cortex, thalamocortical circuit, direction-selective cells, pyramidal neurons, neural stem cells, microglia, astrocytes, BDNF, NMDA receptor, acetylcholine
+  - Scientific question: [[TBF-BS/EN/01_Scientific Questions/Development Aging and Disease Mechanisms/How Is Synaptic Pruning Guided by Experience|How Is Synaptic Pruning Guided by Experience]]
+  - Objects: retinal ganglion cells, growth cone, superior colliculus, thalamus, primary visual cortex, thalamocortical circuit, direction-selective cells, pyramidal neurons, neural stem cells, microglia, astrocytes, [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/BDNF|BDNF]], NMDA receptor, acetylcholine
   - Model systems: mouse model, nematode model, non-human primate model, human brain organoids
   - Methods: gene knockout and knockin, pharmacological intervention, lesion experiment, optogenetics, calcium imaging, two-photon microscopy, patch clamp, voltage clamp, electron microscopy, connectomics, neural tracing, single-cell RNA sequencing, spatial transcriptomics, Hebbian learning, spike-timing-dependent plasticity
-  - Reasoning: necessity and sufficiency, extrapolation from animal models to humans, correlation and causation, external validity, convergence of evidence
+  - Reasoning: necessity and sufficiency, extrapolation from animal models to humans, [[TBF-BS/EN/04_Evidence and Reasoning/Types of Inference/Correlation and Causation|correlation and causation]], external validity, convergence of evidence
 
 ## Key Literature and Resources
 
@@ -231,7 +259,7 @@ The first two hypotheses tend to treat spontaneous activity as a generic correla
 | (Petanjek et al., 2011, PNAS) | Petanjek Z, Judaš M, Šimić G, Rasin MR, Uylings HBM, Rakic P, Kostović I (2011). Extraordinary neoteny of synaptic spines in the human prefrontal cortex | PNAS 108(32):13281-13286 | [Original entry](https://doi.org/10.1073/pnas.1105108108) | — | — |
 | (Xu et al., 2011, Neuron) | Xu HP, Furman M, Mineur YS, Chen H, King SL, Zenisek D, Zhou ZJ, Butts DA, Tian N, Picciotto MR, Crair MC (2011). An instructive role for patterned spontaneous retinal activity in mouse visual map development | Neuron 70(6):1115-1127 | [Original entry](https://doi.org/10.1016/j.neuron.2011.04.028) | — | — |
 | (Ackman et al., 2012, Nature) | Ackman JB, Burbridge TJ, Crair MC (2012). Retinal waves coordinate patterned activity throughout the developing visual system | Nature 490(7419):219-225 | [Original entry](https://doi.org/10.1038/nature11529) | — | — |
-| (Schafer et al., 2012, Neuron) | Schafer DP, Lehrman EK, Kautzman AG, Koyama R, Mardinly AR, Yamasaki R, Ransohoff RM, Greenberg ME, Barres BA, Stevens B (2012). Microglia sculpt postnatal neural circuits in an activity and complement-dependent manner | Neuron 74(4):691-705 | [Original entry](https://doi.org/10.1016/j.neuron.2012.03.026) | — | — |
+| (Schafer et al., 2012, Neuron) | Schafer DP, Lehrman EK, Kautzman AG, Koyama R, Mardinly AR, Yamasaki R, Ransohoff RM, Greenberg ME, Barres BA, Stevens B (2012). [[TBF-BS/EN/02_Research Objects and Scales/Cell Types/Microglia\|Microglia]] sculpt postnatal neural circuits in an activity and complement-dependent manner | Neuron 74(4):691-705 | [Original entry](https://doi.org/10.1016/j.neuron.2012.03.026) | — | — |
 | (Kirkby et al., 2013, Neuron) | Kirkby LA, Sack GS, Firl A, Feller MB (2013). A role for correlated spontaneous activity in the assembly of neural circuits | Neuron 80(5):1129-1144 | [Original entry](https://doi.org/10.1016/j.neuron.2013.10.030) | — | — |
 | (Burbridge et al., 2014, Neuron) | Burbridge TJ, Xu HP, Ackman JB, Ge X, Zhang Y, Ye MJ, Zhou ZJ, Xu J, Contractor A, Crair MC (2014). Visual circuit development requires patterned activity mediated by retinal acetylcholine receptors | Neuron 84(5):1049-1064 | [Original entry](https://doi.org/10.1016/j.neuron.2014.10.051) | — | — |
 | (Xu et al., 2015, Dev Neurobiol) | Xu HP, Burbridge TJ, Chen MG, Ge X, Zhang Y, Zhou ZJ, Crair MC (2015). Spatial pattern of spontaneous retinal waves instructs retinotopic map refinement more than activity frequency | Dev Neurobiol 75(6):621-640 | [Original entry](https://doi.org/10.1002/dneu.22288) | — | — |

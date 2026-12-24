@@ -1,14 +1,21 @@
 ---
 publish: true
+type: concept
+title: "C. elegans Model"
+axis: Research Objects and Scales
+category: "Research Subjects and Model Systems"
+core: false
+description: "Uses Caenorhabditis elegans as its main experimental system, integrating genetics, cell lineage, the neural connectome, in vivo neural activity and behavioral intervention to study nervous system development, sensorimotor processes, plasticity and disease-related mechanisms, while delimiting its cross-species applicability."
 aliases:
-  - Caenorhabditis elegans model
-  - C. elegans model
-title: C. elegans Model
-description: Uses Caenorhabditis elegans as its main experimental system, integrating genetics, cell lineage, the neural connectome, in vivo neural activity and behavioral intervention to study nervous system development, sensorimotor processes, plasticity and disease-related mechanisms, while delimiting its cross-species applicability.
-created: 2026-11-29T02:03:59.996Z
+  - "Caenorhabditis elegans model"
+  - "C. elegans model"
+  - "C. elegans model"
+  - "Caenorhabditis elegans model"
 tags:
   - Type/Concept
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # C. elegans Model
@@ -191,7 +198,7 @@ WormBase officially announced in 2025 that WS298 is the last major standalone re
 - **Model systems:** Drosophila model, zebrafish model, rat model, mouse model, non-human primate model, brain organoid model, computational model.
 - **Structure and cells:** neuron, sensory neuron, motor neuron, neuromuscular junction, gap junction, programmed cell death, cell lineage, neuronal identity.
 - **Pathways and behavior:** olfactory chemotaxis, thermotaxis, mechanosensation, behavioral habituation, reverse locomotion, approach/avoidance choice, circadian rhythm and locomotor state.
-- **Molecular mechanisms:** _ced-3_, _ced-4_, _daf-2_, _daf-16_, _npr-1_, neuropeptide signaling, serotonin, dopamine, GABA.
+- **Molecular mechanisms:** _ced-3_, _ced-4_, _daf-2_, _daf-16_, _npr-1_, neuropeptide signaling, serotonin, dopamine, [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA|GABA]].
 - **Research methods:** electron-microscopy connectomics, calcium imaging, NeuroPAL, laser ablation, CRISPR/Cas9, RNA interference, single-cell transcriptomics, WormBase, Alliance of Genome Resources.
 - **Reasoning and applications:** structural versus functional connectivity, sex-specific neural circuits, reproducibility, model validity, aging and healthspan, neurodegenerative disease models.
 

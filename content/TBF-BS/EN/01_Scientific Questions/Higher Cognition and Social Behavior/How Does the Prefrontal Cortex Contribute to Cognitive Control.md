@@ -1,15 +1,20 @@
 ---
 publish: true
+type: question
+title: "How Does the Prefrontal Cortex Contribute to Cognitive Control"
+axis: Scientific Question
+category: "Higher Cognition and Social Behavior"
+core: false
+description: "Examines how the prefrontal cortex regulates cognition and action through goal and rule representations, population dynamics, and frontoparietal–thalamic–basal ganglia interactions, and distinguishes correlational, lesion, and interventional evidence."
 aliases:
-  - Prefrontal Cortex and Cognitive Control
-  - Executive Control Mechanisms of the Prefrontal Cortex
-  - Prefrontal cortex and cognitive control
-title: How Does the Prefrontal Cortex Contribute to Cognitive Control
-description: Examines how the prefrontal cortex regulates cognition and action through goal and rule representations, population dynamics, and frontoparietal–thalamic–basal ganglia interactions, and distinguishes correlational, lesion, and interventional evidence.
-created: 2026-11-28T19:31:41.607Z
+  - "Prefrontal Cortex and Cognitive Control"
+  - "Executive Control Mechanisms of the Prefrontal Cortex"
+  - "Prefrontal cortex and cognitive control"
 tags:
   - Type/Scientific Question
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # How Does the Prefrontal Cortex Contribute to Cognitive Control
@@ -222,7 +227,7 @@ Literature uses the **in-text author–year–journal-abbreviation** form (e.g.,
 | (Sakai & Passingham, 2003, Nat Neurosci) | Sakai K; Passingham RE. _Prefrontal interactions reflect future task operations_ | Nat Neurosci 6:75–81 (2003) | [DOI](https://doi.org/10.1038/nn987) | Original delay-task fMRI | Cross-domain prefrontal activity and network interactions during task preparation; fMRI coupling is not effective-connectivity direction |
 | (Mayr et al., 2003, Nat Neurosci) | Mayr U; Awh E; Laurey P. _Conflict adaptation effects in the absence of executive control_ | Nat Neurosci 6:450–452 (2003) | [DOI](https://doi.org/10.1038/nn1051) | Original behavioral counterevidence | Conflict adaptation can be partly explained by stimulus–response repetition/episodic retrieval; not proof that conflict monitoring does not exist |
 | (Koechlin et al., 2003, Science) | Koechlin E; Ody C; Kouneiher F. _The architecture of cognitive control in the human prefrontal cortex_ | Science 302:1181–1185 (2003) | [DOI](https://doi.org/10.1126/science.1088545) | Original human fMRI | Proposed a prefrontal control hierarchy composed of stimulus, context, and temporal episode; not equivalent to a universal linear gradient |
-| (Moore & Fallah, 2004, J Neurophysiol) | Moore T; Fallah M. _Microstimulation of the frontal eye field and its effects on covert spatial attention_ | J Neurophysiol 91:152–162 (2004) | [DOI](https://doi.org/10.1152/jn.00741.2002) | Original monkey microstimulation | Showed frontal eye field activity can change selective attention; a specific visuospatial pathway cannot be generalized to all cognitive control |
+| (Moore & Fallah, 2004, J Neurophysiol) | Moore T; Fallah M. _[[TBF-BS/EN/03_Methods and Models/Causal Interventions/Microstimulation\|Microstimulation]] of the frontal eye field and its effects on covert spatial attention_ | J Neurophysiol 91:152–162 (2004) | [DOI](https://doi.org/10.1152/jn.00741.2002) | Original monkey microstimulation | Showed frontal eye field activity can change selective attention; a specific visuospatial pathway cannot be generalized to all cognitive control |
 | (Kerns et al., 2004, Science) | Kerns JG; Cohen JD; MacDonald AW III; Cho RY; Stenger VA; Carter CS. _Anterior cingulate conflict monitoring and adjustments in control_ | Science 303:1023–1026 (2004) | [DOI](https://doi.org/10.1126/science.1089910) | Original fMRI + behavioral association | Conflict-period activity predicts subsequent adjustment; alternative explanations by feature repetition and learning history must be excluded |
 | (Curtis et al., 2004, J Neurosci) | Curtis CE; Rao VY; D'Esposito M. _Maintenance of spatial and motor codes during oculomotor delayed response tasks_ | J Neurosci 24:3944–3952 (2004) | [DOI](https://doi.org/10.1523/JNEUROSCI.5640-03.2004) | Original fMRI/task decomposition | Suggested coexistence of delay-period representations of space and action plans; does not uniquely attribute maintained content to DLPFC |
 | (O'Reilly, 2006, Science) | O'Reilly RC. _Biologically based computational models of high-level cognition_ | Science 314:91–94 (2006) | [DOI](https://doi.org/10.1126/science.1127242) | Computational model review | Biologically inspired model of prefrontal–basal ganglia gating; computational fit does not fully confirm in situ synaptic mechanisms |

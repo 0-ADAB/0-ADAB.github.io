@@ -1,14 +1,19 @@
 ---
 publish: true
+type: concept
+title: "Hypothalamus"
+axis: Research Objects and Scales
+category: "Brain Regions and Nuclei"
+core: false
+description: "The hypothalamus is a neuroendocrine and autonomic regulatory network located in the ventral diencephalon, composed of multiple nuclei with distinct cells and connections, coordinating energy and water-salt balance, body temperature, rhythms, sleep, stress, and reproduction-related behaviors."
 aliases:
-  - Hypothalamus
-  - hypothalamic region
-title: Hypothalamus
-description: The hypothalamus is a neuroendocrine and autonomic regulatory network located in the ventral diencephalon, composed of multiple nuclei with distinct cells and connections, coordinating energy and water-salt balance, body temperature, rhythms, sleep, stress, and reproduction-related behaviors.
-created: 2026-11-29T02:19:17.515Z
+  - "Hypothalamus"
+  - "hypothalamic region"
 tags:
   - Type/Concept
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Hypothalamus
@@ -120,7 +125,7 @@ At the same time, magnocellular AVP neurons of the PVN/SON regulate peripheral r
 
 ### 7. POA temperature, fever, and multiple effectors
 
-In 2016 two animal mechanism studies identified, respectively, some temperature-sensitive neurons in the POA (including BDNF/PACAP-related markers) and the relationship between TRPM2 and central heat sensing/fever limitation. By stimulating specific POA neurons and projection pathways, animals can alter heat production, heat dissipation, and environment-preference behavior, but **temperature-sensing neurons, fever ceilings, and all body-temperature changes are not the same control point**. (Tan et al., 2016, Cell; Song et al., 2016, Science)
+In 2016 two animal mechanism studies identified, respectively, some temperature-sensitive neurons in the POA (including [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/BDNF|BDNF]]/PACAP-related markers) and the relationship between TRPM2 and central heat sensing/fever limitation. By stimulating specific POA neurons and projection pathways, animals can alter heat production, heat dissipation, and environment-preference behavior, but **temperature-sensing neurons, fever ceilings, and all body-temperature changes are not the same control point**. (Tan et al., 2016, Cell; Song et al., 2016, Science)
 
 Physiological thermoregulation also involves parallel effectors including the brainstem, autonomic nerves, brown fat, skin blood flow, shivering, and seeking cool/warm environments; fever, post-exercise temperature rise, circadian fluctuation, and stress-induced hyperthermia have different mechanisms, and one cannot infer from a single temperature change that a POA cell population encodes a fixed "set point." (Morrison & Nakamura, 2019, Annu Rev Physiol)
 
@@ -255,7 +260,7 @@ The 2025 lactating-mouse study, the 2025 estrous-phase study in non-pregnant fem
 - **Superior/adjacent regions:** diencephalon; thalamus; subthalamic nucleus; epithalamus; pituitary; third ventricle; median eminence; optic chiasm; brainstem; cerebellum; basal ganglia.
 - **Internal anatomical nuclei:** suprachiasmatic nucleus SCN; paraventricular nucleus PVN; supraoptic nucleus SON; arcuate nucleus ARC; ventromedial hypothalamic nucleus VMH; dorsomedial hypothalamic nucleus DMH; lateral hypothalamic area LH; preoptic area POA; medial preoptic area MPOA; mammillary body; infundibular nucleus; ventrolateral preoptic area VLPO.
 - **Related but not equivalent structures:** subfornical organ SFO; organum vasculosum of the lamina terminalis OVLT; paraventricular nucleus of thalamus PVT; anterior pituitary; posterior pituitary; hippocampus; amygdala; prefrontal cortex.
-- **Neuron populations and molecules:** AgRP neurons; POMC neurons; orexin/hypocretin neurons; MPOA Gal neurons; VMHvl Esr1 neurons; GnRH; kisspeptin; TRH; CRH/CRF; vasopressin AVP; oxytocin OXT; leptin; MC4R; NPY; BDNF; PACAP; TRPM2.
+- **Neuron populations and molecules:** AgRP neurons; POMC neurons; orexin/hypocretin neurons; MPOA Gal neurons; VMHvl Esr1 neurons; GnRH; kisspeptin; TRH; CRH/CRF; vasopressin AVP; oxytocin OXT; leptin; MC4R; NPY; [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/BDNF|BDNF]]; PACAP; TRPM2.
 - **Scientific questions/functions:** energy homeostasis; hunger and foraging; thirst; water-salt balance; thermoregulation; fever; circadian rhythms; wakefulness and sleep; stress response; neuroendocrine feedback; reproductive endocrinology; parental behavior; aggression and sexual behavior; behavioral priority; neuro-immune modulation.
 - **Diseases and translation:** monogenic obesity; congenital leptin deficiency; POMC/LEPR deficiency; MC4R pathway; acquired hypothalamic obesity; craniopharyngioma; narcolepsy; hypopituitarism; diabetes insipidus; circadian rhythm disorders.
 - **Methods and evidence:** hormone assays; optogenetics/chemogenetics; cell-type labeling and projection tracing; high-density electrophysiology; single-cell/single-nucleus transcriptomics; spatial transcriptomics; lesions and transplantation; human genetic pedigrees; open-label trials; expert consensus; cross-species reproducibility.
@@ -295,7 +300,7 @@ The 2025 lactating-mouse study, the 2025 estrous-phase study in non-pregnant fem
 | 27 | (Herbison, 2016, Nat Rev Endocrinol) | Herbison, A. E. (2016). _Control of puberty onset and fertility by gonadotropin-releasing hormone neurons_ | Nat Rev Endocrinol 12:452–466 | [DOI](https://doi.org/10.1038/nrendo.2016.70) | Review of GnRH and puberty mechanisms | Kisspeptin/GnRH and the developmental/reproductive axis; human and rodent feedback circuits differ |
 | 28 | (Herman et al., 2016, Compr Physiol) | Herman, J. P.; McKlveen, J. M.; Ghosal, S. et al. (2016). _Regulation of the Hypothalamic-Pituitary-Adrenocortical Stress Response_ | Compr Physiol 6(2):603–621 | [DOI](https://doi.org/10.1002/j.2040-4603.2016.tb00694.x) | Comprehensive stress/HPA review | PVN CRH with pituitary/adrenal feedback under limbic/brainstem control; acute and chronic stress differ |
 | 29 | (Song et al., 2016, Science) | Song, K.; Wang, H.; Kamm, G. B. et al. (2016). _The TRPM2 channel is a hypothalamic heat sensor that limits fever and can drive hypothermia_ | Science 353(6306):1393–1398 | [DOI](https://doi.org/10.1126/science.aaf7537) | Original animal temperature/molecular intervention | POA TRPM2-related heat sensing and fever ceiling; all thermoregulation cannot be summarized by a single channel |
-| 30 | (Tan et al., 2016, Cell) | Tan, C. L.; Cooke, E. K.; Leib, D. E. et al. (2016). _Warm-Sensitive Neurons that Control Body Temperature_ | Cell 167(1):47–59.e15 | [DOI](https://doi.org/10.1016/j.cell.2016.08.028) | Original mouse POA recording and projection manipulation | POA BDNF/PACAP cells affect heat dissipation, thermogenesis, and cool-seeking; not the only temperature sensor |
+| 30 | (Tan et al., 2016, Cell) | Tan, C. L.; Cooke, E. K.; Leib, D. E. et al. (2016). _Warm-Sensitive Neurons that Control Body Temperature_ | Cell 167(1):47–59.e15 | [DOI](https://doi.org/10.1016/j.cell.2016.08.028) | Original mouse POA recording and projection manipulation | POA [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/BDNF\|BDNF]]/PACAP cells affect heat dissipation, thermogenesis, and cool-seeking; not the only temperature sensor |
 | 31 | (Zimmerman et al., 2016, Nature) | Zimmerman, C. A.; Lin, Y.-C.; Leib, D. E. et al. (2016). _Thirst neurons anticipate the homeostatic consequences of eating and drinking_ | Nature 537:680–684 | [DOI](https://doi.org/10.1038/nature18950) | Original mouse SFO in vivo recording | Anticipatory sensory signals of eating/drinking modulate thirst circuits; not only slow blood-osmolarity feedback |
 | 32 | (Campbell et al., 2017, Nat Neurosci) | Campbell, J. N.; Macosko, E. Z.; Fenselau, H. et al. (2017). _A molecular census of arcuate hypothalamus and median eminence cell types_ | Nat Neurosci 20:484–496 | [DOI](https://doi.org/10.1038/nn.4495) | Original mouse ARC-ME single-cell transcriptomics | Arcuate nucleus and median eminence cells are highly heterogeneous; transcriptional clusters are not functional definitions |
 | 33 | (Chen et al., 2017, Cell Rep) | Chen, R.; Wu, X.; Jiang, L.; Zhang, Y. (2017). _Single-Cell RNA-Seq Reveals Hypothalamic Cell Diversity_ | Cell Rep 18(13):3227–3241 | [DOI](https://doi.org/10.1016/j.celrep.2017.03.004) | Original rodent whole-hypothalamus single-cell | Expands cell classes and fasting responses; cell-type assignment without spatial coordinates should not be overextended |

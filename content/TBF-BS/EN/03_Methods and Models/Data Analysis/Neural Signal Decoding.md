@@ -1,16 +1,21 @@
 ---
 publish: true
+type: method
+title: "Neural Signal Decoding"
+axis: Methods and Models
+category: "Data Analysis"
+core: false
+description: "Neural decoding evaluates the predictability of specific information in observed signals by training and independently evaluating models that predict stimuli, behavior, task states, or continuous outputs from patterns of neural measurements; decoding success itself does not prove that the brain uses the same algorithm, that a neural causal mechanism is involved, or that thoughts can be read out directly under other conditions."
 aliases:
   - Neural Decoding
   - Brain Signal Decoding
   - Neural Information Decoding
   - Brain Decoding
-title: Neural Signal Decoding
-description: Neural decoding evaluates the predictability of specific information in observed signals by training and independently evaluating models that predict stimuli, behavior, task states, or continuous outputs from patterns of neural measurements; decoding success itself does not prove that the brain uses the same algorithm, that a neural causal mechanism is involved, or that thoughts can be read out directly under other conditions.
-created: 2026-11-29T03:37:23.954Z
 tags:
   - Type/Method
   - Layer/Observation
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Neural Signal Decoding
@@ -218,7 +223,7 @@ The weights of a discriminative model are affected by correlations between neura
 - **Encoding models:** Form a complement with decoding, "stimulus → neural activity" versus "neural activity → stimulus/behavioral variable."
 - **fMRI, EEG, MEG, electrocorticography, single-neuron recording:** As different measurement modalities, they determine the scale and limitations of decoding.
 - **Brain–computer interfaces, neuroprostheses, semantic representations, visual representations:** Important application and theoretical connection points for decoding algorithms.
-- **Reproducibility, cross-validation, circular analysis, statistical independence, model generalization, experimental confounding, causal inference:** Form the review framework for interpreting decoding results.
+- **[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]], cross-validation, circular analysis, statistical independence, model generalization, experimental confounding, causal inference:** Form the review framework for interpreting decoding results.
 
 ## Key Literature and Materials
 

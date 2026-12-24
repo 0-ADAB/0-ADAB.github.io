@@ -1,5 +1,11 @@
 ---
 publish: true
+type: method
+title: "Spiking Neural Network"
+axis: Methods and Models
+category: "Theoretical and Computational Models"
+core: false
+description: "A network model composed of neuron units with membrane potential or other internal states, threshold-triggered spikes, and timing-dependent synaptic interactions, used to study neural temporal computation and event-driven learning and implementation, but whose engineering performance cannot directly prove biological mechanisms."
 aliases:
   - Spiking Neural Network
   - Spiking Neural Networks
@@ -7,12 +13,11 @@ aliases:
   - SNNs
   - Spiking Neural Network Model
   - Firing Neural Network
-title: Spiking Neural Network
-description: A network model composed of neuron units with membrane potential or other internal states, threshold-triggered spikes, and timing-dependent synaptic interactions, used to study neural temporal computation and event-driven learning and implementation, but whose engineering performance cannot directly prove biological mechanisms.
-created: 2026-11-29T03:48:55.115Z
 tags:
   - Type/Method
   - Layer/Observation
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Spiking Neural Network
@@ -264,7 +269,7 @@ The following is organized as **original physiological experiments → models an
 
 | In-text Citation | Authors, Year, and Paper Title | Journal/Publication Information | DOI/Permanent Link | Source Type | Main Support and Limitations |
 | --- | --- | --- | --- | --- | --- |
-| `(Mainen & Sejnowski, 1995, Science)` | Mainen, Z. F. & Sejnowski, T. J. (1995). Reliability of spike timing in neocortical neurons. | Science 268(5216):1503–1506 | [DOI](https://doi.org/10.1126/science.7770778) | Original cellular electrophysiology | Spike timing can be highly reliable under repeated input; cannot be generalized to precise coding in all behavioral contexts. |
+| `(Mainen & Sejnowski, 1995, Science)` | Mainen, Z. F. & Sejnowski, T. J. (1995). [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability\|Reliability]] of spike timing in neocortical neurons. | Science 268(5216):1503–1506 | [DOI](https://doi.org/10.1126/science.7770778) | Original cellular electrophysiology | Spike timing can be highly reliable under repeated input; cannot be generalized to precise coding in all behavioral contexts. |
 | `(Victor & Purpura, 1996, J Neurophysiol)` | Victor, J. D. & Purpura, K. P. (1996). Nature and precision of temporal coding in visual cortex: a metric-space analysis. | J Neurophysiol 76(2):1310–1326 | [DOI](https://doi.org/10.1152/jn.1996.76.2.1310) | Original neural recording/analysis method | Provides a distance analysis of spike-timing structure; the metric depends on timescale and stimulus design. |
 | `(van Vreeswijk & Sompolinsky, 1996, Science)` | van Vreeswijk, C. & Sompolinsky, H. (1996). Chaos in neuronal networks with balanced excitatory and inhibitory activity. | Science 274(5293):1724–1726 | [DOI](https://doi.org/10.1126/science.274.5293.1724) | Theory/network dynamics | Explains irregular activity in E/I-balanced networks; a theoretical construction, not experimental proof of a single circuit. |
 | `(Maass, 1997, Neural Netw)` | Maass, W. (1997). Networks of spiking neurons: The third generation of neural network models. | Neural Netw 10(9):1659–1671 | [DOI](https://doi.org/10.1016/S0893-6080%2897%2900011-7) | Theory/computational power | Systematizes the formal power of SNN temporal computation; theoretical comparisons do not guarantee real efficiency advantages on general tasks. |

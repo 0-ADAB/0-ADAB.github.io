@@ -1,16 +1,21 @@
 ---
 publish: true
+type: application
+title: "Bidirectional Brain-Computer Interface"
+axis: Applications and Translation
+category: "Neuroengineering"
+core: false
+description: "A neural interface technology that decodes neural activity to control external devices and feeds device state back to the user through neural stimulation, forming a sensory–motor closed loop; clinical applications remain mainly at the research and early-translation stage."
 aliases:
   - Bidirectional BCI
   - Bidirectional brain-machine interface
   - Bidirectional brain-computer interface
   - Brain-machine-brain interface
-title: Bidirectional Brain-Computer Interface
-description: A neural interface technology that decodes neural activity to control external devices and feeds device state back to the user through neural stimulation, forming a sensory–motor closed loop; clinical applications remain mainly at the research and early-translation stage.
-created: 2026-11-29T04:44:41.625Z
 tags:
   - Type/Application
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Bidirectional Brain-Computer Interface
@@ -95,7 +100,7 @@ The 2020 osseointegrated neuromusculoskeletal prosthesis report and the 2023 fol
 | Motor function | Task time with/without neural feedback, misgrasps/drops, force regulation, visual dependence | Benefits from algorithms or robotic automatic control mixed into sensory feedback |
 | Real-life use | Autonomous home-use time, activity participation, patient-reported outcomes, care dependence | A single lab demonstration written as general daily independence |
 | Long-term safety | Implant infection/skin breakdown, tissue reaction, electrode failure, seizure risk assessment, reoperation, maintenance | Short-term "no adverse events reported" written as long-term safety |
-| Reproducibility | Across people, devices, centers, preregistered endpoints and reproducible algorithms | Multiple sessions/papers from the same subject treated as independent clinical replications |
+| [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility\|Reproducibility]] | Across people, devices, centers, preregistered endpoints and reproducible algorithms | Multiple sessions/papers from the same subject treated as independent clinical replications |
 
 There are real tensions between different types of endpoints: more "natural" sensation does not necessarily make movements faster; faster operation does not necessarily indicate better body ownership, quality of life, or long-term independence. Study designs should separate neural feedback from visual cues, decoders, and shared autonomous control ((Valle et al., 2018, Neuron); (Flesher et al., 2021, Science); (Pandarinath & Bensmaia, 2022, Physiol Rev)).
 
@@ -134,9 +139,9 @@ There are real tensions between different types of endpoints: more "natural" sen
 - Neuroprosthesis control: motor decoding and actuator control overlap substantially with this node; this node additionally focuses on neural write-in and bidirectional coupling.
 - Brain-computer interface, cortical microelectrode arrays, electrocorticography (ECoG), motor cortex M1, primary somatosensory cortex S1.
 - Peripheral nerve interfaces, neural encoding and decoding, functional electrical stimulation (FES), spinal cord stimulation (SCS), brain–spinal cord interface.
-- Neuroplasticity, touch and proprioception, implanted medical device safety, neural data privacy.
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Neuroplasticity|Neuroplasticity]], touch and proprioception, implanted medical device safety, neural data privacy.
 
-**Knowledge-base organization suggestion:** At the "Neuroprosthesis Control" node, emphasize actuators/algorithms/patient function; at "Closed-Loop Neuromodulation," emphasize pathological-state detection and therapeutic feedback; this node highlights only **bidirectional neural signal read/write, sensory coding, human–device co-adaptation, and strict clinical evidence boundaries**.
+**Knowledge-base organization suggestion:** At the "Neuroprosthesis Control" node, emphasize actuators/algorithms/patient function; at "[[TBF-BS/EN/05_Applications and Translation/Neuroengineering/Closed-Loop Neuromodulation|Closed-Loop Neuromodulation]]," emphasize pathological-state detection and therapeutic feedback; this node highlights only **bidirectional neural signal read/write, sensory coding, human–device co-adaptation, and strict clinical evidence boundaries**.
 
 ## References
 

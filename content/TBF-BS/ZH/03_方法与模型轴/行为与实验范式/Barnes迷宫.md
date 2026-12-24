@@ -1,17 +1,22 @@
 ---
 publish: true
+type: method
+title: "Barnes迷宫"
+axis: 方法与模型
+category: "行为与实验范式"
+core: false
+description: "以强光照射的开阔圆形平台迫使啮齿类寻找唯一逃生孔的行为范式，用于测量空间参考记忆；结果解释受视觉能力、搜索策略与应激水平制约。"
 aliases:
   - Barnes maze
   - Barnes 迷宫
   - 巴恩斯迷宫
   - Barnes圆形平台
   - 环形平台任务
-title: Barnes迷宫
-description: 以强光照射的开阔圆形平台迫使啮齿类寻找唯一逃生孔的行为范式，用于测量空间参考记忆；结果解释受视觉能力、搜索策略与应激水平制约。
-created: 2026-10-14T13:10:43.025Z
 tags:
   - 类型/方法
   - 层/观测
+review_status: needs_review
+agent: "DeepSeek-V4.1-Flash"
 ---
 
 # Barnes迷宫
@@ -93,7 +98,7 @@ tags:
 
 **老化与突触可塑性。** 1979 年的原始研究比较 32 只衰老大鼠（28 至 34 月龄）与 32 只成年大鼠（10 至 16 月龄），发现衰老组对奖励位置的记忆更差；齿状回与穿通纤维通路的突触反应在三次短暂高频刺激后，年轻组维持增强至少 14 天，衰老组在第一次后即衰减，且增强幅度与环形平台成绩在组内与组间均相关 (Barnes, 1979, J Comp Physiol Psychol)。这是相关性证据，不是因果证据。同期另一项研究亦报告老年大鼠的空间记忆缺损 (Barnes et al., 1980, Can J Psychol)。后续研究报告老年大鼠的场所地图在同一记录段内稳定、但在记录段之间频繁整体重排，行为成绩与之对应的双峰分布提示地图多稳态 (Barnes et al., 1997, Nature)；同一批老年大鼠还表现出场所野的经验依赖性扩张缺失，而 theta 节律本身改变很小 (Shen et al., 1997, J Neurosci)。老化在海马不同亚区呈选择性改变，并非全面衰退；且老化表现与海马损伤后的表现部分相似，但相似性不等于同一机制 (Barnes, 1994, Trends Neurosci; Rosenzweig & Barnes, 2003, Prog Neurobiol)。
 
-**分子与遗传操纵。** 携带 CaMKII-Asp286 突变的小鼠在高频刺激下长时程增强正常，但在 5 至 10 Hz 范围内频率反应曲线偏向长时程抑制；这些小鼠在 Barnes 迷宫中无法学会依据空间线索定位，而其中一个品系的情境恐惧条件化正常 (Bach et al., 1995, Cell)。这一分离被用来论证空间记忆与情境记忆虽同依赖海马，但可能由不同突触机制介导。
+**分子与遗传操纵。** 携带 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/CaMKII|CaMKII]]-Asp286 突变的小鼠在高频刺激下长时程增强正常，但在 5 至 10 Hz 范围内频率反应曲线偏向长时程抑制；这些小鼠在 Barnes 迷宫中无法学会依据空间线索定位，而其中一个品系的情境恐惧条件化正常 (Bach et al., 1995, Cell)。这一分离被用来论证空间记忆与情境记忆虽同依赖海马，但可能由不同突触机制介导。
 
 **阿尔茨海默病样模型：阳性与阴性并存。** 7 月龄 APP(SW) 小鼠在 16 孔环形平台上表现出可检出的认知损害 (Pompl et al., 1999, J Neurosci Methods)；16 月龄 APPswe/PS1dE9 小鼠在采集期与探针期均受损，且更少采用空间策略，但反转期未受损 (O'Leary & Brown, 2009, Behav Brain Res)。与之相对，APP+PS1 双转基因小鼠在 5 至 7 月龄与 15 至 17 月龄均未在环形平台上显示组间差异 (Arendash et al., 2001, Brain Res)，Tg2576 小鼠在 3 至 19 月龄的六项认知任务中仅在 Y 迷宫与可见平台任务上受损 (King & Arendash, 2002, Physiol Behav)。系统综述汇总 49 篇文献后指出，环形平台在该模型中检出显著损害的比例最低 (Stewart et al., 2011, J Alzheimers Dis)。这些结果共同说明：任务敏感度依赖模型、年龄与协议，不能以单篇阳性结果确立任务效力；专门比较各行为测试年龄敏感度的综述亦指出，不同测试的属性与限度不同，适用年龄段不能互换 (Kennard & Woodruff-Pak, 2011, Front Aging Neurosci)。
 
@@ -109,9 +114,9 @@ tags:
 
 **与放射臂迷宫、T 迷宫交替。** 放射臂迷宫可同时分离参考记忆与工作记忆，但依赖食物剥夺；T 迷宫交替对工作记忆更敏感，在 Tg2576 模型中检出率高于环形平台 (Stewart et al., 2011, J Alzheimers Dis)。选择哪一项任务取决于所要分离的记忆成分，而不是任务的新旧 (Sharma et al., 2010, Life Sci)。
 
-**与情境恐惧条件化。** 两者可共同用于分离海马依赖的不同记忆类型；CaMKII 突变体在 Barnes 迷宫受损而情境恐惧条件化保留的结果即为典型用法 (Bach et al., 1995, Cell)。
+**与情境恐惧条件化。** 两者可共同用于分离海马依赖的不同记忆类型；[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/CaMKII|CaMKII]] 突变体在 Barnes 迷宫受损而情境恐惧条件化保留的结果即为典型用法 (Bach et al., 1995, Cell)。
 
-**与旷场、高架十字迷宫。** 开阔区回避与趋触性是焦虑样行为指标，但开阔场地范式对焦虑的解释力有限，不能用旷场成绩单独校正本任务成绩；两者应在同一批动物上分别测量并作为协变量报告 (Prut & Belzung, 2003, Eur J Pharmacol; Harrison et al., 2009, Behav Brain Res)。
+**与旷场、[[TBF-BS/ZH/03_方法与模型轴/行为与实验范式/高架十字迷宫|高架十字迷宫]]。** 开阔区回避与趋触性是焦虑样行为指标，但开阔场地范式对焦虑的解释力有限，不能用旷场成绩单独校正本任务成绩；两者应在同一批动物上分别测量并作为协变量报告 (Prut & Belzung, 2003, Eur J Pharmacol; Harrison et al., 2009, Behav Brain Res)。
 
 **与在体电生理。** 场所野记录提供了行为成绩与网络表征之间的中间层：同一批老年大鼠的行为双峰分布与场所地图的多稳态相对应，场所野的经验依赖性可塑性亦随年龄下降 (Barnes et al., 1997, Nature; Shen et al., 1997, J Neurosci)。这类组合设计能把「成绩差」推进到「表征不稳定」，但仍不构成因果链。
 
@@ -121,7 +126,7 @@ tags:
 
 - [[TBF-BS/ZH/03_方法与模型轴/03_方法与模型轴|方法与模型轴]]
 - [[TBF-BS/ZH/04_证据与推理轴/证据质量/可重复性|可重复性]]
-- 同分类的相关节点（尚未发布，暂以纯文本列出）：Morris水迷宫、放射状臂迷宫、恐惧条件化、旷场实验、高架十字迷宫、新物体识别、逆转学习任务、延迟折扣任务
+- 同分类的相关节点（尚未发布，暂以纯文本列出）：[[TBF-BS/ZH/03_方法与模型轴/行为与实验范式/Morris水迷宫|Morris水迷宫]]、[[TBF-BS/ZH/03_方法与模型轴/行为与实验范式/放射状臂迷宫|放射状臂迷宫]]、[[TBF-BS/ZH/03_方法与模型轴/行为与实验范式/恐惧条件化|恐惧条件化]]、[[TBF-BS/ZH/03_方法与模型轴/行为与实验范式/旷场实验|旷场实验]]、[[TBF-BS/ZH/03_方法与模型轴/行为与实验范式/高架十字迷宫|高架十字迷宫]]、[[TBF-BS/ZH/03_方法与模型轴/行为与实验范式/新物体识别|新物体识别]]、[[TBF-BS/ZH/03_方法与模型轴/行为与实验范式/逆转学习任务|逆转学习任务]]、[[TBF-BS/ZH/03_方法与模型轴/行为与实验范式/延迟折扣任务|延迟折扣任务]]
 - 跨轴的相关主题（尚未发布，暂以纯文本列出）：海马与空间记忆的关系、老化对认知的影响、阿尔茨海默病动物模型、创伤性脑损伤模型、行为表型分析的实验设计
 
 ## 关键文献与资料
@@ -134,7 +139,7 @@ tags:
 | (Markowska et al., 1989, Neurobiol Aging) | Markowska AL; Stone WS; Ingram DK; Reynolds J; Gold PE; Conti LH; Pontecorvo MJ; Wenk GL; Olton DS (1989). Individual differences in aging: behavioral and neurobiological correlates. | Neurobiol Aging 10(1):31–43 | [原文入口](https://doi.org/10.1016/s0197-4580%2889%2980008-9) | 原始实验 | 老年大鼠多任务组合（含环形平台）与神经化学、睡眠指标的个体差异；相关性分析，样本为单一品系 |
 | (Gallagher et al., 1993, Behav Neurosci) | Gallagher M; Burwell R; Burchinal MR (1993). Severity of spatial learning impairment in aging: development of a learning index for performance in the Morris water maze. | Behav Neurosci 107(4):618–626 | [原文入口](https://doi.org/10.1037/0735-7044.107.4.618) | 原始实验 | 提出以多指标合成学习指数处理个体差异；对象为水迷宫而非环形平台，方法学可迁移但不可直接等同 |
 | (Barnes, 1994, Trends Neurosci) | Barnes CA (1994). Normal aging: regionally specific changes in hippocampal synaptic transmission. | Trends Neurosci 17(1):13–18 | [原文入口](https://doi.org/10.1016/0166-2236%2894%2990029-9) | 同行评议综述 | 老化在海马不同亚区呈选择性改变，反驳「全面衰退」的笼统表述；综述性结论，不含新数据 |
-| (Bach et al., 1995, Cell) | Bach ME; Hawkins RD; Osman M; Kandel ER; Mayford M (1995). Impairment of spatial but not contextual memory in CaMKII mutant mice with a selective loss of hippocampal LTP in the range of the theta frequency. | Cell 81(6):905–915 | [原文入口](https://doi.org/10.1016/0092-8674%2895%2990010-1) | 原始实验 | CaMKII-Asp286 小鼠在 Barnes 迷宫中无法依据空间线索定位，情境恐惧条件化正常；仅一个品系的情境记忆正常，外推需谨慎 |
+| (Bach et al., 1995, Cell) | Bach ME; Hawkins RD; Osman M; Kandel ER; Mayford M (1995). Impairment of spatial but not contextual memory in [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/CaMKII\|CaMKII]] mutant mice with a selective loss of hippocampal LTP in the range of the theta frequency. | Cell 81(6):905–915 | [原文入口](https://doi.org/10.1016/0092-8674%2895%2990010-1) | 原始实验 | [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/CaMKII\|CaMKII]]-Asp286 小鼠在 Barnes 迷宫中无法依据空间线索定位，情境恐惧条件化正常；仅一个品系的情境记忆正常，外推需谨慎 |
 | (Whishaw & Tomie, 1996, Physiol Behav) | Whishaw IQ; Tomie JA (1996). Of mice and mazes: similarities between mice and rats on dry land but not water mazes. | Physiol Behav 60(5):1191–1197 | [原文入口](https://doi.org/10.1016/s0031-9384%2896%2900176-x) | 原始实验 | 小鼠在干地任务上与大鼠相当、在水池中落后，支持干地任务的物种公平性；任务为放射臂与位置任务，非 Barnes 迷宫本身 |
 | (Barnes et al., 1997, Nature) | Barnes CA; Suster MS; Shen J; McNaughton BL (1997). Multistability of cognitive maps in the hippocampus of old rats. | Nature 388(6639):272–275 | [原文入口](https://doi.org/10.1038/40859) | 原始实验 | 老年大鼠场所地图在同一记录段内稳定、段间频繁重排，行为成绩双峰；行为任务为空间记忆任务，样本量小 |
 | (Lindner, 1997, Neurobiol Learn Mem) | Lindner MD (1997). Reliability, distribution, and validity of age-related cognitive deficits in the Morris water maze. | Neurobiol Learn Mem 68(3):203–220 | [原文入口](https://doi.org/10.1006/nlme.1997.3782) | 原始实验 | 大样本纵向数据显示成绩随年龄连续下降、无双峰分布、年龄仅解释部分方差；对象为水迷宫，结论迁移到环形平台属推断 |
@@ -159,7 +164,7 @@ tags:
 | (Patil et al., 2009, Behav Brain Res) | Patil SS; Sunyer B; Höger H; Lubec G (2009). Evaluation of spatial memory of C57BL/6J and CD1 mice in the Barnes maze, the Multiple T-maze and in the Morris water maze. | Behav Brain Res 198(1):58–68 | [原文入口](https://doi.org/10.1016/j.bbr.2008.10.029) | 原始实验 | 品系与任务交互：C57BL/6J 在干地任务占优、CD1 在水迷宫占优；作者据此主张至少使用水、陆两套系统 |
 | (Richter et al., 2009, Nat Methods) | Richter SH; Garner JP; Würbel H (2009). Environmental standardization: cure or cause of poor reproducibility in animal experiments? | Nat Methods 6(4):257–261 | [原文入口](https://doi.org/10.1038/nmeth.1312) | 方法学评论 | 以多实验室品系差异为例论证过度标准化可能制造「局部真理」；属观点与方法学论证 |
 | (Sharma et al., 2010, Life Sci) | Sharma S; Rakoczy S; Brown-Borg H (2010). Assessment of spatial memory in mice. | Life Sci 87(17-18):521–536 | [原文入口](https://doi.org/10.1016/j.lfs.2010.09.004) | 同行评议综述 | 汇总 T 迷宫、放射臂迷宫、水迷宫与环形平台的优缺点及与长时程增强的关联；综述性比较，未提供新数据 |
-| (Kennard & Woodruff-Pak, 2011, Front Aging Neurosci) | Kennard JA; Woodruff-Pak DS (2011). Age sensitivity of behavioral tests and brain substrates of normal aging in mice. | Front Aging Neurosci 3:9 | [原文入口](https://doi.org/10.3389/fnagi.2011.00009) | 同行评议综述 | 比较环形平台、水迷宫、恐惧条件化、眨眼条件化与转棒的年龄敏感度；敏感度排序为定性判断 |
+| (Kennard & Woodruff-Pak, 2011, Front Aging Neurosci) | Kennard JA; Woodruff-Pak DS (2011). Age sensitivity of behavioral tests and brain substrates of normal aging in mice. | Front Aging Neurosci 3:9 | [原文入口](https://doi.org/10.3389/fnagi.2011.00009) | 同行评议综述 | 比较环形平台、水迷宫、[[TBF-BS/ZH/03_方法与模型轴/行为与实验范式/恐惧条件化\|恐惧条件化]]、眨眼条件化与转棒的年龄敏感度；敏感度排序为定性判断 |
 | (Stewart et al., 2011, J Alzheimers Dis) | Stewart S; Cacucci F; Lever C (2011). Which memory task for my mouse? A systematic review of spatial memory performance in the Tg2576 Alzheimer's mouse model. | J Alzheimers Dis 26(1):105–126 | [原文入口](https://doi.org/10.3233/jad-2011-101827) | 系统综述 | 汇总 49 篇文献：环形平台在 Tg2576 中检出损害的比例最低；文献异质性大，作者自述结论为提示性而非定论 |
 | (O'Leary & Brown, 2012, J Neurosci Methods) | O'Leary TP; Brown RE (2012). The effects of apparatus design and test procedure on learning and memory performance of C57BL/6J mice on the Barnes maze. | J Neurosci Methods 203(2):315–324 | [原文入口](https://doi.org/10.1016/j.jneumeth.2011.09.027) | 原始实验 | 装置设计显著影响记忆表现，围墙加舱内线索使小鼠不再依赖视空间线索；探针参数与适应试次影响较小；单一品系 |
 | (Attar et al., 2013, PLoS ONE) | Attar A; Liu T; Chan WTC; Hayes J; Nejad M; Lei K; Bitan G (2013). A shortened Barnes maze protocol reveals memory deficits at 4-months of age in the triple-transgenic mouse model of Alzheimer's disease. | PLoS ONE 8(11):e80355 | [原文入口](https://doi.org/10.1371/journal.pone.0080355) | 原始实验 | 15 试次方案未检出差异、5 试次方案在探针日检出差异，并把检出月龄提前到 4 月；单一模型，缩短方案的外部效度待验证 |

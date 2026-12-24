@@ -1,15 +1,20 @@
 ---
 publish: true
+type: method
+title: "Time-Frequency Analysis"
+axis: Methods and Models
+category: "Data Analysis"
+core: false
+description: "Time-frequency analysis describes the power, phase, and temporal changes of different frequency components by performing local spectral decomposition of neurophysiological signals; it is used to study the dynamic activity of sensory, motor, and cognitive processes, but does not directly prove oscillatory sources, circuit mechanisms, or causation."
 aliases:
   - TFA
   - Time-Frequency Analysis
   - Time–Frequency Analysis
-title: Time-Frequency Analysis
-description: Time-frequency analysis describes the power, phase, and temporal changes of different frequency components by performing local spectral decomposition of neurophysiological signals; it is used to study the dynamic activity of sensory, motor, and cognitive processes, but does not directly prove oscillatory sources, circuit mechanisms, or causation.
-created: 2026-11-29T03:33:24.033Z
 tags:
   - Type/Method
   - Layer/Observation
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Time-Frequency Analysis
@@ -95,7 +100,7 @@ This separation **is itself a modeled measurement**, not an unambiguous cut betw
 
 - **Neural generators and spatial localization:** A hotspot at a scalp electrode or MEG sensor is not a direct localization of a cortical region; source reconstruction, anatomical information, or invasive recordings are needed for cross-validation. (Gross et al., 2013, NeuroImage)
 - **Causal necessity / sufficiency:** "γ power correlates with accuracy" cannot prove that γ oscillations caused the correct response; only intervention and model testing may support stronger causal claims. (Fries, 2015, Neuron)
-- **Excitatory, inhibitory, or transmitter mechanisms:** For example, increased α power is compatible with attention and inhibitory gating models, but is not equal to directly measuring inhibitory neuron firing or GABA concentration. (Jensen & Mazaheri, 2010, Front Hum Neurosci)
+- **Excitatory, inhibitory, or transmitter mechanisms:** For example, increased α power is compatible with attention and inhibitory gating models, but is not equal to directly measuring inhibitory neuron firing or [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA|GABA]] concentration. (Jensen & Mazaheri, 2010, Front Hum Neurosci)
 - **Phase–amplitude coupling corresponding to two independent oscillators:** Sharp waveform peaks, harmonics, and nonstationary transients can all create apparent coupling. (Kramer et al., 2008, J Neurosci Methods; Aru et al., 2015, Curr Opin Neurobiol; Lozano-Soldevilla et al., 2016, Front Comput Neurosci)
 - **A fixed frequency band necessarily containing a rhythm:** If the 1/f background has no significant peak, nonzero narrowband power is not sufficient evidence of rhythm detection. (Donoghue et al., 2022, Eur J Neurosci)
 - **Precise effect onset time:** Time-frequency decomposition has temporal spread, and cluster inference does not independently prove significance at each time point. (Cohen, 2019, NeuroImage; Sassenhagen & Draschkow, 2019, Psychophysiology)
@@ -179,7 +184,7 @@ This separation **is itself a modeled measurement**, not an unambiguous cut betw
 - **Neural oscillations, α rhythm, θ rhythm, γ activity:** Research objects / concepts that need to be tied to the recording source and task.
 - **Local field potential (LFP), electroencephalography (EEG), magnetoencephalography (MEG), intracranial EEG (iEEG):** Different signal sources and spatial scales.
 - **Power spectral density, aperiodic 1/f activity, SPRiNT, IRASA, Morlet wavelet, multitaper method, Hilbert transform, phase–amplitude coupling, burst detection:** Signal-processing sub-methods to be built up step by step.
-- **Reproducibility, statistical inference, artifact control, neural signal decoding, functional connectivity, source reconstruction:** Inference boundaries and technical complementarity.
+- **[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]], statistical inference, artifact control, neural signal decoding, functional connectivity, source reconstruction:** Inference boundaries and technical complementarity.
 
 ## References
 

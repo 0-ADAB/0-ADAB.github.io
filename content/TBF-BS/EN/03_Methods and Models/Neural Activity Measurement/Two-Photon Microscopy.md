@@ -1,5 +1,11 @@
 ---
 publish: true
+type: method
+title: "Two-Photon Microscopy"
+axis: Methods and Models
+category: "Neural Activity Measurement"
+core: false
+description: "Two-photon microscopy uses focused near-infrared ultrafast pulses to induce localized two-photon excitation and obtain cellular- and subcellular-scale fluorescence images in scattering tissue; when used for neural activity measurement it must be combined with indicators such as calcium or voltage, and optical, algorithmic, and causal-inference limitations must be handled with care."
 aliases:
   - Two-photon imaging
   - Two-photon laser-scanning microscopy
@@ -7,12 +13,11 @@ aliases:
   - two-photon laser-scanning microscopy
   - 2PLSM
   - 2P microscopy
-title: Two-Photon Microscopy
-description: Two-photon microscopy uses focused near-infrared ultrafast pulses to induce localized two-photon excitation and obtain cellular- and subcellular-scale fluorescence images in scattering tissue; when used for neural activity measurement it must be combined with indicators such as calcium or voltage, and optical, algorithmic, and causal-inference limitations must be handled with care.
-created: 2026-11-29T03:57:57.702Z
 tags:
   - Type/Method
   - Layer/Observation
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Two-Photon Microscopy
@@ -202,7 +207,7 @@ A 2021 cross-method electrophysiological control study suggests that under typic
 | **Miniscope** | Most systems use single-photon imaging; specialized two-photon miniature schemes better handle the trade-off between optical sectioning and free behavior. (Madruga et al., 2025, Nat Commun) | "Miniscope" does not equal "two-photon"; check whether nonlinear two-photon excitation is truly used. |
 | **Three-photon microscopy** | Under some conditions can improve imaging feasibility in deeper parts of scattering brain tissue. (Ouzounov et al., 2017, Nat Methods) | Three-photon and two-photon excitation processes, damage budgets, and instrument configurations are not the same. |
 | **Functional MRI (fMRI)** | Obtains brain-wide hemodynamic-related information via BOLD signals; two-photon can observe local cellular/subcellular indicators. (Ubaghs et al., 2026, Nat Methods) | BOLD and calcium fluorescence have different physiological origins and cannot be directly quantified as the same "neural activity intensity." |
-| **Optogenetics/all-optical read-write** | If combined with precise manipulation of target cells and optical observation, can provide interventional evidence for circuit effects. (Packer et al., 2015, Nat Methods) | The set of cells affected by photostimulation, wavelength crosstalk, energy damage, and downstream network spread must each be verified. |
+| **[[TBF-BS/EN/03_Methods and Models/Causal Interventions/Optogenetics\|Optogenetics]]/all-optical read-write** | If combined with precise manipulation of target cells and optical observation, can provide interventional evidence for circuit effects. (Packer et al., 2015, Nat Methods) | The set of cells affected by photostimulation, wavelength crosstalk, energy damage, and downstream network spread must each be verified. |
 | **Structural labeling/histology/spatial transcriptomics** | Helps cross-validate cell identity, brain-region boundaries, morphology, and synaptic structure. | Cell morphology or calcium responses alone cannot uniquely determine molecular identity and the complete connectome. |
 
 **Method-selection principle:** If the question concerns "which cells in which locations show which indicator-related activity," two-photon has great advantages; if the question concerns "spike timing at every millisecond," prioritize direct electrophysiology or independently validated high-speed voltage imaging; if the question concerns "whether there is causal necessity," intervention and multi-method verification are needed. (Kim & Schnitzer, 2022, Cell; Guo et al., 2026, Nat Methods)
@@ -237,8 +242,8 @@ A 2021 cross-method electrophysiological control study suggests that under typic
 | (Sofroniew et al., 2016, eLife) | Sofroniew NJ, Flickinger D, King J, Svoboda K. A large field of view two-photon mesoscope with subcellular resolution for in vivo imaging. | eLife 5:e14472 (2016) | [DOI](https://doi.org/10.7554/eLife.14472) | Original instrument research/large field of view | Example of hardware for large-scale single-cell and subcellular imaging; specific optical values are not default specs of all two-photon systems. |
 | (Stirman et al., 2016, Nat Biotechnol) | Stirman JN, Smith IT, Kudenov MW, Smith SL. Wide field-of-view, multi-region, two-photon imaging of neuronal activity in the mammalian brain. | Nat Biotechnol 34:857–862 (2016) | [DOI](https://doi.org/10.1038/nbt.3594) | Original instrument research/cross-region | Expanded sampling across cortical regions; simultaneous multi-region observation does not prove direct anatomical connections. |
 | (Podgorski & Ranganathan, 2016, J Neurophysiol) | Podgorski K, Ranganathan G. Brain heating induced by near-infrared lasers during multiphoton microscopy. | J Neurophysiol 116:1012–1023 (2016) | [DOI](https://doi.org/10.1152/jn.00275.2016) | Original research/near-infrared laser heating | Measured thermal effects in brain tissue, supporting energy budgets and damage QC; power risk varies with illumination area, duration, and tissue conditions. |
-| (Pnevmatikakis et al., 2016, Neuron) | Pnevmatikakis EA, Soudry D, Gao Y, et al. Simultaneous Denoising, Deconvolution, and Demixing of Calcium Imaging Data. | Neuron 89(2):285–299 (2016) | [DOI](https://doi.org/10.1016/j.neuron.2015.11.037) | Original analysis method/CNMF | Provided a unified model for background demixing, denoising, and event inference; results depend on parameters and spatial assumptions. |
-| (Theis et al., 2016, Neuron) | Theis L, Berens P, Froudarakis E, et al. Benchmarking Spike Rate Inference in Population Calcium Imaging. | Neuron 90(3):471–482 (2016) | [DOI](https://doi.org/10.1016/j.neuron.2016.04.014) | Ground-truth benchmark/electrophysiological control | Showed that methods inferring firing rate from calcium signals are affected by indicator/noise conditions; cannot be regarded as universally error-free spike recovery. |
+| (Pnevmatikakis et al., 2016, Neuron) | Pnevmatikakis EA, Soudry D, Gao Y, et al. Simultaneous Denoising, Deconvolution, and Demixing of [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Calcium Imaging\|Calcium Imaging]] Data. | Neuron 89(2):285–299 (2016) | [DOI](https://doi.org/10.1016/j.neuron.2015.11.037) | Original analysis method/CNMF | Provided a unified model for background demixing, denoising, and event inference; results depend on parameters and spatial assumptions. |
+| (Theis et al., 2016, Neuron) | Theis L, Berens P, Froudarakis E, et al. Benchmarking Spike Rate Inference in Population [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Calcium Imaging\|Calcium Imaging]]. | Neuron 90(3):471–482 (2016) | [DOI](https://doi.org/10.1016/j.neuron.2016.04.014) | Ground-truth benchmark/electrophysiological control | Showed that methods inferring firing rate from calcium signals are affected by indicator/noise conditions; cannot be regarded as universally error-free spike recovery. |
 | (Pnevmatikakis & Giovannucci, 2017, J Neurosci Methods) | Pnevmatikakis EA, Giovannucci A. NoRMCorre: An online algorithm for piecewise rigid motion correction of calcium imaging data. | J Neurosci Methods 291:83–94 (2017) | [DOI](https://doi.org/10.1016/j.jneumeth.2017.07.031) | Method algorithm/motion correction | Demonstrated block-wise rigid motion compensation; in-plane registration cannot guarantee out-of-plane drift or tissue deformation has disappeared. |
 | (Sheintuch et al., 2017, Cell Rep) | Sheintuch L, Rubin A, Brande-Eilat N, et al. Tracking the Same Neurons across Multiple Days in Ca2+ Imaging Data. | Cell Rep 21(4):1102–1115 (2017) | [DOI](https://doi.org/10.1016/j.celrep.2017.10.013) | Method validation/cross-day cell registration | Estimated confidence of cross-session matching; cross-day overlap is not an absolute guarantee that cells are the same. |
 | (Steinmetz et al., 2017, eNeuro) | Steinmetz NA, Buetfering C, Lecoq J, et al. Aberrant Cortical Activity in Multiple GCaMP6-Expressing Transgenic Mouse Lines. | eNeuro 4(5):ENEURO.0207-17.2017 (2017) | [DOI](https://doi.org/10.1523/ENEURO.0207-17.2017) | Counterexample/sensor expression effects | Some GCaMP6 transgenic mice can show abnormal cortical activity; one cannot infer all GCaMP lines are pathological. |

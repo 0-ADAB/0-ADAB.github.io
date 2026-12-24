@@ -1,11 +1,17 @@
 ---
 publish: true
-title: How Does the Left Temporoparietal Network Divide Labor in Language Comprehension
+type: question
+title: "How Does the Left Temporoparietal Network Divide Labor in Language Comprehension"
+axis: Scientific Questions
+category: "Higher Cognition and Social Behavior"
+core: false
 description: "Language comprehension depends on the left temporoparietal region and its coordination with frontal, anterior temporal, and contralateral auditory areas: superior temporal regions lean toward phonetic analysis, posterior temporal regions participate in lexical and semantic control, the supramarginal gyrus supports phonological maintenance and sensorimotor mapping, and the angular gyrus contributes to semantics and integration in task- and subregion-dependent ways."
-created: 2026-11-28T19:30:28.462Z
+aliases: []
 tags:
   - Type/Scientific Question
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # How Does the Left Temporoparietal Network Divide Labor in Language Comprehension
@@ -196,7 +202,7 @@ In the same subjects, under the same set of local functional localizers, create 
 | (Hickok & Poeppel, 2007, Nat Rev Neurosci) | Hickok, G., & Poeppel, D. — The cortical organization of speech processing | Nat Rev Neurosci 8:393–402 | [DOI](https://doi.org/10.1038/nrn2113) | Theoretical review｜dual streams | ventral auditory-to-meaning and dorsal auditory-to-articulation framework; the ventral stream is not left-only |
 | (Patterson et al., 2007, Nat Rev Neurosci) | Patterson, K., Nestor, P. J., & Rogers, T. T. — Where do you know what you know? The representation of semantic knowledge in the human brain | Nat Rev Neurosci 8:976–987 | [DOI](https://doi.org/10.1038/nrn2277) | Theoretical review｜semantic representation | theoretical framework of an anterior temporal semantic hub and distributed representation; not equivalent to a local word-pathway map |
 | (Saur et al., 2008, PNAS) | Saur, D. et al. — Ventral and dorsal pathways for language | PNAS 105:18035–18040 | [DOI](https://doi.org/10.1073/pnas.0805234105) | Original research｜fMRI/tractography | dorsal and ventral streams linked to different language tasks; functional connectivity/diffusion tracking are not exclusive causal evidence |
-| (Binder et al., 2009, Cereb Cortex) | Binder, J. R. et al. — Where Is the Semantic System? A Critical Review and Meta-Analysis of 120 Functional Neuroimaging Studies | Cereb Cortex 19:2767–2796 | [DOI](https://doi.org/10.1093/cercor/bhp055) | Meta-analysis｜functional imaging | semantic tasks involve left inferior parietal, temporal, and prefrontal regions; heterogeneous tasks and deactivation baselines affect interpretation |
+| (Binder et al., 2009, Cereb Cortex) | Binder, J. R. et al. — Where Is the Semantic System? A Critical Review and [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Meta-Analysis\|Meta-Analysis]] of 120 Functional Neuroimaging Studies | Cereb Cortex 19:2767–2796 | [DOI](https://doi.org/10.1093/cercor/bhp055) | Meta-analysis｜functional imaging | semantic tasks involve left inferior parietal, temporal, and prefrontal regions; heterogeneous tasks and deactivation baselines affect interpretation |
 | (Hickok et al., 2009, J Neurophysiol) | Hickok, G., Okada, K., & Serences, J. T. — Area Spt in the human planum temporale supports sensory-motor integration for speech processing | J Neurophysiol 101:2725–2732 | [DOI](https://doi.org/10.1152/jn.91099.2008) | Original research｜fMRI/MVPA | Spt is jointly associated with auditory and articulatory transformations; not equivalent to a word-semantic hub |
 | (Fedorenko et al., 2010, J Neurophysiol) | Fedorenko, E. et al. — New Method for fMRI Investigations of Language: Defining ROIs Functionally in Individual Subjects | J Neurophysiol 104:1177–1194 | [DOI](https://doi.org/10.1152/jn.00032.2010) | Methods research｜individual functional localization | individualized language ROIs reduce group-registration dilution; the localizer does not directly reveal microregional functional causality |
 | (Hartwigsen et al., 2010, PNAS) | Hartwigsen, G. et al. — Phonological decisions require both the left and right supramarginal gyri | PNAS 107:16494–16499 | [DOI](https://doi.org/10.1073/pnas.1008121107) | Original research｜bilateral TMS | both left and right SMG make causal contributions to phonological judgments; a specific task cannot be generalized to all language comprehension |

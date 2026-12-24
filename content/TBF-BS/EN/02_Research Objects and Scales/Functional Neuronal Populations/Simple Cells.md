@@ -1,15 +1,20 @@
 ---
 publish: true
+type: concept
+title: "Simple Cell"
+axis: Research Objects and Scales
+category: "Functional Neuronal Populations"
+core: false
+description: "Simple cells are a functional neuronal phenotype defined primarily in the primary visual cortex by relatively segregated ON/OFF receptive-field subregions, orientation selectivity, and marked spatial phase sensitivity."
 aliases:
-  - simple cell
-  - simple cells
-  - visual cortical simple cell
-title: Simple Cell
-description: Simple cells are a functional neuronal phenotype defined primarily in the primary visual cortex by relatively segregated ON/OFF receptive-field subregions, orientation selectivity, and marked spatial phase sensitivity.
-created: 2026-11-29T01:53:51.366Z
+  - "simple cell"
+  - "simple cells"
+  - "visual cortical simple cell"
 tags:
   - Type/Concept
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Simple Cells
@@ -175,11 +180,11 @@ In recent years, nonlinear models of natural-image input can describe simple-typ
 | (Tan et al., 2011, J Neurosci) | Tan AYY; Brown BD; Scholl B; Mohanty D; Priebe NJ. **Orientation selectivity of synaptic input to neurons in mouse and cat primary visual cortex.** | J Neurosci 31:12339–12350 | [10.1523/JNEUROSCI.2039-11.2011](https://doi.org/10.1523/JNEUROSCI.2039-11.2011) | Original cross-species mouse/cat intracellular recording | Tested synaptic-input tuning and spike transformation in both species; recording samples and setups differ. |
 | (Lien & Scanziani, 2013, Nat Neurosci) | Lien AD; Scanziani M. **Tuned thalamic excitation is amplified by visual cortical circuits.** | Nat Neurosci 16:1315–1323 | [10.1038/nn.3488](https://doi.org/10.1038/nn.3488) | Original mouse V1 optogenetic cortical suppression and recording | Isolated thalamic input and estimated cortical amplification; ON/OFF parts overlap, not strictly segregated as in the cat pattern everywhere. |
 | (Li et al., 2015, J Neurosci) | Li YT; Liu BH; Chou XL; Zhang LI; Tao HW. **Synaptic basis for differential orientation selectivity between complex and simple cells in mouse visual cortex.** | J Neurosci 35:11081–11093 | [10.1523/JNEUROSCI.5246-14.2015](https://doi.org/10.1523/JNEUROSCI.5246-14.2015) | Original mouse V1 whole-cell and loose-patch recording | Orientation selectivity can differ when classes are defined by ON/OFF overlap; different criteria do not map one-to-one. |
-| (Sun et al., 2016, Nat Neurosci) | Sun W; Tan Z; Mensh BD; Ji N. **Thalamus provides layer 4 of primary visual cortex with orientation- and direction-tuned inputs.** | Nat Neurosci 19:308–315 | [10.1038/nn.4196](https://doi.org/10.1038/nn.4196) | Original awake mouse thalamic axon calcium imaging | Some LGN terminals are themselves orientation/direction tuned; one should not assert all LGN inputs are completely untuned. |
+| (Sun et al., 2016, Nat Neurosci) | Sun W; Tan Z; Mensh BD; Ji N. **[[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Thalamus\|Thalamus]] provides layer 4 of primary visual cortex with orientation- and direction-tuned inputs.** | Nat Neurosci 19:308–315 | [10.1038/nn.4196](https://doi.org/10.1038/nn.4196) | Original awake mouse thalamic axon calcium imaging | Some LGN terminals are themselves orientation/direction tuned; one should not assert all LGN inputs are completely untuned. |
 | (Lee et al., 2016, Nature) | Lee KS; Huang X; Fitzpatrick D. **Topology of ON and OFF inputs in visual cortex enables an invariant columnar architecture.** | Nature 533:90–94 | [10.1038/nature17941](https://doi.org/10.1038/nature17941) | Original tree-shrew V1 two-photon receptive-field imaging | ON/OFF simple receptive-field subregions are structurally related to orientation and visual-space maps; species-specific. |
 | (Lien & Scanziani, 2018, Nature) | Lien AD; Scanziani M. **Cortical direction selectivity emerges at convergence of thalamic synapses.** | Nature 558:80–86 | [10.1038/s41586-018-0148-5](https://doi.org/10.1038/s41586-018-0148-5) | Original mouse V1 thalamic-input spatiotemporal study | Spatiotemporal offsets of LGN inputs can support direction tuning; direction selectivity is not part of the simple-cell definition. |
 | (Yunzab et al., 2019, eNeuro) | Yunzab M; Choi V; Meffin H; Cloherty SL; Priebe NJ; Ibbotson MR. **Synaptic Basis for Contrast-Dependent Shifts in Functional Identity in Mouse V1.** | eNeuro 6:ENEURO.0480-18.2019 | [10.1523/ENEURO.0480-18.2019](https://doi.org/10.1523/ENEURO.0480-18.2019) | Original in-vivo mouse V1 intracellular contrast experiment | Phase-sensitivity changes occur at subthreshold levels, not only from spike threshold; recurrent mechanisms still need separate verification. |
-| (Almasi et al., 2020, Cereb Cortex) | Almasi A; Meffin H; Cloherty SL; Wong Y; Yunzab M; Ibbotson MR. **Mechanisms of Feature Selectivity and Invariance in Primary Visual Cortex.** | Cereb Cortex 30:5067–5087 | [10.1093/cercor/bhaa102](https://doi.org/10.1093/cercor/bhaa102) | Filtering/nonlinear modeling of original data | Feature selectivity and phase tolerance show continuous diversity; not all model parameters have determined circuit counterparts. |
+| (Almasi et al., 2020, Cereb Cortex) | Almasi A; Meffin H; Cloherty SL; Wong Y; Yunzab M; Ibbotson MR. **Mechanisms of Feature Selectivity and Invariance in [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Primary Visual Cortex\|Primary Visual Cortex]].** | Cereb Cortex 30:5067–5087 | [10.1093/cercor/bhaa102](https://doi.org/10.1093/cercor/bhaa102) | Filtering/nonlinear modeling of original data | Feature selectivity and phase tolerance show continuous diversity; not all model parameters have determined circuit counterparts. |
 | (Nguyen et al., 2024, PLoS Comput Biol) | Nguyen P; Sooriyaarachchi J; Huang Q; Baker CL Jr. **Estimating receptive fields of simple and complex cells in early visual cortex: A convolutional neural network model with parameterized rectification.** | PLoS Comput Biol 20:e1012127 | [10.1371/journal.pcbi.1012127](https://doi.org/10.1371/journal.pcbi.1012127) | Model-estimation method for natural-image responses | Single-filter/multi-subunit models allow unified estimation with continuous parameters; model parameters are not molecular identity. |
 | (Ding et al., 2025, Nature) | Ding Z; Fahey PG; Papadopoulos S; et al.. **Functional connectomics reveals general wiring rule in mouse visual cortex.** | Nature 640:459–469 | [10.1038/s41586-025-08840-3](https://doi.org/10.1038/s41586-025-08840-3) | Published functional connectome and model analysis | Neurons with similar feature preferences are more likely to connect; main functional connectome from a single mouse, not a causal proof of a simple→complex-specific mechanism. |
 | (Yaakov et al., 2025, Nat Commun) | Yaakov H; Heukamp AS; Riccitelli S; Rivlin-Etzion M. **Differential topographic organization and retinal inheritance of direction and orientation selectivity in the visual thalamus.** | Nat Commun 16:9303 | [10.1038/s41467-025-64321-1](https://doi.org/10.1038/s41467-025-64321-1) | Original mouse LGN large-scale recording and genetic manipulation | LGN orientation selectivity is topographically distributed; loss of retinal direction selectivity does not equal loss of LGN orientation selectivity. |

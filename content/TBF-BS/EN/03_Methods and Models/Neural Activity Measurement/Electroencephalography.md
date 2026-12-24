@@ -1,17 +1,22 @@
 ---
 publish: true
+type: method
+title: "Electroencephalography"
+axis: Methods and Models
+category: "Neural Activity Measurement"
+core: false
+description: "Electroencephalography (EEG) records potential differences related to population neural activity conducted through tissue via scalp electrodes; suitable for studying rapid neural dynamics and some clinical abnormalities, but signal origins, spatial localization, and interpretations of mental processes are limited by volume conduction, referencing, and model assumptions."
 aliases:
   - EEG
   - electroencephalography
   - electroencephalogram
   - Scalp electroencephalography
   - Scalp EEG
-title: Electroencephalography
-description: Electroencephalography (EEG) records potential differences related to population neural activity conducted through tissue via scalp electrodes; suitable for studying rapid neural dynamics and some clinical abnormalities, but signal origins, spatial localization, and interpretations of mental processes are limited by volume conduction, referencing, and model assumptions.
-created: 2026-11-29T03:59:54.183Z
 tags:
   - Type/Method
   - Layer/Observation
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Electroencephalography
@@ -40,7 +45,7 @@ The advantages of EEG are that it is **non-invasive, easily repeatable, fast in 
 | Spectral power, instantaneous phase, and time–frequency plots | How is activity organized in frequency and how does it evolve over time? | Periodic peaks/aperiodic background, window length, and waveform shape |
 | Event-related desynchronization/synchronization (ERD/ERS) | How does power in a frequency range change around a task? | Different statistic from ERP; does not directly indicate fewer or more neurons firing |
 | Source localization (EEG source imaging) | Which candidate brain sources are more likely to explain the scalp signal under a model? | Head model, electrode spatial sampling, priors, and non-uniqueness of the solution |
-| Coherence, phase lag, cross-frequency relationships | Is there a statistical temporal relationship between signals? | Common drive, conduction, mixing, and statistical bias |
+| [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Coherence\|Coherence]], phase lag, cross-frequency relationships | Is there a statistical temporal relationship between signals? | Common drive, conduction, mixing, and statistical bias |
 | Clinical waveforms and events | Were epileptiform discharges or abnormal rhythms meeting operational criteria recorded? | Requires clinical history, classification, and clinician interpretation; not "self-diagnosis from the image" |
 
 Definitions and boundaries of related observations are discussed in (Pfurtscheller & Lopes da Silva, 1999, Clin Neurophysiol; Picton et al., 2000, Psychophysiology; Michel & Brunet, 2019, Front Neurol; Kane et al., 2017, Clin Neurophysiol Pract).
@@ -108,7 +113,7 @@ The following are **common approximate naming examples in adult research**, not 
 | "Change at electrode Fz = activation of a precise frontal brain region" | The electrode signal is a spatial mixture of multiple sources; the inverse problem is non-unique | Individual head model, precise electrode positions, source estimation, and cross-modal validation |
 | "High alpha = necessarily stronger focus/relaxation" | The generation, suppression, and functional correlates of alpha differ across tasks | Task controls, baseline, behavioral measures, and state constraints |
 | "Increased gamma = a specific neural circuit is communicating" | EMG, broadband shifts, non-sinusoidal waveforms, and source mixing can all affect high-frequency power | EMG/eye-movement checks, spectral parameterization, local recordings, or intervention |
-| "Coherence between two electrodes = two brain regions transferring information" | Volume conduction, common reference, and a third source can create spurious links | Source-level analysis, lag-sensitive metrics, surrogate models, and intervention |
+| "[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Coherence\|Coherence]] between two electrodes = two brain regions transferring information" | Volume conduction, common reference, and a third source can create spurious links | Source-level analysis, lag-sensitive metrics, surrogate models, and intervention |
 | "Change in an ERP component = direct reading of a single mental process" | The same waveform component can be affected by multiple perceptual, task, attentional, and behavioral factors | Orthogonal task manipulations, competing explanations, and independent replication |
 | "No discharge observed = no epilepsy" | Intermittent abnormalities may not appear in the recording window | History, video EEG, repeat/sleep/ambulatory EEG as indicated |
 | "Accurate EEG decoding = the causal coding mechanism of neural information was found" | Predictive models may exploit confounds, data leakage, or highly correlated proxy signals | Appropriate cross-validation, external data, and interventional verification |
@@ -231,7 +236,7 @@ Artifacts and handling sources: (Jung et al., 2000, Psychophysiology; Kappenman 
 | **Local field potential (LFP)** | Intracranial local fields and large-scale scalp projections constrain each other and can test some rhythm sources | LFP and scalp EEG differ in electrode geometry, signal mixing, and depth coverage |
 | **Neuropixels electrodes / unit firing** | Compare population firing timing, cross-layer fields, and EEG band features | EEG cannot replace spike sorting, cell-type identification, or unit counting |
 | **Electrocorticography (ECoG) / stereo EEG (sEEG)** | Under clinical indications, provide electrophysiological evidence closer to cortex or deep structures | Invasive recordings have selection bias and cannot be directly converted to scalp-electrode amplitudes |
-| **Magnetoencephalography (MEG)** | Complement EEG by observing fast electromagnetic fields; with models can constrain source location | The two differ in sensitivity to source orientation, conducting tissue, and sensor geometry |
+| **[[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Magnetoencephalography\|Magnetoencephalography]] (MEG)** | Complement EEG by observing fast electromagnetic fields; with models can constrain source location | The two differ in sensitivity to source orientation, conducting tissue, and sensor geometry |
 | **Functional magnetic resonance imaging (fMRI)** | Blood-oxygen dynamics and fast electrical EEG activity form complementary measurements | BOLD is a slow neurovascular proxy, not current/firing |
 | **Structural MRI** | Provides individual head tissue geometry and candidate source space, improving some source-estimation constraints | MRI does not provide the instantaneous electrical activity of scalp EEG |
 | **Eye tracking/EOG, facial muscle/EMG, video** | Identify oculomotor and muscle artifacts and mark behavioral states | Quality control or multimodal supplement, not a readout of brain sources |
@@ -252,12 +257,12 @@ The above relationships are a synthesis of cross-method research designs, with r
 | Event-related potential (ERP) | Commonly used under EEG but with independent methodological details | Suitable for splitting into a data-analysis or method node |
 | Power spectrum analysis / time–frequency analysis | Band power, phase, and aperiodic background | Check existing categories in the Methods axis |
 | EEG source localization | Inverse problem, forward head model, electrode coordinates | Suggest a separate method node |
-| Magnetoencephalography (MEG) | Non-invasive fast electromagnetic measurement | Check naming and category |
-| Coherence / functional connectivity | Correlation, phase, and inference about mixed sources | Separately define association, direction, and causality |
+| [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Magnetoencephalography\|Magnetoencephalography]] (MEG) | Non-invasive fast electromagnetic measurement | Check naming and category |
+| [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Coherence\|Coherence]] / functional connectivity | Correlation, phase, and inference about mixed sources | Separately define association, direction, and causality |
 | Independent component analysis (ICA) | EEG artifact processing and decomposition | Distinguish general algorithms from EEG applications |
 | Epileptiform discharges / sleep spindles | Common observed phenotypes, not the same thing as acquisition methods | Decide whether they fit better as concept, clinical, or question nodes |
 | Brain–computer interface / neurofeedback | Control and translation uses of EEG signals | Verify whether they belong to the Applications and Translation axis |
-| Reproducibility | Standards, statistics, and cross-sample validation in EEG research | Check the Vault first to avoid duplication with cross-topic nodes |
+| [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility\|Reproducibility]] | Standards, statistics, and cross-sample validation in EEG research | Check the Vault first to avoid duplication with cross-topic nodes |
 
 ## References
 
@@ -294,7 +299,7 @@ The main text uses the format `(author et al., year, journal abbreviation)`; for
 | (Maris & Oostenveld, 2007, J Neurosci Methods) | Maris E, Oostenveld R (2007). Nonparametric statistical testing of EEG- and MEG-data. | J Neurosci Methods 164:177–190 | [DOI](https://doi.org/10.1016/j.jneumeth.2007.03.024) | Statistical method paper | Describes permutation-based cluster-level tests; cluster significance does not mean every sample point is independently significant. |
 | (Nolte et al., 2004, Clin Neurophysiol) | Nolte G, Bai O, Wheaton L, et al. (2004). Identifying true brain interaction from EEG data using the imaginary part of coherency. | Clin Neurophysiol 115:2292–2307 | [DOI](https://doi.org/10.1016/j.clinph.2004.04.029) | Connectivity estimation method | Suppresses one class of spurious connections caused by zero-lag mixing; may also discard genuine near-zero-lag relationships. |
 | (Vinck et al., 2011, Neuroimage) | Vinck M, Oostenveld R, van Wingerden M, et al. (2011). An improved index of phase-synchronization for electrophysiological data in the presence of volume-conduction, noise and sample-size bias. | Neuroimage 55:1548–1565 | [DOI](https://doi.org/10.1016/j.neuroimage.2011.01.055) | Connectivity analysis method | Proposes weighted phase-lag-type indices and analyzes bias; not a test of causal connectivity. |
-| (Bastos & Schoffelen, 2016, Front Syst Neurosci) | Bastos AM, Schoffelen JM (2016). A Tutorial Review of Functional Connectivity Analysis Methods and Their Interpretational Pitfalls. | Front Syst Neurosci 9:175 | [DOI](https://doi.org/10.3389/fnsys.2015.00175) | Tutorial review of connectivity analysis | Reveals pitfalls of volume conduction, common drive, and reference mixing; synchronization cannot be viewed directly as information flow. |
+| (Bastos & Schoffelen, 2016, Front Syst Neurosci) | Bastos AM, Schoffelen JM (2016). A Tutorial Review of [[TBF-BS/EN/03_Methods and Models/Data Analysis/Functional Connectivity Analysis\|Functional Connectivity Analysis]] Methods and Their Interpretational Pitfalls. | Front Syst Neurosci 9:175 | [DOI](https://doi.org/10.3389/fnsys.2015.00175) | Tutorial review of connectivity analysis | Reveals pitfalls of volume conduction, common drive, and reference mixing; synchronization cannot be viewed directly as information flow. |
 | (Pfurtscheller & Lopes da Silva, 1999, Clin Neurophysiol) | Pfurtscheller G, Lopes da Silva FH (1999). Event-related EEG/MEG synchronization and desynchronization: basic principles. | Clin Neurophysiol 110:1842–1857 | [DOI](https://doi.org/10.1016/S1388-2457\(99\)00141-8) | Review of event-related spectra | Distinguishes ERP from event-related desynchronization/synchronization (ERD/ERS); the two types of measurement are not synonymous. |
 | (Gramfort et al., 2013, Front Neurosci) | Gramfort A, Luessi M, Larson E, et al. (2013). MEG and EEG data analysis with MNE-Python. | Front Neurosci 7:267 | [DOI](https://doi.org/10.3389/fnins.2013.00267) | Open software and methods | Provides EEG/MEG processing and source-estimation tools; versions and parameters must be reported. |
 | (Oostenveld et al., 2011, Comput Intell Neurosci) | Oostenveld R, Fries P, Maris E, Schoffelen JM (2011). FieldTrip: Open Source Software for Advanced Analysis of MEG, EEG, and Invasive Electrophysiological Data. | Comput Intell Neurosci 2011:156869 | [DOI](https://doi.org/10.1155/2011/156869) | Open software and methods | Provides time–frequency, source, and statistical tools; different pipelines can produce different estimates. |
@@ -327,7 +332,7 @@ The main text uses the format `(author et al., year, journal abbreviation)`; for
 | (Beniczky et al., 2025, Epilepsia) | Beniczky S, Trinka E, Wirrell E, et al. (2025). Updated classification of epileptic seizures: Position paper of the International League Against Epilepsy. | Epilepsia 66:1804–1823 | [DOI](https://doi.org/10.1111/epi.18338) | ILAE seizure-classification position paper | Standardizes clinical seizure classification; not an EEG acquisition guideline and does not cover electrographic events identified only by EEG. |
 | (Wolpaw et al., 2002, Clin Neurophysiol) | Wolpaw JR, Birbaumer N, McFarland DJ, et al. (2002). Brain-computer interfaces for communication and control. | Clin Neurophysiol 113:767–791 | [DOI](https://doi.org/10.1016/S1388-2457\(02\)00057-3) | Foundational BCI review | Shows EEG can be used for interactive control; not a direct reading of arbitrary thoughts or cognitive content. |
 | (Lotte et al., 2018, J Neural Eng) | Lotte F, Bougrain L, Cichocki A, et al. (2018). A review of classification algorithms for EEG-based brain–computer interfaces: a 10 year update. | J Neural Eng 15:031005 | [DOI](https://doi.org/10.1088/1741-2552/aab2f2) | BCI algorithm review | Compares classification/decoding methods; results depend on experimental protocols, cross-day drift, and external validation. |
-| (Ros et al., 2020, Brain) | Ros T, Enriquez-Geppert S, Zotev V, et al. (2020). Consensus on the reporting and experimental design of clinical and cognitive-behavioural neurofeedback studies (CRED-nf checklist). | Brain 143:1674–1685 | [DOI](https://doi.org/10.1093/brain/awaa009) | Neurofeedback experimental-design consensus | Requires controls, pre-registration, blinding, and outcome reporting; the guideline is not evidence that neurofeedback is effective for all diseases. |
+| (Ros et al., 2020, Brain) | Ros T, Enriquez-Geppert S, Zotev V, et al. (2020). Consensus on the reporting and experimental design of clinical and cognitive-behavioural neurofeedback studies (CRED-nf checklist). | Brain 143:1674–1685 | [DOI](https://doi.org/10.1093/brain/awaa009) | [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback\|Neurofeedback]] experimental-design consensus | Requires controls, pre-registration, blinding, and outcome reporting; the guideline is not evidence that neurofeedback is effective for all diseases. |
 
 ### Literature Selection and Review Notes
 

@@ -1,14 +1,21 @@
 ---
 publish: true
+type: concept
+title: "Node of Ranvier"
+axis: Research Objects and Scales
+category: "Subcellular Structures and Synapses"
+core: false
+description: "The node of Ranvier is a specialized membrane region between two myelin segments of a myelinated axon that is enriched in ion channels, supporting rapid and reliable nerve impulse conduction through local action potential regeneration and axonal–glial organization."
 aliases:
-  - Node of Ranvier
-  - Ranvier node
-title: Node of Ranvier
-description: The node of Ranvier is a specialized membrane region between two myelin segments of a myelinated axon that is enriched in ion channels, supporting rapid and reliable nerve impulse conduction through local action potential regeneration and axonal–glial organization.
-created: 2026-11-28T19:36:39.708Z
+  - "Node of Ranvier"
+  - "Node of Ranvier"
+  - "Node of Ranvier"
+  - "Ranvier node"
 tags:
   - Type/Concept
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Node of Ranvier
@@ -99,7 +106,7 @@ The 2021 EAN/PNS guideline provides clinical standards for the diagnostic classi
 6. **A new layer of direct physiological recording.** Studies of K2P, Kv7.2, and nodal ion fluxes cover mice, rodent sensory fibers, motor roots, and cortical brain slices. These studies provide cross-method support that "channels can indeed act at nodes," **but are not mutually independent, fully matched-condition replications on every fiber type** (Brohawn et al., 2019, eLife; Kanda et al., 2019, Neuron; Tonomura & Gu, 2022, J Neurosci; Tonomura et al., 2022, Mol Brain; Kotler et al., 2025, Front Cell Neurosci).
 7. **Human disease association and mechanistic bridging.** MS autopsy tissue, biopsies from genetic _CNTNAP1_ patients, antibody cohorts, and animal passive transfer provide different evidence tiers. One should distinguish "clinical association / tissue abnormality / experimental pathogenicity" and not take antibody positivity frequency or animal results directly as causal probability in the general population (Craner et al., 2004, PNAS; Vallat et al., 2016, J Neuropathol Exp Neurol; Manso et al., 2016, Brain; Cortese et al., 2020, Neurol Neuroimmunol Neuroinflamm; Hecker et al., 2023, Front Immunol).
 
-**Reproducibility judgment:** "Nodal regionalization and its importance for rapid myelinated conduction" has convergent support from multiple methods, multiple laboratories, and some human pathology, and counts as a relatively stable finding; "the exact channel proportions in each fiber class, absolute necessity of a single protein under all conditions, learning-dependent changes in node length" are not yet appropriate to state as universal conclusions. Mechanistic reviews help aggregate these studies but cannot count as an additional independent replication (Poliak & Peles, 2003, Nat Rev Neurosci; Rasband & Peles, 2016, Cold Spring Harb Perspect Biol; Rasband & Peles, 2025, Cold Spring Harb Perspect Biol).
+**[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] judgment:** "Nodal regionalization and its importance for rapid myelinated conduction" has convergent support from multiple methods, multiple laboratories, and some human pathology, and counts as a relatively stable finding; "the exact channel proportions in each fiber class, absolute necessity of a single protein under all conditions, learning-dependent changes in node length" are not yet appropriate to state as universal conclusions. Mechanistic reviews help aggregate these studies but cannot count as an additional independent replication (Poliak & Peles, 2003, Nat Rev Neurosci; Rasband & Peles, 2016, Cold Spring Harb Perspect Biol; Rasband & Peles, 2025, Cold Spring Harb Perspect Biol).
 
 ## Currently more stable findings
 
@@ -124,7 +131,7 @@ The 2021 EAN/PNS guideline provides clinical standards for the diagnostic classi
 
 **Mechanism nodes to check first:** action potential, saltatory conduction, voltage-gated sodium channel, Nav1.6, Nav1.2, KCNQ2, TRAAK, ankyrin-G, neurofascin, Caspr1, contactin-1, axon–glial junction, demyelination and remyelination.
 
-**Disease/inference nodes to check first:** multiple sclerosis, autoimmune nodopathy, chronic inflammatory demyelinating polyradiculoneuropathy (CIDP), congenital myelin deficiency, reproducibility, animal model extrapolation, correlation and causation.
+**Disease/inference nodes to check first:** multiple sclerosis, autoimmune nodopathy, chronic inflammatory demyelinating polyradiculoneuropathy (CIDP), congenital myelin deficiency, reproducibility, animal model extrapolation, [[TBF-BS/EN/04_Evidence and Reasoning/Types of Inference/Correlation and Causation|correlation and causation]].
 
 ## Key literature and resources
 
@@ -159,7 +166,7 @@ The 2021 EAN/PNS guideline provides clinical standards for the diagnostic classi
 | (Taylor et al., 2017, Front Cell Neurosci) | Taylor AM, Saifetiarova J, Bhat MA. Postnatal Loss of Neuronal and Glial Neurofascins Differentially Affects Node of Ranvier Maintenance and Myelinated Axon Function. | Front Cell Neurosci 11:11 | [10.3389/fncel.2017.00011](https://doi.org/10.3389/fncel.2017.00011) | Postnatal conditional inactivation / longitudinal observation | Reveals long-term stability of NF186/NF155 and delayed effects after inactivation; gene inactivation is not immediate protein disappearance. |
 | (Arancibia-Cárcamo et al., 2017, eLife) | Arancibia-Cárcamo IL, et al. Node of Ranvier length as a potential regulator of myelinated axon conduction speed. | eLife 6:e23329 | [10.7554/eLife.23329](https://doi.org/10.7554/eLife.23329) | Morphometry / computational model | Node length heterogeneity may affect conduction velocity; does not directly prove active node-length regulation during learning. |
 | (Brohawn et al., 2019, eLife) | Brohawn SG, et al. The mechanosensitive ion channel TRAAK is localized to the mammalian node of Ranvier. | eLife 8:e50403 | [10.7554/eLife.50403](https://doi.org/10.7554/eLife.50403) | Specific antibody / nodal patch-clamp | Identifies nodal TRAAK and leak K⁺ current in examined mammalian fibers; distribution shows fiber heterogeneity. |
-| (Kanda et al., 2019, Neuron) | Kanda H, et al. TREK-1 and TRAAK Are Principal K+ Channels at the Nodes of Ranvier for Rapid Action Potential Conduction on Mammalian Myelinated Afferent Nerves. | Neuron 104(5):960–971.e7 | [10.1016/j.neuron.2019.08.042](https://doi.org/10.1016/j.neuron.2019.08.042) | Rat afferent fiber nodal patch-clamp / behavior | K2P channels are important for repolarization and high-frequency conduction in specific sensory afferent fibers; cannot generalize to all motor or CNS fibers. |
+| (Kanda et al., 2019, Neuron) | Kanda H, et al. TREK-1 and TRAAK Are Principal K+ Channels at the Nodes of Ranvier for Rapid [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Action Potential\|Action Potential]] Conduction on Mammalian Myelinated Afferent Nerves. | Neuron 104(5):960–971.e7 | [10.1016/j.neuron.2019.08.042](https://doi.org/10.1016/j.neuron.2019.08.042) | Rat afferent fiber nodal patch-clamp / behavior | K2P channels are important for repolarization and high-frequency conduction in specific sensory afferent fibers; cannot generalize to all motor or CNS fibers. |
 | (Cohen et al., 2020, Cell) | Cohen CCH, et al. Saltatory Conduction along Myelinated Axons Involves a Periaxonal Nanocircuit. | Cell 180(2):311–322.e15 | [10.1016/j.cell.2019.11.039](https://doi.org/10.1016/j.cell.2019.11.039) | Local patch-clamp / voltage imaging / EM / modeling | Supports a conduction circuit formed by the periaxonal space under myelin; model fitting does not automatically mean all axons share identical parameters. |
 | (Tonomura & Gu, 2022, J Neurosci) | Tonomura S, Gu JG. Role of Voltage-Gated K+ Channels and K2P Channels in Intrinsic Electrophysiological Properties and Saltatory Conduction at Nodes of Ranvier of Rat Lumbar Spinal Ventral Nerves. | J Neurosci 42(25):4980–4994 | [10.1523/JNEUROSCI.0514-22.2022](https://doi.org/10.1523/JNEUROSCI.0514-22.2022) | Rat ex vivo motor root nodal patch-clamp | Compares effects of Kv and K2P on motor nerve nodal excitability and conduction; not equivalent to sensory fiber results. |
 | (Tonomura et al., 2022, Mol Brain) | Tonomura S, Ling J, Gu JG. Function of KCNQ2 channels at nodes of Ranvier of lumbar spinal ventral nerves of rats. | Mol Brain 15:64 | [10.1186/s13041-022-00949-0](https://doi.org/10.1186/s13041-022-00949-0) | Nodal patch-clamp / pharmacology | Confirms KCNQ2 function in rat lumbar ventral roots; conclusions limited by nerve class, species, and pharmacological selectivity. |

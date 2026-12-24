@@ -1,15 +1,20 @@
 ---
 publish: true
+type: method
+title: "Reversal Learning Task"
+axis: Methods and Models
+category: "Behavioral and Experimental Paradigms"
+core: false
+description: "The reversal learning task changes the correspondence between learned stimuli or actions and reward/punishment outcomes to investigate how individuals use feedback to update choices, and the contributions of learning, exploration, and state inference to performance."
 aliases:
-  - Reversal Learning Task
-  - Reversal learning
-  - Reversal learning task
-title: Reversal Learning Task
-description: The reversal learning task changes the correspondence between learned stimuli or actions and reward/punishment outcomes to investigate how individuals use feedback to update choices, and the contributions of learning, exploration, and state inference to performance.
-created: 2026-11-29T04:06:45.451Z
+  - "Reversal Learning Task"
+  - "Reversal learning"
+  - "Reversal learning task"
 tags:
   - Type/Method
   - Layer/Observation
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Reversal Learning Task
@@ -126,7 +131,7 @@ The reversal learning paradigm directly provides data on **stimulus or action ch
 | "More switching means greater flexibility" | Frequent switching due to misleading nonrewards also loses rewards; pre- and post-reversal transitions must be examined separately. (Walton et al., 2010, Neuron; Costa et al., 2015, J Neurosci) |
 | "Switching after one nonreward means detecting reversal" | In probabilistic versions a single nonreward does not prove a rule change; evidence and behavior across trials should be examined. (Bari et al., 2010, Neuropsychopharmacology; Hampton et al., 2006, J Neurosci) |
 | "OFC activation in fMRI proves OFC is necessary for reversal" | Activation is not the same as causality; local lesions and lesions sparing passing fibers have also yielded negative results. (O'Doherty et al., 2001, Nat Neurosci; Cools et al., 2002, J Neurosci; Kazama & Bachevalier, 2009, J Neurosci; Rudebeck et al., 2013, Nat Neurosci) |
-| "Serotonin inhibits old behavior, dopamine forms new behavior" | Neurotransmitter effects vary with drug, brain region, training history, and feedback conditions; a simple one-to-one mapping cannot be applied. (Clarke et al., 2004, Science; Bari et al., 2010, Neuropsychopharmacology; Costa et al., 2015, J Neurosci) |
+| "[[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/Serotonin\|Serotonin]] inhibits old behavior, dopamine forms new behavior" | Neurotransmitter effects vary with drug, brain region, training history, and feedback conditions; a simple one-to-one mapping cannot be applied. (Clarke et al., 2004, Science; Bari et al., 2010, Neuropsychopharmacology; Costa et al., 2015, J Neurosci) |
 | "More refined computational parameters are necessarily more reliable than behavioral measures" | Parameter recovery, test–retest reliability, independent prediction across sessions, and external validity must be assessed separately. (Waltmann et al., 2022, Behav Res Methods; Schaaf et al., 2024, Behav Res Methods; Kalender et al., 2025, Psychol Assess) |
 | "Poor performance in clinical patients can be used for disease diagnosis" | Need to demonstrate discriminative validity, drug and symptom confounds, predictive value in independent samples, and must not jump from group differences to individual diagnosis. (Apergis-Schoute et al., 2024, Biol Psychiatry Glob Open Sci; Kalender et al., 2025, Psychol Assess) |
 
@@ -277,7 +282,7 @@ Test–retest studies of probabilistic reversal from 2022–2025 also remind us:
 | (Hampton et al., 2006, J Neurosci) | Hampton A.N.; Bossaerts P.; O'Doherty J.P. — The role of the ventromedial prefrontal cortex in abstract state-based inference during decision making in humans | J Neurosci 26:8360–8367 | [DOI](https://doi.org/10.1523/JNEUROSCI.1010-06.2006) | Human fMRI + model comparison | Hidden-state inference outperformed a simple RL account; still depends on task and model set. |
 | (Behrens et al., 2007, Nat Neurosci) | Behrens T.E.J.; Woolrich M.W.; Walton M.E.; Rushworth M.F.S. — Learning the value of information in an uncertain world | Nat Neurosci 10:1214–1221 | [DOI](https://doi.org/10.1038/nn1954) | Human environmental volatility learning | Volatility affected the weight of past feedback; cannot generalize to all reversal tasks. |
 | (Kazama & Bachevalier, 2009, J Neurosci) | Kazama A.; Bachevalier J. — Selective aspiration or neurotoxic lesions of orbital frontal areas 11 and 13 spared monkeys' performance on the object discrimination reversal task | J Neurosci 29:2794–2804 | [DOI](https://doi.org/10.1523/JNEUROSCI.4655-08.2009) | Original primate negative-lesion experiment | Object reversal preserved after damage to some OFC subregions; does not mean the whole OFC is uninvolved. |
-| (Bari et al., 2010, Neuropsychopharmacology) | Bari A.; Theobald D.E.; Caprioli D.; Mar A.C.; Aidoo-Micah A.; Dalley J.W.; Robbins T.W. — Serotonin modulates sensitivity to reward and negative feedback in a probabilistic reversal learning task in rats | Neuropsychopharmacology 35:1290–1301 | [DOI](https://doi.org/10.1038/npp.2009.233) | Rat pharmacological experiment | 5-HT altered responses to positive and negative feedback; depends on pharmacological manipulation and task. |
+| (Bari et al., 2010, Neuropsychopharmacology) | Bari A.; Theobald D.E.; Caprioli D.; Mar A.C.; Aidoo-Micah A.; Dalley J.W.; Robbins T.W. — [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/Serotonin\|Serotonin]] modulates sensitivity to reward and negative feedback in a probabilistic reversal learning task in rats | Neuropsychopharmacology 35:1290–1301 | [DOI](https://doi.org/10.1038/npp.2009.233) | Rat pharmacological experiment | 5-HT altered responses to positive and negative feedback; depends on pharmacological manipulation and task. |
 | (Ghahremani et al., 2010, Cereb Cortex) | Ghahremani D.G.; Monterosso J.; Jentsch J.D.; Bilder R.M.; Poldrack R.A. — Neural components underlying behavioral flexibility in human reversal learning | Cereb Cortex 20:1843–1852 | [DOI](https://doi.org/10.1093/cercor/bhp247) | Original human fMRI experiment | Reversal behavior involves multiple prefrontal and control components; primarily correlational signals. |
 | (Walton et al., 2010, Neuron) | Walton M.E.; Behrens T.E.J.; Buckley M.J.; Rudebeck P.H.; Rushworth M.F.S. — Separable learning systems in the macaque brain and the role of orbitofrontal cortex in contingent learning | Neuron 65:927–939 | [DOI](https://doi.org/10.1016/j.neuron.2010.02.027) | Primate lesions + modeling | OFC lesions can cause excessive switching and credit-assignment difficulty, not simple behavioral persistence. |
 | (Rudebeck et al., 2013, Nat Neurosci) | Rudebeck P.H.; Saunders R.C.; Prescott A.T.; Chau L.S.; Murray E.A. — Prefrontal mechanisms of behavioral flexibility, emotion regulation and value updating | Nat Neurosci 16:1140–1145 | [DOI](https://doi.org/10.1038/nn.3440) | Primate lesion experiment sparing passing fibers | Some OFC excitotoxic lesions did not impair object reversal; suggests white-matter disruption. |
@@ -289,6 +294,6 @@ Test–retest studies of probabilistic reversal from 2022–2025 also remind us:
 | (Wilson & Collins, 2019, eLife) | Wilson R.C.; Collins A.G.E. — Ten simple rules for the computational modeling of behavioral data | eLife 8:e49547 | [DOI](https://doi.org/10.7554/eLife.49547) | Modeling methods paper | Model recovery, simulation, and estimation norms; not a direct experiment on reversal-task validity. |
 | (Waltmann et al., 2022, Behav Res Methods) | Waltmann M.; Schlagenhauf F.; Deserno L. — Sufficient reliability of the behavioral and computational readouts of a probabilistic reversal learning task | Behav Res Methods 54:2993–3014 | [DOI](https://doi.org/10.3758/s13428-021-01739-7) | Original test–retest and hierarchical estimation | N=40; joint-session estimation can raise apparent reliability, independent prediction requires separate testing. |
 | (Apergis-Schoute et al., 2024, Biol Psychiatry Glob Open Sci) | Apergis-Schoute A.M.; van der Flier F.E.; Ip S.H.Y. et al. — Perseveration and shifting in obsessive-compulsive disorder as a function of uncertainty, punishment, and serotonergic medication | Biol Psychiatry Glob Open Sci 4:326–335 | [DOI](https://doi.org/10.1016/j.bpsgos.2023.06.004) | Original clinical comparison | OCD performance affected by certainty, punishment, and medication state; cannot be used for diagnosis. |
-| (Schaaf et al., 2024, Behav Res Methods) | Schaaf J.V.; Weidinger L.; Molleman L.; van den Bos W. — Test–retest reliability of reinforcement learning parameters | Behav Res Methods 56:4582–4599 | [DOI](https://doi.org/10.3758/s13428-023-02203-4) | Original behavioral/model test–retest | Reliability of reversal-task parameters spans a wide range with some low values; issue year 2024. |
+| (Schaaf et al., 2024, Behav Res Methods) | Schaaf J.V.; Weidinger L.; Molleman L.; van den Bos W. — Test–retest reliability of reinforcement learning parameters | Behav Res Methods 56:4582–4599 | [DOI](https://doi.org/10.3758/s13428-023-02203-4) | Original behavioral/model test–retest | [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability\|Reliability]] of reversal-task parameters spans a wide range with some low values; issue year 2024. |
 | (Kalender et al., 2025, Psychol Assess) | Kalender G.; Olsen S.T.; Patzelt E.H.; Barch D.M.; Carter C.S.; Gold J.M.; Ragland J.D.; Silverstein S.M.; MacDonald A.W.; Widge A.S. — Test–retest reliability of computational parameters versus manifest behavior for decisional flexibility in psychosis | Psychol Assess 37:273–287 | [DOI](https://doi.org/10.1037/pas0001383) | Clinical test–retest | N=179; computational measures are not generally superior to direct behavioral measures. |
 | (Williams et al., 2025, Behav Res Methods) | Williams B.; FitzGibbon L.; Brady D.; Christakou A. — Sample size matters when estimating test–retest reliability of behaviour | Behav Res Methods 57:Article 123 | [DOI](https://doi.org/10.3758/s13428-025-02599-1) | Test–retest + simulation | N=150; ICC and variance-component estimates require reporting precision and sample dependence. |

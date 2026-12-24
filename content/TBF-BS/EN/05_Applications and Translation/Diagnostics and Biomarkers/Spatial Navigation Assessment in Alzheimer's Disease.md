@@ -1,16 +1,21 @@
 ---
 publish: true
+type: application
+title: "Spatial Navigation Assessment in Alzheimer's Disease"
+axis: Applications and Translation
+category: "Diagnostics and Biomarkers"
+core: false
+description: "Assessment strategies that aid in identifying and tracking cognitive change through tasks such as spatial orientation, path integration, route learning, and reference frame transformation; they cannot by themselves diagnose Alzheimer's disease or replace pathology-related biomarkers."
 aliases:
   - Alzheimer's Disease Spatial Navigation Test
   - Alzheimer's Disease Spatial Orientation Assessment
   - spatial navigation assessment in Alzheimer's disease
   - AD navigation assessment
-title: Spatial Navigation Assessment in Alzheimer's Disease
-description: Assessment strategies that aid in identifying and tracking cognitive change through tasks such as spatial orientation, path integration, route learning, and reference frame transformation; they cannot by themselves diagnose Alzheimer's disease or replace pathology-related biomarkers.
-created: 2026-11-29T04:47:10.239Z
 tags:
   - Type/Application
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Spatial Navigation Assessment in Alzheimer's Disease
@@ -238,7 +243,7 @@ Assessment generally does not require brain implantation, and the tasks themselv
 | (Laczó et al., 2024, iScience) | Laczó M. et al. (2024). Spatial navigation questionnaires as a supportive diagnostic tool in early Alzheimer's disease. _iScience_ 27(6):109832. | [Original/Official entry](https://doi.org/10.1016/j.isci.2024.109832) | Questionnaire, navigation, imaging/biomarker study in 262 people and their informants | Caregiver-reported navigation problems discriminated some clinical/biomarker groups better than self-reports; affected by informants' observation opportunities and reporting bias |
 | (Jack et al., 2024, Alzheimers Dement) | Jack C. R. Jr. et al. (2024). Revised criteria for diagnosis and staging of Alzheimer's disease: Alzheimer's Association Workgroup. _Alzheimers Dement_ 20(8):5143–5169. | [Original/Official entry](https://doi.org/10.1002/alz.13859) | Biological diagnosis and staging framework for Alzheimer's disease | Emphasizes pathology-related Core 1 biomarkers; navigation behavioral scores are not in this category and are not molecular indicators for stand-alone AD diagnosis |
 | (Dubois et al., 2024, JAMA Neurol) | Dubois B. et al. (2024). Alzheimer Disease as a Clinical-Biological Construct—An International Working Group Recommendation. _JAMA Neurol_ 81(12):1304–1311. | [Original/Official entry](https://doi.org/10.1001/jamaneurol.2024.3770) | International Working Group clinical–biological position paper | Differs from purely biological definitions on asymptomatic diagnosis; does not deny the importance of standardized biomarkers and clinical assessment |
-| (Sánchez-Escudero et al., 2025, Neuropsychol Rev) | Sánchez-Escudero J. P. et al. (2025; online 2024). Virtual Reality and Serious Videogame-Based Instruments for Assessing Spatial Navigation in Alzheimer's Disease: A Systematic Review of Psychometric Properties. _Neuropsychol Rev_ 35:77–101. | [Original/Official entry](https://doi.org/10.1007/s11065-024-09633-7) | COSMIN systematic review of 37 studies and 30 VR/game measurement tools | Many tools lack complete reliability, validity, and independent diagnostic validation, especially reliable thresholds for preclinical AD |
+| (Sánchez-Escudero et al., 2025, Neuropsychol Rev) | Sánchez-Escudero J. P. et al. (2025; online 2024). Virtual Reality and Serious Videogame-Based Instruments for Assessing Spatial Navigation in Alzheimer's Disease: A [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Systematic Review\|Systematic Review]] of Psychometric Properties. _Neuropsychol Rev_ 35:77–101. | [Original/Official entry](https://doi.org/10.1007/s11065-024-09633-7) | COSMIN systematic review of 37 studies and 30 VR/game measurement tools | Many tools lack complete reliability, validity, and independent diagnostic validation, especially reliable thresholds for preclinical AD |
 | (Shima et al., 2025, Front Aging Neurosci) | Shima S. et al. (2025). Virtual reality navigation for the early detection of Alzheimer's disease. _Front Aging Neurosci_ 17:1571429. | [Original/Official entry](https://doi.org/10.3389/fnagi.2025.1571429) | VR path integration and plasma biomarker correlation in 111 cognitively normal adults | Associations with GFAP and p-tau181 do not equal prospective prediction of AD; device-development ties and cross-sectional design require attention |
 | (Serino et al., 2025, Neurosci Biobehav Rev) | Serino S. et al. (2025). The complementary role of egocentric and allocentric spatial navigation tasks for the diagnosis of Alzheimer's disease: A diagnostic meta-analysis. _Neurosci Biobehav Rev_ 178:106379. | [Original/Official entry](https://doi.org/10.1016/j.neubiorev.2025.106379) | Diagnostic meta-analysis of 19 studies and 1,884 people | Allocentric tasks had sensitivity 84% and specificity 83%; studies are heterogeneous with differing reference standards, not equal to applicable performance in asymptomatic populations |
 | (Atri et al., 2025, Alzheimers Dement) | Atri A. et al. (2025). The Alzheimer's Association clinical practice guideline for the diagnostic evaluation, testing, counseling, and disclosure of suspected Alzheimer's disease and related disorders (DETeCD-ADRD): Validated clinical assessment instruments. _Alzheimers Dement_ 21(1):e14335. | [Original/Official entry](https://doi.org/10.1002/alz.14335) | Clinical cognitive assessment instrument guideline | Supports the selection of multidimensional standardized cognitive assessment; it cannot be claimed that the guideline recommends stand-alone use of a VR navigation tool to diagnose AD |

@@ -1,16 +1,21 @@
 ---
 publish: true
+type: concept
+title: "CREB"
+axis: 研究对象与尺度
+category: "分子与递质"
+core: false
+description: "CREB 是一种将 cAMP、Ca²⁺ 等细胞信号与特定基因转录联系起来的 bZIP 转录因子，其对神经可塑性和记忆的作用依赖细胞类型、共调控因子与实验条件。"
 aliases:
   - CREB1
   - cAMP response element-binding protein
   - cAMP反应元件结合蛋白
   - 环磷酸腺苷反应元件结合蛋白
-title: CREB
-description: CREB 是一种将 cAMP、Ca²⁺ 等细胞信号与特定基因转录联系起来的 bZIP 转录因子，其对神经可塑性和记忆的作用依赖细胞类型、共调控因子与实验条件。
-created: 2026-10-15T05:43:46.513Z
 tags:
   - 类型/概念
   - 层/世界
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # CREB
@@ -69,7 +74,7 @@ CREB 属于 **bZIP（碱性区—亮氨酸拉链）转录因子**：碱性区结
 
 ### 4. 下游靶基因：举例，不建立无条件名单
 
-**BDNF** 是常见例子：皮层神经元的早期启动子／顺式元件研究，以及后续 BDNF–TrkB 自反馈模型，支持某些 BDNF 转录过程受到 CREB 家族和 CBP/p300 参与的调控。**具体启动子、神经元发育阶段、刺激方式和家族成员必须区分**；不能因此断言“BDNF 的全部表达都由 CREB1 单独控制”。(Tao et al., 1998, Neuron; Shieh et al., 1998, Neuron; Esvald et al., 2020, J Neurosci)
+**[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/BDNF|BDNF]]** 是常见例子：皮层神经元的早期启动子／顺式元件研究，以及后续 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/BDNF|BDNF]]–TrkB 自反馈模型，支持某些 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/BDNF|BDNF]] 转录过程受到 CREB 家族和 CBP/p300 参与的调控。**具体启动子、神经元发育阶段、刺激方式和家族成员必须区分**；不能因此断言“[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/BDNF|BDNF]] 的全部表达都由 CREB1 单独控制”。(Tao et al., 1998, Neuron; Shieh et al., 1998, Neuron; Esvald et al., 2020, J Neurosci)
 
 **FOS、ARC 和其他活动依赖性基因**可与 CREB 相关转录网络相交，但需要各自的细胞类型、位点占据与干预证据。把 CRE motif、生化结合、报告基因启动、转录组变化以及生理效应当成等价证据，会错误放大因果链条。(Impey et al., 2004, Cell; Zhang et al., 2005, PNAS; Atsumi et al., 2024, Cell Rep; Zent & Dell'Acqua, 2025, J Neurosci)
 
@@ -77,7 +82,7 @@ CREB 属于 **bZIP（碱性区—亮氨酸拉链）转录因子**：碱性区结
 
 早期海兔感受神经元实验以 CRE 竞争性注射、报告基因、重复 5-HT 刺激及 ApCREB2 干预研究长时程易化；果蝇实验以诱导型 CREB 家族激活／抑制型转基因研究嗅觉长期记忆。它们支持**转录调控参与特定长期可塑性与记忆范式**，但不能把海兔 ApCREB2、果蝇 dCREB2 与哺乳动物 CREB1 当作同一个分子。(Dash et al., 1990, Nature; Kaang et al., 1993, Neuron; Bartsch et al., 1995, Cell; Yin et al., 1994, Cell; Yin et al., 1995, Cell)
 
-啮齿类研究提供不同的证据切面：特定 CREB 突变影响长期记忆及部分晚期 LTP；杏仁核 CREB 过表达改变恐惧记忆训练结果；CA1 转录因子家族干预影响一些空间记忆任务；部分杏仁核神经元 CREB 水平与兴奋性及记忆痕迹分配相关。**这些操作的细胞类型、基因选择性与读出并不相同**。(Bourtchuladze et al., 1994, Cell; Josselyn et al., 2001, J Neurosci; Barco et al., 2002, Cell; Pittenger et al., 2002, Neuron; Kida et al., 2002, Nat Neurosci; Han et al., 2007, Science; Zhou et al., 2009, Nat Neurosci)
+啮齿类研究提供不同的证据切面：特定 CREB 突变影响长期记忆及部分晚期 LTP；[[TBF-BS/ZH/02_研究对象与尺度轴/脑区与核团/杏仁核|杏仁核]] CREB 过表达改变恐惧记忆训练结果；CA1 转录因子家族干预影响一些空间记忆任务；部分杏仁核神经元 CREB 水平与兴奋性及记忆痕迹分配相关。**这些操作的细胞类型、基因选择性与读出并不相同**。(Bourtchuladze et al., 1994, Cell; Josselyn et al., 2001, J Neurosci; Barco et al., 2002, Cell; Pittenger et al., 2002, Neuron; Kida et al., 2002, Nat Neurosci; Han et al., 2007, Science; Zhou et al., 2009, Nat Neurosci)
 
 ## 关键研究与可重复性
 
@@ -101,7 +106,7 @@ CREB 属于 **bZIP（碱性区—亮氨酸拉链）转录因子**：碱性区结
 5. **条件性缺失与任务解离：** Balschun 等在某些 CREB 条件性敲除小鼠中未检测到预期的海马 LTP/LTD 缺陷，部分海马依赖任务也保留；Pittenger 等抑制 CREB/ATF 家族后某些记忆受损，但多种晚期 LTP 形式仍正常。两者提示**LTP 与行为读出不可直接一一对应，也不能在不区分补偿的情况下作全称判断**。(Balschun et al., 2003, J Neurosci; Pittenger et al., 2002, Neuron)
 6. **细胞竞争／分配：** Han 与 Zhou 等以部分杏仁核神经元的相对 CREB 水平及兴奋性操作研究记忆痕迹分配，是对早期“只管转录强度”图式的扩展，不能直接等同于提高全脑记忆。(Han et al., 2007, Science; Zhou et al., 2009, Nat Neurosci)
 
-**可重复性等级判断：** 分子层面的 CREB–CRE–Ser133–CBP 机制有跨方法证据支持；CREB 家族参与多种长期可塑性范式的观点也得到跨物种研究支持。**但本次来源并未提供统一、预注册、多实验室的“CREB 效应重复成功率”或统一效应量汇总**，故不赋予定量重复性等级。相互矛盾结果应首先根据遗传背景、异构体补偿、干预时期、脑区、刺激协议、任务和测量终点分层整理。(Gonzalez & Montminy, 1989, Cell; Chrivia et al., 1993, Nature; Radhakrishnan et al., 1997, Cell; Bourtchuladze et al., 1994, Cell; Kogan et al., 1997, Curr Biol; Hummler et al., 1994, PNAS; Gass et al., 1998, Learn Mem; Balschun et al., 2003, J Neurosci; Pittenger et al., 2002, Neuron)
+**可重复性等级判断：** 分子层面的 CREB–CRE–Ser133–CBP 机制有跨方法证据支持；CREB 家族参与多种长期可塑性范式的观点也得到跨物种研究支持。**但本次来源并未提供统一、[[TBF-BS/ZH/04_证据与推理轴/研究设计/预注册|预注册]]、多实验室的“CREB 效应重复成功率”或统一效应量汇总**，故不赋予定量重复性等级。相互矛盾结果应首先根据遗传背景、异构体补偿、干预时期、脑区、刺激协议、任务和测量终点分层整理。(Gonzalez & Montminy, 1989, Cell; Chrivia et al., 1993, Nature; Radhakrishnan et al., 1997, Cell; Bourtchuladze et al., 1994, Cell; Kogan et al., 1997, Curr Biol; Hummler et al., 1994, PNAS; Gass et al., 1998, Learn Mem; Balschun et al., 2003, J Neurosci; Pittenger et al., 2002, Neuron)
 
 ### 阅读实验报告时的核查顺序
 
@@ -114,7 +119,7 @@ CREB 属于 **bZIP（碱性区—亮氨酸拉链）转录因子**：碱性区结
 3. **Ca²⁺、cAMP 等信号的来源、持续时间和辅因子环境会影响 CREB 相关输出。** 不能用一条不分情境的线性通路涵盖所有细胞。(Deisseroth et al., 1996, Neuron; Bito et al., 1996, Cell; Kornhauser et al., 2002, Neuron; Conkright et al., 2003, Mol Cell; Screaton et al., 2004, Cell; Impey et al., 2004, Cell; Zhang et al., 2005, PNAS; Kovács et al., 2007, PNAS; Ch'ng et al., 2012, Cell; Zent & Dell'Acqua, 2025, J Neurosci)
 4. **CREB 家族与特定长期突触可塑性、记忆相关过程存在实验证据关联。** 研究横跨海兔、果蝇与啮齿动物，但“所有长期记忆都依赖 CREB1”证据不足。(Dash et al., 1990, Nature; Kaang et al., 1993, Neuron; Bartsch et al., 1995, Cell; Yin et al., 1994, Cell; Yin et al., 1995, Cell; Bourtchuladze et al., 1994, Cell; Kogan et al., 1997, Curr Biol; Hummler et al., 1994, PNAS; Gass et al., 1998, Learn Mem; Balschun et al., 2003, J Neurosci; Josselyn et al., 2001, J Neurosci; Barco et al., 2002, Cell; Pittenger et al., 2002, Neuron; Kida et al., 2002, Nat Neurosci; Han et al., 2007, Science; Zhou et al., 2009, Nat Neurosci)
 5. **基因补偿、遗传背景、训练协议、脑区和任务类型会改变可检测到的 CREB 相关表型。** 这一点有直接的反例研究，属于解读证据的必要条件。(Kogan et al., 1997, Curr Biol; Hummler et al., 1994, PNAS; Gass et al., 1998, Learn Mem; Balschun et al., 2003, J Neurosci; Pittenger et al., 2002, Neuron)
-6. **CREB 的作用不局限于记忆**，还在特定实验中涉及神经元存活、BDNF 相关转录及昼夜节律等过程；这些现象不能互相替代。(Tao et al., 1998, Neuron; Shieh et al., 1998, Neuron; Gau et al., 2002, Neuron; Esvald et al., 2020, J Neurosci; Lonze et al., 2002, Neuron)
+6. **CREB 的作用不局限于记忆**，还在特定实验中涉及神经元存活、[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/BDNF|BDNF]] 相关转录及昼夜节律等过程；这些现象不能互相替代。(Tao et al., 1998, Neuron; Shieh et al., 1998, Neuron; Gau et al., 2002, Neuron; Esvald et al., 2020, J Neurosci; Lonze et al., 2002, Neuron)
 
 ## 争议与推断边界
 
@@ -122,7 +127,7 @@ CREB 属于 **bZIP（碱性区—亮氨酸拉链）转录因子**：碱性区结
 - **“CREB 是所有 L-LTP／长期记忆的唯一必要因子”——缺乏普适性证据。** 特定敲除研究、训练间隔补救、CA1 干预和不同电生理协议给出更有条件的结论。(Bourtchuladze et al., 1994, Cell; Kogan et al., 1997, Curr Biol; Hummler et al., 1994, PNAS; Gass et al., 1998, Learn Mem; Balschun et al., 2003, J Neurosci; Pittenger et al., 2002, Neuron)
 - **“CREB 过表达改善记忆”——只在所测试的脑区、物种、刺激与行为任务下成立。** 过表达或 VP16–CREB 不等于自然学习的生理幅度，也可能改变兴奋性、细胞分配和基因表达基线。(Yin et al., 1995, Cell; Josselyn et al., 2001, J Neurosci; Barco et al., 2002, Cell; Han et al., 2007, Science; Zhou et al., 2009, Nat Neurosci)
 - **“CREB 是单一蛋白，CREB2 是它的抑制态”——混淆命名。** ApCREB2、哺乳动物 ATF4、CREM 与 CREB1 有相关但不同的演化及功能关系；显性负性抑制工具也可能超出 CREB1。(Bartsch et al., 1995, Cell; Yin et al., 1994, Cell; Hummler et al., 1994, PNAS; Lonze & Ginty, 2002, Neuron)
-- **“BDNF、FOS、ARC 只要上调就证明 CREB1 直接介导”——证据不足。** 不同启动子、刺激和发育阶段的转录响应不同；多因子协作及染色质背景必须考虑。(Tao et al., 1998, Neuron; Shieh et al., 1998, Neuron; Zhang et al., 2005, PNAS; Esvald et al., 2020, J Neurosci; Atsumi et al., 2024, Cell Rep)
+- **“[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/BDNF|BDNF]]、FOS、ARC 只要上调就证明 CREB1 直接介导”——证据不足。** 不同启动子、刺激和发育阶段的转录响应不同；多因子协作及染色质背景必须考虑。(Tao et al., 1998, Neuron; Shieh et al., 1998, Neuron; Zhang et al., 2005, PNAS; Esvald et al., 2020, J Neurosci; Atsumi et al., 2024, Cell Rep)
 - **“NMDAR 或 CaMK 是到 CREB 的唯一通路”——过度简化。** 不同实验分别强调核内钙、突触来源、体细胞 L 型通道、ERK 和 CaMK 的贡献；结果与刺激的空间和时间协议有关。(Sheng et al., 1991, Science; Deisseroth et al., 1996, Neuron; Bito et al., 1996, Cell; Hardingham et al., 2002, Nat Neurosci; Zent & Dell'Acqua, 2025, J Neurosci)
 - **跨物种外推边界：** 海兔长时程易化、果蝇嗅觉记忆、小鼠恐惧条件化与人类自传体/语义记忆不是同一终点；不能由跨物种机制相似直接推出治疗或认知增强效果。(Dash et al., 1990, Nature; Kaang et al., 1993, Neuron; Bartsch et al., 1995, Cell; Yin et al., 1994, Cell; Yin et al., 1995, Cell; Bourtchuladze et al., 1994, Cell; Kogan et al., 1997, Curr Biol; Hummler et al., 1994, PNAS; Gass et al., 1998, Learn Mem; Balschun et al., 2003, J Neurosci; Josselyn et al., 2001, J Neurosci; Barco et al., 2002, Cell; Pittenger et al., 2002, Neuron; Kida et al., 2002, Nat Neurosci; Han et al., 2007, Science; Zhou et al., 2009, Nat Neurosci; Carlezon et al., 2005, Trends Neurosci)
 - **疾病外推边界：** CREB/CRTC 信号在疾病模型中是研究对象，不等于已获临床验证的药物靶点或可诊断个体病情的单一标志物；例如 2025 年的 CRTC1 修饰研究主要提供模型机制。(Carlezon et al., 2005, Trends Neurosci; Zhang et al., 2025, PNAS)
@@ -130,10 +135,10 @@ CREB 属于 **bZIP（碱性区—亮氨酸拉链）转录因子**：碱性区结
 
 ## 相关节点
 
-- **上游信号与分子：** 5-羟色胺（5-HT）、AMPA 受体、NMDA 受体、L 型电压门控钙通道、cAMP、PKA、CaMKIV、ERK/MAPK、BDNF、TrkB。
+- **上游信号与分子：** [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/5-羟色胺|5-羟色胺]]（5-HT）、AMPA 受体、NMDA 受体、L 型电压门控钙通道、cAMP、PKA、CaMKIV、ERK/MAPK、[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/BDNF|BDNF]]、TrkB。
 - **转录机制：** CRE（cAMP 反应元件）、CREB1、CBP/CREBBP、EP300、CRTC1、CRTC2、CREM、ATF1、ATF4、FOS、ARC、染色质乙酰化、活动依赖性基因转录。
-- **功能与范式：** 长时程增强（LTP）、长时程抑制（LTD）、突触标记与捕获、记忆巩固、记忆再巩固、记忆痕迹分配、神经元兴奋性、海马、杏仁核、昼夜节律。
-- **证据方法与边界：** pCREB 免疫检测、CRE 报告基因、ChIP-seq、条件性敲除、转基因过表达、遗传补偿、训练间隔效应、可重复性。
+- **功能与范式：** 长时程增强（LTP）、长时程抑制（LTD）、突触标记与捕获、记忆巩固、记忆再巩固、记忆痕迹分配、神经元兴奋性、海马、[[TBF-BS/ZH/02_研究对象与尺度轴/脑区与核团/杏仁核|杏仁核]]、昼夜节律。
+- **证据方法与边界：** pCREB 免疫检测、CRE 报告基因、ChIP-seq、条件性敲除、转基因过表达、遗传补偿、训练间隔效应、[[TBF-BS/ZH/04_证据与推理轴/证据质量/可重复性|可重复性]]。
 
 ## 关键文献与资料
 
@@ -159,8 +164,8 @@ CREB 属于 **bZIP（碱性区—亮氨酸拉链）转录因子**：碱性区结
 | (Kogan et al., 1997, Curr Biol) | Kogan et al. (1997). Spaced training induces normal long-term memory in CREB mutant mice | Curr Biol | [原文入口](https://doi.org/10.1016/S0960-9822\(06\)00022-4) | 后续检验/对照 | 延长训练间隔可克服特定 CREB 突变鼠记忆缺陷 |
 | (Radhakrishnan et al., 1997, Cell) | Radhakrishnan et al. (1997). Solution structure of the KIX domain of CBP bound to the transactivation domain of CREB: a model for activator:coactivator interactions | Cell | [原文入口](https://doi.org/10.1016/S0092-8674\(00\)80463-8) | 结构原始研究 | 磷酸化 KID–CBP KIX 的溶液结构 |
 | (Gass et al., 1998, Learn Mem) | Gass et al. (1998). Deficits in memory tasks of mice with CREB mutations depend on gene dosage | Learn Mem | [原文入口](https://doi.org/10.1101/lm.5.4.274) | 后续检验/对照 | 基因剂量、遗传背景、行为任务和 LTP 表型差异 |
-| (Shieh et al., 1998, Neuron) | Shieh et al. (1998). Identification of a signaling pathway involved in calcium regulation of BDNF expression | Neuron | [原文入口](https://doi.org/10.1016/S0896-6273\(00\)81011-9) | 原始实验 | 发育阶段依赖的 BDNF 启动子 CRE/CaMKIV 调控 |
-| (Tao et al., 1998, Neuron) | Tao et al. (1998). Ca2+ influx regulates BDNF transcription by a CREB family transcription factor-dependent mechanism | Neuron | [原文入口](https://doi.org/10.1016/S0896-6273\(00\)81010-7) | 原始实验 | 皮层神经元 BDNF 调控中 CRE 位点与 CREB 家族的作用 |
+| (Shieh et al., 1998, Neuron) | Shieh et al. (1998). Identification of a signaling pathway involved in calcium regulation of [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/BDNF\|BDNF]] expression | Neuron | [原文入口](https://doi.org/10.1016/S0896-6273\(00\)81011-9) | 原始实验 | 发育阶段依赖的 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/BDNF\|BDNF]] 启动子 CRE/CaMKIV 调控 |
+| (Tao et al., 1998, Neuron) | Tao et al. (1998). Ca2+ influx regulates [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/BDNF\|BDNF]] transcription by a CREB family transcription factor-dependent mechanism | Neuron | [原文入口](https://doi.org/10.1016/S0896-6273\(00\)81010-7) | 原始实验 | 皮层神经元 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/BDNF\|BDNF]] 调控中 CRE 位点与 CREB 家族的作用 |
 | (Josselyn et al., 2001, J Neurosci) | Josselyn et al. (2001). Long-term memory is facilitated by cAMP response element-binding protein overexpression in the amygdala | J Neurosci | [原文入口](https://doi.org/10.1523/JNEUROSCI.21-07-02404.2001) | 原始干预实验 | 大鼠杏仁核 CREB 过表达与恐惧记忆训练 |
 | (Mayr & Montminy, 2001, Nat Rev Mol Cell Biol) | Mayr & Montminy (2001). Transcriptional regulation by the phosphorylation-dependent factor CREB | Nat Rev Mol Cell Biol | [原文入口](https://doi.org/10.1038/35085068) | 综述 | CREB 磷酸化、CBP/p300 与多通路调控总览 |
 | (Barco et al., 2002, Cell) | Barco et al. (2002). Expression of constitutively active CREB protein facilitates the late phase of long-term potentiation by enhancing synaptic capture | Cell | [原文入口](https://doi.org/10.1016/S0092-8674\(02\)00657-8) | 原始干预实验 | 持续活化的 VP16–CREB、L-LTP 和突触捕获 |
@@ -182,7 +187,7 @@ CREB 属于 **bZIP（碱性区—亮氨酸拉链）转录因子**：碱性区结
 | (Zhou et al., 2009, Nat Neurosci) | Zhou et al. (2009). CREB regulates excitability and the allocation of memory to subsets of neurons in the amygdala | Nat Neurosci | [原文入口](https://doi.org/10.1038/nn.2405) | 后续机制研究 | CREB、神经元兴奋性与杏仁核记忆痕迹分配 |
 | (Altarejos & Montminy, 2011, Nat Rev Mol Cell Biol) | Altarejos & Montminy (2011). CREB and the CRTC co-activators: sensors for hormonal and metabolic signals | Nat Rev Mol Cell Biol | [原文入口](https://doi.org/10.1038/nrm3072) | 综述 | CREB 与 CRTC 协作、细胞类型及代谢情境 |
 | (Ch'ng et al., 2012, Cell) | Ch'ng et al. (2012). Activity-dependent transport of the transcriptional coactivator CRTC1 from synapse to nucleus | Cell | [原文入口](https://doi.org/10.1016/j.cell.2012.05.027) | 原始实验 | 神经元 CRTC1 从突触到细胞核的活动依赖转运 |
-| (Esvald et al., 2020, J Neurosci) | Esvald et al. (2020). CREB family transcription factors are major mediators of BDNF transcriptional autoregulation in cortical neurons | J Neurosci | [原文入口](https://doi.org/10.1523/JNEUROSCI.0367-19.2019) | 原始实验 | 大鼠皮层神经元 BDNF 自反馈中的 CREB 家族与启动子 IV |
+| (Esvald et al., 2020, J Neurosci) | Esvald et al. (2020). CREB family transcription factors are major mediators of [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/BDNF\|BDNF]] transcriptional autoregulation in cortical neurons | J Neurosci | [原文入口](https://doi.org/10.1523/JNEUROSCI.0367-19.2019) | 原始实验 | 大鼠皮层神经元 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/BDNF\|BDNF]] 自反馈中的 CREB 家族与启动子 IV |
 | (Atsumi et al., 2024, Cell Rep) | Atsumi et al. (2024). Repetitive CREB-DNA interactions at gene loci predetermined by CBP induce activity-dependent gene expression in human cortical neurons | Cell Rep | [原文入口](https://doi.org/10.1016/j.celrep.2023.113576) | 原始单分子研究 | 人 ESC 来源皮层神经元的 CREB–CBP 动态和转录位点 |
 | (Zent & Dell'Acqua, 2025, J Neurosci) | Zent & Dell'Acqua (2025). Synapse-to-nucleus ERK→CREB transcriptional signaling requires dendrite-to-soma Ca2+ propagation mediated by L-type voltage-gated Ca2+ channels | J Neurosci | [原文入口](https://doi.org/10.1523/JNEUROSCI.1216-24.2024) | 原始成像/干预 | 特定培养海马神经元中 ERK 与体细胞 L 型通道的作用 |
 | (Zhang et al., 2025, PNAS) | Zhang et al. (2025). S-Nitrosylation of CRTC1 in Alzheimer's disease impairs CREB-dependent gene expression induced by neuronal activity | PNAS | [原文入口](https://doi.org/10.1073/pnas.2418179122) | 疾病模型原始研究 | SNO–CRTC1、CREB 结合及 AD 模型表型；非临床治疗证据 |

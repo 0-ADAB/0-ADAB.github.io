@@ -1,15 +1,20 @@
 ---
 publish: true
+type: method
+title: "Independent Component Analysis"
+axis: Methods and Models
+category: "Data Analysis"
+core: false
+description: "Independent component analysis (ICA) is a class of blind source separation methods whose main assumption is the statistical independence of latent source signals; it can estimate components and their projections from multichannel mixed recordings and is often used for EEG/MEG artifact handling and fMRI functional network exploration, but independent components are not necessarily equivalent to independent neural generators."
 aliases:
   - ICA
   - Independent Component Analysis
   - Independent Component Analysis Method
-title: Independent Component Analysis
-description: Independent component analysis (ICA) is a class of blind source separation methods whose main assumption is the statistical independence of latent source signals; it can estimate components and their projections from multichannel mixed recordings and is often used for EEG/MEG artifact handling and fMRI functional network exploration, but independent components are not necessarily equivalent to independent neural generators.
-created: 2026-11-29T03:35:36.382Z
 tags:
   - Type/Method
   - Layer/Observation
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Independent Component Analysis
@@ -179,7 +184,7 @@ The labels or thresholds of ICLabel, MARA, ICA-FIX, and ICA-AROMA all come from 
 - **Neural signal decoding / multivariate pattern analysis (MVPA):** Tests whether ICA artifact handling genuinely benefits downstream tasks rather than only improving signal appearance.
 - **Functional MRI (fMRI), electroencephalography (EEG), magnetoencephalography (MEG):** The specific measurement modality determines the independence dimension, artifact types, and interpretation scale of ICA.
 - **Default mode network, central executive network, salience network:** Can be characterized by different functional connectivity methods, but sICA components cannot be treated one-to-one as eternal, unchanging brain network entities.
-- **Reproducibility, statistical independence, blind source separation, functional connectivity, inverse problem:** Related concepts needed to evaluate the methodological capability and inference boundaries of ICA.
+- **[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]], statistical independence, blind source separation, functional connectivity, inverse problem:** Related concepts needed to evaluate the methodological capability and inference boundaries of ICA.
 
 ## Key Literature and Materials
 

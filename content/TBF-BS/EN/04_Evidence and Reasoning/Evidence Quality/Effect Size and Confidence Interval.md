@@ -1,15 +1,20 @@
 ---
 publish: true
+type: concept
+title: "Effect Size and Confidence Interval"
+axis: Evidence and Reasoning
+category: "Evidence Quality"
+core: false
+description: "Effect size describes the magnitude of a difference or association estimated in a study and its scale of measurement, while a confidence interval expresses the uncertainty of the estimate under specific sampling and model assumptions; both must be interpreted in light of bias, design, and practical significance."
 aliases:
-  - Effect size and confidence interval
-  - Effect Magnitude and Confidence Interval
-  - Interval Estimation and Effect Size
-title: Effect Size and Confidence Interval
-description: Effect size describes the magnitude of a difference or association estimated in a study and its scale of measurement, while a confidence interval expresses the uncertainty of the estimate under specific sampling and model assumptions; both must be interpreted in light of bias, design, and practical significance.
-created: 2026-11-29T04:33:40.221Z
+  - "Effect size and confidence interval"
+  - "Effect Magnitude and Confidence Interval"
+  - "Interval Estimation and Effect Size"
 tags:
   - Type/Concept
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Effect Size and Confidence Interval
@@ -229,7 +234,7 @@ Error bars in a figure may represent SD, SE, 95% CI, a bootstrap interval, an in
 
 - **Evidence quality:** internal validity, publication bias, reproducibility, external validity, statistical power, pseudoreplication, multiple comparisons, selective reporting, estimation bias, effect inflation, measurement error.
 - **Evidence synthesis and methods:** frequentist confidence intervals, Bayesian credible intervals, bootstrap, hierarchical models, equivalence tests, meta-analysis, heterogeneity and prediction intervals, effect-estimation plots, sample size planning, causal inference.
-- **Neuroscience questions and objects:** How Does the Prefrontal Cortex Participate in Cognitive Control, How Does Synaptic Strength Undergo Long-Term Change, How Do Synaptic Vesicles Achieve Quantal Release, AMPA receptors, central executive network; these are topics discussed in an earlier stage, but one cannot assume on that basis that the corresponding nodes have actually been stored in the Vault.
+- **Neuroscience questions and objects:** How Does the [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Prefrontal Cortex|Prefrontal Cortex]] Participate in Cognitive Control, How Does Synaptic Strength Undergo Long-Term Change, How Do Synaptic Vesicles Achieve Quantal Release, AMPA receptors, central executive network; these are topics discussed in an earlier stage, but one cannot assume on that basis that the corresponding nodes have actually been stored in the Vault.
 
 ## Key Literature and Resources
 

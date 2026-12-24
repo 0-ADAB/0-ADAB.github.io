@@ -142,7 +142,7 @@ stargazin 研究首先明确显示，辅助蛋白可分别影响 AMPA 受体的�
 海马 CA3→CA1 突触的经典 NMDA 受体依赖型 LTP 常伴随突触 AMPA 受体介导电流增强。多个实验支持 AMPA 受体运输和定位参与这一过程，但对“具体必需分子”的解释经历了多次修正：
 
 - GluA1 缺失小鼠的部分成年 CA1 LTP 明显受损，支持 GluA1 的重要作用。(Zamanillo et al., 1999, Science)
-- 重组受体实验显示，LTP 或 CaMKII 激活可增加带 GluA1 的 AMPA 受体进入突触，并提示 GluA1 C 端相关相互作用参与该过程。(Hayashi et al., 2000, Science)
+- 重组受体实验显示，LTP 或 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/CaMKII|CaMKII]] 激活可增加带 GluA1 的 AMPA 受体进入突触，并提示 GluA1 C 端相关相互作用参与该过程。(Hayashi et al., 2000, Science)
 - GluA1 磷酸化位点敲入突变可改变部分形式的 LTP/LTD 和记忆表现。(Lee et al., 2003, Cell)
 - 单细胞分子替换实验则发现，在特定条件下，LTP 并不严格要求 GluA1 C 端或某一种 AMPA 亚基，只要存在足够的可表面表达谷氨酸受体。(Granger et al., 2013, Nature)
 - 阻碍 AMPA 受体表面侧向扩散会削弱海马 LTP，并影响特定情境学习任务。(Penn et al., 2017, Nature)
@@ -173,7 +173,7 @@ AMPA 受体可被多种实验性激动剂、竞争性拮抗剂、非竞争性拮
 | Burnashev 等，1992；Higuchi 等，1993 (Burnashev et al., 1992, Neuron; Higuchi et al., 1993, Cell) | 电生理与 RNA 编辑机制研究 | 建立 GluA2 Q/R 编辑与二价离子通透性的联系 | 被遗传学、结构与后续生理学研究持续支持 |
 | Lomeli 等，1994 (Lomeli et al., 1994, Science) | 原始研究 | 发现 R/G RNA 编辑影响恢复动力学 | 说明 AMPA 受体功能还受 Q/R 之外的 RNA 加工调节 |
 | Zamanillo 等，1999 (Zamanillo et al., 1999, Science) | 全身基因敲除 | 成年 GluA1 缺失时部分 CA1 LTP 受损 | 空间学习并未同步完全消失，提示 LTP、代偿与行为关系并非一一对应 |
-| Hayashi 等，2000 (Hayashi et al., 2000, Science) | 重组受体、切片电生理 | 支持 LTP/CaMKII 促进 GluA1 型受体进入突触 | 后续分子替换和内源遗传模型对“GluA1 C 端绝对必需”提出限制 |
+| Hayashi 等，2000 (Hayashi et al., 2000, Science) | 重组受体、切片电生理 | 支持 LTP/[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/CaMKII\|CaMKII]] 促进 GluA1 型受体进入突触 | 后续分子替换和内源遗传模型对“GluA1 C 端绝对必需”提出限制 |
 | Higuchi 等，2000 (Higuchi et al., 2000, Nature) | ADAR2 遗传模型 | GluA2 Q/R 编辑缺陷与严重表型相关，基因组预编辑形式可挽救 | 为 Q/R 编辑生理重要性提供强遗传证据 |
 | Chen 等，2000 (Chen et al., 2000, Nature) | 遗传、细胞和突触定位研究 | stargazin 连接 AMPA 受体表面运输与突触定位 | 后续扩展为 TARP 及其他辅助蛋白家族 |
 | Lee 等，2003 (Lee et al., 2003, Cell) | 磷酸化位点敲入模型 | GluA1 磷酸化位点参与部分 LTP/LTD 与记忆 | 后续位点拆分与不同诱导方案显示作用具有条件依赖性 |
@@ -250,9 +250,9 @@ AMPA 受体拮抗剂可降低兴奋性传递，perampanel 也具有临床抗癫�
 
 ## 相关节点
 
-- 谷氨酸
+- [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/谷氨酸|谷氨酸]]
 - 离子型谷氨酸受体
-- NMDA受体
+- [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/NMDA受体|NMDA受体]]
 - 海人酸受体
 - GluA1
 - GluA2
@@ -265,7 +265,7 @@ AMPA 受体拮抗剂可降低兴奋性传递，perampanel 也具有临床抗癫�
 - CNIH2 / CNIH3
 - SynDIG4
 - PSD-95
-- CaMKII
+- [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/CaMKII|CaMKII]]
 - 长时程增强（LTP）
 - 长时程抑制（LTD）
 - 突触可塑性
@@ -288,7 +288,7 @@ AMPA 受体拮抗剂可降低兴奋性传递，perampanel 也具有临床抗癫�
 | (Lomeli et al., 1994, Science) | Lomeli H, Mosbacher J, Melcher T, et al. (1994). Control of kinetic properties of AMPA receptor channels by nuclear RNA editing | Science 266:1709–1713 | [原文入口](https://doi.org/10.1126/science.7992055) | 原始研究 | R/G RNA 编辑与恢复动力学 |
 | (Zamanillo et al., 1999, Science) | Zamanillo D, Sprengel R, Hvalby O, et al. (1999). Importance of AMPA receptors for hippocampal synaptic plasticity but not for spatial learning | Science 284:1805–1811 | [原文入口](https://doi.org/10.1126/science.284.5421.1805) | 原始研究 | GluA1 缺失、CA1 LTP 与行为边界 |
 | (Chen et al., 2000, Nature) | Chen L, Chetkovich DM, Petralia RS, et al. (2000). Stargazin regulates synaptic targeting of AMPA receptors by two distinct mechanisms | Nature 408:936–943 | [原文入口](https://doi.org/10.1038/35050030) | 原始研究 | TARP/stargazin、表面运输和突触定位 |
-| (Hayashi et al., 2000, Science) | Hayashi Y, Shi SH, Esteban JA, Piccini A, Poncer JC, Malinow R. (2000). Driving AMPA receptors into synapses by LTP and CaMKII: requirement for GluR1 and PDZ domain interaction | Science 287:2262–2267 | [原文入口](https://doi.org/10.1126/science.287.5461.2262) | 原始研究 | 活动依赖性突触运输 |
+| (Hayashi et al., 2000, Science) | Hayashi Y, Shi SH, Esteban JA, Piccini A, Poncer JC, Malinow R. (2000). Driving AMPA receptors into synapses by LTP and [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/CaMKII\|CaMKII]]: requirement for GluR1 and PDZ domain interaction | Science 287:2262–2267 | [原文入口](https://doi.org/10.1126/science.287.5461.2262) | 原始研究 | 活动依赖性突触运输 |
 | (Higuchi et al., 2000, Nature) | Higuchi M, Maas S, Single FN, et al. (2000). Point mutation in an AMPA receptor gene rescues lethality in mice deficient in the RNA-editing enzyme ADAR2 | Nature 406:78–81 | [原文入口](https://doi.org/10.1038/35017558) | 原始遗传研究 | ADAR2 与 GluA2 Q/R 编辑的生理重要性 |
 | (Lee et al., 2003, Cell) | Lee HK, Takamiya K, Han JS, et al. (2003). Phosphorylation of the AMPA receptor GluR1 subunit is required for synaptic plasticity and retention of spatial memory | Cell 112:631–643 | [原文入口](https://doi.org/10.1016/S0092-8674\(03\)00122-3) | 原始遗传研究 | GluA1 磷酸化、LTP/LTD 与记忆 |
 | (Sobolevsky et al., 2009, Nature) | Sobolevsky AI, Rosconi MP, Gouaux E. (2009). X-ray structure, symmetry and mechanism of an AMPA-subtype glutamate receptor | Nature 462:745–756 | [原文入口](https://doi.org/10.1038/nature08624) | 原始结构研究 | 完整 GluA2 结构和总体架构 |

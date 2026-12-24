@@ -1,14 +1,19 @@
 ---
 publish: true
+type: question
+title: "Does Successful Decoding Mean the Brain Uses That Information"
+axis: Scientific Question
+category: "Neural Coding and Representation"
+core: false
+description: "Successful decoding proves only that neural activity carries extractable information; whether the brain uses it for behavior requires independent evidence such as causal perturbation and readout matching."
 aliases:
   - Decoding and Readout
   - Neural Decoding and Information Use
-title: Does Successful Decoding Mean the Brain Uses That Information
-description: Successful decoding proves only that neural activity carries extractable information; whether the brain uses it for behavior requires independent evidence such as causal perturbation and readout matching.
-created: 2026-11-28T19:19:52.020Z
 tags:
   - Type/Scientific Question
   - Layer/World
+review_status: needs_review
+agent: "glm-5.3-flash"
 ---
 
 # Does Successful Decoding Mean the Brain Uses That Information
@@ -85,11 +90,11 @@ By evidence strength, in layers:
 
 ## Related nodes
 
-- How Do Populations of Neurons Encode Stimuli Cooperatively (01\_Scientific Questions/Neural Coding and Representation)
-- Why Does Sparse Coding Improve Representation Efficiency (01\_Scientific Questions/Neural Coding and Representation)
-- How Neural Representations Remain Stable Across Days (01\_Scientific Questions/Neural Coding and Representation)
-- Hippocampal Place Cell Activity Contains Information about Spatial Position (01\_Scientific Questions/Neural Coding and Representation)
-- How Neural Oscillations Organize Information Flow (01\_Scientific Questions/Neural Coding and Representation)
+- [[TBF-BS/EN/01_Scientific Questions/Neural Coding and Representation/How Do Populations of Neurons Encode Stimuli Cooperatively|How Do Populations of Neurons Encode Stimuli Cooperatively]] ([[TBF-BS/EN/01_Scientific Questions/01_Scientific Questions|01_Scientific Questions]]/[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Neural Coding|Neural Coding]] and Representation)
+- [[TBF-BS/EN/01_Scientific Questions/Neural Coding and Representation/Why Does Sparse Coding Improve Representation Efficiency|Why Does Sparse Coding Improve Representation Efficiency]] ([[TBF-BS/EN/01_Scientific Questions/01_Scientific Questions|01_Scientific Questions]]/[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Neural Coding|Neural Coding]] and Representation)
+- How Neural Representations Remain Stable Across Days ([[TBF-BS/EN/01_Scientific Questions/01_Scientific Questions|01_Scientific Questions]]/[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Neural Coding|Neural Coding]] and Representation)
+- Hippocampal Place Cell Activity Contains Information about Spatial Position ([[TBF-BS/EN/01_Scientific Questions/01_Scientific Questions|01_Scientific Questions]]/[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Neural Coding|Neural Coding]] and Representation)
+- How [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Neural Oscillations|Neural Oscillations]] Organize Information Flow ([[TBF-BS/EN/01_Scientific Questions/01_Scientific Questions|01_Scientific Questions]]/[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Neural Coding|Neural Coding]] and Representation)
 
 ## Key literature and resources
 
@@ -97,13 +102,13 @@ By evidence strength, in layers:
 | --- | --- | --- | --- | --- | --- |
 | (Newsome & Paré, 1988, J Neurosci) | Newsome WT; Paré EB (1988). A selective impairment of motion perception following lesions of the middle temporal visual area (MT). | J Neurosci 8(6):2201–2211 | [Original source](https://doi.org/10.1523/JNEUROSCI.08-06-02201.1988) | Original experiment (chemical lesion + psychophysics) | MT lesions dramatically raise motion thresholds while contrast discrimination is intact, demonstrating the causal necessity of MT for motion perception; limited to a single area and does not address decoding/readout details |
 | (Newsome et al., 1989, Nature) | Newsome WT; Britten KH; Movshon JA (1989). Neuronal correlates of a perceptual decision. | Nature 341(6237):52–54 | [Original source](https://doi.org/10.1038/341052a0) | Original experiment (simultaneous electrophysiology + behavior) | Simultaneous recordings show most MT neurons' sensitivity equals or exceeds the animal's as a whole, suggesting behavior can be built on few neurons; does not prove these neurons are the readout target |
-| (Salzman et al., 1990, Nature) | Salzman CD; Britten KH; Newsome WT (1990). Cortical microstimulation influences perceptual judgements of motion direction. | Nature 346(6280):174–177 | [Original source](https://doi.org/10.1038/346174a0) | Original experiment (microstimulation + behavior) | Microstimulation biases direction judgments toward the encoded direction, upgrading "MT information is used" to a causal conclusion; effect limited to features encoded by the stimulated cluster, not all decodable area information |
+| (Salzman et al., 1990, Nature) | Salzman CD; Britten KH; Newsome WT (1990). Cortical microstimulation influences perceptual judgements of motion direction. | Nature 346(6280):174–177 | [Original source](https://doi.org/10.1038/346174a0) | Original experiment (microstimulation + behavior) | [[TBF-BS/EN/03_Methods and Models/Causal Interventions/Microstimulation\|Microstimulation]] biases direction judgments toward the encoded direction, upgrading "MT information is used" to a causal conclusion; effect limited to features encoded by the stimulated cluster, not all decodable area information |
 | (Britten et al., 1992, J Neurosci) | Britten KH; Shadlen MN; Newsome WT; Movshon JA (1992). The analysis of visual motion: a comparison of neuronal and psychophysical performance. | J Neurosci 12(12):4745–4765 | [Original source](https://doi.org/10.1523/JNEUROSCI.12-12-04745.1992) | Original experiment (electrophysiology + psychophysics) | A single MT neuron's discrimination of weak motion signals matches animal psychophysical sensitivity, establishing a baseline of "information exists at sufficient magnitude"; choice-related magnitude modest, readout question unresolved |
 | (Britten et al., 1996, Vis Neurosci) | Britten KH; Newsome WT; Shadlen MN; Celebrini S; Movshon JA (1996). A relationship between behavioral choice and the visual responses of neurons in macaque MT. | Vis Neurosci 13(1):87–100 | [Original source](https://doi.org/10.1017/S095252380000715X) | Original experiment (electrophysiology + behavior) | Systematically establishes the choice-probability framework: MT neuron firing fluctuations correlate with choices but modestly; this design cannot adjudicate the source of the correlation (causal or top-down) |
 | (Shadlen et al., 1996, J Neurosci) | Shadlen MN; Britten KH; Newsome WT; Movshon JA (1996). A computational analysis of the relationship between neuronal and behavioral responses to visual motion. | J Neurosci 16(4):1486–1510 | [Original source](https://doi.org/10.1523/JNEUROSCI.16-04-01486.1996) | Original experiment + computational model | Pooling model simultaneously explains psychophysical threshold and choice-related magnitude, indicating readout is population-level; the model's assumed readout weights need not equal the brain's actual operator |
 | (Romo & Salinas, 2003, Nat Rev Neurosci) | Romo R; Salinas E (2003). Flutter discrimination: neural codes, perception, memory and decision making. | Nat Rev Neurosci 4(3):203–218 | [Original source](https://doi.org/10.1038/nrn1058) | Peer-reviewed review | Summarizes the full chain of the flutter-discrimination task: S1 drives higher cortex, comparison and decision in frontal areas; evidence mainly from a single monkey paradigm, cross-species extrapolation needs caution |
 | (de Lafuente & Romo, 2005, Nat Neurosci) | de Lafuente V; Romo R (2005). Neuronal correlates of subjective sensory experience. | Nat Neurosci 8(12):1698–1703 | [Original source](https://doi.org/10.1038/nn1587) | Original experiment (electrophysiology + behavior + microstimulation) | At threshold stimuli S1 activity does not covary trial-by-trial with subjective reports while frontal activity does — a direct negative result for "decodable is not read out"; limited to a detection task, not directly covering discrimination |
-| (Afraz et al., 2006, Nature) | Afraz SR; Kiani R; Esteky H (2006). Microstimulation of inferotemporal cortex influences face categorization. | Nature 442(7103):692–695 | [Original source](https://doi.org/10.1038/nature04982) | Original experiment (microstimulation + behavior) | Microstimulation of IT face sites strongly biases face categorization, with effects varying by site selectivity and cluster size; a later erratum exists — effect parameters should follow the corrected version |
+| (Afraz et al., 2006, Nature) | Afraz SR; Kiani R; Esteky H (2006). [[TBF-BS/EN/03_Methods and Models/Causal Interventions/Microstimulation\|Microstimulation]] of inferotemporal cortex influences face categorization. | Nature 442(7103):692–695 | [Original source](https://doi.org/10.1038/nature04982) | Original experiment (microstimulation + behavior) | [[TBF-BS/EN/03_Methods and Models/Causal Interventions/Microstimulation\|Microstimulation]] of IT face sites strongly biases face categorization, with effects varying by site selectivity and cluster size; a later erratum exists — effect parameters should follow the corrected version |
 | (Averbeck et al., 2006, Nat Rev Neurosci) | Averbeck BB; Latham PE; Pouget A (2006). Neural correlations, population coding and computation. | Nat Rev Neurosci 7(5):358–366 | [Original source](https://doi.org/10.1038/nrn1888) | Peer-reviewed review | Argues noise correlations change the actual downstream availability of information in any population code — "experimenter decodable" vs "downstream available" depends on correlation structure; a theoretical framework without empirical adjudication for a single system |
 | (Haynes & Rees, 2006, Nat Rev Neurosci) | Haynes JD; Rees G (2006). Decoding mental states from brain activity in humans. | Nat Rev Neurosci 7(7):523–534 | [Original source](https://doi.org/10.1038/nrn1931) | Peer-reviewed review | Early systematic review establishing the scope and ethical boundaries of human decoding research; written before the wave of methodological critiques, its statements on interpretive boundaries are relatively optimistic |
 | (Kriegeskorte et al., 2006, PNAS) | Kriegeskorte N; Goebel R; Bandettini P (2006). Information-based functional brain mapping. | PNAS 103(10):3863–3868 | [Original source](https://doi.org/10.1073/pnas.0600244103) | Methodology paper | Proposes multivariate "searchlight" mapping, reframing the question from "where is activation" to "where do patterns contain information"; searchlight resolution and interpretive limits were supplemented by later literature |

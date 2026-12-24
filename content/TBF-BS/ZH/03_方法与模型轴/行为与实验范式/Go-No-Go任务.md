@@ -1,5 +1,11 @@
 ---
 publish: true
+type: method
+title: "Go-No-Go任务"
+axis: 方法与模型
+category: "行为与实验范式"
+core: false
+description: "让被试对多数刺激快速按键、对少数刺激不按键的行为范式，用虚报率与反应时衡量在优势反应背景下按信号撤回准备动作的表现；其数值只在该任务参数下成立，不等于可直接读出的抑制能力。"
 aliases:
   - Go/No-Go task
   - Go-No-Go task
@@ -7,12 +13,11 @@ aliases:
   - go/no-go 任务
   - Go/Nogo 任务
   - 去/不去任务
-title: Go-No-Go任务
-description: 让被试对多数刺激快速按键、对少数刺激不按键的行为范式，用虚报率与反应时衡量在优势反应背景下按信号撤回准备动作的表现；其数值只在该任务参数下成立，不等于可直接读出的抑制能力。
-created: 2026-10-14T13:10:43.039Z
 tags:
   - 类型/方法
   - 层/观测
+review_status: needs_review
+agent: "DeepSeek-V4.1-Flash"
 ---
 
 # Go-No-Go任务
@@ -131,7 +136,7 @@ tags:
 - 反应抑制（构念与子成分划分）
 - 停止信号任务（stop-signal task）
 - 持续注意反应任务（SART）
-- 事件相关电位（ERP）与 N2／P3 成分
+- [[TBF-BS/ZH/03_方法与模型轴/神经活动测量/事件相关电位|事件相关电位]]（ERP）与 N2／P3 成分
 - 前辅助运动区（pre-SMA）与右侧额下回
 - 冲突监测理论
 - 冲动性与自我控制的测量

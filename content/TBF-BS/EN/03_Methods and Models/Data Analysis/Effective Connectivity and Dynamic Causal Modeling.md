@@ -1,16 +1,23 @@
 ---
 publish: true
+type: method
+title: "Effective Connectivity and Dynamic Causal Modeling"
+axis: Methods and Models
+category: "Data Analysis"
+core: false
+description: "Effective connectivity analysis characterizes directed influences between neural systems using generative models or other causal hypotheses; dynamic causal modeling (DCM) combines latent neural dynamics, modality-specific measurement models, and Bayesian inference to estimate connectivity and its modulation under explicit candidate models."
 aliases:
   - Effective Connectivity
   - Dynamic Causal Modeling
   - DCM
+  - Effective Connectivity
   - Dynamic Causal Modelling
-title: Effective Connectivity and Dynamic Causal Modeling
-description: Effective connectivity analysis characterizes directed influences between neural systems using generative models or other causal hypotheses; dynamic causal modeling (DCM) combines latent neural dynamics, modality-specific measurement models, and Bayesian inference to estimate connectivity and its modulation under explicit candidate models.
-created: 2026-11-29T03:34:32.222Z
+  - Dynamic Causal Modeling
 tags:
   - Type/Method
   - Layer/Observation
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Effective Connectivity and Dynamic Causal Modeling
@@ -27,7 +34,7 @@ It can be thought of as studying a city water supply system: simultaneous pressu
 
 1. **Effective connectivity is the target of inference; DCM is one modeling framework.** Effective connectivity is not a synonym exclusive to DCM; structural equation models, some causal discovery algorithms, and other state-space models can also study directionality, although their assumptions and strength of evidence differ. (Friston, 2011, Brain Connect; Smith et al., 2011, NeuroImage)
 2. **"Causality" in a model ≠ causality directly confirmed by randomized intervention.** DCM estimates directed neural influences defined by the model and supported by the data. If the data are only observational recordings, hidden common inputs and incorrect neural or hemodynamic models can still affect identification; external stimulation or independent electrophysiology can add verification strength. (David et al., 2008, PLoS Biol; Daunizeau et al., 2011, NeuroImage)
-3. **Task modulation ≠ baseline coupling.** Classic fMRI DCM separately estimates baseline connectivity, modulation of connectivity by the experimental context, and the driving locations of external stimuli; "a connection is positive/negative" also cannot be directly translated into specific glutamate or GABA synaptic activity. (Friston et al., 2003, NeuroImage; Zeidman et al., 2019a, NeuroImage)
+3. **Task modulation ≠ baseline coupling.** Classic fMRI DCM separately estimates baseline connectivity, modulation of connectivity by the experimental context, and the driving locations of external stimuli; "a connection is positive/negative" also cannot be directly translated into specific glutamate or [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA|GABA]] synaptic activity. (Friston et al., 2003, NeuroImage; Zeidman et al., 2019a, NeuroImage)
 4. **DCM is not only task-based fMRI.** Resting-state spectral DCM, stochastic DCM, EEG/MEG neural mass models, regression DCM, and group-level PEB differ in their observation targets, noise assumptions, parameter meanings, and applicable network sizes, and their results cannot be interpreted interchangeably. (Daunizeau et al., 2012, NeuroImage; Friston et al., 2014, NeuroImage; Frässle et al., 2017, NeuroImage; Moran et al., 2013, Front Comput Neurosci)
 
 ## Principles and Workflow
@@ -209,10 +216,10 @@ The relevant distinctions are supported by classic comparisons and topical revie
 
 ## Related Nodes
 
-- **03\_Methods and Models Axis / Data Analysis:** functional connectivity analysis, multiple comparison correction, representational similarity analysis, structural equation modeling, psychophysiological interaction analysis, Granger causality analysis, Bayesian model comparison, parametric empirical Bayes, neural mass modeling, state-space models, causal discovery methods.
-- **03\_Methods and Models Axis / Measurement and Intervention:** functional MRI, electroencephalography, magnetoencephalography, intracranial EEG, transcranial magnetic stimulation, transcranial direct current stimulation, optogenetics, diffusion MRI.
-- **02\_Research Objects and Scales Axis:** central executive network, default mode network, salience network, thalamo–cortical loop, frontoparietal control network.
-- **04\_Evidence and Reasoning Axis:** causal inference, reproducibility, parameter identifiability, model misspecification, measurement reliability, external validation, prior sensitivity.
+- **[[TBF-BS/EN/03_Methods and Models/03_Methods and Models|03_Methods and Models]] Axis / Data Analysis:** functional connectivity analysis, multiple comparison correction, representational similarity analysis, structural equation modeling, psychophysiological interaction analysis, Granger causality analysis, Bayesian model comparison, parametric empirical Bayes, neural mass modeling, state-space models, causal discovery methods.
+- **[[TBF-BS/EN/03_Methods and Models/03_Methods and Models|03_Methods and Models]] Axis / Measurement and Intervention:** functional MRI, electroencephalography, magnetoencephalography, intracranial EEG, transcranial magnetic stimulation, transcranial direct current stimulation, optogenetics, diffusion MRI.
+- **[[TBF-BS/EN/02_Research Objects and Scales/02_Research Objects and Scales|02_Research Objects and Scales]] Axis:** central executive network, default mode network, salience network, thalamo–cortical loop, frontoparietal control network.
+- **[[TBF-BS/EN/04_Evidence and Reasoning/04_Evidence and Reasoning|04_Evidence and Reasoning]] Axis:** causal inference, reproducibility, parameter identifiability, model misspecification, measurement reliability, external validation, prior sensitivity.
 
 ## References
 
@@ -247,7 +254,7 @@ The relevant distinctions are supported by classic comparisons and topical revie
 | (Zeidman et al., 2019a, NeuroImage) | Zeidman P; Jafarian A; Corbin N; et al. (2019). A guide to group effective connectivity analysis, part 1: first level analysis with DCM for fMRI | NeuroImage 200:174–190 | [DOI](https://doi.org/10.1016/j.neuroimage.2019.06.031) | Reproducible practical tutorial for fMRI DCM | Explained A/B/C, priors, and first-level inversion; a tutorial is not independent validation of truth |
 | (Zeidman et al., 2019b, NeuroImage) | Zeidman P; Jafarian A; Seghier ML; et al. (2019). A guide to group effective connectivity analysis, part 2: second level analysis with PEB | NeuroImage 200:12–25 | [DOI](https://doi.org/10.1016/j.neuroimage.2019.06.032) | Reproducible practical tutorial for group PEB | Demonstrated second-level GLM propagation of posterior uncertainty; study design and prespecified models must be validated |
 | (Frässle & Stephan, 2022, Netw Neurosci) | Frässle S; Stephan KE (2022). Test-retest reliability of regression dynamic causal modeling | Netw Neurosci 6(1):135–160 | [DOI](https://doi.org/10.1162/netn_a_00215) | Multi-paradigm test-retest study of whole-brain rDCM | Strong connections are more reliable; overall single-edge average reliability is limited, differing from group network stability |
-| (Jafarian et al., 2024, Hum Brain Mapp) | Jafarian A; Karadag Assem M; Kocagoncu E; et al. (2024). Reliability of dynamic causal modelling of resting-state magnetoencephalography | Hum Brain Mapp 45(10):e26782 | [DOI](https://doi.org/10.1002/hbm.26782) | MEG parameter stability and hierarchical analysis | Stability of estimates across time and sessions depends on model and PEB definitions; differs from general edge-level ICC |
+| (Jafarian et al., 2024, Hum Brain Mapp) | Jafarian A; Karadag Assem M; Kocagoncu E; et al. (2024). [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability\|Reliability]] of dynamic causal modelling of resting-state magnetoencephalography | Hum Brain Mapp 45(10):e26782 | [DOI](https://doi.org/10.1002/hbm.26782) | MEG parameter stability and hierarchical analysis | Stability of estimates across time and sessions depends on model and PEB definitions; differs from general edge-level ICC |
 | (Ma et al., 2024, NeuroImage) | Ma L; Braun SE; Steinberg JL; et al. (2024). Effect of scanning duration and sample size on reliability in resting state fMRI dynamic causal modeling analysis | NeuroImage 292:120604 | [DOI](https://doi.org/10.1016/j.neuroimage.2024.120604) | Test-retest benchmark of data duration / sample size | Used long scans and large samples as reference to test agreement; the thresholds used cannot be generalized |
 | (Czime Litwińczuk et al., 2025, NeuroImage Rep) | Czime Litwińczuk M; Garg S; Williams SR; Green J; Lea-Carnall C; Trujillo-Barreto NJ (2025). Non-invasive brain stimulation reorganises effective connectivity during a working memory task in individuals with Neurofibromatosis Type 1 | NeuroImage Rep 5(2):100258 | [DOI](https://doi.org/10.1016/j.ynirp.2025.100258) | Sham-controlled crossover stimulation and DCM application | Small-sample stimulation study in adolescents with NF1; some prespecified task-modulated connections did not change significantly |
 | (Nara et al., 2025, J Neurosci) | Nara S; Baliki MN; Friston KJ; Ray D (2025). The functional anatomy of nociception: effective connectivity in chronic pain and placebo response | J Neurosci 45(25):e1447242025 | [DOI](https://doi.org/10.1523/JNEUROSCI.1447-24.2025) | Empirical modeling of pain / placebo clinical correlates | Proposed directed network differences under pain and placebo conditions; cannot independently validate clinical treatment mechanisms |

@@ -1,21 +1,26 @@
 ---
 publish: true
+type: concept
+title: "SST中间神经元"
+axis: 研究对象与尺度
+category: "细胞类型"
+core: false
+description: "SST中间神经元是以生长抑素表达为标记的异质性抑制性神经元群体，通过亚型特异的树突与层间抑制、去抑制回路和状态依赖的突触调控参与神经信息处理。"
 aliases:
   - SST阳性中间神经元
   - SOM中间神经元
   - Somatostatin interneurons
   - Somatostatin-expressing interneurons
-title: SST中间神经元
-description: SST中间神经元是以生长抑素表达为标记的异质性抑制性神经元群体，通过亚型特异的树突与层间抑制、去抑制回路和状态依赖的突触调控参与神经信息处理。
-created: 2026-10-16T08:06:58.036Z
 tags:
   - 类型/概念
   - 层/世界
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # SST中间神经元
 
-> **一句话定义：** SST中间神经元（somatostatin-expressing interneurons，亦称 SOM⁺/SST⁺ interneurons）通常指中枢神经系统中表达\*\*生长抑素（somatostatin, SST）\*\*的抑制性神经元群体；在大脑皮层和海马，它们常以 GABA 能传递影响锥体细胞树突、其他中间神经元及局部网络，但由多个形态、投射、分子和发育亚型构成，不能当作单一种类。(Rudy et al., 2011, Dev Neurobiol) (Yavorska & Wehr, 2016, Front Neural Circuits)
+> **一句话定义：** SST中间神经元（somatostatin-expressing interneurons，亦称 SOM⁺/SST⁺ interneurons）通常指中枢神经系统中表达\*\*生长抑素（somatostatin, SST）\*\*的抑制性神经元群体；在大脑皮层和海马，它们常以 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 能传递影响锥体细胞树突、其他中间神经元及局部网络，但由多个形态、投射、分子和发育亚型构成，不能当作单一种类。(Rudy et al., 2011, Dev Neurobiol) (Yavorska & Wehr, 2016, Front Neural Circuits)
 
 ## 快速理解
 
@@ -24,7 +29,7 @@ tags:
 可从四个层次理解这一类细胞：
 
 - **身份：** “SST”主要是肽/基因表达标记，而不是一个完整的形态学、放电或行为功能定义；SST⁺群体内部有 Martinotti、非 Martinotti 和具有长程投射特征的亚型。(Ma et al., 2006, J Neurosci) (Naka et al., 2019, eLife) (Liu et al., 2026, Nat Neurosci)
-- **突触：** 它们通常以 GABA 作为快速抑制性递质，也可通过慢性 GABA\_B 机制调节突触前释放；这与释放 SST 神经肽并通过 SSTR 受体发挥调制作用不是同一件事。(Urban-Ciecko et al., 2015, Curr Biol) (Liguz-Lecznar et al., 2016, Front Neural Circuits)
+- **突触：** 它们通常以 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 作为快速抑制性递质，也可通过慢性 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_B 机制调节突触前释放；这与释放 SST 神经肽并通过 SSTR 受体发挥调制作用不是同一件事。(Urban-Ciecko et al., 2015, Curr Biol) (Liguz-Lecznar et al., 2016, Front Neural Circuits)
 - **网络：** SST→树突抑制与 VIP→SST→锥体细胞的去抑制通路可以共存，但均取决于脑区、层次和状态；并不是所有 SST 细胞都只连接树突。(Lee et al., 2013, Nat Neurosci) (Cottam et al., 2013, J Neurosci)
 - **功能：** SST 可参与感觉输入过滤、树突计算、网络节律和经验依赖可塑性；不同学习范式、层次和亚群中的作用有时方向相反。(Adesnik et al., 2012, Nature) (Veit et al., 2017, Nat Neurosci) (Park et al., 2025, Cell Rep) (Kanigowski & Urban-Ciecko, 2025, J Neural Transm)
 
@@ -32,7 +37,7 @@ tags:
 
 ### 1. 必须区分“SST分子”与“SST表达细胞”
 
-- **SST/Sst基因与生长抑素肽：** 生长抑素是可通过 SSTR 家族受体产生神经调制作用的肽，也存在于中枢神经系统以外的内分泌组织。看到 SST 阳性细胞标记，不代表当前实验检测到了肽释放，更不能把常见的 GABA\_A/GABA\_B 抑制性突触反应直接归因于 SST 肽本身。(Liguz-Lecznar et al., 2016, Front Neural Circuits)
+- **SST/Sst基因与生长抑素肽：** 生长抑素是可通过 SSTR 家族受体产生神经调制作用的肽，也存在于中枢神经系统以外的内分泌组织。看到 SST 阳性细胞标记，不代表当前实验检测到了肽释放，更不能把常见的 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_A/[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_B 抑制性突触反应直接归因于 SST 肽本身。(Liguz-Lecznar et al., 2016, Front Neural Circuits)
 - **SST⁺、SOM⁺和 Somatostatin interneurons：** 在皮层细胞分类论文中通常指相近的大类，Sst 常表示小鼠基因/遗传驱动器，而 SST 或 SOM 常作为蛋白或细胞群标记；具体检测手段必须写明。(Yavorska & Wehr, 2016, Front Neural Circuits)
 - **SST-Cre 标记：** 遗传重组与报告蛋白可追踪相关表达历史；成像、钙信号、光遗传操作都必须注明驱动品系、年龄、病毒、靶区、标记覆盖率和特异性，不能把所有被标记细胞直接视为正在释放生长抑素的同质细胞。(Taniguchi et al., 2011, Neuron)
 
@@ -60,7 +65,7 @@ tags:
 
 ### 5. 长程投射并非所有 SST 细胞的禁区
 
-多数经典皮层 SST 研究描述局部回路，但 2026 年针对稀有 **Sst–Chodl** 群体的研究发现，这类小鼠皮层 GABA 能神经元具有跨脑区长程投射，并参与低觉醒状态下的广域同步；它们说明“所有 SST 都是短轴突局部神经元”不成立。研究对象为少数特异性细胞，不能将其结果赋予整个 SST 群体。(Ratliff et al., 2026, Nature)
+多数经典皮层 SST 研究描述局部回路，但 2026 年针对稀有 **Sst–Chodl** 群体的研究发现，这类小鼠皮层 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 能神经元具有跨脑区长程投射，并参与低觉醒状态下的广域同步；它们说明“所有 SST 都是短轴突局部神经元”不成立。研究对象为少数特异性细胞，不能将其结果赋予整个 SST 群体。(Ratliff et al., 2026, Nature)
 
 ## 结构与机制（适用时）
 
@@ -84,9 +89,9 @@ tags:
 
 ### D. 快与慢两种 GABA 能作用，以及生长抑素肽效应
 
-SST 细胞常通过 **GABA\_A 受体**产生较快的突触抑制，并且在特定条件下还能通过 **GABA\_B 受体**影响较慢的神经网络和突触前释放。小鼠桶状皮层的成对记录与药理干预显示，SST 自发活动可以引发突触前 GABA\_B 调节，使局部兴奋性连接的传递效率可逆下降。(Urban-Ciecko et al., 2015, Curr Biol) (Urban-Ciecko & Barth, 2016, Nat Rev Neurosci)
+SST 细胞常通过 **[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_A 受体**产生较快的突触抑制，并且在特定条件下还能通过 **[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_B 受体**影响较慢的神经网络和突触前释放。小鼠桶状皮层的成对记录与药理干预显示，SST 自发活动可以引发突触前 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_B 调节，使局部兴奋性连接的传递效率可逆下降。(Urban-Ciecko et al., 2015, Curr Biol) (Urban-Ciecko & Barth, 2016, Nat Rev Neurosci)
 
-此外，细胞所表达的**生长抑素神经肽**可作用于代谢型 SSTR 受体进行调制，但这与上述 GABA\_A/GABA\_B 路径的分子机制不同。对一个“SST⁺细胞光刺激改变兴奋性”的现象，仅凭身份标签并不能分辨究竟是 GABA 快抑制、GABA\_B 调节、神经肽释放还是继发的网络效应。需要受体阻断、释放动力学与相应遗传/药理学对照。(Liguz-Lecznar et al., 2016, Front Neural Circuits)
+此外，细胞所表达的**生长抑素神经肽**可作用于代谢型 SSTR 受体进行调制，但这与上述 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_A/[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_B 路径的分子机制不同。对一个“SST⁺细胞光刺激改变兴奋性”的现象，仅凭身份标签并不能分辨究竟是 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 快抑制、[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_B 调节、神经肽释放还是继发的网络效应。需要受体阻断、释放动力学与相应遗传/药理学对照。(Liguz-Lecznar et al., 2016, Front Neural Circuits)
 
 ### E. SST 与 VIP/PV 的去抑制微回路
 
@@ -148,7 +153,7 @@ SST 细胞常通过 **GABA\_A 受体**产生较快的突触抑制，并且在特
 
 ### 证据链 3：从 VIP→SST 到网络实际效应
 
-VIP→SST 的抑制性连接、运动/行为状态相关的去抑制、SST→PV 靶细胞效应，分别来自连接图谱、通路干预和感觉处理研究。SST 群体之间即使缺少普遍的直接 GABA 化学互抑，也可通过其他连接和网络机制表现合作活动，因此应区分**直接细胞连接、间接网络效果和行为结果**。(Pfeffer et al., 2013, Nat Neurosci) (Pi et al., 2013, Nature) (Lee et al., 2013, Nat Neurosci) (Cottam et al., 2013, J Neurosci) (Karnani et al., 2016, Neuron)
+VIP→SST 的抑制性连接、运动/行为状态相关的去抑制、SST→PV 靶细胞效应，分别来自连接图谱、通路干预和感觉处理研究。SST 群体之间即使缺少普遍的直接 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 化学互抑，也可通过其他连接和网络机制表现合作活动，因此应区分**直接细胞连接、间接网络效果和行为结果**。(Pfeffer et al., 2013, Nat Neurosci) (Pi et al., 2013, Nature) (Lee et al., 2013, Nat Neurosci) (Cottam et al., 2013, J Neurosci) (Karnani et al., 2016, Neuron)
 
 ### 证据链 4：感官回路与振荡不存在唯一统一模型
 
@@ -162,11 +167,11 @@ VIP→SST 的抑制性连接、运动/行为状态相关的去抑制、SST→PV 
 
 2025 年 SST 树突 NMDAR 整合工作与 2026 年发育图谱、稀有 Sst–Chodl 长程回路实验将研究对象扩展到不同时间尺度与细胞类型。这些研究有明确原始实验或资源支持，但截至本稿整理时不能写作“已在各物种得到充分独立重复”。(Morabito et al., 2025, Neuron) (Liu et al., 2026, Nat Neurosci) (Ratliff et al., 2026, Nature)
 
-**可重复性说明：** 本节点整合同行评审原始研究、领域综述和具有不同结论的条件性研究，未执行预注册复现实验、系统评价、荟萃分析或对全部原始数据/代码的重跑。没有可靠依据时不提供统一效应量、重复成功率或“证明全部回路皆如此”的说法。
+**可重复性说明：** 本节点整合同行评审原始研究、领域综述和具有不同结论的条件性研究，未执行预注册复现实验、[[TBF-BS/ZH/04_证据与推理轴/研究设计/系统评价|系统评价]]、荟萃分析或对全部原始数据/代码的重跑。没有可靠依据时不提供统一效应量、重复成功率或“证明全部回路皆如此”的说法。
 
 ## 当前较稳定的认识
 
-1. **SST中间神经元是异质性的 GABA 能细胞大类。** 不能用 SST 染色或 SST-Cre 标记唯一确定形态、树突靶区、放电模式和功能；多模态与回路研究均支持内部细分。(Ma et al., 2006, J Neurosci) (Nigro et al., 2018, J Neurosci) (Gouwens et al., 2020, Cell)
+1. **SST中间神经元是异质性的 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 能细胞大类。** 不能用 SST 染色或 SST-Cre 标记唯一确定形态、树突靶区、放电模式和功能；多模态与回路研究均支持内部细分。(Ma et al., 2006, J Neurosci) (Nigro et al., 2018, J Neurosci) (Gouwens et al., 2020, Cell)
 2. **特定 SST 亚型能够控制树突输入与层间信息处理。** Martinotti/非 Martinotti 的互补连接已获得多种实验方法支持，但存在脑区与亚型限制。(Silberberg & Markram, 2007, Neuron) (Naka et al., 2019, eLife)
 3. **SST 与 VIP、PV 和兴奋性神经元之间存在功能重要的抑制/去抑制连接。** 直接连接与净网络效应并不等同。(Pfeffer et al., 2013, Nat Neurosci) (Lee et al., 2013, Nat Neurosci) (Cottam et al., 2013, J Neurosci)
 4. **SST 细胞能够因果性影响若干特定感觉与海马计算。** 视觉周围抑制、听觉频率调谐、海马树突抑制以及部分 γ 活动都有条件性证据，但均无单一普适回路解释。(Adesnik et al., 2012, Nature) (Kato et al., 2017, Neuron) (Lovett-Barron et al., 2014, Science) (Veit et al., 2017, Nat Neurosci)
@@ -175,7 +180,7 @@ VIP→SST 的抑制性连接、运动/行为状态相关的去抑制、SST→PV 
 ## 争议与推断边界
 
 - **不是所有 SST 都是 Martinotti。** 小鼠 L4 相关非 Martinotti 回路与稀有长程 Sst–Chodl 群体对“局部顶端树突抑制型 SST”的单一刻板描述构成直接限制。(Nigro et al., 2018, J Neurosci) (Naka et al., 2019, eLife) (Ratliff et al., 2026, Nature)
-- **SST 肽与 SST 阳性细胞的效应不能混淆。** 标记到细胞、刺激到细胞或记录到 GABA\_B 反应，均不足以单独证明 SSTR 激活或神经肽参与。(Urban-Ciecko et al., 2015, Curr Biol) (Liguz-Lecznar et al., 2016, Front Neural Circuits)
+- **SST 肽与 SST 阳性细胞的效应不能混淆。** 标记到细胞、刺激到细胞或记录到 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_B 反应，均不足以单独证明 SSTR 激活或神经肽参与。(Urban-Ciecko et al., 2015, Curr Biol) (Liguz-Lecznar et al., 2016, Front Neural Circuits)
 - **不能将 SST–PV–VIP 回路画成无条件成立的单向箭头链。** SST 可以影响 PV；群体活动可能通过间接反馈与耦合协同；脑区、状态与靶细胞会改变 net effect。(Pfeffer et al., 2013, Nat Neurosci) (Cottam et al., 2013, J Neurosci) (Karnani et al., 2016, Neuron)
 - **不能把 SST 简化成“减法”或“γ唯一发生器”。** 这些是特定刺激/模型条件的结果，视觉、听觉、运动及状态相关回路存在重要差异。(Wilson et al., 2012, Nature) (Kato et al., 2017, Neuron) (Veit et al., 2017, Nat Neurosci)
 - **学习变化的方向不是固定的。** 2025 年浅层奖励关联实验与第 4 层厌恶性条件学习实验测得不同方向，需要按层次、任务和具体输入分开解释，尚不构成互相完全相同条件下的直接失败复现。(Park et al., 2025, Cell Rep) (Kanigowski & Urban-Ciecko, 2025, J Neural Transm)
@@ -185,9 +190,9 @@ VIP→SST 的抑制性连接、运动/行为状态相关的去抑制、SST→PV 
 
 ## 相关节点
 
-- **同轴细胞类型：** PV中间神经元；VIP中间神经元；Martinotti细胞；非 Martinotti SST 神经元；OLM中间神经元；锥体神经元；星形胶质细胞。
-- **分子与递质：** 生长抑素（SST）；GABA；GABA\_A受体；GABA\_B受体；SSTR受体家族；NMDA受体；乙酰胆碱；CHODL。
-- **神经通路与网络：** VIP–SST去抑制回路；树突抑制；周围抑制；皮层层间回路；γ振荡；神经血管外的局部微回路；视觉皮层；听觉皮层；海马CA1；长程皮层抑制通路。
+- **同轴细胞类型：** [[TBF-BS/ZH/02_研究对象与尺度轴/细胞类型/PV中间神经元|PV中间神经元]]；[[TBF-BS/ZH/02_研究对象与尺度轴/细胞类型/VIP中间神经元|VIP中间神经元]]；Martinotti细胞；非 Martinotti SST 神经元；OLM中间神经元；[[TBF-BS/ZH/02_研究对象与尺度轴/细胞类型/锥体神经元|锥体神经元]]；[[TBF-BS/ZH/02_研究对象与尺度轴/细胞类型/星形胶质细胞|星形胶质细胞]]。
+- **分子与递质：** 生长抑素（SST）；[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]；[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_A受体；[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_B受体；SSTR受体家族；[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/NMDA受体|NMDA受体]]；[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/乙酰胆碱|乙酰胆碱]]；CHODL。
+- **神经通路与网络：** VIP–SST去抑制回路；树突抑制；周围抑制；皮层层间回路；γ振荡；神经血管外的局部微回路；[[TBF-BCI/ZH/知识节点/概念与原理/脑区与功能组织/视觉皮层|视觉皮层]]；[[TBF-BCI/ZH/知识节点/概念与原理/脑区与功能组织/听觉皮层|听觉皮层]]；海马CA1；长程皮层抑制通路。
 - **功能与科学问题：** 兴奋—抑制平衡；树突信息整合；感觉选择性；可塑性与学习；情境恐惧记忆；注意/奖赏关联；低觉醒与睡眠；抑郁症相关分子改变。
 - **跨尺度联系：** SST 与 PV 微回路可用于解释部分局部节律、信息选择和任务相关皮层活动的候选机制；**不能直接把小鼠 SST 操作推广成中央执行网络等宏观人脑网络的确定因果机制**。
 
@@ -200,8 +205,8 @@ VIP→SST 的抑制性连接、运动/行为状态相关的去抑制、SST→PV 
 | (Rudy et al., 2011, Dev Neurobiol) | Rudy, B., Fishell, G., Lee, S. & Hjerling-Leffler, J. (2011) — _Three groups of interneurons account for nearly 100% of neocortical GABAergic neurons_ | Dev Neurobiol 71: 45–61 | [10.1002/dneu.20853](https://doi.org/10.1002/dneu.20853) | 分类整合/综述 | 主要面向啮齿动物新皮层，PV/SST/5HT3aR 是粗分类而非所有亚型的唯一分法。 |
 | (Tremblay et al., 2016, Neuron) | Tremblay, R., Lee, S. & Rudy, B. (2016) — _GABAergic Interneurons in the Neocortex: From Cellular Properties to Circuits_ | Neuron 91: 260–292 | [10.1016/j.neuron.2016.06.033](https://doi.org/10.1016/j.neuron.2016.06.033) | 领域综述 | 总结主要中间神经元类群、连接及功能；非新的原始因果实验。 |
 | (Yavorska & Wehr, 2016, Front Neural Circuits) | Yavorska, I. & Wehr, M. (2016) — _Somatostatin-Expressing Inhibitory Interneurons in Cortical Circuits_ | Front Neural Circuits 10: 76 | [10.3389/fncir.2016.00076](https://doi.org/10.3389/fncir.2016.00076) | 主题综述 | 综合感觉皮层 SST 亚型与抑制网络；部分图示是跨研究的概念拼合。 |
-| (Urban-Ciecko & Barth, 2016, Nat Rev Neurosci) | Urban-Ciecko, J. & Barth, A. L. (2016) — _Somatostatin-expressing neurons in cortical networks_ | Nat Rev Neurosci 17: 401–409 | [10.1038/nrn.2016.53](https://doi.org/10.1038/nrn.2016.53) | 主题综述 | 概括持续活动、GABA\_A/GABA\_B 与行为状态；不是所有脑区的定量统一规则。 |
-| (Liguz-Lecznar et al., 2016, Front Neural Circuits) | Liguz-Lecznar, M., Urban-Ciecko, J. & Kossut, M. (2016) — _Somatostatin and Somatostatin-Containing Neurons in Shaping Neuronal Activity and Plasticity_ | Front Neural Circuits 10: 48 | [10.3389/fncir.2016.00048](https://doi.org/10.3389/fncir.2016.00048) | 神经肽与细胞机制综述 | 区分 SST 肽的受体效应与 SST 阳性细胞的 GABA 能抑制，非释放普适性证明。 |
+| (Urban-Ciecko & Barth, 2016, Nat Rev Neurosci) | Urban-Ciecko, J. & Barth, A. L. (2016) — _Somatostatin-expressing neurons in cortical networks_ | Nat Rev Neurosci 17: 401–409 | [10.1038/nrn.2016.53](https://doi.org/10.1038/nrn.2016.53) | 主题综述 | 概括持续活动、[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA\|GABA]]\_A/[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA\|GABA]]\_B 与行为状态；不是所有脑区的定量统一规则。 |
+| (Liguz-Lecznar et al., 2016, Front Neural Circuits) | Liguz-Lecznar, M., Urban-Ciecko, J. & Kossut, M. (2016) — _Somatostatin and Somatostatin-Containing Neurons in Shaping Neuronal Activity and Plasticity_ | Front Neural Circuits 10: 48 | [10.3389/fncir.2016.00048](https://doi.org/10.3389/fncir.2016.00048) | 神经肽与细胞机制综述 | 区分 SST 肽的受体效应与 SST 阳性细胞的 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA\|GABA]] 能抑制，非释放普适性证明。 |
 | (Ma et al., 2006, J Neurosci) | Ma, Y., Hu, H., Berrebi, A. S. et al. (2006) — _Distinct Subtypes of Somatostatin-Containing Neocortical Interneurons Revealed in Transgenic Mice_ | J Neurosci 26: 5069–5082 | [10.1523/JNEUROSCI.0661-06.2006](https://doi.org/10.1523/JNEUROSCI.0661-06.2006) | 原始研究·小鼠转基因、形态及膜电性 | 区分不同 SST 亚型；基因驱动系只覆盖相应被标记的细胞集合。 |
 | (Silberberg & Markram, 2007, Neuron) | Silberberg, G. & Markram, H. (2007) — _Disynaptic inhibition between neocortical pyramidal cells mediated by Martinotti cells_ | Neuron 53: 735–746 | [10.1016/j.neuron.2007.02.012](https://doi.org/10.1016/j.neuron.2007.02.012) | 原始研究·配对记录/三突触回路 | 锥体细胞可经 Martinotti 细胞实现延迟性反馈抑制；不代表所有 SST 亚型。 |
 | (Nigro et al., 2018, J Neurosci) | Nigro, M. J., Hashikawa-Yamasaki, Y. & Rudy, B. (2018) — _Diversity and Connectivity of Layer 5 Somatostatin-Expressing Interneurons in the Mouse Barrel Cortex_ | J Neurosci 38: 1622–1633 | [10.1523/JNEUROSCI.2415-17.2017](https://doi.org/10.1523/JNEUROSCI.2415-17.2017) | 原始研究·小鼠 L5 形态/电生理 | 描述 Martinotti 与非 Martinotti 的亚型差异；对象限定桶状皮层 L5。 |
@@ -214,14 +219,14 @@ VIP→SST 的抑制性连接、运动/行为状态相关的去抑制、SST→PV 
 | (Taniguchi et al., 2011, Neuron) | Taniguchi, H. et al. (2011) — _A Resource of Cre Driver Lines for Genetic Targeting of GABAergic Neurons in Cerebral Cortex_ | Neuron 71: 995–1013 | [10.1016/j.neuron.2011.07.026](https://doi.org/10.1016/j.neuron.2011.07.026) | 原始研究·遗传工具资源 | 细胞型靶向能力依基因驱动系和交叉策略；Cre 重组历史与蛋白当前表达不能等同。 |
 | (Murayama et al., 2009, Nature) | Murayama, M. et al. (2009) — _Dendritic encoding of sensory stimuli controlled by deep cortical interneurons_ | Nature 457: 1137–1141 | [10.1038/nature07663](https://doi.org/10.1038/nature07663) | 原始研究·活体树突 Ca²⁺/深层抑制 | 说明深层中间神经元对树突编码的影响；并非所有被测细胞都按 SST 特异标记鉴定。 |
 | (Lovett-Barron et al., 2012, Nat Neurosci) | Lovett-Barron, M. et al. (2012) — _Regulation of neuronal input transformations by tunable dendritic inhibition_ | Nat Neurosci 15: 423–430 | [10.1038/nn.3024](https://doi.org/10.1038/nn.3024) | 原始研究·海马 CA1 树突输入变换 | 特定 CA1 抑制回路改变输入-输出函数，不能概括为全部皮层 SST 的统一计算。 |
-| (Urban-Ciecko et al., 2015, Curr Biol) | Urban-Ciecko, J., Fanselow, E. E. & Barth, A. L. (2015) — _Neocortical somatostatin neurons reversibly silence excitatory transmission via GABAb receptors_ | Curr Biol 25: 722–731 | [10.1016/j.cub.2015.01.035](https://doi.org/10.1016/j.cub.2015.01.035) | 原始研究·脑片配对记录/光遗传 | 在特定活跃小鼠皮层制备中 SST 放电可经突触前 GABA\_B 下调兴奋性传递；不表示 SSTR 肽作用。 |
-| (Adesnik et al., 2012, Nature) | Adesnik, H. et al. (2012) — _A neural circuit for spatial summation in visual cortex_ | Nature 490: 226–231 | [10.1038/nature11526](https://doi.org/10.1038/nature11526) | 原始研究·视觉皮层/周围抑制 | 表浅 SST 群体对扩大刺激反应增强、支持特定 surround suppression；非所有刺激与层级。 |
+| (Urban-Ciecko et al., 2015, Curr Biol) | Urban-Ciecko, J., Fanselow, E. E. & Barth, A. L. (2015) — _Neocortical somatostatin neurons reversibly silence excitatory transmission via GABAb receptors_ | Curr Biol 25: 722–731 | [10.1016/j.cub.2015.01.035](https://doi.org/10.1016/j.cub.2015.01.035) | 原始研究·脑片配对记录/光遗传 | 在特定活跃小鼠皮层制备中 SST 放电可经突触前 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA\|GABA]]\_B 下调兴奋性传递；不表示 SSTR 肽作用。 |
+| (Adesnik et al., 2012, Nature) | Adesnik, H. et al. (2012) — _A neural circuit for spatial summation in visual cortex_ | Nature 490: 226–231 | [10.1038/nature11526](https://doi.org/10.1038/nature11526) | 原始研究·[[TBF-BCI/ZH/知识节点/概念与原理/脑区与功能组织/视觉皮层\|视觉皮层]]/周围抑制 | 表浅 SST 群体对扩大刺激反应增强、支持特定 surround suppression；非所有刺激与层级。 |
 | (Wilson et al., 2012, Nature) | Wilson, N. R. et al. (2012) — _Division and subtraction by distinct cortical inhibitory networks in vivo_ | Nature 488: 343–348 | [10.1038/nature11347](https://doi.org/10.1038/nature11347) | 原始研究·小鼠视觉皮层 PV/SST 对比 | 实验条件下 SST 激活表现为偏减法的抑制；并非普适的唯一运算形式。 |
 | (Pfeffer et al., 2013, Nat Neurosci) | Pfeffer, C. K. et al. (2013) — _Inhibition of inhibition in visual cortex: the logic of connections between molecularly distinct interneurons_ | Nat Neurosci 16: 1068–1076 | [10.1038/nn.3446](https://doi.org/10.1038/nn.3446) | 原始研究·小鼠 V1 抑制亚群互联 | 局部 PV/VIP/SST 连接具有偏好，SST→SST 直接抑制较少；并非所有亚型/脑区没有联系。 |
 | (Pi et al., 2013, Nature) | Pi, H.-J. et al. (2013) — _Cortical interneurons that specialize in disinhibitory control_ | Nature 503: 521–524 | [10.1038/nature12676](https://doi.org/10.1038/nature12676) | 原始研究·VIP 抑制性去抑制回路 | 支持 VIP 对 SST 等抑制细胞的门控；不能推断每一次 VIP 活动都提升主细胞发放。 |
 | (Lee et al., 2013, Nat Neurosci) | Lee, S. et al. (2013) — _A disinhibitory circuit mediates motor integration in the somatosensory cortex_ | Nat Neurosci 16: 1662–1670 | [10.1038/nn.3544](https://doi.org/10.1038/nn.3544) | 原始研究·运动皮层→桶状皮层输入映射 | 特定 vM1–S1 通路经 VIP 抑制 SST；不等于所有皮层反馈输入都走此路。 |
 | (Fu et al., 2014, Cell) | Fu, Y. et al. (2014) — _A cortical circuit for gain control by behavioral state_ | Cell 156: 1139–1152 | [10.1016/j.cell.2014.01.050](https://doi.org/10.1016/j.cell.2014.01.050) | 原始研究·运动/觉醒与 VIP 回路 | 局部去抑制调节视觉皮层增益，不能忽略并行的神经调质与其他回路。 |
-| (Karnani et al., 2016, Neuron) | Karnani, M. M. et al. (2016) — _Cooperative Subnetworks of Molecularly Similar Interneurons in Mouse Neocortex_ | Neuron 90: 86–100 | [10.1016/j.neuron.2016.02.037](https://doi.org/10.1016/j.neuron.2016.02.037) | 原始研究·细胞群合作/耦合 | SST/VIP 群体可出现同类协同活动，与同类 GABA 化学互抑稀少的发现不必矛盾。 |
+| (Karnani et al., 2016, Neuron) | Karnani, M. M. et al. (2016) — _Cooperative Subnetworks of Molecularly Similar Interneurons in Mouse Neocortex_ | Neuron 90: 86–100 | [10.1016/j.neuron.2016.02.037](https://doi.org/10.1016/j.neuron.2016.02.037) | 原始研究·细胞群合作/耦合 | SST/VIP 群体可出现同类协同活动，与同类 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA\|GABA]] 化学互抑稀少的发现不必矛盾。 |
 | (Cottam et al., 2013, J Neurosci) | Cottam, J. C. H., Smith, S. L. & Häusser, M. (2013) — _Target-Specific Effects of Somatostatin-Expressing Interneurons on Neocortical Visual Processing_ | J Neurosci 33: 19567–19578 | [10.1523/JNEUROSCI.2624-13.2013](https://doi.org/10.1523/JNEUROSCI.2624-13.2013) | 原始研究·V1 SST→PV/锥体差异抑制 | 特定小鼠 V1 刺激下 SST 对 PV 的影响更强，不能只以“树突靶向”概括其输出。 |
 | (Gentet et al., 2012, Nat Neurosci) | Gentet, L. J. et al. (2012) — _Unique functional properties of somatostatin-expressing GABAergic neurons in mouse barrel cortex_ | Nat Neurosci 15: 607–612 | [10.1038/nn.3051](https://doi.org/10.1038/nn.3051) | 原始研究·清醒小鼠桶状皮层膜电位 | SST 细胞静息清醒可自发放电并随行为改变；非所有亚群均持续高放电。 |
 | (Veit et al., 2017, Nat Neurosci) | Veit, J. et al. (2017) — _Cortical gamma band synchronization through somatostatin interneurons_ | Nat Neurosci 20: 951–959 | [10.1038/nn.4562](https://doi.org/10.1038/nn.4562) | 原始研究·γ 节律回路干预与模型 | 表明部分视觉诱发 γ 可由 SST 组织；不能推出 PV 对所有 γ 都不重要。 |

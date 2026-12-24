@@ -1,15 +1,20 @@
 ---
 publish: true
+type: concept
+title: "NMDA受体"
+axis: 研究对象与尺度
+category: "分子与递质"
+core: false
+description: "NMDA受体是由GluN亚基构成的配体门控阳离子通道家族，经典亚型整合谷氨酸、共激动剂和膜电位信息，通过离子流及相关分子信号参与突触可塑性和神经系统疾病。"
 aliases:
-  - NMDAR
-  - N-甲基-D-天冬氨酸受体
-  - N-methyl-D-aspartate receptor
-title: NMDA受体
-description: NMDA受体是由GluN亚基构成的配体门控阳离子通道家族，经典亚型整合谷氨酸、共激动剂和膜电位信息，通过离子流及相关分子信号参与突触可塑性和神经系统疾病。
-created: 2026-10-15T05:57:50.655Z
+  - "NMDAR"
+  - "N-甲基-D-天冬氨酸受体"
+  - "N-methyl-D-aspartate receptor"
 tags:
   - 类型/概念
   - 层/世界
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # NMDA受体
@@ -22,7 +27,7 @@ tags:
 
 1. **谷氨酸是“信息来了”的信号。** 经典 GluN1/GluN2 受体要结合谷氨酸（主要作用于 GluN2）及共激动剂（结合 GluN1），才具备开孔条件。(Johnson & Ascher, 1987, Nature; Monyer et al., 1992, Science; Traynelis et al., 2010, Pharmacol Rev; Paoletti et al., 2013, Nat Rev Neurosci)
 2. **膜电位是第二个关键条件。** 在常见生理 Mg²⁺ 浓度和较负的膜电位下，胞外 Mg²⁺ 强烈阻滞经典 NMDA 通道；细胞去极化可减弱阻滞，因此受体具有“突触输入与去极化重合检测”的性质。但这不是数学上绝对、毫无泄漏的逻辑 AND 门。(Nowak et al., 1984, Nature; Mayer et al., 1984, Nature; Traynelis et al., 2010, Pharmacol Rev)
-3. **通道输出不是只有电信号。** 通道开启时 Na⁺、K⁺ 等参与电流，许多经典亚型还允许显著 Ca²⁺ 进入，进而联系 CaMKII、磷酸酶、树突棘及 AMPA 受体调节等突触机制。(MacDermott et al., 1986, Nature; Traynelis et al., 2010, Pharmacol Rev; Paoletti et al., 2013, Nat Rev Neurosci; Dudek & Bear, 1992, PNAS; Mulkey & Malenka, 1992, Neuron)
+3. **通道输出不是只有电信号。** 通道开启时 Na⁺、K⁺ 等参与电流，许多经典亚型还允许显著 Ca²⁺ 进入，进而联系 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/CaMKII|CaMKII]]、磷酸酶、树突棘及 AMPA 受体调节等突触机制。(MacDermott et al., 1986, Nature; Traynelis et al., 2010, Pharmacol Rev; Paoletti et al., 2013, Nat Rev Neurosci; Dudek & Bear, 1992, PNAS; Mulkey & Malenka, 1992, Neuron)
 4. **不同受体在不同突触里并不一样。** GluN2A/B/C/D 的发育和脑区分布、开关动力学及药理反应不同；GluN1/GluN2A/GluN2B 等三异源四聚体广泛存在，不能总把天然受体当作单一 GluN2 亚型构成。(Monyer et al., 1992, Science; Monyer et al., 1994, Neuron; Paoletti et al., 2013, Nat Rev Neurosci; Tovar et al., 2013, J Neurosci; Hansen et al., 2014, Neuron; Zhang et al., 2025, Cell; Kang et al., 2025, Neuron; Xu et al., 2026, Nature)
 5. **还有一个容易漏掉的例外：GluN1/GluN3 受体。** 某些 GluN1/GluN3 构型可由甘氨酸而非谷氨酸激活，Ca²⁺ 通透性和 Mg²⁺ 阻滞性质也与经典 GluN1/GluN2 亚型不同；已有结构与特定成年小鼠脑区中的功能证据。(Chatterton et al., 2002, Nature; Michalski & Furukawa, 2024, Sci Adv; Hurley et al., 2024, J Neurosci)
 
@@ -68,7 +73,7 @@ tags:
 
 NMDAR 最著名的功能之一是为若干突触可塑性过程提供活动相关的 Ca²⁺ 入口。MacDermott 等早期实验直接观察了 NMDA 激活与神经元内 Ca²⁺ 升高的联系；Dudek–Bear、Mulkey–Malenka 的不同海马切片研究支持某些 LTD 诱导过程依赖突触后 NMDAR 与 Ca²⁺ 信号。(MacDermott et al., 1986, Nature; Dudek & Bear, 1992, PNAS; Mulkey & Malenka, 1992, Neuron)
 
-在常用的海马 CA3→CA1 模型中，高频/相关性刺激可诱导 NMDAR 依赖的 LTP，另一些低频诱导方案会出现 LTD。典型机制包括钙依赖激酶（如 CaMKII）、磷酸酶、AMPA 受体的磷酸化/膜运输及细胞骨架改变，但**同一受体并非通过统一的“高钙 = LTP；低钙 = LTD”公式就能解释所有突触与协议**。(Morris et al., 1986, Nature; Traynelis et al., 2010, Pharmacol Rev; Paoletti et al., 2013, Nat Rev Neurosci; Dudek & Bear, 1992, PNAS; Mulkey & Malenka, 1992, Neuron; Liu et al., 2004, Science; Berberich et al., 2005, J Neurosci; Weitlauf et al., 2005, J Neurosci; Nabavi et al., 2013, PNAS; Babiec et al., 2014, J Neurosci; Stein et al., 2015, J Neurosci)
+在常用的海马 CA3→CA1 模型中，高频/相关性刺激可诱导 NMDAR 依赖的 LTP，另一些低频诱导方案会出现 LTD。典型机制包括钙依赖激酶（如 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/CaMKII|CaMKII]]）、磷酸酶、AMPA 受体的磷酸化/膜运输及细胞骨架改变，但**同一受体并非通过统一的“高钙 = LTP；低钙 = LTD”公式就能解释所有突触与协议**。(Morris et al., 1986, Nature; Traynelis et al., 2010, Pharmacol Rev; Paoletti et al., 2013, Nat Rev Neurosci; Dudek & Bear, 1992, PNAS; Mulkey & Malenka, 1992, Neuron; Liu et al., 2004, Science; Berberich et al., 2005, J Neurosci; Weitlauf et al., 2005, J Neurosci; Nabavi et al., 2013, PNAS; Babiec et al., 2014, J Neurosci; Stein et al., 2015, J Neurosci)
 
 尤其要区分：\*\*NMDAR 参与“诱导”**和**后续增强/减弱如何“表达与维持”\*\*不是一回事。AP5 阻止某个协议下的 LTP 形成，不意味着在 LTP 已形成后 NMDAR 必须持续开放，或意味着它本身是唯一的长期记忆存储位点。(Collingridge et al., 1983, J Physiol; Morris et al., 1986, Nature; Dudek & Bear, 1992, PNAS; Mulkey & Malenka, 1992, Neuron)
 
@@ -194,10 +199,10 @@ Hardingham 与 Bading（2010，Nat Rev Neurosci）的模型将突触内/外 NMDA
 
 ## 相关节点
 
-- **相邻分子与受体：** AMPA受体、海人酸受体、mGluR、谷氨酸、甘氨酸、D-丝氨酸、GluN1、GluN2A、GluN2B、GluN2C、GluN2D、GluN3A、GluN3B、CaMKII、PSD-95、SynGAP、钙调蛋白、蛋白磷酸酶。
-- **细胞、结构与机制：** 突触后致密区、树突棘、三异源受体、胞外镁离子阻滞、NMDA受体Ca²⁺微域、兴奋性毒性、非离子性NMDAR信号、突触外受体、发育性受体亚基转换。
+- **相邻分子与受体：** [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/AMPA受体|AMPA受体]]、海人酸受体、mGluR、[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/谷氨酸|谷氨酸]]、甘氨酸、D-丝氨酸、GluN1、GluN2A、GluN2B、GluN2C、GluN2D、GluN3A、GluN3B、[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/CaMKII|CaMKII]]、PSD-95、SynGAP、钙调蛋白、蛋白磷酸酶。
+- **细胞、结构与机制：** 突触后致密区、[[TBF-BS/ZH/02_研究对象与尺度轴/亚细胞结构与突触/树突棘|树突棘]]、三异源受体、胞外镁离子阻滞、NMDA受体Ca²⁺微域、兴奋性毒性、非离子性NMDAR信号、突触外受体、发育性受体亚基转换。
 - **科学问题与功能：** LTP、LTD、Hebb可塑性、时序依赖性突触可塑性、学习与记忆、突触可塑性方向性、神经元生存与死亡机制。
-- **方法与证据：** 海马切片电生理、膜片钳、AP5与MK-801、受体药理学选择性、基因敲除与敲入、三异源表达体系、冷冻电镜、双光子成像、结构因果推断、负结果和独立验证。
+- **方法与证据：** 海马切片电生理、[[TBF-BS/ZH/03_方法与模型轴/神经活动测量/膜片钳|膜片钳]]、AP5与MK-801、受体药理学选择性、[[TBF-BS/ZH/03_方法与模型轴/因果干预/基因敲除与敲入|基因敲除与敲入]]、三异源表达体系、冷冻电镜、双光子成像、结构因果推断、负结果和独立验证。
 - **临床与转化：** 抗NMDA受体脑炎、GRIN2A/GRIN2B相关神经发育障碍、癫痫–失语谱系、阿尔茨海默病、美金刚、氯胺酮、艾司氯胺酮、治疗抵抗性抑郁症。
 
 ## 关键文献与资料

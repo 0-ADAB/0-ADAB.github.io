@@ -1,15 +1,21 @@
 ---
 publish: true
+type: concept
+title: "Prefrontal Cortex"
+axis: Research Objects and Scales
+category: "Brain Regions and Nuclei"
+core: false
+description: "The prefrontal cortex is a set of anatomically and connectionally heterogeneous cortical areas in the anterior frontal lobe that, through frontoparietal, thalamic, basal ganglia, and limbic circuits, participates in goal maintenance, cognitive control, decision-making, emotion regulation, and learning."
 aliases:
-  - Prefrontal cortex
-  - Prefrontal lobe
-  - PFC
-title: Prefrontal Cortex
-description: The prefrontal cortex is a set of anatomically and connectionally heterogeneous cortical areas in the anterior frontal lobe that, through frontoparietal, thalamic, basal ganglia, and limbic circuits, participates in goal maintenance, cognitive control, decision-making, emotion regulation, and learning.
-created: 2026-11-29T02:43:27.394Z
+  - "Prefrontal cortex"
+  - "Prefrontal lobe"
+  - "Prefrontal cortex"
+  - "PFC"
 tags:
   - Type/Concept
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Prefrontal Cortex
@@ -131,7 +137,7 @@ Human **cognitive reappraisal** studies have found that when participants reinte
 
 Circuit studies of the medial prefrontal cortex reveal that its role is not limited to "working memory" or "executive control" but can also participate in context, response selection, and learning across timescales. Existing systematic reviews treat the mPFC as a candidate system that uses established context–action associations to guide new adaptive responses, and discuss its interaction with the hippocampus. (Euston et al., 2012, Neuron; Miller & Constantinidis, 2024, Nat Rev Neurosci)
 
-A 2026 mouse study provides more specific projection evidence: ventromedial prefrontal activity is gradually recruited with learning experience and, through projections to the **medial entorhinal cortex (MEC)**, influences hippocampal CA1-related inhibitory microcircuits, population overlap, and the integration of contextual memories. This supports the idea that **certain prefrontal–entorhinal–hippocampal routes can regulate which experiences should be linked**, but does not prove that all remote memories in humans must depend on this route or that all memories are transferred to the PFC for storage. (de Sousa et al., 2026, Nat Neurosci)
+A 2026 mouse study provides more specific projection evidence: ventromedial prefrontal activity is gradually recruited with learning experience and, through projections to the **medial entorhinal cortex (MEC)**, influences hippocampal [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/CA1|CA1]]-related inhibitory microcircuits, population overlap, and the integration of contextual memories. This supports the idea that **certain prefrontal–entorhinal–hippocampal routes can regulate which experiences should be linked**, but does not prove that all remote memories in humans must depend on this route or that all memories are transferred to the PFC for storage. (de Sousa et al., 2026, Nat Neurosci)
 
 ### 10. Layers, hemispheres, and task demands: more recent fine-grained evidence
 
@@ -246,7 +252,7 @@ Not yet. dlPFC network responses, OFC value signals, or vmPFC activation in an e
 
 - **Cortical areas included in or adjacent to it:** dorsolateral prefrontal cortex; ventrolateral prefrontal cortex; frontal pole; orbitofrontal cortex; ventromedial prefrontal cortex; dorsomedial prefrontal cortex; anterior cingulate cortex; inferior frontal gyrus; middle frontal gyrus; premotor cortex; insula.
 - **Long-range circuits and organization:** parietal association cortex; mediodorsal thalamus; thalamic reticular nucleus; basal ganglia; striatum; nucleus accumbens; amygdala; hippocampus; entorhinal cortex; hypothalamus; frontoparietal control network; multiple-demand network; salience network; default mode network.
-- **Functional cells and molecules:** prefrontal pyramidal cells; PV interneurons; SST interneurons; VIP interneurons; dopamine D1/D2 receptors; norepinephrine; acetylcholine; GABA; NMDA receptor; working memory-related persistent firing; population mixed selectivity.
+- **Functional cells and molecules:** prefrontal pyramidal cells; PV interneurons; SST interneurons; VIP interneurons; dopamine D1/D2 receptors; norepinephrine; acetylcholine; [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA|GABA]]; NMDA receptor; working memory-related persistent firing; population mixed selectivity.
 - **Scientific questions and mechanisms:** working memory; cognitive control; task rules; attentional selection; hierarchical control; proactive/reactive control; cognitive flexibility; value computation; reinforcement learning; emotion reappraisal; fear extinction; contextual memory; memory integration; fluid intelligence; inverted-U neuromodulation; dynamical systems and attractors.
 - **Methods and evidence:** neural unit recording; in vivo calcium imaging; LFP; high-resolution fMRI; lesion–symptom mapping; optogenetics; chemogenetics; projection-specific intervention; deep brain stimulation; computational neural networks; population decoding; cross-species homology inference; reproducibility.
 

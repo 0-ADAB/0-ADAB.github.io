@@ -1,16 +1,37 @@
 ---
 publish: true
+type: evidence
+title: "ABCD多站点脑网络重复验证"
+axis: 证据与推理
+category: "跨主题证据档案"
+core: false
+description: "ABCD 研究 21 个站点 2,188 名儿童的发现—重复二分设计显示，静息态功能连接与功能网络架构在两个独立子样本间高度可重复；站点效应不强但扫描仪厂商效应大且可重复，并呈「距离越远差异越大」模式。配套的多站点可靠性、批次协调方法与脑—表型关联的样本量门槛，共同限定了多站点数据可合并与可推广的边界。"
 aliases:
   - ABCD 研究
   - Adolescent Brain Cognitive Development
   - ABCD 脑网络
   - ABCD RSFC
-title: ABCD多站点脑网络重复验证
-description: ABCD 研究 21 个站点 2,188 名儿童的发现—重复二分设计显示，静息态功能连接与功能网络架构在两个独立子样本间高度可重复；站点效应不强但扫描仪厂商效应大且可重复，并呈「距离越远差异越大」模式。配套的多站点可靠性、批次协调方法与脑—表型关联的样本量门槛，共同限定了多站点数据可合并与可推广的边界。
-created: 2026-10-15T13:58:29.229Z
 tags:
   - 类型/证据
   - 层/证据
+review_status: needs_review
+evidence_type:
+  - 多站点观察研究
+  - 内置重复集设计
+study_design: "人口学匹配的发现集—重复集二分 + 站点与厂商效应量化"
+species:
+  - 人类
+methods:
+  - 静息态功能连接
+  - 网络架构分析
+  - 站点/厂商效应分解
+supports:
+  - "大规模多站点数据中，静息态功能连接与功能网络架构可在独立子样本间重复"
+  - "扫描仪厂商（而非采集站点本身）是多站点静息态数据的主要系统性变异来源之一"
+contradicts:
+  - "「多站点数据因采集差异必然不可合并」的简单悲观解读"
+confidence: unassessed
+agent: "hy3"
 ---
 
 # ABCD多站点脑网络重复验证
@@ -105,5 +126,5 @@ tags:
 | (Yarkoni, 2020, Behav Brain Sci) | Yarkoni T (2020). The generalizability crisis | Behav Brain Sci 45 | [原文入口](https://doi.org/10.1017/s0140525x20001685) | 理论／负结果 | 指出心理学/神经科学普遍缺乏跨样本泛化验证；为「重复 ≠ 可预测个体」提供概念框架。 |
 | (Marek et al., 2022, Nature) | Marek S; Tervo-Clemmens B; … Dosenbach NUF (2022). Reproducible brain-wide association studies require thousands of individuals | Nature 603(7902):654-660 | [原文入口](https://doi.org/10.1038/s41586-022-04492-9) | 原始分析（样本量门槛） | 三个数据集、合计约 5 万个体；脑—表型关联需数千量级才稳定；解释 ABCD 脑—行为关联效应量的背景。 |
 | (Spisak et al., 2023, Nature) | Spisak T; Bingel U; Wager TD (2023). Multivariate BWAS can be replicable with moderate sample sizes | Nature 615(7951):E4-E7 | [原文入口](https://doi.org/10.1038/s41586-023-05745-x) | 竞争性解释（负/补充） | 对 Marek 等（2022）的回应：多元 BWAS 在中等样本即可复现；提示「需数千人」是单变量结论，非全貌。 |
-| (Kang et al., 2024, Nature) | Kang K; Seidlitz S; … Vandekar SN (2024). Study design features increase replicability in brain-wide association studies | Nature 636:719-727 | [原文入口](https://doi.org/10.1038/s41586-024-08260-9) | 竞争性解释（补充） | 强调研究设计特征（而不仅是样本量）提升 BWAS 可重复性；与 Marek 等（2022）互补而非对立。 |
+| (Kang et al., 2024, Nature) | Kang K; Seidlitz S; … Vandekar SN (2024). Study design features increase replicability in brain-wide association studies | Nature 636:719-727 | [原文入口](https://doi.org/10.1038/s41586-024-08260-9) | 竞争性解释（补充） | 强调研究设计特征（而不仅是样本量）提升 BWAS [[TBF-BS/ZH/04_证据与推理轴/证据质量/可重复性\|可重复性]]；与 Marek 等（2022）互补而非对立。 |
 | (Parsons et al., 2024, Imaging Neurosci) | Parsons S; Brandmaier AM; Lindenberger U; Kievit RA (2024). Longitudinal stability of cortical grey matter measures varies across brain regions, imaging metrics, and testing sites in the ABCD study | Imaging Neurosci 2 | [原文入口](https://doi.org/10.1162/imag_a_00086) | ABCD 纵向/多站点 | ABCD 皮层灰质指标的纵向稳定性随脑区、指标与站点变化；为多站点测量提供纵向信度证据。 |

@@ -1,15 +1,20 @@
 ---
 publish: true
+type: concept
+title: "Non-Human Primate Model"
+axis: Research Objects and Scales
+category: "Research Subjects and Model Systems"
+core: false
+description: "An experimental model system that uses non-human primates such as macaques and marmosets as research subjects, studying neural mechanisms and disease-related processes within a scope where brain tissue, circuits, behavior and physiological characteristics are comparable."
 aliases:
-  - Non-human primate animal model
-  - NHP model
-  - non-human primate model
-title: Non-Human Primate Model
-description: An experimental model system that uses non-human primates such as macaques and marmosets as research subjects, studying neural mechanisms and disease-related processes within a scope where brain tissue, circuits, behavior and physiological characteristics are comparable.
-created: 2026-11-29T02:05:19.914Z
+  - "Non-human primate animal model"
+  - "NHP model"
+  - "non-human primate model"
 tags:
   - Type/Concept
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Non-Human Primate Model
@@ -125,11 +130,11 @@ MPTP can model dopaminergic neuron damage and some typical motor phenotypes, but
 
 ### 3. Imaging "connectivity" ≠ direct neural synaptic wiring
 
-BOLD functional connectivity reflects time-series association, diffusion MRI tracts are inferential results, and anatomical tracing records projections in a specific direction more directly (still with sampling boundaries). Anesthesia dose, brain state, scanning hardware, algorithms and atlas registration can all produce apparent group/species differences. (Markov et al., 2014, Cereb Cortex; Hutchison et al., 2014, Hum Brain Mapp; Reveley et al., 2015, PNAS; Donahue et al., 2016, J Neurosci; Milham et al., 2018, Neuron)
+BOLD functional connectivity reflects time-series association, diffusion MRI tracts are inferential results, and anatomical tracing records projections in a specific direction more directly (still with sampling boundaries). [[TBF-BS/EN/02_Research Objects and Scales/Whole-Brain States and Physiological Processes/Anesthesia|Anesthesia]] dose, brain state, scanning hardware, algorithms and atlas registration can all produce apparent group/species differences. (Markov et al., 2014, Cereb Cortex; Hutchison et al., 2014, Hum Brain Mapp; Reveley et al., 2015, PNAS; Donahue et al., 2016, J Neurosci; Milham et al., 2018, Neuron)
 
 ### 4. New technologies have not automatically removed historical limitations
 
-Optogenetics, gene editing, cloning and cell atlases offer new feasibility, but viral targeting range, genetic background, off-target effects and mosaicism, cell-type annotation and statistical independence require separate validation; novel tractography algorithms should continue to be evaluated with independent tissue tracing. (Han et al., 2009, Neuron; Niu et al., 2014, Cell; Liu et al., 2018, Cell; Lin et al., 2022, Nat Commun; Zhang et al., 2025, Nat Methods)
+[[TBF-BS/EN/03_Methods and Models/Causal Interventions/Optogenetics|Optogenetics]], gene editing, cloning and cell atlases offer new feasibility, but viral targeting range, genetic background, off-target effects and mosaicism, cell-type annotation and statistical independence require separate validation; novel tractography algorithms should continue to be evaluated with independent tissue tracing. (Han et al., 2009, Neuron; Niu et al., 2014, Cell; Liu et al., 2018, Cell; Lin et al., 2022, Nat Commun; Zhang et al., 2025, Nat Methods)
 
 ### 5. Ethics review is a necessary prerequisite, and policies differ by region
 
@@ -156,7 +161,7 @@ The EU directive places special restrictions and necessity-justification require
 | (Funahashi et al., 1989, J Neurophysiol) | Funahashi S, Bruce CJ, Goldman-Rakic PS. Mnemonic coding of visual space in the monkey's dorsolateral prefrontal cortex | J Neurophysiol 61(2):331–349 | [DOI: 10.1152/jn.1989.61.2.331](https://doi.org/10.1152/jn.1989.61.2.331) | Original single-neuron study | Activity related to spatial delayed response; coding correlation does not equal single-cell causal necessity. |
 | (Newsome et al., 1989, Nature) | Newsome WT, Britten KH, Movshon JA. Neuronal correlates of a perceptual decision | Nature 341:52–54 | [DOI: 10.1038/341052a0](https://doi.org/10.1038/341052a0) | Original sensory–decision experiment | Simultaneously compares neural and perceptual performance in a visual motion task; does not directly prove causality. |
 | (Salzman et al., 1990, Nature) | Salzman CD, Britten KH, Newsome WT. Cortical microstimulation influences perceptual judgements of motion direction | Nature 346:174–177 | [DOI: 10.1038/346174a0](https://doi.org/10.1038/346174a0) | Original causal intervention | MT microstimulation biases motion-direction judgment; local stimulation affects a population rather than single-cell specificity. |
-| (Schultz et al., 1997, Science) | Schultz W, Dayan P, Montague PR. A neural substrate of prediction and reward | Science 275(5306):1593–1599 | [DOI: 10.1126/science.275.5306.1593](https://doi.org/10.1126/science.275.5306.1593) | Original experiment plus theory integration | Dopamine activity corresponds to reward prediction-error signals; cannot summarize all dopamine functions. |
+| (Schultz et al., 1997, Science) | Schultz W, Dayan P, Montague PR. A neural substrate of prediction and reward | Science 275(5306):1593–1599 | [DOI: 10.1126/science.275.5306.1593](https://doi.org/10.1126/science.275.5306.1593) | Original experiment plus theory integration | [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/Dopamine\|Dopamine]] activity corresponds to reward prediction-error signals; cannot summarize all dopamine functions. |
 | (Tsao et al., 2006, Science) | Tsao DY, Freiwald WA, Tootell RBH, Livingstone MS. A cortical region consisting entirely of face-selective cells | Science 311(5761):670–674 | [DOI: 10.1126/science.1119983](https://doi.org/10.1126/science.1119983) | Original fMRI + unit recording | Many cells in macaque face-selective regions prefer faces; not equal to the human face system being fully isomorphic. |
 | (Chang & Tsao, 2017, Cell) | Chang L, Tsao DY. The code for facial identity in the primate brain | Cell 169(6):1013–1028.e14 | [DOI: 10.1016/j.cell.2017.05.011](https://doi.org/10.1016/j.cell.2017.05.011) | Original representational decoding | Explains the relationship between tested face stimuli and face-patch responses; extrapolation to natural social recognition requires caution. |
 | (Rigotti et al., 2013, Nature) | Rigotti M, Barak O, Warden MR, et al. The importance of mixed selectivity in complex cognitive tasks | Nature 497:585–590 | [DOI: 10.1038/nature12160](https://doi.org/10.1038/nature12160) | Original recording + computational analysis | Mixed selectivity for task variables and high-dimensional representations; computational utility is not a unified algorithm for all cognitive tasks. |

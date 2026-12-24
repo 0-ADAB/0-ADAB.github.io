@@ -1,18 +1,24 @@
 ---
 publish: true
+type: method
+title: "Tissue Clearing and Light-Sheet Imaging"
+axis: Methods and Models
+category: "Anatomical and Molecular Measurement"
+core: false
+description: "A combined approach that obtains three-dimensional images of cells and anatomical structures in large intact biological specimens by reducing light scattering and absorption in fixed tissue and using light-sheet microscopy to acquire fluorescence signals layer by layer."
 aliases:
-  - Tissue clearing
-  - Tissue clearance
-  - Transparent brain imaging
-  - Light-sheet fluorescence microscopy
-  - LSFM
-  - Tissue clearing and light-sheet imaging
-title: Tissue Clearing and Light-Sheet Imaging
-description: A combined approach that obtains three-dimensional images of cells and anatomical structures in large intact biological specimens by reducing light scattering and absorption in fixed tissue and using light-sheet microscopy to acquire fluorescence signals layer by layer.
-created: 2026-11-29T04:10:13.810Z
+  - "Tissue clearing"
+  - "Tissue clearance"
+  - "Transparent brain imaging"
+  - "Light-sheet fluorescence microscopy"
+  - "LSFM"
+  - "Tissue clearing and light-sheet imaging"
+  - "Light-sheet fluorescence microscopy"
 tags:
   - Type/Method
   - Layer/Observation
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Tissue Clearing and Light-Sheet Imaging
@@ -230,7 +236,7 @@ mesoSPIM provides an open middlescale light-sheet hardware solution; BigStitcher
 - **Specific clearing submethods:** CLARITY, PACT/PARS, CUBIC, CUBIC-X, iDISCO/iDISCO+, 3DISCO, uDISCO, vDISCO, SHIELD, SWITCH, SHANEL.
 - **Optics and software:** selective plane illumination microscopy, LSFM, mesoSPIM, pLSM, ASLM, BigStitcher, ClearMap, brain-atlas registration, 3D cell segmentation, expansion microscopy.
 - **Biological objects and inference:** axonal projections, neural circuits, immediate early genes, c-Fos, cell types, neurovascular system, synaptic connections, anatomical connections, activity-related labels.
-- **Evidence quality and statistics:** reproducibility, measurement validity, false negatives, sampling bias, image artifacts, pseudoreplication, correlation and causation.
+- **Evidence quality and statistics:** reproducibility, measurement validity, false negatives, sampling bias, image artifacts, pseudoreplication, [[TBF-BS/EN/04_Evidence and Reasoning/Types of Inference/Correlation and Causation|correlation and causation]].
 
 ## References
 
@@ -253,7 +259,7 @@ The main text follows **`(Author et al., Year, Journal abbreviation)`**; two-aut
 | `(Tainaka et al., 2014, Cell)` | Tainaka K, Kubota SI, Suyama TQ, et al. (2014). Whole-body imaging with single-cell resolution by tissue decolorization. | Cell 159:911–924 | [DOI](https://doi.org/10.1016/j.cell.2014.10.034) | Original CUBIC decolorization extension | Amine-based heme removal improves visibility and whole-body imaging of blood-containing tissue; decolorization sufficiency varies with tissue. |
 | `(Richardson & Lichtman, 2015, Cell)` | Richardson DS, Lichtman JW (2015). Clarifying Tissue Clearing. | Cell 162:246–257 | [DOI](https://doi.org/10.1016/j.cell.2015.06.067) | Review of physical mechanisms and chemical routes | Theoretical and historical framework of light scattering, RI matching, and reagent routes; not an independent replication experiment of any single protocol. |
 | `(Murray et al., 2015, Cell)` | Murray E, Cho JH, Goodwin D, et al. (2015). Simple, Scalable Proteomic Imaging for High-Dimensional Profiling of Intact Systems. | Cell 163:1500–1514 | [DOI](https://doi.org/10.1016/j.cell.2015.11.025) | Original SWITCH method | Tissue stabilization and repeated rounds of labeling; reliability of multiplex staining requires assessing antigen retention and cumulative registration error. |
-| `(Lerner et al., 2015, Cell)` | Lerner TN, Shilyansky C, Davidson TJ, et al. (2015). Intact-Brain Analyses Reveal Distinct Information Carried by SNc Dopamine Subcircuits. | Cell 162:635–647 | [DOI](https://doi.org/10.1016/j.cell.2015.07.014) | Multimethod circuit application | Integrated CLARITY/COLM, viral tracing, and functional recording to study substantia nigra dopamine subcircuits; causal evidence comes from additional interventions, not clearing itself. |
+| `(Lerner et al., 2015, Cell)` | Lerner TN, Shilyansky C, Davidson TJ, et al. (2015). Intact-Brain Analyses Reveal Distinct Information Carried by SNc [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/Dopamine\|Dopamine]] Subcircuits. | Cell 162:635–647 | [DOI](https://doi.org/10.1016/j.cell.2015.07.014) | Multimethod circuit application | Integrated CLARITY/COLM, viral tracing, and functional recording to study substantia nigra dopamine subcircuits; causal evidence comes from additional interventions, not clearing itself. |
 | `(Renier et al., 2016, Cell)` | Renier N, Adams EL, Kirst C, et al. (2016). Mapping of Brain Activity by Automated Volume Analysis of Immediate Early Genes. | Cell 165:1789–1802 | [DOI](https://doi.org/10.1016/j.cell.2016.05.007) | Original iDISCO+ / ClearMap study | Whole-brain immediate-early-gene labeling, light-sheet acquisition, and brain-region statistics; c-Fos etc. are activity-related proxies, not continuous real-time electrophysiological recordings. |
 | `(Pan et al., 2016, Nat Methods)` | Pan C, Cai R, Quacquarelli FP, et al. (2016). Shrinkage-mediated imaging of entire organs and organisms using uDISCO. | Nat Methods 13:859–867 | [DOI](https://doi.org/10.1038/nmeth.3964) | Original uDISCO method | Deliberate sample shrinkage to improve large-volume imaging accessibility; geometric measurements require volume-change correction. |
 | `(Murakami et al., 2018, Nat Neurosci)` | Murakami TC, Mano T, Saikawa S, et al. (2018). A three-dimensional single-cell-resolution whole-brain atlas using CUBIC-X expansion microscopy and tissue clearing. | Nat Neurosci 21:625–637 | [DOI](https://doi.org/10.1038/s41593-018-0109-1) | Original CUBIC-X resource / method | Expansion and whole-brain single-cell localization atlas; coordinates of expanded samples require deformation correction before in situ geometric comparison. |

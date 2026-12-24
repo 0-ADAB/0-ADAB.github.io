@@ -1,5 +1,11 @@
 ---
 publish: true
+type: concept
+title: "Primary Visual Cortex"
+axis: Research Objects and Scales
+category: "Brain Regions and Nuclei"
+core: false
+description: "The primary visual cortex (V1) is one of the earliest cortical areas in the occipital lobe to receive major thalamocortical visual input. It is characterized by retinotopic mapping, local feature selectivity, and experience-dependent plasticity, and is continuously modulated by behavioral state and cortical feedback."
 aliases:
   - V1
   - Primary visual cortex
@@ -7,12 +13,11 @@ aliases:
   - striate cortex
   - primary visual cortex
   - Brodmann area 17
-title: Primary Visual Cortex
-description: The primary visual cortex (V1) is one of the earliest cortical areas in the occipital lobe to receive major thalamocortical visual input. It is characterized by retinotopic mapping, local feature selectivity, and experience-dependent plasticity, and is continuously modulated by behavioral state and cortical feedback.
-created: 2026-11-29T02:17:15.222Z
 tags:
   - Type/Concept
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Primary Visual Cortex
@@ -189,7 +194,7 @@ TMS studies suggest that fast feedback from higher motion visual areas to V1 is 
 | (Ding et al., 2025, Nature) | **Ding, Z., Fahey, P. G., Papadopoulos, S., et al. (2025).** Functional connectomics reveals general wiring rule in mouse visual cortex. _Nature_, 640:459–469. | [10.1038/s41586-025-08840-3](https://doi.org/10.1038/s41586-025-08840-3) | Original connectomics computational analysis | Found, in the same MICrONS resource, a higher tendency of synaptic connection for similar response properties; not an independent second sample. |
 | (Wiesel & Hubel, 1963, J Neurophysiol) | **Wiesel, T. N. & Hubel, D. H. (1963).** Single-cell responses in striate cortex of kittens deprived of vision in one eye. _J Neurophysiol_, 26:1003–1017. | [10.1152/jn.1963.26.6.1003](https://doi.org/10.1152/jn.1963.26.6.1003) | Original monocular deprivation / physiology (kitten) | Demonstrated that developmental visual deprivation changes cortical competition of eye inputs; kitten parameters are not human age boundaries. |
 | (Hubel & Wiesel, 1970, J Physiol) | **Hubel, D. H. & Wiesel, T. N. (1970).** The period of susceptibility to the physiological effects of unilateral eye closure in kittens. _J Physiol_, 206(2):419–436. | [10.1113/jphysiol.1970.sp009022](https://doi.org/10.1113/jphysiol.1970.sp009022) | Original time-window manipulation (cat) | Defined the sensitive period in which the effect of monocular closure in kittens varies with age; cannot conclude from this that adults are in all cases non-plastic. |
-| (Hensch et al., 1998, Science) | **Hensch, T. K., Fagiolini, M., Mataga, N., et al. (1998).** Local GABA circuit control of experience-dependent plasticity in developing visual cortex. _Science_, 282(5393):1504–1508. | [10.1126/science.282.5393.1504](https://doi.org/10.1126/science.282.5393.1504) | Original genetic intervention / pharmacology (mouse) | Revealed that mature local GABA inhibitory circuits can influence critical-period plasticity; specific pathways do not automatically apply to humans. |
+| (Hensch et al., 1998, Science) | **Hensch, T. K., Fagiolini, M., Mataga, N., et al. (1998).** Local [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA\|GABA]] circuit control of experience-dependent plasticity in developing visual cortex. _Science_, 282(5393):1504–1508. | [10.1126/science.282.5393.1504](https://doi.org/10.1126/science.282.5393.1504) | Original genetic intervention / pharmacology (mouse) | Revealed that mature local [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA\|GABA]] inhibitory circuits can influence critical-period plasticity; specific pathways do not automatically apply to humans. |
 | (Schoups et al., 2001, Nature) | **Schoups, A., Vogels, R., Qian, N. & Orban, G. (2001).** Practising orientation identification improves orientation coding in V1 neurons. _Nature_, 412:549–553. | [10.1038/35087601](https://doi.org/10.1038/35087601) | Original adult monkey perceptual learning / recording | Neural metrics of specific orientation coding changed after training; correlation alone cannot prove all behavioral improvement is caused solely by V1. |
 | (Pizzorusso et al., 2002, Science) | **Pizzorusso, T., Medini, P., Berardi, N., et al. (2002).** Reactivation of ocular dominance plasticity in the adult visual cortex. _Science_, 298(5596):1248–1251. | [10.1126/science.1072699](https://doi.org/10.1126/science.1072699) | Original extracellular matrix intervention (adult mouse) | Digesting the extracellular matrix in adult mice can reinstate ocular dominance shifts; not direct evidence of clinical amblyopia treatment efficacy. |
 | (Hensch, 2005, Nat Rev Neurosci) | **Hensch, T. K. (2005).** Critical period plasticity in local cortical circuits. _Nat Rev Neurosci_, 6:877–888. | [10.1038/nrn1787](https://doi.org/10.1038/nrn1787) | Critical period mechanism review | Synthesizes inhibitory maturation, extracellular matrix, and critical-period closure hypotheses; animal evidence cannot be mechanically converted into fixed human windows. |

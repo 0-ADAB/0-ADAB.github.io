@@ -1,15 +1,20 @@
 ---
 publish: true
+type: method
+title: "Magnetoencephalography"
+axis: Methods and Models
+category: "Neural Activity Measurement"
+core: false
+description: "Using weak neuromagnetic fields outside the head to study the timing and rhythms of population neural electrical activity; spatial source localization and network inference depend on models, noise control, and cross-method validation."
 aliases:
   - Magnetoencephalogram
   - Magnetoencephalography
   - MEG
-title: Magnetoencephalography
-description: Using weak neuromagnetic fields outside the head to study the timing and rhythms of population neural electrical activity; spatial source localization and network inference depend on models, noise control, and cross-method validation.
-created: 2026-11-29T04:01:14.988Z
 tags:
   - Type/Method
   - Layer/Observation
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Magnetoencephalography
@@ -240,7 +245,7 @@ The same year saw an original engineering and human experiment showing that, thr
 
 ## Related Nodes
 
-- **Measurement methods:** Electroencephalography, optically pumped magnetometer, SQUID, functional magnetic resonance imaging, functional near-infrared spectroscopy, voltage clamp, calcium imaging, patch clamp, intracranial electroencephalography.
+- **Measurement methods:** [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography|Electroencephalography]], optically pumped magnetometer, SQUID, functional magnetic resonance imaging, functional near-infrared spectroscopy, voltage clamp, calcium imaging, patch clamp, intracranial electroencephalography.
 - **Signals and physiology:** Postsynaptic currents, pyramidal cells, neural oscillations, event-related fields, α/β/γ bands, epileptiform discharges, neuromagnetic fields.
 - **Models and analysis:** Current dipole, MEG forward problem, brain electromagnetic inverse problem, MNE, LCMV, DICS, signal space separation, spatial leakage, functional connectivity, source localization, reproducibility.
 - **Applications and networks:** Presurgical epilepsy evaluation, language localization, resting-state brain networks, central executive network.
@@ -276,7 +281,7 @@ The main text uses `(author et al., year, journal abbreviation)`; two authors ar
 | (Gross et al., 2013, Neuroimage) | Gross J, Baillet S, Barnes GR, et al. (2013). Good practice for conducting and reporting MEG research. | Neuroimage 65:349–363 | [DOI/Original entry](https://doi.org/10.1016/j.neuroimage.2012.10.001) | Reporting standard / expert consensus | Experimental design, analysis quality, and reporting recommendations; does not replace independent validation of experimental results. |
 | (Gramfort et al., 2014, Neuroimage) | Gramfort A, Luessi M, Larson E, et al. (2014). MNE software for processing MEG and EEG data. | Neuroimage 86:446–460 | [DOI/Original entry](https://doi.org/10.1016/j.neuroimage.2013.10.027) | Original paper on analysis software and workflow | Open-source modeling, visualization, and signal processing; software versions and data choices still affect conclusions. |
 | (Colclough et al., 2015, Neuroimage) | Colclough GL, Brookes MJ, Smith SM, Woolrich MW. (2015). A symmetric multivariate leakage correction for MEG connectomes. | Neuroimage 117:439–448 | [DOI/Original entry](https://doi.org/10.1016/j.neuroimage.2015.03.071) | Numerical simulation plus real-data method testing | Multivariate symmetric orthogonalization mitigates some source leakage; genuine zero-phase interactions may be damaged. |
-| (Colclough et al., 2016, Neuroimage) | Colclough GL, Woolrich MW, Tewarie PK, Brookes MJ, Quinn AJ, Smith SM. (2016). How reliable are MEG resting-state connectivity metrics? | Neuroimage 138:284–293 | [DOI/Original entry](https://doi.org/10.1016/j.neuroimage.2016.05.070) | Public-data test–retest benchmark | Reliability and source-leakage limits of multiple connectivity metrics; depends on metrics, data, and models. |
+| (Colclough et al., 2016, Neuroimage) | Colclough GL, Woolrich MW, Tewarie PK, Brookes MJ, Quinn AJ, Smith SM. (2016). How reliable are MEG resting-state connectivity metrics? | Neuroimage 138:284–293 | [DOI/Original entry](https://doi.org/10.1016/j.neuroimage.2016.05.070) | Public-data test–retest benchmark | [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability\|Reliability]] and source-leakage limits of multiple connectivity metrics; depends on metrics, data, and models. |
 | (Baillet, 2017, Nat Neurosci) | Baillet S. (2017). Magnetoencephalography for brain electrophysiology and imaging. | Nat Neurosci 20:327–339 | [DOI/Original entry](https://doi.org/10.1038/nn.4504) | Modern methods review | Summarizes source time courses, spatial localization, oscillatory networks, and technical challenges; cannot replace specific experiments. |
 | (Larson & Taulu, 2017, Brain Topogr) | Larson E, Taulu S. (2017). The Importance of Properly Compensating for Head Movements During MEG Acquisition Across Different Age Groups. | Brain Topogr 30(2):172–181 | [DOI/Original entry](https://doi.org/10.1007/s10548-016-0523-1) | Methodological study of head-movement effects | Head movement and the importance of compensation across ages; no single compensation scheme repairs all displacement. |
 | (Boto et al., 2018, Nature) | Boto E, Holmes N, Leggett J, et al. (2018). Moving magnetoencephalography towards real-world applications with a wearable system. | Nature 555:657–661 | [DOI/Original entry](https://doi.org/10.1038/nature26147) | Original wearable OPM human experiment | Feasibility of natural head movement and neuromagnetic recording with field nulling; not validation of shielding-free recording in arbitrary environments. |

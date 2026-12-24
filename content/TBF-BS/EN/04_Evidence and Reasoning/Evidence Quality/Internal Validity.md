@@ -1,14 +1,19 @@
 ---
 publish: true
+type: concept
+title: "Internal Validity"
+axis: Evidence and Reasoning
+category: "Evidence Quality"
+core: false
+description: "Internal validity assesses whether changes observed in a specific study can credibly be attributed to the cause the study claims, rather than to bias in confounding, selection, measurement, experimental conduct, or analysis."
 aliases:
-  - Internal validity
-  - Internal Validity of a Study
-title: Internal Validity
-description: Internal validity assesses whether changes observed in a specific study can credibly be attributed to the cause the study claims, rather than to bias in confounding, selection, measurement, experimental conduct, or analysis.
-created: 2026-11-29T04:26:52.241Z
+  - "Internal validity"
+  - "Internal Validity of a Study"
 tags:
   - Type/Concept
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Internal Validity
@@ -54,7 +59,7 @@ Be sure to write down four elements:
 | **Construct/measurement validity** (construct / measurement validity) | Do measures such as Stroop errors, BOLD, or dendritic spine size actually measure the claimed construct? | An inaccurate measure makes causal claims ambiguous; but "the measure can be measured accurately" does not itself prove a causal role |
 | **Statistical conclusion validity** (statistical conclusion validity) | Are significance, intervals, uncertainty, model assumptions, and the statistical unit reasonable? | Statistical errors and low statistical power can make conclusions untrustworthy; correct statistics cannot repair confounding, selection bias, and conceptual substitution (Lazic, 2010, BMC Neurosci; Button et al., 2013, Nat Rev Neurosci; Aarts et al., 2014, Nat Neurosci) |
 | **External validity** (external validity / transportability) | Can the results be generalized to another species, population, task, time period, or clinical practice? | A carefully controlled mouse intervention can be internally valid while its generalizability to humans is unknown (Hernán & Robins, 2016, Am J Epidemiol; Marek et al., 2022, Nature) |
-| **Reproducibility/replicability** | Can another experiment or reanalysis obtain compatible results? | A stable bias can also be replicated; a single failed replication does not always prove the original study invalid (Open Science Collaboration, 2015, Science; Munafò et al., 2017, Nat Hum Behav) |
+| **[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility\|Reproducibility]]/replicability** | Can another experiment or reanalysis obtain compatible results? | A stable bias can also be replicated; a single failed replication does not always prove the original study invalid (Open Science Collaboration, 2015, Science; Munafò et al., 2017, Nat Hum Behav) |
 | **Reporting quality/research transparency** | Are randomization, exclusions, analysis code, preregistration, and results written down? | High transparency makes bias auditable; failure to disclose a measure does not automatically prove it was not done, and stating that it was done does not guarantee it was done well (Percie du Sert et al., 2020a, PLoS Biol; Hopewell et al., 2025, BMJ; Chan et al., 2025, BMJ) |
 | **Publication bias** | Which studies/results enter the visible literature? | Mostly a **missingness mechanism across the body of evidence**; the internal-validity label of a single study cannot substitute for scrutiny of publication selection (Ioannidis, 2005, PLoS Med; Munafò et al., 2017, Nat Hum Behav) |
 
@@ -86,7 +91,7 @@ Here `A` is the exposure or intervention, `Y` the outcome, `U` other causes, `M`
 | **Outcome measurement bias** | Measurement methods, raters, or equipment conditions vary with group | EEG preprocessing or subjective behavioral ratings vary with known group assignment | Blinding, instrument calibration, prespecified outcomes, automated checks, and independent scoring (Hróbjartsson et al., 2013, CMAJ; Landis et al., 2012, Nature) |
 | **Data leakage/circular analysis** | The same noisy data determines selection and tests the selected result | Defining an ROI and reporting that ROI's significant effect on the same fMRI data; overlapping subjects in cross-validation | Independent localization, nested cross-validation, partitioning data by subject, and full pipeline disclosure (Kriegeskorte et al., 2009, Nat Neurosci; Botvinik-Nezer et al., 2020, Nature) |
 | **Pseudoreplication and dependence** | Treating non-independent subsamples as independent n | Measuring 60 synapses from one mouse and repeating recordings 10 times but treating them as 60 or 600 animals | Specify the randomization unit, experimental unit, and statistical unit; hierarchical or clustered models (Lazic, 2010, BMC Neurosci; Aarts et al., 2014, Nat Neurosci) |
-| **Model/multiple-analysis selection** | Choosing results among multiple endpoints, time windows, exclusion thresholds, and analysis paths | Trying multiple frequency bands/whole-brain thresholds and reporting only significant brain regions | Preregistration, a complete list of explorations, correction for multiple comparisons, and independent validation (Simmons et al., 2011, Psychol Sci; Eklund et al., 2016, PNAS; Nosek et al., 2018, PNAS) |
+| **Model/multiple-analysis selection** | Choosing results among multiple endpoints, time windows, exclusion thresholds, and analysis paths | Trying multiple frequency bands/whole-brain thresholds and reporting only significant brain regions | [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Preregistration\|Preregistration]], a complete list of explorations, correction for multiple comparisons, and independent validation (Simmons et al., 2011, Psychol Sci; Eklund et al., 2016, PNAS; Nosek et al., 2018, PNAS) |
 | **Deviations from the original plan and missing results** | Post-intervention nonrandom missingness, cross-contamination, or selecting only favorable results | Reporting only improved neuroimaging endpoints and ignoring the prespecified symptom scale | RoB 2 assesses missingness, protocol deviations, and selective reporting for each outcome (Sterne et al., 2019, BMJ; Hopewell et al., 2025, BMJ) |
 
 ### 2. Randomized Controlled Studies: Random Sequence Generation, Allocation Concealment, and Blinding Are Not the Same Thing
@@ -176,7 +181,7 @@ Not necessarily. If the adjustment variable is a collider or a post-treatment me
 
 ### 3. Does Replication of the Same Result Prove Strong Internal Validity
 
-If the same instrument bias, study-sample selection, or analytic leakage is also replicated, results can remain stably biased in one direction. Conversely, genuine physiological mechanisms may show heterogeneity across brain regions, developmental stages, tasks, doses, and statistical power. Reproducibility is important evidence **but not a sufficient condition for causal inference**; it should be combined with intervention, rescue, negative controls, an interpretable mechanism, and independent measurement (Open Science Collaboration, 2015, Science; Munafò et al., 2017, Nat Hum Behav; Gomez et al., 2017, Science).
+If the same instrument bias, study-sample selection, or analytic leakage is also replicated, results can remain stably biased in one direction. Conversely, genuine physiological mechanisms may show heterogeneity across brain regions, developmental stages, tasks, doses, and statistical power. [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] is important evidence **but not a sufficient condition for causal inference**; it should be combined with intervention, rescue, negative controls, an interpretable mechanism, and independent measurement (Open Science Collaboration, 2015, Science; Munafò et al., 2017, Nat Hum Behav; Gomez et al., 2017, Science).
 
 ### 4. Boundaries of Statistical Significance, Low P Values, and Large Samples
 
@@ -202,7 +207,7 @@ Even when the P value is very small, what is being compared may still be confoun
 
 - **Evidence Quality:** Publication bias (the previously completed file, but this does not establish that the target Vault has been written), reproducibility, external validity, construct validity, measurement bias, confounding, selection bias, statistical power, pseudoreplication, selective reporting of results.
 - **Methods and Models:** Randomized controlled trials, allocation concealment, blinding, causal diagrams, propensity scores, target-trial emulation, negative controls, hierarchical models, RoB 2, ROBINS-I, ARRIVE 2.0, CONSORT 2025, preregistration.
-- **Neuroscience method examples:** Optogenetics, chemogenetics, single-unit neuronal recording, two-photon imaging, fMRI, ROI selection, multivariate neural decoding, behavioral training paradigms.
+- **Neuroscience method examples:** [[TBF-BS/EN/03_Methods and Models/Causal Interventions/Optogenetics|Optogenetics]], chemogenetics, single-unit neuronal recording, two-photon imaging, fMRI, ROI selection, multivariate neural decoding, behavioral training paradigms.
 
 ## Key Literature and Resources
 
@@ -239,9 +244,9 @@ Even when the P value is very small, what is being compared may still be confoun
 | (Sterne et al., 2016, BMJ) | Sterne JAC; Hernán MA; Reeves BC; et al.. _ROBINS-I: a tool for assessing risk of bias in non-randomised studies of interventions_ | BMJ 355:i4919 (2016) | [DOI](https://doi.org/10.1136/bmj.i4919) | Risk-of-bias tool for nonrandomized intervention studies | Assesses bias domain by domain against a target randomized trial; cannot eliminate unmeasured confounding |
 | (Eklund et al., 2016, PNAS) | Eklund A; Nichols TE; Knutsson H. _Cluster failure: why fMRI inferences for spatial extent have inflated false-positive rates_ | PNAS 113:7900–7905 (2016) | [DOI](https://doi.org/10.1073/pnas.1602413113) | Simulation test with true null data | Certain parametric cluster inferences do not control false positives well; does not mean all fMRI results are invalid |
 | (Poldrack et al., 2017, Nat Rev Neurosci) | Poldrack RA; Baker CI; Durnez J; et al.. _Scanning the horizon: towards transparent and reproducible neuroimaging research_ | Nat Rev Neurosci 18:115–126 (2017) | [DOI](https://doi.org/10.1038/nrn.2016.167) | Methods synthesis and advocacy | Describes analytic, statistical, and transparency risks; not every recommendation comes from randomized validation |
-| (Gomez et al., 2017, Science) | Gomez JL; Bonaventura J; Lesniak W; et al.. _Chemogenetics revealed: DREADD occupancy and activation via converted clozapine_ | Science 357:503–507 (2017) | [DOI](https://doi.org/10.1126/science.aan2475) | Original pharmacokinetic/imaging/functional study | CNO can be converted to clozapine; ligand, receptor-negative, and pharmacokinetic controls are needed; condition-dependent |
+| (Gomez et al., 2017, Science) | Gomez JL; Bonaventura J; Lesniak W; et al.. _[[TBF-BS/EN/03_Methods and Models/Causal Interventions/Chemogenetics\|Chemogenetics]] revealed: DREADD occupancy and activation via converted clozapine_ | Science 357:503–507 (2017) | [DOI](https://doi.org/10.1126/science.aan2475) | Original pharmacokinetic/imaging/functional study | CNO can be converted to clozapine; ligand, receptor-negative, and pharmacokinetic controls are needed; condition-dependent |
 | (Szucs & Ioannidis, 2017, PLoS Biol) | Szucs D; Ioannidis JPA. _Empirical assessment of published effect sizes and power in the recent cognitive neuroscience and psychology literature_ | PLoS Biol 15:e2000797 (2017) | [DOI](https://doi.org/10.1371/journal.pbio.2000797) | Cross-paper meta-research | Low power and published effect distributions warrant caution; the false-discovery probability based on specific assumptions is not a measured field-wide proportion |
-| (Munafò et al., 2017, Nat Hum Behav) | Munafò MR; Nosek BA; Bishop DVM; et al.. _A manifesto for reproducible science_ | Nat Hum Behav 1:0021 (2017) | [DOI](https://doi.org/10.1038/s41562-016-0021) | Open-science policy perspective | Preregistration and transparent reporting have institutional rationale; institutional recommendations do not guarantee causal identification |
+| (Munafò et al., 2017, Nat Hum Behav) | Munafò MR; Nosek BA; Bishop DVM; et al.. _A manifesto for reproducible science_ | Nat Hum Behav 1:0021 (2017) | [DOI](https://doi.org/10.1038/s41562-016-0021) | Open-science policy perspective | [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Preregistration\|Preregistration]] and transparent reporting have institutional rationale; institutional recommendations do not guarantee causal identification |
 | (Nosek et al., 2018, PNAS) | Nosek BA; Ebersole CR; DeHaven AC; Mellor DT. _The preregistration revolution_ | PNAS 115:2600–2606 (2018) | [DOI](https://doi.org/10.1073/pnas.1708274114) | Methodological perspective/research standard | Distinguishes exploratory from confirmatory analyses; cannot replace randomization or confounding control |
 | (Sterne et al., 2019, BMJ) | Sterne JAC; Savović J; Page MJ; et al.. _RoB 2: a revised tool for assessing risk of bias in randomised trials_ | BMJ 366:l4898 (2019) | [DOI](https://doi.org/10.1136/bmj.l4898) | Updated risk-of-bias assessment tool | Distinguishes randomization, protocol deviations, missingness, measurement, and selective reporting for specific outcomes |
 | (Botvinik-Nezer et al., 2020, Nature) | Botvinik-Nezer R; Holzmeister F; Camerer CF; et al.. _Variability in the analysis of a single neuroimaging dataset by many teams_ | Nature 582:84–88 (2020) | [DOI](https://doi.org/10.1038/s41586-020-2314-9) | Multi-analysis of the same data by 70 teams | Analysis pipeline choices can change conclusions; not all differences are systematic bias |

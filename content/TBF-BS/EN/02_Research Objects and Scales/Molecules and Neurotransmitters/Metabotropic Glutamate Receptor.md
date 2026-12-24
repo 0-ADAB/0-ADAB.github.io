@@ -1,16 +1,21 @@
 ---
 publish: true
+type: concept
+title: "Metabotropic Glutamate Receptor"
+axis: Research Objects and Scales
+category: "Molecules and Neurotransmitters"
+core: false
+description: "Metabotropic glutamate receptors are eight class C G-protein-coupled receptors activated by glutamate, regulating synaptic transmission, neuronal excitability, and plasticity through subtype-specific intracellular signaling."
 aliases:
   - mGlu receptor
   - mGluR
   - mGluRs
   - metabotropic glutamate receptors
-title: Metabotropic Glutamate Receptor
-description: Metabotropic glutamate receptors are eight class C G-protein-coupled receptors activated by glutamate, regulating synaptic transmission, neuronal excitability, and plasticity through subtype-specific intracellular signaling.
-created: 2026-11-28T19:50:09.054Z
 tags:
   - Type/Concept
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Metabotropic Glutamate Receptor
@@ -33,7 +38,7 @@ According to IUPHAR/BPS nomenclature and pharmacological classification, mammali
 
 ## Conceptual Definition and Boundaries
 
-1. **The object of study is a receptor family, not the transmitter molecule.** Glutamate is the endogenous ligand; mGlu1–mGlu8 are membrane-protein receptors. The corresponding human genes are usually written **GRM1–GRM8**; older literature may write mGluR1, mGluR5, etc., while newer pharmacological sources often write mGlu1, mGlu5. (Acher et al., 2025, IUPHAR/BPS Guide to Pharmacology; Gregory & Goudet, 2021, Pharmacol Rev)
+1. **The object of study is a receptor family, not the transmitter molecule.** [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/Glutamate|Glutamate]] is the endogenous ligand; mGlu1–mGlu8 are membrane-protein receptors. The corresponding human genes are usually written **GRM1–GRM8**; older literature may write mGluR1, mGluR5, etc., while newer pharmacological sources often write mGlu1, mGlu5. (Acher et al., 2025, IUPHAR/BPS Guide to Pharmacology; Gregory & Goudet, 2021, Pharmacol Rev)
 2. **Strictly distinguished from ionotropic receptors.** AMPA/NMDA/kainate receptors (iGluRs) have ion-channel properties; mGluRs are GPCRs and do not directly form glutamate-gated cation pores. The two can influence each other through synaptic proteins and signaling cascades, especially in long-term plasticity, and must not be conflated. (Reiner & Levitz, 2018, Neuron; Snyder et al., 2001, Nat Neurosci; Waung et al., 2008, Neuron)
 3. **Subtype classification does not equal absolute specificity of pharmacological tools.** Some orthosteric agonists act at multiple subtypes; allosteric modulators (PAM/NAM) usually bind sites distinct from glutamate, but selectivity, probe dependence, receptor reserve, and signaling bias must be tested experimentally case by case. (Gregory & Goudet, 2021, Pharmacol Rev; Niswender & Conn, 2010, Annu Rev Pharmacol Toxicol; Rook et al., 2015, Neuron)
 4. **The research scope is mainly the mammalian nervous system.** Expression has also been reported in other cells/tissues; cultured-cell signals, rodent brain slices, and patient clinical measures should not be treated as results at the same level. (Ferraguti & Shigemoto, 2006, Cell Tissue Res; Nicoletti et al., 2011, Neuropharmacology)
@@ -102,7 +107,7 @@ According to IUPHAR/BPS nomenclature and pharmacological classification, mammali
 ## Related Nodes
 
 - **Directly adjacent concepts:** glutamate, ionotropic glutamate receptors, AMPA receptor, NMDA receptor, G-protein-coupled receptor, Gq/11, Gi/o, PLC–IP₃–DAG signaling pathway, β-arrestin.
-- **Subtypes/anatomy:** mGlu1, mGlu2, mGlu3, mGlu4, mGlu5, mGlu6, mGlu7, mGlu8, cerebellar Purkinje cell, hippocampal CA1, retinal ON bipolar cell, TRPM1.
+- **Subtypes/anatomy:** mGlu1, mGlu2, mGlu3, mGlu4, mGlu5, mGlu6, mGlu7, mGlu8, cerebellar Purkinje cell, hippocampal [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/CA1|CA1]], retinal ON bipolar cell, TRPM1.
 - **Functions and research paths:** presynaptic inhibition, synaptic plasticity, long-term depression (LTD), local dendritic translation, Arc/Arg3.1, AMPA receptor internalization, in-situ receptor imaging, cryo-EM.
 - **Translation and evidence:** fragile X syndrome, FMR1/FMRP, schizophrenia, allosteric modulators, randomized controlled trial, failed/unconfirmed clinical translation.
 - **Manual wikilink check suggestion:** In particular, confirm whether existing nodes use "metabotropic glutamate receptor," "mGluR," or "mGlu receptor" as different canonical names, and coordinate naming with the earlier AMPA receptor node; do not generate a link until its existence is confirmed.
@@ -120,10 +125,10 @@ According to IUPHAR/BPS nomenclature and pharmacological classification, mammali
 | (Tanabe et al., 1992, Neuron) | Tanabe Y, et al. (1992). A family of metabotropic glutamate receptors | Neuron 8:169–179 | [Original entry](https://doi.org/10.1016/0896-6273\(92\)90118-W) | — | — |
 | (Conn & Pin, 1997, Annu Rev Pharmacol Toxicol) | Conn PJ, Pin JP (1997). Pharmacology and functions of metabotropic glutamate receptors | Annu Rev Pharmacol Toxicol 37:205–237 | [Original entry](https://doi.org/10.1146/annurev.pharmtox.37.1.205) | — | — |
 | (Ferraguti & Shigemoto, 2006, Cell Tissue Res) | Ferraguti F, Shigemoto R (2006). Metabotropic glutamate receptors | Cell Tissue Res 326:483–504 | [Original entry](https://doi.org/10.1007/s00441-006-0266-5) | — | — |
-| (Niswender & Conn, 2010, Annu Rev Pharmacol Toxicol) | Niswender CM, Conn PJ (2010). Metabotropic Glutamate Receptors: Physiology, Pharmacology, and Disease | Annu Rev Pharmacol Toxicol 50:295–322 | [Original entry](https://doi.org/10.1146/annurev.pharmtox.011008.145533) | — | — |
+| (Niswender & Conn, 2010, Annu Rev Pharmacol Toxicol) | Niswender CM, Conn PJ (2010). Metabotropic [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/Glutamate\|Glutamate]] Receptors: Physiology, Pharmacology, and Disease | Annu Rev Pharmacol Toxicol 50:295–322 | [Original entry](https://doi.org/10.1146/annurev.pharmtox.011008.145533) | — | — |
 | (Nicoletti et al., 2011, Neuropharmacology) | Nicoletti F, et al. (2011). Metabotropic glutamate receptors: from the workbench to the bedside | Neuropharmacology 60:1017–1041 | [Original entry](https://doi.org/10.1016/j.neuropharm.2010.10.022) | — | — |
 | (Reiner & Levitz, 2018, Neuron) | Reiner A, Levitz J (2018). Glutamatergic Signaling in the Central Nervous System: Ionotropic and Metabotropic Receptors in Concert | Neuron 98:1080–1098 | [Original entry](https://doi.org/10.1016/j.neuron.2018.05.018) | — | — |
-| (Gregory & Goudet, 2021, Pharmacol Rev) | Gregory KJ, Goudet C (2021). International Union of Basic and Clinical Pharmacology. CXI. Pharmacology, Signaling, and Physiology of Metabotropic Glutamate Receptors | Pharmacol Rev 73:521–569 | [Original entry](https://doi.org/10.1124/pr.119.019133) | — | — |
+| (Gregory & Goudet, 2021, Pharmacol Rev) | Gregory KJ, Goudet C (2021). International Union of Basic and Clinical Pharmacology. CXI. Pharmacology, Signaling, and Physiology of Metabotropic [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/Glutamate\|Glutamate]] Receptors | Pharmacol Rev 73:521–569 | [Original entry](https://doi.org/10.1124/pr.119.019133) | — | — |
 | (Acher et al., 2025, IUPHAR/BPS Guide to Pharmacology) | Acher F, et al. (2025). Metabotropic glutamate receptors in GtoPdb v.2025.3 | IUPHAR/BPS Guide to Pharmacology | [Original entry](https://doi.org/10.2218/gtopdb/F40/2025.3) | — | — |
 
 ### B. Structure, dimers, transducers, and newest studies
@@ -132,7 +137,7 @@ According to IUPHAR/BPS nomenclature and pharmacological classification, mammali
 | --- | --- | --- | --- | --- | --- |
 | (Kunishima et al., 2000, Nature) | Kunishima N, et al. (2000). Structural basis of glutamate recognition by a dimeric metabotropic glutamate receptor | Nature 407:971–977 | [Original entry](https://doi.org/10.1038/35039564) | — | — |
 | (Doré et al., 2014, Nature) | Doré AS, et al. (2014). Structure of class C GPCR metabotropic glutamate receptor 5 transmembrane domain | Nature 511:557–562 | [Original entry](https://doi.org/10.1038/nature13396) | — | — |
-| (Levitz et al., 2016, Neuron) | Levitz J, et al. (2016). Mechanism of Assembly and Cooperativity of Homomeric and Heteromeric Metabotropic Glutamate Receptors | Neuron 92:143–159 | [Original entry](https://doi.org/10.1016/j.neuron.2016.08.036) | — | — |
+| (Levitz et al., 2016, Neuron) | Levitz J, et al. (2016). Mechanism of Assembly and Cooperativity of Homomeric and Heteromeric Metabotropic [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/Glutamate\|Glutamate]] Receptors | Neuron 92:143–159 | [Original entry](https://doi.org/10.1016/j.neuron.2016.08.036) | — | — |
 | (Koehl et al., 2019, Nature) | Koehl A, et al. (2019). Structural insights into the activation of metabotropic glutamate receptors | Nature 566:79–84 | [Original entry](https://doi.org/10.1038/s41586-019-0881-4) | — | — |
 | (Du et al., 2021, Nature) | Du J, et al. (2021). Structures of human mGlu2 and mGlu7 homo- and heterodimers | Nature 594:589–593 | [Original entry](https://doi.org/10.1038/s41586-021-03641-w) | — | — |
 | (Lin et al., 2021, Nature) | Lin S, et al. (2021). Structures of Gi-bound metabotropic glutamate receptors mGlu2 and mGlu4 | Nature 594:583–588 | [Original entry](https://doi.org/10.1038/s41586-021-03495-2) | — | — |

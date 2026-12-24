@@ -1,16 +1,21 @@
 ---
 publish: true
+type: concept
+title: "CA1区"
+axis: 研究对象与尺度
+category: "脑区与核团"
+core: false
+description: "海马本体的CA1亚区是一个层状皮质回路，整合来自CA3和内嗅皮层等区域的输入，并参与时空情境表征及多种记忆过程。"
 aliases:
   - 海马CA1区
   - hippocampal CA1
   - cornu ammonis 1
   - CA1 field
-title: CA1区
-description: 海马本体的CA1亚区是一个层状皮质回路，整合来自CA3和内嗅皮层等区域的输入，并参与时空情境表征及多种记忆过程。
-created: 2026-10-15T10:39:32.841Z
 tags:
   - 类型/概念
   - 层/世界
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # CA1区
@@ -19,7 +24,7 @@ tags:
 
 ## 快速理解
 
-可以将CA1理解为**海马网络中的信息汇合与输出环节之一**：CA3的Schaffer侧支把海马内部活动带到CA1，内嗅皮层第III层的temporoammonic（TA）投射又可直接抵达CA1远端树突。这不只是“齿状回→CA3→CA1”的单向流水线；两条输入在时间与树突位置上相遇，能够影响CA1何时放电及其突触连接如何改变。(Amaral & Witter, 1989, Neuroscience; Ishizuka et al., 1990, J Comp Neurol; Remondes & Schuman, 2002, Nature; Brun et al., 2008, Neuron)
+可以将CA1理解为**海马网络中的信息汇合与输出环节之一**：CA3的Schaffer侧支把海马内部活动带到CA1，内嗅皮层第III层的temporoammonic（TA）投射又可直接抵达CA1远端树突。这不只是“[[TBF-BS/ZH/02_研究对象与尺度轴/脑区与核团/齿状回|齿状回]]→CA3→CA1”的单向流水线；两条输入在时间与树突位置上相遇，能够影响CA1何时放电及其突触连接如何改变。(Amaral & Witter, 1989, Neuroscience; Ishizuka et al., 1990, J Comp Neurol; Remondes & Schuman, 2002, Nature; Brun et al., 2008, Neuron)
 
 在自由活动动物中，一些CA1细胞在特定地点更易放电（位置场），但同一个CA1群体也可能携带朝向目标、走过的路线、任务规则、事件间隔和学习历史等信息。因此，**CA1的位置细胞不是固定的GPS像素，更不是整个CA1的唯一细胞类别**。相关表征随环境和学习过程而变化，深浅亚层也有差别。(O’Keefe & Dostrovsky, 1971, Brain Res; O’Keefe & Recce, 1993, Hippocampus; Wood et al., 2000, Neuron; Leutgeb et al., 2005, Science; Mizuseki et al., 2011, Nat Neurosci; Danielson et al., 2016, Neuron; Qian et al., 2025, Nat Neurosci)
 
@@ -30,7 +35,7 @@ tags:
 ### 解剖学位置与命名
 
 - **CA1属于海马本体（hippocampus proper）的Cornu Ammonis区**，与CA2、CA3相邻，朝另一侧连向下托（subiculum）。海马本体与包括齿状回、下托以及邻近过渡区在内的“海马结构（hippocampal formation）”不可在所有论文里不加区分地互换。不同图谱对CA1—下托、CA1—CA2过渡带的分界可有差异。(Amaral & Witter, 1989, Neuroscience; Cenquizca & Swanson, 2007, Brain Res Rev)
-- **CA1区≠CA1锥体神经元≠CA1位置细胞**：CA1既包含谷氨酸能锥体神经元，也包含多种GABA能中间神经元、胶质和血管；“位置细胞”则是依据特定行为和统计准则识别出的功能性放电类型，并非一个固定解剖细胞谱系。(Bezaire & Soltesz, 2013, Hippocampus; Harris et al., 2018, PLoS Biol; O’Keefe & Dostrovsky, 1971, Brain Res)
+- **CA1区≠CA1锥体神经元≠CA1位置细胞**：CA1既包含谷氨酸能锥体神经元，也包含多种GABA能中间神经元、胶质和血管；“[[TBF-BS/ZH/02_研究对象与尺度轴/功能性神经元群体/位置细胞|位置细胞]]”则是依据特定行为和统计准则识别出的功能性放电类型，并非一个固定解剖细胞谱系。(Bezaire & Soltesz, 2013, Hippocampus; Harris et al., 2018, PLoS Biol; O’Keefe & Dostrovsky, 1971, Brain Res)
 - **三个定位轴不能混用**：长轴（啮齿类常称背—腹／隔—颞轴）、横向近—远轴（大致CA2侧→下托侧）和锥体层径向深—浅亚层代表不同维度。分子与空间编码梯度不能只用一个“背侧CA1 vs 腹侧CA1”的标签概括。(Henriksen et al., 2010, Neuron; Mizuseki et al., 2011, Nat Neurosci; Cembrowski et al., 2016, Neuron; Esparza et al., 2025, Neuron)
 - **实验样本的外推**：多项精细树突、网络和位置场实验针对鼠类背侧CA1；人类海马沿前—后轴及分层方案与啮齿类不能机械一一对应。人类海马结构的空间相关活动也不能自动定位到纯CA1神经元。(Spruston, 2008, Nat Rev Neurosci; Henriksen et al., 2010, Neuron; Zola-Morgan et al., 1986, J Neurosci; Miller et al., 2013, Science)
 
@@ -51,7 +56,7 @@ CA3常强调其广泛复返与到CA1的投射，CA1则是其重要下游且同�
 
 ### 2. 抑制性微回路是计算的一部分
 
-CA1并非均匀的锥体神经元层：篮状细胞、轴突起始段靶向细胞、树突靶向细胞与O-LM（oriens–lacunosum moleculare）细胞等在胞体、轴突、树突多个部位控制兴奋。文献整合及单细胞转录组均显示其数量和类别复杂，并存在连续分子变化；因此不宜把一种标记基因与某一固定计算功能直接划等号。(Bezaire & Soltesz, 2013, Hippocampus; Harris et al., 2018, PLoS Biol)
+CA1并非均匀的锥体神经元层：[[TBF-BS/ZH/02_研究对象与尺度轴/细胞类型/篮状细胞|篮状细胞]]、轴突起始段靶向细胞、树突靶向细胞与O-LM（oriens–lacunosum moleculare）细胞等在胞体、轴突、树突多个部位控制兴奋。文献整合及单细胞转录组均显示其数量和类别复杂，并存在连续分子变化；因此不宜把一种标记基因与某一固定计算功能直接划等号。(Bezaire & Soltesz, 2013, Hippocampus; Harris et al., 2018, PLoS Biol)
 
 O-LM相关操作曾显示CA3与内嗅输入可以被差别调节；CA1树突抑制参与特定情境恐惧学习，内嗅长程抑制性投射也能影响CA1塑性。这些是**具体细胞类型和任务条件下的机制实例**，不能推导“抑制总是增强/总是削弱记忆”。(Leão et al., 2012, Nat Neurosci; Lovett-Barron et al., 2014, Science; Basu et al., 2016, Science)
 
@@ -69,11 +74,11 @@ CA1锥体细胞的树突可触发局部尖峰及非线性电位，决定相近�
 
 2025年研究进一步观察到，同一CA1群体可随学习改变**位置参照与奖赏目标参照**的比例；另一项多日成像显示较稳定的位置场亚群随着反复学习而积累；另有按遗传亚层拆分的群体流形分析，发现深浅层空间表征的几何变化并不相同。三者分别是单细胞／突触层、跨日群体层和群体几何层证据，不能直接合并为一个无条件的统一模型。(Qian et al., 2025, Nat Neurosci; Vaidya et al., 2025, Nat Neurosci; Esparza et al., 2025, Neuron)
 
-在记忆任务中，部分海马神经元显示事件间隔的时间选择性放电以及在外界输入变化较小时仍保持的群体序列；速度操控研究指出所谓“时间细胞”也可能共同表征时间与跑动距离。**时间选择性、顺序序列与持续计时不是同一件事**，且部分原始论文未将效应严格限制于CA1。(MacDonald et al., 2011, Neuron; Kraus et al., 2013, Neuron; Pastalkova et al., 2008, Science)
+在记忆任务中，部分海马神经元显示事件间隔的时间选择性放电以及在外界输入变化较小时仍保持的群体序列；速度操控研究指出所谓“[[TBF-BS/ZH/02_研究对象与尺度轴/功能性神经元群体/时间细胞|时间细胞]]”也可能共同表征时间与跑动距离。**时间选择性、顺序序列与持续计时不是同一件事**，且部分原始论文未将效应严格限制于CA1。(MacDonald et al., 2011, Neuron; Kraus et al., 2013, Neuron; Pastalkova et al., 2008, Science)
 
 ### 5. Theta、gamma、sharp-wave ripple与重放
 
-探索时，CA1放电常与theta相位关系密切；不同层位、频带的gamma活动与CA3、内嗅皮层输入存在状态依赖的耦合。**“慢gamma=CA3、快gamma=内嗅皮层”是帮助理解一些实验结果的工作模型，不能脱离电极位置、参考信号及频率定义当作普遍解码表。**(O’Keefe & Recce, 1993, Hippocampus; Colgin et al., 2009, Nature; Schomburg et al., 2014, Neuron)
+探索时，CA1放电常与theta相位关系密切；不同层位、频带的gamma活动与CA3、内嗅皮层输入存在状态依赖的耦合。**“慢gamma=CA3、快gamma=[[TBF-BS/ZH/02_研究对象与尺度轴/脑区与核团/内嗅皮层|内嗅皮层]]”是帮助理解一些实验结果的工作模型，不能脱离电极位置、参考信号及频率定义当作普遍解码表。**(O’Keefe & Recce, 1993, Hippocampus; Colgin et al., 2009, Nature; Schomburg et al., 2014, Neuron)
 
 休息和睡眠期间可观察到sharp-wave ripple（SWR，尖波—纹波复合事件），有时伴随先前经历的序列重放。睡眠再激活、慢波睡眠序列重现、清醒逆序重放和清醒休息期正／逆序重放分别由多组记录研究支持。闭环扰乱SWR及选择性延长自然SWR提供了更强的因果线索，但操作的是分布式网络事件而非“单个CA1神经元里的记忆开关”。(Wilson & McNaughton, 1994, Science; Lee & Wilson, 2002, Neuron; Foster & Wilson, 2006, Nature; Diba & Buzsáki, 2007, Nat Neurosci; Girardeau et al., 2009, Nat Neurosci; Jadhav et al., 2012, Science; Fernández-Ruiz et al., 2019, Science)
 
@@ -84,7 +89,7 @@ CA1锥体细胞的树突可触发局部尖峰及非线性电位，决定相近�
 1. **解剖层：多方法逐渐逼近连接图，而非一次性定义完整回路。** 三维解剖整合及CA3投射示踪为典型连接奠基；其后切片输入选择性、皮层第III层损伤／抑制和记忆任务显示直达CA1的通路不只是解剖“旁支”。不同技术在通路归因上相互补充，但选择性损伤仍应检查潜在非靶效应。(Amaral & Witter, 1989, Neuroscience; Ishizuka et al., 1990, J Comp Neurol; Remondes & Schuman, 2002, Nature; Brun et al., 2008, Neuron; Suh et al., 2011, Science)
 2. **微回路层：转录组与生理干预的相互印证仍未做到“一基因一功能”。** 定量连接知识库、CA1单细胞抑制谱系、OLM操作与树突抑制干预共同支持回路异质性；定量规模估计、细胞簇分类和学习任务各自回答不同问题。(Bezaire & Soltesz, 2013, Hippocampus; Harris et al., 2018, PLoS Biol; Leão et al., 2012, Nat Neurosci; Lovett-Barron et al., 2014, Science; Basu et al., 2016, Science)
 3. **可塑性层：经典NMDAR机制与后续多路径实验同时成立于各自条件。** 药理阻断、低频LTD、CA1定向NMDAR干预、树突非线性和BTSP提供交叉证据；2026年的Syntaxin3研究提示“部分编码塑性受损但空间基本编码保留”的功能拆分。需要分开记录基因靶点、动物年龄、成像方法、任务与统计指标。(Golding et al., 2002, Nature; Losonczy & Magee, 2006, Neuron; Collingridge et al., 1983, J Physiol; Dudek & Bear, 1992, PNAS; Tsien et al., 1996, Cell; McHugh et al., 1996, Cell; Bittner et al., 2017, Science; Plitt et al., 2026, Neuron)
-4. **编码层：跨装置与跨分析路线支持CA1的非均一性。** 在体电极数据、双光子成像、转录组以及2025年的遗传亚层群体几何分析从不同角度看到位置场、层次梯度和任务依赖变化；然而不同分析阈值对“位置细胞”“稳定细胞”或“流形维数”的定义会影响数量与比较结论。(Henriksen et al., 2010, Neuron; Mizuseki et al., 2011, Nat Neurosci; Danielson et al., 2016, Neuron; Cembrowski et al., 2016, Neuron; Qian et al., 2025, Nat Neurosci; Vaidya et al., 2025, Nat Neurosci; Esparza et al., 2025, Neuron)
+4. **编码层：跨装置与跨分析路线支持CA1的非均一性。** 在体电极数据、双光子成像、转录组以及2025年的遗传亚层群体几何分析从不同角度看到位置场、层次梯度和任务依赖变化；然而不同分析阈值对“[[TBF-BS/ZH/02_研究对象与尺度轴/功能性神经元群体/位置细胞|位置细胞]]”“稳定细胞”或“流形维数”的定义会影响数量与比较结论。(Henriksen et al., 2010, Neuron; Mizuseki et al., 2011, Nat Neurosci; Danielson et al., 2016, Neuron; Cembrowski et al., 2016, Neuron; Qian et al., 2025, Nat Neurosci; Vaidya et al., 2025, Nat Neurosci; Esparza et al., 2025, Neuron)
 5. **振荡与因果层：观察—干预—新分析的证据级别不同。** 1994—2007年的再激活和重放是重要观测起点；2009—2019年的纹波闭环干预与延长操作更贴近因果；2025年无纹波重放的分析对“一一对应”模型提出反例。2022年跨领域方法共识则提醒：高频事件的算法识别与病理性活动排除需要报告一致性。(Wilson & McNaughton, 1994, Science; Lee & Wilson, 2002, Neuron; Foster & Wilson, 2006, Nature; Diba & Buzsáki, 2007, Nat Neurosci; Girardeau et al., 2009, Nat Neurosci; Jadhav et al., 2012, Science; Fernández-Ruiz et al., 2019, Science; Widloski & Foster, 2025, Nat Commun; Liu et al., 2022, Nat Commun; Mallory et al., 2025, Science)
 6. **人类与病理层：跨物种趋同不等于完全等价。** 人类局限CA1损伤个案为该区与记忆关系提供强线索；人类海马结构颅内记录可把检索相关活动联系到空间情境。沙鼠短暂缺血及人脑衰老／阿尔茨海默病病理描述了不同的CA1易损条件，这些不能混写成单一的“CA1病”因果链。(Zola-Morgan et al., 1986, J Neurosci; Kirino, 1982, Brain Res; West et al., 1994, Lancet; Miller et al., 2013, Science)
 
@@ -111,9 +116,9 @@ CA1锥体细胞的树突可触发局部尖峰及非线性电位，决定相近�
 
 ## 相关节点
 
-**细胞与回路（候选节点）：** CA1锥体神经元、位置细胞、时间细胞、O-LM中间神经元、篮状细胞、树突尖峰、神经元亚层、海马背腹长轴。
+**细胞与回路（候选节点）：** CA1锥体神经元、[[TBF-BS/ZH/02_研究对象与尺度轴/功能性神经元群体/位置细胞|位置细胞]]、[[TBF-BS/ZH/02_研究对象与尺度轴/功能性神经元群体/时间细胞|时间细胞]]、O-LM中间神经元、[[TBF-BS/ZH/02_研究对象与尺度轴/细胞类型/篮状细胞|篮状细胞]]、树突尖峰、神经元亚层、海马背腹长轴。
 
-**机制与证据（候选节点）：** NMDA受体、AMPA受体、长时程增强、长时程抑制、行为时间尺度突触可塑性（BTSP）、theta节律、gamma振荡、尖波—纹波（SWR）、序列重放、记忆巩固、CA1缺血易损性。
+**机制与证据（候选节点）：** [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/NMDA受体|NMDA受体]]、[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/AMPA受体|AMPA受体]]、长时程增强、长时程抑制、行为时间尺度突触可塑性（BTSP）、theta节律、gamma振荡、尖波—纹波（SWR）、序列重放、记忆巩固、CA1缺血易损性。
 
 ## 关键文献与资料
 

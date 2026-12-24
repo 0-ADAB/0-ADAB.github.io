@@ -1,15 +1,21 @@
 ---
 publish: true
+type: method
+title: "Extracellular Electrophysiological Recording"
+axis: Methods and Models
+category: "Neural Activity Measurement"
+core: false
+description: "Measuring neuronal firing-related signals and local field potentials from electrode potentials in the extracellular space of brain tissue; suitable for studying millisecond-scale neural activity and population coding, but single-cell identity and the origins of field potentials must be verified and inferred."
 aliases:
   - Extracellular electrophysiological recording
   - Extracellular recording
+  - Extracellular recording
   - Multi-electrode neural recording
-title: Extracellular Electrophysiological Recording
-description: Measuring neuronal firing-related signals and local field potentials from electrode potentials in the extracellular space of brain tissue; suitable for studying millisecond-scale neural activity and population coding, but single-cell identity and the origins of field potentials must be verified and inferred.
-created: 2026-11-29T03:57:59.822Z
 tags:
   - Type/Method
   - Layer/Observation
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Extracellular Electrophysiological Recording
@@ -239,9 +245,9 @@ The cross-day unit-tracking algorithm UnitMatch can track activity changes of ca
 | (Coughlin et al., 2023, Nat Protoc) | Coughlin B, Muñoz W, Kfir Y, et al. Modified Neuropixels probes for recording human neurophysiology in the operating room. | Nat Protoc 18:2927–2953 | [DOI](https://doi.org/10.1038/s41596-023-00871-2) | Human intraoperative recording protocol | Presents strict equipment and surgical procedures; method deployment applies only to approved clinical research conditions. |
 | (Pachitariu et al., 2024, Nat Methods) | Pachitariu M, Sridhar S, Pennington J, Stringer C. Spike sorting with Kilosort4. | Nat Methods 21:914–921 | [DOI](https://doi.org/10.1038/s41592-024-02232-7) | High-density sorting algorithm compared with simulation/mixed ground truth | Improved recovery under some low-amplitude and high-drift conditions; mainly based on specified benchmarks and does not guarantee that all units are real or need no review. |
 | (van Beest et al., 2025, Nat Methods) | van Beest EH, Bimbard C, Fabre JMJ, et al. Tracking neurons across days with high-density probes. | Nat Methods 22:778–787 (first published online 2024) | [DOI](https://doi.org/10.1038/s41592-024-02440-1) | Cross-day matching algorithm and biological validation | UnitMatch can associate candidate units across weeks; shared waveform templates and behavioral responses cannot fully exclude mismatches. |
-| (IBL et al., 2025, eLife) | International Brain Laboratory, Banga K, Benson J, et al. Reproducibility of in vivo electrophysiological measurements in mice. | eLife 13:RP100840 (Version of Record) | [DOI](https://doi.org/10.7554/eLife.100840.3) | Original multi-laboratory standardization study | Multiple laboratories reproduced several electrophysiological statistical features under common protocols; does not prove that all brain regions, tasks, or neuronal identities are replicated. |
+| (IBL et al., 2025, eLife) | International Brain Laboratory, Banga K, Benson J, et al. [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility\|Reproducibility]] of in vivo electrophysiological measurements in mice. | eLife 13:RP100840 (Version of Record) | [DOI](https://doi.org/10.7554/eLife.100840.3) | Original multi-laboratory standardization study | Multiple laboratories reproduced several electrophysiological statistical features under common protocols; does not prove that all brain regions, tasks, or neuronal identities are replicated. |
 | (IBL et al., 2025, Nature) | International Brain Laboratory, Angelaki D, Benson B, et al. A brain-wide map of neural activity during complex behaviour. | Nature 645:177–191 | [DOI](https://doi.org/10.1038/s41586-025-09235-0) | Open data from multi-laboratory wide-area population recording | Large-scale wide-area recording found choice/movement-related signals; covariation of experimental variables still limits causal attribution to any single brain region. |
-| (Pokala et al., 2025, Nat Commun) | Pokala SD, Bernert M, Nanami T, et al. A frugal Spiking Neural Network for unsupervised multivariate temporal pattern classification and multichannel spike sorting. | Nat Commun 16:9218 | [DOI](https://doi.org/10.1038/s41467-025-64231-2) | Original low-resource algorithm study | Proposes an alternative computational route for sorting; data-dependent performance and cross-laboratory generalization require further independent testing. |
+| (Pokala et al., 2025, Nat Commun) | Pokala SD, Bernert M, Nanami T, et al. A frugal [[TBF-BS/EN/03_Methods and Models/Theoretical and Computational Models/Spiking Neural Network\|Spiking Neural Network]] for unsupervised multivariate temporal pattern classification and multichannel spike sorting. | Nat Commun 16:9218 | [DOI](https://doi.org/10.1038/s41467-025-64231-2) | Original low-resource algorithm study | Proposes an alternative computational route for sorting; data-dependent performance and cross-laboratory generalization require further independent testing. |
 | (Siegle & Steinmetz, 2026, Nat Rev Neurosci) | Siegle JH, Steinmetz NA. Large-scale electrophysiology at single-spike resolution. | Nat Rev Neurosci 27:395–415 | [DOI](https://doi.org/10.1038/s41583-026-01042-4) | 2026 review of large-scale electrophysiology techniques | Integrates hardware, data scale, quality control, and sharing; not a new independent original experimental replication. |
 | (Lakunina et al., 2026, Nat Methods) | Lakunina AA, Socha KZ, Ladd AE, et al. Neuropixels Opto: combining high-resolution electrophysiology and optogenetics. | Nat Methods 23:1207–1216 | [DOI](https://doi.org/10.1038/s41592-026-03076-z) | Original opto-electrical integrated probe experiment | Achieved high-density recording with targeted optical stimulation/tagging in specific mouse preparations; light artifacts and photothermal/indirect network effects still need handling. |
 | (Sun & Ibbotson, 2026, J Neurosci) | Sun SH, Ibbotson MR. Extracellular Spike Waveforms: Morphology, Biophysics, and Classification Strategies. | J Neurosci 46:e1741252025 | [DOI](https://doi.org/10.1523/JNEUROSCI.1741-25.2025) | 2026 review of waveform interpretation | Summarizes waveform morphology and cell classification and their sampling/processing limitations; waveform morphology alone cannot prove molecular cell type. |

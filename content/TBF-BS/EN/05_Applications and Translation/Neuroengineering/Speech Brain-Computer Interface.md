@@ -1,16 +1,21 @@
 ---
 publish: true
+type: application
+title: "Speech Brain-Computer Interface"
+axis: Applications and Translation
+category: "Neuroengineering"
+core: false
+description: "By decoding brain activity related to speech production, provide assisted communication pathways such as text and synthesized speech for people with severe speech impairment or paralysis; currently, clinical feasibility validation of invasive research systems predominates."
 aliases:
   - Speech brain-computer interface
   - Speech neuroprosthesis
   - speech brain-computer interface
   - speech neuroprosthesis
-title: Speech Brain-Computer Interface
-description: By decoding brain activity related to speech production, provide assisted communication pathways such as text and synthesized speech for people with severe speech impairment or paralysis; currently, clinical feasibility validation of invasive research systems predominates.
-created: 2026-11-29T04:46:05.430Z
 tags:
   - Type/Application
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Speech Brain-Computer Interface
@@ -29,7 +34,7 @@ Comparison with easily confused technologies:
 | --- | --- | --- | --- |
 | Attempted-speech speech BCI | Cortical activity when the user **consciously attempts to articulate** | Text, speech, facial avatar | Automatically reading arbitrary thoughts |
 | Imagined-writing BCI | Movement-related brain activity when attempting to write by hand | Character-by-character text | Directly reconstructing spoken speech (Willett et al., 2021, Nature) |
-| Brain-signal spelling/selection BCI | Neurofeedback, motor imagery, or command selection | Letters, words, and control signals | Necessarily possessing fluent speech decoding capability (Vansteensel et al., 2016, N Engl J Med; Chaudhary et al., 2022, Nat Commun) |
+| Brain-signal spelling/selection BCI | [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback\|Neurofeedback]], motor imagery, or command selection | Letters, words, and control signals | Necessarily possessing fluent speech decoding capability (Vansteensel et al., 2016, N Engl J Med; Chaudhary et al., 2022, Nat Commun) |
 | Non-invasive language perception research | fMRI/MEG/EEG responses while listening to or reading language | Approximate semantic reconstruction, option identification | Already able to help severely paralyzed individuals “speak” autonomously in real time (Tang et al., 2023, Nat Neurosci; Défossez et al., 2023, Nat Mach Intell) |
 
 **The key to understanding its clinical value is not “what the system said” in a demo video, but the extent to which the user can continuously, accurately, correctably, and autonomously express what they truly want to say.** One participant's long-term successful use at home is an important leap in practicality evidence, but still cannot directly demonstrate general effectiveness across patients, languages, and disease stages. (Card et al., 2026, Nat Med)
@@ -116,7 +121,7 @@ The following levels should be evaluated comprehensively:
 - **Information level:** Separation of training sentences from genuinely unseen sentences; report performance with/without the language model, across different vocabularies and speaking rates, false-trigger rates, and misinterpretation rates for proper names and numbers.
 - **Interaction level:** Latency to the first intelligible syllable, sentence-end delay, interruption and turn-taking, error-correction cost, personalized voice, and expressiveness; measurements for different modalities should be reported separately.
 - **Daily-life level:** Autonomous use at home, family members' operational burden, communication autonomy and quality of life, hardware/software maintainability, and fallback methods when interrupted.
-- **Generalization level:** Reproducibility across languages, etiologies, disease stages, hospital sites, and patients unable to complete prolonged training. Cross-participant shared representations and preprint multi-user training protocols are noteworthy, but prospective replication by external teams is still needed. (Spalding et al., 2026, Nat Commun; Fogg et al., 2026, bioRxiv)
+- **Generalization level:** [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] across languages, etiologies, disease stages, hospital sites, and patients unable to complete prolonged training. Cross-participant shared representations and preprint multi-user training protocols are noteworthy, but prospective replication by external teams is still needed. (Spalding et al., 2026, Nat Commun; Fogg et al., 2026, bioRxiv)
 
 An important distinction in the 2026 home-use report is that **the user rated about 92% of sentences as “broadly correct or better,”** whereas in **targeted reading-aloud/attempted-articulation tests** periodically conducted by the research team, **more than 99% word accuracy** was achieved under a 125,000-word vocabulary condition. These assess different tasks; the latter cannot be written directly as the automatic accuracy of free conversation at home, nor can error correction and caregiver support be ignored. (Card et al., 2026, Nat Med)
 
@@ -231,7 +236,7 @@ Note: The following is arranged by research development trajectory and type of m
 | (Zhao et al., 2026, Nat Neurosci) | Zhao et al. A neural architecture for imagined and overt speech motor dynamics. | Nat Neurosci, online publication (2026) | [Original/Permanent entry](https://doi.org/10.1038/s41593-026-02456-0) | Study of neural dynamics mechanisms of imagined versus actual articulation; cannot be directly regarded as clinical system efficacy. |
 | (Li et al., 2026, Nat Rev Bioeng) | Li, Singh & Tandon. Transitioning from speech to language brain–computer interfaces. | Nat Rev Bioeng 4:702–704 (2026) | [Original/Permanent entry](https://doi.org/10.1038/s44222-026-00460-4) | Forward-looking perspective; the potential of language-level BCIs for aphasia and related conditions is a development roadmap, not established efficacy. |
 | (Fogg et al., 2026, bioRxiv) | Fogg ZM et al. A generalizable speech neuroprosthesis. | bioRxiv, preprint (2026-07-27) | [Original/Permanent entry](https://doi.org/10.64898/2026.07.23.739430) | Non-peer-reviewed preprint; multi-participant shared training and few-sample tuning, performance cannot yet be described as a validated clinical routine system. |
-| (FDA, 2021, Guidance) | U.S. Food and Drug Administration. Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation—Non-clinical Testing and Clinical Considerations. | FDA guidance for industry and FDA staff (2021) | [Original/Permanent entry](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing) | Regulatory guidance document; provides a risk-assessment and trial-design framework, not evidence that a particular speech BCI has been approved. |
+| (FDA, 2021, Guidance) | U.S. Food and Drug Administration. Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation—Non-clinical Testing and Clinical Considerations. | FDA guidance for industry and FDA staff (2021) | [Original/Permanent entry](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing) | Regulatory guidance document; provides a risk-assessment and trial-design framework, not evidence that a particular speech BCI has been approved. |
 | (FDA/NIH, 2024, Workshop) | FDA & NIH. Joint Workshop: Developing Implanted Brain–Computer Interface Clinical Outcome Assessments to Demonstrate Benefit. | FDA/NIH workshop, 19–20 September 2024 | [Original/Permanent entry](https://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/public-workshop-food-and-drug-administrationnational-institutes-health-joint-workshop-developing) | Regulatory/research workshop; discusses meaningful patient-benefit metrics, not a clinical guideline or marketing authorization. |
 | (BrainGate2, 2026, ClinicalTrials.gov) | ClinicalTrials.gov. BrainGate2 Neural Interface System (NCT00912041). | ClinicalTrials.gov registry; accessed 2026-10-17 | [Original/Permanent entry](https://clinicaltrials.gov/study/NCT00912041) | Trial registration; used to verify the program and eligibility criteria, registration does not mean conclusions are confirmed or the device is approved. |
 | (BRAVO, 2026, ClinicalTrials.gov) | ClinicalTrials.gov. BRAVO: ECoG Brain-Machine Interface for Motor and Speech Control (NCT03698149). | ClinicalTrials.gov registry; accessed 2026-10-17 | [Original/Permanent entry](https://clinicaltrials.gov/study/NCT03698149) | Trial registration; check the ECoG program, protocol, and recruitment status, which change over time. |

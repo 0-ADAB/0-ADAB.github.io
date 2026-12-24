@@ -1,13 +1,14 @@
 ---
 publish: true
-aliases:
-  - 脑科学森林首页
+type: home
 title: 脑科学森林
 description: 以科学问题为入口、以证据和推断边界为核心的模块化脑科学知识森林。
-created: 2026-10-14T10:21:38.493Z
+aliases:
+  - 脑科学森林首页
 tags:
   - 类型/导航
   - 层/导航
+banner: https://www.yumus.cn/api/?brand=bing&ua=pc
 ---
 
 # 脑科学森林（The Brain Forest）
@@ -46,7 +47,7 @@ tags:
 
 **一个结论究竟获得了什么支持？**
 
-关注研究设计、测量有效性、独立重复、机制和因果推断、证据汇合与外推边界。
+关注研究设计、[[TBF-BS/ZH/04_证据与推理轴/证据质量/测量有效性|测量有效性]]、独立重复、机制和因果推断、证据汇合与外推边界。
 
 → [[TBF-BS/ZH/04_证据与推理轴/04_证据与推理轴|进入证据与推理轴]]
 
@@ -82,20 +83,20 @@ tags:
 
 ## 最近更新的知识节点
 
-| 知识节点                                                                                                                                                                 | 所属轴 | 主题 | 最近修改       |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- | -- | ---------- |
-| [[TBF-BCI/ZH/03_知识导航/BCI 学习路径.md\|BCI 学习路径]]                                                                                                               | -  | - | 2026-12-23 |
-| [[TBF-BCI/ZH/02_知识策展/03_问题综述/BCI 策展索引 问题综述.md\|BCI 策展索引 问题综述]]                                                                                             | -  | - | 2026-12-23 |
-| [[TBF-BCI/ZH/02_知识策展/02_专题综述/BCI 策展索引 专题综述.md\|BCI 策展索引 专题综述]]                                                                                             | -  | - | 2026-12-23 |
-| [[TBF-BCI/ZH/02_知识策展/01_技术对照/BCI 策展索引 技术对照.md\|BCI 策展索引 技术对照]]                                                                                             | -  | - | 2026-12-23 |
-| [[TBF-BCI/EN/03_Knowledge Navigation/BCI Learning Path.md\|BCI Learning Path]]                                                                             | -  | - | 2026-12-23 |
-| [[TBF-BCI/EN/02_Knowledge Curation/03_Problem Reviews/BCI Curation Index - Problem Reviews.md\|BCI Curation Index - Problem Reviews]]                      | -  | - | 2026-12-23 |
-| [[TBF-BCI/EN/02_Knowledge Curation/02_Topic Reviews/BCI Curation Index - Topic Reviews.md\|BCI Curation Index - Topic Reviews]]                            | -  | - | 2026-12-23 |
-| [[TBF-BCI/EN/02_Knowledge Curation/01_Technology Comparisons/BCI Curation Index - Technology Comparisons.md\|BCI Curation Index - Technology Comparisons]] | -  | - | 2026-12-23 |
-| [[TBF-BCI/ZH/03_知识导航/知识库总入口.md\|知识库总入口]]                                                                                                                   | -  | - | 2026-12-23 |
-| [[TBF-BCI/ZH/01_知识节点/01_concept · 概念与原理/Index.md\|Index]]                                                                                                  | -  | - | 2026-12-23 |
-| [[TBF-BCI/ZH/01_知识节点/BCI 知识节点总览.md\|BCI 知识节点总览]]                                                                                                           | -  | - | 2026-12-23 |
-| [[TBF-BCI/ZH/01_知识节点/07_question · 科学与技术问题/Index.md\|Index]]                                                                                               | -  | - | 2026-12-23 |
+| 知识节点                                                                                                                                                                                                                      | 所属轴                         | 主题                              | 最近修改       |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | ------------------------------- | ---------- |
+| [[TBF-BS/EN/02_Research Objects and Scales/Functional Neuronal Populations/Object-Vector Cells.md\|Object-Vector Cells]]                                                                                        | Research Objects and Scales | Functional Neuronal Populations | 2026-12-24 |
+| [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Anterior Cingulate Cortex.md\|Anterior Cingulate Cortex]]                                                                                   | Research Objects and Scales | Brain Regions and Nuclei        | 2026-12-24 |
+| [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Brain-Controlled Electrical Stimulation, Exoskeletons and Walking Restoration.md\|Brain-Controlled Electrical Stimulation, Exoskeletons and Walking Restoration]] | -                          | -                              | 2026-12-24 |
+| [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Brain-Controlled Computers, Robotic Arms and Mobility Assistance.md\|Brain-Controlled Computers, Robotic Arms and Mobility Assistance]]                           | -                          | -                              | 2026-12-24 |
+| [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Public Datasets, Tools and Reproducible Evaluation for BCIs.md\|Public Datasets, Tools and Reproducible Evaluation for BCIs]]                                     | -                          | -                              | 2026-12-24 |
+| [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Brain State Detection and Closed-Loop Neuromodulation Applications.md\|Brain State Detection and Closed-Loop Neuromodulation Applications]]                       | -                          | -                              | 2026-12-24 |
+| [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Passive BCI, Cognitive State Monitoring and Consciousness Assessment.md\|Passive BCI, Cognitive State Monitoring and Consciousness Assessment]]                   | -                          | -                              | 2026-12-24 |
+| [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Non-medical Interaction, Gaming and Augmentation Research.md\|Non-medical Interaction, Gaming and Augmentation Research]]                                         | -                          | -                              | 2026-12-24 |
+| [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Brain-Controlled Spelling and AAC Systems.md\|Brain-Controlled Spelling and AAC Systems]]                                                                         | -                          | -                              | 2026-12-24 |
+| [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Neuromodulation, Neurofeedback and Bidirectional BCIs.md\|Neuromodulation, Neurofeedback and Bidirectional BCIs]]                                                 | -                          | -                              | 2026-12-24 |
+| [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Hybrid BCIs and Multimodal Information Fusion.md\|Hybrid BCIs and Multimodal Information Fusion]]                                                                 | -                          | -                              | 2026-12-24 |
+| [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Sensory Feedback and Sensory Neuroprostheses.md\|Sensory Feedback and Sensory Neuroprostheses]]                                                                   | -                          | -                              | 2026-12-24 |
 
 ## 我们如何对待证据？
 

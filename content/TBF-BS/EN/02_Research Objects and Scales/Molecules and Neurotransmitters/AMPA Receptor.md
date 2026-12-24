@@ -1,16 +1,21 @@
 ---
 publish: true
+type: concept
+title: "AMPA Receptor"
+axis: Research Objects and Scales
+category: "Molecules and Neurotransmitters"
+core: false
+description: "The AMPA receptor is an ionotropic glutamate receptor composed of GluA1–GluA4 subunits and regulated by multiple classes of auxiliary proteins; it mediates most fast excitatory synaptic transmission in the central nervous system and contributes to synaptic plasticity through subunit composition, RNA processing, and membrane trafficking."
 aliases:
   - AMPA receptor
   - AMPAR
   - AMPA-type glutamate receptor
   - α-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid receptor
-title: AMPA Receptor
-description: The AMPA receptor is an ionotropic glutamate receptor composed of GluA1–GluA4 subunits and regulated by multiple classes of auxiliary proteins; it mediates most fast excitatory synaptic transmission in the central nervous system and contributes to synaptic plasticity through subunit composition, RNA processing, and membrane trafficking.
-created: 2026-11-28T19:49:49.144Z
 tags:
   - Type/Concept
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # AMPA Receptor
@@ -73,7 +78,7 @@ The 2009 complete GluA2 crystal structure showed that AMPA receptors are tetrame
 
 ### 2. Activation, deactivation, and desensitization
 
-Glutamate binding to the LBD induces a conformational change in the LBD and, through linker regions, affects pore structures such as M3, increasing the open probability of the ion channel. After glutamate removal, the receptor can deactivate rapidly; even while glutamate is still present, AMPA receptors can enter a desensitized state rapidly, so the time course of a transient synaptic current depends on multiple steps: activation, deactivation, desensitization, and recovery. (Greger et al., 2017, Neuron; Hansen et al., 2021, Pharmacol Rev)
+[[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/Glutamate|Glutamate]] binding to the LBD induces a conformational change in the LBD and, through linker regions, affects pore structures such as M3, increasing the open probability of the ion channel. After glutamate removal, the receptor can deactivate rapidly; even while glutamate is still present, AMPA receptors can enter a desensitized state rapidly, so the time course of a transient synaptic current depends on multiple steps: activation, deactivation, desensitization, and recovery. (Greger et al., 2017, Neuron; Hansen et al., 2021, Pharmacol Rev)
 
 AMPA receptors primarily conduct Na⁺ and K⁺; Ca²⁺ permeability depends strongly on subunit composition and GluA2 Q/R editing. (Hollmann et al., 1991, Science; Hume et al., 1991, Science; Burnashev et al., 1992, Neuron; Higuchi et al., 1993, Cell; Hansen et al., 2021, Pharmacol Rev)
 
@@ -134,15 +139,15 @@ Together, these steps determine the number and properties of AMPA receptors avai
 
 ### 7. AMPA receptors and LTP
 
-Classical NMDA receptor-dependent LTP at hippocampal CA3→CA1 synapses is often accompanied by increased synaptic AMPA receptor-mediated currents. Multiple experiments support the involvement of AMPA receptor trafficking and localization in this process, but interpretations of the "specific required molecule" have undergone several revisions:
+Classical NMDA receptor-dependent LTP at hippocampal [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/CA3|CA3]]→[[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/CA1|CA1]] synapses is often accompanied by increased synaptic AMPA receptor-mediated currents. Multiple experiments support the involvement of AMPA receptor trafficking and localization in this process, but interpretations of the "specific required molecule" have undergone several revisions:
 
-- GluA1-deficient mice show marked impairment of some adult CA1 LTP, supporting an important role for GluA1. (Zamanillo et al., 1999, Science)
-- Recombinant receptor experiments showed that LTP or CaMKII activation can increase the entry of GluA1-containing AMPA receptors into synapses, suggesting involvement of GluA1 C-terminal-related interactions. (Hayashi et al., 2000, Science)
+- GluA1-deficient mice show marked impairment of some adult [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/CA1|CA1]] LTP, supporting an important role for GluA1. (Zamanillo et al., 1999, Science)
+- Recombinant receptor experiments showed that LTP or [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/CaMKII|CaMKII]] activation can increase the entry of GluA1-containing AMPA receptors into synapses, suggesting involvement of GluA1 C-terminal-related interactions. (Hayashi et al., 2000, Science)
 - Knock-in mutations of GluA1 phosphorylation sites alter some forms of LTP/LTD and memory performance. (Lee et al., 2003, Cell)
 - Single-cell molecular replacement experiments found that, under specific conditions, LTP does not strictly require the GluA1 C-terminus or a single AMPA subunit type, provided sufficient surface-expressible glutamate receptors are present. (Granger et al., 2013, Nature)
 - Impeding lateral surface diffusion of AMPA receptors weakens hippocampal LTP and affects certain contextual learning tasks. (Penn et al., 2017, Nature)
 - Genetic studies exchanging endogenous GluA1/GluA2 C-termini support important contributions of these intracellular domains to different forms of LTP/LTD. (Zhou et al., 2018, Nat Neurosci)
-- A 2021 review synthesizing genetic models concluded that CA1 synapses have multiple forms of LTP/LTD triggered by different induction conditions, each with somewhat different dependencies on AMPA receptor subunits and domains. (Gugustea & Jia, 2021, Neuropharmacology)
+- A 2021 review synthesizing genetic models concluded that [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/CA1|CA1]] synapses have multiple forms of LTP/LTD triggered by different induction conditions, each with somewhat different dependencies on AMPA receptor subunits and domains. (Gugustea & Jia, 2021, Neuropharmacology)
 
 Thus, the safer formulation is: **AMPA receptor number, subunit composition, surface mobility, and synaptic stabilization are important components of many LTP expression mechanisms, but there is no single "AMPA receptor LTP molecular step" proven necessary under all experimental conditions.**
 
@@ -167,20 +172,20 @@ Clinically, **perampanel** is a selective noncompetitive AMPA receptor antagonis
 | Hollmann et al., 1991; Hume et al., 1991 (Hollmann et al., 1991, Science; Hume et al., 1991, Science) | Expression and mutagenesis experiments | Showed that subunit composition and pore sites determine Ca²⁺ permeability | Later GluA2 Q/R editing research clarified the key molecular basis |
 | Burnashev et al., 1992; Higuchi et al., 1993 (Burnashev et al., 1992, Neuron; Higuchi et al., 1993, Cell) | Electrophysiology and RNA editing mechanism studies | Established the link between GluA2 Q/R editing and divalent ion permeability | Continuously supported by genetics, structure, and subsequent physiology |
 | Lomeli et al., 1994 (Lomeli et al., 1994, Science) | Original research | Found that R/G RNA editing affects recovery kinetics | Showed that AMPA receptor function is also regulated by RNA processing beyond Q/R |
-| Zamanillo et al., 1999 (Zamanillo et al., 1999, Science) | Whole-animal knockout | Some CA1 LTP impaired in adult GluA1 deficiency | Spatial learning was not completely lost in parallel, suggesting LTP, compensation, and behavior are not one-to-one |
-| Hayashi et al., 2000 (Hayashi et al., 2000, Science) | Recombinant receptors, slice electrophysiology | Supported LTP/CaMKII promotion of GluA1-type receptor entry into synapses | Later molecular replacement and endogenous genetic models qualified "absolute requirement of the GluA1 C-terminus" |
+| Zamanillo et al., 1999 (Zamanillo et al., 1999, Science) | Whole-animal knockout | Some [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/CA1\|CA1]] LTP impaired in adult GluA1 deficiency | Spatial learning was not completely lost in parallel, suggesting LTP, compensation, and behavior are not one-to-one |
+| Hayashi et al., 2000 (Hayashi et al., 2000, Science) | Recombinant receptors, slice electrophysiology | Supported LTP/[[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/CaMKII\|CaMKII]] promotion of GluA1-type receptor entry into synapses | Later molecular replacement and endogenous genetic models qualified "absolute requirement of the GluA1 C-terminus" |
 | Higuchi et al., 2000 (Higuchi et al., 2000, Nature) | ADAR2 genetic model | GluA2 Q/R editing deficiency associated with a severe phenotype, rescued by genomic pre-edited form | Provides strong genetic evidence for the physiological importance of Q/R editing |
 | Chen et al., 2000 (Chen et al., 2000, Nature) | Genetic, cellular, and synaptic localization study | Stargazin links AMPA receptor surface trafficking and synaptic localization | Later expanded to TARPs and other auxiliary protein families |
 | Lee et al., 2003 (Lee et al., 2003, Cell) | Phosphorylation-site knock-in model | GluA1 phosphorylation sites participate in some LTP/LTD and memory | Later site dissection and different induction protocols showed condition-dependent roles |
 | Sobolevsky et al., 2009 (Sobolevsky et al., 2009, Nature) | X-ray crystal structure | First structure of a complete AMPA-subtype receptor | Later cryo-EM added auxiliary subunits and multiple states under conditions closer to native complexes |
 | Kim et al., 2010 (Kim et al., 2010, J Neurosci) | Stoichiometry study | Showed that TARP–AMPA receptor stoichiometry can vary | Later single-molecule and structural studies support heterogeneity of auxiliary protein composition |
-| Granger et al., 2013 (Granger et al., 2013, Nature) | Single-cell molecular replacement | Under specific CA1 conditions, LTP does not strictly require GluA1 C-terminus or a single subunit type | Apparent differences from some knockout/endogenous-mutation studies indicate experimental system and LTP type are critical |
+| Granger et al., 2013 (Granger et al., 2013, Nature) | Single-cell molecular replacement | Under specific [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/CA1\|CA1]] conditions, LTP does not strictly require GluA1 C-terminus or a single subunit type | Apparent differences from some knockout/endogenous-mutation studies indicate experimental system and LTP type are critical |
 | Zhao et al., 2016 (Zhao et al., 2016, Nature) | Cryo-EM | Resolved the GluA2–TARP γ2 complex structure | Provides a structural basis for TARP modulation of gating and the pore; recombinant complexes are not equivalent to all native complexes |
 | Greger et al., 2017 (Greger et al., 2017, Neuron) | Comprehensive review | Integrated structural, subunit, auxiliary protein, RNA processing, and gating evidence | Suitable as a cross-level review; specific causal conclusions still require returning to original experiments |
 | Penn et al., 2017 (Penn et al., 2017, Nature) | Receptor surface anchoring, slices, and behavior | Supported the importance of AMPA receptor lateral surface diffusion for some LTP and contextual learning | Does not mean all synapses and all LTP induction methods depend only on lateral diffusion |
 | Zhou et al., 2018 (Zhou et al., 2018, Nat Neurosci) | Endogenous C-terminal exchange genetic model | Supported important roles of GluA1/GluA2 C-termini in different directions of synaptic plasticity | Differences from molecular replacement studies suggest endogenous expression context and experimental design can change conclusions |
 | Hansen et al., 2021 (Hansen et al., 2021, Pharmacol Rev) | Authoritative comprehensive review | Systematically organized the structure, function, and pharmacology of ionotropic glutamate receptors | Useful for checking standard mechanisms and terminology, but does not replace disease- or brain-region-specific original research |
-| Gugustea & Jia, 2021 (Gugustea & Jia, 2021, Neuropharmacology) | Review of genetic models | Summarized effects of various AMPA subunit genetic manipulations on CA1 LTP/LTD | Emphasizes multiple forms of LTP/LTD; a single genetic result should not generalize to all plasticity |
+| Gugustea & Jia, 2021 (Gugustea & Jia, 2021, Neuropharmacology) | Review of genetic models | Summarized effects of various AMPA subunit genetic manipulations on [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/CA1\|CA1]] LTP/LTD | Emphasizes multiple forms of LTP/LTD; a single genetic result should not generalize to all plasticity |
 | Fang & Gouaux, 2026 (Fang & Gouaux, 2026, Sci Adv) | Native complex cryo-EM | Resolved multiple TARP/CNIH/SynDIG4 combinations in mouse-brain-derived AMPA receptors | Recent structural evidence; precise proportions across brain regions and purification conditions require more study |
 | Bowie et al., 2026 (Bowie et al., 2026, Nat Rev Neurosci) | Recent review | Integrated AMPA receptor assembly, RNA processing, auxiliary proteins, development, and synaptic diversity | Suitable as a current overview; specific mechanisms still need verification at the original-research level |
 | EMA Fycompa product information, updated 2026 (European Medicines Agency) | Regulatory material | Confirmed perampanel's AMPA receptor antagonist pharmacology and clinical indications | Clinical efficacy alone cannot prove that a given epilepsy type is caused by a single AMPA receptor abnormality |
@@ -245,7 +250,7 @@ AMPA receptor antagonists can reduce excitatory transmission, and perampanel has
 
 ## Related Nodes
 
-- Glutamate
+- [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/Glutamate|Glutamate]]
 - Ionotropic glutamate receptors
 - NMDA receptor
 - Kainate receptor
@@ -260,7 +265,7 @@ AMPA receptor antagonists can reduce excitatory transmission, and perampanel has
 - CNIH2 / CNIH3
 - SynDIG4
 - PSD-95
-- CaMKII
+- [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/CaMKII|CaMKII]]
 - Long-term potentiation (LTP)
 - Long-term depression (LTD)
 - Synaptic plasticity
@@ -281,20 +286,20 @@ AMPA receptor antagonists can reduce excitatory transmission, and perampanel has
 | (Burnashev et al., 1992, Neuron) | Burnashev N, Monyer H, Seeburg PH, Sakmann B. (1992). Divalent ion permeability of AMPA receptor channels is dominated by the edited form of a single subunit | Neuron 8:189–198 | [Original source](https://doi.org/10.1016/0896-6273\(92\)90120-3) | Original research | GluA2 Q/R editing and divalent ion permeability |
 | (Higuchi et al., 1993, Cell) | Higuchi M, Single FN, Köhler M, Sommer B, Sprengel R, Seeburg PH. (1993). RNA editing of AMPA receptor subunit GluR-B: a base-paired intron-exon structure determines position and efficiency | Cell 75:1361–1370 | [Original source](https://doi.org/10.1016/0092-8674\(93\)90622-W) | Original research | Q/R site RNA editing mechanism |
 | (Lomeli et al., 1994, Science) | Lomeli H, Mosbacher J, Melcher T, et al. (1994). Control of kinetic properties of AMPA receptor channels by nuclear RNA editing | Science 266:1709–1713 | [Original source](https://doi.org/10.1126/science.7992055) | Original research | R/G RNA editing and recovery kinetics |
-| (Zamanillo et al., 1999, Science) | Zamanillo D, Sprengel R, Hvalby O, et al. (1999). Importance of AMPA receptors for hippocampal synaptic plasticity but not for spatial learning | Science 284:1805–1811 | [Original source](https://doi.org/10.1126/science.284.5421.1805) | Original research | GluA1 deletion, CA1 LTP, and behavioral boundaries |
+| (Zamanillo et al., 1999, Science) | Zamanillo D, Sprengel R, Hvalby O, et al. (1999). Importance of AMPA receptors for hippocampal synaptic plasticity but not for spatial learning | Science 284:1805–1811 | [Original source](https://doi.org/10.1126/science.284.5421.1805) | Original research | GluA1 deletion, [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/CA1\|CA1]] LTP, and behavioral boundaries |
 | (Chen et al., 2000, Nature) | Chen L, Chetkovich DM, Petralia RS, et al. (2000). Stargazin regulates synaptic targeting of AMPA receptors by two distinct mechanisms | Nature 408:936–943 | [Original source](https://doi.org/10.1038/35050030) | Original research | TARP/stargazin, surface trafficking, and synaptic localization |
-| (Hayashi et al., 2000, Science) | Hayashi Y, Shi SH, Esteban JA, Piccini A, Poncer JC, Malinow R. (2000). Driving AMPA receptors into synapses by LTP and CaMKII: requirement for GluR1 and PDZ domain interaction | Science 287:2262–2267 | [Original source](https://doi.org/10.1126/science.287.5461.2262) | Original research | Activity-dependent synaptic trafficking |
+| (Hayashi et al., 2000, Science) | Hayashi Y, Shi SH, Esteban JA, Piccini A, Poncer JC, Malinow R. (2000). Driving AMPA receptors into synapses by LTP and [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/CaMKII\|CaMKII]]: requirement for GluR1 and PDZ domain interaction | Science 287:2262–2267 | [Original source](https://doi.org/10.1126/science.287.5461.2262) | Original research | Activity-dependent synaptic trafficking |
 | (Higuchi et al., 2000, Nature) | Higuchi M, Maas S, Single FN, et al. (2000). Point mutation in an AMPA receptor gene rescues lethality in mice deficient in the RNA-editing enzyme ADAR2 | Nature 406:78–81 | [Original source](https://doi.org/10.1038/35017558) | Original genetic research | Physiological importance of ADAR2 and GluA2 Q/R editing |
 | (Lee et al., 2003, Cell) | Lee HK, Takamiya K, Han JS, et al. (2003). Phosphorylation of the AMPA receptor GluR1 subunit is required for synaptic plasticity and retention of spatial memory | Cell 112:631–643 | [Original source](https://doi.org/10.1016/S0092-8674\(03\)00122-3) | Original genetic research | GluA1 phosphorylation, LTP/LTD, and memory |
 | (Sobolevsky et al., 2009, Nature) | Sobolevsky AI, Rosconi MP, Gouaux E. (2009). X-ray structure, symmetry and mechanism of an AMPA-subtype glutamate receptor | Nature 462:745–756 | [Original source](https://doi.org/10.1038/nature08624) | Original structural research | Complete GluA2 structure and overall architecture |
 | (Kim et al., 2010, J Neurosci) | Kim KS, Yan D, Tomita S. (2010). Assembly and stoichiometry of the AMPA receptor and transmembrane AMPA receptor regulatory protein complex | J Neurosci 30:1064–1072 | [Original source](https://doi.org/10.1523/JNEUROSCI.3909-09.2010) | Original research | AMPAR–TARP stoichiometry |
 | (Granger et al., 2013, Nature) | Granger AJ, Shi Y, Lu W, Cerpas M, Nicoll RA. (2013). LTP requires a reserve pool of glutamate receptors independent of subunit type | Nature 493:495–500 | [Original source](https://doi.org/10.1038/nature11775) | Original research | Qualification of the absolute-requirement model for the GluA1 C-terminus |
 | (Zhao et al., 2016, Nature) | Zhao Y, Chen S, Yoshioka C, Baconguis I, Gouaux E. (2016). Architecture of fully occupied GluA2 AMPA receptor–TARP complex elucidated by cryo-EM | Nature 536:108–111 | [Original source](https://doi.org/10.1038/nature18961) | Original structural research | GluA2–TARP γ2 complex structure |
-| (Greger et al., 2017, Neuron) | Greger IH, Watson JF, Cull-Candy SG. (2017). Structural and Functional Architecture of AMPA-Type Glutamate Receptors and Their Auxiliary Proteins | Neuron 94:713–730 | [Original source](https://doi.org/10.1016/j.neuron.2017.04.009) | Comprehensive review | Structure, assembly, gating, and auxiliary proteins |
+| (Greger et al., 2017, Neuron) | Greger IH, Watson JF, Cull-Candy SG. (2017). Structural and Functional Architecture of AMPA-Type [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/Glutamate\|Glutamate]] Receptors and Their Auxiliary Proteins | Neuron 94:713–730 | [Original source](https://doi.org/10.1016/j.neuron.2017.04.009) | Comprehensive review | Structure, assembly, gating, and auxiliary proteins |
 | (Penn et al., 2017, Nature) | Penn AC, Zhang CL, Georges F, et al. (2017). Hippocampal LTP and contextual learning require surface diffusion of AMPA receptors | Nature 549:384–388 | [Original source](https://doi.org/10.1038/nature23658) | Original research | Lateral surface diffusion, LTP, and behavior |
 | (Zhou et al., 2018, Nat Neurosci) | Zhou Z, Liu A, Xia S, et al. (2018). The C-terminal tails of endogenous GluA1 and GluA2 differentially contribute to hippocampal synaptic plasticity and learning | Nat Neurosci 21:50–62 | [Original source](https://doi.org/10.1038/s41593-017-0030-z) | Original genetic research | Endogenous GluA1/GluA2 C-termini and LTP/LTD |
 | (Gugustea & Jia, 2021, Neuropharmacology) | Gugustea R, Jia Z. (2021). Genetic manipulations of AMPA glutamate receptors in hippocampal synaptic plasticity | Neuropharmacology 194:108630 | [Original source](https://doi.org/10.1016/j.neuropharm.2021.108630) | Review | Genetic models, different forms of LTP/LTD |
-| (Hansen et al., 2021, Pharmacol Rev) | Hansen KB, Wollmuth LP, Bowie D, et al. (2021). Structure, Function, and Pharmacology of Glutamate Receptor Ion Channels | Pharmacol Rev 73:298–487 | [Original source](https://doi.org/10.1124/pharmrev.120.000131) | Authoritative comprehensive review | Standard iGluR structure, function, and pharmacology |
+| (Hansen et al., 2021, Pharmacol Rev) | Hansen KB, Wollmuth LP, Bowie D, et al. (2021). Structure, Function, and Pharmacology of [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/Glutamate\|Glutamate]] Receptor Ion Channels | Pharmacol Rev 73:298–487 | [Original source](https://doi.org/10.1124/pharmrev.120.000131) | Authoritative comprehensive review | Standard iGluR structure, function, and pharmacology |
 | (Bowie et al., 2026, Nat Rev Neurosci) | Bowie D, Wang X-T, Miguez-Cabello F, Perozzo AM. (2026). The AMPA receptor life cycle: assembly, regulation and synaptic diversity | Nat Rev Neurosci 27:551–570 | [Original source](https://doi.org/10.1038/s41583-026-01055-z) | Recent comprehensive review | Assembly, RNA processing, development, auxiliary proteins, and synaptic diversity |
 | (Fang & Gouaux, 2026, Sci Adv) | Fang C, Gouaux E. (2026). Native AMPA receptor architecture reveals SynDIG4 engagement and auxiliary subunit heterogeneity | Sci Adv 12:eaee7973 | [Original source](https://doi.org/10.1126/sciadv.aee7973) | Recent original structural research | Native AMPAR auxiliary protein heterogeneity |
 | (European Medicines Agency) | European Medicines Agency (publication year pending manual verification). Fycompa (perampanel): EPAR Product Information / Medicine Overview | product information updated 2026 | [Original source](https://www.ema.europa.eu/en/medicines/human/EPAR/fycompa) | Regulatory material | Perampanel pharmacology and approved uses |

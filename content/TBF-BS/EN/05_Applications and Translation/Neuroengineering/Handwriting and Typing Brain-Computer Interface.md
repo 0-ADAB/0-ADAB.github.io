@@ -1,17 +1,22 @@
 ---
 publish: true
+type: application
+title: "Handwriting and Typing Brain-Computer Interface"
+axis: Applications and Translation
+category: "Neuroengineering"
+core: false
+description: "By detecting and decoding brain activity related to attempted handwriting, finger typing, or text selection, the communicative intentions of people with severe motor disabilities are converted into editable text; different technical approaches still differ considerably in clinical maturity."
 aliases:
   - Brain-to-Text Interface
   - BCI Typing
   - Imagined Handwriting Brain-Computer Interface
   - handwriting BCI
   - brain-to-text interface
-title: Handwriting and Typing Brain-Computer Interface
-description: By detecting and decoding brain activity related to attempted handwriting, finger typing, or text selection, the communicative intentions of people with severe motor disabilities are converted into editable text; different technical approaches still differ considerably in clinical maturity.
-created: 2026-11-29T04:42:38.365Z
 tags:
   - Type/Application
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Handwriting and Typing Brain-Computer Interface
@@ -228,7 +233,7 @@ A 2024 systematic review of patient preferences noted that the speeds and accura
 | (Jude et al., 2026, Nat Neurosci) | Jude, J. J. et al. (2026). Restoring rapid natural bimanual typing with a neuroprosthesis after paralysis. _Nat Neurosci_, 29, 2613–2622. | [Original entry/Official entry](https://doi.org/10.1038/s41593-026-02218-y) | QWERTY typing from finger intentions in two participants with paralysis | Fastest 110 characters/min, 22 words/min, word error rate 1.6% after language-model enhancement; the best score is not a group average |
 | (Card et al., 2026, Nat Med) | Card, N. S. et al. (2026). Long-term independent use of an intracortical brain–computer interface for speech and cursor control. _Nat Med_, 32, 2504–2510. | [Original entry/Official entry](https://doi.org/10.1038/s41591-026-04414-6) | Single-person long-term home use and computer operation | 19 months and more than 3800 hours of independent home use demonstrate practical feasibility; the core system was speech text and cursor, not a replication trial of QWERTY input |
 | (Qi, 2026, Nat Rev Neurosci) | Qi, Y. (2026). High-performance handwriting brain–computer interfaces. _Nat Rev Neurosci_, 27, 731 (published online 2026-09-14, November issue). | [Original entry/Official entry](https://doi.org/10.1038/s41583-026-01082-w) | Journal Club academic short commentary | Reviews historical milestones in handwriting decoding; **not a new original clinical trial or independent replication** |
-| (FDA, 2021, Guidance) | U.S. Food and Drug Administration (2021). _Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation: Non-clinical Testing and Clinical Considerations_ (Final Guidance). | [Original entry/Official entry](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing) | Official regulatory guidance | Explains non-clinical and design requirements for IDE feasibility/pivotal clinical studies; **neither guidance nor an IDE means the product is approved for commercial sale** |
+| (FDA, 2021, Guidance) | U.S. Food and Drug Administration (2021). _Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation: Non-clinical Testing and Clinical Considerations_ (Final Guidance). | [Original entry/Official entry](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing) | Official regulatory guidance | Explains non-clinical and design requirements for IDE feasibility/pivotal clinical studies; **neither guidance nor an IDE means the product is approved for commercial sale** |
 | (BrainGate2, 2026, ClinicalTrials.gov) | BrainGate2 Study (NCT00912041). _Feasibility Study of an Intracortical Neural Interface System for Persons With Tetraplegia_. Clinical trial registration (accessible in 2026; status and dates may change). | [Original entry/Official entry](https://clinicaltrials.gov/study/NCT00912041) | Clinical trial registration record | Entry for verifying study subjects, sites, and feasibility design; registration status does not equate to product efficacy or marketing approval |
 | (Goering et al., 2021, Neuroethics) | Goering, S. et al. (2021). Recommendations for Responsible Development and Application of Neurotechnologies. _Neuroethics_, 14, 365–386. | [Original entry/Official entry](https://doi.org/10.1007/s12152-021-09468-6) | Interdisciplinary ethical recommendations | Sets out principles of user involvement, privacy, autonomy, equity, etc.; not binding law, not proof of treatment efficacy |
 | (UNESCO, 2025, Recommendation) | UNESCO (2025). _Recommendation on the Ethics of Neurotechnology_ (adopted at the 43rd General Conference). | [Original entry/Official entry](https://www.unesco.org/en/node/86248) | Ethical normative document of an international organization | Global ethical principles and governance directions; implementation and legal force depend on national systems and cannot be regarded as uniform domestic law |

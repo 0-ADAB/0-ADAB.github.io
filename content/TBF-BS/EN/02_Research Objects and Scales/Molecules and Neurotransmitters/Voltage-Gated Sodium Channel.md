@@ -1,17 +1,22 @@
 ---
 publish: true
+type: concept
+title: "Voltage-Gated Sodium Channel"
+axis: Research Objects and Scales
+category: "Molecules and Neurotransmitters"
+core: false
+description: "Voltage-gated sodium channels are a class of selective cation channels that open rapidly upon membrane depolarization; they mediate the initiation and propagation of action potentials in excitable cells such as neurons and muscle, and participate in various inherited channelopathies."
 aliases:
   - Voltage-Dependent Sodium Channel
   - Nav Channel
   - NaV Channel
   - voltage-gated sodium channels
   - VGSC
-title: Voltage-Gated Sodium Channel
-description: Voltage-gated sodium channels are a class of selective cation channels that open rapidly upon membrane depolarization; they mediate the initiation and propagation of action potentials in excitable cells such as neurons and muscle, and participate in various inherited channelopathies.
-created: 2026-11-28T19:48:23.771Z
 tags:
   - Type/Concept
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Voltage-Gated Sodium Channel
@@ -123,7 +128,7 @@ The **pore-forming α subunit** of a typical mammalian NaV is a large polypeptid
 - **"One cryo-EM conformation is the only state of normal physiological gating" does not hold.** The 2024 truncated NaVEh slow-inactivation structure (Chen et al., 2024, Nat Commun) and the 2026 human Nav1.5 intermediate state (Biswas et al., 2026, Nat Commun) must be understood within limits of construct, membrane-mimetic environment, detergent, applied voltage, and functional readout.
 - **"All SCN variants are pathogenic or a single GoF/LoF label can guide medication" does not hold.** One must distinguish pathogenicity classification (genetics), channel gating changes (biophysics), cell firing (cellular physiology), and drug efficacy (clinical evidence); individual treatment cannot be derived without patient-specific data. (Ben-Shalom et al., 2017, Biol Psychiatry; Richards et al., 2015, Genet Med; Akbari et al., 2024, iScience)
 - **Region/development extrapolation:** Giant squid axon experiments, bacterial NavAb, human heterologous expression cells, rodent brain slices, patient genetics, and human randomized trials address causal questions at different levels; "holds in one model" cannot be rewritten as "holds in all human neurons."
-- **Reproducibility of recent literature:** The 2025–2026 Nav1.5 structural advances are worth including but were published recently and should not be marked as having years of full independent laboratory replication. Larger in situ functional datasets should continue to be verified. (Biswas et al., 2025, PNAS; Biswas et al., 2026, Nat Commun)
+- **[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] of recent literature:** The 2025–2026 Nav1.5 structural advances are worth including but were published recently and should not be marked as having years of full independent laboratory replication. Larger in situ functional datasets should continue to be verified. (Biswas et al., 2025, PNAS; Biswas et al., 2026, Nat Commun)
 - \*\* artificial to-check:\*\* Whether the current Vault already has canonical nodes such as NaV/SCN1A, whether separate nodes should be created for Nav1.7 and Nav1.8, and whether newer long-term indication clinical results for pain exist; this draft does not claim to have completed a systematic review covering all genetic diseases and all drug trials.
 
 ## Related Nodes
@@ -156,7 +161,7 @@ The **pore-forming α subunit** of a typical mammalian NaV is a large polypeptid
 
 | In-text citation | Authors, year, and paper title | Journal / volume/pages | DOI / permanent entry | Evidence nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
-| (Raman & Bean, 1997, J Neurosci) | Raman IM, Bean BP (1997). Resurgent Sodium Current and Action Potential Formation in Dissociated Cerebellar Purkinje Neurons | J Neurosci 17:4517–4526 | [Original entry](https://doi.org/10.1523/JNEUROSCI.17-12-04517.1997) | Original neuronal electrophysiology; **evidence support and limitations:** resurgent sodium current in cerebellar Purkinje neurons and its relation to high-frequency firing. | — |
+| (Raman & Bean, 1997, J Neurosci) | Raman IM, Bean BP (1997). Resurgent Sodium Current and [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Action Potential\|Action Potential]] Formation in Dissociated Cerebellar Purkinje Neurons | J Neurosci 17:4517–4526 | [Original entry](https://doi.org/10.1523/JNEUROSCI.17-12-04517.1997) | Original neuronal electrophysiology; **evidence support and limitations:** resurgent sodium current in cerebellar Purkinje neurons and its relation to high-frequency firing. | — |
 | (Zhou et al., 1998, J Cell Biol) | Zhou D, et al. (1998). AnkyrinG is required for clustering of voltage-gated Na channels at axon initial segments and for normal action potential firing | J Cell Biol 143:1295–1304 | [Original entry](https://doi.org/10.1083/jcb.143.5.1295) | Original cell localization and genetic intervention; **evidence support and limitations:** importance of Ankyrin-G for sodium channel clustering at the axon initial segment. | — |
 | (Grieco et al., 2005, Neuron) | Grieco TM, et al. (2005). Open-channel block by the cytoplasmic tail of sodium channel beta4 as a mechanism for resurgent sodium current | Neuron 45:233–244 | [Original entry](https://doi.org/10.1016/j.neuron.2004.12.035) | Original biophysics and multiple interventions; **evidence support and limitations:** β4 intracellular tail can form an open-channel block/unblock mechanism; cannot be generalized as the sole mechanism of all resurgent currents. | — |
 | (Kole et al., 2008, Nat Neurosci) | Kole MHP, et al. (2008). Action potential generation requires a high sodium channel density in the axon initial segment | Nat Neurosci 11:178–186 | [Original entry](https://doi.org/10.1038/nn2040) | Original patch clamp, staining, imaging, and modeling; **evidence support and limitations:** high sodium channel density in the cortical pyramidal cell AIS and action potential initiation. | — |

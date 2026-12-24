@@ -1,14 +1,19 @@
 ---
 publish: true
+type: concept
+title: "Publication Bias"
+axis: Evidence and Reasoning
+category: "Evidence Quality"
+core: false
+description: "The significance, direction, or effect size of research results influences the probability that a study is published and retrievable, so that the visible evidence is not representative of all studies completed and evidence syntheses may be distorted."
 aliases:
-  - Publication Bias
-  - Publication bias
-title: Publication Bias
-description: The significance, direction, or effect size of research results influences the probability that a study is published and retrievable, so that the visible evidence is not representative of all studies completed and evidence syntheses may be distorted.
-created: 2026-11-29T04:28:23.327Z
+  - "Publication Bias"
+  - "Publication bias"
 tags:
   - Type/Concept
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Publication Bias
@@ -124,7 +129,7 @@ Recent work has, on one hand, modeled **selective outcome reporting** separately
 5. **Conduct sensitivity analyses under multiple assumptions:** use selection models, Trim-and-Fill, PET–PEESE, MAN, etc. as appropriate; report the assumptions, sample conditions, and whether conclusions change under each, rather than publishing only the "most favorable" adjusted value (Mathur, 2024, BMJ).
 6. **Assess and report:** use ROB-ME to judge the risk of bias from missing evidence for a specific synthesis result; where appropriate incorporate it into the GRADE evidence-certainty discussion, and report the process and information that could not be obtained transparently according to PRISMA (Guyatt et al., 2011, J Clin Epidemiol; Page et al., 2021, BMJ; Page et al., 2023, BMJ).
 
-**Reproducibility cannot rely on a single statement that "the software test passed".** It is advisable to save the full search strings and dates, registration–publication pairing tables, exclusion reasons, item-by-item lists of missing results, effect metrics and standard errors used, models and hyperparameters, statistical code, sensitivity-analysis conditions, and handling of within-study dependence; model reanalysis and evidence that genuinely recovers unpublished results should be recorded in separate columns.
+**[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] cannot rely on a single statement that "the software test passed".** It is advisable to save the full search strings and dates, registration–publication pairing tables, exclusion reasons, item-by-item lists of missing results, effect metrics and standard errors used, models and hyperparameters, statistical code, sensitivity-analysis conditions, and handling of within-study dependence; model reanalysis and evidence that genuinely recovers unpublished results should be recorded in separate columns.
 
 ## Currently Relatively Stable Understandings
 
@@ -145,7 +150,7 @@ Recent work has, on one hand, modeled **selective outcome reporting** separately
 
 **"Null results should be published" does not mean "all null results are equally credible".** Methodological quality, power, measurement reliability, risk of bias, and theoretical relevance still require audit. Significant results from small studies may be inflated by the winner's curse, and nonsignificant results from low-power studies cannot directly confirm a null effect (Button et al., 2013, Nat Rev Neurosci).
 
-**RRs, preregistration, and open data are related but distinct.** Preregistration fixes a plan and improves traceability; Registered Reports provide a publication commitment of acceptance in principle before results exist; open data can help audit analyses. No single measure implemented alone is sufficient to prove that there was neither study attrition nor deviation from the plan, selective outcomes, or quality problems (Chambers, 2013, Cortex; Munafò et al., 2017, Nat Hum Behav; Allen & Mehler, 2019, PLoS Biol).
+**RRs, preregistration, and open data are related but distinct.** [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Preregistration|Preregistration]] fixes a plan and improves traceability; Registered Reports provide a publication commitment of acceptance in principle before results exist; open data can help audit analyses. No single measure implemented alone is sufficient to prove that there was neither study attrition nor deviation from the plan, selective outcomes, or quality problems (Chambers, 2013, Cortex; Munafò et al., 2017, Nat Hum Behav; Allen & Mehler, 2019, PLoS Biol).
 
 **Excess significant results are not the only fingerprint of missing studies.** If more significant results are observed than expected under power assumptions, this can serve as a combined warning about design, result selection, or publication selection; but the test alone cannot determine which stage caused the bias (Ioannidis & Trikalinos, 2007, Clin Trials; Tsilidis et al., 2013, PLoS Biol).
 
@@ -160,7 +165,7 @@ Recent work has, on one hand, modeled **selective outcome reporting** separately
 
 ## Related Nodes
 
-- **Evidence Quality candidates:** Reproducibility, selective result reporting, research bias, reporting bias, statistical power, effect-size inflation, significance bias, small-study effects, study heterogeneity.
+- **Evidence Quality candidates:** [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]], selective result reporting, research bias, reporting bias, statistical power, effect-size inflation, significance bias, small-study effects, study heterogeneity.
 - **Evidence synthesis and methods candidates:** Systematic review, meta-analysis, funnel plot, Egger test, Trim-and-Fill, selection models, sensitivity analysis, ROB-ME, GRADE, PRISMA, preregistration, Registered Reports.
 - **Possible overlaps with existing topics:** How the prefrontal cortex contributes to cognitive control, how synaptic strength undergoes long-term change, how synaptic vesicles achieve quantal release, serotonin, AMPA receptors; when discussing empirical conclusions on these topics, publication bias is an **evidence-quality review dimension**, not part of the mechanisms themselves.
 
@@ -178,7 +183,7 @@ The in-text citations in the table below consistently use `(Author et al., Year,
 | (Vevea & Hedges, 1995, Psychometrika) | Vevea JL, Hedges LV. A General Linear Model for Estimating Effect Size in the Presence of Publication Bias | Psychometrika 60:419–435 (1995) | [DOI](https://doi.org/10.1007/BF02294384) | Selection model | Sets weighted probabilities by significance; strong model assumptions |
 | (Stern & Simes, 1997, BMJ) | Stern JM, Simes RJ. Publication bias: evidence of delayed publication in a cohort study of clinical research projects | BMJ 315:640–645 (1997) | [DOI](https://doi.org/10.1136/bmj.315.7109.640) | Cohort follow-up | Results are associated with time to publication; not direct proof of permanent nonpublication |
 | (Egger et al., 1997, BMJ) | Egger M, Davey Smith G, Schneider M, Minder C. Bias in meta-analysis detected by a simple, graphical test | BMJ 315:629–634 (1997) | [DOI](https://doi.org/10.1136/bmj.315.7109.629) | Regression test and application | Tests study-size association; does not diagnose publication bias on its own |
-| (Duval & Tweedie, 2000, Biometrics) | Duval S, Tweedie R. Trim and Fill: A Simple Funnel-Plot-Based Method of Testing and Adjusting for Publication Bias in Meta-Analysis | Biometrics 56:455–463 (2000) | [DOI](https://doi.org/10.1111/j.0006-341X.2000.00455.x) | Statistical model | Imputed studies are only a sensitivity analysis under symmetry assumptions |
+| (Duval & Tweedie, 2000, Biometrics) | Duval S, Tweedie R. Trim and Fill: A Simple Funnel-Plot-Based Method of Testing and Adjusting for Publication Bias in [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Meta-Analysis\|Meta-Analysis]] | Biometrics 56:455–463 (2000) | [DOI](https://doi.org/10.1111/j.0006-341X.2000.00455.x) | Statistical model | Imputed studies are only a sensitivity analysis under symmetry assumptions |
 | (Copas & Shi, 2000, Biostatistics) | Copas J, Shi JQ. Meta-analysis, funnel plots and sensitivity analysis | Biostatistics 1:247–262 (2000) | [DOI](https://doi.org/10.1093/biostatistics/1.3.247) | Selection model/sensitivity analysis | The true missingness process cannot be identified directly; explicit assumptions are needed |
 | (Chan et al., 2004, JAMA) | Chan AW, Hróbjartsson A, Haahr MT, Gøtzsche PC, Altman DG. Empirical Evidence for Selective Reporting of Outcomes in Randomized Trials: Comparison of Protocols to Published Articles | JAMA 291:2457–2465 (2004) | [DOI](https://doi.org/10.1001/jama.291.20.2457) | Original protocol-comparison study | Outcomes can remain missing even when a study is published, distinct from whole-study nonpublication |
 | (Ioannidis & Trikalinos, 2007, Clin Trials) | Ioannidis JPA, Trikalinos TA. An exploratory test for an excess of significant findings | Clin Trials 4:245–253 (2007) | [DOI](https://doi.org/10.1177/1740774507079441) | Excess-significance test | Excess significant results may be caused by reporting bias etc.; power estimates must be reasonable |
@@ -188,7 +193,7 @@ The in-text citations in the table below consistently use `(Author et al., Year,
 | (Sterne et al., 2011, BMJ) | Sterne JAC, Sutton AJ, Ioannidis JPA, et al. Recommendations for examining and interpreting funnel plot asymmetry in meta-analyses of randomised controlled trials | BMJ 343:d4002 (2011) | [DOI](https://doi.org/10.1136/bmj.d4002) | Methodological recommendation | Asymmetry has multiple explanations; at least about 10 studies is an empirical condition |
 | (Guyatt et al., 2011, J Clin Epidemiol) | Guyatt GH, Oxman AD, Montori V, et al. GRADE guidelines: 5. Rating the quality of evidence—publication bias | J Clin Epidemiol 64:1277–1282 (2011) | [DOI](https://doi.org/10.1016/j.jclinepi.2011.01.011) | GRADE evidence-assessment guideline | Publication bias can lower certainty of evidence; not causal experimental proof |
 | (Simmons et al., 2011, Psychol Sci) | Simmons JP, Nelson LD, Simonsohn U. False-Positive Psychology: Undisclosed Flexibility in Data Collection and Analysis Allows Presenting Anything as Significant | Psychol Sci 22:1359–1366 (2011) | [DOI](https://doi.org/10.1177/0956797611417632) | Simulation plus original experiment | Analytic flexibility increases false positives; not the nonpublication rate of complete papers |
-| (Dwan et al., 2013, PLoS One) | Dwan K, Gamble C, Williamson PR, Kirkham JJ. Systematic Review of the Empirical Evidence of Study Publication Bias and Outcome Reporting Bias—An Updated Review | PLoS One 8:e66844 (2013) | [DOI](https://doi.org/10.1371/journal.pone.0066844) | Methodological systematic review | Direct evidence for both whole-study and outcome-reporting selection; high heterogeneity |
+| (Dwan et al., 2013, PLoS One) | Dwan K, Gamble C, Williamson PR, Kirkham JJ. [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Systematic Review\|Systematic Review]] of the Empirical Evidence of Study Publication Bias and Outcome Reporting Bias—An Updated Review | PLoS One 8:e66844 (2013) | [DOI](https://doi.org/10.1371/journal.pone.0066844) | Methodological systematic review | Direct evidence for both whole-study and outcome-reporting selection; high heterogeneity |
 | (Button et al., 2013, Nat Rev Neurosci) | Button KS, Ioannidis JPA, Mokrysz C, et al. Power failure: why small sample size undermines the reliability of neuroscience | Nat Rev Neurosci 14:365–376 (2013) | [DOI](https://doi.org/10.1038/nrn3475) | Neuroscience methodological analysis | Low power and risk of inflated effects; not equivalent to detecting publication bias |
 | (Tsilidis et al., 2013, PLoS Biol) | Tsilidis KK, Panagiotou OA, Sena ES, et al. Evaluation of Excess Significance Bias in Animal Studies of Neurological Diseases | PLoS Biol 11:e1001609 (2013) | [DOI](https://doi.org/10.1371/journal.pbio.1001609) | Meta-research on animal studies of neurological disease | Unusually many significant results, but multiple design or reporting biases may be involved |
 | (Dechartres et al., 2013, BMJ) | Dechartres A, Trinquart L, Boutron I, Ravaud P. Influence of trial sample size on treatment effect estimates: meta-epidemiological study | BMJ 346:f2304 (2013) | [DOI](https://doi.org/10.1136/bmj.f2304) | Original meta-epidemiological study | Small trials often yield larger effect estimates, but the cause is not unique |
@@ -208,7 +213,7 @@ The in-text citations in the table below consistently use `(Author et al., Year,
 | (Mathur, 2024, BMJ) | Mathur MB. Assessing robustness to worst case publication bias using a simple subset meta-analysis | BMJ 384:e076851 (2024) | [Permanent entry](https://doi.org/10.1136/bmj-2023-076851) | Sensitivity-analysis method | Tests robustness to extreme selection using only nonpositive studies; not an estimate of actual bias |
 | (Page et al., 2024, Cochrane Handbook) | Page MJ, Higgins JPT, Sterne JAC. Chapter 13: Assessing risk of bias due to missing evidence in a meta-analysis | Cochrane Handbook v6.5, updated 2024-08 | [Permanent entry](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-13) | Authoritative methodological handbook | Seek missing evidence first; funnel plots are only an aid; not an empirical cohort |
 | (Nat Neurosci Editors, 2024, Nat Neurosci) | Nature Neuroscience Editors. Reducing publication bias with Registered Reports | Nat Neurosci 27:1635 (2024) | [Permanent entry](https://doi.org/10.1038/s41593-024-01762-9) | Journal editorial policy | Neuroscience journals adopting RRs; does not prove publication bias has disappeared |
-| (Saracini & Held, 2025, Stat Med) | Saracini AG, Held L. Addressing Outcome Reporting Bias in Meta-Analysis: A Selection Model Perspective | Stat Med 44:e70238 (2025) | [Permanent entry](https://doi.org/10.1002/sim.70238) | Recent statistical selection model | Focuses on outcome-level selective reporting in completed studies |
+| (Saracini & Held, 2025, Stat Med) | Saracini AG, Held L. Addressing Outcome Reporting Bias in [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Meta-Analysis\|Meta-Analysis]]: A Selection Model Perspective | Stat Med 44:e70238 (2025) | [Permanent entry](https://doi.org/10.1002/sim.70238) | Recent statistical selection model | Focuses on outcome-level selective reporting in completed studies |
 | (van Aert & van Assen, 2026, Psychon Bull Rev) | van Aert RCM, van Assen MALM. Correcting for publication bias in a meta-analysis with the p-uniform\* method | Psychon Bull Rev 33:article 102 (2026) | [Permanent entry](https://doi.org/10.3758/s13423-025-02812-4) | Recent statistical method/simulation | Includes nonsignificant effects and heterogeneity; needs cross-condition validation |
 | (Bartoš et al., 2026, Behav Res Methods) | Bartoš F, Maier M, Wagenmakers EJ. Robust Bayesian multilevel meta-analysis: Adjusting for publication bias in the presence of dependent effect sizes | Behav Res Methods 58:article 165 (2026) | [Permanent entry](https://doi.org/10.3758/s13428-026-03023-y) | Recent multilevel Bayesian model | Within-study effect-size dependence and model uncertainty; involves approximating assumptions |
 

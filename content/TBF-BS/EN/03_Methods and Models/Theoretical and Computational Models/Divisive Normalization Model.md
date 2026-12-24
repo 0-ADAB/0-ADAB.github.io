@@ -1,14 +1,20 @@
 ---
 publish: true
+type: method
+title: "Divisive Normalization Model"
+axis: Methods and Models
+category: "Theoretical and Computational Models"
+core: false
+description: "A computational framework that describes response gain, competition, and saturation in terms of a neuron's own drive relative to population activity; it can fit data across sensory systems and across attention and decision making, but cannot by itself prove the implementing circuit."
 aliases:
-  - Divisive normalization
-  - Divisive normalization of neural responses
-title: Divisive Normalization Model
-description: A computational framework that describes response gain, competition, and saturation in terms of a neuron's own drive relative to population activity; it can fit data across sensory systems and across attention and decision making, but cannot by itself prove the implementing circuit.
-created: 2026-11-29T03:55:43.731Z
+  - "Divisive normalization"
+  - "Divisive normalization"
+  - "Divisive normalization of neural responses"
 tags:
   - Type/Method
   - Layer/Observation
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Divisive Normalization Model
@@ -211,7 +217,7 @@ This comparison only illustrates the logic of "denominator competition": the tar
 | (Louie et al., 2013, PNAS) | Louie, K.; Khaw, M. W.; Glimcher, P. W. (2013). _Normalization is a general neural mechanism for context-dependent decision making._ | PNAS 110(15):6139–6144 | [10.1073/pnas.1217854110](https://doi.org/10.1073/pnas.1217854110) | Decision behavior plus computational model | Illustrated a normalization account of contextual decision making; cross-task causal generality remains to be tested. |
 | (Coen-Cagli et al., 2015, Nat Neurosci) | Coen-Cagli, R.; Kohn, A.; Schwartz, O. (2015). _Flexible gating of contextual influences in natural vision._ | Nat Neurosci 18(11):1648–1655 | [10.1038/nn.4128](https://doi.org/10.1038/nn.4128) | Natural-image electrophysiology plus model | In natural scenes, surround effects vary with statistical dependencies; simple fixed-pool models are insufficient. |
 | (Rubin et al., 2015, Neuron) | Rubin, D. B.; Van Hooser, S. D.; Miller, K. D. (2015). _The stabilized supralinear network: a unifying circuit motif underlying multi-input integration in sensory cortex._ | Neuron 85(2):402–417 | [10.1016/j.neuron.2014.12.026](https://doi.org/10.1016/j.neuron.2014.12.026) | Competing circuit theory | Stabilized supralinear networks can produce similar interactions; a testable mechanistic framework. |
-| (Sato et al., 2016, Nat Neurosci) | Sato, T. K.; Haider, B.; Häusser, M.; Carandini, M. (2016). _An excitatory basis for divisive normalization in visual cortex._ | Nat Neurosci 19(4):568–570 | [10.1038/nn.4249](https://doi.org/10.1038/nn.4249) | Optogenetics plus intracellular recording | In this experiment normalization was associated with reduced excitatory input; this cannot deny other inhibitory mechanisms. |
+| (Sato et al., 2016, Nat Neurosci) | Sato, T. K.; Haider, B.; Häusser, M.; Carandini, M. (2016). _An excitatory basis for divisive normalization in visual cortex._ | Nat Neurosci 19(4):568–570 | [10.1038/nn.4249](https://doi.org/10.1038/nn.4249) | [[TBF-BS/EN/03_Methods and Models/Causal Interventions/Optogenetics\|Optogenetics]] plus intracellular recording | In this experiment normalization was associated with reduced excitatory input; this cannot deny other inhibitory mechanisms. |
 | (Ni & Maunsell, 2017, J Neurophysiol) | Ni, A. M.; Maunsell, J. H. R. (2017). _Spatially tuned normalization explains attention modulation variance within neurons._ | J Neurophysiol 118(3):1903–1913 | [10.1152/jn.00218.2017](https://doi.org/10.1152/jn.00218.2017) | Attentional electrophysiology plus model | Emphasized spatial heterogeneity of the normalization pool; did not provide a unified set of spatial weights. |
 | (Park & Huber, 2022, eLife) | Park, J.; Huber, D. E. (2022). _A visual sense of number emerges from divisive normalization in a simple center-surround convolutional network._ | eLife 11:e80990 | [10.7554/eLife.80990](https://doi.org/10.7554/eLife.80990) | Computational model/behavioral correlation | Number sense can emerge from a normalization filtering network; does not prove that dedicated number neurons do not exist. |
 | (Croteau et al., 2024, Cereb Cortex) | Croteau, J.; Fornaciai, M.; Huber, D. E.; Park, J. (2024). _The divisive normalization model of visual number sense: model predictions and experimental confirmation._ | Cereb Cortex 34(10):bhae418 | [10.1093/cercor/bhae418](https://doi.org/10.1093/cercor/bhae418) | Psychophysics plus EEG plus model | Verified temporal predictions of a number-sense model for different stimulus attributes; EEG is not direct microcircuit evidence. |

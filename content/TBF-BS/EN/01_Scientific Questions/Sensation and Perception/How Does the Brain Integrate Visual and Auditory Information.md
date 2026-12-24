@@ -37,7 +37,7 @@ The question has research value at three levels. First, it is a paradigmatic cas
 **Content outside this problem:**
 
 - Crossmodal plasticity after sensory deprivation (e.g., visual cortex taking over auditory functions in blindness), which is a different problem themed on experience-dependent reorganization.
-- Derivation and model comparison of the statistical principles of multisensory integration themselves, handled specifically by the sister node "What Statistical Principles Does Multisensory Integration Follow"; this page cites its conclusive framework only where necessary (Ernst & Banks, 2002, Nature; Alais et al., 2004, Curr Biol).
+- Derivation and model comparison of the statistical principles of multisensory integration themselves, handled specifically by the sister node "[[TBF-BS/EN/01_Scientific Questions/Sensation and Perception/What Statistical Principles Does Multisensory Integration Follow|What Statistical Principles Does Multisensory Integration Follow]]"; this page cites its conclusive framework only where necessary (Ernst & Banks, 2002, Nature; Alais et al., 2004, Curr Biol).
 - Integration involving touch, vestibular sensation, or olfaction; the full account of early development in infants and young children (mentioned only where temporal-window development is at issue).
 
 **Operational definition:** "Integration" is said to occur if and only if a dual-channel stimulus elicits behavioral or neural responses that deviate significantly from the prediction of independent addition of the two single-channel responses (faster reaction times, higher accuracy, supersadditive neural responses, or systematic illusions).
@@ -97,9 +97,9 @@ Layered by strength of evidence, the following can currently be stated with reas
 ## Related Nodes
 
 - [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]]—the basis on which this page registers effect-parameter drift, pitfalls of quantification criteria, and negative results.
-- What Statistical Principles Does Multisensory Integration Follow (sister node in the same axis and category, handling the mathematical framework of maximum likelihood and Bayesian integration).
-- Does Perception Depend on Prediction Error, How Do Top-Down Expectations Shape Perception (same axis and same category; crossmodal expectation connects to the anticipatory-structure evidence of this chapter).
-- How Does the Visual Cortex Construct Object Constancy (same axis and same category; integration problems internal to the visual pathway).
+- [[TBF-BS/EN/01_Scientific Questions/Sensation and Perception/What Statistical Principles Does Multisensory Integration Follow|What Statistical Principles Does Multisensory Integration Follow]] (sister node in the same axis and category, handling the mathematical framework of maximum likelihood and Bayesian integration).
+- [[TBF-BS/EN/01_Scientific Questions/Sensation and Perception/Does Perception Depend on Prediction Error|Does Perception Depend on Prediction Error]], [[TBF-BS/EN/01_Scientific Questions/Sensation and Perception/How Do Top-Down Expectations Shape Perception|How Do Top-Down Expectations Shape Perception]] (same axis and same category; crossmodal expectation connects to the anticipatory-structure evidence of this chapter).
+- [[TBF-BS/EN/01_Scientific Questions/Sensation and Perception/How Does the Visual Cortex Construct Object Constancy|How Does the Visual Cortex Construct Object Constancy]] (same axis and same category; integration problems internal to the visual pathway).
 
 ## Key Literature and Resources
 

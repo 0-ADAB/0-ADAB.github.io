@@ -1,15 +1,20 @@
 ---
 publish: true
+type: question
+title: "How Does Attention Change Sensory Information Processing"
+axis: "Scientific Question"
+category: "Higher Cognition and Social Behavior"
+core: false
+description: "Attention redistributes the processing priority of sensory information through mechanisms such as target selection, response gain and normalization, population covariance and temporal coordination, and thalamo-cortical and frontoparietal feedback; its direction and functional effects depend on the task, stimulus competition, and sensory modality."
 aliases:
   - Effects of Attention on Sensory Processing
   - How Attention Modulates Sensory Coding
   - Attentional modulation of sensory processing
-title: How Does Attention Change Sensory Information Processing
-description: Attention redistributes the processing priority of sensory information through mechanisms such as target selection, response gain and normalization, population covariance and temporal coordination, and thalamo-cortical and frontoparietal feedback; its direction and functional effects depend on the task, stimulus competition, and sensory modality.
-created: 2026-11-28T19:30:19.374Z
 tags:
   - Type/Scientific Question
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # How Does Attention Change Sensory Information Processing
@@ -108,7 +113,7 @@ For an equal-variance Gaussian signal-detection model, discriminability can be e
 
 **Feedforward and feedback in parallel.** Multi-area recordings in frontoparietal networks find that the relative timing of activity transmission can differ between goal-directed search and salience-driven selection. A 2023 laminar recording study in macaque V4 further indicated that "color singleton pop-out" can first show target–distractor differences in the early layers receiving feedforward input in V4, so **a conspicuously salient stimulus need not wait for frontal feedback before becoming prioritized information** (Buschman & Miller, 2007, Science; Westerberg et al., 2023, Nat Commun).
 
-**Thalamus/superior colliculus and readout.** Pulvinar phase coupling relates to attentional demand; monkey LGN–V1 stimulus–recording experiments also find that attention can increase the efficacy of thalamic input in driving cortical responses (Briggs et al., 2013, Nature); more crucially, reversible inactivation of the superior colliculus impairs covert perceptual selection under interference while some classic attentional modulation in visual cortex remains. This directly refutes the strong version of the hypothesis that "the appearance of V4 gain is sufficient to guarantee normal attentional behavior" (Lovejoy & Krauzlis, 2010, Nat Neurosci; Saalmann et al., 2012, Science; Zénon & Krauzlis, 2012, Nature).
+**[[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Thalamus|Thalamus]]/superior colliculus and readout.** Pulvinar phase coupling relates to attentional demand; monkey LGN–V1 stimulus–recording experiments also find that attention can increase the efficacy of thalamic input in driving cortical responses (Briggs et al., 2013, Nature); more crucially, reversible inactivation of the superior colliculus impairs covert perceptual selection under interference while some classic attentional modulation in visual cortex remains. This directly refutes the strong version of the hypothesis that "the appearance of V4 gain is sufficient to guarantee normal attentional behavior" (Lovejoy & Krauzlis, 2010, Nat Neurosci; Saalmann et al., 2012, Science; Zénon & Krauzlis, 2012, Nature).
 
 **Recent extension.** A 2026 rat cross visual–auditory experiment reported that some noncholinergic basal forebrain cells show shared responses to the currently attended target, suggesting an intermodal integration node; this is mainly a single-study recording and should not be described as having located the causal core of all cross-modal selection (Liu & Lin, 2026, Sci Adv).
 
@@ -169,7 +174,7 @@ For an equal-variance Gaussian signal-detection model, discriminability can be e
 | **Multi-stimulus competition and sensory gain** | V4, V2, MT studies across multiple labs support conditional response selection (Moran & Desimone, 1985, Science; Reynolds et al., 1999, J Neurosci; McAdams & Maunsell, 1999, J Neurosci; Treue & Martínez Trujillo, 1999, Nature) | Stimulus number, attention field, and sampled neuron classes differ across tasks; not same-protocol replication |
 | **Perceptual improvement and subjective appearance** | Visual behavioral and fMRI studies show behavioral and preparatory visual representation changes at prioritized locations (Carrasco et al., 2004, Nat Neurosci; Tünçok et al., 2025, Nat Commun) | Subjective reports and decision criteria can change; BOLD is not equivalent to sensory quality |
 | **Population decorrelation and its counterexamples** | 2009 multi-lab observations of correlation decreases; 2014/2017 results reveal pair-choice direction and normalization conditions (Cohen & Maunsell, 2009, Nat Neurosci; Mitchell et al., 2009, Neuron; Ruff & Cohen, 2014, Nat Neurosci; Verhoef & Maunsell, 2017, Nat Neurosci) | New results revise the "always decreases" prediction; should not be miswritten as all early papers overturned |
-| **Causal intervention in brain regions** | FEF stimulation changes V4; SC inactivation impairs selection; human FEF TMS changes rhythmic coupling (Moore & Armstrong, 2003, Nature; Zénon & Krauzlis, 2012, Nature; Trajkovic et al., 2025, PLoS Biol) | Microstimulation, inactivation, and TMS differ in scope; only selective controls can interpret local necessity |
+| **Causal intervention in brain regions** | FEF stimulation changes V4; SC inactivation impairs selection; human FEF TMS changes rhythmic coupling (Moore & Armstrong, 2003, Nature; Zénon & Krauzlis, 2012, Nature; Trajkovic et al., 2025, PLoS Biol) | [[TBF-BS/EN/03_Methods and Models/Causal Interventions/Microstimulation\|Microstimulation]], inactivation, and TMS differ in scope; only selective controls can interpret local necessity |
 | **Rhythms and information gating** | Scalp alpha, V4 gamma, rhythmic stimulation, and rhythmic interventions are different measurement tools (Fries et al., 2001, Science; Sauseng et al., 2005, Eur J Neurosci; Thut et al., 2006, J Neurosci; Lakatos et al., 2008, Science) | Cross-frequency associations may come from common input; cannot directly imply directional causal information transfer |
 | **Generalization beyond vision** | A1 recordings, clinical intracranial stream tracking, normal EEG decoding of attended targets (Fritz et al., 2003, Nat Neurosci; Zion Golumbic et al., 2013, Neuron; O'Sullivan et al., 2015, Cereb Cortex) | Lower/higher auditory areas are not isomorphic with visual V4; intracranial patients have special clinical backgrounds |
 | **Feedforward salience vs. feedback goal attention** | Frontoparietal timing and V4 laminar recordings propose specific boundaries for early selection (Buschman & Miller, 2007, Science; Westerberg et al., 2023, Nat Commun) | Color-salience search cannot cover all goal attention and spatial expectation |

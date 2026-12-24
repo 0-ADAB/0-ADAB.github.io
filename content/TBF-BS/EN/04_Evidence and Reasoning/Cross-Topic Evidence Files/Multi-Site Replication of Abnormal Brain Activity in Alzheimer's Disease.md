@@ -43,7 +43,7 @@ This node brings together multi-site pooled studies and their methodological bac
 
 - **Core study:** The Grab-AD project by Jin et al. (2020, Hum Brain Mapp), which pooled one of the largest AD resting-state fMRI multi-site databases at the time.
 - **Sample-size rationale:** Marek et al. (2022, Nature), based on three large datasets totaling about 50,000 individuals, demonstrated that brain–phenotype association studies require samples on the order of thousands to obtain reproducible effect sizes.
-- **Reliability constraint:** The meta-analysis by Noble et al. (2019, NeuroImage) gives a mean test–retest reliability of ICC = 0.29 for a single functional connection, setting an upper bound on any individual-level prediction.
+- **[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability|Reliability]] constraint:** The meta-analysis by Noble et al. (2019, NeuroImage) gives a mean test–retest reliability of ICC = 0.29 for a single functional connection, setting an upper bound on any individual-level prediction.
 
 ## Experimental Design and Subjects
 

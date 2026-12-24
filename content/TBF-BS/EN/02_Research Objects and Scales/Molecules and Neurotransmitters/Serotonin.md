@@ -1,16 +1,20 @@
 ---
 publish: true
+type: concept
+title: "Serotonin"
+axis: Research Objects and Scales
+category: "Molecules and Neurotransmitters"
+core: false
+description: "Serotonin (5-HT, serotonin) is a tryptophan-derived monoamine signaling molecule that, in the central nervous system and peripheral tissues, contributes to neuromodulation, gastrointestinal function, and a variety of physiological processes through distinct receptors and transport mechanisms."
 aliases:
   - Serotonin
   - serotonin
   - 5-HT
   - 5-hydroxytryptamine
-title: Serotonin
-description: Serotonin (5-HT, serotonin) is a tryptophan-derived monoamine signaling molecule that, in the central nervous system and peripheral tissues, contributes to neuromodulation, gastrointestinal function, and a variety of physiological processes through distinct receptors and transport mechanisms.
-created: 2026-11-28T19:47:17.131Z
 tags:
   - Type/Concept
   - Layer/World
+review_status: needs_review
 ---
 
 # Serotonin
@@ -76,7 +80,7 @@ Because 5-HT itself does not readily cross the blood–brain barrier, central an
 
 ## Key Studies and Reproducibility
 
-| Study/source | Nature of evidence | Main contribution | Reproducibility and boundaries |
+| Study/source | Nature of evidence | Main contribution | [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility\|Reproducibility]] and boundaries |
 | --- | --- | --- | --- |
 | Walther et al., 2003, _Science_ (Walther et al., 2003, Science) | Original research | Reported a second tryptophan hydroxylase isoform, providing key molecular evidence for distinguishing central from peripheral 5-HT synthetic systems | Subsequent expression, genetic, and pharmacological studies generally support the TPH1/TPH2 division of labor; the original paper must be understood together with later studies and cannot be extrapolated to all tissues and diseases on its own |
 | Barnes et al., 2021, _Pharmacological Reviews_ (Barnes et al., 2021, Pharmacol Rev) | IUPHAR nomenclature and pharmacological review | Systematically organized 5-HT receptor nomenclature, pharmacology, and function | Conclusions derive from convergence of evidence across laboratories and methods; specific physiological roles still require judgment by receptor subtype, tissue, and experimental conditions |

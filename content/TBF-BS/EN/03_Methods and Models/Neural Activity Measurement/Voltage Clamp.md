@@ -1,15 +1,20 @@
 ---
 publish: true
+type: method
+title: "Voltage Clamp"
+axis: Methods and Models
+category: "Neural Activity Measurement"
+core: false
+description: "Uses negative feedback to constrain the potential of the membrane region being measured and records the current required to maintain that potential, for studying ion channels and synaptic currents; its quantitative accuracy depends on voltage control, the recording circuit, and the experimental preparation."
 aliases:
-  - voltage clamp
-  - voltage-clamp
-  - Voltage clamping
-title: Voltage Clamp
-description: Uses negative feedback to constrain the potential of the membrane region being measured and records the current required to maintain that potential, for studying ion channels and synaptic currents; its quantitative accuracy depends on voltage control, the recording circuit, and the experimental preparation.
-created: 2026-11-29T04:00:48.159Z
+  - "voltage clamp"
+  - "voltage-clamp"
+  - "Voltage clamping"
 tags:
   - Type/Method
   - Layer/Observation
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Voltage Clamp
@@ -196,7 +201,7 @@ Two classic studies showed through electrophysiological experiments that NMDA re
 
 ### 7. "Silent Synapses" and LTP Expression Mechanisms
 
-In hippocampal CA1-related preparations, researchers used excitatory synaptic currents at different holding potentials to report synaptic events lacking detectable AMPAR current near rest but with detectable NMDAR current at more positive potentials, and discussed their changes in LTP (Isaac et al., 1995, Neuron; Liao et al., 1995, Nature).
+In hippocampal [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/CA1|CA1]]-related preparations, researchers used excitatory synaptic currents at different holding potentials to report synaptic events lacking detectable AMPAR current near rest but with detectable NMDAR current at more positive potentials, and discussed their changes in LTP (Isaac et al., 1995, Neuron; Liao et al., 1995, Nature).
 
 **Evidence boundary:** "Electrophysiological silence" depends on holding potential, detection threshold, and sampling location; it does not mean that AMPARs are anatomically absent from the synapse, nor that all LTP must occur through a single silent-synapse conversion mechanism.
 
@@ -229,7 +234,7 @@ Circuit modeling and experiments on oocyte TEVC showed that large currents and f
 
 - **Basic techniques:** patch clamp, current clamp, two-microelectrode voltage clamp, perforated patch clamp, single-channel recording, dynamic clamp, synaptic current recording.
 - **Biophysical concepts:** membrane potential, membrane capacitance, ionic conductance, reversal potential, Nernst equation, gating current, space clamp, liquid junction potential, series resistance, membrane cable theory.
-- **Related research objects:** AMPA receptor, NMDA receptor, GABA\_A receptor, voltage-gated sodium channel, voltage-gated potassium channel, M current, synaptic plasticity.
+- **Related research objects:** AMPA receptor, NMDA receptor, [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA|GABA]]\_A receptor, voltage-gated sodium channel, voltage-gated potassium channel, M current, synaptic plasticity.
 - **Cross-scale methods:** functional MRI, calcium imaging, voltage imaging, morphological reconstruction, computational neuron models.
 
 ## References
@@ -261,7 +266,7 @@ Circuit modeling and experiments on oocyte TEVC showed that large currents and f
 | (Spruston et al., 1993, J Neurophysiol) | Spruston N, Jaffe DB, Williams SH, Johnston D. (1993). Voltage- and space-clamp errors associated with the measurement of electrotonically remote synaptic events. | J Neurophysiol 70(2):781–802 | [Original/Entry](https://doi.org/10.1152/jn.1993.70.2.781) | Morphological model / cable simulation | Predicted measurement bias for distal synapses; a model assessment, not direct measurement in all systems. |
 | (Barry, 1994, J Neurosci Methods) | Barry PH. (1994). JPCalc, a software package for calculating liquid junction potential corrections in patch-clamp, intracellular, epithelial and bilayer measurements and for correcting junction potential measurements. | J Neurosci Methods 51(1):107–116 | [Original/Entry](https://doi.org/10.1016/0165-0270\(94\)90031-0) | Correction algorithm / software method | Helps quantify LJP; computational output depends on input solutions and the model. |
 | (Isaac et al., 1995, Neuron) | Isaac JT, Nicoll RA, Malenka RC. (1995). Evidence for silent synapses: implications for the expression of LTP. | Neuron 15(2):427–434 | [Original/Entry](https://doi.org/10.1016/0896-6273\(95\)90046-2) | Original synaptic recording study | Evidence for electrophysiologically silent synapses at different holding potentials; the mechanistic interpretation should not be generalized to all LTP. |
-| (Liao et al., 1995, Nature) | Liao D, Hessler NA, Malinow R. (1995). Activation of postsynaptically silent synapses during pairing-induced LTP in CA1 region of hippocampal slice. | Nature 375:400–404 | [Original/Entry](https://doi.org/10.1038/375400a0) | Independent original synaptic study | Supports functional activation of silent synapses under specific conditions; does not prove a unique LTP pathway. |
+| (Liao et al., 1995, Nature) | Liao D, Hessler NA, Malinow R. (1995). Activation of postsynaptically silent synapses during pairing-induced LTP in [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/CA1\|CA1]] region of hippocampal slice. | Nature 375:400–404 | [Original/Entry](https://doi.org/10.1038/375400a0) | Independent original synaptic study | Supports functional activation of silent synapses under specific conditions; does not prove a unique LTP pathway. |
 | (Borg-Graham et al., 1998, Nature) | Borg-Graham LJ, Monier C, Frégnac Y. (1998). Visual input evokes transient and strong shunting inhibition in visual cortical neurons. | Nature 393:369–373 | [Original/Entry](https://doi.org/10.1038/30735) | In vivo recording / model inference | Interpretation of conductance and shunting inhibition for visual cortical inputs; distal clamp errors still need consideration. |
 | (Baumgartner et al., 1999, Biophys J) | Baumgartner W, Islas L, Sigworth FJ. (1999). Two-microelectrode voltage clamp of Xenopus oocytes: voltage errors and compensation for local current flow. | Biophys J 77(4):1980–1991 | [Original/Entry](https://doi.org/10.1016/S0006-3495\(99\)77039-6) | Circuit model + direct measurement | Local current flow and charging limitations in oocyte TEVC; cannot yield a fixed error for all TEVC. |
 | (Dascal, 2001, Curr Protoc Neurosci) | Dascal N. (2001). Voltage clamp recordings from Xenopus oocytes. | Curr Protoc Neurosci, Unit 6.12 | [Original/Entry](https://doi.org/10.1002/0471142301.ns0612s10) | Experimental protocol | Procedures and preparation conditions for heterologous expression / TEVC; a protocol is not universal verification of experimental performance. |

@@ -1,15 +1,20 @@
 ---
 publish: true
+type: method
+title: "Calcium Imaging"
+axis: Methods and Models
+category: "Neural Activity Measurement"
+core: false
+description: "Uses chemical or genetically encoded calcium indicators to convert intracellular calcium ion changes into optical signals, for studying activity in neurons and their subcellular compartments; fluorescence changes are not a direct recording of action potentials."
 aliases:
   - calcium imaging
   - Ca2+ imaging
   - Ca²⁺ imaging
-title: Calcium Imaging
-description: Uses chemical or genetically encoded calcium indicators to convert intracellular calcium ion changes into optical signals, for studying activity in neurons and their subcellular compartments; fluorescence changes are not a direct recording of action potentials.
-created: 2026-11-29T04:03:49.703Z
 tags:
   - Type/Method
   - Layer/Observation
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Calcium Imaging
@@ -197,7 +202,7 @@ Two-photon microscopy laid the foundation for localized excitation and imaging i
 
 ### 3. Awake Behavior and Long-Term Hippocampal Activity Tracking
 
-Awake head-fixed preparations, virtual locomotion setups, and miniature fluorescence microscopes support population activity recording during animal behavior. Ziv and colleagues continuously observed place-related cell activity in CA1 of freely exploring mice, showing that population membership changes while some stable cells retain spatial location coding; subsequent cell registration methods specifically address the uncertainty of cross-session identity (Dombeck et al., 2007, Neuron; Ghosh et al., 2011, Nat Methods; Ziv et al., 2013, Nat Neurosci; Sheintuch et al., 2017, Cell Rep).
+Awake head-fixed preparations, virtual locomotion setups, and miniature fluorescence microscopes support population activity recording during animal behavior. Ziv and colleagues continuously observed place-related cell activity in [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/CA1|CA1]] of freely exploring mice, showing that population membership changes while some stable cells retain spatial location coding; subsequent cell registration methods specifically address the uncertainty of cross-session identity (Dombeck et al., 2007, Neuron; Ghosh et al., 2011, Nat Methods; Ziv et al., 2013, Nat Neurosci; Sheintuch et al., 2017, Cell Rep).
 
 **Evidence boundary**: cells appearing/disappearing on different days may be jointly affected by optical detection thresholds, behavioral trajectories, and actual cellular activity, and should not be directly interpreted as "a memory being stored or erased".
 
@@ -240,7 +245,7 @@ Cross-laboratory reports of abnormal cortical firing in certain GCaMP6 mouse lin
 | Voltage imaging | Can more directly record rapid membrane voltage changes; comparison with calcium imaging helps identify the source of cellular events (Zhong et al., 2026, Nat Methods) | Voltage reports membrane potential, calcium reports Ca²⁺; spatiotemporal resolution and accessibility involve trade-offs |
 | Fiber photometry | Can record total fluorescence of specific populations or projections deep in freely behaving animals (Kim et al., 2016, Nat Methods) | Usually cannot localize to single cells, nor treat total population brightness as the average per-cell firing rate |
 | fMRI / BOLD | Can study blood-oxygenation-related signals at macroscopic brain regions and network level; calcium imaging can serve as a neural activity-related reference at another spatial scale | BOLD and Ca²⁺ signals are not the same physiological quantity; cross-scale relationships require additional calibration |
-| Optogenetics, pharmacology, and genetic interventions | Allow active alteration of specific candidate circuits and measurement of calcium responses, strengthening causal interpretation | Behavioral consequences, targeting specificity, and network compensation of interventions must be independently tested; calcium imaging alone is not causal proof |
+| [[TBF-BS/EN/03_Methods and Models/Causal Interventions/Optogenetics\|Optogenetics]], pharmacology, and genetic interventions | Allow active alteration of specific candidate circuits and measurement of calcium responses, strengthening causal interpretation | Behavioral consequences, targeting specificity, and network compensation of interventions must be independently tested; calcium imaging alone is not causal proof |
 | Morphological reconstruction and cable/calcium dynamics models | Can help distinguish signal sources from dendrites, dendritic spines, axons, and somatic compartments | Morphological models are inferences about biological relationships and do not replace direct local electrophysiology |
 | CaImAn, CNMF, OASIS, CASCADE | Segmentation, demixing, correction, and firing inference improve large-scale data analysis (Pnevmatikakis et al., 2016, Neuron; Giovannucci et al., 2019, eLife; Rupprecht et al., 2021, Nat Neurosci) | Software algorithm outputs are not new independent physiological measurements; versions and parameters should be saved and validated against ground truth |
 
@@ -272,7 +277,7 @@ Cross-laboratory reports of abnormal cortical firing in certain GCaMP6 mouse lin
 | (Grienberger & Konnerth, 2012, Neuron) | Grienberger C, Konnerth A (2012). Imaging calcium in neurons. | Neuron 73(5):862–885 | [DOI Original entry](https://doi.org/10.1016/j.neuron.2012.02.011) | Methods review/Primer | Systematic explanation of cellular calcium mechanisms, indicators, and optical techniques; not independent validation of every new technique. |
 | (Ahrens et al., 2013, Nat Methods) | Ahrens MB, Orger MB, Robson DN, Li JM, Keller PJ (2013). Whole-brain functional imaging at cellular resolution using light-sheet microscopy. | Nat Methods 10:413–420 | [DOI Original entry](https://doi.org/10.1038/nmeth.2434) | Original light-sheet imaging method | Large-volume fluorescence observation in larval zebrafish; not equivalent to capturing all action potentials. |
 | (Chen et al., 2013, Nature) | Chen TW, Wardill TJ, Sun Y, et al. (2013). Ultrasensitive fluorescent proteins for imaging neuronal activity. | Nature 499:295–300 | [DOI Original entry](https://doi.org/10.1038/nature12354) | Original sensor development/multi-system validation | GCaMP6 improved sensitivity to single spikes and population activity; applicability must be checked by variant and cell type. |
-| (Ziv et al., 2013, Nat Neurosci) | Ziv Y, Burns LD, Cocker ED, et al. (2013). Long-term dynamics of CA1 hippocampal place codes. | Nat Neurosci 16:264–266 | [DOI Original entry](https://doi.org/10.1038/nn.3329) | Original long-term in vivo study | Long-term changes in hippocampal CA1 population place-related activity; registration and behavioral sampling conditions must be considered. |
+| (Ziv et al., 2013, Nat Neurosci) | Ziv Y, Burns LD, Cocker ED, et al. (2013). Long-term dynamics of [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/CA1\|CA1]] hippocampal place codes. | Nat Neurosci 16:264–266 | [DOI Original entry](https://doi.org/10.1038/nn.3329) | Original long-term in vivo study | Long-term changes in hippocampal [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/CA1\|CA1]] population place-related activity; registration and behavioral sampling conditions must be considered. |
 | (Inoue et al., 2015, Nat Methods) | Inoue M, Takeuchi A, Horigane SI, et al. (2015). Rational design of a high-affinity, fast, red calcium indicator R-CaMP2. | Nat Methods 12:64–70 | [DOI Original entry](https://doi.org/10.1038/nmeth.3185) | Original red GECI development | Molecular engineering and kinetics of R-CaMP2; not equivalent to consistent performance of other red indicators. |
 | (Dana et al., 2016, eLife) | Dana H, Mohar B, Sun Y, et al. (2016). Sensitive red protein calcium indicators for imaging neural activity. | eLife 5:e12727 | [DOI Original entry](https://doi.org/10.7554/eLife.12727) | Original cross-species sensor comparison | Red jRCaMP1/jRGECO1 suit multicolor and some optogenetic combinations; spectra and photoconversion must be checked specifically. |
 | (Kim et al., 2016, Nat Methods) | Kim CK, Yang SJ, Pichamoorthy N, et al. (2016). Simultaneous fast measurement of circuit dynamics at multiple sites across the mammalian brain. | Nat Methods 13:325–328 | [DOI Original entry](https://doi.org/10.1038/nmeth.3770) | Original fiber photometry technique | Multiregion/multi-projection population fluorescence; total population signal lacks single-cell resolution. |

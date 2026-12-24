@@ -1,17 +1,22 @@
 ---
 publish: true
+type: method
+title: "Event-Related Potential"
+axis: Methods and Models
+category: "Neural Activity Measurement"
+core: false
+description: "Event-related potentials (ERPs) are time-locked potential changes extracted from electrophysiological signals such as EEG around events such as stimuli, responses, or feedback; they are suitable for studying rapid neural information processing, but there is no one-to-one correspondence between waveform components and brain sources or psychological processes."
 aliases:
   - ERP
   - Event-related potential
   - Event-related potentials
   - Event-related brain potential
   - Event-related electric potential
-title: Event-Related Potential
-description: Event-related potentials (ERPs) are time-locked potential changes extracted from electrophysiological signals such as EEG around events such as stimuli, responses, or feedback; they are suitable for studying rapid neural information processing, but there is no one-to-one correspondence between waveform components and brain sources or psychological processes.
-created: 2026-11-29T03:56:42.829Z
 tags:
   - Type/Method
   - Layer/Observation
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Event-Related Potential
@@ -219,7 +224,7 @@ DeLong and colleagues found that noun and article predictability in English sent
 
 | Method / Analysis | Relationship and Complementarity with ERP | What Cannot Be Simply Substituted |
 | --- | --- | --- |
-| **Electroencephalography (EEG)** | ERP is usually derived directly from continuous EEG data; EEG can also analyze state/non-locked activity | ERP is an event-aligned analysis paradigm, not a new physical sensor |
+| **[[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography\|Electroencephalography]] (EEG)** | ERP is usually derived directly from continuous EEG data; EEG can also analyze state/non-locked activity | ERP is an event-aligned analysis paradigm, not a new physical sensor |
 | **Local field potential (LFP)** | Intracranial local potentials can be used to compare event-locked population activity and oscillations | Scalp ERP lacks the local-contact geometry of LFP, and amplitudes cannot be directly interchanged |
 | **Neuropixels / spike sorting** | Can jointly examine cell firing and population field dynamics at specific events | ERP cannot individually identify the real neurons that generate the waveform |
 | **MEG event-related fields (ERF)** | Also suitable for studying fast event-related activity and can add constraints on source orientation | Electromagnetic-field measurements and head-model sensitivities differ |
@@ -238,7 +243,7 @@ DeLong and colleagues found that noun and article predictability in English sent
 
 | Candidate Related Node | Relationship | Verification / Splitting Suggestion |
 | --- | --- | --- |
-| Electroencephalography | ERP is derived mainly from continuous EEG recordings | Check existing file paths and canonical titles |
+| [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography\|Electroencephalography]] | ERP is derived mainly from continuous EEG recordings | Check existing file paths and canonical titles |
 | Local field potential | Shares the physical basis of neural electric fields; can be compared with event-locked population responses | Note the geometric difference between intracranial and scalp measurements |
 | Neuropixels electrode | Combines spike/LFP with event-related population signals | Verify whether the original node has been published |
 | Functional magnetic resonance imaging | ERP processing timing complements BOLD network-scale measures | Must distinguish direct potentials from blood-oxygenation proxy measures |
@@ -248,7 +253,7 @@ DeLong and colleagues found that noun and article predictability in English sent
 | Time–frequency analysis / phase resetting | Competing analyses of ERP generation mechanisms | Method and mechanistic interpretation should be distinguished |
 | ERP deconvolution / regression-based ERP | Handling rapid consecutive events, covariates, and overlap | Suggest placing under data-analysis methods |
 | Independent component analysis (ICA) | Signal decomposition and eye/muscle artifact control | Do not equate statistical components with single neurons |
-| Reproducibility / statistical power / multiple comparisons | Cross-study evidence quality and inference rules | Do not copy each criterion into contradictory versions |
+| [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility\|Reproducibility]] / statistical power / multiple comparisons | Cross-study evidence quality and inference rules | Do not copy each criterion into contradictory versions |
 | Brain–computer interface / clinical neuroelectrophysiology | Application and translation of event-related features | Assess whether it belongs under the Applications and Translation Axis |
 
 ## References
@@ -264,7 +269,7 @@ The main text uses `(Author et al., Year, Journal abbreviation)`; for two-author
 | (Picton et al., 2000, Psychophysiology) | Picton TW, Bentin S, Berg P, et al. (2000). Guidelines for using human event-related potentials to study cognition: recording standards and publication criteria. | Psychophysiology 37:127–152 | [DOI](https://doi.org/10.1111/1469-8986.3720127) | ERP recording and reporting guidelines | Defines experimental reporting items and comparability; methodological recommendations are not empirical results of any single experiment. |
 | (Keil et al., 2014, Psychophysiology) | Keil A, Debener S, Gratton G, et al. (2014). Committee report: Publication guidelines and recommendations for studies using electroencephalography and magnetoencephalography. | Psychophysiology 51:1–21 | [DOI](https://doi.org/10.1111/psyp.12147) | Committee report | Emphasizes transparency in measurement, preprocessing, and interpretation; must be combined with task and instrument specifics. |
 | (Kappenman et al., 2021, Neuroimage) | Kappenman ES, Farrens JL, Zhang W, Stewart AX, Luck SJ (2021). ERP CORE: An open resource for human event-related potential research. | Neuroimage 225:117465 | [DOI](https://doi.org/10.1016/j.neuroimage.2020.117465) | Open data and standard paradigms | Open paradigms, data, and pipelines for seven ERP components; the original sample is not sufficient validation across populations. |
-| (Šoškić et al., 2025, Psychophysiology) | Šoškić A, Ković V, Algermissen J, et al. (2025). ARTEM-IS for ERP: Agreed Reporting Template for EEG Methodology—International Standard for Event-Related Potential Experiments. | Psychophysiology 62:e70187 | [DOI](https://doi.org/10.1111/psyp.70187) | Reproducibility reporting framework | Encourages reporting of acquisition and analysis choices; standardized metadata does not directly improve the validity of a given experiment. |
+| (Šoškić et al., 2025, Psychophysiology) | Šoškić A, Ković V, Algermissen J, et al. (2025). ARTEM-IS for ERP: Agreed Reporting Template for EEG Methodology—International Standard for Event-Related Potential Experiments. | Psychophysiology 62:e70187 | [DOI](https://doi.org/10.1111/psyp.70187) | [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility\|Reproducibility]] reporting framework | Encourages reporting of acquisition and analysis choices; standardized metadata does not directly improve the validity of a given experiment. |
 | (Pütz et al., 2025, STAR Protoc) | Pütz C, Span M, Lorist M (2025). Protocol for designing, conducting, and analyzing event-related potentials in human participants. | STAR Protoc 6:103835 | [DOI](https://doi.org/10.1016/j.xpro.2025.103835) | Reproducible experimental protocol | Presents task, acquisition, and preprocessing procedures in detail; example settings should not be applied as fixed thresholds for all ERPs. |
 | (Michel & Brunet, 2019, Front Neurol) | Michel CM, Brunet D (2019). EEG Source Imaging: A Practical Review of the Analysis Steps. | Front Neurol 10:325 | [DOI](https://doi.org/10.3389/fneur.2019.00325) | Source localization methods review | Reviews forward head models and inverse-solution steps; ERP scalp topology cannot be taken directly as an exact source location. |
 | (Depuydt et al., 2026, Clin Neurophysiol Pract) | Depuydt E, De Letter M, van Mierlo P (2026). Disentangling Event-Related Potential and Oscillatory Sources using Time- and Frequency-Domain Source Imaging. | Clin Neurophysiol Pract 11:103–114 | [DOI](https://doi.org/10.1016/j.cnp.2026.01.007) | Simulation and method comparison experiment | Compares time-/frequency-domain source estimates across several ERPs; does not prove that all ERPs arise only from phase resetting or a single oscillator. |
@@ -292,7 +297,7 @@ The main text uses `(Author et al., Year, Journal abbreviation)`; for two-author
 | (Sassenhagen & Draschkow, 2019, Psychophysiology) | Sassenhagen J, Draschkow D (2019). Cluster-based permutation tests of MEG/EEG data do not establish significance of effect latency or location. | Psychophysiology 56:e13335 | [DOI](https://doi.org/10.1111/psyp.13335) | Statistical inference boundaries | Clarifies that cluster permutation cannot precisely declare the onset millisecond or spatial coordinates of an effect. |
 | (Pernet et al., 2019, Sci Data) | Pernet CR, Appelhoff S, Gorgolewski KJ, et al. (2019). EEG-BIDS, an extension to the brain imaging data structure for electroencephalography. | Sci Data 6:103 | [DOI](https://doi.org/10.1038/s41597-019-0104-8) | Data organization standard | Improves metadata interoperability for cross-study recomputation; format compliance does not mean results have been independently replicated. |
 | (Kabbara et al., 2023, Neuroimage Rep) | Kabbara A, Forde N, Maumet C, Hassan M (2023). Successful reproduction of a large EEG study across software packages. | Neuroimage Rep 3:100169 | [DOI](https://doi.org/10.1016/j.ynirp.2023.100169) | Cross-software-pipeline reproduction study | Overall results of shared EEG converge across software but absolute voltages can differ; not a new independent-sampling replication. |
-| (Ellis et al., 2024, Psychometrika) | Ellis JL, Sijtsma K, de Groot K, Groenen PJF (2024). Reliability Theory for Measurements with Variable Test Length, Illustrated with ERN and Pe Collected in the Flanker Task. | Psychometrika 89:1280–1303 | [DOI](https://doi.org/10.1007/s11336-024-09982-5) | Statistical measurement reliability study | Addresses reliability calculations when error-trial counts are unequal; not external validation of an indicator for a disease. |
+| (Ellis et al., 2024, Psychometrika) | Ellis JL, Sijtsma K, de Groot K, Groenen PJF (2024). [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability\|Reliability]] Theory for Measurements with Variable Test Length, Illustrated with ERN and Pe Collected in the Flanker Task. | Psychometrika 89:1280–1303 | [DOI](https://doi.org/10.1007/s11336-024-09982-5) | Statistical measurement reliability study | Addresses reliability calculations when error-trial counts are unequal; not external validation of an indicator for a disease. |
 | (Kessler et al., 2025, Commun Biol) | Kessler R, Enge A, Skeide MA (2025). How EEG preprocessing shapes decoding performance. | Commun Biol 8:1039 | [DOI](https://doi.org/10.1038/s42003-025-08464-3) | Multi-preprocessing-path analysis of open data | Studies decoding sensitivity to preprocessing based on ERP CORE; high accuracy may arise from artifacts. |
 | (Donoghue et al., 2020, Nat Neurosci) | Donoghue T, Haller M, Peterson EJ, et al. (2020). Parameterizing neural power spectra into periodic and aperiodic components. | Nat Neurosci 23:1655–1665 | [DOI](https://doi.org/10.1038/s41593-020-00744-x) | Time-frequency analysis method | Emphasizes that periodic peaks and aperiodic spectral background cannot be conflated; mainly accompanies EEG analysis rather than defining ERP. |
 

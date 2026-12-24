@@ -1,18 +1,23 @@
 ---
 publish: true
+type: concept
+title: "Dorsal Visual Stream"
+axis: "Research Objects and Scales"
+category: "Neural Pathways and Networks"
+core: false
+description: "Multiple visual processing pathways running from occipital visual areas toward the parietal lobe and extending to the frontal lobe and some related medial temporal regions, involved in the processing of motion and spatial information, visually guided actions, and related perceptual and memory processes."
 aliases:
-  - Dorsal Visual Stream
-  - Dorsal Visual Pathway
-  - Visual Dorsal Pathway
+  - "Dorsal Visual Stream"
+  - "Dorsal Visual Pathway"
+  - "Visual Dorsal Pathway"
   - dorsal visual stream
   - dorsal visual pathway
   - occipitoparietal visual pathway
-title: Dorsal Visual Stream
-description: Multiple visual processing pathways running from occipital visual areas toward the parietal lobe and extending to the frontal lobe and some related medial temporal regions, involved in the processing of motion and spatial information, visually guided actions, and related perceptual and memory processes.
-created: 2026-11-29T02:08:23.524Z
 tags:
   - Type/Concept
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Dorsal Visual Stream
@@ -164,7 +169,7 @@ The 2024 shape-representation studies and review support different biases of the
 
 **Judgment:** New evidence strengthens the view that "different streams have functional biases while remaining interconnected," but the statistical directionality of intracranial EEG, the effect of lesions on distal BOLD, and category decoding in fMRI/EEG each establish different things, and cannot yet yield a single map of neural information-flow direction.
 
-**Reproducibility statement:** This node performs literature stratification and cross-verification; **no formal systematic review, meta-analysis, or raw-data reproduction was carried out**; there is no unified effect size, replication rate, or cross-species consistency percentage to report.
+**[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] statement:** This node performs literature stratification and cross-verification; **no formal systematic review, meta-analysis, or raw-data reproduction was carried out**; there is no unified effect size, replication rate, or cross-species consistency percentage to report.
 
 ## Currently Relatively Stable Understanding
 
@@ -211,7 +216,7 @@ The table below is sorted by publication year. The main text uniformly uses **(a
 | (Milner et al., 1991, Brain) | Milner AD, Perrett DI, Johnston RS, et al. (1991). Perception and action in 'visual form agnosia'. | Brain 114:405–428 | [DOI](https://doi.org/10.1093/brain/114.1.405) | Patient DF series of behavioral studies | Presented visual form agnosia with preserved partial action abilities; lesion and task conditions cannot be reduced to a pure double dissociation. |
 | (Duffy & Wurtz, 1991, J Neurophysiol) | Duffy CJ, Wurtz RH (1991). Sensitivity of MST neurons to optic flow stimuli. I. A continuum of response selectivity to large-field stimuli. | J Neurophysiol 65:1329–1345 | [DOI](https://doi.org/10.1152/jn.1991.65.6.1329) | Macaque MST single-unit / optic-flow stimuli | Showed some MSTd neurons sensitive to large-field optic flow such as expansion and rotation; selectivity is not a complete self-motion perception mechanism. |
 | (Duhamel et al., 1992, Science) | Duhamel JR, Colby CL, Goldberg ME (1992). The updating of the representation of visual space in parietal cortex by intended eye movements. | Science 255:90–92 | [DOI](https://doi.org/10.1126/science.1553535) | Macaque parietal single-unit recording | Supports predictive updating of spatial-location representations before and after saccades; effects limited to specific areas and eye-movement paradigms. |
-| (Salzman et al., 1992, J Neurosci) | Salzman CD, Murasugi CM, Britten KH, Newsome WT (1992). Microstimulation in visual area MT: effects on direction discrimination performance. | J Neurosci 12:2331–2355 | [DOI](https://doi.org/10.1523/JNEUROSCI.12-06-02331.1992) | Macaque MT microstimulation / causal behavior | Local stimulation biased motion-direction judgments, providing causal support; not proof that MT alone implements all visual motion perception. |
+| (Salzman et al., 1992, J Neurosci) | Salzman CD, Murasugi CM, Britten KH, Newsome WT (1992). [[TBF-BS/EN/03_Methods and Models/Causal Interventions/Microstimulation\|Microstimulation]] in visual area MT: effects on direction discrimination performance. | J Neurosci 12:2331–2355 | [DOI](https://doi.org/10.1523/JNEUROSCI.12-06-02331.1992) | Macaque MT microstimulation / causal behavior | Local stimulation biased motion-direction judgments, providing causal support; not proof that MT alone implements all visual motion perception. |
 | (Goodale & Milner, 1992, Trends Neurosci) | Goodale MA, Milner AD (1992). Separate visual pathways for perception and action. | Trends Neurosci 15:20–25 | [DOI](https://doi.org/10.1016/0166-2236\(92\)90344-8) | Classic perception–action theory | Proposed the functional division of ventral biased toward explicit perception and dorsal biased toward online action control; an explanatory framework, not strictly non-communicating facts. |
 | (Snyder et al., 1997, Nature) | Snyder LH, Batista AP, Andersen RA (1997). Coding of intention in the posterior parietal cortex. | Nature 386:167–170 | [DOI](https://doi.org/10.1038/386167a0) | Macaque parietal recording / action-goal comparison | Parietal activity can distinguish intentions to saccade versus reach; task-related recording does not prove all regions encode only movement intention. |
 | (Haffenden & Goodale, 1998, J Cogn Neurosci) | Haffenden AM, Goodale MA (1998). The effect of pictorial illusion on prehension and perception. | J Cogn Neurosci 10:122–136 | [DOI](https://doi.org/10.1162/089892998563824) | Human perceptual judgment / grasping illusion experiment | Under specific conditions explicit size estimates were more affected by the illusion than grasping; effects depend on comparison method and stimulus conditions. |

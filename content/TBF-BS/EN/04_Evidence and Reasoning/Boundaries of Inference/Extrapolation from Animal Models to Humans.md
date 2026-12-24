@@ -1,16 +1,21 @@
 ---
 publish: true
+type: concept
+title: "Extrapolation from Animal Models to Humans"
+axis: Evidence and Reasoning
+category: "Boundaries of Inference"
+core: false
+description: "Inference rules for extrapolating evidence from animal models to human disease, efficacy, and safety: four layers of loss along the chain, evidence on translation rates and reproducibility, methodological safeguards, and the place of human-derived alternative models."
 aliases:
   - Animal-Model-to-Human Extrapolation
   - Cross-Species Extrapolation
   - animal-to-human extrapolation
   - Clinical Translation of Animal Experiments
-title: Extrapolation from Animal Models to Humans
-description: "Inference rules for extrapolating evidence from animal models to human disease, efficacy, and safety: four layers of loss along the chain, evidence on translation rates and reproducibility, methodological safeguards, and the place of human-derived alternative models."
-created: 2026-11-29T04:20:46.070Z
 tags:
   - Type/Concept
   - Layer/World
+review_status: needs_review
+agent: "step-5-preview"
 ---
 
 # Extrapolation from Animal Models to Humans
@@ -37,7 +42,7 @@ When reading medical news, "proven effective in mice" should be read by default 
 
 **Applicable objects.** Efficacy extrapolation (animal intervention effects predicting clinical benefit), toxicity extrapolation (animal adverse reactions predicting human safety), mechanistic extrapolation (animal mechanisms explaining human pathology), and behavioral and cognitive extrapolation (animal phenotypes corresponding to human symptom dimensions). The four types draw their evidential strength from different sources: toxicity extrapolation has a longer regulatory practice and concordance data (Olson et al., 2000, Regul Toxicol Pharmacol), while behavioral extrapolation is most clearly limited by the subjectivity of symptoms (Krishnan & Nestler, 2008, Nature; Nestler & Hyman, 2010, Nat Neurosci).
 
-**Boundaries.** This node does not cover: extrapolation from within-species group statistics to individual prediction (belonging to "From Group Results to Individual Prediction"); other inference boundaries starting from human data (correlation and causation, activation and encoding, etc.; see the plain-text list of related nodes); or institutional debates about animal welfare and replacement ethics. Differences in brain structure between humans and mice are themselves the responsibility of Axis 02 nodes; this node discusses only the inferential rules arising from those differences.
+**Boundaries.** This node does not cover: extrapolation from within-species group statistics to individual prediction (belonging to "[[TBF-BS/EN/04_Evidence and Reasoning/Boundaries of Inference/From Group Results to Individual Prediction|From Group Results to Individual Prediction]]"); other inference boundaries starting from human data ([[TBF-BS/EN/04_Evidence and Reasoning/Types of Inference/Correlation and Causation|correlation and causation]], activation and encoding, etc.; see the plain-text list of related nodes); or institutional debates about animal welfare and replacement ethics. Differences in brain structure between humans and mice are themselves the responsibility of Axis 02 nodes; this node discusses only the inferential rules arising from those differences.
 
 ## Structure and Mechanism (Where Applicable)
 
@@ -84,7 +89,7 @@ The extrapolation chain can be decomposed into four layers of loss, each with a 
 
 ## Related Nodes
 
-Nodes on the same topic not yet published (listed as plain text, no wikilinks yet): multiple realizability, reduction and emergence, prediction and explanation, mechanistic explanation, correlation and causation, necessity and sufficiency, description versus explanation, mechanism versus function; and, under the boundaries-of-inference category, the boundary from correlation to causation, from group results to individual prediction, localization is not functional explanation, a correlated brain region is not a necessary brain region, activation is not encoding, decoding success does not prove a mechanism, limits of reverse inference, neural activity correlated with consciousness is not consciousness itself, and surrogate markers are not direct neural activity. Once these nodes are published, the corresponding plain text can be replaced with wikilinks.
+Nodes on the same topic not yet published (listed as plain text, no wikilinks yet): multiple realizability, reduction and emergence, prediction and explanation, mechanistic explanation, [[TBF-BS/EN/04_Evidence and Reasoning/Types of Inference/Correlation and Causation|correlation and causation]], necessity and sufficiency, description versus explanation, mechanism versus function; and, under the boundaries-of-inference category, the boundary from correlation to causation, from group results to individual prediction, localization is not functional explanation, a correlated brain region is not a necessary brain region, activation is not encoding, decoding success does not prove a mechanism, limits of reverse inference, neural activity correlated with consciousness is not consciousness itself, and surrogate markers are not direct neural activity. Once these nodes are published, the corresponding plain text can be replaced with wikilinks.
 
 ## Key Literature and Sources
 

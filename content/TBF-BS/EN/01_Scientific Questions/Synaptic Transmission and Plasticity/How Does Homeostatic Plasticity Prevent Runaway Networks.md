@@ -1,14 +1,19 @@
 ---
 publish: true
+type: question
+title: "How Does Homeostatic Plasticity Prevent Runaway Networks"
+axis: Scientific Questions
+category: "Synaptic Transmission and Plasticity"
+core: false
+description: "Neural circuits limit long-term activity drift through multiscale compensation of synaptic strength, release probability, intrinsic excitability, and inhibitory circuits; but the compensation speed, target variables, and costs vary with cell type and brain state."
 aliases:
   - How Does Homeostatic Synaptic Plasticity Maintain Network Stability
   - Homeostatic plasticity and network stability
-title: How Does Homeostatic Plasticity Prevent Runaway Networks
-description: Neural circuits limit long-term activity drift through multiscale compensation of synaptic strength, release probability, intrinsic excitability, and inhibitory circuits; but the compensation speed, target variables, and costs vary with cell type and brain state.
-created: 2026-11-28T19:25:16.117Z
 tags:
   - Type/Scientific Question
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # How Does Homeostatic Plasticity Prevent Runaway Networks
@@ -42,7 +47,7 @@ A **schematic negative-feedback control model** is:
 | **Synaptic scaling** | AMPAR function/number at excitatory synapses often undergoes broad up- or down-regulation | mEPSC amplitude distribution, receptor imaging, evoked EPSC | That every real synapse must be multiplied by the same coefficient |
 | **Presynaptic homeostatic compensation** | Vesicle release probability/release amount, calcium channel function | Neuromuscular junction quantal analysis, failure rate, and presynaptic recordings | That this mechanism is identical at the cellular level to cortical postsynaptic scaling |
 | **Intrinsic excitability homeostasis** | Ion channels, conductances, threshold, frequency–current curve | F–I curve, input resistance, action potential threshold, AIS position | That firing changes are all caused by synaptic strength |
-| **Inhibitory and E/I regulation** | GABA\_A receptors, inhibitory weights, different interneuron projections | mIPSC, IPSC, PV/SOM unit connections, E/I ratio | That stronger inhibition is necessarily more stable or better |
+| **Inhibitory and E/I regulation** | [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA\|GABA]]\_A receptors, inhibitory weights, different interneuron projections | mIPSC, IPSC, PV/SOM unit connections, E/I ratio | That stronger inhibition is necessarily more stable or better |
 | **Heterosynaptic and structural adjustments** | Neighboring synapses not directly paired, dendritic spines/number of connections | Local spine size, connection probability, anatomical remodeling | That every form of heterosynaptic LTD is global homeostasis |
 | **Firing rate homeostasis (FRH)** | Longitudinally estimated unit spontaneous/task-period firing rate | Chronic in vivo multi-electrode long-term tracking | Equivalent to "whole-brain functional recovery" or direct proof of its microcircuit implementation |
 
@@ -87,7 +92,7 @@ These mechanisms are not a single top-down exclusive switch; some are accomplish
 
 **Basic mechanism.** When overall input decreases, excitatory pathways may strengthen while some inhibitory pathways weaken; when there is excessive activation, some inhibitory weights can increase along with excitatory input and limit output. The controlled variable may not be an absolute "E/I=1," but rather cell/task-specific input-matching relationships and firing dynamic range (Kilman et al., 2002, J Neurosci; Maffei et al., 2004, Nat Neurosci; Bartley et al., 2008, J Neurophysiol; Xue et al., 2014, Nature).
 
-**Cross-evidence comparison.** Kilman et al. observed reduced cortical GABA\_A receptor clustering after activity deprivation; Bartley et al. suggested that unit inhibitory connections of PV and SOM neurons adapt differently; Xue et al. found proportional matching of excitation and PV inhibition in individual cells in mouse visual cortex L2/3. Vogels et al.'s model showed that if inhibitory synaptic weights are updated by activity, balance can self-organize in recurrent networks, but **that paper's main stability claim is model-based** (Kilman et al., 2002, J Neurosci; Bartley et al., 2008, J Neurophysiol; Xue et al., 2014, Nature; Vogels et al., 2011, Science).
+**Cross-evidence comparison.** Kilman et al. observed reduced cortical [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA|GABA]]\_A receptor clustering after activity deprivation; Bartley et al. suggested that unit inhibitory connections of PV and SOM neurons adapt differently; Xue et al. found proportional matching of excitation and PV inhibition in individual cells in mouse visual cortex L2/3. Vogels et al.'s model showed that if inhibitory synaptic weights are updated by activity, balance can self-organize in recurrent networks, but **that paper's main stability claim is model-based** (Kilman et al., 2002, J Neurosci; Bartley et al., 2008, J Neurophysiol; Xue et al., 2014, Nature; Vogels et al., 2011, Science).
 
 **Limitations.** The E/I ratio is a measurement-condition-dependent result and cannot be regarded as a constant metric across all times and regions. Population-level changes in PV cannot directly represent SOM or VIP.
 
@@ -124,7 +129,7 @@ Additional mouse experiments suggest Homer1a-related mechanisms can promote syna
 | Can intrinsic parameters be regulated by activity feedback? | Conductance models and long-term stimulation of lobster isolated preparations (LeMasson et al., 1993, Science; Turrigiano et al., 1994, Science) | Intrinsic excitability can adapt to activity changes | Does not mean all networks operate at the same calcium set point |
 | Can total synaptic strength compensate in reverse? | Cultured cortical TTX/disinhibition, mEPSC distribution (Turrigiano et al., 1998, Nature) | Provides evidence of approximately proportional excitatory scaling | Does not mean every real synapse is multiplied by the same coefficient |
 | What is the execution target of AMPARs? | Neuronal culture receptor measurements/imaging, protein rescue (O’Brien et al., 1998, Neuron; Wierenga et al., 2005, J Neurosci; Gainey et al., 2009, J Neurosci) | Receptor trafficking is necessary for several scaling conditions | Molecular necessity is limited to specific cells/stimulation |
-| Are there inhibitory circuits and intrinsic homeostasis? | GABA\_A receptors, membrane threshold, AIS displacement (Kilman et al., 2002, J Neurosci; Desai et al., 1999, Nat Neurosci; Grubb & Burrone, 2010, Nature) | Multiple non-excitatory-scaling compensation channels exist | All changes cannot be merged into a single parameter |
+| Are there inhibitory circuits and intrinsic homeostasis? | [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA\|GABA]]\_A receptors, membrane threshold, AIS displacement (Kilman et al., 2002, J Neurosci; Desai et al., 1999, Nat Neurosci; Grubb & Burrone, 2010, Nature) | Multiple non-excitatory-scaling compensation channels exist | All changes cannot be merged into a single parameter |
 | Are single-cell and whole-network perturbations the same? | Sparse neuron silencing, different developmental stages (Burrone et al., 2002, Nature; Ibata et al., 2008, Neuron) | Silencing range, developmental stage, and firing itself affect induction | TTX and blocking part of the inputs are not equivalent treatments |
 | Can the Drosophila junction homeostatically adapt rapidly? | Genetic/receptor blockade + quantal analysis (Davis & Goodman, 1998, Nature; Frank et al., 2006, Neuron) | Presynaptic compensation can occur rapidly and has a molecular mechanism | Cannot directly infer fast feedback parameters in mammalian cortex |
 | How do glia, genes, and lipids participate? | TNF-α, Arc, RA and translation/receptor manipulation (Stellwagen & Malenka, 2006, Nature; Shepherd et al., 2006, Neuron; Aoto et al., 2008, Neuron) | Multiple condition-dependent execution channels | Cannot claim each is necessary for all homeostasis |
@@ -222,7 +227,7 @@ The main text uses the citation format `(Author et al., year, journal abbreviati
 | (Abbott & Nelson, 2000, Nat Neurosci) | Abbott, L. F.; Nelson, S. B. (2000). _Synaptic plasticity: taming the beast_ | Nat Neurosci 3(Suppl):1178–1183 | [DOI](https://doi.org/10.1038/81453) | Theoretical review | Shows Hebbian learning needs constraints; model argument, not independent animal evidence |
 | (Burrone et al., 2002, Nature) | Burrone, J.; O’Byrne, M.; Murthy, V. N. (2002). _Multiple forms of synaptic plasticity triggered by selective suppression of activity in individual neurons_ | Nature 420:414–418 | [DOI](https://doi.org/10.1038/nature01242) | Original experiment / single-cell intervention | Local versus network-wide silencing, and before versus after synapse formation, may differ in direction |
 | (Desai et al., 2002, Nat Neurosci) | Desai, N. S.; Cudmore, R. H.; Nelson, S. B.; Turrigiano, G. G. (2002). _Critical periods for experience-dependent synaptic scaling in visual cortex_ | Nat Neurosci 5:783–789 | [DOI](https://doi.org/10.1038/nn878) | Original experiment / ex vivo recording after in vivo deprivation | Visual deprivation-related scaling has cortical layer and developmental age conditions |
-| (Kilman et al., 2002, J Neurosci) | Kilman, V.; van Rossum, M. C. W.; Turrigiano, G. G. (2002). _Activity deprivation reduces miniature IPSC amplitude by decreasing the number of postsynaptic GABA(A) receptors clustered at neocortical synapses_ | J Neurosci 22(4):1328–1337 | [DOI](https://doi.org/10.1523/JNEUROSCI.22-04-01328.2002) | Original experiment / inhibitory synapses | Activity blockade reduces GABA\_A receptors and mIPSC; direction differs from excitatory regulation |
+| (Kilman et al., 2002, J Neurosci) | Kilman, V.; van Rossum, M. C. W.; Turrigiano, G. G. (2002). _Activity deprivation reduces miniature IPSC amplitude by decreasing the number of postsynaptic [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA\|GABA]]\(A) receptors clustered at neocortical synapses_ | J Neurosci 22(4):1328–1337 | [DOI](https://doi.org/10.1523/JNEUROSCI.22-04-01328.2002) | Original experiment / inhibitory synapses | Activity blockade reduces [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA\|GABA]]\_A receptors and mIPSC; direction differs from excitatory regulation |
 | (Maffei et al., 2004, Nat Neurosci) | Maffei, A.; Nelson, S. B.; Turrigiano, G. G. (2004). _Selective reconfiguration of layer 4 visual cortical circuitry by visual deprivation_ | Nat Neurosci 7:1353–1359 | [DOI](https://doi.org/10.1038/nn1351) | Original experiment / microcircuit | Visual deprivation can reconfigure E/I drive in specific layers; argues against a single scaling model for the whole cortex |
 | (Turrigiano & Nelson, 2004, Nat Rev Neurosci) | Turrigiano, G. G.; Nelson, S. B. (2004). _Homeostatic plasticity in the developing nervous system_ | Nat Rev Neurosci 5:97–107 | [DOI](https://doi.org/10.1038/nrn1327) | Review / developmental mechanisms | Developed a multiscale homeostatic framework; cannot serve as an independent experimental replication |
 | (Wierenga et al., 2005, J Neurosci) | Wierenga, C. J.; Ibata, K.; Turrigiano, G. G. (2005). _Postsynaptic expression of homeostatic plasticity at neocortical synapses_ | J Neurosci 25(11):2895–2905 | [DOI](https://doi.org/10.1523/JNEUROSCI.5217-04.2005) | Original experiment / imaging and patch clamp | Under certain culture conditions, postsynaptic AMPAR increase predominates; cannot extrapolate that all compensation is postsynaptic |

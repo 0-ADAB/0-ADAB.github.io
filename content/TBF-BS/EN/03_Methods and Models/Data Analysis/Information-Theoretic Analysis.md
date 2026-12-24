@@ -1,15 +1,21 @@
 ---
 publish: true
+type: method
+title: "Information-Theoretic Analysis"
+axis: Methods and Models
+category: "Data Analysis"
+core: false
+description: "Information-theoretic analysis uses entropy, mutual information, conditional mutual information, transfer entropy, and multivariate information decomposition to quantify the statistical information that neural activity carries about stimuli, behavior, or other neural signals, together with its temporal relationships, while requiring explicit treatment of finite-sample bias, nonstationarity, and the boundaries of causal inference."
 aliases:
   - Information Theory Analysis
   - Neural Information Theory Analysis
   - Information-Theoretic Analysis
-title: Information-Theoretic Analysis
-description: Information-theoretic analysis uses entropy, mutual information, conditional mutual information, transfer entropy, and multivariate information decomposition to quantify the statistical information that neural activity carries about stimuli, behavior, or other neural signals, together with its temporal relationships, while requiring explicit treatment of finite-sample bias, nonstationarity, and the boundaries of causal inference.
-created: 2026-11-29T03:35:06.058Z
+  - Information Theory Analysis
 tags:
   - Type/Method
   - Layer/Observation
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Information-Theoretic Analysis
@@ -266,7 +272,7 @@ The XOR system above provides a standard counterexample that can be verified by 
 | Permutation tests and multiple-comparison correction | Provide single-test/family-wise error control that complements MI/TE point estimates | Sparse-sampling bias cannot be solved by adjusting significance thresholds alone |
 | PID/PED/complex network analysis | PID and PED address different higher-order information decomposition problems; network statistics usually concern edges or overall structure | Conflating information decomposition with pairwise correlation networks or IIT's integrated information damages interpretation |
 | Causal intervention/optogenetics/DBS | Information-theoretic measures describe observed dependence; intervention can test whether certain activity components are used in behavior | Mechanistic claims require identifiable manipulations, temporal order, and appropriate controls |
-| Reproducibility and open science | Public disclosure of binning, estimators, sample size, variables, and conditioning sets determines whether results are verifiable | "MI is significant" is not "the result has been independently replicated" |
+| [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility\|Reproducibility]] and open science | Public disclosure of binning, estimators, sample size, variables, and conditioning sets determines whether results are verifiable | "MI is significant" is not "the result has been independently replicated" |
 
 Main sources: (Quian Quiroga & Panzeri, 2009, Nat Rev Neurosci; Barnett et al., 2009, Phys Rev Lett; Panzeri et al., 2017, Neuron; Timme & Lapish, 2018, eNeuro; Luppi et al., 2024, Trends Cogn Sci; Luppi et al., 2026, Nat Hum Behav)
 
@@ -276,7 +282,7 @@ Main sources: (Quian Quiroga & Panzeri, 2009, Nat Rev Neurosci; Barnett et al., 
 - **Population vector analysis:** statistical information between high-dimensional neural activity vectors and stimulus/behavior.
 - **Representational similarity analysis:** relationship between cross-condition representational geometry and information content, though the two are not equivalent measures.
 - **Neural signal decoding, multivariate pattern analysis (MVPA), encoding models:** complementary tests of neural coding and readability.
-- **Reproducibility:** sample sufficiency, binning schemes, estimator choice, stimulus priors, and cross-session validation.
+- **[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]]:** sample sufficiency, binning schemes, estimator choice, stimulus priors, and cross-session validation.
 - **Place cells, boundary cells, central executive network:** neural objects to which information theory may later be applied under specific hypotheses; there is currently no evidence to claim established information-theoretic conclusions on this basis.
 - **Shannon entropy, mutual information, conditional mutual information, KL divergence, transfer entropy, Granger causality, partial information decomposition (PID), partial entropy decomposition (PED), redundancy, synergy, probabilistic population coding, brain network analysis, functional connectivity, consciousness science:** candidates that may develop into independent term or method nodes.
 

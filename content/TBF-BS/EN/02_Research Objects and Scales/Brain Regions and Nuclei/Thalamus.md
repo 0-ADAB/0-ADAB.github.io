@@ -1,15 +1,20 @@
 ---
 publish: true
+type: concept
+title: "Thalamus"
+axis: Research Objects and Scales
+category: "Brain Regions and Nuclei"
+core: false
+description: "The thalamus is a bilateral diencephalic structure composed of multiple nuclei that differ in connections and cell types; through thalamocortical, basal ganglia, and hippocampus-related circuits it participates in sensorimotor information transmission, attention and cognitive control, sleep–wakefulness, and memory."
 aliases:
-  - Thalamus
-  - dorsal thalamus
-  - Dorsal Thalamus
-title: Thalamus
-description: The thalamus is a bilateral diencephalic structure composed of multiple nuclei that differ in connections and cell types; through thalamocortical, basal ganglia, and hippocampus-related circuits it participates in sensorimotor information transmission, attention and cognitive control, sleep–wakefulness, and memory.
-created: 2026-11-29T02:45:41.806Z
+  - "Thalamus"
+  - "dorsal thalamus"
+  - "Dorsal Thalamus"
 tags:
   - Type/Concept
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Thalamus
@@ -44,7 +49,7 @@ The dorsal thalamus is located in the diencephalon, paired left and right, adjac
 | **Ventral posterior nuclear group** | VPL, VPM | Somatic/facial sensation relayed to cortex, subdivisions animal-dependent | "The thalamus contains only sensory nuclei" |
 | **Ventral anterior/ventrolateral nuclear group** | VA, VL | Basal ganglia and cerebellar inputs and motor cortical circuits | "The thalamus is directly equivalent to the basal ganglia" |
 | **Mediodorsal nucleus** | MD (or subgroups such as MDmc) | Prefrontal, orbitofrontal, and cognitive control/decision circuits | "MD is only responsible for simple sensory relay" |
-| **Anterior thalamic nuclear group** | ATN: AD, AV, AM, etc. | Hippocampus–subiculum–mammillary body–cingulate/parahippocampal network and head direction | "The entire ATN is just one kind of memory cell population" |
+| **Anterior thalamic nuclear group** | ATN: AD, AV, AM, etc. | [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Hippocampus\|Hippocampus]]–subiculum–mammillary body–cingulate/parahippocampal network and head direction | "The entire ATN is just one kind of memory cell population" |
 | **Pulvinar/lateral posterior nucleus** | Pulvinar; rodent LP as a related higher-order visual thalamic nucleus | Attentional/state signals between visual and parieto-frontal association cortex | "Rodent LP corresponds strictly one-to-one to all primate pulvinar subregions" |
 | **Intralaminar/midline nuclear groups** | CL, CM-Pf, reuniens, etc. (varying atlases) | Widespread cortical/striatal circuits, arousal and memory integration | "Intralaminar nuclei = a boundless center of consciousness" |
 | **Thalamic reticular nucleus** | TRN | Mostly GABAergic, receives thalamic and cortical collaterals and inhibits thalamic relay | "The TRN is an excitatory cortical relay nucleus like the LGN" |
@@ -226,7 +231,7 @@ No. The 2026 multicenter large-sample population data show average volume differ
 
 - **Overall region and adjacent structures:** diencephalon; hypothalamus; subthalamic nucleus; epithalamus; cerebral cortex; prefrontal cortex; primary visual cortex; primary auditory cortex; primary somatosensory cortex; hippocampus; subiculum; mammillary body; basal ganglia; cerebellum; brainstem.
 - **Thalamic nuclei and projections:** lateral geniculate nucleus; medial geniculate nucleus; VPL; VPM; ventral anterior nucleus; ventrolateral nucleus; mediodorsal thalamic nucleus; anterior thalamic nuclei; anterodorsal thalamic nucleus; pulvinar; lateral posterior nucleus; thalamic reticular nucleus; central lateral nucleus; parafascicular nucleus; CM-Pf; midline reuniens nucleus.
-- **Cells and molecules:** thalamocortical projection neurons; GABAergic reticular nucleus neurons; T-type calcium channels; glutamate; GABA; acetylcholine; norepinephrine; core/matrix projections; tonic/burst firing; feedforward inhibition.
+- **Cells and molecules:** thalamocortical projection neurons; GABAergic reticular nucleus neurons; T-type calcium channels; glutamate; [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA|GABA]]; acetylcholine; norepinephrine; core/matrix projections; tonic/burst firing; feedforward inhibition.
 - **Scientific questions and functions:** attention; visual selection; sleep spindles; slow oscillations; REM sleep; arousal; state and content of consciousness; working memory; task rules; cognitive flexibility; spatial navigation; head-direction cells; episodic memory; state estimation; thalamocortical synchrony.
 - **Clinical and methods:** drug-refractory epilepsy; ANT-DBS; disorders of consciousness; deep brain stimulation; low-intensity focused ultrasound; in vivo neuronal recording; LFP/EEG; optogenetics; chemogenetics; projection tracing; high-resolution MRI; multi-omics atlases; reproducibility; causal inference.
 

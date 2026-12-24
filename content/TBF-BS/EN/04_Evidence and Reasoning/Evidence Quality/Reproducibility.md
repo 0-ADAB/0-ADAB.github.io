@@ -1,17 +1,29 @@
 ---
 publish: true
+type: concept
+title: Reproducibility
+axis: Evidence and Reasoning
+category: Evidence Quality
+core: false
+description: "Distinguishing computational reproducibility, independent replication, and cross-context generalization, and assessing the reliability and applicability boundaries of findings on the basis of direct replication studies and neuroscience methodological evidence."
 aliases:
   - Reproducibility
   - Replicability
   - Reproducibility (computational)
+  - Replicability
   - Replication crisis
   - Reproducibility of scientific research
-title: Reproducibility
-description: Distinguishing computational reproducibility, independent replication, and cross-context generalization, and assessing the reliability and applicability boundaries of findings on the basis of direct replication studies and neuroscience methodological evidence.
-created: 2026-11-29T04:29:33.231Z
 tags:
   - Type/Concept
   - Layer/Evidence
+review_status: needs_review
+related_questions: []
+related_concepts: []
+related_methods: []
+related_claims: []
+related_evidence: []
+related_applications: []
+agent: ["DeepSeek-V4.1-Flash", "step-5-preview"]
 ---
 
 # Reproducibility
@@ -48,7 +60,7 @@ What must be clearly distinguished is: **it is still difficult to find direct re
 
 | Term | Meaning | Relation to this page |
 | --- | --- | --- |
-| Reliability | The degree of consistency when the same measurement instrument is used repeatedly | A **measurement property**, an upper-bound constraint on replication, not equivalent to reproducibility (Noble et al., 2019, NeuroImage; Elliott et al., 2020, Psychol Sci) |
+| [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability\|Reliability]] | The degree of consistency when the same measurement instrument is used repeatedly | A **measurement property**, an upper-bound constraint on replication, not equivalent to reproducibility (Noble et al., 2019, NeuroImage; Elliott et al., 2020, Psychol Sci) |
 | Robustness | The degree to which a conclusion is sensitive to analysis methods and model specifications | Tests the sensitivity of conclusions under reasonable analytical choices; a different question from computational recomputation using the same code and data (Botvinik-Nezer et al., 2020, Nature; Carp, 2012, Front Neurosci) |
 | Effect size inflation | Published effect sizes are systematically larger than the true effect sizes | One of the main manifestations of replication failure, often caused jointly by low power and selective reporting (Szucs & Ioannidis, 2017, PLoS Biol; Ioannidis, 2008, Epidemiology) |
 | Publication bias | Whether a result is significant affects its probability of being published | An **upstream cause** of replication failure, not reproducibility itself (Franco et al., 2014, Science; Fanelli, 2012, Scientometrics; Nissen et al., 2016, eLife) |
@@ -144,7 +156,7 @@ Neuroscience subfields still lack large, directly comparable replication project
 
 | Measure | Mechanism of action | Current evidence |
 | --- | --- | --- |
-| Preregistration and Registered Reports | Peer review and the publication decision are completed before results are known, curbing selective reporting | Observational comparison: the first-hypothesis positive rate was 44% in 71 published Registered Reports versus 96% in a random sample of the conventional literature (152 papers) (Scheel et al., 2021, Adv Methods Pract Psychol Sci). **Note: the two groups are not comparable in study type or author population, and this difference cannot be attributed directly to Registered Reports themselves** |
+| [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Preregistration\|Preregistration]] and Registered Reports | Peer review and the publication decision are completed before results are known, curbing selective reporting | Observational comparison: the first-hypothesis positive rate was 44% in 71 published Registered Reports versus 96% in a random sample of the conventional literature (152 papers) (Scheel et al., 2021, Adv Methods Pract Psychol Sci). **Note: the two groups are not comparable in study type or author population, and this difference cannot be attributed directly to Registered Reports themselves** |
 | Data sharing and the FAIR principles | Improve checkability, enabling others to recompute and reanalyze | The FAIR principles provide a framework for findable, accessible, interoperable, and reusable data management (Wilkinson et al., 2016, Sci Data); one study assessed the impact of shared neuroimaging data on subsequent literature (Milham et al., 2018, Nat Commun), but the causal link between increased sharing and increased actual replication rates has not been established |
 | Reporting guidelines (ARRIVE 2.0, etc.) | Improve the transparency and checkability of experimental procedures | These are **normative recommendations**. Compliance with guidelines has itself been empirically surveyed, but the claim "following guidelines improved replication success" lacks direct validation (Percie du Sert et al., 2020, PLoS Biol) |
 | Predefined analysis plans and multiverse analysis | Explicitly expose the space of analytical choices, distinguishing robust from non-robust conclusions | Empirical recommendations based on the 70-team study (Botvinik-Nezer et al., 2020, Nature); their effect in reducing false positives lacks prospective controlled validation |
@@ -193,7 +205,7 @@ Neuroscience subfields still lack large, directly comparable replication project
 - Evidence and Reasoning Axis: the place of evidence quality, claims, and replication in the overall framework (axis home page path to be verified).
 - Methods and Models Axis: the conditions for reproducibility of different measurement and analysis methods (axis home page path to be verified).
 - Scientific Questions Axis: which independent studies are needed to verify specific questions (axis home page path to be verified).
-- Construct validity: why stable, significant task results may still lack adequate validation of the target construct (to check whether a node already exists).
+- Construct validity: why stable, significant task results may still lack adequate validation of the target construct.
 
 **Candidate nodes (the full Vault could not be inspected in this round, so no unverified wikilinks are added):** statistical power, preregistration, measurement reliability, effect size, publication bias, meta-analysis, external validation, cross-species extrapolation, multiple-comparison correction, Registered Reports.
 

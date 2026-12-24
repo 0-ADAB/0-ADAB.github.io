@@ -1,16 +1,21 @@
 ---
 publish: true
+type: method
+title: "Visual Two-Alternative Choice Task"
+axis: Methods and Models
+category: "Behavioral and Experimental Paradigms"
+core: false
+description: "The visual two-alternative choice task measures perceptual sensitivity, choice preference, response speed, and strategy by mapping controlled visual evidence onto two mutually exclusive choices, and provides a testable paradigm for linking neural activity to behavioral mechanisms."
 aliases:
-  - Visual Two-Alternative Forced-Choice Task
-  - Visual Two-Choice Task
-  - Visual two-alternative choice task
-  - Visual Two-Alternative Choice Discrimination Paradigm
-title: Visual Two-Alternative Choice Task
-description: The visual two-alternative choice task measures perceptual sensitivity, choice preference, response speed, and strategy by mapping controlled visual evidence onto two mutually exclusive choices, and provides a testable paradigm for linking neural activity to behavioral mechanisms.
-created: 2026-11-29T04:05:32.772Z
+  - "Visual Two-Alternative Forced-Choice Task"
+  - "Visual Two-Choice Task"
+  - "Visual two-alternative choice task"
+  - "Visual Two-Alternative Choice Discrimination Paradigm"
 tags:
   - Type/Method
   - Layer/Observation
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Visual Two-Alternative Choice Task
@@ -213,7 +218,7 @@ The table below does not treat all studies as the same type of independent repli
 | --- | --- | --- |
 | **MT lesions: motion vs orientation discrimination controls** | Chemical lesions of monkey MT significantly raised motion-direction discrimination thresholds but less affected a static-stripe orientation/contrast control, indicating a region-specific functional contribution to motion perception (Newsome & Paré, 1988, J Neurosci). | **Original causal lesion**; long-term changes and specific stimulus conditions may limit generalization |
 | **Simultaneous comparison of MT neurons and psychophysics** | Monkeys made left/right direction choices on the same random-dot motion trials; researchers compared MT neuronal motion responses with animals' psychometric sensitivity (Newsome et al., 1989, Nature; Britten et al., 1992, J Neurosci). | **Original correlational recording**; similar neuronal sensitivity does not uniquely determine the neural pooling method |
-| **MT microstimulation changes motion-direction judgments** | Microstimulation in MT sites with characterized direction selectivity biased monkeys' perceptual judgments toward that direction (Salzman et al., 1990, Nature). | **Original causal microstimulation**; stimulation spread and the specific task limit interpretation |
+| **MT microstimulation changes motion-direction judgments** | [[TBF-BS/EN/03_Methods and Models/Causal Interventions/Microstimulation\|Microstimulation]] in MT sites with characterized direction selectivity biased monkeys' perceptual judgments toward that direction (Salzman et al., 1990, Nature). | **Original causal microstimulation**; stimulation spread and the specific task limit interpretation |
 | **Random-dot stimulus statistics and MT neural noise** | Systematically manipulated motion coherence and measured MT responses; different evidence levels changed the signal available to the neuronal population (Britten et al., 1993, Vis Neurosci). | **Stimulus–neural response measurement**; the generation rule used cannot be equated unconditionally with other RDM code |
 | **Choice probability/noise correlation and neural readout models** | Separated trial-to-trial fluctuations of MT firing under identical stimuli from covariation with monkey behavioral choices, and jointly fitted thresholds, correlated noise, and choice probability with a neural pooling model (Britten et al., 1996, Vis Neurosci; Shadlen et al., 1996, J Neurosci). | **Original recording + model**; choice probability is not proof of feedforward causality |
 | **Gradual LIP activity and reaction time** | In the classic monkey RDM saccade task, LIP cell activity varied with choice, visual strength, and time; the free-RT paradigm constrained both accuracy and decision speed (Shadlen & Newsome, 2001, J Neurophysiol; Roitman & Shadlen, 2002, J Neurosci). | **Correlational recording and mechanistic hypothesis**; activity shape may combine saccade preparation and spatial selection |
@@ -259,7 +264,7 @@ The table below does not treat all studies as the same type of independent repli
 - **Research objects and network candidates:** MT/V5 (middle temporal visual area), LIP (lateral intraparietal area), prefrontal cortex, central executive network, visual cortex, superior colliculus, basal ganglia, sensory–action transformation networks.
 - **Scientific question candidates:** how the brain selects actions, how basal ganglia contribute to action selection and inhibition, how the prefrontal cortex contributes to cognitive control, how sensory evidence accumulates into decisions, how prior experience influences perception.
 - **Experimental method candidates:** random-dot motion discrimination task, visual signal detection, psychometric curves, saccade tasks, wheel-behavior paradigms, Go/No-Go, two-interval 2AFC, neural population simultaneous recording, optogenetics, microstimulation, reversible neuronal inactivation.
-- **Models and evaluation candidates:** drift-diffusion model, evidence-accumulation model, Bayesian observer model, speed–accuracy tradeoff, effect size and confidence interval, internal validity, reproducibility, publication bias, lapse and choice-history models.
+- **Models and evaluation candidates:** drift-diffusion model, evidence-accumulation model, Bayesian observer model, speed–accuracy tradeoff, [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Effect Size and Confidence Interval|effect size and confidence interval]], internal validity, reproducibility, publication bias, lapse and choice-history models.
 
 ## References
 
@@ -269,7 +274,7 @@ Body text uses **author–year–journal abbreviation** form, e.g., `(Roitman & 
 | --- | --- | --- | --- | --- | --- |
 | (Newsome & Paré, 1988, J Neurosci) | Newsome WT; Paré EB. _A selective impairment of motion perception following lesions of the middle temporal visual area (MT)_ | J Neurosci 8:2201–2211 (1988) | [DOI](https://doi.org/10.1523/JNEUROSCI.08-06-02201.1988) | Original monkey lesion + visual psychophysics | MT lesions raised visual motion thresholds with less effect on orientation/contrast controls; specific motion task and brain region |
 | (Newsome et al., 1989, Nature) | Newsome WT; Britten KH; Movshon JA. _Neuronal correlates of a perceptual decision_ | Nature 341:52–54 (1989) | [DOI](https://doi.org/10.1038/341052a0) | Original monkey MT single-unit + behavior | Link between neural and psychophysical sensitivity in the same task; coding correlation does not imply causal necessity |
-| (Salzman et al., 1990, Nature) | Salzman CD; Britten KH; Newsome WT. _Cortical microstimulation influences perceptual judgements of motion direction_ | Nature 346:174–177 (1990) | [DOI](https://doi.org/10.1038/346174a0) | Original monkey MT microstimulation | Microstimulation biased motion-direction judgments; stimulation spread and the specific task limit precise cellular mechanisms |
+| (Salzman et al., 1990, Nature) | Salzman CD; Britten KH; Newsome WT. _Cortical microstimulation influences perceptual judgements of motion direction_ | Nature 346:174–177 (1990) | [DOI](https://doi.org/10.1038/346174a0) | Original monkey MT microstimulation | [[TBF-BS/EN/03_Methods and Models/Causal Interventions/Microstimulation\|Microstimulation]] biased motion-direction judgments; stimulation spread and the specific task limit precise cellular mechanisms |
 | (Britten et al., 1992, J Neurosci) | Britten KH; Shadlen MN; Newsome WT; Movshon JA. _The analysis of visual motion: a comparison of neuronal and psychophysical performance_ | J Neurosci 12:4745–4765 (1992) | [DOI](https://doi.org/10.1523/JNEUROSCI.12-12-04745.1992) | Original monkey simultaneous recording/behavior | Single-cell and animal discrimination thresholds compared under identical stimuli; correlation and pooling mechanisms still require modeling |
 | (Britten et al., 1993, Vis Neurosci) | Britten KH; Shadlen MN; Newsome WT; Movshon JA. _Responses of neurons in macaque MT to stochastic motion signals_ | Vis Neurosci 10:1157–1169 (1993) | [DOI](https://doi.org/10.1017/S0952523800010269) | Original monkey MT stimulus–response measurement | Random-dot coherence altered visual motion neural signals; the specific definition of coherence depends on the dot-update algorithm |
 | (Britten et al., 1996, Vis Neurosci) | Britten KH; Newsome WT; Shadlen MN; Celebrini S; Movshon JA. _A relationship between behavioral choice and the visual responses of neurons in macaque MT_ | Vis Neurosci 13:87–100 (1996) | [DOI](https://doi.org/10.1017/S095252380000715X) | Original monkey choice-probability study | MT trial fluctuations correlated with choice under fixed stimuli; cannot alone prove one-way MT→choice causality |

@@ -1,15 +1,20 @@
 ---
 publish: true
+type: concept
+title: "Synaptic Vesicle"
+axis: Research Objects and Scales
+category: "Subcellular Structures and Synapses"
+core: false
+description: "A synaptic vesicle is a small membranous organelle in the presynaptic terminal of chemical synapses that loads neurotransmitters, fuses with the plasma membrane under Ca²⁺ control, and is regenerated through recycling pathways; it is an important material basis of quantal synaptic transmission."
 aliases:
   - Synaptic vesicle
   - Synaptic vesicles
   - Synaptic Vesicle
-title: Synaptic Vesicle
-description: A synaptic vesicle is a small membranous organelle in the presynaptic terminal of chemical synapses that loads neurotransmitters, fuses with the plasma membrane under Ca²⁺ control, and is regenerated through recycling pathways; it is an important material basis of quantal synaptic transmission.
-created: 2026-11-28T19:37:51.972Z
 tags:
   - Type/Concept
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Synaptic Vesicle
@@ -108,7 +113,7 @@ Two 2025 in situ time-resolved cryo-EM studies advanced the debate to concrete m
 
 ## Key Studies and Reproducibility
 
-| Evidence theme | Initiating studies and cross-methods | Reproducibility and inference boundaries |
+| Evidence theme | Initiating studies and cross-methods | [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility\|Reproducibility]] and inference boundaries |
 | --- | --- | --- |
 | Vesicles and quantal release | Early electrophysiology, ultrastructure, membrane turnover (Fatt & Katz, 1952, J Physiol; De Robertis & Bennett, 1955, J Biophys Biochem Cytol; Heuser & Reese, 1973, J Cell Biol; Ceccarelli et al., 1973, J Cell Biol) | Basic framework is solid; a single quantum event does not exclude coordinated fusion of multiple vesicles |
 | Molecular loading and vesicle identity | Independent discovery of VGLUT, average vesicle chemical quantification, 2024 in situ molecular structure (Bellocchio et al., 2000, Science; Takamori et al., 2000, Nature; Takamori et al., 2006, Cell; Wang et al., 2024, Nature; Kravčenko et al., 2024, PNAS) | Complementary across biochemistry, genetics, and structure; the specific copy number of individual vesicles remains heterogeneous |

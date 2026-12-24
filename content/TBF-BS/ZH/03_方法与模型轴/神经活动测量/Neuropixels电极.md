@@ -1,16 +1,21 @@
 ---
 publish: true
+type: method
+title: "Neuropixels电极"
+axis: 方法与模型
+category: "神经活动测量"
+core: false
+description: "Neuropixels是一类集成式高密度硅基细胞外电极探针，可沿针柄同时采集多位置神经电位，用于推断单元放电、局部场电位和跨脑区群体活动，但结果受采样选择、漂移和脉冲分类质量限制。"
 aliases:
   - Neuropixels
   - Neuropixels probe
   - Neuropixels探针
   - 神经像素电极
-title: Neuropixels电极
-description: Neuropixels是一类集成式高密度硅基细胞外电极探针，可沿针柄同时采集多位置神经电位，用于推断单元放电、局部场电位和跨脑区群体活动，但结果受采样选择、漂移和脉冲分类质量限制。
-created: 2026-10-17T02:31:36.894Z
 tags:
   - 类型/方法
   - 层/观测
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Neuropixels电极
@@ -37,7 +42,7 @@ tags:
 
 ### 1. 信号从哪里来：AP 与 LFP 不是同一个读数
 
-神经元跨膜电流在导电组织中形成胞外电场，电极记录多个电流源与汇叠加后的电位。快速动作电位往往呈现局部化的高频胞外波形；局部场电位（local field potential，LFP）则包含较慢的群体电流变化，其来源受突触活动、细胞几何构型、共同输入及体积传导影响。**LFP 不是许多动作电位的简单加总，也不能凭一个频段唯一确定神经机制。**(Gold et al., 2006, J Neurophysiol; Buzsáki et al., 2012, Nat Rev Neurosci; Einevoll et al., 2013, Nat Rev Neurosci)
+神经元跨膜电流在导电组织中形成胞外电场，电极记录多个电流源与汇叠加后的电位。快速动作电位往往呈现局部化的高频胞外波形；[[TBF-BS/ZH/03_方法与模型轴/神经活动测量/局部场电位|局部场电位]]（local field potential，LFP）则包含较慢的群体电流变化，其来源受突触活动、细胞几何构型、共同输入及体积传导影响。**LFP 不是许多动作电位的简单加总，也不能凭一个频段唯一确定神经机制。**(Gold et al., 2006, J Neurophysiol; Buzsáki et al., 2012, Nat Rev Neurosci; Einevoll et al., 2013, Nat Rev Neurosci)
 
 芯片可对原始电压进行放大、滤波、多路复用和数字化。经典 NP 1.0 的 AP 和 LFP 读出采用不同带宽配置；NP 2.0 与其他衍生型号的具体读出结构并不都相同，不能给所有 Neuropixels 一概套用 NP 1.0 的频带与采样规格。(Jun et al., 2017, Nature; Steinmetz et al., 2021, Science)
 
@@ -205,8 +210,8 @@ tags:
 | **传统多电极阵列／四电极（tetrode）** | 同属胞外电生理，历史数据和自动排序研究可互相参照。(Rossant et al., 2016, Nat Neurosci) | 通道数、位点间距和漂移行为相同；不能跨几何结构套用相同单元质量阈值。 |
 | **高密度光学 Ca²⁺ 成像** | 有机会观察细胞形态、亚细胞位置及同一视野细胞的长期变化，与 Neuropixels 的尖峰级时序互补。(Siegle & Steinmetz, 2026, Nat Rev Neurosci) | 光学 Ca²⁺ 信号可无模型地重建每一个动作电位，或直接等价于胞外 spike times。 |
 | **EEG／MEG／皮层脑电** | 可获得较广空间范围的电活动或脑电磁场信息；其信号来源与 LFP 的物理机制部分相关。(Buzsáki et al., 2012, Nat Rev Neurosci) | EEG／MEG 和 Neuropixels 的信号都是单神经元放电或具有相同尺度的定位精度。 |
-| **功能磁共振成像（fMRI）** | 能无创观察人类广域脑活动相关的血流动力学变化，与 Neuropixels 的高时间精度细胞外电学证据在尺度上互补。 | 同一位置的 BOLD 与尖峰可一一对应，或从两种方法的相关性直接获得突触方向。 |
-| **光遗传学／optotagging** | 可在适当遗传和对照条件下操纵特定细胞群，给胞外 unit 添加更可信的身份线索；2026 年 Neuropixels Opto 将部分功能集成。(Lima et al., 2009, PLoS One; Lakunina et al., 2026, Nat Methods) | 只要有短潜伏期响应就能排除一切网络间接效应、光伪迹或细胞类型误标。 |
+| **[[TBF-BCI/ZH/知识节点/方法与技术/脑信号采集与定位/功能磁共振成像（fMRI）\|功能磁共振成像（fMRI）]]** | 能无创观察人类广域脑活动相关的血流动力学变化，与 Neuropixels 的高时间精度细胞外电学证据在尺度上互补。 | 同一位置的 BOLD 与尖峰可一一对应，或从两种方法的相关性直接获得突触方向。 |
+| **[[TBF-BS/ZH/03_方法与模型轴/因果干预/光遗传学\|光遗传学]]／optotagging** | 可在适当遗传和对照条件下操纵特定细胞群，给胞外 unit 添加更可信的身份线索；2026 年 Neuropixels Opto 将部分功能集成。(Lima et al., 2009, PLoS One; Lakunina et al., 2026, Nat Methods) | 只要有短潜伏期响应就能排除一切网络间接效应、光伪迹或细胞类型误标。 |
 | **组织学、空间转录组与脑区图谱** | 为探针轨迹、脑区位置与细胞类型提供空间／分子参照。 | 对同一未标记胞外 unit 的分子类型实现无歧义自动匹配。 |
 | **其他新型高通道硅探针** | 可从通道数、机械构型、不同物种和脑区接入能力对照 Neuropixels。(Liu et al., 2024, Nat Neurosci; Siegle & Steinmetz, 2026, Nat Rev Neurosci) | 不同品牌和设备型号应被视为 Neuropixels 的同一版本。 |
 
@@ -214,10 +219,10 @@ tags:
 
 ## 相关节点
 
-- **神经活动测量：** 功能磁共振成像（fMRI）、脑电图（EEG）、脑磁图（MEG）、双光子钙成像、细胞外电生理、全细胞膜片钳、局部场电位（LFP）。
-- **硬件与范式：** Neuropixels 1.0、Neuropixels 2.0、Neuropixels Ultra、Neuropixels Opto、光遗传学、光遗传标签（optotagging）、慢性植入。
-- **信号与分析：** 动作电位、spike sorting、Kilosort、SpikeInterface、神经元群体编码、交叉相关、运动漂移校正、时间同步、脑区配准。
-- **推断与证据质量：** 测量信度、可重复性、因果推断、伪重复、细胞类型识别、采样偏差。
+- **神经活动测量：** [[TBF-BCI/ZH/知识节点/方法与技术/脑信号采集与定位/功能磁共振成像（fMRI）|功能磁共振成像（fMRI）]]、[[TBF-BS/ZH/03_方法与模型轴/神经活动测量/脑电图|脑电图]]（EEG）、[[TBF-BS/ZH/03_方法与模型轴/神经活动测量/脑磁图|脑磁图]]（MEG）、双光子钙成像、细胞外电生理、全细胞膜片钳、[[TBF-BS/ZH/03_方法与模型轴/神经活动测量/局部场电位|局部场电位]]（LFP）。
+- **硬件与范式：** Neuropixels 1.0、Neuropixels 2.0、Neuropixels Ultra、Neuropixels Opto、[[TBF-BS/ZH/03_方法与模型轴/因果干预/光遗传学|光遗传学]]、光遗传标签（optotagging）、慢性植入。
+- **信号与分析：** [[TBF-BCI/ZH/知识节点/概念与原理/神经细胞与电生理/动作电位|动作电位]]、spike sorting、Kilosort、SpikeInterface、神经元群体编码、交叉相关、运动漂移校正、时间同步、脑区配准。
+- **推断与证据质量：** 测量信度、[[TBF-BS/ZH/04_证据与推理轴/证据质量/可重复性|可重复性]]、因果推断、伪重复、细胞类型识别、采样偏差。
 
 ## 参考资料
 

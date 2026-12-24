@@ -1,15 +1,20 @@
 ---
 publish: true
+type: method
+title: "Functional Magnetic Resonance Imaging"
+axis: Methods and Models
+category: "Neural Activity Measurement"
+core: false
+description: "Functional magnetic resonance imaging indirectly observes brain-activity-related blood-flow and blood-oxygenation changes via magnetic resonance signals such as blood-oxygen-level dependence; it is used to study task responses and functional networks, but its neural interpretation depends on vascular physiology, experimental design, and statistical models."
 aliases:
   - fMRI
   - Functional magnetic resonance imaging
   - functional magnetic resonance imaging
-title: Functional Magnetic Resonance Imaging
-description: Functional magnetic resonance imaging indirectly observes brain-activity-related blood-flow and blood-oxygenation changes via magnetic resonance signals such as blood-oxygen-level dependence; it is used to study task responses and functional networks, but its neural interpretation depends on vascular physiology, experimental design, and statistical models.
-created: 2026-11-29T03:59:03.313Z
 tags:
   - Type/Method
   - Layer/Observation
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Functional Magnetic Resonance Imaging
@@ -122,7 +127,7 @@ The validity of inference at these layers is affected respectively by signal phy
 ### Reproducibility: Distinguishing Four Different Things
 
 1. **Acquisition/measurement reliability:** Are repeated measurements of the same person stable across sessions? For example, the average test–retest reliability of commonly used individual-difference measures in task fMRI is not ideal in comprehensive studies; this does not mean group-average task activation is entirely irreproducible. (Elliott et al., 2020, Psychol Sci)
-2. **Reproducibility of statistical results:** Does another team obtain the same results with the same data and code? Parallel analyses by multiple teams reveal that analytical strategy itself produces substantial heterogeneity. (Botvinik-Nezer et al., 2020, Nature)
+2. **[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] of statistical results:** Does another team obtain the same results with the same data and code? Parallel analyses by multiple teams reveal that analytical strategy itself produces substantial heterogeneity. (Botvinik-Nezer et al., 2020, Nature)
 3. **Replication in independent samples:** Can another sample reliably find similar effects? Small-sample task studies and brain-wide association studies should evaluate power and effect size separately. (Turner et al., 2018, Commun Biol; Marek et al., 2022, Nature)
 4. **Cross-condition transferability:** Can it transfer to new devices, age groups, tasks, populations, or clinical settings? Sufficient scan duration can improve the stability of some individual networks and predictive metrics but cannot automatically solve out-of-domain generalization. (Gordon et al., 2017, Neuron; Ooi et al., 2025, Nature)
 
@@ -156,7 +161,7 @@ The validity of inference at these layers is affected respectively by signal phy
 ### C. Methodological Validation and Clinical Assistance
 
 - **Testing statistical inference:** Numerous null-model tests found false-positive control problems in some cluster-inference procedures; multi-team analyses also showed that the same data can yield different reasonable results. (Eklund et al., 2016, PNAS; Botvinik-Nezer et al., 2020, Nature)
-- **Reliability and research design:** Task activation, individual repeated measures, brain-wide brain–behavior associations, and prediction have different reliability constraints; longer scans can help some prediction tasks, but benefits vary with research goals. (Elliott et al., 2020, Psychol Sci; Marek et al., 2022, Nature; Ooi et al., 2025, Nature; Sadil & Lindquist, 2026, Imaging Neurosci)
+- **[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability|Reliability]] and research design:** Task activation, individual repeated measures, brain-wide brain–behavior associations, and prediction have different reliability constraints; longer scans can help some prediction tasks, but benefits vary with research goals. (Elliott et al., 2020, Psychol Sci; Marek et al., 2022, Nature; Ooi et al., 2025, Nature; Sadil & Lindquist, 2026, Imaging Neurosci)
 - **Clinical presurgical language localization:** A 2025 working-group guideline recommends attention to task feasibility, quality control, reporting transparency, and clinical-outcome evaluation; its nature is practical recommendations, not proof that fMRI can independently replace intraoperative validation. (Voets et al., 2025, Apert Neuro)
 
 ## Relationships with Other Methods
@@ -178,7 +183,7 @@ The validity of inference at these layers is affected respectively by signal phy
 - **Measurement mechanisms:** Blood-oxygen-level-dependent signal (BOLD), neurovascular coupling, hemodynamic response function (HRF), cerebral blood flow (CBF), arterial spin labeling (ASL).
 - **Experimental paradigms:** Task-state functional MRI, resting-state functional MRI, event-related design, block design, naturalistic stimulus paradigms.
 - **Analysis models:** General linear model (GLM), functional connectivity, independent component analysis (ICA), multivariate pattern analysis (MVPA), multiple-comparison correction, brain network atlases.
-- **Evidence quality:** Reproducibility, measurement reliability, reverse inference, causal inference, motion artifacts, global signal regression (GSR).
+- **Evidence quality:** [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]], measurement reliability, reverse inference, causal inference, motion artifacts, global signal regression (GSR).
 
 ## References
 

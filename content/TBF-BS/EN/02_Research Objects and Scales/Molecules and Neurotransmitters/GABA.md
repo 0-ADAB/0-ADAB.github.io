@@ -1,15 +1,21 @@
 ---
 publish: true
+type: concept
+title: "GABA"
+axis: Research Objects and Scales
+category: "Molecules and Neurotransmitters"
+core: false
+description: "GABA (γ-aminobutyric acid) is an important inhibitory neurotransmitter in the adult mammalian central nervous system, regulating cellular and network activity through ionotropic GABA_A and metabotropic GABA_B receptors, with its direction of action depending on chloride homeostasis, receptor subtype, and developmental context."
 aliases:
+  - γ-Aminobutyric acid
   - γ-Aminobutyric acid
   - gamma-aminobutyric acid
   - 4-Aminobutyric acid
-title: GABA
-description: GABA (γ-aminobutyric acid) is an important inhibitory neurotransmitter in the adult mammalian central nervous system, regulating cellular and network activity through ionotropic GABA_A and metabotropic GABA_B receptors, with its direction of action depending on chloride homeostasis, receptor subtype, and developmental context.
-created: 2026-11-28T19:52:54.952Z
 tags:
   - Type/Concept
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # GABA
@@ -22,7 +28,7 @@ If excitatory input is likened to "the force that pushes a neuron to fire an act
 
 The most common mechanistic route can be written as:
 
-**Glutamate —\[GAD65/GAD67]→ GABA —\[VGAT/VIAAT]→ synaptic vesicles → activity-dependent release → GABA\_A or GABA\_B receptors → electrophysiological and circuit effects → clearance/reuptake by GAT transporters or GABA shunt metabolism.**
+**[[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/Glutamate|Glutamate]] —\[GAD65/GAD67]→ GABA —\[VGAT/VIAAT]→ synaptic vesicles → activity-dependent release → GABA\_A or GABA\_B receptors → electrophysiological and circuit effects → clearance/reuptake by GAT transporters or GABA shunt metabolism.**
 
 This is the **working model of the classic GABAergic nerve terminal**, not a requirement that every neuron releasing GABA synthesize it itself via GAD65/GAD67; some midbrain dopamine neurons can take up extracellular GABA via membrane transporters and then co-release it. (Asada et al., 1997, PNAS; Kash et al., 1997, PNAS; Guastella et al., 1990, Science; McIntire et al., 1997, Nature; Zhu et al., 2023, Nat Struct Mol Biol; Bak et al., 2006, J Neurochem; Tritsch et al., 2012, Nature; Tritsch et al., 2014, eLife)
 
@@ -50,7 +56,7 @@ The three most important distinctions for understanding GABA:
 
 ### 1. Synthesis, Vesicular Packaging, Release, and Clearance
 
-**Classic synthesis route:** Glutamate decarboxylase (GAD) converts L-glutamate into GABA, a reaction requiring pyridoxal phosphate (PLP) as a cofactor. Mammals commonly distinguish **GAD67 (gene GAD1)** and **GAD65 (gene GAD2)**; they are not fully equivalent in intracellular localization and physiological contribution. GAD67 knockout mice show reduced brain GABA and severe developmental abnormalities; GAD65 knockout mice can maintain some basal brain GABA measures but have increased susceptibility to epileptiform seizures, with genetic background effects. "Normal overall content" cannot be directly translated as "normal dynamic release." (Roberts & Frankel, 1950, J Biol Chem; Asada et al., 1997, PNAS; Kash et al., 1997, PNAS; Condie et al., 1997, PNAS)
+**Classic synthesis route:** [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/Glutamate|Glutamate]] decarboxylase (GAD) converts L-glutamate into GABA, a reaction requiring pyridoxal phosphate (PLP) as a cofactor. Mammals commonly distinguish **GAD67 (gene GAD1)** and **GAD65 (gene GAD2)**; they are not fully equivalent in intracellular localization and physiological contribution. GAD67 knockout mice show reduced brain GABA and severe developmental abnormalities; GAD65 knockout mice can maintain some basal brain GABA measures but have increased susceptibility to epileptiform seizures, with genetic background effects. "Normal overall content" cannot be directly translated as "normal dynamic release." (Roberts & Frankel, 1950, J Biol Chem; Asada et al., 1997, PNAS; Kash et al., 1997, PNAS; Condie et al., 1997, PNAS)
 
 **Vesicular release:** At the classic terminal, **VGAT/VIAAT (SLC32A1)** loads cytosolic GABA (it can also transport glycine) into synaptic vesicles, which are then released by activity-triggered Ca²⁺-dependent exocytosis. After GABA binds receptors, it can produce postsynaptic currents and can also regulate transmitter release via presynaptic GABA\_B and other receptors. (McIntire et al., 1997, Nature; Farrant & Nusser, 2005, Nat Rev Neurosci; Bettler et al., 2004, Physiol Rev)
 
@@ -175,7 +181,7 @@ For postpartum depression, randomized controlled trials of **brexanolone (a brex
 
 ## Related Nodes
 
-- **Molecules and receptors:** Glutamate, GAD65/GAD67, PLP, VGAT/VIAAT, GAT1/GAT3, GABA-T, SSADH, GABA\_A receptor, GABA\_B receptor, GABA\_A-ρ (historical GABA\_C), benzodiazepines, neurosteroids, glycine receptor.
+- **Molecules and receptors:** [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/Glutamate|Glutamate]], GAD65/GAD67, PLP, VGAT/VIAAT, GAT1/GAT3, GABA-T, SSADH, GABA\_A receptor, GABA\_B receptor, GABA\_A-ρ (historical GABA\_C), benzodiazepines, neurosteroids, glycine receptor.
 - **Ions and development:** NKCC1, KCC2, Cl⁻/HCO₃⁻, E\_GABA, shunting inhibition, depolarizing GABA, excitatory/inhibitory balance, neuronal maturation, neurodevelopment.
 - **Cells and circuits:** PV, SST, VIP interneurons, feedforward inhibition, feedback inhibition, disinhibition, presynaptic inhibition, hippocampus, neocortex, striatum, gamma oscillations, synaptic plasticity.
 - **Measurement and evidence:** GABA MRS, MEGA-PRESS, GABA+, patch clamp, chloride imaging, optogenetics, gene knockout, structural biology, reproducibility, gut–brain axis, nutritional supplement evidence.
@@ -192,7 +198,7 @@ For postpartum depression, randomized controlled trials of **brexanolone (a brex
 | (Bazemore et al., 1957, J Neurochem) | Bazemore, Elliott & Florey (1957). Isolation of factor I | J Neurochem | [Original entry](https://doi.org/10.1111/j.1471-4159.1957.tb12090.x) | Historical original study | History of isolation of an inhibitory brain extract factor; interpretation of the historical concept must refer to later functional experiments |
 | (Schofield et al., 1987, Nature) | Schofield et al. (1987). Sequence and functional expression of the GABAA receptor shows a ligand-gated receptor super-family | Nature | [Original entry](https://doi.org/10.1038/328221a0) | Original receptor cloning study | GABA\_A receptor subunit cloning and heterologous expression forming functional ion channels |
 | (Levitan et al., 1988, Nature) | Levitan et al. (1988). Structural and functional basis for GABAA receptor heterogeneity | Nature | [Original entry](https://doi.org/10.1038/335076a0) | Original receptor heterogeneity study | Different GABA\_A subunit compositions can confer different expression and functional properties |
-| (Ben-Ari et al., 1989, J Physiol) | Ben-Ari et al. (1989). Giant synaptic potentials in immature rat CA3 hippocampal neurones | J Physiol | [Original entry](https://doi.org/10.1113/jphysiol.1989.sp017762) | Original developmental hippocampal electrophysiology | Giant depolarizing potentials in juvenile rat hippocampus and pharmacological associations; recording solution affects reversal potential |
+| (Ben-Ari et al., 1989, J Physiol) | Ben-Ari et al. (1989). Giant synaptic potentials in immature rat [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/CA3\|CA3]] hippocampal neurones | J Physiol | [Original entry](https://doi.org/10.1113/jphysiol.1989.sp017762) | Original developmental hippocampal electrophysiology | Giant depolarizing potentials in juvenile rat hippocampus and pharmacological associations; recording solution affects reversal potential |
 | (Guastella et al., 1990, Science) | Guastella et al. (1990). Cloning and expression of a rat brain GABA transporter | Science | [Original entry](https://doi.org/10.1126/science.1975955) | Original cloning/functional study | Molecular cloning of GAT1 and Na⁺, Cl⁻-dependent GABA transport function |
 | (Bormann & Feigenspan, 1995, Trends Neurosci) | Bormann & Feigenspan (1995). GABAC receptors | Trends Neurosci | [Original entry](https://doi.org/10.1016/0166-2236\(95\)98370-E) | Historical nomenclature/pharmacology review | Describes the pharmacology of the ρ-class receptors formerly called GABA\_C; current nomenclature requires IUPHAR |
 | (Staley et al., 1995, Science) | Staley, Soldo & Proctor (1995). Ionic mechanisms of neuronal excitation by inhibitory GABAA receptors | Science | [Original entry](https://doi.org/10.1126/science.7638623) | Original ionic-dynamics study | Under strong activation, Cl⁻/HCO₃⁻ gradient changes can make GABA\_A depolarizing or excitatory |
@@ -209,7 +215,7 @@ For postpartum depression, randomized controlled trials of **brexanolone (a brex
 | (Treiman, 2001, Epilepsia) | Treiman (2001). GABAergic mechanisms in epilepsy | Epilepsia | [Original entry](https://doi.org/10.1046/j.1528-1157.2001.042suppl.3008.x) | Epilepsy mechanism review | Links GABA receptors, chloride conductance, and network excitability; not a monocausal explanation of epilepsy |
 | (Stell & Mody, 2002, J Neurosci) | Stell & Mody (2002). Receptors with different affinities mediate phasic and tonic GABA(A) conductances in hippocampal neurons | J Neurosci | [Original entry](https://doi.org/10.1523/JNEUROSCI.22-10-j0003.2002) | Original hippocampal electrophysiology | Pharmacological differences between phasic and tonic GABA\_A conductances in specific hippocampal neurons |
 | (Bettler et al., 2004, Physiol Rev) | Bettler et al. (2004). Molecular structure and physiological functions of GABA(B) receptors | Physiol Rev | [Original entry](https://doi.org/10.1152/physrev.00036.2003) | Systematic mechanism review | GABA\_B pre- and postsynaptic roles, Gi/o coupling, and functions across cell types |
-| (Rivera et al., 2004, J Neurosci) | Rivera et al. (2004). Mechanism of activity-dependent downregulation of the neuron-specific K-Cl cotransporter KCC2 | J Neurosci | [Original entry](https://doi.org/10.1523/JNEUROSCI.5265-03.2004) | Original activity-dependent transporter study | Persistent epileptiform activity, BDNF/TrkB, KCC2 downregulation, and altered Cl⁻ extrusion in hippocampal slices |
+| (Rivera et al., 2004, J Neurosci) | Rivera et al. (2004). Mechanism of activity-dependent downregulation of the neuron-specific K-Cl cotransporter KCC2 | J Neurosci | [Original entry](https://doi.org/10.1523/JNEUROSCI.5265-03.2004) | Original activity-dependent transporter study | Persistent epileptiform activity, [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/BDNF\|BDNF]]/TrkB, KCC2 downregulation, and altered Cl⁻ extrusion in hippocampal slices |
 | (Farrant & Nusser, 2005, Nat Rev Neurosci) | Farrant & Nusser (2005). Variations on an inhibitory theme: phasic and tonic activation of GABAA receptors | Nat Rev Neurosci | [Original entry](https://doi.org/10.1038/nrn1625) | Comprehensive review | Framework and limitations of phasic inhibition, tonic inhibition, synaptic and extrasynaptic receptors |
 | (Bak et al., 2006, J Neurochem) | Bak, Schousboe & Waagepetersen (2006). The glutamate/GABA–glutamine cycle: aspects of transport, neurotransmitter homeostasis and ammonia transfer | J Neurochem | [Original entry](https://doi.org/10.1111/j.1471-4159.2006.03913.x) | Mechanism review | GABA/glutamate–glutamine cycle between neurons and glia and nitrogen metabolism |
 | (Tyzio et al., 2006, Science) | Tyzio et al. (2006). Maternal oxytocin triggers a transient inhibitory switch in GABA signaling in the fetal brain during delivery | Science | [Original entry](https://doi.org/10.1126/science.1133212) | Original perinatal rodent study | Experiment on transient changes in GABA signaling under specific delivery conditions; not a universal rule for the human moment of birth |

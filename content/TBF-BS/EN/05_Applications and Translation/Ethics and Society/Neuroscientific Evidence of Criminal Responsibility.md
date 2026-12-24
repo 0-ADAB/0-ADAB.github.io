@@ -70,8 +70,8 @@ On a four-level scale, the field as a whole is at a stage of **transition from e
 
 ## Related Nodes
 
-- [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] (Reproducibility issues in functional-imaging research and statistical methods underpin the reliability of this type of evidence)
-- Related but not yet published nodes (to be wikilinked after publication): Admissibility of Neural Evidence in Court (Law and Policy), Neurodiversity, Neural Privacy and Mind Reading, Cognitive Liberty and Mental Integrity, Informed Consent in Brain-Computer Interfaces (Ethics and Society); Correlation and Causation, Effect Size and Confidence Interval, Convergence of Evidence, Measurement Validity (Evidence and Reasoning).
+- [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] ([[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] issues in functional-imaging research and statistical methods underpin the reliability of this type of evidence)
+- Related but not yet published nodes (to be wikilinked after publication): Admissibility of Neural Evidence in Court (Law and Policy), [[TBF-BS/EN/05_Applications and Translation/Ethics and Society/Neurodiversity|Neurodiversity]], Neural Privacy and Mind Reading, [[TBF-BS/EN/05_Applications and Translation/Ethics and Society/Cognitive Liberty and Mental Integrity|Cognitive Liberty and Mental Integrity]], [[TBF-BS/EN/05_Applications and Translation/Ethics and Society/Informed Consent in Brain-Computer Interfaces|Informed Consent in Brain-Computer Interfaces]] (Ethics and Society); Correlation and Causation, Effect Size and Confidence Interval, [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Convergence of Evidence|Convergence of Evidence]], [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Measurement Validity|Measurement Validity]] (Evidence and Reasoning).
 
 ## Key Literature and Sources
 

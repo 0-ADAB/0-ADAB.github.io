@@ -37,7 +37,7 @@ The value of these three steps can be measured against neuroscience's own proble
 
 Registered reports are easily confused with several adjacent practices and need to be clearly distinguished.
 
-**Relationship to preregistration.** Preregistration is the public, time-stamped registration of a research protocol on a platform such as OSF, but it usually **does not change the journal's review process** — review still takes place after the results are known. Registered reports turn the content of preregistration into a stage of the submission itself, adding an "irrevocable acceptance commitment." Nosek et al. (2018, PNAS) formulate the core mechanism of preregistration as "distinguishing predictions from post hoc rationalizations," and emphasize that the ideal situation is often unattainable (the data already exist, etc.), requiring strategic use; the registered report is a strengthening of this mechanism at the level of the publication process.
+**Relationship to preregistration.** [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Preregistration|Preregistration]] is the public, time-stamped registration of a research protocol on a platform such as OSF, but it usually **does not change the journal's review process** — review still takes place after the results are known. Registered reports turn the content of preregistration into a stage of the submission itself, adding an "irrevocable acceptance commitment." Nosek et al. (2018, PNAS) formulate the core mechanism of preregistration as "distinguishing predictions from post hoc rationalizations," and emphasize that the ideal situation is often unattainable (the data already exist, etc.), requiring strategic use; the registered report is a strengthening of this mechanism at the level of the publication process.
 
 **Difference from confirmatory testing.** The latter merely declares in advance what will be tested and does not change the arrangements for review and publication; what a registered report changes is **the basis of the publication decision** — the acceptance judgment is made while the results are unknown.
 
@@ -112,7 +112,7 @@ The following points are consistent across multiple independent sources and can 
 
 - [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]]: registered reports act mainly on the analysis and reporting stages and do not solve measurement-reliability problems
 - Crossover designs, randomization and blinding (both in the Research Design category, nodes to be built): the protocol stage of a registered report often needs to fix the randomization and blinding details of these designs at the same time
-- Preregistration (node to be built): the basis of the mechanism; the registered report is its strengthening at the publication-process level
+- [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Preregistration|Preregistration]] (node to be built): the basis of the mechanism; the registered report is its strengthening at the publication-process level
 - Systematic reviews and meta-analyses (nodes to be built): another class of designs aimed at pooling evidence, complementary to the confirmatory single-study positioning of registered reports
 - Experimental unit and pseudoreplication (node to be built): the sample-size plan of a registered report must address the level of the experimental unit, otherwise the power justification will be distorted
 - From correlation to causation boundary (node to be built): registered reports do not change the evidentiary threshold for causal inference

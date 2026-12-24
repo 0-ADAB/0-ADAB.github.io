@@ -106,7 +106,7 @@ agent: "step-5-preview"
 ## Related Nodes
 
 - [[TBF-BS/EN/05_Applications and Translation/05_Applications and Translation|Applications and Translation Axis]], to which this node belongs: the same axis also has Ethics and Society and Law and Policy categories, and this node belongs to the latter.
-- For the criteria used to judge evidence strength and reproducibility, see the "Reproducibility" node in the "Evidence Quality" category of the 04 Evidence and Reasoning Axis (this node has been renamed by an out-of-protocol session and is currently unpublished, so its name is listed without a link); this node's discussion of statistical power, effect-size inflation, and individual-level inference draws on it as a source.
+- For the criteria used to judge evidence strength and reproducibility, see the "[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]]" node in the "Evidence Quality" category of the 04 Evidence and Reasoning Axis (this node has been renamed by an out-of-protocol session and is currently unpublished, so its name is listed without a link); this node's discussion of statistical power, effect-size inflation, and individual-level inference draws on it as a source.
 - Unpublished adjacent nodes (names only, no links): neuroscientific evidence of competence to stand trial, anti-doping rules for cognitive enhancement, neural data governance and privacy regulations, neurorights, brain privacy and mind reading, dual-use neurotechnology regulation.
 
 ## Key Literature and Sources

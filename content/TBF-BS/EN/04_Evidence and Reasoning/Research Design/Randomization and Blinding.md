@@ -32,7 +32,7 @@ The second question is: **Does a person's behavior or judgment change after lear
 
 The two operate through different mechanisms and therefore cannot substitute for each other. Empirical evidence shows this as well: Schulz et al. (1995, JAMA), examining 250 controlled trials contained in 33 meta-analyses, found that those with inadequate allocation concealment reported systematically larger treatment effects; however well randomization is conducted, estimates still deviate from the truth whenever assessors know the allocation. Methodologically, this is precisely why the Cochrane risk of bias tool lists "randomization process" and "deviations from intended interventions" as separate domains (Higgins et al., 2011, BMJ), and why the RoB 2 tool further subdivides each domain into several signaling questions (Sterne et al., 2019, BMJ).
 
-For neuroscience experiments this distinction has an additional consequence: the noninvasive brain stimulation, behavioral paradigms, and placebo controls commonly used in neuroscience depend on participants' beliefs about "whether stimulation was received," so "whether blinding actually holds" must be measured rather than assumed (Horvath, 2015, Clin Neurophysiol). This is discussed separately in the "Placebo Control" node.
+For neuroscience experiments this distinction has an additional consequence: the noninvasive brain stimulation, behavioral paradigms, and placebo controls commonly used in neuroscience depend on participants' beliefs about "whether stimulation was received," so "whether blinding actually holds" must be measured rather than assumed (Horvath, 2015, Clin Neurophysiol). This is discussed separately in the "[[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Placebo Control|Placebo Control]]" node.
 
 ## Conceptual Definition and Boundaries
 
@@ -130,7 +130,7 @@ The following points are relatively robust evidentially, but each carries scope 
 
 **Controversy 1: Can a universal number be given for the magnitude of blinding bias?** Existing quantitative conclusions come from within-trial comparison designs that include trials "performing both blinded and non-blinded assessments." Such trials may differ systematically from other trials (the research teams place greater emphasis on methodological quality), so extrapolating their results to the bias magnitude of all trials is unwarranted. The 2025 update by Salazar et al. itself provides estimates only within the range of the included trials.
 
-**Controversy 2: The boundary between blinding and the placebo effect becomes blurred in neuroscience settings.** Blinding is necessary on the premise that participants' beliefs about allocation influence the measured outcome. In noninvasive brain stimulation studies, participants are told "whether current was applied," and "whether current was applied" is coupled with subjective effort, arousal level, and expectation itself. Wager and Atlas (2015, Nat Rev Neurosci) reviewed the neural mechanisms of the placebo effect, noting that multiple brain systems and neurochemical mediators are involved; this means that in stimulation experiments, "blinding" controls not only allocation information but also the brain processes mobilized by expectation. Whether a sham intervention then constitutes a "physiologically inert" control is a question independent of blinding technique. Related discussion also appears in the "Placebo Control" node.
+**Controversy 2: The boundary between blinding and the placebo effect becomes blurred in neuroscience settings.** Blinding is necessary on the premise that participants' beliefs about allocation influence the measured outcome. In noninvasive brain stimulation studies, participants are told "whether current was applied," and "whether current was applied" is coupled with subjective effort, arousal level, and expectation itself. Wager and Atlas (2015, Nat Rev Neurosci) reviewed the neural mechanisms of the placebo effect, noting that multiple brain systems and neurochemical mediators are involved; this means that in stimulation experiments, "blinding" controls not only allocation information but also the brain processes mobilized by expectation. Whether a sham intervention then constitutes a "physiologically inert" control is a question independent of blinding technique. Related discussion also appears in the "[[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Placebo Control|Placebo Control]]" node.
 
 This coupling has a further direct consequence: **"participants were blinded" does not equal "participants were unaware."** In an analgesia paradigm, conditioned placebo analgesia persisted even after participants were explicitly told that they had never previously received an active drug (Schafer et al., 2015, J Pain). In other words, for behavioral and perceptual outcomes, even after standard blinding procedures and disclosure manipulations have been completed, the mediating link of "belief" may not have been removed. This limits the scope of the common practice of assuming that "blinding eliminates expectation effects."
 
@@ -138,11 +138,11 @@ This coupling has a further direct consequence: **"participants were blinded" do
 
 **Boundary 1: Number of papers is not evidence strength.** The materials cited in this node include conceptual and methodological arguments (e.g., a broad definition of the placebo effect (Kaptchuk, 2002, Ann Intern Med)), methodological commentaries (Sedgwick & Hooper, 2014, BMJ), and secondary data syntheses (Freed et al., 2014, Psychiatry Res; Salazar et al., 2025, J Clin Epidemiol); these provide no new original empirical data and should not be compared on par with original observations.
 
-**Boundary 2: Randomization does not eliminate measurement error.** Low statistical power from small samples reduces both the probability that "a true effect is detected" and the probability that "a significant result is true" (Button et al., 2013, Nat Rev Neurosci). This effect is independent of how well randomization is conducted; in other words, a perfectly randomized small-sample trial can still yield unreliable estimates. Replication and power issues are developed further in the "Reproducibility" node.
+**Boundary 2: Randomization does not eliminate measurement error.** Low statistical power from small samples reduces both the probability that "a true effect is detected" and the probability that "a significant result is true" (Button et al., 2013, Nat Rev Neurosci). This effect is independent of how well randomization is conducted; in other words, a perfectly randomized small-sample trial can still yield unreliable estimates. Replication and power issues are developed further in the "[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]]" node.
 
 **Boundary 3: Knowledge states can still contaminate later evidence after the trial ends.** In placebo-controlled trials, only 45% of investigators inform participants of their allocation at trial closure (Di Blasi et al., 2002, BMJ). This means that "whether participants subsequently believe they were taking a placebo" feeds back into later research and even into their own field's judgment of placebo effects.
 
-**Generalization limits (species and populations).** The evidence in this node comes almost entirely from human clinical trials, with no corresponding evidence from animal experiments. "Blinding" in animal experiments is conceptually different—it is the operator, not the subject, who is blinded, and animals have no beliefs about treatment. This difference means the bias structure of animal experiments cannot directly adopt the framework described in this node. Related discussion appears in the "Experimental Unit and Pseudoreplication" node.
+**Generalization limits (species and populations).** The evidence in this node comes almost entirely from human clinical trials, with no corresponding evidence from animal experiments. "Blinding" in animal experiments is conceptually different—it is the operator, not the subject, who is blinded, and animals have no beliefs about treatment. This difference means the bias structure of animal experiments cannot directly adopt the framework described in this node. Related discussion appears in the "[[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Experimental Unit and Pseudoreplication|Experimental Unit and Pseudoreplication]]" node.
 
 ## Related Nodes
 
@@ -152,29 +152,29 @@ Published pages available for wikilinking:
 
 - [[TBF-BS/EN/04_Evidence and Reasoning/04_Evidence and Reasoning|Evidence and Reasoning]] (this axis's home page)
 
-- Placebo Control
+- [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Placebo Control|Placebo Control]]
 
-- Crossover Design
+- [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Crossover Design|Crossover Design]]
 
 - Within-Subject and Between-Subject Designs
 
-- Systematic Review
+- [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Systematic Review|Systematic Review]]
 
-- Meta-Analysis
+- [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Meta-Analysis|Meta-Analysis]]
 
-- Registered Report
+- [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Registered Report|Registered Report]]
 
-- Experimental Unit and Pseudoreplication
+- [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Experimental Unit and Pseudoreplication|Experimental Unit and Pseudoreplication]]
 
-- Cross-Sectional and Longitudinal Studies
+- [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Cross-Sectional and Longitudinal Studies|Cross-Sectional and Longitudinal Studies]]
 
-- Genome-Wide Association Study
+- [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Genome-Wide Association Study|Genome-Wide Association Study]]
 
-- Twin Study
+- [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Twin Study|Twin Study]]
 
 - Surrogate Measures Are Not Direct Neural Activity
 
-- Mechanistic Explanation
+- [[TBF-BS/EN/04_Evidence and Reasoning/Types of Inference/Mechanistic Explanation|Mechanistic Explanation]]
 
 ## Key References and Resources
 

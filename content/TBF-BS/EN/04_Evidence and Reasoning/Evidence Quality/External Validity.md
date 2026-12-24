@@ -1,16 +1,21 @@
 ---
 publish: true
+type: concept
+title: "External Validity"
+axis: Evidence and Reasoning
+category: "Evidence Quality"
+core: false
+description: "External validity evaluates whether an observation or causal effect from a particular study can be supported by evidence for generalization to a clearly specified target population, species, task, time, environment, and implementation conditions."
 aliases:
   - External validity
   - Generalizability of research findings
   - external validity
   - generalizability
-title: External Validity
-description: External validity evaluates whether an observation or causal effect from a particular study can be supported by evidence for generalization to a clearly specified target population, species, task, time, environment, and implementation conditions.
-created: 2026-11-29T04:31:19.216Z
 tags:
   - Type/Concept
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # External Validity
@@ -158,7 +163,7 @@ The sample–target population similarity index proposed by Tipton is a **statis
 | Laboratory tasks and natural actions | (Anderson & Perona, 2014, Neuron; Musall et al., 2019, Nat Neurosci; Stringer et al., 2019, Science; Datta et al., 2019, Neuron) | Rich behavioral tracking can reveal variables uncontrolled in simplified paradigms | More natural tasks may also introduce new confounds |
 | Cross-species mechanistic similarities and differences | (Hodge et al., 2019, Nature; Bakken et al., 2021, Nature) | Homologous cell classifications provide empirical layered support while revealing molecular differences | Correspondence of cell transcriptomes does not imply correspondence of arbitrary pharmacological/behavioral effects |
 | Cross-age, multi-cohort neuroimaging references | (Bethlehem et al., 2022, Nature; Kang et al., 2024, Nature) | Multi-cohort data and design optimization can improve some extrapolation and replication problems | Larger samples do not mean all participant populations are covered |
-| Reproducibility of population brain–behavior associations | (Marek et al., 2022, Nature; Marek & Laumann, 2025, Neuropsychopharmacology) | Many smaller effects require sufficient information to replicate robustly | "Stable association" does not equal cross-cultural/clinical/individual causal validity |
+| [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility\|Reproducibility]] of population brain–behavior associations | (Marek et al., 2022, Nature; Marek & Laumann, 2025, Neuropsychopharmacology) | Many smaller effects require sufficient information to replicate robustly | "Stable association" does not equal cross-cultural/clinical/individual causal validity |
 | Different definitions of the clinical target population | (Young et al., 2026, Epidemiology) | The same trial can raise different transport questions for different real-world target populations | A cardiovascular intervention methods case, not an independent experimental replication in neuroscience |
 
 ### 2. WEIRD Bias Is a Warning, Not a Universal Verdict of Invalidity
@@ -242,12 +247,12 @@ External validity should not be automatically upgraded because a paper has many 
 
 ## Related Nodes
 
-- **04\_Evidence and Reasoning Axis / Evidence Quality:** measurement validity; statistical power; reproducibility; reliability; construct validity; sample representativeness; selection bias; ecological validity; transportability; measurement invariance; effect heterogeneity.
-- **04\_Evidence and Reasoning Axis / Inference Methods:** internal validity; target population; trial standardization; effect modification; common support and positivity; causal inference; preregistration and scope-of-applicability statements.
-- **03\_Methods and Models Axis:** cross-species comparative studies; cross-laboratory replication; neuroimaging external validation; multi-site data harmonization; target population weighting; propensity-of-participation scores; individualized models; computational ethology; cross-task bridging experiments.
-- **02\_Research Objects and Scales Axis:** mouse and human cortex; central executive network (an initial draft was generated; Vault to be verified); boundary cells; AMPA receptors.
-- **01\_Scientific Questions Axis:** How Does the Brain Select Actions; How the Cerebellum Contributes to Motor Learning; How the Cerebellum Uses Error Signals to Correct Movement; Whether Long-Term Potentiation Is Involved in Memory Formation (each node needs to state its species, circuit, and task extrapolation conditions one by one).
-- **05\_Applications and Translation Axis:** clinical transport of neuroimaging biomarkers; animal models of neurological drugs; extrapolation of rehabilitation protocols; cross-population use of digital neurocognitive assessments.
+- **[[TBF-BS/EN/04_Evidence and Reasoning/04_Evidence and Reasoning|04_Evidence and Reasoning]] Axis / Evidence Quality:** measurement validity; statistical power; reproducibility; reliability; construct validity; sample representativeness; selection bias; ecological validity; transportability; measurement invariance; effect heterogeneity.
+- **[[TBF-BS/EN/04_Evidence and Reasoning/04_Evidence and Reasoning|04_Evidence and Reasoning]] Axis / Inference Methods:** internal validity; target population; trial standardization; effect modification; common support and positivity; causal inference; preregistration and scope-of-applicability statements.
+- **[[TBF-BS/EN/03_Methods and Models/03_Methods and Models|03_Methods and Models]] Axis:** cross-species comparative studies; cross-laboratory replication; neuroimaging external validation; multi-site data harmonization; target population weighting; propensity-of-participation scores; individualized models; computational ethology; cross-task bridging experiments.
+- **[[TBF-BS/EN/02_Research Objects and Scales/02_Research Objects and Scales|02_Research Objects and Scales]] Axis:** mouse and human cortex; central executive network (an initial draft was generated; Vault to be verified); boundary cells; AMPA receptors.
+- **[[TBF-BS/EN/01_Scientific Questions/01_Scientific Questions|01_Scientific Questions]] Axis:** [[TBF-BS/EN/01_Scientific Questions/Movement and Action/How Does the Brain Select Actions|How Does the Brain Select Actions]]; How the [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Cerebellum|Cerebellum]] Contributes to [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Learning|Motor Learning]]; How the [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Cerebellum|Cerebellum]] Uses Error Signals to Correct Movement; Whether Long-Term Potentiation Is Involved in Memory Formation (each node needs to state its species, circuit, and task extrapolation conditions one by one).
+- **[[TBF-BS/EN/05_Applications and Translation/05_Applications and Translation|05_Applications and Translation]] Axis:** clinical transport of neuroimaging biomarkers; animal models of neurological drugs; extrapolation of rehabilitation protocols; cross-population use of digital neurocognitive assessments.
 
 ## Key Literature and Resources
 
