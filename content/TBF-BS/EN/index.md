@@ -14,11 +14,9 @@ tags:
 
 > **Start from questions, take evidence as the boundary, and understand the brain across multiple scales.**
 
----
+## The Landscape
 
-![[TBF-BS/EN/assets/Pasted image 20261225003925.png]]
-
----
+![[TBF-BS/EN/assets/Pasted image 20261225012837.png]]
 
 ## Where to start on your first visit?
 

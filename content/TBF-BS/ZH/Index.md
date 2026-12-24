@@ -14,9 +14,9 @@ tags:
 
 > **从问题出发，以证据为边界，在不同尺度上理解大脑。**
 
----
+## 概览
 
-![[TBF-BS/ZH/assets/Pasted image 20261225001242.png]]
+![[TBF-BS/ZH/assets/Pasted image 20261225012640.png]]
 
 ## 第一次来，从哪里开始？
 

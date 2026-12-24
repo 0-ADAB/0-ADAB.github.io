@@ -19,9 +19,9 @@ Welcome to the BCI Knowledge Base. Centered on brain–computer interfaces, it o
 
 You do not need to read in a fixed order. You may start from a scientific question, a technology, or an application need, or first build an understanding of the field as a whole and then gradually go deeper.
 
----
+## The Landscape
 
-![[TBF-BCI/EN/assets/Pasted image 20261225003813.png]]
+![[TBF-BCI/EN/assets/Pasted image 20261225012155.png]]
 
 ## Explore the Knowledge World
 
