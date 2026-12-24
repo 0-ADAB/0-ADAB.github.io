@@ -1,10 +1,12 @@
 ---
 publish: true
+type: system
+title: "OpenBCI 采集平台"
+description: "OpenBCI 的模块化非侵入式生物电信号采集平台，以 Cyton、Cyton + Daisy 和 Ganglion 采集板及配套软件为核心，支持脑电记录、数据传输和脑机接口研究开发。"
 aliases:
   - OpenBCI
-title: OpenBCI 采集平台
-description: OpenBCI 的模块化非侵入式生物电信号采集平台，以 Cyton、Cyton + Daisy 和 Ganglion 采集板及配套软件为核心，支持脑电记录、数据传输和脑机接口研究开发。
-created: 2026-12-18T14:40:57.569Z
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # OpenBCI 采集平台
@@ -226,11 +228,11 @@ D’Amico 与 de Sa 在 5 名健康志愿者中比较 Cyton 和 Brain Products B
 
 本轮未下载硬件设计工程或原始实验数据、运行固件或独立复现实验。公开设计文件入口不等于已经审查实际生产批次的全部电路。
 
-## 参考资料
+## 关键文献与资料
 
 核验日期：2026-12-07。官方文档的核验年份表示访问年份，非首次发表年份。厂商资料支持产品结构及公开接口，论文支持具体实验结果；不互相替代。
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (OpenBCI, 核验于2026, Hardware & Software) | OpenBCI. Hardware & Software | 官方 FAQ，动态页面 | [官方文档](https://docs.openbci.com/FAQ/HardFAQ/) | 开发方技术说明 | 三种采集板的通道、无线采样率、外部设备兼容性；非独立测量 |
 | (OpenBCI, 核验于2026, Cyton Specs) | OpenBCI. Cyton Specs | 官方硬件文档，含 V3 设计说明 | [官方文档](https://docs.openbci.com/Cyton/CytonSpecs/) | 开发方硬件规格 | Cyton Board、USB Dongle、Daisy Module；未确认所有硬件修订一致 |

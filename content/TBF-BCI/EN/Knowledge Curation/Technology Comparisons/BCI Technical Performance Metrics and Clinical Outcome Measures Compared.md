@@ -1,8 +1,11 @@
 ---
 publish: true
-title: BCI Technical Performance Metrics and Clinical Outcome Measures Compared
-description: Distinguishes evaluation metrics at each level—algorithm performance, engineering reliability, online task performance, user experience, functional assistance, and clinical outcomes—for brain–computer interfaces, along with measurement conditions, statistical criteria, clinical significance, and real-world evidence; currently a structural review draft awaiting foundational knowledge and evidence.
-created: 2026-12-19T06:26:15.876Z
+type: technical_comparison
+title: "BCI Technical Performance Metrics and Clinical Outcome Measures Compared"
+description: "Distinguishes evaluation metrics at each level—algorithm performance, engineering reliability, online task performance, user experience, functional assistance, and clinical outcomes—for brain–computer interfaces, along with measurement conditions, statistical criteria, clinical significance, and real-world evidence; currently a structural review draft awaiting foundational knowledge and evidence."
+aliases: []
+review_status: draft
+agent: GPT-6.2
 ---
 
 # BCI Technical Performance Metrics and Clinical Outcome Measures Compared
@@ -399,7 +402,7 @@ Related navigation topics are N/E02, N/E05, and N/S7. Directly related curation 
 
 Other technical comparisons may, once actually built and reviewed, cite relevant comparison content from this note according to their respective evaluation objects. This round does not modify other curation files, create navigation pages, or establish unverified Obsidian wikilinks.
 
-## References
+## 关键文献与资料
 
 No scientific materials supporting mathematical metric definitions, measurement validity, technical performance, clinical outcomes, clinical significance thresholds, or real-world results were obtained in this round, so no scientific reference table is listed.
 

@@ -1,15 +1,17 @@
 ---
 publish: true
-aliases:
-  - 深部脑电信号
-  - SEEG
-  - sEEG
-  - 立体定向脑电信号
-  - Depth EEG
-  - Stereoelectroencephalographic signal
+type: signal
 title: 深部脑电与立体定向脑电（SEEG 信号）
 description: 解释深部宏电极场电位的形成、灰白质空间混合、重参考与时频特征，并整理 SEEG 运动与事件相关 BCI 的人体研究证据。
-created: 2026-12-18T14:40:54.805Z
+aliases:
+- 深部脑电信号
+- SEEG
+- sEEG
+- 立体定向脑电信号
+- Depth EEG
+- Stereoelectroencephalographic signal
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # 深部脑电与立体定向脑电（SEEG 信号）
@@ -198,13 +200,13 @@ Huang 等 2021 年研究使用 SEEG 的 P300 相关响应实现 BCI，并分析�
 - **场电位与放电层级：** 宏接触点 HFB 或 HFO 不等同于 SUA／MUA；单细胞归属须有微电极与分离质量证据。
 - **参考及极性：** 正负电位和通道功率依赖参考，重参考可消除真实公共活动；一维 Laplacian 不等于直接记录 CSD。
 - **网络与因果：** 跨区相干、时序先后与行为解码不能直接确定单一神经连接、因果方向或目标结构的必要性。
-- **应用证据：** 实际运动、想象、尝试运动、发声及自由语言属于不同任务；不可混用性能。癫痫临床监测的闭环可行性不等于慢性辅助 BCI 的安全和有效。
+- **应用证据：** 实际运动、想象、[[TBF-BCI/ZH/知识节点/概念与原理/神经表征与认知行为/尝试运动|尝试运动]]、发声及自由语言属于不同任务；不可混用性能。癫痫临床监测的闭环可行性不等于慢性辅助 BCI 的安全和有效。
 
 (Buzsáki et al., 2012, Nat Rev Neurosci; Mercier et al., 2022, NeuroImage; McCarty et al., 2022, eNeuro; Jensen et al., 2025, J Neural Eng)
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Buzsáki et al., 2012, Nat Rev Neurosci | Buzsáki、Anastassiou、Koch（2012）. The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes. | Nat Rev Neurosci 13:407–420 | https://doi.org/10.1038/nrn3241 | 综述 | 出版商摘要、正文索引摘录（电流来源、记录形式及局部性）；未逐页审阅全文。 |
 | Mercier et al., 2022, NeuroImage | Mercier 等（2022）. Advances in human intracranial electroencephalography research, guidelines and good practices. | NeuroImage 260:119438 | https://doi.org/10.1016/j.neuroimage.2022.119438 | 方法综述与实践建议 | 出版商摘要及 PMC 正文索引摘录；颅内电生理数据、术语、伪迹及解释。 |

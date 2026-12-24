@@ -1,13 +1,15 @@
 ---
 publish: true
-aliases:
-  - ECoG
-  - Electrocorticographic signal
-  - 皮层脑电信号
-  - 皮层电图信号
+type: signal
 title: 皮层脑电（ECoG 信号）
 description: 说明皮层表面电位的神经电流来源、硬膜位置、频谱和空间表征，以及运动、言语与长期家庭通信 BCI 证据。
-created: 2026-12-18T14:40:54.816Z
+aliases:
+- ECoG
+- Electrocorticographic signal
+- 皮层脑电信号
+- 皮层电图信号
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # 皮层脑电（ECoG 信号）
@@ -106,7 +108,7 @@ ECoG 的电生理观测没有血流动力学转换造成的秒级生理延迟。
 
 ### 运动及离散选择
 
-低频电位、节律功率及 HGA 可用于识别运动准备、尝试运动、运动想象及其他经校准的任务状态。Leuthardt 等在四名接受临床皮层电极记录的患者中利用运动和言语想象相关信号完成一维二元闭环任务，训练时间为 3–24 min，报告任务成功率 74%–100%。这是该样本与任务的控制结果，不是任意运动的解码准确率，也不能用于估计所有患者训练时间。(Leuthardt et al., 2004, J Neural Eng)
+低频电位、节律功率及 HGA 可用于识别运动准备、[[TBF-BCI/ZH/知识节点/概念与原理/神经表征与认知行为/尝试运动|尝试运动]]、运动想象及其他经校准的任务状态。Leuthardt 等在四名接受临床皮层电极记录的患者中利用运动和言语想象相关信号完成一维二元闭环任务，训练时间为 3–24 min，报告任务成功率 74%–100%。这是该样本与任务的控制结果，不是任意运动的解码准确率，也不能用于估计所有患者训练时间。(Leuthardt et al., 2004, J Neural Eng)
 
 ### 言语神经假体
 
@@ -140,9 +142,9 @@ Vansteensel 等 2016 年报告一名肌萎缩侧索硬化（amyotrophic lateral 
 
 (Buzsáki et al., 2012, Nat Rev Neurosci; Miller et al., 2014, NeuroImage; Branco et al., 2023, Eur J Neurosci; Metzger et al., 2023, Nature; Vansteensel et al., 2024, N Engl J Med)
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Buzsáki et al., 2012, Nat Rev Neurosci | Buzsáki、Anastassiou、Koch（2012）. The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes. | Nat Rev Neurosci 13:407–420 | https://doi.org/10.1038/nrn3241 | 综述 | 期刊页面摘要及正文摘录；细胞外电流的多重来源、体积传导与不同记录尺度。 |
 | Pesaran et al., 2018, Nat Neurosci | Pesaran 等（2018）. Investigating large-scale brain dynamics using field potential recordings: analysis and interpretation. | Nat Neurosci 21:903–919 | https://doi.org/10.1038/s41593-018-0171-8 | 方法学综述 | 期刊摘要及正文摘录；场电位分析和推断边界。 |

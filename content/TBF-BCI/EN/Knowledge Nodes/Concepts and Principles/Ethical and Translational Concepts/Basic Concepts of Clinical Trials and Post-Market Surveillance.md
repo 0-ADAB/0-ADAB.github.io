@@ -118,9 +118,9 @@ Two integrated judgments:
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Equity and Accessibility in Neurotechnology|Equity and Accessibility in Neurotechnology]]: Cost implications of post-market surveillance requirements for small manufacturers and low-income regions.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Total Lifecycle Cost and Payment Accessibility|Total Lifecycle Cost and Payment Accessibility]]: How long-term follow-up and maintenance costs enter payment decisions.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/permanent link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (State Council, 2021, Medical Device Supervision and Administration Regulation) | State Council — Regulation on the Supervision and Administration of Medical Devices (State Council Order No. 739; current version amended in 2024) | Adopted 2021-02-09, effective 2021-06-01 | https://www.gov.cn/zhengce/zhengceku/2021-03/18/content\_5593739.htm | Administrative regulation | Supports clinical trial filing and higher-risk approval (Articles 26–27) and the adverse event surveillance system (Articles 61–62); article numbers after the 2024 amendment were not checked individually |
 | (State Administration for Market Regulation & National Health Commission, 2018, Adverse Event Measures) | State Administration for Market Regulation and National Health Commission — Measures for the Administration of Medical Device Adverse Event Surveillance and Re-evaluation (Order No. 1) | Promulgated 2018-08-13, effective 2019-01-01 | https://www.gov.cn/zhengce/2021-06/24/content\_5728115.htm | Departmental rule | Supports definitions of adverse events, serious injury, re-evaluation, and focused surveillance; tiered 7/20/30/45-day timelines; and annual periodic risk evaluation reports (Articles 25–29, 32, 38–39, 42–43) |

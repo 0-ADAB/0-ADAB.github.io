@@ -198,11 +198,11 @@ For reproduction, it is recommended to record the datasets and their original ve
 
 This round did not install MOABB, download raw data, run benchmarks, or review a pinned source commit; independent computational reproduction was not completed.
 
-## References
+## 关键文献与资料
 
 Verification date: 2026-12-07. The access year of dynamic technical documentation is not the first publication year. Formal papers, preprints, developer result tables, and change logs are used respectively to support the corresponding statements.
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Jayaram & Barachant, 2018, J Neural Eng) | Jayaram V, Barachant A. MOABB: trustworthy algorithm benchmarking for BCIs | Journal of Neural Engineering, 15(6), 066011 | [DOI](https://doi.org/10.1088/1741-2552/aadea0); [PubMed](https://pubmed.ncbi.nlm.nih.gov/30177583/) | original peer-reviewed software study; formal abstract | identity, BSD license, 12 datasets and more than 250 people; full text not verified item by item |
 | (Chevallier et al., 2024, arXiv) | Chevallier S, Carrara I, Aristimunha B, Guetschel P, Sedlar S, Lopes B, Velut S, Khazem S, Moreau T. The largest EEG-based BCI reproducibility study for open science: the MOABB benchmark | arXiv:2404.15319 | [preprint](https://arxiv.org/abs/2404.15319) | original research preprint; abstract | 36 datasets, 30 pipelines, and study conclusions; formal peer-reviewed status unconfirmed |

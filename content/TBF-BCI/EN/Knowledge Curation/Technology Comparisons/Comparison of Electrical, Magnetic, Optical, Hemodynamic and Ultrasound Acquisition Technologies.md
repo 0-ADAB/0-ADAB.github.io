@@ -108,7 +108,7 @@ Related navigation topics are N/T02, N/T03, and N/S1; related curation candidate
 
 Actual file names and review status have not been verified; the above is only a candidate sourcing and reading scope, and no formal wikilinks are established.
 
-## References
+## 关键文献与资料
 
 This round has not yet obtained scientific sources supporting the measurement principles, performance, or task conclusions of the various technologies, so no table of scientific references is listed for now.
 

@@ -257,7 +257,7 @@ Related navigation entries are N/A01, N/A03, N/E05, N/E06; related curation entr
 
 Actual existing nodes on augmentative communication, rehabilitation interventions, clinical trial design, functional outcomes, usage burden, and economic evaluation require further verification. The above are only candidate material scopes; formal files, review status, and sources have not been verified, and no formal Obsidian wikilinks are created.
 
-## References
+## 关键文献与资料
 
 No scientific studies or guidelines supporting the relative effects, clinical outcomes, usage burden, or economics of BCI versus conventional approaches were obtained in this round, so no scientific reference table is listed.
 

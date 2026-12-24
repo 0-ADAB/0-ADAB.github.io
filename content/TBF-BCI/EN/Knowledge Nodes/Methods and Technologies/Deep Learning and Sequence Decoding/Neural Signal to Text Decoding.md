@@ -1,12 +1,14 @@
 ---
 publish: true
-aliases:
-  - Neural-to-text decoding
-  - Brain-to-text decoding
-  - Brain Signal to Text Decoding
+type: method
 title: Neural Signal to Text Decoding
 description: Using neural features to infer discrete text sequences corresponding to speech or attempted speech, covering target representations, training, language search, and evaluation.
-created: 2026-12-19T06:26:15.034Z
+aliases:
+- Neural-to-text decoding
+- Brain-to-text decoding
+- Brain Signal to Text Decoding
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Neural Signal to Text Decoding
@@ -77,7 +79,7 @@ The first is seen in Moses et al.; the second in Willett et al. and Card et al.;
 
 ### Time Alignment and Training
 
-When word or phoneme time boundaries are lacking, event detection, Connectionist Temporal Classification (CTC), or other sequence-to-sequence training methods can be used. CTC sums over legal monotonic alignments; event detection with word classification requires first determining the time region used for classification. The two are not the same model and do not require the same supervision information (Graves et al., 2006, ICML; Moses et al., 2021, N Engl J Med; Metzger et al., 2023, Nature).
+When word or phoneme time boundaries are lacking, event detection, [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Deep Learning and Sequence Decoding/Connectionist Temporal Classification (CTC)|Connectionist Temporal Classification (CTC)]], or other sequence-to-sequence training methods can be used. CTC sums over legal monotonic alignments; event detection with word classification requires first determining the time region used for classification. The two are not the same model and do not require the same supervision information (Graves et al., 2006, ICML; Moses et al., 2021, N Engl J Med; Metzger et al., 2023, Nature).
 
 The general probability factorization of a direct autoregressive sequence model is
 
@@ -301,9 +303,9 @@ Principle feasibility (decoding on independent trials) is not the same as cross-
 
 (Makin et al., 2020, Nat Neurosci; Moses et al., 2021, N Engl J Med; Willett et al., 2023, Nature; Card et al., 2024, N Engl J Med). Some of the above are engineering risk checks arising from study tasks and validation methods, not a claim that all studies exhibited these failures.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors / institution, year and title | Journal / publication information | DOI / stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Graves et al., 2006, ICML) | Alex Graves, Santiago Fernández, Faustino Gomez & Jürgen Schmidhuber. Connectionist Temporal Classification: Labelling Unsegmented Sequence Data with Recurrent Neural Networks | ICML 2006:369–376 | [DOI](https://doi.org/10.1145/1143844.1143891) | Original method paper | §2–4; sequence error rates and unknown alignment, not neural clinical data. |
 | (Makin et al., 2020, Nat Neurosci) | Joseph G. Makin, David A. Moses & Edward F. Chang. Machine translation of cortical activity to text with an encoder–decoder framework | Nat Neurosci 23:575–582 | [DOI](https://doi.org/10.1038/s41593-020-0608-8); [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC10560395/) | Original human study | Abstract, Results, and Discussion support the encoder–decoder, 4-person repeated-sentence data, and limitations; not used as evidence of free expression. |

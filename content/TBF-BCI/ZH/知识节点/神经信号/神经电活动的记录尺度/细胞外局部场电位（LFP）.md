@@ -1,12 +1,14 @@
 ---
 publish: true
-aliases:
-  - LFP
-  - Local field potential
-  - 局部场电位
+type: signal
 title: 细胞外局部场电位（LFP）
 description: 描述组织内连续细胞外电位的多源形成、体积传导、时频表征、CSD 估计及运动脑机接口证据。
-created: 2026-12-18T14:40:54.838Z
+aliases:
+- LFP
+- Local field potential
+- 局部场电位
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # 细胞外局部场电位（LFP）
@@ -134,9 +136,9 @@ Flint 等 2012 年研究比较尖峰与场电位的伸手运动解码，并展�
 
 (Buzsáki et al., 2012, Nat Rev Neurosci; Einevoll et al., 2013, Nat Rev Neurosci; Pesaran et al., 2018, Nat Neurosci; Flint et al., 2013, J Neural Eng)
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Buzsáki et al., 2012, Nat Rev Neurosci | Buzsáki、Anastassiou、Koch（2012）. The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes. | Nat Rev Neurosci 13:407–420 | https://doi.org/10.1038/nrn3241 | 综述 | 期刊页面摘要及正文摘录；细胞外电流的多重来源、体积传导与不同记录尺度。 |
 | Einevoll et al., 2013, Nat Rev Neurosci | Einevoll、Kayser、Logothetis、Panzeri（2013）. Modelling and analysis of local field potentials for studying the function of cortical circuits. | Nat Rev Neurosci 14:770–785 | https://doi.org/10.1038/nrn3599 | 综述 | 期刊摘要及正文摘录；LFP 频率范围、来源、前向与逆问题。 |

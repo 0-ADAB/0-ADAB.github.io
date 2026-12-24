@@ -14,61 +14,21 @@ tags:
 
 > **Start from questions, take evidence as the boundary, and understand the brain across multiple scales.**
 
-This is a brain-science knowledge map that can keep growing. It is not a mere pile of papers, nor does it require the reader to follow a textbook order: **each knowledge node is stored in one place only**, and can be entered from many directions via axis navigation, wikilinks, and dynamic indexes.
+## Where to start on your first visit?
 
-## Five main axes
+To explore brain science systematically, start with [[TBF-BS/EN/01_Scientific Questions/01_Scientific Questions|Scientific Questions Overview]] and choose a phenomenon you want to understand. For example, enter "[[TBF-BS/EN/01_Scientific Questions/Sensation and Perception/Sensation and Perception|Sensation and Perception]]" to begin with how the brain connects visual and auditory information, and then see how researchers explain this phenomenon.
 
-### 🧩 [[TBF-BS/EN/01_Scientific Questions/01_Scientific Questions|Scientific Questions]]
+To learn how brain signals can be used for communication or device control, visit [[TBF-BCI/EN/Index|Brain-Computer Interface (BCI) English Subsite Home]].
 
-**What are we trying to explain?**
+## Browse by reading goal
 
-Research on neural activity, information representation, learning and memory, perception, decision-making, consciousness, development, and disease mechanisms.
+If you already have a keyword, search directly; you can also browse by folder using the left sidebar, or choose from the five entry points below:
 
-→ [[TBF-BS/EN/01_Scientific Questions/01_Scientific Questions|Enter the Scientific Questions Axis]]
-
-### 🔬 [[TBF-BS/EN/02_Research Objects and Scales/02_Research Objects and Scales|Research Objects and Scales]]
-
-**At what objects, spatial scales, and time scales does research take place?**
-
-From molecules, cells, circuits, and brain regions to the whole brain and the individual; covering species, populations, physiological states, and the lifespan.
-
-→ [[TBF-BS/EN/02_Research Objects and Scales/02_Research Objects and Scales|Enter the Research Objects and Scales Axis]]
-
-### 🛠️ [[TBF-BS/EN/03_Methods and Models/03_Methods and Models|Methods and Models]]
-
-**How do we observe, intervene, analyze, and interpret the nervous system?**
-
-Including measurement methods, causal interventions, experimental paradigms, statistical analysis, and theoretical models.
-
-→ [[TBF-BS/EN/03_Methods and Models/03_Methods and Models|Enter the Methods and Models Axis]]
-
-### ⚖️ [[TBF-BS/EN/04_Evidence and Reasoning/04_Evidence and Reasoning|Evidence and Reasoning]]
-
-**What support does a conclusion actually have?**
-
-Focusing on research design, measurement validity, independent replication, mechanistic and causal inference, convergence of evidence, and boundaries of generalization.
-
-→ [[TBF-BS/EN/04_Evidence and Reasoning/04_Evidence and Reasoning|Enter the Evidence and Reasoning Axis]]
-
-### 🌱 [[TBF-BS/EN/05_Applications and Translation/05_Applications and Translation|Applications and Translation]]
-
-**How does scientific knowledge enter clinical practice, technology, and society?**
-
-Focusing on diagnosis and treatment, rehabilitation, neuroengineering, and the ethical, legal, and social issues that arise.
-
-→ [[TBF-BS/EN/05_Applications and Translation/05_Applications and Translation|Enter the Applications and Translation Axis]]
-
----
-
-## Enter by reading goal
-
-| I want to... | Recommended entry point |
-| --- | --- |
-| Understand a brain phenomenon or research question | [[TBF-BS/EN/01_Scientific Questions/01_Scientific Questions\|Scientific Questions]] |
-| Look up a brain region, cell, pathway, or scale | [[TBF-BS/EN/02_Research Objects and Scales/02_Research Objects and Scales\|Research Objects and Scales]] |
-| Learn techniques, paradigms, statistics, or models | [[TBF-BS/EN/03_Methods and Models/03_Methods and Models\|Methods and Models]] |
-| Evaluate how reliable a conclusion is | [[TBF-BS/EN/04_Evidence and Reasoning/04_Evidence and Reasoning\|Evidence and Reasoning]] |
-| Explore clinical, neurotechnological, and ethical applications | [[TBF-BS/EN/05_Applications and Translation/05_Applications and Translation\|Applications and Translation]] |
+- Want to understand how memory, perception, or decision-making happens? Start with [[TBF-BS/EN/01_Scientific Questions/01_Scientific Questions|Scientific Questions]].
+- Want to look up a cell, a brain region, or a neural pathway? See [[TBF-BS/EN/02_Research Objects and Scales/02_Research Objects and Scales|Research Objects and Scales]].
+- Want to learn how researchers record, intervene in, or analyze neural activity? See [[TBF-BS/EN/03_Methods and Models/03_Methods and Models|Methods and Models]].
+- Want to judge what conclusions the experimental results actually support? See [[TBF-BS/EN/04_Evidence and Reasoning/04_Evidence and Reasoning|Evidence and Reasoning]].
+- Want to understand how brain science is applied to diagnosis, treatment, and neuroengineering? See [[TBF-BS/EN/05_Applications and Translation/05_Applications and Translation|Applications and Translation]].
 
 ## How to read a node?
 
@@ -78,27 +38,27 @@ Focusing on diagnosis and treatment, rehabilitation, neuroengineering, and the e
 
 **Research depth**: Further check the original evidence, independent replications, competing explanations, boundaries of conclusions, and references.
 
----
+## How do we treat evidence?
+
+When reading about controversial topics, distinguish what an experiment actually observed, how the researchers interpreted the results, and whether other studies replicated the finding. **Insufficient reproducibility does not mean a finding is necessarily wrong; a single significant result cannot automatically be promoted to consensus.**
 
 ## Recently updated knowledge nodes
 
-| Knowledge Node | Axis | Topic | Last Modified |
-| -------------- | ---- | ----- | ------------- |
-
-## How do we treat evidence?
-
-This forest prioritizes knowledge that has been **rigorously tested, independently replicated, and with limitations clearly stated**. For topics still under debate, it explicitly distinguishes: observations, researchers' interpretations, subsequent replication evidence, current consensus, and unresolved questions.
-
-**Insufficient reproducibility does not mean a finding is necessarily wrong; a single significant result cannot automatically be promoted to consensus.**
-
-> **The directory is for location; the page is for explanation; wikilinks are for association; Dataview is for aggregation.**
-
----
+| Knowledge Node                                                                                                                                                                                   | Topic                      | Last Modified |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------- | ------------- |
+| [[TBF-BS/EN/05_Applications and Translation/Neuroengineering/Speech Brain-Computer Interface.md\|Speech Brain-Computer Interface]]                                                     | Neuroengineering           | 2026-12-24    |
+| [[TBF-BS/EN/05_Applications and Translation/Neuroengineering/Sensory Neuroprosthesis.md\|Sensory Neuroprosthesis]]                                                                     | Neuroengineering           | 2026-12-24    |
+| [[TBF-BS/EN/05_Applications and Translation/Neuroengineering/Neuroprosthetic Control.md\|Neuroprosthetic Control]]                                                                     | Neuroengineering           | 2026-12-24    |
+| [[TBF-BS/EN/05_Applications and Translation/Neuroengineering/Neuromorphic Computing.md\|Neuromorphic Computing]]                                                                       | Neuroengineering           | 2026-12-24    |
+| [[TBF-BS/EN/05_Applications and Translation/Neuroengineering/Motor Brain-Computer Interface.md\|Motor Brain-Computer Interface]]                                                       | Neuroengineering           | 2026-12-24    |
+| [[TBF-BS/EN/05_Applications and Translation/Neuroengineering/Handwriting and Typing Brain-Computer Interface.md\|Handwriting and Typing Brain-Computer Interface]]                     | Neuroengineering           | 2026-12-24    |
+| [[TBF-BS/EN/05_Applications and Translation/Neuroengineering/Closed-Loop Neuromodulation.md\|Closed-Loop Neuromodulation]]                                                             | Neuroengineering           | 2026-12-24    |
+| [[TBF-BS/EN/05_Applications and Translation/Neuroengineering/Bidirectional Brain-Computer Interface.md\|Bidirectional Brain-Computer Interface]]                                       | Neuroengineering           | 2026-12-24    |
+| [[TBF-BS/EN/05_Applications and Translation/Diagnostics and Biomarkers/Standardized Cognitive Screening.md\|Standardized Cognitive Screening]]                                         | Diagnostics and Biomarkers | 2026-12-24    |
+| [[TBF-BS/EN/05_Applications and Translation/Diagnostics and Biomarkers/Spatial Navigation Assessment in Alzheimer's Disease.md\|Spatial Navigation Assessment in Alzheimer's Disease]] | Diagnostics and Biomarkers | 2026-12-24    |
+| [[TBF-BS/EN/05_Applications and Translation/Diagnostics and Biomarkers/Parkinson's Disease DAT-SPECT.md\|Parkinson's Disease DAT-SPECT]]                                               | Diagnostics and Biomarkers | 2026-12-24    |
+| [[TBF-BS/EN/05_Applications and Translation/Diagnostics and Biomarkers/EEG Localization Assessment in Epilepsy.md\|EEG Localization Assessment in Epilepsy]]                           | Diagnostics and Biomarkers | 2026-12-24    |
 
 ## Contact the author
 
 adil5968@126.com
-
----
-
-_The Brain Forest · A continuously growing brain-science knowledge network_

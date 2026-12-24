@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Discrete Selection and Continuous Movement Decoding Methods Compared
-description: Distinguishes classification metrics, trajectory metrics, and real task outcomes around the target variables, output forms, training labels, control mapping, timing, and closed-loop validation of discrete selection and continuous movement decoding; currently a structural review draft.
-created: 2026-12-19T06:26:15.913Z
+type: technical_comparison
+title: "Discrete Selection and Continuous Movement Decoding Methods Compared"
+description: "Distinguishes classification metrics, trajectory metrics, and real task outcomes around the target variables, output forms, training labels, control mapping, timing, and closed-loop validation of discrete selection and continuous movement decoding; currently a structural review draft."
+aliases: []
+review_status: draft
+agent: GPT-6.2
 ---
 
 # Discrete Selection and Continuous Movement Decoding Methods Compared
@@ -206,7 +209,7 @@ Further verification may cover C-074 discrete and continuous control, C-033 neur
 
 Related navigation topics are N/S4, N/S5, and N/T07; related curation notes are D-08, D-11, D-15, R-11, R-12, R-24, and P-05. Actual files, review status, and sources have not yet been verified, and no formal wikilinks are generated.
 
-## References
+## 关键文献与资料
 
 This round has not obtained original scientific materials supporting specific decoding models, mathematical definitions, task performance, or closed-loop control results, so no table of scientific references is listed for now.
 

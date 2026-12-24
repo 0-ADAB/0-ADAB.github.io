@@ -1,11 +1,11 @@
 ---
 publish: true
-aliases:
-  - Open-loop BCI
-  - Closed-loop BCI
-title: Open-Loop and Closed-Loop Brain-Computer Interfaces
-description: Criteria for dividing BCIs by whether output feeds back into input and is adjusted in real time, the three elements of a closed loop, feedback channel types, latency and stability constraints, and representative evidence.
-created: 2026-12-18T18:01:05.040Z
+type: concept
+title: "Open-Loop and Closed-Loop Brain-Computer Interfaces"
+description: "Criteria for dividing BCIs by whether output feeds back into input and is adjusted in real time, the three elements of a closed loop, feedback channel types, latency and stability constraints, and representative evidence."
+aliases: ["Open-loop BCI", "Closed-loop BCI"]
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Open-Loop and Closed-Loop Brain-Computer Interfaces
@@ -92,9 +92,9 @@ Closed-loop operation also introduces two kinds of confounding that are hard to 
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/Calibration Time and Training Burden|Calibration Time and Training Burden]]: calibration and training costs brought about by the co-adaptation process.
 - [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Neural Writing and Feedback Technologies/M-116 Non-invasive Neuromodulation (TMS, tDCS, tACS)|M-116 Non-invasive Neuromodulation (TMS, tDCS, tACS)]]: open-loop modulation schemes contrasted with closed-loop stimulation, usable as a comparison.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Millán, 2015, IEEE Syst Man Cybern Mag) | Millán J d R. 2015. Brain-machine interfaces: the perception-action closed loop: a two-learner system | IEEE Syst Man Cybern Mag, 1(1): 6–8 | https://doi.org/10.1109/MSMC.2014.2386901 | Viewpoint/framework article | Supports the conceptual framework of the two-learner system and the perception–action closed loop; short, no experimental data, verification limited to abstract and bibliographic information |
 | (Flesher et al., 2021, Science) | Flesher S N, Downey J E, Weiss J M, et al. 2021. A brain-computer interface that evokes tactile sensations improves robotic arm control | Science, 372(6544): 831–836 | https://doi.org/10.1126/science.abd0380 | Single-case human study | Supports that ICMS tactile feedback reduced median time on a clinical upper-limb assessment from 20.9 s to 10.2 s; n=1, no control group, verification limited to abstract |

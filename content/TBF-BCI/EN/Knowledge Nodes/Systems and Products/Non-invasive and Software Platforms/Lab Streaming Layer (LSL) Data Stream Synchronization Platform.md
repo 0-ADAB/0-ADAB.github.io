@@ -1,11 +1,13 @@
 ---
 publish: true
+type: system
+title: "Lab Streaming Layer (LSL) Data Stream Synchronization Platform"
+description: "An open-source network data-stream framework for multimodal physiological and behavioral data, providing stream discovery, sample transport, clock-offset estimation, and synchronized recording interfaces."
 aliases:
   - Lab Streaming Layer
   - LSL
-title: Lab Streaming Layer (LSL) Data Stream Synchronization Platform
-description: An open-source network data-stream framework for multimodal physiological and behavioral data, providing stream discovery, sample transport, clock-offset estimation, and synchronized recording interfaces.
-created: 2026-12-19T06:26:15.486Z
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Lab Streaming Layer (LSL) Data Stream Synchronization Platform
@@ -173,11 +175,11 @@ It is recommended to record the liblsl and language-binding versions, devices an
 
 This round did not actually install the software, run network synchronization tests, or download paper experimental data; independent reproduction was not completed.
 
-## References
+## 关键文献与资料
 
 Verification date: 2026-12-07. The verification year of dynamic online documents does not represent the publication year; document versions and software release versions are recorded separately.
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Kothe et al., 2025, Imaging Neurosci) | Kothe C, Shirazi SY, Stenner T, Medine D, Boulay C, Grivich MI, Artoni F, Mullen T, Delorme A, Makeig S. The lab streaming layer for synchronized multimodal recording | Imaging Neuroscience, 3, 2025-09-12 | [DOI](https://doi.org/10.1162/IMAG.a.136); [PubMed](https://pubmed.ncbi.nlm.nih.gov/40959706/); [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12434378/) | formal peer-reviewed system paper; abstract and public text results and limitations verified | synchronization architecture, Fig. 5–6 results, and device-latency boundaries; full-text re-access limited, experimental configuration not fully verified |
 | (LSL, verified 2026, User Guide) | Lab Streaming Layer. User's Guide | official online documentation, page marked 1.13 | [documentation](https://labstreaminglayer.readthedocs.io/info/user_guide.html) | developer technical documentation | publish-subscribe, UDP discovery, TCP transport, clock measurement and recovery |

@@ -10,7 +10,7 @@ agent: DeepSeek-V4.1-Flash
 
 # Thalamic and Basal Ganglia Motor Loops
 
-> **One-sentence definition:** The thalamic and basal ganglia motor loop (basal ganglia–thalamo–cortical motor loop) is a closed pathway in which cortical motor areas project via the striatum, globus pallidus, subthalamic nucleus, and substantia nigra to thalamic motor nuclei, which then project back to the cortex. Its role is to select and modulate the gain of motor programs that have already been generated; it does not itself directly generate motor commands (Albin et al., 1989, Trends Neurosci) (Mink, 1996, Prog Neurobiol).
+> **One-sentence definition:** The thalamic and basal ganglia motor loop (basal ganglia–thalamo–cortical motor loop) is a closed pathway in which cortical motor areas project via the striatum, globus pallidus, subthalamic nucleus, and substantia nigra to thalamic motor nuclei, which then project back to the cortex. Its role is to select and modulate the gain of motor programs that have already been generated; it does not itself directly generate motor commands (Albin et al., 1989, Trends Neurosci; Mink, 1996, Prog Neurobiol).
 
 ## Quick Understanding
 
@@ -82,9 +82,9 @@ Foundational work drew on animal experiments and postmortem anatomy to propose t
 
 The pathway dichotomy is being revised. Calabresi et al. noted that both pathways are activated simultaneously during movement, and that striatal interneurons and the structural–functional intertwining of the two pathways are equally critical; the same MSN can facilitate or suppress movement depending on its synaptic plasticity state, and it is precisely this coordination that dopamine-dependent plasticity changes disrupt in PD (Calabresi et al., 2014, Nat Neurosci). Equating the direct pathway with facilitation and the indirect pathway with inhibition holds only under specific conditions and at the level of net-effect inference.
 
-The debate between inhibition models and gain models has not converged: the two can offer different interpretations of the same GPi recordings, and current data are insufficient to determine which is more fundamental (Mink, 1996, Prog Neurobiol) (Turner & Desmurget, 2010, Curr Opin Neurobiol).
+The debate between inhibition models and gain models has not converged: the two can offer different interpretations of the same GPi recordings, and current data are insufficient to determine which is more fundamental (Mink, 1996, Prog Neurobiol; Turner & Desmurget, 2010, Curr Opin Neurobiol).
 
-Pathological mechanisms and therapeutic effects are not interchangeable: beta is also present in the motor cortex of healthy people, and stimulation-induced beta suppression is only one of its many effects (Kühn et al., 2008, J Neurosci) (Tinkhauser et al., 2017, Brain). The sources and integration of thalamic inhibition differ markedly between rodents and primates, so cross-species extrapolation requires caution (Halassa & Acsády, 2016, Trends Neurosci) (Bosch-Bouju et al., 2013, Front Comput Neurosci). Human evidence comes from relatively small samples: aDBS involved only 8 patients, and VPL microstimulation evidence comes from anesthetized macaques with unoptimized parameters (Little et al., 2013, Ann Neurol) (Francis et al., 2022, Front Neurosci).
+Pathological mechanisms and therapeutic effects are not interchangeable: beta is also present in the motor cortex of healthy people, and stimulation-induced beta suppression is only one of its many effects (Kühn et al., 2008, J Neurosci; Tinkhauser et al., 2017, Brain). The sources and integration of thalamic inhibition differ markedly between rodents and primates, so cross-species extrapolation requires caution (Halassa & Acsády, 2016, Trends Neurosci; Bosch-Bouju et al., 2013, Front Comput Neurosci). Human evidence comes from relatively small samples: aDBS involved only 8 patients, and VPL microstimulation evidence comes from anesthetized macaques with unoptimized parameters (Little et al., 2013, Ann Neurol; Francis et al., 2022, Front Neurosci).
 
 ## Loop Structure and Motor Control (excerpted from Brain Science Forest)
 
@@ -121,7 +121,7 @@ The following "facilitation/inhibition" refers to **inference of net effects on 
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Open-Loop and Closed-Loop Brain-Computer Interface|Open-Loop and Closed-Loop Brain-Computer Interface]] — aDBS is a clinical example of the closed-loop idea.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Boundary Between Neuromodulation and Brain-Computer Interfaces|Boundary Between Neuromodulation and Brain-Computer Interfaces]] — The divide between symptom-monitoring stimulation and movement-substitution BCI.
 
-## References
+## 关键文献与资料
 
 | Section | In-text citation | Authors/institutions, year, and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

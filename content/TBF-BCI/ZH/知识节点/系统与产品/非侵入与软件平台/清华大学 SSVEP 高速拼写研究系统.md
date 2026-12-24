@@ -1,8 +1,11 @@
 ---
 publish: true
-title: 清华大学 SSVEP 高速拼写研究系统
-description: 以清华大学参与的多机构合作研究为基础，采用联合频相调制视觉刺激与个体化脑电解码实现四十目标高速字符选择的非侵入式脑机接口研究系统。
-created: 2026-12-18T14:40:57.598Z
+type: system
+title: "清华大学 SSVEP 高速拼写研究系统"
+description: "以清华大学参与的多机构合作研究为基础，采用联合频相调制视觉刺激与个体化脑电解码实现四十目标高速字符选择的非侵入式脑机接口研究系统。"
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # 清华大学 SSVEP 高速拼写研究系统
@@ -183,11 +186,11 @@ BETA 的两组记录窗包含刺激前后各 0.5 s 数据。参与者来自 2018
 
 本轮未下载数据、实际生成闪烁刺激、运行解码程序或复现实验，未取得完整历史原型源码及个体模型参数。
 
-## 参考资料
+## 关键文献与资料
 
 核验日期：2026-12-07。论文正式刊载年份与在线发表年份可能不同；原始研究、数据描述与归档元数据分别支持相应事实。
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Chen et al., 2015, PNAS) | Chen X, Wang Y, Nakanishi M, Gao X, Jung TP, Gao S. High-speed spelling with a noninvasive brain-computer interface | PNAS, 112(44), E6058–E6067, 2015 | [DOI](https://doi.org/10.1073/pnas.1508080112)；[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4640776/) | 原始人体研究；摘要及结果段落、Table 2 | 40 目标 JFPM、峰值 ITR、无提示任务及纠错；再次访问全文受限，未全面复核硬件参数 |
 | (Nakanishi et al., 2018, IEEE Trans Biomed Eng) | Nakanishi M, Wang Y, Chen X, Wang YT, Gao X, Jung TP. Enhancing Detection of SSVEPs for a High-Speed Brain Speller Using Task-Related Component Analysis | IEEE Transactions on Biomedical Engineering, 65(1), 104–112；2017 年在线发表，2018 年正式刊载 | [DOI](https://doi.org/10.1109/TBME.2017.2694818)；[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5783827/) | 原始人体实验；方法、结果及 Table I–II | TRCA、在线校准、刺激时序及性能；健康成人短期任务，非患者长期验证 |

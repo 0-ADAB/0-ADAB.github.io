@@ -1,12 +1,14 @@
 ---
 publish: true
+type: concept
+title: "Activity and Participation (ICF)"
+description: "Activity and participation form one component of the International Classification of Functioning, Disability and Health (ICF) that shares the d-code domains: activity refers to an individual executing a task or action, and participation refers to involvement in a life situation. The two are not separated by category; they are distinguished through the two sets of qualifiers, capacity (ability in a standardized environment) and performance (actual performance in the current environment). This node explains their boundaries with impairment and disability, the place of the ICF generic qualifier scale and Core Sets, WHODAS 2.0 and other measurement instruments, and why BCI evaluation cannot stop at the level of body functions."
 aliases:
   - Activities and Participation
   - ICF Activity and Participation
   - d-code domains
-title: Activity and Participation (ICF)
-description: "Activity and participation form one component of the International Classification of Functioning, Disability and Health (ICF) that shares the d-code domains: activity refers to an individual executing a task or action, and participation refers to involvement in a life situation. The two are not separated by category; they are distinguished through the two sets of qualifiers, capacity (ability in a standardized environment) and performance (actual performance in the current environment). This node explains their boundaries with impairment and disability, the place of the ICF generic qualifier scale and Core Sets, WHODAS 2.0 and other measurement instruments, and why BCI evaluation cannot stop at the level of body functions."
-created: 2026-12-18T17:28:03.926Z
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Activity and Participation (ICF)
@@ -132,9 +134,9 @@ The final limitation is a judgment about the level of the evidence gap. Work tha
 - [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/Longitudinal Follow-Up in Real-World Settings|Longitudinal Follow-Up in Real-World Settings]] — Methods for collecting performance-side data.
 - [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/System Usability Scale (SUS) and User Interviews|System Usability Scale (SUS) and User Interviews]] — Supplementary measurement of the e level and subjective experience.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/permanent link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (World Health Organization, 2001, ICF) | World Health Organization. International Classification of Functioning, Disability and Health (ICF) | Geneva: WHO, 2001 | https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health | International organization standard document | Bibliographic and official-page verification only (the WHO classification homepage confirms the document's existence, the merger of ICF-CY into ICF, and the annual update mechanism). Supports the framework's allocation to five components and two parts; the printed category text was not checked item by item, and details of category hierarchy must not be cited as original wording. |
 | (Kostanjsek, 2011, BMC Public Health) | Kostanjsek N. Use of the ICF as a conceptual framework and common language for disability statistics and health information systems | BMC Public Health. 2011;11(Suppl 4):S3 | https://doi.org/10.1186/1471-2458-11-S4-S3 | Journal article (methodology) | Full-text verification. Supports the ICF's two-part, five-component structure, the biopsychosocial model, the reason personal factors are not coded (excessive social and cultural differences), and the terminological shift from ICIDH to ICF. The author was a member of the WHO classification department, so this is an official position statement rather than independent empirical research. |

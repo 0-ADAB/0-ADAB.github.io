@@ -194,11 +194,11 @@ Wolpaw 与 McFarland 利用左右中央区双极 EEG 的 8–12 Hz 幅值控制�
 
 建议复现时分别记录实际电极配置、采样率、软件版本、处理窗、训练参数、反馈任务、成功判据、照护者操作及技术支持条件。本轮未运行系统、获得原始数据或复现实验，亦未取得完整历史软件快照。
 
-## 参考资料
+## 关键文献与资料
 
 核验日期：2026-12-07。以下区分摘要与全文核验范围。
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Wolpaw & McFarland, 1994, Electroencephalogr Clin Neurophysiol) | Wolpaw JR, McFarland DJ. Multichannel EEG-based brain-computer communication | Electroencephalography and Clinical Neurophysiology, 90(6), 444–449 | [DOI](https://doi.org/10.1016/0013-4694\(94\)90135-X)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/7515787/) | 原始研究；摘要 | 早期双通道 μ 节律控制；未核验全文配置 |
 | (Wolpaw & McFarland, 2004, PNAS) | Wolpaw JR, McFarland DJ. Control of a two-dimensional movement signal by a noninvasive brain-computer interface in humans | PNAS, 101(51), 17849–17854 | [DOI](https://doi.org/10.1073/pnas.0403504101)；[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC535103/) | 原始人体研究；全文相关章节 | Methods、Results、Table 1、Fig. 1、3、4；四人连续控制，非机械臂或临床疗效试验 |

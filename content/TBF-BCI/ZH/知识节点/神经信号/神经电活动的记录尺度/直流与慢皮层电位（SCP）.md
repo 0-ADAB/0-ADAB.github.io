@@ -1,15 +1,17 @@
 ---
 publish: true
-aliases:
-  - SCP
-  - Slow cortical potential
-  - Slow cortical potentials
-  - DC-EEG
-  - 直流脑电
-  - 慢皮层电位
+type: signal
 title: 直流与慢皮层电位（SCP）
 description: 区分 DC 耦合和慢皮层电位，说明皮层电流、非神经源直流偏移、低频测量失真及 SCP 通信和运动检测证据。
-created: 2026-12-18T14:40:54.826Z
+aliases:
+- SCP
+- Slow cortical potential
+- Slow cortical potentials
+- DC-EEG
+- 直流脑电
+- 慢皮层电位
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # 直流与慢皮层电位（SCP）
@@ -197,9 +199,9 @@ Kübler 与 Birbaumer 2008 年汇总瘫痪患者的 BCI 使用表现，主要包
 
 (Birbaumer et al., 1990, Physiol Rev; Voipio et al., 2003, J Neurophysiol; Shibasaki & Hallett, 2006, Clin Neurophysiol; Kübler & Birbaumer, 2008, Clin Neurophysiol)
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Buzsáki et al., 2012, Nat Rev Neurosci | Buzsáki、Anastassiou、Koch（2012）. The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes. | Nat Rev Neurosci 13:407–420 | https://doi.org/10.1038/nrn3241 | 综述 | 出版商摘要、正文索引摘录（电流来源、记录形式及局部性）；未逐页审阅全文。 |
 | Birbaumer et al., 1990, Physiol Rev | Birbaumer、Elbert、Canavan、Rockstroh（1990）. Slow potentials of the cerebral cortex and behavior. | Physiol Rev 70:1–41 | https://pubmed.ncbi.nlm.nih.gov/2404287/ | 经典综述 | PubMed 书目信息；经典机制的内容另经 He & Raichle 综述及后续研究摘要交叉核对，未逐页取得原综述。 |

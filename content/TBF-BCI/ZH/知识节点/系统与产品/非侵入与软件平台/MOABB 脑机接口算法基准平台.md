@@ -1,11 +1,13 @@
 ---
 publish: true
+type: system
+title: "MOABB 脑机接口算法基准平台"
+description: "面向脑电脑机接口研究的开源算法评价框架，提供数据集适配、实验范式、训练测试划分、模型流程及跨数据集统计比较接口。"
 aliases:
   - MOABB
   - Mother of All BCI Benchmarks
-title: MOABB 脑机接口算法基准平台
-description: 面向脑电脑机接口研究的开源算法评价框架，提供数据集适配、实验范式、训练测试划分、模型流程及跨数据集统计比较接口。
-created: 2026-12-18T14:40:57.561Z
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # MOABB 脑机接口算法基准平台
@@ -196,11 +198,11 @@ MOABB 的主要应用包括：
 
 本轮未安装 MOABB、下载原始数据、运行基准或审查固定源码提交，未完成独立计算复现。
 
-## 参考资料
+## 关键文献与资料
 
 核验日期：2026-12-07。动态技术文档的访问年份不是首次发表年份。正式论文、预印本、开发方结果表及变更记录分别用于支持相应陈述。
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Jayaram & Barachant, 2018, J Neural Eng) | Jayaram V, Barachant A. MOABB: trustworthy algorithm benchmarking for BCIs | Journal of Neural Engineering, 15(6), 066011 | [DOI](https://doi.org/10.1088/1741-2552/aadea0)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/30177583/) | 原始同行评审软件研究；正式摘要 | 身份、BSD 许可、12 个数据集及超过 250 人；未逐项核验全文 |
 | (Chevallier et al., 2024, arXiv) | Chevallier S, Carrara I, Aristimunha B, Guetschel P, Sedlar S, Lopes B, Velut S, Khazem S, Moreau T. The largest EEG-based BCI reproducibility study for open science: the MOABB benchmark | arXiv:2404.15319 | [预印本](https://arxiv.org/abs/2404.15319) | 原始研究预印本；摘要 | 36 个数据集、30 个流程与研究结论；正式同行评审身份未确认 |

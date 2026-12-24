@@ -146,9 +146,9 @@ Informed consent, withdrawal at any time, and re-consent are procedural safeguar
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Equity and Accessibility in Neurotechnology|Equity and Accessibility in Neurotechnology]]——how disparities in access to enhancement technologies affect autonomy
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Basic Concepts of Clinical Trials and Post-Market Surveillance|Basic Concepts of Clinical Trials and Post-Market Surveillance]]——the right to withdraw during trials and post-market monitoring of autonomy
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 |---|---|---|---|---|---|
 | \[S1] | AI Ethics Subcommittee of the National Science and Technology Ethics Committee, 2023, "Ethical Guidelines for Brain-Computer Interface Research" | Released by the Ministry of Science and Technology on 2024-02-02; full text reproduced by Shanghai Jiao Tong University IRB | https://irb.sjtu.edu.cn/info/1232/1941.htm | National ethical guidelines (advisory) | Supports requirements on autonomous decision-making rights, mental and conscious integrity, and restrictions on enhancement; not mandatory regulation |
 | \[S2] | Ienca M, Andorno R, 2017, "Towards new human rights in the age of neuroscience and neurotechnology" | Life Sci Soc Policy, 2017;13:5 | 10.1186/s40504-017-0050-1 | Peer-reviewed/theoretical | Source of the definitions of the four neurorights; normative claims |

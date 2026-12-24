@@ -61,33 +61,33 @@ source: "⟲ 主题对应脑科学森林（2026-12-07 二阶段核对记录，�
 
 ### 定义
 
-最小临床重要差异（minimal clinically important difference, MCID）指患者能察觉到、并认为有价值的最小变化量。Jaeschke 等把量表变化与患者总体变化评分对照，定出有意义变化的量级，约为七点量表上每条目 0.5 分（Jaeschke et al., 1989, Control Clin Trials）。故 MCID 不是固有常数，同一量表在不同人群、基线严重度、干预与估计方法下取值不同。
+最小临床重要差异（minimal clinically important difference, MCID）指患者能察觉到、并认为有价值的最小变化量。Jaeschke 等把量表变化与患者总体变化评分对照，定出有意义变化的量级，约为七点量表上每条目 0.5 分(Jaeschke et al., 1989, Control Clin Trials)。故 MCID 不是固有常数，同一量表在不同人群、基线严重度、干预与估计方法下取值不同。
 
-与此并列的两个概念须区分。最小可检测变化（minimal detectable change, MDC）回答变化是否超过测量误差，由信度与测量标准误算出：SEM = SD×√(1−ICC)，MDC95 ≈ 2.77×SEM（Weir, 2005, J Strength Cond Res）。最小重要差异（minimal important difference, MID）是同一概念在量表层面的表述。MDC 是统计量，回答能否测出；MCID 与 MID 是判断量，回答测出的变化值不值得在意，二者不可互换。
+与此并列的两个概念须区分。最小可检测变化（minimal detectable change, MDC）回答变化是否超过测量误差，由信度与测量标准误算出：SEM = SD×√(1−ICC)，MDC95 ≈ 2.77×SEM(Weir, 2005, J Strength Cond Res)。最小重要差异（minimal important difference, MID）是同一概念在量表层面的表述。MDC 是统计量，回答能否测出；MCID 与 MID 是判断量，回答测出的变化值不值得在意，二者不可互换。
 
 ### 测量工具
 
-估计路径有两条。锚定法（anchor-based）以外部判断为锚，如患者或治疗师回答「整体好转了吗」，再求量表变化与锚等级的对应，用 ROC 曲线或回归定切点。分布法（distribution-based）不依赖外部判断，借用效应量规则，如 0.2 至 0.5 个标准差或 1 个 SEM。两条路径数值常不一致，因为回答的不是同一个问题，报告时须说明采用哪一条；反应度的定义与测量方式曾分别统计出 25 种与 31 种（Terwee et al., 2003, Qual Life Res）。
+估计路径有两条。锚定法（anchor-based）以外部判断为锚，如患者或治疗师回答「整体好转了吗」，再求量表变化与锚等级的对应，用 ROC 曲线或回归定切点。分布法（distribution-based）不依赖外部判断，借用效应量规则，如 0.2 至 0.5 个标准差或 1 个 SEM。两条路径数值常不一致，因为回答的不是同一个问题，报告时须说明采用哪一条；反应度的定义与测量方式曾分别统计出 25 种与 31 种(Terwee et al., 2003, Qual Life Res)。
 
-以卒中上肢功能为例，Page 等以治疗师整体变化评分为锚，在 146 例慢性期、轻中度损伤偏瘫患者中得到上肢 Fugl-Meyer 量表（FMA-UE）的临床重要差异 4.25 至 7.25 分，随运动维度而异（Page et al., 2012, Phys Ther）。该区间只对应该人群与该锚，不能外推为通用阈值。动作研究上肢测试（ARAT）常被引用的 5.7 分亦须谨慎：van der Lee 等报告的是重复测量一致性界限（ARAT 为 −5.7 至 6.2 分），属测量误差范围而非锚定法结果（van der Lee et al., 2001, J Rehabil Med）。
+以卒中上肢功能为例，Page 等以治疗师整体变化评分为锚，在 146 例慢性期、轻中度损伤偏瘫患者中得到上肢 Fugl-Meyer 量表（FMA-UE）的临床重要差异 4.25 至 7.25 分，随运动维度而异(Page et al., 2012, Phys Ther)。该区间只对应该人群与该锚，不能外推为通用阈值。动作研究上肢测试（ARAT）常被引用的 5.7 分亦须谨慎：van der Lee 等报告的是重复测量一致性界限（ARAT 为 −5.7 至 6.2 分），属测量误差范围而非锚定法结果(van der Lee et al., 2001, J Rehabil Med)。
 
 ### 最小可察觉变化与 MCID 的区分
 
-MDC 与 MCID 无固定大小关系。量表信度好时 MDC 小于 MCID，统计上可检测的变化仍可能小到患者感觉不到；信度差时 MDC 大于 MCID，噪声足以掩盖真实改善。肌萎缩侧索硬化（ALS）的言语评定提供了直接对照：数字构音精度的 MDC 为 0.85，低于其两个 MCID 估计值（2.74 与 2.28）；ALSFRS-R 言语条目的 MDC 为 0.86，高于其 MCID（0.82 与 0.72），即在测量误差范围内无法分辨有意义的改变（Stegmann et al., 2024, Amyotroph Lateral Scler Frontotemporal Degener）。
+MDC 与 MCID 无固定大小关系。量表信度好时 MDC 小于 MCID，统计上可检测的变化仍可能小到患者感觉不到；信度差时 MDC 大于 MCID，噪声足以掩盖真实改善。肌萎缩侧索硬化（ALS）的言语评定提供了直接对照：数字构音精度的 MDC 为 0.85，低于其两个 MCID 估计值（2.74 与 2.28）；ALSFRS-R 言语条目的 MDC 为 0.86，高于其 MCID（0.82 与 0.72），即在测量误差范围内无法分辨有意义的改变(Stegmann et al., 2024, Amyotroph Lateral Scler Frontotemporal Degener)。
 
-BCI 文献中两类错误最常见。一是直接搬用他人阈值，把慢性期轻中度损伤人群估出的 4.25 至 7.25 分或常用的 5.25 分，套到亚急性期、重度损伤或非卒中病因者，却不说明来源。二是把「超过 MDC」写成「有临床意义」，而 MDC 只保证变化不是噪声。一项 BCI 联合机器人康复的网状 meta 分析即写明 FMA-UE 组间差异点估计超过 5.25 分、置信区间下限未超过（Wu et al., 2026, Neurol Sci）。
+BCI 文献中两类错误最常见。一是直接搬用他人阈值，把慢性期轻中度损伤人群估出的 4.25 至 7.25 分或常用的 5.25 分，套到亚急性期、重度损伤或非卒中病因者，却不说明来源。二是把「超过 MDC」写成「有临床意义」，而 MDC 只保证变化不是噪声。一项 BCI 联合机器人康复的网状 meta 分析即写明 FMA-UE 组间差异点估计超过 5.25 分、置信区间下限未超过(Wu et al., 2026, Neurol Sci)。
 
 ### 适用人群
 
 人群特异性来自三处：基线严重度决定地板与天花板效应，病程阶段决定自发恢复幅度，疾病性质决定「改善」本身的含义。卒中慢性期与亚急性期不可混用同一阈值；脊髓损伤完全与不完全损伤的恢复潜力不同，可用区间也不同。
 
-退行性疾病须另行处理。ALS 的 ALSFRS-R 随病程单调下降，患者几乎不会改善，把 MCID 定义为正向变化就失去意义；延缓下降本身即为获益，此时 MCID 应定义为下降速率的差异。Fournier 等以患者自评的总体变化印象为锚，在 162 例 ALS 患者中得到 ALSFRS-R 的 MID 为 3.24 分、MDC 为 1.59 分（Fournier et al., 2023, Amyotroph Lateral Scler Frontotemporal Degener）。该数值与卒中阈值不可互换，把卒中 MCID 套到 ALS 上在方法上不成立。
+退行性疾病须另行处理。ALS 的 ALSFRS-R 随病程单调下降，患者几乎不会改善，把 MCID 定义为正向变化就失去意义；延缓下降本身即为获益，此时 MCID 应定义为下降速率的差异。Fournier 等以患者自评的总体变化印象为锚，在 162 例 ALS 患者中得到 ALSFRS-R 的 MID 为 3.24 分、MDC 为 1.59 分(Fournier et al., 2023, Amyotroph Lateral Scler Frontotemporal Degener)。该数值与卒中阈值不可互换，把卒中 MCID 套到 ALS 上在方法上不成立。
 
 ### 报告规范
 
 报告 MCID 至少说清四件事：数值来源（哪个人群、哪种锚、哪篇文献）、估计方法（锚定法或分布法）、是否在研究开始前预设、以及本研究实际差值与置信区间相对该阈值的位置。只写「达到 MCID」而不给来源与方法，读者无从判断；事后挑选一个恰好被超过的阈值，属选择性报告。
 
-就 BCI 而言，现有检索范围内未见针对 BCI 干预本身建立的 MCID，已发表研究使用的阈值均借自常规康复人群，例如以 FMA-UE 的 5.25 分为达标标准，按 6 周、12 周是否达标划分早期应答、中间应答与无应答（Prasad et al., 2026, J Neuroeng Rehabil）。借用可以接受，但须标明来源与人群限制；更稳妥的写法是同时报告连续变化量、置信区间与达标比例。
+就 BCI 而言，现有检索范围内未见针对 BCI 干预本身建立的 MCID，已发表研究使用的阈值均借自常规康复人群，例如以 FMA-UE 的 5.25 分为达标标准，按 6 周、12 周是否达标划分早期应答、中间应答与无应答(Prasad et al., 2026, J Neuroeng Rehabil)。借用可以接受，但须标明来源与人群限制；更稳妥的写法是同时报告连续变化量、置信区间与达标比例。
 
 ## 可用性与用户体验
 
@@ -179,25 +179,25 @@ ALS 的 ADL 进行性下降，把「ADL 改善」设为终点在病理上不成�
 
 ### 测量工具
 
-通用量表覆盖一般人群的健康剖面：SF-36 给出八个维度与两个汇总分；EQ-5D-5L 用五个维度加视觉模拟刻度，可依各国效用值集转换为 0 至 1 的效用指数（Herdman, 2011, Qual Life Res）；WHOQOL-BREF 侧重跨文化可比性（Skevington, 2004, Qual Life Res）；AQoL-8D 亦产出效用权重（Richardson, 2014, Qual Life Res）。
+通用量表覆盖一般人群的健康剖面：SF-36 给出八个维度与两个汇总分；EQ-5D-5L 用五个维度加视觉模拟刻度，可依各国效用值集转换为 0 至 1 的效用指数(Herdman, 2011, Qual Life Res)；WHOQOL-BREF 侧重跨文化可比性(Skevington, 2004, Qual Life Res)；AQoL-8D 亦产出效用权重(Richardson, 2014, Qual Life Res)。
 
-疾病特异量表贴合目标人群的维度构成：ALSAQ-40 面向肌萎缩侧索硬化（Jenkinson, 1999, J Neurol），SCI-QOL 面向脊髓损伤（Tulsky, 2015, J Spinal Cord Med），SS-QOL 面向卒中（Williams, 1999, Stroke）。这类量表在目标人群内地板效应较少，但不可外推。
+疾病特异量表贴合目标人群的维度构成：ALSAQ-40 面向肌萎缩侧索硬化(Jenkinson, 1999, J Neurol)，SCI-QOL 面向脊髓损伤(Tulsky, 2015, J Spinal Cord Med)，SS-QOL 面向卒中(Williams, 1999, Stroke)。这类量表在目标人群内地板效应较少，但不可外推。
 
-关键分岔在产出剖面分还是效用值。EQ-5D-5L 与 AQoL-8D 的效用值可进入质量调整生命年（quality-adjusted life year, QALY）计算，供卫生经济学评价；SF-36 的维度分不能直接换算效用，须经 SF-6D 等映射算法。中国情境下，EQ-5D-3L 的时间权衡值集（Liu, 2014, Value Health）与 EQ-5D-5L 的中国效用值集（Luo, 2017, Value Health）均已发表，两者不可互换。
+关键分岔在产出剖面分还是效用值。EQ-5D-5L 与 AQoL-8D 的效用值可进入质量调整生命年（quality-adjusted life year, QALY）计算，供卫生经济学评价；SF-36 的维度分不能直接换算效用，须经 SF-6D 等映射算法。中国情境下，EQ-5D-3L 的时间权衡值集(Liu, 2014, Value Health)与 EQ-5D-5L 的中国效用值集(Luo, 2017, Value Health)均已发表，两者不可互换。
 
 ### 最小可察觉变化与 MCID 的区分
 
-最小可检测变化（minimal detectable change, MDC）由信度与测量标准误推出，回答「多大的变化超出测量误差」；最小重要变化（minimal important change, MIC）回答「多大的变化被患者察觉并认为有价值」（de Vet, 2006, Health Qual Life Outcomes）。前者是测量属性，后者是价值判断，常不相等。
+最小可检测变化（minimal detectable change, MDC）由信度与测量标准误推出，回答「多大的变化超出测量误差」；最小重要变化（minimal important change, MIC）回答「多大的变化被患者察觉并认为有价值」(de Vet, 2006, Health Qual Life Outcomes)。前者是测量属性，后者是价值判断，常不相等。
 
-EQ-5D 效用值的 MCID 常被引作 0.03 至 0.05，但这是跨疾病、跨值集的经验区间。按单层健康状态转换模拟，EQ-5D-5L 的 MID 在六国值集下为 0.037 至 0.069，中国值集约 0.069（McClure, 2017, Value Health）；SF-36 各维度的临床重要差异约 3 至 10 分，随维度与人群变动（Samsa, 1999, Pharmacoeconomics）。
+EQ-5D 效用值的 MCID 常被引作 0.03 至 0.05，但这是跨疾病、跨值集的经验区间。按单层健康状态转换模拟，EQ-5D-5L 的 MID 在六国值集下为 0.037 至 0.069，中国值集约 0.069(McClure, 2017, Value Health)；SF-36 各维度的临床重要差异约 3 至 10 分，随维度与人群变动(Samsa, 1999, Pharmacoeconomics)。
 
-更值得注意的是响应性。HRQoL 量表的设计时间尺度多为数周至数月，多数 BCI 训练研究只持续数周，该窗口内的变化常落在 MDC 之内；「未见 QoL 改善」更多反映测量窗口不匹配，而非获益不存在。MID 估计也要求锚定变量与预期变化时程一致（Revicki, 2008, J Clin Epidemiol）。
+更值得注意的是响应性。HRQoL 量表的设计时间尺度多为数周至数月，多数 BCI 训练研究只持续数周，该窗口内的变化常落在 MDC 之内；「未见 QoL 改善」更多反映测量窗口不匹配，而非获益不存在。MID 估计也要求锚定变量与预期变化时程一致(Revicki, 2008, J Clin Epidemiol)。
 
 ### 适用人群
 
-重度瘫痪者的 QoL 测量首先遇到代理报告问题。照顾者代填与患者自评之差不是随机噪声：代理可按「患者会怎么答」作答，也可按「代理自己怎么看」作答，前者与自评之差称评定者间差距，后者与前者之差称代理内差距（Pickard, 2005, Med Care）。沟通障碍者中，这一差距无法靠增大样本消除。
+重度瘫痪者的 QoL 测量首先遇到代理报告问题。照顾者代填与患者自评之差不是随机噪声：代理可按「患者会怎么答」作答，也可按「代理自己怎么看」作答，前者与自评之差称评定者间差距，后者与前者之差称代理内差距(Pickard, 2005, Med Care)。沟通障碍者中，这一差距无法靠增大样本消除。
 
-其次是反应偏移（response shift）。长期残疾者的内在标准、价值排序与对「生活质量」概念本身的理解会随时间重校准，使自评分数不随客观功能同步变化（Sprangers, 1999, Soc Sci Med）。闭锁综合征患者的自评调查显示，多数人报告的主观幸福感并不低（Bruno, 2011, BMJ Open），与外部观察者的判断系统性背离。
+其次是反应偏移（response shift）。长期残疾者的内在标准、价值排序与对「生活质量」概念本身的理解会随时间重校准，使自评分数不随客观功能同步变化(Sprangers, 1999, Soc Sci Med)。闭锁综合征患者的自评调查显示，多数人报告的主观幸福感并不低(Bruno, 2011, BMJ Open)，与外部观察者的判断系统性背离。
 
 第三是分布限制。通用量表维度少、层级浅，严重功能丧失者聚集在最低层，进一步恶化无法在分数上体现；部分人群则在若干维度接近上限。三者叠加意味着「QoL 未改善」不能直接推出「干预无效」，反过来「QoL 改善」也须排除反应偏移与代理效应后才可归因。
 
@@ -207,9 +207,9 @@ EQ-5D 效用值的 MCID 常被引作 0.03 至 0.05，但这是跨疾病、跨值
 
 反应偏移应在设计阶段考虑，例如 then-test 回溯自评或偏好重排序条目，并说明是否处理、如何解释。引用 MCID 时应写明阈值来自哪个人群、用哪种锚定方法估计，不宜笼统写「达到 MCID」。研究周期短于量表设计尺度时，QoL 宜列为次要结局并注明探索性质。
 
-就 BCI 领域而言，现有检索范围内未见专门的 QoL 报告规范；较接近的是患者中心结局构念的初步梳理（Andresen, 2015, Disabil Rehabil Assist Technol），其定位是构念清单而非报告清单。目前只能沿用通用 PRO 规范（US Food and Drug Administration, 2009）。
+就 BCI 领域而言，现有检索范围内未见专门的 QoL 报告规范；较接近的是患者中心结局构念的初步梳理(Andresen, 2015, Disabil Rehabil Assist Technol)，其定位是构念清单而非报告清单。目前只能沿用通用 PRO 规范（US Food and Drug Administration, 2009）。
 
-## 参考资料
+## 关键文献与资料
 
 | 归属小节 | 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
 | --- | --- | --- | --- | --- | --- | --- |

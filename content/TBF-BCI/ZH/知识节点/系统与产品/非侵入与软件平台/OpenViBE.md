@@ -1,8 +1,11 @@
 ---
 publish: true
-title: OpenViBE
-description: 由 Inria 等机构参与开发的开源脑机接口软件平台，采用采集服务器、图形化场景设计及可扩展处理模块，实现神经生理数据采集、在线分析、解码和反馈。
-created: 2026-12-18T14:40:57.578Z
+type: system
+title: "OpenViBE"
+description: "由 Inria 等机构参与开发的开源脑机接口软件平台，采用采集服务器、图形化场景设计及可扩展处理模块，实现神经生理数据采集、在线分析、解码和反馈。"
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # OpenViBE
@@ -248,11 +251,11 @@ OpenViBE 的主要转化价值在于提供研究及应用原型的开发环境�
 
 建议复现时记录 OpenViBE 发布号、源码提交、操作系统与依赖、实际设备及驱动、场景 XML、插件配置、采样率、数据块大小、事件编码、训练数据、模型参数和反馈设备。特别是时间敏感实验，应另外测量物理刺激和输出延迟。本轮未安装软件、执行场景或独立复现实验。
 
-## 参考资料
+## 关键文献与资料
 
 核验日期：2026-12-07。机构报告、项目登记和设备厂商文档用于支持公开功能与历史记录；原始研究用于支持具体实验配置及结果。动态页面的核验年份不等于首次发布时间。官方项目网站及源码仓库访问受限的情况已在正文注明。
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Renard et al., 2010, Presence) | Renard Y, Lotte F, Gibert G, Congedo M, Maby E, Delannoy V, Bertrand O, Lécuyer A. OpenViBE: An Open-Source Software Platform to Design, Test, and Use Brain–Computer Interfaces in Real and Virtual Environments | Presence: Teleoperators and Virtual Environments, 19(1), 35–53, 2010 | [DOI](https://doi.org/10.1162/pres.19.1.35)；[大学课程所载全文](https://www.cs.ucf.edu/courses/cap6121/spr16/readings/OpenViBEPaper.pdf) | 原始系统论文；核验全文相关段落及关键页面 | §4–11、Fig. 1、7、9、Table 1；历史架构、许可、在线实验及计算负载；开发团队验证，非当前所有版本性能保证 |
 | (Lécuyer & Renard, 2009, ERCIM News) | Lécuyer A, Renard Y. OpenViBE: Open-Source Software for Brain-Computer Interfaces | ERCIM News, No. 78, 2009-07-07 | [原始团队介绍](https://ercim-news.ercim.eu/en78/rd/openvibe-open-source-software-for-brain-computer-interfaces) | 开发方同期项目介绍 | 联合开发及设计定位；非独立性能研究 |

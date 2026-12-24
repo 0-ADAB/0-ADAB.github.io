@@ -13,7 +13,7 @@ agent: GPT-6.2
 
 # 独立成分分析去伪迹（ICA）
 
-> **一句话介绍：** 独立成分分析去伪迹（Independent component analysis-based artifact removal）通过统计盲源分离估计多通道脑电中的成分活动及其空间投影，识别非目标成分并选择性重建传感器信号（Jung et al., 2000, Psychophysiology）。
+> **一句话介绍：** 独立成分分析去伪迹（Independent component analysis-based artifact removal）通过统计盲源分离估计多通道脑电中的成分活动及其空间投影，识别非目标成分并选择性重建传感器信号(Jung et al., 2000, Psychophysiology)。
 
 ## 快速理解
 
@@ -53,7 +53,7 @@ $$
 
 $A\in\mathbb R^{C\times K}$ 为混合矩阵，$S\in\mathbb R^{K\times T}$ 为潜在源活动，$E$ 表示未建模噪声。解混矩阵 $W\in\mathbb R^{K\times C}$ 产生估计 $\hat S=WX_0$。在无噪声、方阵可逆情形下，理想目标为 $WA$ 等于排列与尺度变换。
 
-ICA 不能唯一确定源的排列与幅值尺度：对任意非零对角尺度矩阵 $D$ 和排列矩阵 $P$，可同时变换 $A$ 与 $S$ 而不改变 $X_0$。因此不同拟合中的成分编号、正负号和原始激活幅值不一定可直接比较。经典独立非高斯源的 ICA 模型通常要求至多一个源为高斯分布；否则高斯源子空间的旋转无法由独立性唯一决定（Hyvärinen & Oja, 2000, Neural Networks）。
+ICA 不能唯一确定源的排列与幅值尺度：对任意非零对角尺度矩阵 $D$ 和排列矩阵 $P$，可同时变换 $A$ 与 $S$ 而不改变 $X_0$。因此不同拟合中的成分编号、正负号和原始激活幅值不一定可直接比较。经典独立非高斯源的 ICA 模型通常要求至多一个源为高斯分布；否则高斯源子空间的旋转无法由独立性唯一决定(Hyvärinen & Oja, 2000, Neural Networks)。
 
 成分活动的单位取决于矩阵归一化约定；真正以 V 或 μV 表示的成分贡献为 $\boldsymbol a_i\hat{\boldsymbol s}_i$，即成分空间投影与其时间序列的乘积。
 
@@ -74,7 +74,7 @@ Z=\Lambda_r^{-1/2}U_r^\top X_0,\qquad
 \frac{ZZ^\top}{T-1}=I_r .
 $$
 
-白化后仍需旋转以获得高阶统计独立性。PCA 使成分二阶不相关，通常按方差排序；ICA 则依据独立性或其他源辨识准则确定解。方差大的主成分并不因此必然是伪迹（Hyvärinen & Oja, 2000, Neural Networks）。
+白化后仍需旋转以获得高阶统计独立性。PCA 使成分二阶不相关，通常按方差排序；ICA 则依据独立性或其他源辨识准则确定解。方差大的主成分并不因此必然是伪迹(Hyvärinen & Oja, 2000, Neural Networks)。
 
 ### 3. 常见分解算法
 
@@ -98,7 +98,7 @@ E[g'(\boldsymbol w^\top Z)]\boldsymbol w,\quad
 \frac{\boldsymbol w_{\rm new}}{\|\boldsymbol w_{\rm new}\|_2}.
 $$
 
-$Z$ 在期望中表示一个白化样本，$g$ 是所选对比函数的导数，例如 $\tanh$；多成分估计还需去相关或正交化步骤。这一标准形式用于解释 FastICA 更新，不是所有 ICA 软件的实现（Hyvärinen & Oja, 2000, Neural Networks）。
+$Z$ 在期望中表示一个白化样本，$g$ 是所选对比函数的导数，例如 $\tanh$；多成分估计还需去相关或正交化步骤。这一标准形式用于解释 FastICA 更新，不是所有 ICA 软件的实现(Hyvärinen & Oja, 2000, Neural Networks)。
 
 ### 4. 选择性重建及秩
 
@@ -136,7 +136,7 @@ ICLabel 提供七类成分的组成式分类输出：脑、肌肉、眼、心脏
 
 ### 2. 滤波、数据长度与拟合
 
-低频漂移、非常缓慢的非平稳趋势会影响 ICA 分解。Winkler 等在听觉 oddball ERP 数据上发现，拟合前采用 1–2 Hz 高通获得较好的信噪比、单试次分类与近偶极成分指标。这不是 ERP 最终分析必须使用 1–2 Hz 高通的依据（Winkler et al., 2015, EMBC）。
+低频漂移、非常缓慢的非平稳趋势会影响 ICA 分解。Winkler 等在听觉 oddball ERP 数据上发现，拟合前采用 1–2 Hz 高通获得较好的信噪比、单试次分类与近偶极成分指标。这不是 ERP 最终分析必须使用 1–2 Hz 高通的依据(Winkler et al., 2015, EMBC)。
 
 对于需要保留慢波或低频 ERP 的任务，可在同一记录的较高高通截止频率副本上拟合，随后将空间解混作用于与之通道、参考、有效秩及混合关系兼容的较低高通数据。原理是固定的空间线性变换可以在不同时间滤波版本上复用；仍需验证低频目标信息保留。禁止直接将不同会话、不同电极布局或不同参考下的矩阵视作可互换（EEGLAB, 在线文档, RunICA；MNE-Python, 1.8, ICA Tutorial）。
 
@@ -182,7 +182,7 @@ $$
 BA=\frac1L\sum_{\ell=1}^L\frac{TP_\ell}{TP_\ell+FN_\ell}.
 $$
 
-$L$ 为类别数，要求各类分母非零。ICLabel 原文附录 A 采用此类评价指标。人工标签也可能存在专家间分歧；不能将模型给出的 0.9 类别分数直接理解为某个成分真实生理来源已被证明（Pion-Tonachini et al., 2019, NeuroImage）。
+$L$ 为类别数，要求各类分母非零。ICLabel 原文附录 A 采用此类评价指标。人工标签也可能存在专家间分歧；不能将模型给出的 0.9 类别分数直接理解为某个成分真实生理来源已被证明(Pion-Tonachini et al., 2019, NeuroImage)。
 
 ### 神经信号保真与下游任务
 
@@ -192,7 +192,7 @@ $L$ 为类别数，要求各类分母非零。ICLabel 原文附录 A 采用此�
 - 报告排除成分数、被删除的实际传感器贡献、有效秩变化及被剔除记录长度。由于 ICA 成分投影在传感器空间未必相互正交，不应将各成分投影方差机械解释为可直接相加的独立贡献。
 - 对 BCI 解码采用独立训练/验证/测试划分。若拟合 ICA、自动分类阈值或选择成分时使用了测试集，需明确为相应的离线或转导设定，不得冒充严格独立预测。
 
-以上为依据分解与验证原理给出的质量控制建议。肌电校正研究显示，头皮空间改善并不保证源空间估计准确（McMenamin et al., 2010, NeuroImage）。
+以上为依据分解与验证原理给出的质量控制建议。肌电校正研究显示，头皮空间改善并不保证源空间估计准确(McMenamin et al., 2010, NeuroImage)。
 
 ## 与脑机接口的关系
 
@@ -204,7 +204,7 @@ Hsu 等提出在线递归 ICA（ORICA），通过递归最小二乘白化和增�
 
 ### Jung 等（2000）：经典去伪迹方法
 
-提出以 ICA 分离 EEG 中多类污染，解决传统回归缺乏相应独立参考通道及可能减去神经贡献的问题。同期视觉 ERP 研究进一步报告，在其研究条件下，即使缺乏完整无伪迹单试次，也可通过成分处理保留各通道与试次的 ERP 贡献（Jung et al., 2000, Clin Neurophysiol）。这不意味着任意严重污染均能无损恢复。核验范围：两篇论文的 PubMed/出版商摘要。
+提出以 ICA 分离 EEG 中多类污染，解决传统回归缺乏相应独立参考通道及可能减去神经贡献的问题。同期视觉 ERP 研究进一步报告，在其研究条件下，即使缺乏完整无伪迹单试次，也可通过成分处理保留各通道与试次的 ERP 贡献(Jung et al., 2000, Clin Neurophysiol)。这不意味着任意严重污染均能无损恢复。核验范围：两篇论文的 PubMed/出版商摘要。
 
 ### Delorme 等（2012）：分解算法比较
 
@@ -238,15 +238,15 @@ Winkler 等（2011）的 MARA 为自动伪迹判定提供训练数据及实现�
 - 神经与非神经活动同步或空间混合相似时，成分可能同时包含两者。删除混合成分会导致目标信息损失。
 - 电极/导线运动、非平稳空间投影、瞬态高幅污染及严重饱和不适合仅依赖固定 ICA。
 - 拟合维数大于有效秩、样本不足或过度降维会影响稳定性与可分离性。成分剔除还可能改变空间协方差结构。
-- 自动分类受训练数据、人群、参考与成分质量影响。SASICA 研究提示自动判据应作为辅助而非无监督保证（Chaumon et al., 2015, J Neurosci Methods）。
+- 自动分类受训练数据、人群、参考与成分质量影响。SASICA 研究提示自动判据应作为辅助而非无监督保证(Chaumon et al., 2015, J Neurosci Methods)。
 - 对肌电校正，头皮波形或高频功率改善不能单独证明源空间信号无污染。
 - 分解质量与最终任务结果应分别评价；不存在由这些研究证明的统一最佳 ICA 算法或删除阈值。
 
 本轮核验了经典研究摘要、多项对照验证、开放论文相关章节及正式软件文档；部分经典论文全文和自动分类器完整测试数值尚未逐项核验，未进行软件运行复现。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Hyvärinen & Oja, 2000, Neural Networks) | Hyvärinen A, Oja E. 2000. Independent component analysis: algorithms and applications | 13(4–5):411–430 | [PMID 10946390](https://pubmed.ncbi.nlm.nih.gov/10946390/)；[作者方法入口](https://www.cs.helsinki.fi/u/ahyvarin/papers/fastica.shtml) | 方法综述 | 出版商正文片段、作者书目；ICA 可辨识、白化、FastICA 标准模型 |
 | (Lee et al., 1999, Neural Comput) | Lee TW, Girolami M, Sejnowski TJ. 1999. Independent component analysis using an extended infomax algorithm for mixed subgaussian and supergaussian sources | Neural Computation | [PMID 9950738](https://pubmed.ncbi.nlm.nih.gov/9950738/) | 原始方法 | 摘要；扩展 Infomax 对源分布的处理 |

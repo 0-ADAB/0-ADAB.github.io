@@ -1,16 +1,18 @@
 ---
 publish: true
-aliases:
-  - ERD
-  - ERS
-  - ERD/ERS
-  - 事件相关去同步化
-  - 事件相关同步化
-  - Event-related desynchronization
-  - Event-related synchronization
+type: signal
 title: 事件相关去同步与同步（ERD与ERS）
 description: 描述事件相关振荡功率变化的定义、基线及符号约定、时空特征和感觉运动节律脑机接口证据。
-created: 2026-12-18T14:40:54.885Z
+aliases:
+- ERD
+- ERS
+- ERD/ERS
+- 事件相关去同步化
+- 事件相关同步化
+- Event-related desynchronization
+- Event-related synchronization
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # 事件相关去同步与同步（ERD与ERS）
@@ -36,7 +38,7 @@ created: 2026-12-18T14:40:54.885Z
 | 表征 | 主要计算对象 | 不能直接推出 |
 | --- | --- | --- |
 | ERD/ERS | 指定频带功率相对参考功率的变化 | 神经元放电率、细胞间同步的唯一机制 |
-| 事件相关电位（event-related potential，ERP）／诱发磁场 | 与事件时间锁定的平均电位／磁场 | 全部非相位锁定振荡 |
+| [[TBF-BS/ZH/03_方法与模型轴/神经活动测量/事件相关电位\|事件相关电位]]（event-related potential，ERP）／诱发磁场 | 与事件时间锁定的平均电位／磁场 | 全部非相位锁定振荡 |
 | 试次间相位一致性 | 同一时频位置不同试次的相位分布 | 振荡功率变化必然存在 |
 | 相干性或相位同步指标 | 两个记录信号间的频率或相位关系 | 直接解剖连接及因果方向 |
 
@@ -126,9 +128,9 @@ Pfurtscheller 等 2006 年发现，在四种运动想象任务的单试次分类
 
 (Pfurtscheller & Lopes da Silva, 1999, Clin Neurophysiol; Neuper et al., 2006, Prog Brain Res; Wolpaw & McFarland, 2004, PNAS)
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Pfurtscheller & Lopes da Silva, 1999, Clin Neurophysiol | Pfurtscheller & Lopes da Silva（1999）. Event-related EEG/MEG synchronization and desynchronization: basic principles. | Clin Neurophysiol 110:1842–1857 | https://doi.org/10.1016/S1388-2457(99)00141-8 | 综述 | 定义、计算及生理边界；摘要及相关出版内容。 |
 | Pfurtscheller & Aranibar, 1977, Electroencephalogr Clin Neurophysiol | Pfurtscheller & Aranibar（1977）. Event-related cortical desynchronization detected by power measurements of scalp EEG. | Electroencephalogr Clin Neurophysiol 42:817–826 | https://pubmed.ncbi.nlm.nih.gov/67933/ | 原始研究 | 头皮 EEG 功率法；题名、书目及摘要入口。 |

@@ -241,11 +241,11 @@ MNE-Python 已公开用于神经生理数据分析、诱发响应研究、源定
 
 本轮未安装指定版本、下载实验数据、运行分类或定位代码，也未完成对论文结果的独立计算复现。
 
-## 参考资料
+## 关键文献与资料
 
 资料核验日期：2026-12-07。标注 1.13.2 的在线文档为本轮访问时所显示的版本，stable 链接可能随维护更新；不将访问日期视为首次发布日期。论文研究、官方示例和版本记录分别支持相应事实，不互相替代。
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Gramfort et al., 2013, Front Neurosci) | Gramfort A, Luessi M, Larson E, Engemann DA, Strohmeier D, Brodbeck C, Goj R, Jas M, Brooks T, Parkkonen L, Hämäläinen M. MEG and EEG data analysis with MNE-Python | Frontiers in Neuroscience, 7, 267, 2013-12-26 | [DOI](https://doi.org/10.3389/fnins.2013.00267)；[PMC 全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC3872725/) | 原始软件论文；核验公开正文相关章节及 PubMed 书目 | §1–4、Fig. 8、Table 3；软件设计、分析示例与历史功能，不代表当前全部接口 |
 | (MNE Developers, 1.13.2, Homepage) | MNE Developers. MNE-Python Homepage | 官方 stable 文档，显示 1.13.2 | [官网](https://mne.tools/stable/index.html) | 开发方技术介绍 | 软件定位、支持信号类型；非独立性能证明 |

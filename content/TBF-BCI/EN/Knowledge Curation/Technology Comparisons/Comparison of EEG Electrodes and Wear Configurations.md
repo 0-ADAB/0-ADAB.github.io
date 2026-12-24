@@ -111,7 +111,7 @@ Related navigation topics are N/S2, N/T08, and N/E04; related curation candidate
 
 The actual node files, review status, and corresponding sources have not been verified; the above are only candidate dependencies and reading scopes, and no formal Obsidian wikilinks are created.
 
-## References
+## 关键文献与资料
 
 No scientific materials actually supporting electrode performance, wearing differences, or usage conditions were obtained in this round, so no scientific reference table is listed.
 

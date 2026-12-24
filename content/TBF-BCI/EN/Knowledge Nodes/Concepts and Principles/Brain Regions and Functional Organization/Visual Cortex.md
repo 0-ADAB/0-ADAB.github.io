@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Visual Cortex
+type: concept
+title: "Visual Cortex"
 description: "The visual cortex is the functional-anatomical whole centered on the primary visual cortex V1 in the occipital lobe, together with V2–V5/MT and the extrastriate areas: retinotopic mapping unfolds the visual field across the cortical surface, columnar architecture and laminar inputs support orientation and motion selectivity, and the cortex differentiates into dorsal and ventral pathways."
-created: 2026-12-18T17:56:12.892Z
+aliases: []
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Visual Cortex
@@ -121,7 +124,7 @@ After V1, the visual cortex differentiates into two parallel processing pathways
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Posterior Parietal Cortex|Posterior Parietal Cortex]]: A downstream node of the dorsal stream, receiving spatial and motion information from MT/MST.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Auditory Cortex|Auditory Cortex]]: A parallel example of sensory cortical organization whose topographic mapping and columnar architecture can be compared with this node.
 
-## References
+## 关键文献与资料
 
 | Section | In-text citation | Authors/institutions, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

@@ -63,41 +63,41 @@ BCI 中的不平衡因范式而异。P300 拼写每次闪烁的 12 个行/列分
 
 ### 定义
 
-混淆矩阵给出真阳性（TP）、假阳性（FP）、真阴性（TN）、假阴性（FN）四个计数，四个基础指标由此派生：灵敏度（sensitivity，亦称召回率 recall、真正率 TPR）为正例中被检出的比例；特异度（specificity，真负率 TNR）为负例中被排除的比例；精确率（precision，阳性预测值 PPV）为判为阳性者中真正为阳的比例；阴性预测值（NPV）为判为阴性者中真正为阴的比例（Altman & Bland, 1994, BMJ）。
+混淆矩阵给出真阳性（TP）、假阳性（FP）、真阴性（TN）、假阴性（FN）四个计数，四个基础指标由此派生：灵敏度（sensitivity，亦称召回率 recall、真正率 TPR）为正例中被检出的比例；特异度（specificity，真负率 TNR）为负例中被排除的比例；精确率（precision，阳性预测值 PPV）为判为阳性者中真正为阳的比例；阴性预测值（NPV）为判为阴性者中真正为阴的比例(Altman & Bland, 1994, BMJ)。
 
-关键差别在条件方向。TPR 与 TNR 以真实类别为分母，属检测器固有属性，阈值不变则换人群、换患病率都不变；PPV 与 NPV 以判决结果为分母，随患病率漂移，同一检测器在高危与普通人群中 PPV 可差数倍（Altman & Bland, 1994, BMJ）。混用两组量是 BCI 文献常见的指标误用（Sokolova & Lapalme, 2009, Inf Process Manag）。
+关键差别在条件方向。TPR 与 TNR 以真实类别为分母，属检测器固有属性，阈值不变则换人群、换患病率都不变；PPV 与 NPV 以判决结果为分母，随患病率漂移，同一检测器在高危与普通人群中 PPV 可差数倍(Altman & Bland, 1994, BMJ)。混用两组量是 BCI 文献常见的指标误用(Sokolova & Lapalme, 2009, Inf Process Manag)。
 
 ### 计算公式
 
 四式为 `TPR = TP/(TP+FN)`、`TNR = TN/(TN+FP)`、`PPV = TP/(TP+FP)`、`NPV = TN/(TN+FN)`；前两式分母是真实类别规模，后两式是预测类别规模，仅在类别平衡且阈值取 0.5 时 TPR 与 PPV 才偶然接近。
 
-PPV 与患病率 π 的贝叶斯关系为 `PPV = TPR·π / (TPR·π + (1−TNR)·(1−π))`。PPV 随 π 单调增：π 趋近 0 时 PPV 趋近 0，无论 TPR 多高；π 趋近 1 时趋近 1，无论 TNR 多低。以 (1−TNR) 作假阳性率，该式即「后验几率 = 先验几率 × 似然比」，故脱离患病率的 PPV 不可移植（Fawcett, 2006, Pattern Recognit Lett）。
+PPV 与患病率 π 的贝叶斯关系为 `PPV = TPR·π / (TPR·π + (1−TNR)·(1−π))`。PPV 随 π 单调增：π 趋近 0 时 PPV 趋近 0，无论 TPR 多高；π 趋近 1 时趋近 1，无论 TNR 多低。以 (1−TNR) 作假阳性率，该式即「后验几率 = 先验几率 × 似然比」，故脱离患病率的 PPV 不可移植(Fawcett, 2006, Pattern Recognit Lett)。
 
 ### 取值范围与解释
 
-四指标均取值 \[0,1]；漏报率 = 1 − 灵敏度，假阳性率（FPR）= 1 − 特异度。以 FPR 为横轴、TPR 为纵轴滑动阈值即得 ROC 曲线，曲线上每点对应一个阈值而非一个模型，故脱离阈值的「灵敏度 90%」无法定位（Fawcett, 2006, Pattern Recognit Lett）。
+四指标均取值 \[0,1]；漏报率 = 1 − 灵敏度，假阳性率（FPR）= 1 − 特异度。以 FPR 为横轴、TPR 为纵轴滑动阈值即得 ROC 曲线，曲线上每点对应一个阈值而非一个模型，故脱离阈值的「灵敏度 90%」无法定位(Fawcett, 2006, Pattern Recognit Lett)。
 
 BCI 中孰先孰后取决于代价结构。P300 拼写器漏检只是多输一轮，误选则输出错误并需撤销；意识障碍的指令跟随检测中，把无意识患者误判为能遵从指令会波及治疗与生命维持决策，假阳性的伦理后果远重于假阴性，阈值应偏向高特异度。
 
 ### 类别不平衡时的影响
 
-不平衡只改变 PPV 与 NPV，不改变 TPR 与 TNR。灵敏度、特异度均 90% 的检测器用于患病率 1% 的人群：每万人 100 名真例检出 90，9900 名负例误报 990，PPV 约 8.3%，假阳性约为真正例的 11 倍；同一检测器用于患病率 50% 的人群则升至 90%（Sokolova & Lapalme, 2009, Inf Process Manag）。
+不平衡只改变 PPV 与 NPV，不改变 TPR 与 TNR。灵敏度、特异度均 90% 的检测器用于患病率 1% 的人群：每万人 100 名真例检出 90，9900 名负例误报 990，PPV 约 8.3%，假阳性约为真正例的 11 倍；同一检测器用于患病率 50% 的人群则升至 90%(Sokolova & Lapalme, 2009, Inf Process Manag)。
 
-BCI 中 P300 拼写器 6×6 矩阵下每字符仅对应 12 次闪烁中的 2 次，目标约占 1/6，更大矩阵可低至 1/12（Farwell & Donchin, 1988, EEG Clin Neurophysiol）；运动想象两类大致平衡；癫痫长程记录中发作片段占比常低于 1%（现有检索范围内未见可绑定的公开统计值；检索口径：Crossref 与 Semantic Scholar 关键词检索）。此时仅报准确率会被多数类主导，须补平衡准确率、AUC 或逐类指标（Jayaram & Barachant, 2018, J Neural Eng）。
+BCI 中 P300 拼写器 6×6 矩阵下每字符仅对应 12 次闪烁中的 2 次，目标约占 1/6，更大矩阵可低至 1/12(Farwell & Donchin, 1988, EEG Clin Neurophysiol)；运动想象两类大致平衡；癫痫长程记录中发作片段占比常低于 1%（现有检索范围内未见可绑定的公开统计值；检索口径：Crossref 与 Semantic Scholar 关键词检索）。此时仅报准确率会被多数类主导，须补平衡准确率、AUC 或逐类指标(Jayaram & Barachant, 2018, J Neural Eng)。
 
 ### 报告规范
 
-报告须同时给出判定阈值（连续解码器转二分类时取训练集分位数、约登指数最大点或按代价比设定）、患病率或类别分布、以及置信区间——数十试次的单受试者结果不确定度可达 ±10 个百分点；基线取随机水平还是多数类比例，会使显著性判断相反（Billinger et al., 2012, Towards Practical Brain-Computer Interfaces）。
+报告须同时给出判定阈值（连续解码器转二分类时取训练集分位数、约登指数最大点或按代价比设定）、患病率或类别分布、以及置信区间——数十试次的单受试者结果不确定度可达 ±10 个百分点；基线取随机水平还是多数类比例，会使显著性判断相反(Billinger et al., 2012, Towards Practical Brain-Computer Interfaces)。
 
-多类问题须声明归约方式：一对多（one-vs-rest）时灵敏度为列归一化、精确率为行归一化，一对一（one-vs-one）不可与前者直接比较；宏平均对少数类敏感、微平均由多数类主导，不平衡时可差十余个百分点，故须写明口径并优先给逐类结果（Sokolova & Lapalme, 2009, Inf Process Manag）。
+多类问题须声明归约方式：一对多（one-vs-rest）时灵敏度为列归一化、精确率为行归一化，一对一（one-vs-one）不可与前者直接比较；宏平均对少数类敏感、微平均由多数类主导，不平衡时可差十余个百分点，故须写明口径并优先给逐类结果(Sokolova & Lapalme, 2009, Inf Process Manag)。
 
 ### 代表性文献
 
-Altman 与 Bland 的 BMJ 统计学笔记给出灵敏度、特异度与预测值的标准定义，并明确前两者不随患病率变化而预测值随之变化（Altman & Bland, 1994, BMJ）。Fawcett 的 ROC 导论整理 TPR／FPR 空间、阈值扫描与曲线下面积，并讨论类别偏斜对精确率—召回率分析的影响（Fawcett, 2006, Pattern Recognit Lett）。
+Altman 与 Bland 的 BMJ 统计学笔记给出灵敏度、特异度与预测值的标准定义，并明确前两者不随患病率变化而预测值随之变化(Altman & Bland, 1994, BMJ)。Fawcett 的 ROC 导论整理 TPR／FPR 空间、阈值扫描与曲线下面积，并讨论类别偏斜对精确率—召回率分析的影响(Fawcett, 2006, Pattern Recognit Lett)。
 
-Sokolova 与 Lapalme 系统梳理二类与多类情形下精确率、召回率的定义差异及宏平均／微平均口径（Sokolova & Lapalme, 2009, Inf Process Manag）。Farwell 与 Donchin 的 P300 拼写器确立 6×6 矩阵与行列闪烁范式，直接决定目标刺激约占 1/6（Farwell & Donchin, 1988, EEG Clin Neurophysiol）。
+Sokolova 与 Lapalme 系统梳理二类与多类情形下精确率、召回率的定义差异及宏平均／微平均口径(Sokolova & Lapalme, 2009, Inf Process Manag)。Farwell 与 Donchin 的 P300 拼写器确立 6×6 矩阵与行列闪烁范式，直接决定目标刺激约占 1/6(Farwell & Donchin, 1988, EEG Clin Neurophysiol)。
 
-Billinger 等人的指南章节讨论随机水平基线、离线与在线分析差异、统计检验与小样本置信区间缺失（Billinger et al., 2012, Towards Practical Brain-Computer Interfaces）。Jayaram 与 Barachant 的 MOABB 基准指出 BCI 评估中的数据划分泄漏与指标口径不一致（Jayaram & Barachant, 2018, J Neural Eng）。
+Billinger 等人的指南章节讨论随机水平基线、离线与在线分析差异、统计检验与小样本置信区间缺失(Billinger et al., 2012, Towards Practical Brain-Computer Interfaces)。Jayaram 与 Barachant 的 MOABB 基准指出 BCI 评估中的数据划分泄漏与指标口径不一致(Jayaram & Barachant, 2018, J Neural Eng)。
 
 ## F1 分数与 ROC AUC
 
@@ -141,7 +141,7 @@ F 度量的形式化可追溯到 van Rijsbergen 的信息检索专著，该书�
 
 Fawcett 的导论系统整理 ROC 图的构造、AUC 计算与分类器比较，并讨论不平衡与代价敏感下的判读，是该主题引用最多的入门综述 (Fawcett, 2006, Pattern Recognit Lett)。Hanley 与 McNeil 给出 AUC 的概率解释与基于双正态假设的标准误估计 (Hanley & McNeil, 1982, Radiology)。DeLong 等解决相关 ROC 曲线的比较问题，其非参数协方差估计至今仍是 AUC 置信区间的常用实现 (DeLong et al., 1988, Biometrics)。McClish 针对全曲线积分被无关区间稀释提出部分 ROC 曲线分析，是 pAUC 的标准出处 (McClish, 1989, Med Decis Making)。Sokolova 与 Lapalme 系统梳理分类任务的常用度量，逐项分析适用条件与失效情形 (Sokolova & Lapalme, 2009, Inf Process Manag)。
 
-## 参考资料
+## 关键文献与资料
 
 | 归属小节 | 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
 | --- | --- | --- | --- | --- | --- | --- |

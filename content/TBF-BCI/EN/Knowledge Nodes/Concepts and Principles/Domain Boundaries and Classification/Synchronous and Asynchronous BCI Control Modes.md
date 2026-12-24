@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Synchronous and Asynchronous BCI Control Modes
-description: Defines user intention according to whether the system provides cues and trial time windows, distinguishing synchronous (cue-paced) and asynchronous (self-paced) control modes and their performance implications.
-created: 2026-12-18T17:59:47.030Z
+type: concept
+title: "Synchronous and Asynchronous BCI Control Modes"
+description: "Defines user intention according to whether the system provides cues and trial time windows, distinguishing synchronous (cue-paced) and asynchronous (self-paced) control modes and their performance implications."
+aliases: []
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Synchronous and Asynchronous BCI Control Modes
@@ -68,9 +71,9 @@ Two further literature details warrant attention. Zhang et al.'s idle-state dete
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Imagery|Motor Imagery]]: the main source of physiological features on which control-state decision relies in asynchronous motor-imagery systems.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/Calibration Time and Training Burden|Calibration Time and Training Burden]]: the short calibration of synchronous paradigms contrasts with the prolonged training required by asynchronous paradigms.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Wolpaw et al., 2002, Clin Neurophysiol) | Wolpaw J R, Birbaumer N, McFarland D J, Pfurtscheller G, Vaughan T M. 2002. Brain-computer interfaces for communication and control | Clin Neurophysiol, 113(6): 767–791 | 10.1016/S1388-2457(02)00057-3 | Peer-reviewed review (field-defining paper) | Supports synchronous/asynchronous as a system-level design dimension, the order of magnitude of the ITR ceiling, and requirements for objective evaluation; provides no quantitative comparison of the two modes |
 | (Mason & Birch, 2003, IEEE Trans Neural Syst Rehabil Eng) | Mason S G, Birch G E. 2003. A general framework for brain-computer interface design | IEEE Trans Neural Syst Rehabil Eng, 11(1): 70–85 | 10.1109/TNSRE.2003.810426 | Peer-reviewed journal article (framework and taxonomy) | Supports the point that inconsistent terminology makes cross-study comparison difficult; the framework is conceptual and provides no empirical performance data |

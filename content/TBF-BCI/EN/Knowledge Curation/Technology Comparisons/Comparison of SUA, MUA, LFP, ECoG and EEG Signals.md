@@ -101,7 +101,7 @@ Candidate dependencies listed under D-05 of the master blueprint:
 
 Candidate further-reading topics are [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Generation of Neural Electrical Activity and Multi-Scale Recording|Generation of Neural Electrical Activity and Multi-Scale Recording]], and [[TBF-BCI/EN/Knowledge Curation/Question Reviews/Observability of Neural Information and Attribution of Signal Sources|Observability of Neural Information and Attribution of Signal Sources]]. The actual files and review status have not been verified, so no formal wikilinks are generated.
 
-## References
+## 关键文献与资料
 
 No scientific sources actually supporting comparison conclusions were obtained in this round, so no scientific reference table is listed.
 

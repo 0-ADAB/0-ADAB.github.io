@@ -188,11 +188,11 @@ The original 2b documentation lists that B0102T and B0504E lack separate calibra
 
 For reproduction, it is recommended to record electrode layout, reference scheme, sampling rate, frequency band, filter, feature window, source of classification-weight training, session split, feedback conditions, and evaluation metrics separately for each selected study. This round did not actually download competition raw data, run legacy real-time software, or reproduce experiments; complete software source code of the historical systems and participant-specific classification weights were not obtained.
 
-## References
+## 关键文献与资料
 
 Material verification date: 2026-12-07. The support scope is described below according to the abstracts, full-text papers, or original technical material actually obtained. Different experiments are not automatically treated as independent repeated validation; whether participants overlapped across studies was not confirmed.
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Pfurtscheller et al., 2000, IEEE Trans Rehabil Eng) | Pfurtscheller G, Neuper C, Guger C, Harkam W, Ramoser H, Schlögl A, Obermaier B, Pregenzer M. Current Trends in Graz [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Research | IEEE Transactions on Rehabilitation Engineering, 8(2), 216–219, 2000 | [DOI](https://doi.org/10.1109/86.847821); [full-text copy](https://www.cs.hmc.edu/~keller/eeg/Pfurtscheller.pdf) | Developer team research summary; full text and first-figure page verified | §I–III; historical identity, algorithms, and cued flow; not equivalent to an independent performance trial |
 | (TU Graz, 1995–1998, EEG-BCI Project) | Graz University of Technology. EEG-basierte Gehirn-Computer-Schnittstelle | Official project archive, project period 1995–1998; page does not mark an exact publication date | [Project archive](https://online.tugraz.at/tug_online/pl/ui/%24ctx%3Blang%3Den/fdb_detail.ansicht?cvfanr=F201\&cvorgnr=14250\&sprache=1) | Original institutional project record | Project identity, leader, operating environment; project period is not a software release number |

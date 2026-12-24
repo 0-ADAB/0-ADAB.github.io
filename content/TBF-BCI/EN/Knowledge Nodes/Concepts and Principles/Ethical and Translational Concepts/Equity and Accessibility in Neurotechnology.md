@@ -1,5 +1,8 @@
 ---
 publish: true
+type: concept
+title: "Equity and Accessibility in Neurotechnology"
+description: "Equity refers to the fair distribution across populations of the opportunities, burdens, and benefits of neurotechnology; access refers to the extent to which populations can actually obtain and continuously use the neurotechnology products and services they need, and is constrained by four categories of conditions: product, service, cost, and geography. Article 3.3 of China's Ethical Guidelines for Brain–Computer Interface Research divides equity into three layers: equity of access opportunity, equity of social competition, and fair treatment of users and non-users; WHO data show that only 3% of people in some low-income countries receive the assistive products they need, versus 90% in some high-income countries."
 aliases:
   - Neurotechnology Equity
   - Accessibility
@@ -7,9 +10,8 @@ aliases:
   - equity in neurotechnology
   - access to neurotechnology
   - health equity
-title: Equity and Accessibility in Neurotechnology
-description: "Equity refers to the fair distribution across populations of the opportunities, burdens, and benefits of neurotechnology; access refers to the extent to which populations can actually obtain and continuously use the neurotechnology products and services they need, and is constrained by four categories of conditions: product, service, cost, and geography. Article 3.3 of China's Ethical Guidelines for Brain–Computer Interface Research divides equity into three layers: equity of access opportunity, equity of social competition, and fair treatment of users and non-users; WHO data show that only 3% of people in some low-income countries receive the assistive products they need, versus 90% in some high-income countries."
-created: 2026-12-18T17:38:32.008Z
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Equity and Accessibility in Neurotechnology
@@ -143,9 +145,9 @@ Global evidence on assistive technology shows that financial barriers are the le
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Total Lifecycle Cost and Payment Accessibility|Total Lifecycle Cost and Payment Accessibility]] — The cost dimension of this page is elaborated in greater detail in its cost model
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Informed Consent and Decision-Making Capacity|Informed Consent and Decision-Making Capacity]] — Where access is insufficient, "voluntary consent" may be distorted by economic pressure
 
-## References
+## 关键文献与资料
 
-| Citation in body | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 |---|---|---|---|---|---|
 | \[S1] | AI Ethics Subcommittee of the National Science and Technology Ethics Committee, 2023, _Ethical Guidelines for Brain–Computer Interface Research_ | Issued by the Ministry of Science and Technology 2024-02-02; full text available via Shanghai Jiao Tong University IRB reprint | https://irb.sjtu.edu.cn/info/1232/1941.htm | National ethics guidance (advisory) | Normative source for the three layers of equity requirements; no quantitative indicators |
 | \[S2] | World Health Organization, 2024, "Assistive technology" | WHO Fact sheet, 2024-01-02 | https://www.who.int/news-room/fact-sheets/detail/assistive-technology | International organization fact sheet | Aggregate data on global need and access gaps |

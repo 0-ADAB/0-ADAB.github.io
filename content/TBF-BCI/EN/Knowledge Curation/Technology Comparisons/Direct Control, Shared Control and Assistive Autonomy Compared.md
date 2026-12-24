@@ -219,7 +219,7 @@ Further verification may cover C-074 discrete and continuous control, M-101 sele
 
 Related navigation topics are N/S5, N/S6, and N/Q05; related curation notes are D-08, D-12, D-16, R-12, R-15, R-24, P-05, and P-07. Actual files and review status have not yet been confirmed, and no formal wikilinks are generated.
 
-## References
+## 关键文献与资料
 
 This round has not obtained original scientific materials actually supporting control architecture, arbitration methods, task effects, user experience, or safety validation, so no table of scientific references is listed for now.
 

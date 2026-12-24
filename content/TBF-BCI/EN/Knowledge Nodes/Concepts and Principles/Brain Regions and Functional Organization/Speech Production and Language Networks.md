@@ -76,7 +76,7 @@ Primary evidence for articulatory somatotopy comes from intracranial electrode a
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Neural Population Coding|Neural Population Coding]] — the intermingled population-level coding of articulatory parameters is the basis for decoder design.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)|Brain-Computer Interface (BCI)]] — speech BCI belongs to its invasive output-type application branch.
 
-## References
+## 关键文献与资料
 
 | Section | In-text citation | Authors/institutions, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

@@ -1,12 +1,14 @@
 ---
 publish: true
-aliases:
-  - Artifact subspace reconstruction
-  - ASR
-  - 伪迹子空间重构
+type: method
 title: 伪迹子空间重建（ASR）
 description: 基于稳健校准、方向性阈值、滑动窗口主成分分解及协方差约束重建的 EEG 瞬态伪迹校正方法。
-created: 2026-12-18T14:40:56.326Z
+aliases:
+- Artifact subspace reconstruction
+- ASR
+- 伪迹子空间重构
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # 伪迹子空间重建（ASR）
@@ -17,7 +19,7 @@ created: 2026-12-18T14:40:56.326Z
 
 ASR 首先从相对干净的多通道脑电建立参考空间统计模型。随后在连续记录中计算局部协方差，识别方差相对于参考模型异常增大的空间方向，再利用保留方向与参考空间关系重建通道信号。其核心不是固定阈值删除高幅度样本，也不是将某个 ICA 成分从整段记录中移除。
 
-与简单主成分删除不同，ASR 在重建时使用校准数据的协方差结构；与坏道球面插值不同，它不以电极几何位置作为核心插值依据。它输出的是受约束的估计信号，而不是污染前神经波形的直接测量（Miyakoshi, 2023, Sleep）。
+与简单主成分删除不同，ASR 在重建时使用校准数据的协方差结构；与坏道球面插值不同，它不以电极几何位置作为核心插值依据。它输出的是受约束的估计信号，而不是污染前神经波形的直接测量(Miyakoshi, 2023, Sleep)。
 
 ## 方法目标与适用条件
 
@@ -160,7 +162,7 @@ $$
 
 ### 7. 黎曼 ASR（rASR）
 
-rASR（Riemannian artifact subspace reconstruction）引入黎曼几何处理协方差矩阵。对称正定协方差矩阵构成非平坦空间，欧氏平均与考虑矩阵几何的平均或分解不完全相同。Blum 等以黎曼处理改进 ASR，并在移动 EEG 条件中比较污染衰减、视觉诱发电位及计算效率（Blum et al., 2019, Front Hum Neurosci）。
+rASR（Riemannian artifact subspace reconstruction）引入黎曼几何处理协方差矩阵。对称正定协方差矩阵构成非平坦空间，欧氏平均与考虑矩阵几何的平均或分解不完全相同。Blum 等以黎曼处理改进 ASR，并在移动 EEG 条件中比较污染衰减、视觉诱发电位及计算效率(Blum et al., 2019, Front Hum Neurosci)。
 
 rASR 是相关改进算法，而不是仅改变原始 ASR 的截止参数。其不同计算路径、参数与适用性必须单独验证；不能将两个版本的 $k$ 数值直接当作相同的处理强度。
 
@@ -311,9 +313,9 @@ RELICA 成分质量指标在 $k\ge10$ 左右达到平台；极低参数下可能
 
 本轮已核对核心欧氏 ASR 的公开校准、检测和重建代码；部分经典研究及睡眠改进论文仅获得摘要或正文索引，未运行复现实验或锁定动态仓库提交。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Mullen et al., 2015, IEEE Trans Biomed Eng) | Mullen TR et al. 2015. Real-Time Neuroimaging and Cognitive Monitoring Using Wearable Dry EEG | IEEE Trans Biomed Eng 62(11) | [10.1109/TBME.2015.2481482](https://doi.org/10.1109/TBME.2015.2481482)；[开放仓储](https://escholarship.org/uc/item/24h701z6) | 原始系统研究 | 摘要及正文索引；实时处理链与系统可行性 |
 | (Chang et al., 2020, IEEE Trans Biomed Eng) | Chang CY, Hsu SH, Pion-Tonachini L, Jung TP. 2020. Evaluation of Artifact Subspace Reconstruction for Automatic Artifact Components Removal in Multi-Channel EEG Recordings | 67(4):1114–1121 | [10.1109/TBME.2019.2930186](https://doi.org/10.1109/TBME.2019.2930186) | 原始评价研究 | 完整摘要；20 份驾驶 EEG、成分指标及 20–30 参数范围 |

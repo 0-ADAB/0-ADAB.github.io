@@ -241,11 +241,11 @@ For reproduction, it is recommended to save the original data source, subject an
 
 This round did not install a specified version, download experimental data, run classification or localization code, or complete independent computational reproduction of the paper's results.
 
-## References
+## 关键文献与资料
 
 Material verification date: 2026-12-07. The online documentation marked 1.13.2 shows the version displayed at the time of access this round; the stable link may be updated with maintenance, and the access date is not treated as the first release date. Research papers, official examples, and version records support the respective facts and do not substitute for one another.
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Gramfort et al., 2013, Front Neurosci) | Gramfort A, Luessi M, Larson E, Engemann DA, Strohmeier D, Brodbeck C, Goj R, Jas M, Brooks T, Parkkonen L, Hämäläinen M. MEG and EEG data analysis with MNE-Python | Frontiers in Neuroscience, 7, 267, 2013-12-26 | [DOI](https://doi.org/10.3389/fnins.2013.00267); [PMC full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC3872725/) | original software paper; public text sections and PubMed bibliography verified | §1–4, Fig. 8, Table 3; software design, analysis examples, and historical functions, not all current interfaces |
 | (MNE Developers, 1.13.2, Homepage) | MNE Developers. MNE-Python Homepage | official stable documentation, shows 1.13.2 | [homepage](https://mne.tools/stable/index.html) | developer technical introduction | software positioning, supported signal types; not independent performance proof |

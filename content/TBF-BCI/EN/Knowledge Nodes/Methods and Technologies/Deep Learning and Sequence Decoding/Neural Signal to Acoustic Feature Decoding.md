@@ -309,9 +309,9 @@ The second stage of the 2019 study was trained directly on stage-one estimates t
 
 (Anumanchipalli et al., 2019, Nature; Metzger et al., 2023, Nature; Wairagkar et al., 2025, Nature)
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors / institution, year and title | Journal / publication information | DOI / stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Anumanchipalli et al., 2019, Nature) | Gopala K. Anumanchipalli, Josh Chartier & Edward F. Chang. Speech synthesis from neural decoding of spoken sentences | Nature 568:493–498 | [DOI](https://doi.org/10.1038/s41586-019-1119-1); [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC9714519/) | Original human study | Abstract, Fig. 2, extended figures, data/code statement; voiced task and restricted listening results. |
 | (Metzger et al., 2023, Nature) | Sean L. Metzger et al. A high-performance neuroprosthesis for speech decoding and avatar control | Nature, 2023 | [DOI](https://doi.org/10.1038/s41586-023-06443-4); [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC10826467/) | Original human study | Speech-synthesis training/inference and listening evaluation; external or synthetic reference audio, single case. |

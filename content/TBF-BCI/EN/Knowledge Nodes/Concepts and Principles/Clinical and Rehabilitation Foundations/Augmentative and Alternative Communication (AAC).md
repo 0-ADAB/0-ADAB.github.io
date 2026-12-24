@@ -132,9 +132,9 @@ AAC enters the BCI knowledge scope because it provides BCI with an already matur
 - (To be developed: Gap Between AAC Service Provision and Device Access)
 - (To be developed: Hybrid Access Channels and Automatic Switching Strategies)
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/permanent link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (ASHA, 2024, Practice Portal: AAC) | American Speech-Language-Hearing Association. Augmentative and Alternative Communication (Practice Portal) | ASHA Practice Portal, Professional Issues section | https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/ | Official professional-association guideline | Official guideline verification. Supports the AAC definition, the augmentative/alternative/temporary triad, the list of means, eligible populations, and epidemiological estimates (including citation of Beukelman & Light 2020, Elliott et al. 2020, and Funke et al. 2018). This page is a clinical practice guide rather than a systematic review; its prevalence figures are secondary citations and were not checked against the original cohorts. |
 | (Light, 1989, Augment Altern Commun) | Light, J. Toward a definition of communicative competence for individuals using augmentative and alternative communication systems | Augmentative and Alternative Communication, 5(2) | https://doi.org/10.1080/07434618912331275126 | Original theoretical article | Bibliographic verification only. Supports attribution of the framework in which communicative competence comprises linguistic, operational, social, and strategic components; original text not read, and the specific wording and qualifiers of the four components were not checked sentence by sentence. |
