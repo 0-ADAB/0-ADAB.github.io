@@ -251,9 +251,9 @@ This evidence falls into three layers: the theoretical layer explains why regula
 
 The following topics are directly related to this page but currently have only empty templates or have not yet been developed in the knowledge base, so they are listed as pending: bias–variance trade-off, covariate shift and concept drift, curse of dimensionality, model selection and hyperparameter tuning, statistical hypothesis testing and multiple comparisons, probability distributions and Bayesian inference, deep learning and convolutional networks, data augmentation, and ensemble learning.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Hawkins, 2004, J Chem Inf Comput Sci) | Hawkins DM. The problem of overfitting. | J Chem Inf Comput Sci. 2004;44(1):1-12. (Crossref record shows online publication in 2003) | https://doi.org/10.1021/ci0342472 | Domain commentary | Crossref metadata verified. Support: definition, identification, and consequences of overfitting. Limitation: chemoinformatics cases; does not involve neural signals. |
 | (Hastie et al., 2009, Springer) | Hastie T, Tibshirani R, Friedman J. The Elements of Statistical Learning: Data Mining, Inference, and Prediction. | 2nd ed. Springer; 2009. | https://doi.org/10.1007/978-0-387-84858-7 | Textbook | Crossref metadata verified. Support: unified framework for regularization, bias–variance, model selection, and Bayesian priors. Limitation: general statistical learning textbook that does not cover EEG details. |

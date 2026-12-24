@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Fatigue and Vigilance State Monitoring
-description: A brain-state-sensing application for sustained-attention tasks and safety-critical operations, covering distinctions among mental fatigue, sleepiness, reduced vigilance, and microsleep, EEG and multimodal monitoring, online warning, and the evidence boundaries of real-task validation.
-created: 2026-12-19T06:26:15.621Z
+type: application
+title: "Fatigue and Vigilance State Monitoring"
+description: "A brain-state-sensing application for sustained-attention tasks and safety-critical operations, covering distinctions among mental fatigue, sleepiness, reduced vigilance, and microsleep, EEG and multimodal monitoring, online warning, and the evidence boundaries of real-task validation."
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Fatigue and Vigilance State Monitoring
@@ -220,9 +223,9 @@ Monitoring of safety-critical positions should be coordinated with reasonable sc
 
 The above are governance requirements proposed from the structure of this application, not factual statements that a specific product has experienced privacy violations, discrimination, or safety incidents.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Lim & Dinges, 2008, Ann N Y Acad Sci) | Lim J & Dinges DF (2008). Sleep Deprivation and Vigilant Attention. | Annals of the New York Academy of Sciences, 1129, 305–322. | [10.1196/annals.1417.002](https://doi.org/10.1196/annals.1417.002) | Academic review | Journal abstract verified; supports sleep deprivation, vigilance lapses, and circadian and sleep-pressure factors, not EEG classifier validation. |
 | (Kaida et al., 2006, Clin Neurophysiol) | Kaida K, et al. (2006). Validation of the Karolinska sleepiness scale against performance and EEG variables. | Clinical Neurophysiology, 117(7), 1574–1581. | [10.1016/j.clinph.2006.03.011](https://doi.org/10.1016/j.clinph.2006.03.011) | Scale-validation study | PubMed bibliography and visible abstract content verified; used only as background for KSS comparison with behavior and EEG, no unverified values cited. |

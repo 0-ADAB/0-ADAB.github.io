@@ -398,9 +398,9 @@ This study provides an instance of feature fusion different from EEG–fNIRS, bu
 
 (Baltrušaitis et al., 2019, IEEE TPAMI; Zhao et al., 2024, ACM Comput Surv; Fazli et al., 2012, NeuroImage; Shin et al., 2017, IEEE TNSRE)
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors / institution, year and title | Journal / publication information | DOI / stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Baltrušaitis et al., 2019, IEEE TPAMI) | Tadas Baltrušaitis, Chaitanya Ahuja & Louis-Philippe Morency. Multimodal Machine Learning: A Survey and Taxonomy | IEEE Trans Pattern Anal Mach Intell 41:423–443 | [DOI](https://doi.org/10.1109/TPAMI.2018.2798607); [author manuscript](https://arxiv.org/abs/1705.09406) | Academic survey | Abstract and taxonomy support fusion, alignment, complementarity and redundancy; not BCI clinical validation. |
 | (Zhao et al., 2024, ACM Comput Surv) | Fei Zhao, Chengcui Zhang & Baocheng Geng. Deep Multimodal Data Fusion | ACM Comput Surv 56(9):216 | [DOI](https://doi.org/10.1145/3649447) | Academic survey | Abstract and §§1–3 support fusion levels, interaction operators and cross-modal attention; not BCI-specific efficacy evidence. |

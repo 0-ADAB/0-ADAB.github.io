@@ -21,6 +21,8 @@ You do not need to read in a fixed order. You may start from a scientific questi
 
 ---
 
+![[assets/Pasted image 20261225003813.png]]
+
 ## Explore the Knowledge World
 
 Six reading perspectives leading to the same knowledge system.

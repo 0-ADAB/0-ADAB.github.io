@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Brain-Controlled Binary Choice and Yes/No Communication
-description: For people with severe motor and speech impairment, using voluntarily modulated brain activity to achieve binary choice and yes/no answers, covering interaction paradigms, communication reliability, human evidence, and validation limitations in the completely locked-in state.
-created: 2026-12-19T06:26:15.574Z
+type: application
+title: "Brain-Controlled Binary Choice and Yes/No Communication"
+description: "For people with severe motor and speech impairment, using voluntarily modulated brain activity to achieve binary choice and yes/no answers, covering interaction paradigms, communication reliability, human evidence, and validation limitations in the completely locked-in state."
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Brain-Controlled Binary Choice and Yes/No Communication
@@ -210,9 +213,9 @@ It is recommended to record raw neural data, classifier version, confidence, and
 
 This round has not fully verified cross-language applicability, long-term caregiver workload, cost-effectiveness, home-device exit safeguards, or functional comparison across etiologies, and does not make general accessibility or clinical superiority judgments on that basis.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Monti et al., 2010, N Engl J Med) | Monti MM et al. 2010. Willful modulation of brain activity in disorders of consciousness. | New England Journal of Medicine | [DOI](https://doi.org/10.1056/NEJMoa0905370) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/20130250/) | Original human study | Verification scope: PubMed abstract, journal full-text search excerpts. Supports sample, mental imagery, and single-case communication; not all trials and imaging analyses fully reviewed. |
 | (Hill et al., 2014, J Neural Eng) | Hill NJ et al. 2014. A practical, intuitive brain–computer interface for communicating 'yes' or 'no' by listening. | Journal of Neural Engineering, 11(3), 035003 | [DOI](https://doi.org/10.1088/1741-2560/11/3/035003) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4096243/) | Original human study | Verification scope: abstract and PMC full-text search excerpts. Supports auditory task, healthy-group mean accuracy, and two preliminary ALS trials; patient trial-by-trial results not fully reviewed. |

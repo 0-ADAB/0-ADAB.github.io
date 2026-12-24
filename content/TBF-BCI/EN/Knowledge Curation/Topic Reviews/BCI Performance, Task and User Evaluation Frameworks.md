@@ -238,6 +238,6 @@ Specific formulas, scales, values, clinical thresholds, and cross-study comparab
 
 The above are candidate mappings; formal nodes have not been confirmed. Further reading directions: R-05, R-12, R-13, R-14, R-15, R-22 to R-27, R-32, R-34, R-36; D-20; P-05, P-07, P-09, P-10. Candidate navigation entries: N/E02, N/E04.
 
-## References
+## 关键文献与资料
 
 Editorial basis: R-33 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; _BCI Knowledge Curation Construction Agent Prompt v1.0_. The above materials serve only scope and organizational conventions, not metric definitions, performance, or clinical evidence. Reviewed Foundation main text and original studies have not been obtained, so no scientific citations or reference table are generated for now.

@@ -1,13 +1,17 @@
 ---
 publish: true
-aliases:
-  - Observability
-  - Identifiability
-  - Structural identifiability
-  - Practical identifiability
+type: concept
 title: Observability and Identifiability
 description: Theoretical properties of whether internal states of a dynamical system and unknown model parameters can be determined from specified input–output information, covering linear rank conditions, structural and practical identifiability, inverse problems, and neural state estimation.
-created: 2026-12-18T17:42:12.005Z
+aliases:
+- Observability
+- Identifiability
+- Structural identifiability
+- Practical identifiability
+- Observability
+- Identifiability
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Observability and Identifiability
@@ -247,9 +251,9 @@ Basis: (Villaverde et al., 2016, PLoS Comput. Biol.; MathWorks, R2026b, obsv; Mi
 
 Information entropy and mutual information: statistical dependence and information constraints; bias–variance trade-off: finite-sample estimation and regularization; covariate shift and concept drift: changes in models and observation distributions. Formal node paths for independent topics such as state-space models, Kalman filtering, neural source imaging, and controllability await verification across the whole vault.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | MathWorks, R2026b, obsv | MathWorks. Observability of state-space model | Control System Toolbox, R2026b | https://www.mathworks.com/help/control/ref/statespacemodel.obsv.html | Official technical documentation; text verified | Observability matrix and full-rank criterion for linear time-invariant state-space models; not human evidence. |
 | MathWorks, R2026b, gram | MathWorks. Controllability and observability Gramians | Control System Toolbox, R2026b | https://www.mathworks.com/help/control/ref/statespacemodel.gram.html | Official technical documentation; text verified | Continuous/discrete Gramians and positive definiteness; stability conditions for infinite-horizon definitions. |

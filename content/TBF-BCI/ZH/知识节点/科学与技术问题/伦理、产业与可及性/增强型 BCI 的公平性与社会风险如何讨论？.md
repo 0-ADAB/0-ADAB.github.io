@@ -1,8 +1,11 @@
 ---
 publish: true
+type: question
 title: 增强型 BCI 的公平性与社会风险如何讨论？
 description: 整理增强型脑机接口的用途边界、真实增强证据、分配与竞争公平、非自愿使用、精神隐私及社会风险，结合实验研究、公众调查和中外伦理规范区分实证结果与前瞻性治理问题。
-created: 2026-12-18T14:40:58.412Z
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # 增强型 BCI 的公平性与社会风险如何讨论？
@@ -32,7 +35,7 @@ created: 2026-12-18T14:40:58.412Z
 | 竞争公平（competitive fairness） | 技术使用是否改变竞争条件，以及使用者和非使用者能否获得公平对待 |
 | 程序公平（procedural fairness） | 规则制定、信息公开、参与及申诉等过程的公平性 |
 | 非自愿使用与胁迫（coercion） | 使用决定受到不当压力或缺乏真实拒绝机会的情况 |
-| 神经多样性（neurodiversity） | 对神经与认知差异的承认和尊重；不以单一表现指标定义个人价值 |
+| [[TBF-BS/ZH/05_应用与转化轴/伦理与社会/神经多样性\|神经多样性]]（neurodiversity） | 对神经与认知差异的承认和尊重；不以单一表现指标定义个人价值 |
 | 社会风险（societal risk） | 技术可能对群体机会、权利、制度、关系及公共资源产生的不利影响 |
 
 修复与增强的定义采用中国专项指引第2.5–2.6节；公平及社会风险等为依据 UNESCO 2025年建议书、OECD 2019年建议和伦理综述整理的分析口径 (国家科技伦理委员会人工智能伦理分委员会, 2024, 脑机接口研究伦理指引; UNESCO, 2025, Neurotechnology Recommendation; OECD, 2019, Responsible Innovation; Ploesser et al., 2024, Stereotact Funct Neurosurg)。
@@ -260,9 +263,9 @@ OECD/LEGAL/0457 于2019年12月11日通过，其政策原则涉及健康需求�
 - 怎样区分合理便利与竞争增强，并验证相关规则不会不必要地限制残障人士参与？
 - 哪些治理、透明度及申诉机制能够减少误用与不公平，同时保留有价值的研究及应用？
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Penaloza & Nishio, 2018, Sci Robot) | Penaloza CI, Nishio S. BMI control of a third arm for multitasking | Science Robotics 3(20), eaat1228 | https://doi.org/10.1126/scirobotics.aat1228 | 原始人体实验 | PubMed摘要；健康人额外机械臂控制，非真实社会效果 |
 | (Kimura et al., 2024, Imaging Neurosci) | Kimura I, Noyama H, Onagawa R, et al. Efficacy of neurofeedback training for improving attentional performance in healthy adults: A systematic review and meta-analysis | Imaging Neuroscience 2，2024-01-05 | https://doi.org/10.1162/imag\_a\_00053 | 系统综述与荟萃分析 | PubMed摘要；41项定性、15项荟萃及假干预比较，属相邻技术 |

@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Hochberg 等 2012 脑控机械臂研究实现
-description: 2012 年 Hochberg 等在 BrainGate2 人体研究中实现的 DLR 与 DEKA 机械臂控制系统，包括皮层内神经信号采集、连续末端速度与离散抓握解码、三维目标任务及辅助饮用实验的配置、性能和限制。
-created: 2026-12-18T14:40:57.133Z
+type: system
+title: "Hochberg 等 2012 脑控机械臂研究实现"
+description: "2012 年 Hochberg 等在 BrainGate2 人体研究中实现的 DLR 与 DEKA 机械臂控制系统，包括皮层内神经信号采集、连续末端速度与离散抓握解码、三维目标任务及辅助饮用实验的配置、性能和限制。"
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Hochberg 等 2012 脑控机械臂研究实现
@@ -238,9 +241,9 @@ S3 在植入五年以上仍能完成上述任务，虽然记录尖峰幅度及�
 
 本轮核验的是视频文字说明与公开入口，未逐帧复核视频，也未取得完整原始神经数据、设备控制源码及机械系统集成协议；不声称已经复现研究结果。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Hochberg et al., 2012, Nature) | Hochberg LR, Bacher D, Jarosiewicz B, Masse NY, Simeral JD, Vogel J, Haddadin S, Liu J, Cash SS, van der Smagt P, Donoghue JP. 2012. Reach and grasp by people with tetraplegia using a neurally controlled robotic arm. | Nature 485(7398), 372–375；2012-05-16 在线发表；PMID 22596161 | [DOI: 10.1038/nature11076](https://doi.org/10.1038/nature11076)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/22596161/)；[TUM 全文 PDF](https://archive.air.cit.tum.de/Main/Publications/Hochberg2012.pdf)；[DLR 存档](https://elib.dlr.de/79895/) | 人体原始可行性研究；正文与 Methods 全文 | Fig. 1–3、Table 1、Methods 与 Author Contributions；支持系统配置、解码、试验结果及限制。两名受试者，非随机对照；补充 PDF 未全面核验。 |
 | (BrainGate, 无日期, Publication Videos) | BrainGate. Publication Videos — 2012: Reach and grasp by people with tetraplegia using a neurally controlled robotic arm. | 研究团队官网，核验于 2026-12-07 | [Publication Videos](https://www.braingate.org/publication-videos/) | 原研究团队视频与配套文字说明 | 四段原始研究演示的配置、日期、自动控制及中止情况；核验文字说明，未逐帧核验视频，不用于估计总体成功率。 |

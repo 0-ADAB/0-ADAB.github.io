@@ -230,9 +230,9 @@ These studies share a common feature: the mechanism and consequences of aliasing
 
 The following topics are directly related to this page but currently have only empty templates or have not yet been developed in the knowledge base, so they are listed as pending: quantization and ADC resolution, implementation of resampling and decimation, event markers and stimulus synchronization, steady-state visual evoked potentials (SSVEP), P300 potentials, scalp electroencephalography (EEG signals), and signal-quality checks and bad-channel detection.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Nyquist, 1928, Trans AIEE) | Nyquist H. Certain topics in telegraph transmission theory. | Trans AIEE. 1928;47(2):617-644. | https://doi.org/10.1109/T-AIEE.1928.5055024 | Original theoretical paper | Crossref metadata verified. Support: historical source of the relationship between bandwidth and transmission rate. Limitation: not the complete modern sampling theorem; used here only for historical positioning. |
 | (Shannon, 1949, Proc IRE) | Shannon CE. Communication in the presence of noise. | Proc IRE. 1949;37(1):10-21. | https://doi.org/10.1109/JRPROC.1949.232969 | Original theoretical paper | Crossref metadata verified. Support: sampling and reconstruction of band-limited signals; $2W$ sample rate. Limitation: idealized premises; does not discuss real filters or finite samples. |

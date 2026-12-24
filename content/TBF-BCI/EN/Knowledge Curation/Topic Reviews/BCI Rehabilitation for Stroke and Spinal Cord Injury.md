@@ -225,6 +225,6 @@ Reviewed Foundation nodes, actual trial designs, and original results are still 
 
 The above are unverified candidate dependencies. Further reading directions: R-04, R-07, R-13, R-14, R-25, R-27, R-32, R-33, R-35; D-18, D-19, D-20; P-09, P-10. Candidate navigation entries N/A03, N/F06, and N/E05.
 
-## References
+## 关键文献与资料
 
 Editorial basis: R-26 and related candidate nodes of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; _BCI Knowledge Curation Construction Agent Prompt v1.0_. The above documents support only topic scope and editorial structure. Reviewed Foundation main text, original clinical trial texts, and specific evidence-admission rules have not been obtained; no fabricated citations or scientific reference table are generated.

@@ -1,10 +1,11 @@
 ---
 publish: true
-aliases:
-  - Handwriting BCI
-title: Willett 等 2021 手写解码接口
-description: 利用皮层内神经记录及循环神经网络，将四肢瘫痪受试者尝试手写的运动相关神经活动实时转换为字符序列的脑机接口研究系统。
-created: 2026-12-18T14:40:57.411Z
+type: system
+title: "Willett 等 2021 手写解码接口"
+description: "利用皮层内神经记录及循环神经网络，将四肢瘫痪受试者尝试手写的运动相关神经活动实时转换为字符序列的脑机接口研究系统。"
+aliases: ["Handwriting BCI"]
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Willett 等 2021 手写解码接口
@@ -183,8 +184,8 @@ $$
 
 本轮核验论文正文、图注、表格及公开仓储入口，未下载或运行数据和代码，也未逐项核验补充方法及视频。作者公开的是核心发现的离线复现实现，不应据此认定完整植入硬件及实时临床系统可直接复现。未建立未经确认的知识库双链。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Willett et al., 2021, Nature) | Willett, F. R., Avansino, D. T., Hochberg, L. R., Henderson, J. M., & Shenoy, K. V. High-performance brain-to-text communication via handwriting. | Nature, 593, 249–254；2021；PMID 33981047 | [DOI](https://doi.org/10.1038/s41586-021-03506-2)；[PMC8163299](https://pmc.ncbi.nlm.nih.gov/articles/PMC8163299/)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/33981047/) | 人体原始研究，单受试者可行性验证 | 核验公开作者稿正文、Figs. 1–4图注、Table 1及相关扩展数据说明；支持手写解码、在线及离线性能与校准分析。补充方法未逐项核验，不支持群体疗效或完整安全性结论 |

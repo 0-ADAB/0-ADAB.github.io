@@ -158,7 +158,7 @@ Cross-subject generalization is the core problem foundation models claim to solv
 
 Reproducing a foundation-model adaptation result requires fixing five things. Pretraining data list and licenses, listing per dataset the name, hours, lead configuration, and license terms, since licenses often restrict weight redistribution; channel mapping rules, giving the mapping table from electrode names to the unified montage and the handling of missing channels; normalization method — standardization per channel, per trial, or with dataset-level statistics directly changes cross-subject results; adaptation paradigm and hyperparameters, stating clearly whether linear probing, parameter-efficient fine-tuning, or full fine-tuning, with learning rate, batch size, and early-stopping criterion; whether weights are released — both LaBraM and BIOT publish code and pretrained weights (Jiang et al., 2024, ICLR; Yang et al., 2023, Adv Neural Inf Process Syst), but public release does not mean a third party has reproduced them on a unified benchmark, so their numbers should be marked as author-reported when cited.
 
-## References
+## 关键文献与资料
 
 | Section | In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

@@ -1,12 +1,16 @@
 ---
 publish: true
+type: concept
+title: "Effect Size and Confidence Interval"
+description: "The metric framework for defining how large decoding performance and intervention effects are in BCI systems and how strong a design claim an estimate can support; effect sizes must state the metric and unit, confidence intervals are interpreted by long-run coverage, and neither replaces design and bias review."
 aliases:
-  - Effect size and confidence interval
-  - Effect magnitude and confidence interval
-  - Interval estimation and effect size
-title: Effect Size and Confidence Interval
-description: The metric framework for defining how large decoding performance and intervention effects are in BCI systems and how strong a design claim an estimate can support; effect sizes must state the metric and unit, confidence intervals are interpreted by long-run coverage, and neither replaces design and bias review.
-created: 2026-12-18T17:39:28.371Z
+  - "Effect size and confidence interval"
+  - "Effect magnitude and confidence interval"
+  - "Interval estimation and effect size"
+  - "Effect size and confidence interval"
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
+source: "⟲ Topic corresponds to the Brain Science Forest page: forAccess/04_Evidence and Reasoning Axis/Evidence Quality/Effect Size and Confidence Interval.md (1:1, recorded 2026-12-07; this page is already substantively written and does not replace the main text)"
 ---
 
 # Effect Size and Confidence Interval
@@ -258,11 +262,11 @@ In BCI systems, effect sizes and confidence intervals belong to the evaluation s
 
 > The remaining candidate terms in this section do not yet have pages in this library and are retained as plain text.
 
-## References
+## 关键文献与资料
 
 **Citation rule:** The main text uses `(Author et al., year, journal abbreviation)`; for a single author give only the author, for two authors retain both surnames, and for three or more use `et al.`. The table includes original statistical theory, methodological experiments, neuroscience meta-research, reporting standards, empirical replication projects, and recent methodological reviews; "nature of the material" and "what it can support / what it cannot prove" are noted separately. References have permanent DOI entries, but **the count of 41 reference items cannot simply be equated with 41 independent neuroscience replication experiments**.
 
-| In-text citation | Authors and full paper title | Journal / volume–pages | DOI / permanent link | Nature of the material | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Neyman, 1937, Philos Trans R Soc Lond A) | Neyman J. _Outline of a Theory of Statistical Estimation Based on the Classical Theory of Probability_ | Philos Trans R Soc Lond A 236:333–380 (1937) | [DOI](https://doi.org/10.1098/rsta.1937.0005) | Original paper on confidence interval theory | Defines frequentist intervals through repeated-sampling coverage; does not assign a posterior probability to a fixed observed interval |
 | (Hedges, 1981, J Educ Stat) | Hedges LV. _Distribution Theory for Glass's Estimator of Effect Size and Related Estimators_ | J Educ Stat 6:107–128 (1981) | [DOI](https://doi.org/10.3102/10769986006002107) | Statistical theory of small-sample standardized effects | Derives the distribution and small-sample bias of the standardized mean difference estimator; depends on the model and the standardization denominator |

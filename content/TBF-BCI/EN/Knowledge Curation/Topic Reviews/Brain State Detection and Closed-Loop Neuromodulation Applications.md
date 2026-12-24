@@ -244,6 +244,6 @@ State indicators, specific modulation mechanisms, clinical effectiveness, long-t
 
 The above are candidate dependencies; node main text and review records have not been verified. Subsequent reading directions: R-04, R-11, R-13, R-14, R-17, R-19, R-27, R-29, R-35; D-16, D-20; P-06, P-08, P-09, P-11. Candidate navigation entry N/A05.
 
-## References
+## 关键文献与资料
 
 Editorial basis: _BCI Knowledge Base Content Construction Master Blueprint v1.0_ R-28 and related candidate nodes; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; Knowledge Curation Agent Prompt v1.0. The above materials serve only for scope and organizational norms and do not constitute evidence of clinical efficacy or safety. Reviewed Foundation main text, original research, and specific clinical materials have not been obtained; no fabricated scientific citations or reference table are generated.

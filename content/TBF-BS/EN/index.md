@@ -14,6 +14,12 @@ tags:
 
 > **Start from questions, take evidence as the boundary, and understand the brain across multiple scales.**
 
+---
+
+![[assets/Pasted image 20261225003925.png]]
+
+---
+
 ## Where to start on your first visit?
 
 To explore brain science systematically, start with [[TBF-BS/EN/01_Scientific Questions/01_Scientific Questions|Scientific Questions Overview]] and choose a phenomenon you want to understand. For example, enter "[[TBF-BS/EN/01_Scientific Questions/Sensation and Perception/Sensation and Perception|Sensation and Perception]]" to begin with how the brain connects visual and auditory information, and then see how researchers explain this phenomenon.

@@ -1,12 +1,16 @@
 ---
 publish: true
+type: concept
+title: "Probability Distributions and Bayesian Inference"
+description: "Characterizing the uncertainty of neural data with probability distributions, and combining priors with observation likelihoods into posteriors via Bayes' rule for decisions and decoding."
 aliases:
   - Probability Distributions and Bayesian Inference
   - Probability distribution
   - Bayesian inference
-title: Probability Distributions and Bayesian Inference
-description: Characterizing the uncertainty of neural data with probability distributions, and combining priors with observation likelihoods into posteriors via Bayes' rule for decisions and decoding.
-created: 2026-12-18T17:42:24.212Z
+  - Bayesian inference
+  - Probability distribution
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Probability Distributions and Bayesian Inference
@@ -121,9 +125,9 @@ The framework also has clear counter-evidence: perceptual decision-making is wid
 
 Topics without dedicated pages (plain-text labels, no links yet): probabilistic population codes, the Bayesian brain hypothesis, Bayesian filtering, dynamic stopping, the sequential probability ratio test (SPRT), and confidence calibration.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institutions, year, and title | Journal/publication information | DOI/stable link | Nature of the source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Kersten et al., 2004, Annu Rev Psychol) | Kersten D, Mamassian P, Yuille A (2004). Object perception as Bayesian inference. | Annu Rev Psychol 55:271–304 | [10.1146/annurev.psych.55.090902.142005](https://doi.org/10.1146/annurev.psych.55.090902.142005) | Review | Abstract-level verification: establishes the "perception as Bayesian inference" framework and the four-element formulation; does not provide BCI decoding evidence |
 | (Lee & Mumford, 2003, J Opt Soc Am A) | Lee TS, Mumford D (2003). Hierarchical Bayesian inference in the visual cortex. | J Opt Soc Am A 20(7):1434–1448 | [10.1364/josaa.20.001434](https://doi.org/10.1364/josaa.20.001434) | Theoretical review | Abstract-level verification: hierarchical Bayesian inference hypothesis in visual cortex and physiological clues; a theoretical argument |

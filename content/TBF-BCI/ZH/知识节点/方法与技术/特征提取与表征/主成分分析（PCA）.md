@@ -296,9 +296,9 @@ scikit-learn 官方 1.9.1 PCA 文档提供中心化、SVD 求解器、解释方�
 - 测试前统一拟合 PCA 或在最终测试上选择维数构成信息泄漏。
 - 未取得的原研究完整性能表、跨日和在线验证不得由理论最优性质补写。现阶段未完成独立算法复现或库内重复节点核查。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Jolliffe & Cadima, 2016, Philos Trans A | Jolliffe IT, Cadima J. Principal component analysis: a review and recent developments. | 374:20150202 | https://doi.org/10.1098/rsta.2015.0202 | 方法综述 | 出版商摘要及原理；PCA 目标与扩展 |
 | Cunningham & Yu, 2014, Nat Neurosci | Cunningham JP, Yu BM. Dimensionality reduction for large-scale neural recordings. | 17:1500–1509 | https://doi.org/10.1038/nn.3776 | 神经科学方法综述 | 摘要与图示说明；群体降维目标与解释 |

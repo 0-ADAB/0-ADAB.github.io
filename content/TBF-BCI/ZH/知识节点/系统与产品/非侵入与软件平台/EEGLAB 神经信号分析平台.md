@@ -167,11 +167,11 @@ EEGLAB 已用于单试次脑电动态研究、[[TBF-BS/ZH/03_方法与模型轴/
 
 建议保存软件与插件版本、MATLAB 环境、原始数据标识、参考方式、事件编码、滤波及分段参数、ICA 算法及随机种子、成分剔除依据和统计设计。操作历史有助于复现，但不替代完整环境记录。本轮未实际安装软件、下载实验数据或独立复现结果。
 
-## 参考资料
+## 关键文献与资料
 
 核验日期：2026-12-07。在线教程为动态页面；核验年份不代表发表年份。原始论文、开发方说明与插件研究分别支持不同主张。
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Delorme & Makeig, 2004, J Neurosci Methods) | Delorme A, Makeig S. EEGLAB: an open source toolbox for analysis of single-trial EEG dynamics including independent component analysis | Journal of Neuroscience Methods, 134(1), 9–21 | [DOI](https://doi.org/10.1016/j.jneumeth.2003.10.009)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/15102499/) | 原始软件论文；正式摘要 | 身份、架构、历史许可与功能；未全面核验全文 |
 | (EEGLAB, 核验于2026, History) | EEGLAB. The first two decades of EEGLAB | 官方历史回顾 | [文档](https://eeglab.org/others/The_first_decade_of_EEGLAB.html) | 开发方资料 | 早期版本及操作历史 |

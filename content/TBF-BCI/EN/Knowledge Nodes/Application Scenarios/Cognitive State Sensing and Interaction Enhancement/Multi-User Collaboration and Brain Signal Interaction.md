@@ -207,9 +207,9 @@ Brain-signal weights, inter-brain synchrony scores, and state inferences derived
 
 The above are data-governance and design requirements for this application, not evidence that a specific system has been observed violating privacy, causing discrimination, or manipulating thoughts.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Valeriani et al., 2017, Sci Rep) | Valeriani D, Cinel C & Poli R (2017). Group Augmentation in Realistic Visual-Search Decisions via a [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Hybrid Brain-Computer Interface\|Hybrid Brain-Computer Interface]]. | Scientific Reports, 7, 7772. | [10.1038/s41598-017-08265-7](https://doi.org/10.1038/s41598-017-08265-7) | Human visual-search experiment | Journal abstract, PMC searchable Methods, Group Decisions, Discussion verified; confirms the distinction between offline assembly and actual two-person communication. |
 | (Dikker et al., 2017, Curr Biol) | Dikker S, et al. (2017). Brain-to-Brain Synchrony Tracks Real-World Dynamic Group Interactions in the Classroom. | Current Biology, 27(9), 1375–1380. | [10.1016/j.cub.2017.04.002](https://doi.org/10.1016/j.cub.2017.04.002) | Natural-setting observational study | PubMed abstract and bibliography verified; does not support causal conclusions of feedback intervention or learning-outcome improvement. |

@@ -1,16 +1,18 @@
 ---
 publish: true
-aliases:
-  - Brain Imaging Data Structure
-  - BIDS
-  - EEG-BIDS
-  - iEEG-BIDS
-  - MEG-BIDS
-  - NIRS-BIDS
-  - 脑影像数据结构
+type: method
 title: BIDS 神经数据组织规范与应用
 description: 依据 BIDS 1.11.2 说明神经数据的目录、命名、元数据、事件与多模态组织规则，以及原始数据、衍生数据、验证、转换与 BCI 可复现工作流。
-created: 2026-12-18T14:40:55.533Z
+aliases:
+- Brain Imaging Data Structure
+- BIDS
+- EEG-BIDS
+- iEEG-BIDS
+- MEG-BIDS
+- NIRS-BIDS
+- 脑影像数据结构
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # BIDS 神经数据组织规范与应用
@@ -405,9 +407,9 @@ Appelhoff 等 2019 年软件论文介绍了电生理 BIDS 整理及与 MNE-Pytho
 - 数据组织不自动满足隐私、伦理、数据许可或访问控制要求。
 - 本轮仅核验正式规范网页、工具文档及论文公开身份/摘要，没有真实数据集可执行转换和独立验证；具体跨模态完整字段、坐标系统和未覆盖衍生格式应在实施时依据目标版本逐项确认。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Gorgolewski et al., 2016, Sci Data | Gorgolewski KJ et al. The brain imaging data structure, a format for organizing and describing outputs of neuroimaging experiments. | 3:160044 | https://doi.org/10.1038/sdata.2016.44 | 原始规范论文 | 正式规范引用列表核对；标准初始定位 |
 | Poldrack et al., 2024, Imaging Neurosci | Poldrack RA et al. The past, present, and future of the brain imaging data structure (BIDS). | 2；2024 | https://pmc.ncbi.nlm.nih.gov/articles/PMC11415029/ | 历史与综述 | 公开正文历史表；扩展并入与论文年份区别 |

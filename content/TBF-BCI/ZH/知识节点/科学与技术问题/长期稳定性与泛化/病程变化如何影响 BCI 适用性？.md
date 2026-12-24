@@ -266,9 +266,9 @@ Pitt与Brumberg（2018）的BCI功能匹配框架具体考虑感觉、运动、[
 - 如何区分病程进展、慢性植入状态、模型变化和短期波动对性能下降的独立贡献？
 - 如何建立可验证的动态功能匹配和重新适配流程，同时减少患者因设备调整或退出而失去必要沟通能力？
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Silvoni et al., 2013, ALS FTD) | Silvoni S, Cavinato M, Volpato C, et al. Amyotrophic lateral sclerosis progression and stability of brain-computer interface communication | Amyotrophic Lateral Sclerosis and Frontotemporal Degeneration 14(5–6), 390–396 | https://doi.org/10.3109/21678421.2013.770029 | 人体纵向研究 | PubMed摘要；初始24人、三年完成3人，技能稳定及失访限制 |
 | (Wolpaw et al., 2018, Neurology) | Wolpaw JR, Bedlack RS, Reda DJ, et al. Independent home use of a brain-computer interface by people with amyotrophic lateral sclerosis | Neurology 91(3), e258–e267 | https://doi.org/10.1212/WNL.0000000000005812 | 人体家庭纵向研究 | 摘要及PMC流程正文；病情进展、家庭使用及退出 |

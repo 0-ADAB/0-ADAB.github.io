@@ -1,11 +1,13 @@
 ---
 publish: true
+type: system
+title: "Graz 运动想象 BCI 研究系统"
+description: "奥地利格拉茨工业大学团队发展的非侵入式脑机接口研究原型系列，利用运动想象相关感觉运动节律进行个体化在线分类、视觉反馈与辅助设备控制。"
 aliases:
   - Graz-BCI
   - Graz BCI
-title: Graz 运动想象 BCI 研究系统
-description: 奥地利格拉茨工业大学团队发展的非侵入式脑机接口研究原型系列，利用运动想象相关感觉运动节律进行个体化在线分类、视觉反馈与辅助设备控制。
-created: 2026-12-18T14:40:57.526Z
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Graz 运动想象 BCI 研究系统
@@ -186,11 +188,11 @@ Graz-BCI 的历史研究包含二类或多类选择、屏幕反馈、辅助抓�
 
 建议复现时按所选研究分别记录电极布局、参考方式、采样率、频带、滤波器、特征窗口、分类权重训练来源、会话划分、反馈条件及评价指标。本轮未实际下载竞赛原始数据、运行旧版实时软件或复现实验；未取得历史系统完整软件源码及参与者专属分类权重。
 
-## 参考资料
+## 关键文献与资料
 
 资料核验日期：2026-12-07。以下按实际取得的摘要、论文正文或原始技术资料说明支持范围。不同实验不自动视为独立重复验证；未确认跨研究受试者是否重合。
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Pfurtscheller et al., 2000, IEEE Trans Rehabil Eng) | Pfurtscheller G, Neuper C, Guger C, Harkam W, Ramoser H, Schlögl A, Obermaier B, Pregenzer M. Current Trends in Graz Brain-Computer Interface (BCI) Research | IEEE Transactions on Rehabilitation Engineering, 8(2), 216–219, 2000 | [DOI](https://doi.org/10.1109/86.847821)；[全文副本](https://www.cs.hmc.edu/~keller/eeg/Pfurtscheller.pdf) | 开发团队研究总结；核验正文及首图页面 | §I–III；历史身份、算法和提示式流程；不能等同独立性能试验 |
 | (TU Graz, 1995–1998, EEG-BCI Project) | Graz University of Technology. EEG-basierte Gehirn-Computer-Schnittstelle | 官方项目档案，项目周期 1995–1998；页面未标明确切发布日期 | [项目档案](https://online.tugraz.at/tug_online/pl/ui/%24ctx%3Blang%3Den/fdb_detail.ansicht?cvfanr=F201\&cvorgnr=14250\&sprache=1) | 机构原始项目记录 | 项目身份、负责人、运行环境；项目周期不是软件发布号 |

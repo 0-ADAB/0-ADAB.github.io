@@ -302,9 +302,9 @@ c-VEP 可作为多候选离散控制与拼写输入的视觉任务。早期及�
 
 关联主题（文件名与双链待核对）：视觉诱发电位、宽带视觉诱发电位、最大长度序列、线性反馈移位寄存器、Gold 码、典型相关分析、重卷积、[[TBF-BCI/ZH/知识节点/方法与技术/实验范式与任务设计/SSVEP 频率相位编码范式|SSVEP 频率相位编码范式]]、[[TBF-BCI/ZH/知识节点/方法与技术/实验范式与任务设计/P300 刺激选择范式|P300 刺激选择范式]]。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Bin et al., 2011, J Neural Eng) | G. Bin; X. Gao; Y. Wang; Y. Li; B. Hong; S. Gao. 2011. A high-speed BCI based on code modulation VEP | Journal of Neural Engineering, 8(2), 025015 | [DOI](https://doi.org/10.1088/1741-2560/8/2/025015) | 原始研究；PubMed 摘要 | 32 目标、移位码、CCA、5 人在线 ITR；未核验完整时序 |
 | (Wei et al., 2016, PLoS One) | Q. Wei; S. Feng; Z. Lu. 2016. Stimulus Specificity of Brain-Computer Interfaces Based on Code Modulation Visual Evoked Potentials | PLOS ONE, 11(5), e0156416 | [DOI](https://doi.org/10.1371/journal.pone.0156416) | 原始研究；全文相关章节 | Table 1、Methods 2–4、Results；刺激参数、循环移位模板、离线限制 |

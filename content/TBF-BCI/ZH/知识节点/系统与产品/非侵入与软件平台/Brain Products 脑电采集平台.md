@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Brain Products 脑电采集平台
-description: 德国 Brain Products 的科研脑电采集软硬件体系，涵盖实验室及移动式放大器、电极系统、事件同步、数据记录与分析软件。
-created: 2026-12-18T14:40:57.456Z
+type: system
+title: "Brain Products 脑电采集平台"
+description: "德国 Brain Products 的科研脑电采集软硬件体系，涵盖实验室及移动式放大器、电极系统、事件同步、数据记录与分析软件。"
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Brain Products 脑电采集平台
@@ -172,11 +175,11 @@ Epinat-Duclos 等比较 EMOTIV EPOC Flex、Brain Products LiveAmp 与 BrainAmp�
 
 建议复现时记录实际型号、硬件修订、固件、记录软件及连接器版本、通道和参考、采样率、耦合及滤波、触发路径、物理事件时序、网络配置及丢失数据处理。本文未运行设备、下载实验数据或独立复现实验。
 
-## 参考资料
+## 关键文献与资料
 
 核验日期：2026-12-07。动态网页核验年份不代表发布日期；厂商规格与原始实测证据分别使用。
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Brain Products, 核验于2026, BrainAmp) | Brain Products GmbH. BrainAmp series | 官方技术页 | [文档](https://www.brainproducts.com/solutions/brainamp/) | 厂商规格 | 经典型号通道、采样、噪声、传输及 MR 限制 |
 | (Brain Products, 核验于2026, actiCHamp) | Brain Products GmbH. actiCHamp series | 官方技术页 | [文档](https://www.brainproducts.com/solutions/actichamp/) | 厂商规格 | 通道组合、采样、带宽、噪声 |

@@ -1,8 +1,11 @@
 ---
 publish: true
+type: question
 title: 家用 BCI 的维护与照护负担是什么？
 description: 整理家用脑机接口的日常准备、清洁、校准、设备维护、故障支持及照护者投入，结合家庭使用研究与监管指南，区分设备可用性、实际使用、自主性与增量照护负担。
-created: 2026-12-18T14:40:58.344Z
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # 家用 BCI 的维护与照护负担是什么？
@@ -220,9 +223,9 @@ FDA 2014年家用医疗器械设计指南则从非专业使用者、设备及家
 - 哪些设备简化或支持方式能够在保持功能与安全性的同时减少照护负担，并获得独立验证？
 - 不同居家康复 BCI 的家庭训练、治疗师指导与维护负担如何评价？
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Wolpaw et al., 2018, Neurology) | Wolpaw JR, Bedlack RS, Reda DJ, et al. Independent home use of a brain-computer interface by people with amyotrophic lateral sclerosis | Neurology 91(3), e258–e267 | [DOI](https://doi.org/10.1212/WNL.0000000000005812)；[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6059033/) | 原始家庭纵向研究 | 正文相关方法、使用与技术支持结果；维护工时、使用机会、退出及主观负担 |
 | (Vansteensel et al., 2016, N Engl J Med) | Vansteensel MJ, et al. Fully Implanted Brain–Computer Interface in a Locked-In Patient with ALS | New England Journal of Medicine, 2016 | https://doi.org/10.1056/NEJMoa1608085 | 原始病例研究 | 出版方正文家庭使用段落；外部设备协助与实际沟通 |

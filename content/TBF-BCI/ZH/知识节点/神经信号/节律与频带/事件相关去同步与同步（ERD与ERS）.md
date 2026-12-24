@@ -1,18 +1,16 @@
 ---
 publish: true
-type: signal
+aliases:
+  - ERD
+  - ERS
+  - ERD/ERS
+  - 事件相关去同步化
+  - 事件相关同步化
+  - Event-related desynchronization
+  - Event-related synchronization
 title: 事件相关去同步与同步（ERD与ERS）
 description: 描述事件相关振荡功率变化的定义、基线及符号约定、时空特征和感觉运动节律脑机接口证据。
-aliases:
-- ERD
-- ERS
-- ERD/ERS
-- 事件相关去同步化
-- 事件相关同步化
-- Event-related desynchronization
-- Event-related synchronization
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-18T14:40:54.885Z
 ---
 
 # 事件相关去同步与同步（ERD与ERS）

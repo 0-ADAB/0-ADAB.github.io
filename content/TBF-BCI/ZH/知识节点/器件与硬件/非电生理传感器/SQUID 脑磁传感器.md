@@ -1,21 +1,23 @@
 ---
 publish: true
+type: hardware
+title: "SQUID 脑磁传感器"
+description: "用于脑磁图测量的超导量子干涉器件及其磁通耦合、反馈读出、噪声性能、低温接口和脑机接口应用限制。"
 aliases:
   - SQUID-based MEG sensor
   - Superconducting quantum interference device
   - 超导量子干涉器件
-title: SQUID 脑磁传感器
-description: 用于脑磁图测量的超导量子干涉器件及其磁通耦合、反馈读出、噪声性能、低温接口和脑机接口应用限制。
-created: 2026-12-18T14:40:57.026Z
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # SQUID 脑磁传感器
 
-> **一句话介绍：** 超导量子干涉器件（superconducting quantum interference device，SQUID）利用超导量子干涉实现高灵敏度磁通测量，经磁场耦合和反馈读出构成脑磁图（magnetoencephalography，MEG）传感器，用于非侵入式记录脑内神经电流产生的微弱磁场（Bonavolontà et al., 2025, Sensors）。
+> **一句话介绍：** 超导量子干涉器件（superconducting quantum interference device，SQUID）利用超导量子干涉实现高灵敏度磁通测量，经磁场耦合和反馈读出构成脑磁图（magnetoencephalography，MEG）传感器，用于非侵入式记录脑内神经电流产生的微弱磁场(Bonavolontà et al., 2025, Sensors)。
 
 ## 快速理解
 
-脑内神经元群体的电活动可以在头部外侧形成极弱的磁场。MEG 所记录的典型脑磁信号可处于约 100 fT 的量级，但实际幅度随神经源、任务及测量位置而变化。常规 SQUID-MEG 利用低温超导传感器阵列接收这些磁场，并通过磁屏蔽与信号读出系统降低干扰（Brookes et al., 2022, Trends Neurosci.）。
+脑内神经元群体的电活动可以在头部外侧形成极弱的磁场。MEG 所记录的典型脑磁信号可处于约 100 fT 的量级，但实际幅度随神经源、任务及测量位置而变化。常规 SQUID-MEG 利用低温超导传感器阵列接收这些磁场，并通过磁屏蔽与信号读出系统降低干扰(Brookes et al., 2022, Trends Neurosci.)。
 
 SQUID 首先感测磁通，而不是直接输出神经元电流或脑区活动图像。经过通道标定得到磁场或磁场梯度时间序列后，才可进一步进行脑状态识别或神经源定位。
 
@@ -33,7 +35,7 @@ SQUID 首先感测磁通，而不是直接输出神经元电流或脑区活动�
 
 来源：（Bonavolontà et al., 2025, Sensors，第 2、4 节）。
 
-与光泵磁强计（optically pumped magnetometer，OPM）不同，SQUID 的核心感测机制依赖超导环与约瑟夫森结；OPM 则利用原子磁矩与磁场的相互作用。两者均可用于 MEG，但低温要求、传感器位置及环境条件不同（Brookes et al., 2022, Trends Neurosci.）。
+与光泵磁强计（optically pumped magnetometer，OPM）不同，SQUID 的核心感测机制依赖超导环与约瑟夫森结；OPM 则利用原子磁矩与磁场的相互作用。两者均可用于 MEG，但低温要求、传感器位置及环境条件不同(Brookes et al., 2022, Trends Neurosci.)。
 
 ## 物理结构与工作原理
 
@@ -142,7 +144,7 @@ $$
 
 ## 接口与使用条件
 
-- **人体与机械接口：** 常规低温阵列位于绝热头盔内部，不需要电极与皮肤形成导电接触。绝热间隔及头部尺寸会影响实际传感距离，固定阵列还需控制或监测头部相对运动（Brookes et al., 2022, Trends Neurosci.）。
+- **人体与机械接口：** 常规低温阵列位于绝热头盔内部，不需要电极与皮肤形成导电接触。绝热间隔及头部尺寸会影响实际传感距离，固定阵列还需控制或监测头部相对运动(Brookes et al., 2022, Trends Neurosci.)。
 - **低温接口：** 需要维持对应超导器件的工作温度。液氦、液氮及其他制冷设计的供给、维护和振动管理要求应分别依据具体实现确定，不应套用某一型号的维护周期（Rombetto et al., 2014, Sensors；Pfeiffer et al., 2020, IEEE Trans. Biomed. Eng.）。
 - **电气接口：** 传感器需要兼容的偏置、放大及反馈读出。引脚、供电、反馈耦合系数和标定常数由具体器件及配套电子学决定（Bonavolontà et al., 2025, Sensors，第 2 节）。
 - **磁环境接口：** 常规 MEG 使用磁屏蔽室（magnetically shielded room，MSR）及相应降噪配置，必要时使用参考传感器估计残余环境磁场；刺激、记录和反馈附件需要考虑磁噪声（Rombetto et al., 2014, Sensors，第 3–4 节）。
@@ -152,7 +154,7 @@ $$
 
 SQUID 脑磁传感器承担 MEG 脑机接口（brain–computer interface，BCI）的神经信号采集前端职责。其测量对象是脑内电流产生的外部磁场，后续算法可利用任务相关磁场时序特征进行脑状态分类和在线反馈。
 
-Lal 等人（2005）研究了基于 MEG 的运动想象在线 BCI，在 10 名健康受试者的数据中使用特征消除与正则化支持向量机方法，报告其中 4 名受试者能够借助训练后的分类器拼写一个简短名字。作者同时指出，该想象任务向多类别接口扩展时存在不足（Lal et al., 2005, ICML）。
+Lal 等人（2005）研究了基于 MEG 的运动想象在线 BCI，在 10 名健康受试者的数据中使用特征消除与正则化支持向量机方法，报告其中 4 名受试者能够借助训练后的分类器拼写一个简短名字。作者同时指出，该想象任务向多类别接口扩展时存在不足(Lal et al., 2005, ICML)。
 
 该研究支持 MEG 在线控制的早期概念验证，而非对特定 SQUID 芯片的独立性能测试。本节点仅核验其研究机构公开摘要，未据此填写未经确认的传感器型号、通道数量、分类准确率及端到端延迟。
 
@@ -170,7 +172,7 @@ Rombetto 等（2014）在 163 通道系统中分别开展单传感器电压–�
 
 Pfeiffer 等（2020）对 7 通道阵列的低温保持、传感间距、磁场噪声与反馈串扰进行测量，并报告听觉诱发磁场和视觉皮层 α 活动调制的记录结果。
 
-该研究表明这一具体高温超导原型具有贴头式脑磁记录的技术可行性，但不能据此判断其适用于所有脑区、所有受试者或全头覆盖任务。由于本节点核验范围为摘要及研究机构书目，未补填完整受试者数量、详细试验序列和统计分析（Pfeiffer et al., 2020, IEEE Trans. Biomed. Eng.）。
+该研究表明这一具体高温超导原型具有贴头式脑磁记录的技术可行性，但不能据此判断其适用于所有脑区、所有受试者或全头覆盖任务。由于本节点核验范围为摘要及研究机构书目，未补填完整受试者数量、详细试验序列和统计分析(Pfeiffer et al., 2020, IEEE Trans. Biomed. Eng.)。
 
 上述研究均由相应设备研发团队实施，不应表述为独立第三方认证。
 
@@ -179,20 +181,20 @@ Pfeiffer 等（2020）对 7 通道阵列的低温保持、传感间距、磁场�
 | 风险或限制 | 机制及适用边界 |
 | --- | --- |
 | 低温制冷剂 | 液氦与液氮具有低温接触伤害风险，气化后可能降低密闭环境中的氧浓度。制冷剂操作需符合设备和设施的低温安全规范（NIH MEG Core, 2026查阅, Safety；University of Pennsylvania EHRS, 2026查阅, Cryogens and Dry Ice）。 |
-| 绝热与传感距离 | 常规液氦 SQUID 阵列需要人体与低温部件之间的绝热间隔，影响磁场采集幅度和不同头型的覆盖（Brookes et al., 2022, Trends Neurosci.）。 |
+| 绝热与传感距离 | 常规液氦 SQUID 阵列需要人体与低温部件之间的绝热间隔，影响磁场采集幅度和不同头型的覆盖(Brookes et al., 2022, Trends Neurosci.)。 |
 | 环境磁噪声与振动 | 电源、移动磁性物体、设备振动等可影响记录；屏蔽后仍可能存在残余干扰（Rombetto et al., 2014, Sensors，第 3–4 节）。 |
 | 反馈过载及非线性 | 超出 FLL 的反馈范围或最大跟踪速率时，线性标定关系可能失效，需要按具体读出系统检查异常数据（Bonavolontà et al., 2025, Sensors，第 2.1 节）。 |
 | 低频噪声 | 超导结构内磁通涡旋运动及读出放大器等可贡献低频噪声，影响慢变化信号测量（Bonavolontà et al., 2025, Sensors；Rombetto et al., 2014, Sensors）。 |
-| 头部运动 | 固定阵列与脑源之间的相对位置变化会改变信号幅度及空间分布，限制自由运动场景（Brookes et al., 2022, Trends Neurosci.）。 |
+| 头部运动 | 固定阵列与脑源之间的相对位置变化会改变信号幅度及空间分布，限制自由运动场景(Brookes et al., 2022, Trends Neurosci.)。 |
 | 神经源解释 | 头外磁场与脑内电流源不是一一对应关系；源定位需要模型和约束，不能仅凭单个 SQUID 通道确定神经活动的解剖来源（Bonavolontà et al., 2025, Sensors，第 4 节）。 |
 
 常规 SQUID-MEG 属于非侵入式磁场记录，不需要 MRI 式强静磁场或射频激发来获得脑磁信号。但这一测量特点不能证明任意低温系统、头位线圈、刺激装置或植入电子器件组合均具有安全兼容性。
 
 NIH MEG Core 的公开安全规范支持对液氦使用人员培训、环境通风及氧浓度监测等条件的关注。该规范属于具体设施的安全管理文件，不是所有 SQUID-MEG 设备的通用产品认证标准。本节点未核验具体商业型号的现行安全认证、故障率及维护寿命，因此不提供通用数值限值或安全保证。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Bonavolontà et al., 2025, Sensors) | Carmela Bonavolontà, Antonio Vettoliere, Pierpaolo Sorrentino, Carmine Granata. Superconducting Quantum Magnetometers for Brain Investigations | Sensors, 25(15), 4625 | [DOI](https://doi.org/10.3390/s25154625) | 专业综述；核验出版商正文 | 第 2、4 节；SQUID 原理、反馈、磁通变换、系统结构与限制；不作为具体产品规格证据。 |
 | (Brookes et al., 2022, Trends Neurosci.) | Matthew J. Brookes et al. Magnetoencephalography with optically pumped magnetometers (OPM-MEG): the next generation of functional neuroimaging | Trends in Neurosciences, 45(8), 621–634 | [DOI](https://doi.org/10.1016/j.tins.2022.05.008) · [全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10465236/) | 专业综述；核验正文 | 引言及技术优势章节；常规低温 SQUID 的信号、绝热与运动限制；不将 OPM 的发展预期当作已普遍实现的结果。 |

@@ -1,11 +1,13 @@
 ---
 publish: true
+type: system
+title: "Lab Streaming Layer（LSL）数据流同步平台"
+description: "面向多模态生理与行为数据的开源网络数据流框架，提供流发现、样本传输、时钟偏移估计及同步记录接口。"
 aliases:
   - Lab Streaming Layer
   - LSL
-title: Lab Streaming Layer（LSL）数据流同步平台
-description: 面向多模态生理与行为数据的开源网络数据流框架，提供流发现、样本传输、时钟偏移估计及同步记录接口。
-created: 2026-12-18T14:40:57.544Z
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Lab Streaming Layer（LSL）数据流同步平台
@@ -173,11 +175,11 @@ Kothe 等正式论文报告在普通消费级笔记本电脑上，使用规则�
 
 本轮未实际安装软件、运行网络同步测试或下载论文实验数据，未完成独立复现。
 
-## 参考资料
+## 关键文献与资料
 
 核验日期：2026-12-07。动态在线文档的核验年份不代表发表年份；文档版本和软件发行版本分别记录。
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Kothe et al., 2025, Imaging Neurosci) | Kothe C, Shirazi SY, Stenner T, Medine D, Boulay C, Grivich MI, Artoni F, Mullen T, Delorme A, Makeig S. The lab streaming layer for synchronized multimodal recording | Imaging Neuroscience, 3, 2025-09-12 | [DOI](https://doi.org/10.1162/IMAG.a.136)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/40959706/)；[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12434378/) | 正式同行评审系统论文；核验摘要及公开正文结果、限制段落 | 同步架构、Fig. 5–6 的结果和设备延迟边界；再次访问全文受限，未完整核验实验配置 |
 | (LSL, 核验于2026, User Guide) | Lab Streaming Layer. User's Guide | 官方在线文档，页面标注 1.13 | [文档](https://labstreaminglayer.readthedocs.io/info/user_guide.html) | 开发方技术文档 | 发布订阅、UDP 发现、TCP 传输、时钟测量与恢复 |

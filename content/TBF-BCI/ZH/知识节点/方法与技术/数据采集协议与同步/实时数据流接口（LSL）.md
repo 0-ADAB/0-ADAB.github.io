@@ -1,14 +1,17 @@
 ---
 publish: true
-aliases:
-  - Lab Streaming Layer
-  - LSL
-  - liblsl
-  - pylsl
-  - 实时神经数据流接口
+type: method
 title: 实时数据流接口（LSL）
-description: 以 Lab Streaming Layer 的发布订阅架构、流元数据、时间戳与网络校时、块传输、缓冲、断线恢复、XDF 记录及实时处理验收为核心，说明其在 BCI 中的接口语义和实时性边界。
-created: 2026-12-18T14:40:55.577Z
+description: 以 Lab Streaming Layer 的发布订阅架构、流元数据、时间戳与网络校时、块传输、缓冲、断线恢复、XDF 记录及实时处理验收为核心，说明其在
+  BCI 中的接口语义和实时性边界。
+aliases:
+- Lab Streaming Layer
+- LSL
+- liblsl
+- pylsl
+- 实时神经数据流接口
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # 实时数据流接口（LSL）
@@ -265,9 +268,9 @@ LSL 1.13 总体文档说明时钟与 XDF；liblsl 1.13 API 说明 outlet/inlet �
 - 亚毫秒对齐精度不等于亚毫秒数据到达或硬实时控制；离线校正不能证明线上因果性。
 - 本轮未运行 pylsl/XDF 实验或进行硬件实测；不提供实际设备时延、认证或安全保证。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Kothe et al., 2025, Imaging Neurosci | Kothe C et al. The lab streaming layer for synchronized multimodal recording. | 3；2025-09-12 | https://doi.org/10.1162/IMAG.a.136 | 原始系统研究 | 正文架构、校时、图4–6；特定配置结果 |
 | LSL, 1.13, Introduction | Lab Streaming Layer. Introduction. | 1.13 文档 | https://labstreaminglayer.readthedocs.io/info/intro.html | 官方文档 | 核心组件、流、XDF |

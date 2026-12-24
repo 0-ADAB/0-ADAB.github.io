@@ -1,16 +1,18 @@
 ---
 publish: true
+type: hardware
+title: "MRI 磁体与射频线圈"
+description: "磁共振成像的主磁体与射频发射、接收线圈的物理结构、测量原理、性能指标及脑机接口应用边界。"
 aliases:
   - MRI magnets and radiofrequency coils
   - MRI 主磁体与 RF 线圈
-title: MRI 磁体与射频线圈
-description: 磁共振成像的主磁体与射频发射、接收线圈的物理结构、测量原理、性能指标及脑机接口应用边界。
-created: 2026-12-18T14:40:57.017Z
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # MRI 磁体与射频线圈
 
-> **一句话介绍：** 磁共振成像（magnetic resonance imaging，MRI）的主磁体建立静磁场，射频线圈（radiofrequency coil，RF coil）负责激发核自旋磁化和／或接收磁共振信号，两者是磁共振信号产生与采集的核心硬件（Moser et al., 2009, Eur. J. Nucl. Med. Mol. Imaging）。
+> **一句话介绍：** 磁共振成像（magnetic resonance imaging，MRI）的主磁体建立静磁场，射频线圈（radiofrequency coil，RF coil）负责激发核自旋磁化和／或接收磁共振信号，两者是磁共振信号产生与采集的核心硬件(Moser et al., 2009, Eur. J. Nucl. Med. Mol. Imaging)。
 
 ## 快速理解
 
@@ -37,7 +39,7 @@ created: 2026-12-18T14:40:57.017Z
 
 ### 主磁体
 
-MRI 主磁体按产生静磁场的方式可分为以下类别。实际几何结构、冷却方式和场强取决于具体设计（Marques et al., 2019, J. Magn. Reson. Imaging）。
+MRI 主磁体按产生静磁场的方式可分为以下类别。实际几何结构、冷却方式和场强取决于具体设计(Marques et al., 2019, J. Magn. Reson. Imaging)。
 
 | 类型 | 物理结构与工作方式 | 工程约束 |
 | --- | --- | --- |
@@ -55,7 +57,7 @@ $$
 f_0=\frac{|\gamma|}{2\pi}B_0
 $$
 
-其中 $f_0$ 为共振频率（Hz），$\gamma$ 为旋磁比（gyromagnetic ratio，rad·s⁻¹·T⁻¹），$B_0$ 为静磁场强度（T）。该关系描述理想静磁场中的核自旋进动；实际共振频率还受局部磁场及化学环境影响。射频线圈的工作频率需与目标核种及实际场强相匹配（Gruber et al., 2018, J. Magn. Reson. Imaging）。
+其中 $f_0$ 为共振频率（Hz），$\gamma$ 为旋磁比（gyromagnetic ratio，rad·s⁻¹·T⁻¹），$B_0$ 为静磁场强度（T）。该关系描述理想静磁场中的核自旋进动；实际共振频率还受局部磁场及化学环境影响。射频线圈的工作频率需与目标核种及实际场强相匹配(Gruber et al., 2018, J. Magn. Reson. Imaging)。
 
 常规人体 MRI 主要针对氢质子；不同场强或核种所用的射频线圈不能仅凭外观或接口相似而互换。
 
@@ -63,7 +65,7 @@ $$
 
 常见接收单元包含导电环路、调谐电容、匹配电路和前置放大器接口。接收专用线圈通常还包含失谐电路，用于降低发射期间的耦合。实际线圈也可采用其他谐振器结构，并非均由简单环路构成。
 
-射频发射时，电流产生交变磁场，激发净磁化；接收时，横向磁化变化引起感应电压。接收到的弱信号经前置放大、频率转换和数字采集后进入重建环节。调谐（tuning）确定适当谐振频率，匹配（matching）用于满足射频功率传输或接收噪声优化要求；两者不能混同（Gruber et al., 2018, J. Magn. Reson. Imaging）。
+射频发射时，电流产生交变磁场，激发净磁化；接收时，横向磁化变化引起感应电压。接收到的弱信号经前置放大、频率转换和数字采集后进入重建环节。调谐（tuning）确定适当谐振频率，匹配（matching）用于满足射频功率传输或接收噪声优化要求；两者不能混同(Gruber et al., 2018, J. Magn. Reson. Imaging)。
 
 ### 射频线圈的典型结构
 
@@ -76,7 +78,7 @@ $$
 
 来源：（Gruber et al., 2018, J. Magn. Reson. Imaging；Moser et al., 2009, Eur. J. Nucl. Med. Mol. Imaging）。
 
-头部接收阵列常采用适应头部形状的多单元结构。相邻单元间的电磁耦合可能影响噪声和灵敏度，设计中可通过几何重叠、前置放大器去耦等方式减弱其影响（Gruber et al., 2018, J. Magn. Reson. Imaging）。
+头部接收阵列常采用适应头部形状的多单元结构。相邻单元间的电磁耦合可能影响噪声和灵敏度，设计中可通过几何重叠、前置放大器去耦等方式减弱其影响(Gruber et al., 2018, J. Magn. Reson. Imaging)。
 
 ## 关键技术规格与性能
 
@@ -114,12 +116,12 @@ $$
 
 - **磁体及环境接口：** 磁体安装需考虑边缘磁场、周围设备、匀场和磁共振环境访问控制。超导系统还需满足其设计规定的制冷及异常工况处置要求（Marques et al., 2019, J. Magn. Reson. Imaging；FDA, 2026查阅, Benefits and Risks）。
 - **机械与人体接口：** 头部线圈需适配目标部位及固定方式；接收阵列靠近目标组织可改善局部灵敏度，但应兼顾舒适性、受试者空间和安全隔离。不能仅为提高灵敏度而取消设备要求的衬垫（Gruber et al., 2018, J. Magn. Reson. Imaging；FDA, 2026查阅, Benefits and Risks）。
-- **电气接口：** 发射端与射频功率放大、调谐及匹配网络配合；接收端与低噪声放大、失谐控制及接收电子学配合。具体连接器、偏置条件、保护电路和许可配置应以对应型号技术资料为准（Gruber et al., 2018, J. Magn. Reson. Imaging）。
-- **电磁兼容与数据接口：** 需要控制射频干扰及阵列耦合。多通道接收信号由扫描仪采集并进行图像重建；线圈空间灵敏度是并行成像的重要信息。重建图像与原始接收数据属于不同处理阶段（Gruber et al., 2018, J. Magn. Reson. Imaging）。
+- **电气接口：** 发射端与射频功率放大、调谐及匹配网络配合；接收端与低噪声放大、失谐控制及接收电子学配合。具体连接器、偏置条件、保护电路和许可配置应以对应型号技术资料为准(Gruber et al., 2018, J. Magn. Reson. Imaging)。
+- **电磁兼容与数据接口：** 需要控制射频干扰及阵列耦合。多通道接收信号由扫描仪采集并进行图像重建；线圈空间灵敏度是并行成像的重要信息。重建图像与原始接收数据属于不同处理阶段(Gruber et al., 2018, J. Magn. Reson. Imaging)。
 
 ## 与脑机接口的关系
 
-实时功能磁共振成像（real-time fMRI，rtfMRI）能够在实验进行期间分析采集数据，并将血氧水平依赖（blood oxygen level dependent，BOLD）响应转换为反馈信息，用于脑机接口（brain–computer interface，BCI）和神经反馈（neurofeedback）研究（Weiskopf, 2012, NeuroImage）。
+实时功能磁共振成像（real-time fMRI，rtfMRI）能够在实验进行期间分析采集数据，并将血氧水平依赖（blood oxygen level dependent，BOLD）响应转换为反馈信息，用于脑机接口（brain–computer interface，BCI）和神经反馈（neurofeedback）研究(Weiskopf, 2012, NeuroImage)。
 
 主磁体决定静磁场条件，头部射频线圈影响可测磁共振信号的灵敏度及空间覆盖。BOLD 成像仍依赖梯度编码、成像序列、图像重建及后续分析；磁体和线圈本身并不执行脑状态解码。
 
@@ -147,10 +149,10 @@ Wiggins 等（2006）开发了贴合头部的 32 通道接收专用相控阵线�
 | 风险或限制 | 机制及适用边界 |
 | --- | --- |
 | 静磁场吸引及转矩 | 铁磁性物体可能发生位移并造成伤害；植入物也可能受力。常规持续励磁的超导磁体不能因停止扫描而视为无磁场（FDA, 2026查阅, Benefits and Risks）。 |
-| 低温系统与失超（quench） | 超导绕组失去超导状态涉及储存磁能释放；含液氦系统还需考虑制冷剂及异常排放风险。具体保护与处置取决于磁体结构（Marques et al., 2019, J. Magn. Reson. Imaging）。 |
+| 低温系统与失超（quench） | 超导绕组失去超导状态涉及储存磁能释放；含液氦系统还需考虑制冷剂及异常排放风险。具体保护与处置取决于磁体结构(Marques et al., 2019, J. Magn. Reson. Imaging)。 |
 | 射频加热与灼伤 | 射频电场可造成组织吸收能量，导电物体或植入导线可能引入局部加热；必须依据适用的设备与附件安全条件使用（FDA, 2026查阅, Benefits and Risks）。 |
-| 射频耦合与故障 | 接收线圈在发射期间需要适当保护；失谐失效、异常耦合或器件损耗可能影响安全与信号质量（Gruber et al., 2018, J. Magn. Reson. Imaging）。 |
-| 高场激发不均匀 | 随工作频率提高，人体内射频场分布可能更加不均匀，产生区域信号差异；较高场强不保证所有脑区的图像质量均改善（Gruber et al., 2018, J. Magn. Reson. Imaging）。 |
+| 射频耦合与故障 | 接收线圈在发射期间需要适当保护；失谐失效、异常耦合或器件损耗可能影响安全与信号质量(Gruber et al., 2018, J. Magn. Reson. Imaging)。 |
+| 高场激发不均匀 | 随工作频率提高，人体内射频场分布可能更加不均匀，产生区域信号差异；较高场强不保证所有脑区的图像质量均改善(Gruber et al., 2018, J. Magn. Reson. Imaging)。 |
 | 其他设备与植入物 | 磁场及射频能量可能导致器件移位、加热、功能异常或图像伪迹；应核对实际型号的 MR Safe、MR Conditional 或 MR Unsafe 标识及适用条件（FDA, 2026查阅, Benefits and Risks）。 |
 
 梯度切换相关的声噪声和外周神经刺激亦属于 MRI 系统安全问题，但不能归因为主磁体或射频线圈的相同物理机制（FDA, 2026查阅, Benefits and Risks）。
@@ -163,9 +165,9 @@ IEC 60601-2-33:2022 是医用磁共振设备基本安全及基本性能的专用
 
 本节点仅核验标准公开说明，未取得标准全文，不列出具体 SAR 限值、运行模式判据或验收测试程序，也不据此判定任何具体磁体、射频线圈或研究附件已符合标准。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Moser et al., 2009, Eur. J. Nucl. Med. Mol. Imaging) | Ewald Moser, Andreas Stadlbauer, Christian Windischberger, Harald H. Quick, Mark E. Ladd. Magnetic resonance imaging methodology | European Journal of Nuclear Medicine and Molecular Imaging, 36, 30–41；2008 年在线发表 | [DOI](https://doi.org/10.1007/s00259-008-0938-3) | 方法综述；核验网页相关正文 | Hardware 相关章节及图1；支持三类磁场及硬件职责，不采用其历史市场描述作为当前市场结论。出版页面另列勘误，本节点未核验勘误全文。 |
 | (Gruber et al., 2018, J. Magn. Reson. Imaging) | Bernhard Gruber et al. RF coils: A practical guide for nonphysicists | Journal of Magnetic Resonance Imaging, 2018 | [DOI](https://doi.org/10.1002/jmri.26187) | 射频硬件综述；核验出版商网页相关正文 | 发射接收、谐振匹配、线圈结构、去耦、信噪比及高场限制；不作为具体型号规格证明。 |

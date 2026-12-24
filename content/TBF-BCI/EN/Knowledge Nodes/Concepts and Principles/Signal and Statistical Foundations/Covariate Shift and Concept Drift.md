@@ -1,12 +1,16 @@
 ---
 publish: true
-aliases:
-  - Covariate shift
-  - Concept drift
-  - Real concept drift
+type: concept
 title: Covariate Shift and Concept Drift
 description: Changes in input marginal distributions, label distributions, and input–target conditional relationships in supervised learning, covering risk transfer, detectability, and cross-session nonstationarity in BCI.
-created: 2026-12-18T17:39:59.723Z
+aliases:
+- Covariate shift
+- Concept drift
+- Real concept drift
+- Covariate shift
+- Concept drift
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Covariate Shift and Concept Drift
@@ -187,9 +191,9 @@ Basis: (Sugiyama et al., 2007, JMLR; Gama et al., 2014, ACM Comput. Surv.; Lipto
 
 Bias–variance trade-off: estimation error and regularization under a fixed target distribution; information entropy and mutual information: distributional differences and statistical dependence; observability and identifiability: identifying unlabeled conditional relationships requires additional assumptions. Domain adaptation, online learning, and neural signal nonstationarity are related but separate topics; formal node paths await verification across the whole vault.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Sugiyama et al., 2007, JMLR | Sugiyama M, Krauledat M, Müller KR. Covariate Shift Adaptation by Importance Weighted Cross Validation | 8:985–1005 | https://www.jmlr.org/papers/v8/sugiyama07a.html | Original methodological study; abstract verified | Covariate shift definition, importance weighting, and BCI session example; no unverified group accuracies cited. |
 | Gama et al., 2014, ACM Comput. Surv. | Gama J, Žliobaitė I, Bifet A, Pechenizkiy M, Bouchachia A. A survey on concept drift adaptation | 46(4):44, 1–37 | https://doi.org/10.1145/2523813 | Review; abstract and relevant definition passages of the author manuscript verified | Real versus virtual drift, stream adaptation; not all temporal change is treated as real concept drift. |

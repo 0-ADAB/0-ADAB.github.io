@@ -1,12 +1,14 @@
 ---
 publish: true
+type: system
+title: "Clinatec WIMAGINE 脑机接口系统"
+description: "CEA-Clinatec 开发的全植入式无线硬膜外 ECoG 记录平台及其外骨骼、虚拟化身控制实现，涵盖无线供能、在线自适应解码、长期人体记录、失效事件和后续脑脊髓接口转化。"
 aliases:
-  - WIMAGINE
-  - WIMAGINE BCI
-  - Clinatec BCI platform
-title: Clinatec WIMAGINE 脑机接口系统
-description: CEA-Clinatec 开发的全植入式无线硬膜外 ECoG 记录平台及其外骨骼、虚拟化身控制实现，涵盖无线供能、在线自适应解码、长期人体记录、失效事件和后续脑脊髓接口转化。
-created: 2026-12-18T14:40:57.124Z
+  - "WIMAGINE"
+  - "WIMAGINE BCI"
+  - "Clinatec BCI platform"
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Clinatec WIMAGINE 脑机接口系统
@@ -344,9 +346,9 @@ Pollina 等于 2026-03-31 发表对一名不完全性 C6 脊髓损伤参与者�
 
 本轮未下载运行数据或代码，未取得完整临床器件设计、生产固件、原始外骨骼控制软件或所有人体数据，未实际复现。公开数据与算法不构成可直接应用于患者的医疗设备实现。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Mestais et al., 2015, IEEE TNSRE) | Mestais CS et al. WIMAGINE: Wireless 64-Channel ECoG Recording Implant for Long Term Clinical Applications. | IEEE Trans Neural Syst Rehabil Eng，2014 在线、2015 卷期 | [10.1109/TNSRE.2014.2333541](https://doi.org/10.1109/TNSRE.2014.2333541)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/25014960/) | 工程原始研究；摘要 | 记录器设计、噪声与生物相容性；未完整复核全文 |
 | (Costecalde et al., 2014, EMBC) | Costecalde T et al. CLINATEC BCI platform based on the ECoG-recording implant WIMAGINE and the innovative signal-processing: preclinical results. | IEEE EMBC 2014 | [10.1109/EMBC.2014.6943817](https://doi.org/10.1109/EMBC.2014.6943817) | 工程会议论文；摘要 | 平台及外骨骼架构；非人体结果 |

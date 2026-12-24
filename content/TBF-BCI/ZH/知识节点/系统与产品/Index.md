@@ -1,11 +1,8 @@
 ---
 publish: true
-type: type_overview
-title: "系统与产品"
-description: "组织脑机接口的侵入式与血管内典型系统、非侵入式系统与软硬件平台，以及沟通、运动和闭环交互的代表性研究实现。"
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: 系统与产品
+description: 组织脑机接口的侵入式与血管内典型系统、非侵入式系统与软硬件平台，以及沟通、运动和闭环交互的代表性研究实现。
+created: 2026-12-18T14:40:57.081Z
 ---
 
 # 系统与产品

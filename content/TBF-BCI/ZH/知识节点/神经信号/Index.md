@@ -1,11 +1,8 @@
 ---
 publish: true
-type: type_overview
-title: "神经信号"
-description: "组织脑机接口涉及的神经电活动、节律与频带、事件相关与诱发信号、磁血流与光学信号及辅助生理与干扰信号知识。"
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: 神经信号
+description: 组织脑机接口涉及的神经电活动、节律与频带、事件相关与诱发信号、磁血流与光学信号及辅助生理与干扰信号知识。
+created: 2026-12-18T14:40:54.585Z
 ---
 
 # 神经信号

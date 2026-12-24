@@ -221,6 +221,6 @@ Reviewed foundational nodes, real system materials, and original experimental st
 
 The above are candidate dependencies; actual main text and review records have not been obtained. Further reading directions: R-03, R-11, R-12, R-13, R-14, R-15, R-17, R-22, R-25, R-27, R-33; D-12, D-15, D-16, D-20; P-05, P-07, P-10. Candidate navigation entry N/A02.
 
-## References
+## 关键文献与资料
 
 Editorial basis: R-24 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_ and related candidate nodes; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; _BCI Knowledge Curation Construction Agent Prompt v1.0_. The above materials serve only scope and organizational conventions. Reviewed Foundation main text and original studies have not been obtained, so no fabricated scientific citations or reference table are established.

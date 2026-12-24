@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Brain-Controlled Digital Avatars and Facial Expression
-description: An application that uses brain-computer interfaces to decode attempted speech, facial expressions, and body gestures to control digital avatars for multimodal assistive communication, covering application needs, technical mechanisms, human-study evidence, and translation limitations.
-created: 2026-12-19T06:26:15.583Z
+type: application
+title: "Brain-Controlled Digital Avatars and Facial Expression"
+description: "An application that uses brain-computer interfaces to decode attempted speech, facial expressions, and body gestures to control digital avatars for multimodal assistive communication, covering application needs, technical mechanisms, human-study evidence, and translation limitations."
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Brain-Controlled Digital Avatars and Facial Expression
@@ -182,9 +185,9 @@ Unverified judgments about an individual's psychological state, true wishes, or 
 
 This round has not fully verified cross-language and cultural differences in gesture interpretation, long-term home use, assistant burden, cost-effectiveness, and device-withdrawal safeguards. Eye control, EMG control, text, or other AAC methods should be included in actual choices according to individual residual abilities, and brain-controlled avatars are not presupposed to be necessarily more suitable for every user.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Muthukumaraswamy, 2013, Front Hum Neurosci) | Muthukumaraswamy SD. 2013. High-frequency brain activity and muscle artifacts in MEG/EEG: a review and recommendations. | Frontiers in Human Neuroscience, 7, 138 | [DOI](https://doi.org/10.3389/fnhum.2013.00138) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3625857/) | Methodological review | Verification scope: PubMed abstract and journal full-text search excerpts. Supports EMG contamination and control requirements; does not provide classification results for a specific avatar system. |
 | (Barrett et al., 2019, Psychol Sci Public Interest) | Barrett LF, Adolphs R, Marsella S, Martinez AM, Pollak SD. 2019. Emotional Expressions Reconsidered: Challenges to Inferring Emotion From Human Facial Movements. | Psychological Science in the Public Interest, 20(1), 1–68 | [DOI](https://doi.org/10.1177/1529100619832930) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6640856/) · [Erratum](https://doi.org/10.1177/1529100619889954) | Psychology review | Verification scope: bibliography and publisher full-text search excerpts; an erratum was found, not fully reviewed. Supports boundaries of facial actions and emotion inference; not a BCI emotion-decoding trial. |

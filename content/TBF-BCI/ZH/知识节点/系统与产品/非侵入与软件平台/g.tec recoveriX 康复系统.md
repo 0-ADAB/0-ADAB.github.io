@@ -166,11 +166,11 @@ recoveriX 已被用于卒中后上肢训练和下肢步态康复研究，厂商�
 
 建议研究复现记录软件和硬件版本、电极布局、训练及校准协议、刺激器配置、反馈条件、实际完成剂量、同时接受的康复项目、盲法、主要结局、退出和随访情况。未取得完整源代码及原始患者数据，未实际运行系统或独立复现实验。
 
-## 参考资料
+## 关键文献与资料
 
 核验日期：2026-12-07。以下区分开发方研究、对照试验及厂商资料；不以厂商宣传替代临床比较证据。
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Cho et al., 2016, Eur J Transl Myol) | Cho W, Sabathiel N, Ortner R, Lechner A, Irimia DC, Allison BZ, Edlinger G, Guger C. Paired Associative Stimulation Using Brain-Computer Interfaces for Stroke Rehabilitation: A Pilot Study | European Journal of Translational Myology, 26(3), 6132 | [DOI](https://doi.org/10.4081/ejtm.2016.6132) | 开发团队原始个案；摘要及图注 | 早期系统身份、反馈条及十次训练；非对照试验 |
 | (Sebastián-Romagosa et al., 2020, Front Neurosci) | Sebastián-Romagosa M, Cho W, Ortner R, Murovec N, Von Oertzen TJ, Kamada K, Allison BZ, Guger C. Brain Computer Interface Treatment for Motor Rehabilitation of Upper Extremity of Stroke Patients—A Feasibility Study | Frontiers in Neuroscience, 2020 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/33192277/) | 原始单组研究；正式摘要 | FMA-UE、MAS、随访及识别表现关联；未完整复核全文 |

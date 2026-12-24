@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Nuyujukian 等 2018 脑控平板电脑研究实现
-description: 基于 BrainGate2 皮层内神经记录、二维光标速度解码、点击意图分类及蓝牙人机接口，在三名四肢瘫痪受试者中验证未经改造的商用平板电脑控制。
-created: 2026-12-18T14:40:57.399Z
+type: system
+title: "Nuyujukian 等 2018 脑控平板电脑研究实现"
+description: "基于 BrainGate2 皮层内神经记录、二维光标速度解码、点击意图分类及蓝牙人机接口，在三名四肢瘫痪受试者中验证未经改造的商用平板电脑控制。"
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Nuyujukian 等 2018 脑控平板电脑研究实现
@@ -177,8 +180,8 @@ T5在植入后第126天另一次尝试因线缆故障失败，随后修复。该
 
 本轮核验论文正文、图表说明及视频相关正文描述，未逐一观看补充视频，也未逐单元转录三个表格的全部数据。原文说明受试者原始数据因隐私原因未公开，可向研究团队提出数据访问请求。未取得完整实时解码源码、蓝牙接口实现及原始神经数据，不能声称已完整复现实验。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Nuyujukian et al., 2018, PLoS One) | Nuyujukian, P., Albites Sanabria, J., Saab, J., Pandarinath, C., Jarosiewicz, B., Blabe, C. H., Franco, B., Mernoff, S. T., Eskandar, E. N., Simeral, J. D., Hochberg, L. R., Shenoy, K. V., & Henderson, J. M. (2018). Cortical control of a tablet computer by people with paralysis. | PLoS ONE, 13(11), e0204566；2018-11-21；PMID 30462658 | [DOI及开放全文](https://doi.org/10.1371/journal.pone.0204566)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/30462658/)；[PMC6248919](https://pmc.ncbi.nlm.nih.gov/articles/PMC6248919/) | 人体原始研究，三受试者可行性验证 | 核验出版商HTML正文、Methods、Results、Discussion、图表说明及数据可用性声明；支持2018年实际集成配置与功能表现，不支持长期独立部署及群体临床有效性结论。原文采用CC0开放许可。 |

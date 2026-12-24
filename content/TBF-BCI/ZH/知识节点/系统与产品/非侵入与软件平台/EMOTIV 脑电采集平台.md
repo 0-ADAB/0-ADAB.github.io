@@ -1,8 +1,11 @@
 ---
 publish: true
-title: EMOTIV 脑电采集平台
-description: EMOTIV 的可穿戴脑电采集软硬件体系，涵盖固定电极头戴设备、可配置电极帽、Cortex 数据访问接口及记录和脑机接口应用。
-created: 2026-12-18T14:40:57.489Z
+type: system
+title: "EMOTIV 脑电采集平台"
+description: "EMOTIV 的可穿戴脑电采集软硬件体系，涵盖固定电极头戴设备、可配置电极帽、Cortex 数据访问接口及记录和脑机接口应用。"
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # EMOTIV 脑电采集平台
@@ -168,11 +171,11 @@ Williams 等将早期 EPOC Flex 盐水版与 Neuroscan Synamps2 同时记录，�
 
 建议记录实际型号、固件、Cortex 版本及许可、连接、输出采样率及位数、通道位置及顺序、参考、电极材料、接触质量、插值标识、事件路径、物理时序及导出格式。专有状态指标需记录模型和训练配置。本轮未连接设备、购买许可、执行数据订阅、下载原始数据或独立复现实验。
 
-## 参考资料
+## 关键文献与资料
 
 核验日期：2026-12-07。动态文档核验年份不等于发表年份。
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (EMOTIV, 核验于2026, Homepage) | EMOTIV. Official homepage | 官方主页 | [入口](https://www.emotiv.com/) | 厂商资料 | 产品与用途声明；非独立监管记录 |
 | (EMOTIV, 核验于2026, Cortex Getting Started) | EMOTIV. Getting Started | Cortex API | [文档](https://emotiv.gitbook.io/cortex-api) | 开发方说明 | 接口授权及型号差异 |

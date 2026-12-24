@@ -282,9 +282,9 @@ ICMS 是双向神经接口中向脑输入信息的候选方法。典型链路为
 
 [[TBF-BCI/ZH/知识节点/方法与技术/脑信号采集与定位/皮层内细胞外电记录|皮层内细胞外电记录]]；[[TBF-BCI/ZH/知识节点/方法与技术/神经写入与反馈技术/皮层表面电刺激|皮层表面电刺激]]；[[TBF-BCI/ZH/知识节点/方法与技术/神经写入与反馈技术/刺激参数编码与感觉标定|刺激参数编码与感觉标定]]；[[TBF-BCI/ZH/知识节点/方法与技术/神经写入与反馈技术/刺激与记录时序协调|刺激与记录时序协调]]；[[TBF-BCI/ZH/知识节点/方法与技术/实时集成与安全/闭环在线调试|闭环在线调试]]；[[TBF-BCI/ZH/知识节点/方法与技术/实时集成与安全/电磁兼容性与电气安全测试|电磁兼容性与电气安全测试]]。归档路径及双链目标未核对，暂用纯文本。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Histed et al., 2009, Neuron)|Histed MH, Bonin V, Reid RC. Direct activation of sparse, distributed populations of cortical neurons by electrical microstimulation|63:508–522|<https://doi.org/10.1016/j.neuron.2009.07.016>|动物机制原始研究|正式摘要及公开正文片段；非人体激活半径 |
 | (Flesher et al., 2016, Sci Transl Med)|Flesher SN et al. Intracortical microstimulation of human somatosensory cortex|2016-10-19|<https://doi.org/10.1126/scitranslmed.aaf8083>|人体原始研究|正式摘要；感觉恢复可行性 |

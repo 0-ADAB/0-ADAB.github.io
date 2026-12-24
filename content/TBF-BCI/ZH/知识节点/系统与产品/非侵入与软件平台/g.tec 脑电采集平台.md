@@ -198,11 +198,11 @@ g.USBamp RESEARCH 官方产品页列出特定闭环配置中的 EEG 至经颅磁
 
 本轮未安装软件、连接硬件、下载原始数据或实际运行同步及闭环试验，未完成独立复现。
 
-## 参考资料
+## 关键文献与资料
 
 核验日期：2026-12-07。动态网页的核验年份不是发表年份。监管资料、厂商规格和原始研究分别用于支持相应事实。
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (g.tec, 核验于2026, g.USBamp RESEARCH) | g.tec. g.USBamp RESEARCH 16-channel biosignal amplifier | 官方产品页 | [技术规格](https://www.gtec.at/product/gusbamp-research-16-channel-biosignal-amplifier/) | 厂商技术文档 | 通道、采样、噪声及延迟声明；非独立实测 |
 | (g.tec, 核验于2026, g.HIamp Configurator) | g.tec. g.HIamp Configurator | 官方配置页 | [配置](https://www.gtec.at/product-configurator/g-hiamp/) | 厂商资料 | 通道与 PRO / RESEARCH 区分；非独立监管核验 |

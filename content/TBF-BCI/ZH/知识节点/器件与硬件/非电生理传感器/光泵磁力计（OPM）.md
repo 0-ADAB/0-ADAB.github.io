@@ -1,18 +1,20 @@
 ---
 publish: true
-aliases:
-  - Optically pumped magnetometer
-  - OPM
-  - 光泵磁强计
-  - 光学泵浦磁力计
+type: hardware
 title: 光泵磁力计（OPM）
 description: 用于脑磁图的光泵原子磁力计、光学极化、磁场读出、噪声和动态范围、磁环境接口及脑机接口研究。
-created: 2026-12-18T14:40:57.048Z
+aliases:
+- Optically pumped magnetometer
+- OPM
+- 光泵磁强计
+- 光学泵浦磁力计
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # 光泵磁力计（OPM）
 
-> **一句话介绍：** 光泵磁力计（optically pumped magnetometer，OPM）利用光学泵浦建立原子自旋极化，并通过原子自旋对磁场的响应及光学读出测量磁场，可用于非侵入式脑磁图（magnetoencephalography，MEG）记录（Tierney et al., 2019, NeuroImage）。
+> **一句话介绍：** 光泵磁力计（optically pumped magnetometer，OPM）利用光学泵浦建立原子自旋极化，并通过原子自旋对磁场的响应及光学读出测量磁场，可用于非侵入式脑磁图（magnetoencephalography，MEG）记录(Tierney et al., 2019, NeuroImage)。
 
 ## 快速理解
 
@@ -38,7 +40,7 @@ OPM 不以人体作为被照射的光学探测介质；其光学作用主要发�
 
 ### 光学泵浦与原子极化
 
-碱金属 OPM 常使用铷等原子蒸气。具有适当频率和偏振的光与原子能级相互作用，使原子占据状态的分布发生变化并形成净自旋极化。外部磁场对该极化产生进动作用，而碰撞及其他弛豫过程会降低极化。光学泵浦不断补充极化，形成可测的稳态或动态响应（Tierney et al., 2019, NeuroImage）。
+碱金属 OPM 常使用铷等原子蒸气。具有适当频率和偏振的光与原子能级相互作用，使原子占据状态的分布发生变化并形成净自旋极化。外部磁场对该极化产生进动作用，而碰撞及其他弛豫过程会降低极化。光学泵浦不断补充极化，形成可测的稳态或动态响应(Tierney et al., 2019, NeuroImage)。
 
 理想自旋在磁场中的拉莫尔角频率为：
 
@@ -52,7 +54,7 @@ $$
 
 ### 自旋交换弛豫自由工作区
 
-自旋交换弛豫自由（spin-exchange relaxation-free，SERF）工作区利用高原子密度及足够低的磁场条件降低自旋交换碰撞所造成的有效弛豫。高灵敏度并非仅由提高温度实现；蒸气密度、其他弛豫机制、泵浦功率和光学读出噪声均影响性能（Tierney et al., 2019, NeuroImage）。
+自旋交换弛豫自由（spin-exchange relaxation-free，SERF）工作区利用高原子密度及足够低的磁场条件降低自旋交换碰撞所造成的有效弛豫。高灵敏度并非仅由提高温度实现；蒸气密度、其他弛豫机制、泵浦功率和光学读出噪声均影响性能(Tierney et al., 2019, NeuroImage)。
 
 SERF 不是所有 OPM 的共同属性。近零场型传感器对背景磁场的限制不能直接推广到有限磁场工作型原子磁力计。
 
@@ -91,7 +93,7 @@ $S_V^{1/2}$ 的单位为 V/√Hz，$S_B^{1/2}$ 为 T/√Hz。上述关系仅适�
 
 ### 单轴、多轴与阵列采样
 
-传感器可以测量一个或多个磁场分量。对于多轴 OPM，应分别标定各轴增益、方向和交叉响应。多个物理传感头的测量通道数可能超过传感头数量。例如 64 个三轴传感头可提供 192 个测量通道；这不等于具有 192 个独立空间位置（Schofield et al., 2024, Imaging Neurosci.）。
+传感器可以测量一个或多个磁场分量。对于多轴 OPM，应分别标定各轴增益、方向和交叉响应。多个物理传感头的测量通道数可能超过传感头数量。例如 64 个三轴传感头可提供 192 个测量通道；这不等于具有 192 个独立空间位置(Schofield et al., 2024, Imaging Neurosci.)。
 
 ## 关键技术规格与性能
 
@@ -139,25 +141,25 @@ $S_V^{1/2}$ 的单位为 V/√Hz，$S_B^{1/2}$ 为 T/√Hz。上述关系仅适�
 
 ## 接口与使用条件
 
-- **人体及机械接口：** 传感头可安装于适应头型的头戴结构。应记录敏感体积位置、测量轴及头部坐标关系；固定外壳位置不等于已完成磁场测量方向标定（Tierney et al., 2019, NeuroImage）。
-- **磁环境接口：** 近零场 OPM 通常配合磁屏蔽室及场补偿装置。局部归零与整个运动空间内的残余场控制是不同任务（Seymour et al., 2022, NeuroImage）。
-- **电气及热接口：** 使用适配的激光、加热和场控制电子学；应依据实际设备的额定条件、散热和表面温度使用要求确定佩戴方式（Schofield et al., 2024, Imaging Neurosci.）。
-- **阵列接口：** 多传感器调制与补偿线圈可能产生相互耦合，应评估阵列校准以及同步运行时的响应（Iivanainen et al., 2024, Opt. Express）。
+- **人体及机械接口：** 传感头可安装于适应头型的头戴结构。应记录敏感体积位置、测量轴及头部坐标关系；固定外壳位置不等于已完成磁场测量方向标定(Tierney et al., 2019, NeuroImage)。
+- **磁环境接口：** 近零场 OPM 通常配合磁屏蔽室及场补偿装置。局部归零与整个运动空间内的残余场控制是不同任务(Seymour et al., 2022, NeuroImage)。
+- **电气及热接口：** 使用适配的激光、加热和场控制电子学；应依据实际设备的额定条件、散热和表面温度使用要求确定佩戴方式(Schofield et al., 2024, Imaging Neurosci.)。
+- **阵列接口：** 多传感器调制与补偿线圈可能产生相互耦合，应评估阵列校准以及同步运行时的响应(Iivanainen et al., 2024, Opt. Express)。
 - **数据接口：** 保留各轴磁场时间序列、增益、方向、采样和事件同步信息，并区分原始信号与环境降噪后的数据（Tierney et al., 2019, NeuroImage；Seymour et al., 2022, NeuroImage）。
 
 ## 与脑机接口的关系
 
 OPM 可作为 MEG 脑机接口（brain–computer interface，BCI）的磁场采集前端。其记录反映神经电流形成的外部磁场，不以血氧变化作为主要测量机制。
 
-2021 年《Practical real-time MEG-based neural interfacing with optically pumped magnetometers》研究探索了两种视觉 BCI 范式中的 OPM-MEG 实时神经接口应用，支持在研究环境中利用神经磁响应进行接口控制的技术可行性（Wittevrongel et al., 2021, BMC Biol.）。
+2021 年《Practical real-time MEG-based neural interfacing with optically pumped magnetometers》研究探索了两种视觉 BCI 范式中的 OPM-MEG 实时神经接口应用，支持在研究环境中利用神经磁响应进行接口控制的技术可行性(Wittevrongel et al., 2021, BMC Biol.)。
 
-与固定低温阵列相比，头戴 OPM 允许改变传感器布局及头部运动条件；但残余磁场、姿态变化和磁场梯度可能造成显著运动伪迹。因此，佩戴自由度与可在无屏蔽环境中可靠解码不是同一结论。传感器噪声及带宽也不能直接转换为 BCI 准确率或反馈延迟（Seymour et al., 2022, NeuroImage）。
+与固定低温阵列相比，头戴 OPM 允许改变传感器布局及头部运动条件；但残余磁场、姿态变化和磁场梯度可能造成显著运动伪迹。因此，佩戴自由度与可在无屏蔽环境中可靠解码不是同一结论。传感器噪声及带宽也不能直接转换为 BCI 准确率或反馈延迟(Seymour et al., 2022, NeuroImage)。
 
 ## 性能验证与研究证据
 
 ### 多轴脑磁测量研究
 
-2023 年癫痫样活动研究使用 6 个双轴 Gen2.0 OPM，同时记录径向和切向磁场。该研究说明实际脑磁测量可以利用多轴传感器结构，但其临床研究目标不同于 BCI 控制；不能由该设备配置推断诊断敏感度或普遍 BCI 表现（Hillebrand et al., 2023, Sci. Rep.）。
+2023 年癫痫样活动研究使用 6 个双轴 Gen2.0 OPM，同时记录径向和切向磁场。该研究说明实际脑磁测量可以利用多轴传感器结构，但其临床研究目标不同于 BCI 控制；不能由该设备配置推断诊断敏感度或普遍 BCI 表现(Hillebrand et al., 2023, Sci. Rep.)。
 
 ### 多通道原型与系统验证
 
@@ -165,7 +167,7 @@ OPM 可作为 MEG 脑机接口（brain–computer interface，BCI）的磁场采
 
 ### 在线神经接口证据
 
-Wittevrongel 等（2021）的实时拼写实验包含 3 名参与者，每人拼写 5 个预定单词，采用 2 s 视觉刺激窗口。个体选择准确率为 40/43（93.02%）、38/38（100%）和 38/38（100%），摘要报告平均准确率 97.7%。事后模拟中 750 ms 的刺激窗口不能解释为实际在线实验已实现的反馈延迟。小样本及预定视觉任务限制结果外推，该实验不是患者长期使用的临床证据（Wittevrongel et al., 2021, BMC Biol.）。
+Wittevrongel 等（2021）的实时拼写实验包含 3 名参与者，每人拼写 5 个预定单词，采用 2 s 视觉刺激窗口。个体选择准确率为 40/43（93.02%）、38/38（100%）和 38/38（100%），摘要报告平均准确率 97.7%。事后模拟中 750 ms 的刺激窗口不能解释为实际在线实验已实现的反馈延迟。小样本及预定视觉任务限制结果外推，该实验不是患者长期使用的临床证据(Wittevrongel et al., 2021, BMC Biol.)。
 
 ## 安全性、可靠性与适用限制
 
@@ -183,9 +185,9 @@ Wittevrongel 等（2021）的实时拼写实验包含 3 名参与者，每人拼
 
 OPM 无需 SQUID 式超导低温制冷，但这不等于无热风险、无磁环境要求或任意附件均兼容。蒸气室工作温度、人体接触面安全限值、激光等级、长期失效率及商业产品认证应按具体型号核验。本节点未取得完整产品安全测试文件，不提供跨型号安全保证。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Tierney et al., 2019, NeuroImage) | Tim M. Tierney et al. Optically pumped magnetometers: From quantum origins to multi-channel magnetoencephalography | NeuroImage 199, 598–608 | [DOI](https://doi.org/10.1016/j.neuroimage.2019.05.063) | 专业综述；原文检索片段 | 光泵、光学读出、灵敏度与带宽及阵列条件；未完整重开全文。 |
 | (Seymour et al., 2022, NeuroImage) | Robert A. Seymour et al. Interference suppression techniques for OPM-based MEG: Opportunities and challenges | NeuroImage 247, 118834 | [DOI](https://doi.org/10.1016/j.neuroimage.2021.118834) · [PMC8803550](https://pmc.ncbi.nlm.nih.gov/articles/PMC8803550/) | 专业综述；原文检索片段 | 环境场、运动及动态范围。 |

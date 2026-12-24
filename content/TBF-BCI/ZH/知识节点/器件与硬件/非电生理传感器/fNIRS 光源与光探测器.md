@@ -1,15 +1,17 @@
 ---
 publish: true
+type: hardware
+title: "fNIRS 光源与光探测器"
+description: "功能近红外光谱的发光与光电探测器件，涵盖结构、测量原理、性能指标、接口及安全限制。"
 aliases:
   - fNIRS light sources and photodetectors
-title: fNIRS 光源与光探测器
-description: 功能近红外光谱的发光与光电探测器件，涵盖结构、测量原理、性能指标、接口及安全限制。
-created: 2026-12-18T14:40:56.995Z
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # fNIRS 光源与光探测器
 
-> **一句话介绍：** 功能近红外光谱（functional near-infrared spectroscopy，fNIRS）的光源和光探测器分别负责向组织提供测量光及接收经组织传播后返回的光信号，是光学血流动力学测量的核心硬件（Althobaiti & Al-Naib, 2020, Appl. Sci.）。
+> **一句话介绍：** 功能近红外光谱（functional near-infrared spectroscopy，fNIRS）的光源和光探测器分别负责向组织提供测量光及接收经组织传播后返回的光信号，是光学血流动力学测量的核心硬件(Althobaiti & Al-Naib, 2020, Appl. Sci.)。
 
 ## 快速理解
 
@@ -49,7 +51,7 @@ created: 2026-12-18T14:40:56.995Z
 
 ### 光学测量与电信号读取
 
-CW 系统的后续读出可以采用电荷积分与模数转换（ADC），例如 Zhao 等人的模块将光电二极管连接至集成电荷放大器和 ADC 的 DDC114。组织中光传播引起的变化与电路增益、积分时间等仪器因素必须区分（Zhao et al., 2020, Biomed. Opt. Express）。
+CW 系统的后续读出可以采用电荷积分与模数转换（ADC），例如 Zhao 等人的模块将光电二极管连接至集成电荷放大器和 ADC 的 DDC114。组织中光传播引起的变化与电路增益、积分时间等仪器因素必须区分(Zhao et al., 2020, Biomed. Opt. Express)。
 
 不同测量方式对发射及探测器件提出不同要求：
 
@@ -103,9 +105,9 @@ CW 的通道光强经修正比尔–朗伯定律（modified Beer–Lambert law�
 
 ## 与脑机接口的关系
 
-在光学脑机接口（brain–computer interface，BCI）中，这两类器件承担信号采集前端的功能。既有研究采用运动想象、心算等任务产生可区分的血流动力学响应，从光强或血红蛋白浓度变化提取特征，再由分类器输出控制或通信结果（Naseer & Hong, 2015, Front. Hum. Neurosci.）。
+在光学脑机接口（brain–computer interface，BCI）中，这两类器件承担信号采集前端的功能。既有研究采用运动想象、心算等任务产生可区分的血流动力学响应，从光强或血红蛋白浓度变化提取特征，再由分类器输出控制或通信结果(Naseer & Hong, 2015, Front. Hum. Neurosci.)。
 
-器件灵敏度及测量稳定性影响可用信号的质量，但不能单独决定任务分类准确率。血流动力学响应的时间特性、全身生理干扰及任务设计仍会限制 BCI 的表现；提高仪器采样率也不意味着消除了生理响应延迟（Naseer & Hong, 2015, Front. Hum. Neurosci.）。
+器件灵敏度及测量稳定性影响可用信号的质量，但不能单独决定任务分类准确率。血流动力学响应的时间特性、全身生理干扰及任务设计仍会限制 BCI 的表现；提高仪器采样率也不意味着消除了生理响应延迟(Naseer & Hong, 2015, Front. Hum. Neurosci.)。
 
 ## 性能验证与研究证据
 
@@ -121,21 +123,21 @@ Zhao 等（2020）使用 12 个模块构成包含 24 个发射位置及 48 个�
 
 | 风险或限制 | 机制与适用边界 |
 | --- | --- |
-| 光照与皮肤升温 | 光吸收及贴肤 LED 半导体结产生的传导热均需纳入评估。既有实验支持传导热可能是重要热源，但不能将某一实验的温升或功率当作通用安全阈值（Bozkurt & Onaral, 2004, Biomed. Eng. Online）。 |
+| 光照与皮肤升温 | 光吸收及贴肤 LED 半导体结产生的传导热均需纳入评估。既有实验支持传导热可能是重要热源，但不能将某一实验的温升或功率当作通用安全阈值(Bozkurt & Onaral, 2004, Biomed. Eng. Online)。 |
 | 眼部暴露 | 近红外光可能不可见，激光尤其需要防止意外眼部照射；应依据设备说明及适用光安全规范操作（SfNIRS, 2026查阅, CW Systems）。 |
 | 探头接触压力 | 贴肤固定需兼顾光学接触与舒适性，长时使用和脆弱皮肤需特别评估（SfNIRS, 2026查阅, CW Systems）。 |
 | 弱光和饱和 | 较长源探距离通常导致接收光减弱，而短距离或强环境光可能导致饱和；应结合实际读出条件检查（Zhao et al., 2020, Biomed. Opt. Express；SfNIRS, 2026查阅, CW Systems）。 |
-| 生理及运动干扰 | 光学耦合变化、头皮血流和其他系统性生理变化均可干扰脑源信号解释；短距离通道可辅助估计浅表成分，但不保证完全去除干扰（Naseer & Hong, 2015, Front. Hum. Neurosci.）。 |
+| 生理及运动干扰 | 光学耦合变化、头皮血流和其他系统性生理变化均可干扰脑源信号解释；短距离通道可辅助估计浅表成分，但不保证完全去除干扰(Naseer & Hong, 2015, Front. Hum. Neurosci.)。 |
 
 ### 安全标准的适用范围
 
-IEC 80601-2-71:2025 是针对其定义范围内功能近红外光谱医用电气设备的基本安全与基本性能专用标准，取代 2015 年第一版。官方公开范围明确排除 FD 与 TD 功能近红外设备、组织血氧仪及若干非脑组织测量用途（IEC, 2025, IEC 80601-2-71）。
+IEC 80601-2-71:2025 是针对其定义范围内功能近红外光谱医用电气设备的基本安全与基本性能专用标准，取代 2015 年第一版。官方公开范围明确排除 FD 与 TD 功能近红外设备、组织血氧仪及若干非脑组织测量用途(IEC, 2025, IEC 80601-2-71)。
 
 本节点仅依据官方公开范围说明核验标准身份及适用对象，未取得付费标准全文，因此不列出具体暴露限值、温升合格判据或符合性测试程序。任何具体硬件是否满足安全要求均需依据其实际配置和测试资料判断。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Althobaiti & Al-Naib, 2020, Appl. Sci.) | Murad Althobaiti, Ibraheem Al-Naib. Recent Developments in Instrumentation of Functional Near-Infrared Spectroscopy Systems | Applied Sciences, 10(18), 6522 | [DOI](https://doi.org/10.3390/app10186522) | 仪器综述；核验网页正文 | 第 2–5 节；器件类别和 CW、FD、TD 测量原理，不作为当前商业型号规格证明。 |
 | (SfNIRS, 2026查阅, CW Systems) | Society for Functional Near Infrared Spectroscopy. Continuous-Wave fNIRS Systems | Introduction to fNIRS，在线课程；网页未明确标示出版年份，2026 年查阅 | [学会课程](https://fnirs.org/courses/introduction-to-fnirs/lessons/continuous-wave-fnirs-systems/) | 专业学会教学资料；核验网页正文 | 第 3–8 节；光源、探测器、编码、接口及安全；类别描述不代替型号数据手册。 |

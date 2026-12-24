@@ -1,10 +1,12 @@
 ---
 publish: true
+type: system
+title: "BrainFlow 神经数据接口"
+description: "BrainFlow 是面向生物信号采集、解析与分析的开源软件库，通过统一设备接口、标准化数据访问及独立的信号处理和模型推理模块支持脑机接口应用开发。"
 aliases:
   - BrainFlow
-title: BrainFlow 神经数据接口
-description: BrainFlow 是面向生物信号采集、解析与分析的开源软件库，通过统一设备接口、标准化数据访问及独立的信号处理和模型推理模块支持脑机接口应用开发。
-created: 2026-12-18T14:40:57.467Z
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # BrainFlow 神经数据接口
@@ -184,11 +186,11 @@ MIT 许可证包含无担保条款；本轮未核验独立网络安全审计、�
 
 建议复现研究时保留 BrainFlow 版本及源码修订号、编程语言与运行环境、设备型号及固件、连接参数、通道与参考设置、实际采样率、预设、缓冲区容量、数据读取方式、时间同步方案和后续处理参数。上述记录用于辨别配置差异，不构成已执行的复现实验。
 
-## 参考资料
+## 关键文献与资料
 
 在线资料均核验于 2026-12-07。`stable` 文档属于动态更新资料；引注中的核验年份为访问年份而非首次发布时间。开发方说明用于支持软件能力及配置，独立研究用于支持实际应用事实，两者不互相替代。
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (BrainFlow, 5.24.0, PyPI) | BrainFlow / Andrey Parfenov. brainflow 5.24.0 | PyPI，2026-11-08 | [固定版本页](https://pypi.org/project/brainflow/5.24.0/) | 官方包发布元数据及项目说明 | 软件定位、C/C++ 实现、版本及许可描述；不证明所有绑定或设备性能 |
 | (BrainFlow, 2018, MIT License) | Andrey Parfenov / BrainFlow. MIT License | 官方许可证；版权年份 2018 | [许可证](https://brainflow.readthedocs.io/en/stable/License.html) | 正式许可文本 | 开源许可及无担保条款；版权年份不等于首次发布日 |

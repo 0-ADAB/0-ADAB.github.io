@@ -1,11 +1,13 @@
 ---
 publish: true
+type: system
+title: "g.tec intendiX 拼写系统"
+description: "奥地利 g.tec 开发的非侵入式 P300 脑机接口拼写系统，通过头皮脑电采集、视觉字符矩阵刺激和个体化分类实现字符选择及辅助通信。"
 aliases:
   - intendiX
   - intendiX-SPELLER
-title: g.tec intendiX 拼写系统
-description: 奥地利 g.tec 开发的非侵入式 P300 脑机接口拼写系统，通过头皮脑电采集、视觉字符矩阵刺激和个体化分类实现字符选择及辅助通信。
-created: 2026-12-18T14:40:57.498Z
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # g.tec intendiX 拼写系统
@@ -167,11 +169,11 @@ Guger 等在开放办公环境中测试了 23 名健康成人（22–60 岁，6 
 
 上述资料能够支持对历史实验配置的理解和部分方法复现，但本轮未取得 intendiX 专有软件源代码、原始分类器权重、研究原始 EEG 数据或完整刺激程序。建议复现时记录实际软件版本、电极及放大器型号、通道布局、采样率、矩阵布局、闪烁时序、训练策略、在线错误纠正方式及真实字符选择时长。未实际执行复现实验。
 
-## 参考资料
+## 关键文献与资料
 
 在线资料核验日期：2026-12-07。厂商发布材料用于支持身份、历史上市及功能声明；论文用于支持其实际研究条件和结果。厂商参与的研究不视为完全独立的产品验证。
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (g.tec, 2009, Launch Announcement) | g.tec medical engineering GmbH. 2009. intendiX - Communication by Thoughts: First Patient-Ready System on the Market | CNW，2009-11-09 | [原始厂商新闻稿](https://www.newswire.ca/news-releases/intendix---communication-by-thoughts-first-patient-ready-system-on-themarket-538877601.html) | 厂商发布公告；全文 | 历史上市、设计目标、租赁及输出功能；不验证监管状态与当前在售情况 |
 | (g.tec, 2012, SOCI Announcement) | g.tec Guger Technologies OG. 2012. “intendiX-SOCI”: g.tec Introduces Mind-controlled Computer Gaming at CeBIT2012 | CNW，2012-03-05 | [原始厂商新闻稿](https://www.newswire.ca/news-releases/intendix-soci-gtec-introduces-mind-controlled-computer-gaming-at-cebit2012-509747061.html) | 厂商发布公告；全文 | 区分 SPELLER 与 SOCI；SOCI 在公告中属于预发布，不能证明后续正式上市 |

@@ -236,6 +236,6 @@ Statistical results, evidence grades, effect sizes, or clinical importance of an
 
 The above are candidate dependencies; actual nodes have not been verified. Further reading directions: R-05, R-14, R-21, R-26, R-31, R-33, R-34, R-35; P-01, P-02, P-04, P-09. Candidate navigation entry: N/E01.
 
-## References
+## 关键文献与资料
 
 Editorial basis: R-32 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; _BCI Knowledge Curation Construction Agent Prompt v1.0_. The above files support only editorial scope and conventions and are not scientific or statistical result evidence. Reviewed Foundation main text, original studies, and evidence-admission rules have not been obtained, so no scientific citations or reference table are generated for now.

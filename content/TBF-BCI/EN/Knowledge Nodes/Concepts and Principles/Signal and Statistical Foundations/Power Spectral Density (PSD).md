@@ -227,9 +227,9 @@ These lines of evidence fall into three layers: theory (inconsistency of the per
 
 The following topics are directly related to this page, but the knowledge base currently has only empty templates or has not yet been built, and they are listed as pending construction: signal-to-noise ratio (SNR), signal stationarity and nonstationarity, event-related desynchronization/synchronization (ERD/ERS), coherence and phase synchronization, cross-spectrum, spectral parameterization (1/f and peak fitting), and implementation of multitaper spectral estimation.
 
-## References
+## 关键文献与资料
 
-| In-text Citation | Author/Institution, Year, and Title | Journal/Publication Information | DOI/Stable Link | Source Type | Main Support and Limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Schuster, 1898, Terr Magn) | Schuster A. On the investigation of hidden periodicities with application to a supposed 26 day period of meteorological phenomena. | Terrestrial Magnetism. 1898;3(1):13-41. | https://doi.org/10.1029/TM003i001p00013 | Original theoretical literature | Crossref metadata verified. Support: historical origin of the periodogram method. Limitation: does not contain modern bias–variance analysis; this page uses it only for methodological provenance. |
 | (Wiener, 1930, Acta Math) | Wiener N. Generalized harmonic analysis. | Acta Mathematica. 1930;55:117-258. | https://doi.org/10.1007/BF02546511 | Original theoretical literature | Crossref metadata verified. Support: generalized harmonic analysis framework, one theoretical source for the PSD–autocorrelation relationship. Limitation: mathematical literature, does not address finite-sample estimation. |

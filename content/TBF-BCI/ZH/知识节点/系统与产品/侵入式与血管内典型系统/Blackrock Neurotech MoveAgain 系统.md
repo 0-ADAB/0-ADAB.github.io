@@ -1,11 +1,13 @@
 ---
 publish: true
+type: system
+title: "Blackrock Neurotech MoveAgain 系统"
+description: "Blackrock Neurotech 面向瘫痪人群开发的、以犹他电极阵列为核心的植入式脑机接口系统；介绍其公开设计、相关人体研究的证据边界及美国监管状态。"
 aliases:
-  - MoveAgain
-  - MoveAgain Brain Computer Interface (BCI) System
-title: Blackrock Neurotech MoveAgain 系统
-description: Blackrock Neurotech 面向瘫痪人群开发的、以犹他电极阵列为核心的植入式脑机接口系统；介绍其公开设计、相关人体研究的证据边界及美国监管状态。
-created: 2026-12-18T14:40:57.100Z
+  - "MoveAgain"
+  - "MoveAgain Brain Computer Interface (BCI) System"
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Blackrock Neurotech MoveAgain 系统
@@ -160,9 +162,9 @@ Rubin 等人对 BrainGate 可行性研究的中期安全性进行分析。研究
 
 上述各项为尚待核验的产品级信息，不是已发生的 MoveAgain 故障或不良事件。FDA 2021 年针对植入式脑机接口的指导文件提出了非临床测试及临床研究设计方面的建议；该文件属于通用监管指导，并不是针对 MoveAgain 的测试结论。(FDA, 2021, Implanted BCI Guidance)
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Blackrock Neurotech, 2021, MoveAgain 公告) | Blackrock Neurotech. 2021. Blackrock Neurotech’s MoveAgain Brain-Computer Interface System Receives Breakthrough Device Designation from the FDA. | 厂商官网新闻稿，2021-11-16 | [官方公告](https://blackrockneurotech.com/insights/blackrock-neurotechs-moveagain-brain-computer-interface-system-receives-breakthrough-device-designation-from-the-fda/) | 开发方正式公告；全文 | 系统名称、目标用途、功能级架构、突破性器械认定的厂商披露；未提供完整产品验证数据。参见公告正文及脚注 1。 |
 | (Blackrock Neurotech, 无日期, Our Tech) | Blackrock Neurotech. Our Tech. | 厂商官网技术页面；核验于 2026-12-07 | [Our Tech](https://blackrockneurotech.com/our-tech/) | 开发方技术介绍；网页正文 | Featured technology / The Utah Array 段落明确产品核心电极和开发定位；其他生态产品并非 MoveAgain 已确认组件。 |

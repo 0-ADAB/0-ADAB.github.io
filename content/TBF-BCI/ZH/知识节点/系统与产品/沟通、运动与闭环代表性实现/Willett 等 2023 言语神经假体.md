@@ -190,9 +190,9 @@ $$
 
 以下主题与本页直接相关，但知识库中目前仅有空模板或尚未建设，列为待建设：[[TBF-BCI/ZH/知识节点/器件与硬件/植入与血管内器件/Utah 微电极阵列|Utah 微电极阵列]]、[[TBF-BCI/ZH/知识节点/方法与技术/深度学习与序列解码/语言模型辅助神经言语解码|语言模型辅助神经言语解码]]、皮层内细胞外记录、语音合成与声码器、[[TBF-BCI/ZH/知识节点/概念与原理/信号与统计基础/信号平稳性与非平稳性|信号平稳性与非平稳性]]、跨会话与跨被试解码。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Willett et al., 2023, Nature) | Willett FR, Kunz EM, Fan C, Avansino DT, Wilson GH, Choi EY, Kamdar F, Glasser MF, Hochberg LR, Druckmann S, Shenoy KV, Henderson JM. A high-performance speech neuroprosthesis. | Nature. 2023;620(7976):1031-1036；2023-08-23 在线发表；PMID 37612500；PMCID PMC10468393；CC BY 4.0. | https://doi.org/10.1038/s41586-023-06377-x；https://pmc.ncbi.nlm.nih.gov/articles/PMC10468393/ | 原始研究（单例临床研究） | 核验 PMC 开放全文的摘要、正文、Table 1、图注与数据／代码声明。支持：系统架构、训练与在线流程、在线／离线性能、神经表征与作者自述限制。限制：单例、单一病因与语言；未取得补充方法全部细节，未独立复现；不良事件与长期安全性未完整核对。 |
 | (Willett et al., 2023, bioRxiv) | Willett FR, Kunz EM, Fan C, Avansino DT, et al. A high-performance speech neuroprosthesis. | bioRxiv 预印本；2023-01-21；后续正式发表于 Nature 2023。 | https://doi.org/10.1101/2023.01.21.524489 | 预印本 | Crossref 关系与题录核验。支持：版本演进与预印本入口。限制：预印本内容可能与出版版不同；本页性能数值以 Nature／PMC 版为准，未逐段比对两版差异。 |

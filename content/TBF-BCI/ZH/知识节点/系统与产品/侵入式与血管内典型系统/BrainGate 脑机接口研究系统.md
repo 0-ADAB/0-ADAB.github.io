@@ -319,9 +319,9 @@ BrainGate 并无本轮可核验的统一产品版本发布表。以下以已发�
 
 本节点优先采用已正式发表的代表性证据，不追求穷尽 BrainGate 全部论文、算法迭代及预印本。2026 年 Brain2voice 2.0 等预印本未作为已完成临床功能的证据纳入。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (BrainGate, 无日期, Clinical Trials) | BrainGate. Clinical Trials. | 研究团队官方网站；核验于 2026-12-07 | [官方研究页面](https://www.braingate.org/clinical-trials/) | 正式研究机构说明；网页正文 | BrainGate2 系统身份、可行性目标及参与机构；不是上市许可或有效性报告 |
 | (UC Davis, 2026, BrainGate2 招募记录) | University of California, Davis. BrainGate2: Feasibility Study of an Intracortical Neural Interface System for Persons With Tetraplegia. | NCT00912041；页面标注 2026 年 5 月更新 | [UC Davis 招募记录](https://clinicaltrials.ucdavis.edu/trial/NCT00912041)；[临床登记入口](https://clinicaltrials.gov/study/NCT00912041) | 研究机构临床招募记录；网页正文 | Summary、Eligibility、Details：目的、计划及招募状态；未核验注册平台完整历史版本 |

@@ -1,14 +1,17 @@
 ---
 publish: true
-aliases:
-  - Information entropy
-  - Shannon entropy
-  - Mutual information
-  - MI
-  - information entropy
+type: concept
 title: Information Entropy and Mutual Information
 description: Quantitative descriptions of uncertainty, conditional uncertainty, and statistical dependence of random variables in information theory, covering Shannon entropy, KL divergence, mutual information, finite-sample estimation, and BCI information transfer rate.
-created: 2026-12-18T17:35:43.609Z
+aliases:
+- Information entropy
+- Shannon entropy
+- Mutual information
+- MI
+- Shannon entropy
+- information entropy
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Information Entropy and Mutual Information
@@ -250,9 +253,9 @@ Basis: (Polyanskiy & Wu, 2016, MIT 6.441; Paninski, 2003, Neural Comput.; Thomps
 
 Autocorrelation and cross-correlation, coherence: second-order statistical dependence; covariate shift and concept drift: probability distributions changing with domain and time; bias-variance trade-off: estimation error and finite samples. Formal node paths for topics such as information transfer rate, entropy estimation, and neural coding remain to be verified.
 
-## References
+## 关键文献与资料
 
-| In-text Citation | Author/Institution, Year, and Title | Journal/Publication Information | DOI/Stable Link | Source Type | Main Support and Limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Shannon, 1948, Bell Syst. Tech. J. | Shannon CE. A Mathematical Theory of Communication | 27:379–423, 623–656 | https://doi.org/10.1002/j.1538-7305.1948.tb01338.x | Foundational theory paper; publication identity verified | Historical source of information theory; the DOI of the second part is https://doi.org/10.1002/j.1538-7305.1948.tb00917.x. |
 | Polyanskiy & Wu, 2016, MIT 6.441 | Polyanskiy Y, Wu Y. Information Theory lecture notes | MIT OpenCourseWare, 2016, Ch. 1–5 | https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/pages/lecture-notes/ | University course; chapter directory verified, basic identities are standard mathematical formulations | Entropy, divergence, mutual information, data processing, Fano's inequality, and information rate; not a neuroscience study. |

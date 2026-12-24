@@ -1,11 +1,8 @@
 ---
 publish: true
-type: group_overview
-title: "节律与频带"
-description: "围绕神经振荡的频带划分及事件相关去同步与同步两类信号变化组织知识。"
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: 节律与频带
+description: 围绕神经振荡的频带划分及事件相关去同步与同步两类信号变化组织知识。
+created: 2026-12-18T14:40:54.877Z
 ---
 
 # 节律与频带

@@ -259,9 +259,9 @@ SCI 患者的训练还应结合其损伤相关自主神经及其他并发症风�
 
 本节点不提供电极贴放、刺激幅度、脉宽或频率的个人治疗处方，亦不支持脱离专业评估自行实施人体刺激。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Osuagwu et al., 2016, J Neural Eng) | Bethel C. A. Osuagwu, Leslie Wallace, Matthew Fraser, Aleksandra Vuckovic (2016). Rehabilitation of hand in subacute tetraplegic patients based on brain computer interface and functional electrical stimulation: a randomised pilot study. | Journal of Neural Engineering 13(6), 065002 | [DOI](https://doi.org/10.1088/1741-2560/13/6/065002)；[格拉斯哥大学机构库](https://eprints.gla.ac.uk/128112/) | 人体随机探索性试验 | 核验机构库原始摘要及出版记录；12 人，20 次训练，神经生理及肌力结果；完整组间统计和随访未核验。 |
 | (Biasiucci et al., 2018, Nat Commun) | Andrea Biasiucci et al. (2018). Brain-actuated functional electrical stimulation elicits lasting arm motor recovery after stroke. | Nature Communications 9, 2421 | [DOI](https://doi.org/10.1038/s41467-018-04673-z)；[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6010454/) | 人体双盲假反馈对照原始研究 | 核验 Results、Discussion、Methods 及相关图表文字；27 人，主要功能结局、随访及安全性；保留原文的序贯和平衡分配限制。 |
