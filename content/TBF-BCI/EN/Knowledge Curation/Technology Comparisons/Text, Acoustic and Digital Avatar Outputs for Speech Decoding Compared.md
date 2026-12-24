@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Text, Acoustic and Digital Avatar Outputs for Speech Decoding Compared
-description: Distinguishes the actual validation conditions and functional boundaries of text, acoustic, and digital avatar outputs around speech-related neural information, output targets, training supervision, sequence models, language priors, and end-to-end evaluation; currently a structural review draft.
-created: 2026-12-19T06:26:15.926Z
+type: technical_comparison
+title: "Text, Acoustic and Digital Avatar Outputs for Speech Decoding Compared"
+description: "Distinguishes the actual validation conditions and functional boundaries of text, acoustic, and digital avatar outputs around speech-related neural information, output targets, training supervision, sequence models, language priors, and end-to-end evaluation; currently a structural review draft."
+aliases: []
+review_status: draft
+agent: GPT-6.2
 ---
 
 # Text, Acoustic and Digital Avatar Outputs for Speech Decoding Compared
@@ -227,7 +230,7 @@ Further verification may cover C-026 speech production and language networks, C-
 
 Related navigation topics are N/A01, N/S4, and N/S5; related curation notes are R-03, R-22, R-23, P-02, and D-19. The above is the candidate sourcing and reading scope; actual files, review status, and sources have not yet been confirmed, and no formal Obsidian wikilinks are established.
 
-## References
+## 关键文献与资料
 
 This round has not obtained original scientific materials supporting speech neural representation, model architecture, text and speech performance, digital avatar evaluation, or clinical results, so no table of scientific references is listed for now.
 

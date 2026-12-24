@@ -231,9 +231,9 @@ The following are questions that the evidence in this round cannot adequately an
 - How should the effects of progressive disease, spontaneous recovery, withdrawal, and death be handled in interpreting functional outcomes?
 - Do different BCI uses require their own core outcome sets, and how can cross-device comparability be validated?
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (WHO, 2001, ICF) | World Health Organization. International Classification of Functioning, Disability and Health | 2001, WHA54.21 | [Official introduction](https://www.who.int/classifications/international-classification-of-functioning-disability-and-health); [Original text](https://iris.who.int/handle/10665/42407) | International classification framework | Official introduction and excerpts of the original index; capacity, performance, and environmental factors |
 | (Dohle et al., 2025, Adv Sci) | Dohle E, Swanson E, Jovanovic L, et al. Toward the Clinical Translation of Implantable Brain–Computer Interfaces for Motor Impairment: Research Trends and Outcome Measures | Advanced Science 12(32), e01912 | https://doi.org/10.1002/advs.202501912 | Systematic review | Abstract and main text Sections 3.7–3.8, 4.7; outcome reporting and candidate tools |

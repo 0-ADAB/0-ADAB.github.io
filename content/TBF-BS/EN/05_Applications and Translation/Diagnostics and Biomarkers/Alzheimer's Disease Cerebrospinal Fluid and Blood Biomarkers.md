@@ -1,17 +1,22 @@
 ---
 publish: true
+type: application
+title: "Alzheimer's Disease Cerebrospinal Fluid and Blood Biomarkers"
+axis: Applications and Translation
+category: "Diagnostics and Biomarkers"
+core: false
+description: "Assessing Alzheimer's disease-related pathology via amyloid, phosphorylated tau, and auxiliary neural injury indicators in CSF and plasma; diagnostic performance, clinical use, and regulatory status must be judged separately for each method and patient population."
 aliases:
   - Alzheimer's Disease Fluid Biomarkers
   - Alzheimer's Disease Blood Biomarkers
   - AD CSF Biomarkers
   - Alzheimer's disease fluid biomarkers
   - CSF and blood biomarkers of Alzheimer's disease
-title: Alzheimer's Disease Cerebrospinal Fluid and Blood Biomarkers
-description: Assessing Alzheimer's disease-related pathology via amyloid, phosphorylated tau, and auxiliary neural injury indicators in CSF and plasma; diagnostic performance, clinical use, and regulatory status must be judged separately for each method and patient population.
-created: 2026-11-29T04:47:53.476Z
 tags:
   - Type/Application
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Alzheimer's Disease Cerebrospinal Fluid and Blood Biomarkers
@@ -215,7 +220,7 @@ In particular, distinguish the **2024 AA biological disease framework** from the
 | Candidate node | Suggested association direction | Link status |
 | --- | --- | --- |
 
-## References
+## 关键文献与资料
 
 ### Key Literature and Sources
 

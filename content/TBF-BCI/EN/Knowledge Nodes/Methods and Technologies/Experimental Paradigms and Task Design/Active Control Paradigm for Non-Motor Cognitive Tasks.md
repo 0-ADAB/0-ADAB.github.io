@@ -640,9 +640,9 @@ The study developed an fNIRS framework for online binary-decision decoding, in w
 
 The above boundaries are organized from studies of classic mental-task classification, long-term online control, individualized screening, and clinically relevant data (Keirn & Aunon, 1990, IEEE TBME; Faradji et al., 2009, J Neurosci Methods; Friedrich et al., 2013, Clin Neurophysiol, Long-term; Friedrich et al., 2013, PLoS One; Scherer et al., 2015, PLoS One). The mathematical definitions, log structures, and comparison matrices are explicitly marked reproductions of design considerations, not unverified scientific findings or universally optimal parameters. A validation protocol specifically for Chinese-language tasks, the full text of all historical studies, and the raw data have not yet been obtained and remain within the scope of subsequent review.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Keirn & Aunon, 1990, IEEE TBME) | Z. A. Keirn & J. I. Aunon. A new mode of communication between man and his surroundings | IEEE Trans Biomed Eng 37:1209–1214 | [DOI](https://doi.org/10.1109/10.64464); [PubMed](https://pubmed.ncbi.nlm.nih.gov/2149711/) | Foundational human study | Formal abstract: pairwise classification of five mental tasks; task details drawn from the later data study, original split not verified. |
 | (Millán et al., 2004, IEEE TBME) | José del R. Millán, Frédéric Renkens, Josep Mouriño & Wulfram Gerstner. Noninvasive brain-actuated control of a mobile robot by human EEG | IEEE Trans Biomed Eng 51:1026–1033 | [DOI](https://doi.org/10.1109/TBME.2004.827086) | Original human online-control study | Abstract: robot control by 2 participants and performance ratio relative to manual control; not classification accuracy. |

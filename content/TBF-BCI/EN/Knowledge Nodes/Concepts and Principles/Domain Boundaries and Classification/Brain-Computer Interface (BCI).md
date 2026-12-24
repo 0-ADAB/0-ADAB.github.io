@@ -90,9 +90,9 @@ Three further uncertainties remain: **comparability of performance figures**—p
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/Levels of Research Evidence and Bias|Levels of Research Evidence and Bias]]: general framework for grading evidence.
 - [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Non-invasive Electrophysiological Devices/H-001 EEG Electrode Types (Wet, Dry, Semi-Dry, Active, Passive, Capacitive, Ear-EEG, Flexible)|H-001 EEG Electrode Types (Wet, Dry, Semi-Dry, Active, Passive, Capacitive, Ear-EEG, Flexible)]]: device basis for non-invasive signal acquisition.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/Institution, Year, and Title | Journal/Publication Information | DOI/Permanent Link | Source Type | Main Support and Limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Vidal, 1973, Annu Rev Biophys Bioeng) | Vidal JJ, 1973, Toward direct brain-computer communication | Annu Rev Biophys Bioeng, 2: 157–180 | 10.1146/annurev.bb.02.060173.001105 | Journal review (historical primary document) | Supports the introduction of the BCI term and the problem domain of "direct brain-computer communication"; bibliographic-level verification only (PMID 4583653; no abstract in PubMed), full text not obtained, so specific system parameters are not cited |
 | (Wolpaw et al., 2002, Clin Neurophysiol) | Wolpaw JR, Birbaumer N, McFarland DJ, Pfurtscheller G, Vaughan TM, 2002, Brain–computer interfaces for communication and control | Clin Neurophysiol, 113(6): 767–791 | 10.1016/S1388-2457(02)00057-3 | Journal review (definitional paper) | Supports the classic definition, applicable populations, signal types, "user–system mutual adaptation," and the 10–25 bits/min ceiling; abstract-level verification only (PMID 12048038), full text not obtained |

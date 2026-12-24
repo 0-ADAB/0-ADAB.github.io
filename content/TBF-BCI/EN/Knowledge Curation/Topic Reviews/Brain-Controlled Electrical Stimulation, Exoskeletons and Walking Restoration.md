@@ -248,6 +248,6 @@ Reviewed foundational main text and original studies are currently lacking, so s
 
 The above are candidate dependencies; actual node files and review status have not been confirmed. Further reading directions: R-07, R-12, R-13, R-14, R-15, R-17, R-19, R-24, R-26, R-27, R-35; D-15, D-16, D-18, D-20; P-05, P-06, P-08, P-09, P-10. Candidate navigation entries N/A02 and N/A03.
 
-## References
+## 关键文献与资料
 
 Editorial basis: R-25 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_ and related candidate nodes; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; _BCI Knowledge Curation Construction Agent Prompt v1.0_. The above materials serve only to determine scope and production conventions and do not constitute medical, scientific, or device-safety evidence. Reviewed Foundation main text and original studies have not been obtained, so no scientific citations or reference table are established for now.

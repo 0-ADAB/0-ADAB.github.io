@@ -269,9 +269,9 @@ For continual-learning systems, at a minimum the basis for updating, model versi
 - Can monitoring indicators prospectively identify genuine functional decline requiring recalibration while reducing unnecessary interruptions?
 - How can functional continuity and appropriate handoff be verified when recalibration fails, a device malfunctions, or the disease course changes?
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/organization, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Swanson et al., 2026, J Neural Eng) | Swanson E, Dohle E, Bashford L, et al. Recalibration of implantable brain–computer interfaces to enable long-term independent use–a systematic review | Journal of Neural Engineering 23(3), 031004; 2026-06-23 | https://doi.org/10.1088/1741-2552/ae7694 | Systematic review | Official PubMed record, publisher §3.2, 3.4–3.8, 4.4; study-level denominators and reporting gaps |
 | (Jarosiewicz et al., 2015, Sci Transl Med) | Jarosiewicz B, Sarma AA, Bacher D, et al. Virtual typing by people with tetraplegia using a self-calibrating intracortical brain-computer interface | Science Translational Medicine 7(313), 313ra179 | https://doi.org/10.1126/scitranslmed.aac7328 | Human online BCI study | PubMed abstract and PMC Discussion; self-paced typing and self-calibration on/off comparison |

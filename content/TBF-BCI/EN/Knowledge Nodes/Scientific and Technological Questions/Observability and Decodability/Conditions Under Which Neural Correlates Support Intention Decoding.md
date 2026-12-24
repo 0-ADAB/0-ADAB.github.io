@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Under What Conditions Do Neural Correlates Support Intention Decoding?
-description: Organizing the statistical association, independent prediction, functional specificity, and voluntary-control evidence between neural activity and intention; explaining the requirements for intention labels, timing conditions, confound control, and generalization validation; and distinguishing intention decoding from causal-mechanism explanation.
-created: 2026-12-19T06:26:15.740Z
+type: question
+title: "Under What Conditions Do Neural Correlates Support Intention Decoding?"
+description: "Organizing the statistical association, independent prediction, functional specificity, and voluntary-control evidence between neural activity and intention; explaining the requirements for intention labels, timing conditions, confound control, and generalization validation; and distinguishing intention decoding from causal-mechanism explanation."
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Under What Conditions Do Neural Correlates Support Intention Decoding?
@@ -371,11 +374,11 @@ Based on the evidence included in this node, the following specific questions ca
 
 The above are the answer boundaries of the evidence included in this node, not an assertion that the research field lacks relevant studies. This round did not specifically verify neural-stimulation causal studies, open-set intention recognition, long-term self-triggering, or the full body of inner-speech decoding research, and does not on that basis deny the evidence they may have obtained.
 
-## References
+## 关键文献与资料
 
 Verification date: 2026-12-07. The following entries are cited by formal publication year. Sources for which only an abstract, figure caption, or searchable text excerpt was obtained are not considered to have been fully verified in full text.
 
-| In-text citation | Author/body, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Haynes et al., 2007, Curr Biol) | Haynes JD, Sakai K, Rees G, Gilbert S, Frith C, Passingham RE. (2007). Reading hidden intentions in the human brain. | Current Biology, 17(4), 323–328. | [DOI](https://doi.org/10.1016/j.cub.2006.11.072); [PubMed](https://pubmed.ncbi.nlm.nih.gov/17291759/) | Original human study | Formal abstract verified: self-chosen two tasks, delayed maintenance, and pre-execution decoding; sample size, scanning parameters, and accuracy not fully verified. |
 | (Aflalo et al., 2015, Science) | Aflalo T, Kellis S, Klaes C, Lee B, Shi Y, Pejsa K, Shanfield K, Hayes-Jackson S, Aisen M, Heck C, Liu C, Andersen RA. (2015). Decoding motor imagery from the posterior parietal cortex of a tetraplegic human. | Science, 348(6237), 906–910. | [DOI](https://doi.org/10.1126/science.aaa5417); [CaltechAUTHORS](https://authors.library.caltech.edu/records/ww312-r5r29); [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4896830/) | Original human implant study | Institutional formal abstract, bibliographic information, and PMC text excerpts verified: single-person PPC motor imagery, goal and trajectory decoding, external device control; full-text revisit restricted. |

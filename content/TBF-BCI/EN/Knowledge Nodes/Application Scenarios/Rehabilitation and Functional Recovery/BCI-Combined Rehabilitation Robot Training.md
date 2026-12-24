@@ -246,9 +246,9 @@ The evidence uncertainty of investigational interventions, alternative rehabilit
 
 This node does not provide individualized training prescriptions or robot control parameters.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Ramos-Murguialday et al., 2013, Ann Neurol) | Ander Ramos-Murguialday et al. (2013). Brain-machine interface in chronic stroke rehabilitation: a controlled study. | Annals of Neurology 74(1), 100–108 | [DOI](https://doi.org/10.1002/ana.23879)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/23494615/) | Human randomized double-blind sham-feedback controlled study | Original abstract and Figure 1 caption; contingent feedback and modified cFMA results, full text not fully verified. |
 | (Ramos-Murguialday et al., 2019, Neurorehabil Neural Repair) | Ander Ramos-Murguialday et al. (2019). Brain-Machine Interface in Chronic Stroke: Randomized Trial Long-Term Follow-up. | Neurorehabilitation and Neural Repair, 2019 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/30722727/)；[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6420378/) | Follow-up of original randomized trial | Original abstract public excerpt; 28 people completed follow-up, overlapping with the 2013 cohort, not an independent randomized trial. |

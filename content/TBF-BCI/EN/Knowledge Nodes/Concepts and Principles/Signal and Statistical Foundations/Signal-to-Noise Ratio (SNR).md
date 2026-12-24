@@ -104,9 +104,9 @@ Two integrated judgments:
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Probability Distributions and Bayesian Inference|Probability Distributions and Bayesian Inference]]: Probabilistic models of noise and quantification of uncertainty.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Effect Size and Confidence Interval|Effect Size and Confidence Interval]]: SNR determines the upper limit of precision for single-trial estimation.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Shannon, 1948, Bell Syst Tech J) | Shannon, C. E. — A Mathematical Theory of Communication | Bell System Technical Journal, 1948, 27(3): 379–423 | 10.1002/j.1538-7305.1948.tb01338.x | Foundational theoretical paper | Supports the power-ratio convention and C = B·log₂(1+SNR); communication theory context, not BCI empirical evidence |
 | (Welch, 1967, IEEE Trans Audio Electroacoust) | Welch, P. D. — The use of fast Fourier transform for the estimation of power spectra: A method based on time averaging over short, modified periodograms | IEEE Transactions on Audio and Electroacoustics, 1967, 15(2): 70–73 | 10.1109/TAU.1967.1161901 | Original methodological paper | Supports the segment–average–resolution trade-off in spectral estimation; does not involve EEG-specific conventions |

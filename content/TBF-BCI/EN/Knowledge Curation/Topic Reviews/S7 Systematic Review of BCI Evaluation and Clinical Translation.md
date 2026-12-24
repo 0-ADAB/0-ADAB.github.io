@@ -212,6 +212,6 @@ Specific metric definitions, formulas, original studies, clinical results, and l
 
 Formal text and review records for the above dependencies have not been obtained. Further reading directions: R-07, R-15, R-21, R-26, R-32, R-33, R-35; D-18, D-19, D-20; P-09. Candidate navigation entries N/S7, N/E01, N/E02, and N/E05.
 
-## References
+## 关键文献与资料
 
 Editorial basis: R-14, N/S7, and related candidate nodes of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; _BCI Knowledge Curation Construction Agent Prompt v1.0_. The above materials do not constitute scientific, clinical, or regulatory evidence. Reviewed Foundation text and original materials have not been obtained, so no scientific citations or reference table are established.

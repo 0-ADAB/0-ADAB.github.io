@@ -361,9 +361,9 @@ MDM 输出是针对预先定义类别的统计预测，可在 BCI 中用于选�
 
 本节点所纳入的证据支持特定 EEG 分类任务的技术可行性，不足以单独证明长期独立使用、临床功能改善或任意跨域场景下的稳定性能。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Barachant et al., 2012, IEEE TBME) | Barachant A, Bonnet S, Congedo M, Jutten C. 2012. Multiclass Brain-Computer Interface Classification by Riemannian Geometry | IEEE Trans Biomed Eng, 59(4), 920–928；2011 年在线发表 | [DOI](https://doi.org/10.1109/TBME.2011.2172210)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/22010143/)；[HAL v1](https://hal.science/hal-00681328v1/document#page=2) | 原始方法与实验研究 | 核验摘要、存档正文 §§II–VI、Algorithm 1、Table I 的文本；PDF 截图受限；支持 MDRM 原理及特定运动想象实验 |
 | (BCI Competition IV Organizers, 2008, Data sets 2a) | BCI Competition IV Organizers. 2008. BCI Competition IV: Data sets 2a | 官方竞赛网页；Data sets 栏 | [官方入口](https://www.bbci.de/competition/iv/index.html) | 数据集官方资料 | 核验通道、采样率、任务、被试数及数据提供方；不支持分类算法的实测性能 |

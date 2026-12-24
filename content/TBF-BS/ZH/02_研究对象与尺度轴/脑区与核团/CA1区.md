@@ -124,7 +124,7 @@ CA1锥体细胞的树突可触发局部尖峰及非线性电位，决定相近�
 
 > **编排说明：** 正文引文统一为 `(作者 et al., 年份, 期刊简称)`；双作者用 `&`、单作者只列姓氏。表格区分直接CA1证据与海马整体证据，写明方法、支持范围和限制。以下是代表性研究证据索引，**不是对所有CA1研究的系统评价或元分析**。
 
-| 编号／主题 | 正文引用 | 作者、年份与完整题名；期刊卷页 | DOI／永久入口 | 资料性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | 01 · 解剖与投射 | (Amaral & Witter, 1989, Neuroscience) | Amaral DG; Witter MP (1989). _The three-dimensional organization of the hippocampal formation: a review of anatomical data_. **Neuroscience**, 31:571–591. | [DOI](https://doi.org/10.1016/0306-4522%2889%2990424-7) | 解剖综述 | 总结海马回路的三维连通性；不能把经典三突触回路当作唯一通路。 |
 | 02 · 解剖与投射 | (Ishizuka et al., 1990, J Comp Neurol) | Ishizuka N; Weber J; Amaral DG (1990). _Organization of intrahippocampal projections originating from CA3 pyramidal cells in the rat_. **J Comp Neurol**, 295:580–623. | [DOI](https://doi.org/10.1002/cne.902950407) | 大鼠示踪与细胞形态原始研究 | 证明CA3广泛投射至CA1及其层、轴向梯度；不是人脑的直接验证。 |

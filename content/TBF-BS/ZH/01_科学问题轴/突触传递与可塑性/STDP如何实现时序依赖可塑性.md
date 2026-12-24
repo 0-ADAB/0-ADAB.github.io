@@ -194,11 +194,11 @@ A\_+ e^{-\Delta t/\tau\_+}, & \Delta t>0\\
 
 **候选方法与模型节点：** 配对全细胞膜片钳、双光子钙成像、STDP学习窗口、三脉冲STDP模型、电压依赖可塑性模型、钙阈值模型、闭环光遗传。
 
-## 参考资料
+## 关键文献与资料
 
 正文采用 **(作者 et al., 年份, 期刊简称)** 或双作者姓氏格式；同一括号多条文献以分号分隔。文献表列出完整题名、卷页、DOI、资料性质及推断边界。资料核验以正式出版记录为准；**综述、模型、机制原始实验与在体研究不可在证据强度上直接混同**。
 
-| 正文引用 | 作者、年份与完整论文题名 | 期刊卷页 | DOI／永久链接 | 资料性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Debanne et al., 1994, PNAS) | Debanne D.; Gähwiler B. H.; Thompson S. M. (1994). _Asynchronous pre- and postsynaptic activity induces associative long-term depression in area CA1 of the rat hippocampus in vitro_ | PNAS 91(3):1148–1152 | [DOI](https://doi.org/10.1073/pnas.91.3.1148) | 原始实验／历史先驱 | 时序偏移可诱导 CA1 LTD；使用突触后去极化，不等同后来的标准双 spike STDP |
 | (Bell et al., 1997, Nature) | Bell C. C.; Han V. Z.; Sugawara Y.; Grant K. (1997). _Synaptic plasticity in a cerebellum-like structure depends on temporal order_ | Nature 387:278–281 | [DOI](https://doi.org/10.1038/387278a0) | 原始实验／比较神经生物学 | 电鱼类小脑样结构体现顺序依赖；不是典型哺乳动物皮层双 spike 方案 |

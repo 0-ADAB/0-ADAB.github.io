@@ -304,9 +304,9 @@ This round has not confirmed a dedicated public human raw ECoG dataset, complete
 
 The above are known node names or related topics; actual knowledge-base paths have not been verified, so no unverified bidirectional links are created.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (CIBR, 2025, first human implants) | Chinese Institute for Brain Research. Major breakthrough! "Beinao-1" completed the first human implants of a flexible, high-throughput, semi-invasive wireless fully implanted brain-computer system in the world. | 2025-03-21 | [Original](https://cibr.ac.cn/detail/researchAchievementpaper/502920626c2840769036d322c8aefab4) | Developer institution announcement; main text | System identity, 128 channels, effective channels, and early tasks; not a formal journal paper |
 | (China Science Daily, 2025, three early implants) | Shen Chunlei. The third surgery in one month! This technology may let paralyzed patients play the piano again. | Reposted on the CIBR website, 2025-03-24 | [Full repost](https://cibr.ac.cn/detail/cibrNewsnews/d155012d8e014a349b1c4bd6564f272f) | Media interview with direct statements from clinical and development teams; main text | Timing of three implants, early Chinese-decoding values, robotic-arm demonstration; original statistics lacking |

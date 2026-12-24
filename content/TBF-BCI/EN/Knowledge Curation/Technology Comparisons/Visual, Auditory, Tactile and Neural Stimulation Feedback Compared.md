@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Visual, Auditory, Tactile and Neural Stimulation Feedback Compared
-description: Organizes a comparison of visual, auditory, tactile, and neural stimulation feedback in brain–computer interfaces around feedback information, sensory channels, stimulation and perception conditions, feedback timing, closed-loop control effects, user experience, and long-term safety; currently a structural review draft.
-created: 2026-12-19T06:26:15.922Z
+type: technical_comparison
+title: "Visual, Auditory, Tactile and Neural Stimulation Feedback Compared"
+description: "Organizes a comparison of visual, auditory, tactile, and neural stimulation feedback in brain–computer interfaces around feedback information, sensory channels, stimulation and perception conditions, feedback timing, closed-loop control effects, user experience, and long-term safety; currently a structural review draft."
+aliases: []
+review_status: draft
+agent: GPT-6.2
 ---
 
 # Visual, Auditory, Tactile and Neural Stimulation Feedback Compared
@@ -219,7 +222,7 @@ Further verification may cover M-111 visual feedback design, C-023 primary somat
 
 Related navigation topics are N/S6, N/T04, and N/A04; related curation notes are D-07, D-12, D-15, R-13, R-19, R-27, P-06, and P-07. The above is only a candidate sourcing scope; actual files and review status have not been confirmed, and no formal wikilinks are established.
 
-## References
+## 关键文献与资料
 
 This round has not obtained scientific materials capable of supporting conclusions about feedback mechanisms, perceptual performance, stimulation implementation, safety, or closed-loop function, so no table of scientific references is listed for now.
 

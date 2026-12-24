@@ -266,9 +266,9 @@ The evidence in this round is insufficient to determine unified BCI initiation t
 - How can the independent contributions of disease progression, chronic implanted state, model changes, and short-term fluctuations to performance decline be separated?
 - How can a verifiable dynamic feature-matching and adaptation process be established while reducing the risk that a patient loses necessary communication ability because of device adjustment or discontinuation?
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/organization, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Silvoni et al., 2013, ALS FTD) | Silvoni S, Cavinato M, Volpato C, et al. Amyotrophic lateral sclerosis progression and stability of brain-computer interface communication | Amyotrophic Lateral Sclerosis and Frontotemporal Degeneration 14(5–6), 390–396 | https://doi.org/10.3109/21678421.2013.770029 | Human longitudinal study | PubMed abstract; initially 24, 3 completers, skill stability and attrition limits |
 | (Wolpaw et al., 2018, Neurology) | Wolpaw JR, Bedlack RS, Reda DJ, et al. Independent home use of a brain-computer interface by people with amyotrophic lateral sclerosis | Neurology 91(3), e258–e267 | https://doi.org/10.1212/WNL.0000000000005812 | Human home longitudinal study | Abstract and PMC flow text; progression, home use, and attrition |

@@ -269,9 +269,9 @@ To be supplemented: dedicated primary studies on chemical voltage dyes and diffe
 
 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Intracortical Extracellular Electrical Recording|Intracortical Extracellular Electrical Recording]] (independent electrophysiological ground truth and intracellular/extracellular distinction); Functional Near-Infrared Spectroscopy (a different optical observable); Functional Ultrasound Imaging (hemodynamic proxy signals). Actual archive paths have not yet been verified, so unconfirmed bidirectional links are not created.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Chen et al., 2013, Nature)|Chen TW et al. Ultrasensitive fluorescent proteins for imaging neuronal activity|499:295–300|<https://doi.org/10.1038/nature12354>|Original research|Publisher abstract; GCaMP6, single-spike and dendritic-spine validation |
 | (Zhang et al., 2023, Nature)|Zhang Y et al. Fast and sensitive GCaMP calcium indicators for imaging neural populations|615:884–891|<https://doi.org/10.1038/s41586-023-05828-9>|Original research|Abstract, Fig. 4 and related methods; kinetics and synchronized electrophysiology; conditions must not be mixed |

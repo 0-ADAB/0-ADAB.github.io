@@ -197,9 +197,9 @@ To be supplemented: indication-specific CIP/SAP, site and individual variance, f
 
 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/Adverse Events and Risk-Benefit Assessment|Adverse Events and Risk-Benefit Assessment]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Long-Term Implant Reliability Testing|Long-Term Implant Reliability Testing]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/Public BCI Dataset Selection and Evaluation Protocols|Public BCI Dataset Selection and Evaluation Protocols]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/System Usability Scale (SUS) and User Interviews|System Usability Scale (SUS) and User Interviews]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/Medical Device Usability Engineering and Human Factors Validation|Medical Device Usability Engineering and Human Factors Validation]]. Actual archiving and backlink targets await verification.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/body, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitation |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (ISO, 14155:2026) | ISO. Clinical investigation of medical devices for human subjects — Good clinical practice | 2026 | <https://www.iso.org/standard/14155> | International standard | Official catalog; full clauses not obtained |
 | (FDA, 2013, Pivotal Clinical Investigations) | FDA. Design Considerations for Pivotal Clinical Investigations for Medical Devices | 2013-11 | <https://www.fda.gov/regulatory-information/search-fda-guidance-documents/design-considerations-pivotal-clinical-investigations-medical-devices> | Regulatory guidance | Official release page; not read page by page |

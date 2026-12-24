@@ -232,9 +232,9 @@ To be supplemented: specific data assets and threat models, project ethics and j
 
 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Software Versioning and Model Traceability|Software Versioning and Model Traceability]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Fault Detection and Degraded-Mode Control|Fault Detection and Degraded-Mode Control]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Closed-Loop Online Debugging|Closed-Loop Online Debugging]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Latency Measurement and Clock Synchronization Verification|Latency Measurement and Clock Synchronization Verification]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Hardware-in-the-Loop Testing|Hardware-in-the-Loop Testing]]. Formal archiving and bidirectional-link targets were not verified.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (NIH, BRAIN 2.0 Neuroethics)|NIH. BRAIN 2.0 Neuroethics: Enabling and Enhancing Neuroscience Advances for Society|Official report webpage|<https://www.nih.gov/brain/about/vision/brain-20-neuroethics-enabling-enhancing-neuroscience-advances-society>|Neuroethics report|Neural data privacy and scientific sharing; not a specific encryption specification |
 | (NIST, FIPS 197, 2023)|NIST. Advanced Encryption Standard (AES)|2001; updated 2023-05-09|<https://csrc.nist.gov/pubs/fips/197/final>|Cryptographic standard|Official publication page; algorithm and version, full implementation not checked |

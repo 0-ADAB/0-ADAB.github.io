@@ -1,10 +1,11 @@
 ---
 publish: true
-aliases:
-  - Population Coding
-title: Neural Population Coding
-description: Neural population coding refers to the joint firing pattern of a population of neurons simultaneously carrying a stimulus or movement parameter; readable precision is determined by the tuning distribution, noise correlation structure, and population dimensionality, and it is the basic premise of invasive BCI decoding.
-created: 2026-12-18T17:54:51.576Z
+type: concept
+title: "Neural Population Coding"
+description: "Neural population coding refers to the joint firing pattern of a population of neurons simultaneously carrying a stimulus or movement parameter; readable precision is determined by the tuning distribution, noise correlation structure, and population dimensionality, and it is the basic premise of invasive BCI decoding."
+aliases: ["Population Coding", "Population Coding"]
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Neural Population Coding
@@ -92,9 +93,9 @@ Population coding also determines a phenomenon peculiar to BCI: the decoder and 
 - [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Deep Learning and Sequence Decoding/M-081 Deep Decoding Model Families (EEGNet, RNN-TCN, Transformer, Self-Supervised, Foundation Models)|M-081 Deep Decoding Model Families (EEGNet, RNN-TCN, Transformer, Self-Supervised, Foundation Models)]]: nonlinear readout routes for high-dimensional population activity.
 - To be built: likelihood and Bayesian estimation methods for population decoding, and noise-correlation estimation and decorrelation methods (method nodes, not yet established in this knowledge base).
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Georgopoulos et al., 1986, Science) | Georgopoulos A. P., Schwartz A. B. & Kettner R. E., 1986, Neuronal population coding of movement direction | Science, 233(4771): 1416–1419 | https://doi.org/10.1126/science.3749885 (PMID 3749885) | Original experiment (awake macaque, motor cortex arm area) | Supports broad single-cell tuning and population-vector summation pointing in the movement direction; abstract-level verification only |
 | (Georgopoulos et al., 1988, J Neurosci) | Georgopoulos A. P., Kettner R. E. & Schwartz A. B., 1988, Primate motor cortex and free arm movements to visual targets in three-dimensional space. II. Coding of the direction of movement by a neuronal population | Journal of Neuroscience, 8(8): 2928–2937 | https://doi.org/10.1523/JNEUROSCI.08-08-02928.1988 (PMID 3411362; PMC6569382) | Original experiment (awake macaque, 475 direction-tuned cells, three-dimensional pointing) | Supports the 475-cell scale and that the population vector points toward the target before muscle activity; abstract-level verification only |

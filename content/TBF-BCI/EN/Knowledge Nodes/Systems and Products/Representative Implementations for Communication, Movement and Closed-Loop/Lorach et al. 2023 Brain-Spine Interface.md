@@ -1,10 +1,11 @@
 ---
 publish: true
-aliases:
-  - Lorach et al. 2023 brain–spine interface
-title: Lorach et al. 2023 Brain-Spine Interface
-description: Through bilateral epidural electrocorticography recording, adaptive movement decoding, and targeted spinal cord epidural electrical stimulation, voluntary lower-limb control, assisted walking, and rehabilitation-related functional improvements were validated in one participant with chronic incomplete cervical spinal cord injury.
-created: 2026-12-19T06:26:15.419Z
+type: system
+title: "Lorach et al. 2023 Brain-Spine Interface"
+description: "Through bilateral epidural electrocorticography recording, adaptive movement decoding, and targeted spinal cord epidural electrical stimulation, voluntary lower-limb control, assisted walking, and rehabilitation-related functional improvements were validated in one participant with chronic incomplete cervical spinal cord injury."
+aliases: ["Lorach et al. 2023 brain–spine interface"]
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Lorach et al. 2023 Brain-Spine Interface
@@ -149,8 +150,8 @@ The original paper clearly distinguishes the prior STIMO spinal cord stimulation
 
 The original paper's Data availability and Code availability both provide a [Zenodo data and MATLAB auxiliary script entry](https://doi.org/10.5281/zenodo.7680471). This round verified the link statement in the original text, but direct access to the repository page failed; actual files were not downloaded, run, or verified, and it is not claimed that the repository contains complete online control software and hardware manufacturing materials.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Lorach et al., 2023, Nature) | Lorach, H., Galvez, A., Spagnolo, V., et al. (2023). Walking naturally after spinal cord injury using a brain–spine interface. | Nature, 618, 126–133; published online 2023-05-24; PMID 37225984 | [DOI](https://doi.org/10.1038/s41586-023-06094-5); [PubMed](https://pubmed.ncbi.nlm.nih.gov/37225984/); [PMC10232367](https://pmc.ncbi.nlm.nih.gov/articles/PMC10232367/) | Original human study, single-participant clinical feasibility study | Verified PubMed document identity and publisher-retrieved abstract, main text, Methods, related figure captions, and data statement; direct opening of publisher and PMC full text was restricted, and full text, supplementary materials, and adverse events were not verified item by item. Supports specific configuration and functional performance, not population efficacy. |

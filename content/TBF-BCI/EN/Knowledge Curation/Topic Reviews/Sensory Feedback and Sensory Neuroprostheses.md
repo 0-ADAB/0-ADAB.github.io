@@ -228,6 +228,6 @@ Reviewed Foundation main text, original studies, and device verification materia
 
 The above are candidate dependencies pending verification. Further reading directions: R-03, R-04, R-12, R-13, R-15, R-17, R-19, R-24, R-25, R-28; D-16, D-20; P-06, P-07, P-08. Candidate navigation entries N/A04 and N/T04.
 
-## References
+## 关键文献与资料
 
 Editorial basis: R-27 and related candidate nodes of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; _BCI Knowledge Curation Construction Agent Prompt v1.0_. The above materials support scope and editorial conventions only, and do not constitute evidence of sensory mechanisms, functional improvement, or stimulation safety. Reviewed Foundation main text and original studies have not been obtained, so no scientific citations or reference table are established for now.

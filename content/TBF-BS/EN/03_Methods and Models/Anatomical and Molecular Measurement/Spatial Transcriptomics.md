@@ -164,11 +164,11 @@ Common neuroscience samples include mouse brain tissue sections, developing brai
 - **Suggested future technical nodes:** single-nucleus RNA sequencing, MERFISH, seqFISH, Slide-seq, Stereo-seq, spatial proteomics, spatial multi-omics, RNAscope, cell segmentation, deconvolution, tissue registration, cell–communication inference, spatial differential expression.
 - **Suggested future research-object or evidence nodes:** neuronal subtypes, glial cells, neurodevelopment, cortical layering, brain-region atlas, RNA editing, transcript isoforms, batch effects, pseudoreplication, reproducibility, causal inference.
 
-## References
+## 关键文献与资料
 
 **Compilation note:** in-text citations use `(Author et al., Year, Journal abbreviation)`; for two authors both surnames are given. Each row below lists the original / official publication information, DOI, nature of evidence, and the **support scope and limitations** for this node. When a study has different online publication and journal volume years, the official journal volume year is used uniformly, and different versions of the same study are not treated as independent replicates. For 2026 studies in particular, tool dependencies and notes requiring later re-checking are retained.
 
-| In-text citation | Authors, year, and paper title | Journal, volume/pages/article number | DOI / permanent link | Nature of evidence | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Ke et al., 2013, Nat Methods) | Ke R, Mignardi M, Pacureanu A, et al. (2013). _In situ sequencing for RNA analysis in preserved tissue and cells._ | Nat Methods 10:857–860 | [DOI](https://doi.org/10.1038/nmeth.2563) | Original in situ sequencing study | Demonstrated the feasibility of in situ sequence readout of target RNA in morphology-preserved tissue; not unbiased detection over an arbitrary genome-wide range. |
 | (Lubeck et al., 2014, Nat Methods) | Lubeck E, Coskun AF, Zhiyentayev T, et al. (2014). _Single-cell in situ RNA profiling by sequential hybridization._ | Nat Methods 11:360–361 | [DOI](https://doi.org/10.1038/nmeth.2892) | Original imaging-based method study | Introduced multiplexed RNA imaging by sequential hybridization; the detection panel and probe performance determine the scope of results. |

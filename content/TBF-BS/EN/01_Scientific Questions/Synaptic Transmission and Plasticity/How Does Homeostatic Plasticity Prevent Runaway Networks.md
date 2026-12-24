@@ -212,11 +212,11 @@ This node is a **literature-guide-style node written according to mechanism and 
 
 **Methods and models candidates:** miniature excitatory postsynaptic currents, long-term single-cell firing tracking, two-photon dendritic spine imaging, synaptic scaling assays, homeostatic feedback control models, excitation/inhibition balance models, recurrent network dynamics models.
 
-## References
+## 关键文献与资料
 
 The main text uses the citation format `(Author et al., year, journal abbreviation)`; two-author papers retain both surnames; when multiple author–year–journal entries appear in one parentheses, they are separated by semicolons. The table below provides the **formal title, journal volume/pages, DOI, source type, and support boundary** for each paper. The evidence scope includes original experiments, computational models, reviews, and critical discussions; the latter two categories must not be counted as evidence that increases the number of independent experiments.
 
-| In-text citation | Authors, year, and full paper title | Journal volume/pages | DOI/permanent link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (LeMasson et al., 1993, Science) | LeMasson, G.; Marder, E.; Abbott, L. F. (1993). _Activity-dependent regulation of conductances in model neurons_ | Science 259(5103):1915–1917 | [DOI](https://doi.org/10.1126/science.8456317) | Computational model | Calcium-dependent conductance feedback can stabilize model behavior; not an empirical replication in in vivo neural networks |
 | (Turrigiano et al., 1994, Science) | Turrigiano, G. G.; Abbott, L. F.; Marder, E. (1994). _Activity-dependent changes in the intrinsic properties of cultured neurons_ | Science 264(5161):974–977 | [DOI](https://doi.org/10.1126/science.8178157) | Original experiment in invertebrates | Long-term activity input can adjust a neuron's own firing pattern; lobster isolated system |

@@ -1,12 +1,14 @@
 ---
 publish: true
-aliases:
-  - EEG cap
-  - EEG headgear
-  - EEG electrode cap
+type: hardware
 title: EEG Caps and Headset Fixation Devices
 description: Caps, frames, and interfaces for scalp EEG electrode placement, contact maintenance, and mechanical fixation, covering layout, fitting, reliability, and research validation.
-created: 2026-12-19T06:26:15.315Z
+aliases:
+- EEG cap
+- EEG headgear
+- EEG electrode cap
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # EEG Caps and Headset Fixation Devices
@@ -153,9 +155,9 @@ Source: (Ng et al., 2022, Sensors; Scrivener & Reader, 2022, Brain Behav.; Brain
 
 The public scope of IEC 80601-2-26 addresses the safety and essential performance of electroencephalographs and is insufficient alone to demonstrate a given cap's biocompatibility, cleaning lifespan, or contact-pressure safety. This node did not obtain dedicated long-term skin-pressure and material test reports and does not list cross-model pressure limits (IEC, 2019+AMD1:2024, IEC 80601-2-26).
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (ACNS, 2016, Guideline 2) | American Clinical Neurophysiology Society. Guideline 2: Guidelines for Standard Electrode Position Nomenclature | 2016 guideline | [DOI](https://doi.org/10.1097/WNP.0000000000000316) | Professional guideline; publisher excerpts verified | 10–20 and 10–10 nomenclature; not cap accuracy certification. |
 | (Ng et al., 2022, Sensors) | Cheng R. Ng et al. Multi-Center Evaluation of Gel-Based and Dry Multipin EEG Caps | Sensors 22(20), 8079 | [DOI](https://doi.org/10.3390/s22208079) | Original multicenter study; abstract, methods, and results text verified | Contact, setup time, channel reliability, comfort; limited to study configuration. |

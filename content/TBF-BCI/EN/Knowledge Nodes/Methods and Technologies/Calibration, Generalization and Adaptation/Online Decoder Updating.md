@@ -1,13 +1,16 @@
 ---
 publish: true
-aliases:
-  - Online decoder adaptation
-  - Online decoder updating
-  - Closed-loop decoder adaptation
-  - CLDA
+type: method
 title: Online Decoder Updating
 description: Causal incremental updating of neural decoders, forgetting and recursive estimation, closed-loop intent proxies, CLDA, drift detection, long-term stability, and prospective validation.
-created: 2026-12-19T06:26:15.007Z
+aliases:
+- Online decoder adaptation
+- Online decoder updating
+- Closed-loop decoder adaptation
+- CLDA
+- Online decoder adaptation
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Online Decoder Updating
@@ -332,9 +335,9 @@ Nonhuman primates learned neural cursor control under two contexts, with and wit
 
 The formulas in this node are standard statistical estimators, algebraic illustrations, or explicitly labeled general engineering expressions. Major original studies have been checked against public abstracts, partially open methods full texts, and DOI/publication entries; original code was not executed, raw data were not recomputed, and deployment safety was not verified, so `draft` is retained. TBF-specific admission rules and full-vault backlinks remain to be checked.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Dangi et al., 2013, Neural Comput | Dangi S, Orsborn AL, Moorman HG, Carmena JM. Design and analysis of closed-loop decoder adaptation algorithms for brain-machine interfaces. | 25(7):1693–1731 | https://doi.org/10.1162/NECO\_a\_00460 | Methods study | PubMed abstract and bibliographic record: CLDA design issues. |
 | Dangi et al., 2014, Neural Comput | Dangi S et al. Continuous closed-loop decoder adaptation with a recursive maximum likelihood algorithm allows for rapid performance acquisition in brain-machine interfaces. | 26(9):1811–1839 | https://doi.org/10.1162/NECO\_a\_00632 | Animal closed-loop study | Abstract: stepwise updating, half-life, three macaques, and comparisons; recursive formulas are standard-model explanations. |

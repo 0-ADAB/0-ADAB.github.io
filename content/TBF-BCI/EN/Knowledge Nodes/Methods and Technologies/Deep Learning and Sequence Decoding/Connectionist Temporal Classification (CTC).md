@@ -1,12 +1,15 @@
 ---
 publish: true
-aliases:
-  - Connectionist Temporal Classification
-  - Connectionist Temporal Classification (CTC)
-  - CTC
+type: method
 title: Connectionist Temporal Classification (CTC)
 description: A training objective and decoding framework that marginalizes over unknown alignments of monotonic discrete label sequences, applicable to neural speech decoding.
-created: 2026-12-19T06:26:15.039Z
+aliases:
+- Connectionist Temporal Classification
+- Connectionist Temporal Classification (CTC)
+- Connectionist Temporal Classification
+- CTC
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Connectionist Temporal Classification (CTC)
@@ -257,9 +260,9 @@ CTC labels can also be characters or other ordered symbols, but cannot directly 
 
 (Graves et al., 2006, ICML; Hannun, 2017, Distill; PyTorch, 2.15, CTCLoss)
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors / institution, year and title | Journal / publication information | DOI / stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Graves et al., 2006, ICML) | Alex Graves, Santiago Fernández, Faustino Gomez & Jürgen Schmidhuber. Connectionist Temporal Classification: Labelling Unsegmented Sequence Data with Recurrent Neural Networks | ICML 2006:369–376 | [DOI](https://doi.org/10.1145/1143844.1143891); [Author's public copy](https://www.cs.toronto.edu/~graves/icml_2006.pdf) | Original method paper | §2–4 and abstract verified; original validation was speech recognition, not BCI. |
 | (Hannun, 2017, Distill) | Awni Hannun. Sequence Modeling With CTC | Distill, 2017 | [DOI](https://doi.org/10.23915/distill.00008) | Technical tutorial | Alignment, search, language model, and independence; not clinical evidence. |

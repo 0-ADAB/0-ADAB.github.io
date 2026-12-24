@@ -1,12 +1,15 @@
 ---
 publish: true
-aliases:
-  - Action observation
-  - AO
-  - Movement observation
+type: concept
 title: Action observation
 description: Action perception and sensorimotor representations involved in observing the actions of others, videos, or virtual agents, covering mirror neurons, motor resonance, cross-task network differences, limitations of mu-rhythm measures, and relevance to BCI rehabilitation.
-created: 2026-12-18T17:45:45.095Z
+aliases:
+- Action observation
+- AO
+- Movement observation
+- Action observation
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Action Observation
@@ -180,9 +183,9 @@ Borges et al. (2022, Cochrane Database Syst. Rev.) included 16 trials with 574 s
 
 Motor execution: actual motor output and neural dynamics; motor learning: skill retention and transfer; sensorimotor integration: action perception and feedback; attention and selective attention: visual selection and mu/alpha confounds. The formal paths of the nodes for motor imagery, ERD/ERS, mirror neurons, and AOT methods remain to be verified.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institutions, year, and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Hardwick et al., 2018, Neurosci. Biobehav. Rev. | Hardwick RM, Caspers S, Eickhoff SB, Swinnen SP. Neural correlates of action: Comparing meta-analyses of imagery, observation, and execution | 94:31–44 | https://doi.org/10.1016/j.neubiorev.2018.08.003 | Imaging meta-analysis; verified publisher abstract and conclusions in the web full text | Overlap and differences among the three task networks; not single-neuron evidence. |
 | Gallese et al., 1996, Brain | Gallese V, Fadiga L, Fogassi L, Rizzolatti G. Action recognition in the premotor cortex | 119(Pt 2):593–609 | https://doi.org/10.1093/brain/119.2.593 | Original animal single-cell study; verified abstract | 2 monkeys, 532 F5 neurons, 92 mirror neurons; not a human proportion. |

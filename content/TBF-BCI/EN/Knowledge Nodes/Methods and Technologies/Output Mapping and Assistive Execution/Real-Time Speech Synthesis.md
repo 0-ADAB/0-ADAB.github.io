@@ -1,17 +1,19 @@
 ---
 publish: true
-aliases:
-  - Real-time speech synthesis
-  - Streaming speech synthesis
-  - Brain-to-voice
-  - Speech neuroprosthesis
-  - Text-to-speech
-  - TTS
-  - Streaming brain-to-voice
-  - Neural speech synthesis
+type: method
 title: Real-Time Speech Synthesis
 description: Explains real-time synthesis architectures for BCI text-to-speech and direct brain-to-voice, causal acoustic decoding, streaming sequence models, vocoders, speech feedback, end-to-end latency, and semantic and acoustic evaluation.
-created: 2026-12-19T06:26:15.154Z
+aliases:
+- Real-time speech synthesis
+- Streaming speech synthesis
+- Brain-to-voice
+- Speech neuroprosthesis
+- Text-to-speech
+- TTS
+- Streaming brain-to-voice
+- Neural speech synthesis
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Real-Time Speech Synthesis
@@ -281,9 +283,9 @@ As of 2026-12-08, this round verified the bioRxiv preprint, the PubMed record da
 - Language priors, buffering, and symbol commitment affect semantics and latency; played audio cannot be withdrawn.
 - Current human evidence is mostly single-person clinical proof of concept and cannot support inferences about general clinical performance; this round did not reproduce speech models, audio playback chains, or user experiments.
 
-## References
+## 关键文献与资料
 
-| In-text Citation | Authors/Institutions, Year, and Title | Journal/Publication Information | DOI/Stable Link | Source Nature | Main Support and Limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Anumanchipalli et al., 2019, Nature | Anumanchipalli GK, Chartier J, Chang EF. Speech synthesis from neural decoding of spoken sentences. | 568:493–498 | https://doi.org/10.1038/s41586-019-1119-1 | Original human study | Public abstract and demonstrations; articulatory proxy and acoustic pathway |
 | Metzger et al., 2023, Nature | Metzger SL et al. A high-performance neuroprosthesis for speech decoding and avatar control. | 620:1037–1046 | https://doi.org/10.1038/s41586-023-06443-4 | Human neuroprosthesis study | Abstract and main-text index; three-modal output, text metrics |

@@ -286,9 +286,9 @@ A spinal cord stimulation electrode, stimulator, extension lead, packaging, and 
 
 Public descriptions of commercial pain-treatment products should be clearly distinguished from the intended use in motor-function restoration research. Regulatory status for specific regions, indications, and versions on sale still requires verification of the corresponding formal regulatory records; this node does not infer from research papers or manufacturer product pages that motor-restoration indications have been approved.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/organization, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Capogrosso et al., 2013, J. Neurosci.) | Marco Capogrosso et al. A Computational Model for Epidural Electrical Stimulation of Spinal [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Sensorimotor Circuits\|Sensorimotor Circuits]] | Journal of Neuroscience 33(49), 19326–19340 | [DOI](https://doi.org/10.1523/JNEUROSCI.1688-13.2013) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6618777/) | Original modeling and experimental study; abstract and full-text search snippets verified | Epidural current distribution, sensory afferent recruitment; not individualized human dosing evidence. |
 | (Cogan, 2008, Annu. Rev. Biomed. Eng.) | Stuart F. Cogan. Neural stimulation and recording electrodes | Annual Review of Biomedical Engineering 10, 275–309 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/18429704/) | Professional review; public abstract search snippet verified | Electrode materials, electrochemical potentials, and reversible charge injection; full text not obtained. |

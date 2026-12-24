@@ -171,9 +171,9 @@ Human studies should clearly distinguish artificial vision, restoration of natur
 
 The above are ethics and research review recommendations for this application, not ethical incidents that have occurred, nor do they constitute clinical operating specifications.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Brindley & Lewin, 1968, J Physiol) | Brindley GS, Lewin WS. 1968. The sensations produced by electrical stimulation of the visual cortex. | Journal of Physiology, 196(2), 479–493 | [DOI](https://doi.org/10.1113/jphysiol.1968.sp008519) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/4871047/) | Foundational human study | Verification scope: journal and PubMed abstract search excerpts; supports phosphenes and their location and form; complete experimental records not reviewed. |
 | (Beauchamp et al., 2020, Cell) | Beauchamp MS et al. 2020. Dynamic Stimulation of [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Visual Cortex\|Visual Cortex]] Produces Form Vision in Sighted and Blind Humans. | Cell, 181(4), 774–783.e5 | [DOI](https://doi.org/10.1016/j.cell.2020.04.033) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7331799/) | Original human study | Verification scope: abstract and PMC full-text search excerpts, including participant composition; supports dynamic stimulation and shape recognition; not a natural-reading-ability trial. |

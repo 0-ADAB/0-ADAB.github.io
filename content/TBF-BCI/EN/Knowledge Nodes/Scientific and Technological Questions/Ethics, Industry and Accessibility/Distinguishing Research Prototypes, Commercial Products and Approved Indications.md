@@ -1,8 +1,11 @@
 ---
 publish: true
-title: How Are Research Prototypes, Commercial Products, and Approved Indications Distinguished?
-description: Organizing the distinctions among BCI research prototypes, investigational devices, commercial supply, regulatory marketing authorization, and approved indications, using official FDA decisions and regulatory pathways to explain product-status verification and evidence boundaries.
-created: 2026-12-19T06:26:15.715Z
+type: question
+title: "How Are Research Prototypes, Commercial Products, and Approved Indications Distinguished?"
+description: "Organizing the distinctions among BCI research prototypes, investigational devices, commercial supply, regulatory marketing authorization, and approved indications, using official FDA decisions and regulatory pathways to explain product-status verification and evidence boundaries."
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # How Are Research Prototypes, Commercial Products, and Approved Indications Distinguished?
@@ -178,9 +181,9 @@ Basis: FDA, Regulatory Overview; FDA, Study and Market Device; FDA, Breakthrough
 - What post-marketing data can support evaluation of long-term function, safety, and actual service capability?
 - For new uses and iterative software, how can the need for a new regulatory evaluation be judged under a specific jurisdiction?
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/body, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (FDA, Regulatory Overview) | FDA. Regulatory Overview for Neurological Devices | Official webpage, verified 2026-12-08 | https://www.fda.gov/medical-devices/neurological-devices/regulatory-overview-neurological-devices | Official regulatory explanation | Neurological device classification, IDE, and marketing pathways |
 | (FDA, Study and Market Device) | FDA. How to Study and Market Your Device | Official webpage, verified 2026-12-08 | https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance/how-study-and-market-your-device | Official regulatory explanation | Marketing pathways, exemptions, and distinction from registration |

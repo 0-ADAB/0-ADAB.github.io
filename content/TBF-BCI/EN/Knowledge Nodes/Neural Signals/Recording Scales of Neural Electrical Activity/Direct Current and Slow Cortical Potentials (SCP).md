@@ -1,14 +1,17 @@
 ---
 publish: true
-aliases:
-  - SCP
-  - Slow cortical potential
-  - Slow cortical potentials
-  - DC-EEG
-  - DC EEG
+type: signal
 title: Direct Current and Slow Cortical Potentials (SCP)
 description: Distinguishes DC coupling from slow cortical potentials and explains cortical currents, non-neural DC offsets, low-frequency measurement distortion, and evidence from SCP communication and movement detection.
-created: 2026-12-18T18:04:46.548Z
+aliases:
+- SCP
+- Slow cortical potential
+- Slow cortical potentials
+- DC-EEG
+- DC EEG
+- Slow cortical potential
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Direct Current and Slow Cortical Potentials (SCP)
@@ -196,9 +199,9 @@ In their 2008 summary of BCI performance in paralyzed patients, Kübler and Birb
 
 (Birbaumer et al., 1990, Physiol Rev; Voipio et al., 2003, J Neurophysiol; Shibasaki & Hallett, 2006, Clin Neurophysiol; Kübler & Birbaumer, 2008, Clin Neurophysiol)
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/Institutions, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Buzsáki et al., 2012, Nat Rev Neurosci | Buzsáki, Anastassiou, Koch (2012). The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes. | Nat Rev Neurosci 13:407–420 | https://doi.org/10.1038/nrn3241 | Review | Publisher abstract and indexed main-text excerpts (current sources, recording forms, and locality); full text not reviewed page by page. |
 | Birbaumer et al., 1990, Physiol Rev | Birbaumer, Elbert, Canavan, Rockstroh (1990). Slow potentials of the cerebral cortex and behavior. | Physiol Rev 70:1–41 | https://pubmed.ncbi.nlm.nih.gov/2404287/ | Classic review | PubMed bibliographic information; content on classical mechanisms was cross-checked through the He & Raichle review and abstracts of subsequent studies; the original review was not obtained page by page. |

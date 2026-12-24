@@ -124,7 +124,7 @@ Fries proposed that active neuronal populations generate rhythmic fluctuations o
 - [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Neural Writing and Feedback Technologies/Closed-Loop Deep Brain Stimulation (aDBS)|Closed-Loop Deep Brain Stimulation (aDBS)]] — a system example whose phase timing depends on real-time phase estimation.
 - [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Recording Scales of Neural Electrical Activity/Extracellular Local Field Potential (LFP)|Extracellular Local Field Potential (LFP)]] — the main recording object for field-field and spike-field synchrony.
 
-## References
+## 关键文献与资料
 
 | Section of attribution | In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

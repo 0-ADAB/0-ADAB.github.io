@@ -213,9 +213,9 @@ Source: (ISO, 2017, ISO 14708-3; Dalrymple et al., 2025, Bioelectron. Med.; Then
 
 ISO 14708-3:2017 addresses active implantable medical devices for electrical stimulation of the central or peripheral nervous system; the tests described are type tests. The ISO catalog shows this edition was confirmed on review in 2026. This article verified the standard's public scope and some term definitions, and did not obtain complete test clauses or compliance test reports for the products above. It cannot be claimed from this that a specific product passed all tests or is suitable for a given individual. Regulatory labeling and actual application must be checked separately by country or region, product version, and complete implant combination.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (ISO, 2017, ISO 14708-3) | ISO 14708-3:2017 Implants for surgery — Active implantable medical devices — Part 3: Implantable neurostimulators | 2nd edition; confirmed on review 2026 | [standard catalog](https://www.iso.org/standard/60539.html) · [terminology preview](https://www.iso.org/obp/ui/#iso:std:iso:14708:-3:ed-2:v1:en) | Standard public summary and terminology preview | IPG/INS definitions, scope, and type tests; full text not obtained. |
 | (Dalrymple et al., 2025, Bioelectron. Med.) | Ashley N. Dalrymple et al. Overcoming failure: improving acceptance and success of implanted neural interfaces | Bioelectronic Medicine 11, 6 | [DOI](https://doi.org/10.1186/s42234-025-00168-7) | Review; body-text snippets and abstract | Implanted neural interface composition, encapsulation, connections, and failure. |

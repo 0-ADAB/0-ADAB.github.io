@@ -1,11 +1,11 @@
 ---
 publish: true
-aliases:
-  - WIMAGINE
-  - Wireless Implantable Multi-channel Acquisition system for Generic Interface with Neurons
-title: CLINATEC WIMAGINE Implantable Recording and Telemetry Platform
-description: An epidural cortical EEG recording platform developed by CEA/Leti and CLINATEC, integrating implantable multichannel acquisition, inductive power supply, wireless telemetry, and an external base station to support long-term neural recording and brain-computer interface research.
-created: 2026-12-19T06:26:15.406Z
+type: system
+title: "CLINATEC WIMAGINE Implantable Recording and Telemetry Platform"
+description: "An epidural cortical EEG recording platform developed by CEA/Leti and CLINATEC, integrating implantable multichannel acquisition, inductive power supply, wireless telemetry, and an external base station to support long-term neural recording and brain-computer interface research."
+aliases: ["WIMAGINE", "Wireless Implantable Multi-channel Acquisition system for Generic Interface with Neurons"]
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # CLINATEC WIMAGINE Implantable Recording and Telemetry Platform
@@ -109,9 +109,9 @@ The 2012 conference paper records the early electronics prototype; the 2015 engi
 
 The 2019 open-access full text's Figs. 1, 2, and 7–11 can be used to check structure, external equipment, signal evaluation, and histological evidence. This round did not obtain its supplementary materials item by item, nor verify the public status of complete manufacturing drawings, firmware, recording-software source code, or raw data; complete reproduction is not claimed.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Charvet et al., 2012, EMBC) | Charvet et al. A wireless 64-channel ECoG recording electronic for implantable monitoring and BCI applications: WIMAGINE. | IEEE EMBC, 2012 | [PubMed 23366009](https://pubmed.ncbi.nlm.nih.gov/23366009/) | Original engineering conference paper | Abstract verified; early prototype acquisition configuration |
 | (Mestais et al., 2015, IEEE TNSRE) | Mestais, C. S., Charvet, G., Sauter-Starace, F., et al. WIMAGINE: wireless 64-channel ECoG recording implant for long term clinical applications. | IEEE Trans Neural Syst Rehabil Eng, 23(1), 10–21 | [DOI](https://doi.org/10.1109/TNSRE.2014.2333541); [PubMed 25014960](https://pubmed.ncbi.nlm.nih.gov/25014960/) | Original engineering study | Abstract verified; platform goals, acquisition, and power metrics |

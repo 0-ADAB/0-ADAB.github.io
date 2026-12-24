@@ -1,14 +1,16 @@
 ---
 publish: true
-aliases:
-  - Implantable hermetic packaging
-  - Hermetic enclosure
-  - Hermetic encapsulation
-  - 植入式气密外壳
-  - 植入电子学气密封装
+type: hardware
 title: Implantable Hermetic Packaging
 description: Hermetic electronic enclosures, sealing interfaces, feedthroughs, and environmental isolation structures for long-term implanted neural interfaces, covering moisture ingress, helium leak testing, thin-film encapsulation, reliability validation, and biocompatibility boundaries.
-created: 2026-12-19T06:26:15.236Z
+aliases:
+- Implantable hermetic packaging
+- Hermetic enclosure
+- Hermetic encapsulation
+- 植入式气密外壳
+- 植入电子学气密封装
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Implantable Hermetic Packaging
@@ -34,12 +36,12 @@ This node centers on environmental isolation structures for the electronics of a
 | Thin-film or conformal coating | A protective layer conforming to component surfaces; its moisture resistance and durability must be verified by material and structure. |
 | Chip passivation layer | Protects the semiconductor surface and internal structures; does not directly represent certification of a complete implant module package. |
 | Lead insulation and electrode windows | Separately isolate conductive paths and preserve functional tissue interfaces; distinct from sealing of a closed cavity. |
-| Biocompatibility evaluation | Concerns biological risks from contact materials and their changes; not equivalent to moisture-resistance evaluation. |
+| [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Biocompatibility\|Biocompatibility]] evaluation | Concerns biological risks from contact materials and their changes; not equivalent to moisture-resistance evaluation. |
 | Sterile and transport packaging | Used for storage, transport, and maintaining sterility before use; not the long-term in vivo barrier referred to in this node. |
 
 Source: (Dalrymple et al., 2025, Bioelectron. Med.; Lee et al., 2021, Biomed. Eng. Lett.; FDA, 2021, Implanted BCI Guidance).
 
-Packaging and interconnection are closely related but have different knowledge-maintenance focuses: "Percutaneous Connectors and Fully Implanted Connection Modules" emphasizes connection topology and channel continuity; this node emphasizes the hermetic barrier, moisture-containing environments, package integrity, and lifetime evidence. Packaging also participates in heat conduction and wireless field propagation; related thermal management and telemetry principles should be maintained in their respective independent nodes.
+Packaging and interconnection are closely related but have different knowledge-maintenance focuses: "[[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Signal Chain and Implant Packaging/Percutaneous Connectors and Fully Implanted Connection Modules|Percutaneous Connectors and Fully Implanted Connection Modules]]" emphasizes connection topology and channel continuity; this node emphasizes the hermetic barrier, moisture-containing environments, package integrity, and lifetime evidence. Packaging also participates in heat conduction and wireless field propagation; related thermal management and telemetry principles should be maintained in their respective independent nodes.
 
 ## Physical Structures and Operating Principles
 
@@ -130,7 +132,7 @@ $r$ is the reaction rate (units depend on definition), $A$ is the corresponding 
 | Electrochemical impedance spectroscopy (EIS) | Analyze dielectric and interfacial changes under the corresponding model. | The unique failure cause or universal lifetime. |
 | Circuit function and data transmission | Observe whether real function remains usable. | Absence of latent package damage. |
 | Microscopy and materials analysis | Observe corrosion, cracks, delamination, and other changes. | Clinical risk of the complete system. |
-| Time to failure | Describe a specific test, sample, and failure criterion. | Reliability in the real body over an equivalent time. |
+| Time to failure | Describe a specific test, sample, and failure criterion. | [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability\|Reliability]] in the real body over an equivalent time. |
 
 Source: (Lee et al., 2021, Biomed. Eng. Lett.; Nanbakhsh et al., 2025, Nat. Commun.). A distinction must be made between testing only material coupons, testing specimens with representative interfaces, and testing powered complete devices. Specimens that have not failed during aging are evidence of survival up to the observation time, not a known final failure lifetime.
 
@@ -249,14 +251,14 @@ The official catalog of ISO 14708-1:2014 states that it specifies general requir
 
 Process validation, batch consistency, complete standard testing, failure statistics, and long-term human data for a specific package still require independent evidence for the corresponding model. Implantable electronic devices must not be self-modified, opened, or used based on the functional performance of research samples.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Dalrymple et al., 2025, Bioelectron. Med.) | Dalrymple et al. Overcoming failure: improving acceptance and success of implanted neural interfaces | Bioelectronic Medicine, 2025 | [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11907899/) | Academic review; packaging and interconnect body text excerpts | Titanium enclosure, feedthroughs, leads, and system failure boundaries. |
 | (Lee et al., 2021, Biomed. Eng. Lett.) | Dong Hyeon Lee, Chae Hyun Kim, Jiman Youn, Joonsoo Jeong. Evaluation methods for long-term reliability of polymer-based implantable biomedical devices | Biomedical Engineering Letters 11(2), 97–105 | [DOI](https://doi.org/10.1007/s13534-021-00188-7) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8155150/) | Technical review; main text | Conventional leak testing, small-cavity limitations, thin-film diffusion, aging, and electrical monitoring. |
 | (Nanbakhsh et al., 2025, Nat. Commun.) | Kambiz Nanbakhsh et al. On the longevity and inherent hermeticity of silicon-ICs: evaluation of bare-die and PDMS-coated ICs after accelerated aging and implantation studies | Nature Communications 16, 12 | [DOI](https://doi.org/10.1038/s41467-024-55298-4) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/39746983/) | Original study; formal abstract | One-year study, difference between electrical function and materials analysis; not multi-year human follow-up. |
 | (Kelly et al., 2011, IEEE Trans. Biomed. Eng.) | Shawn K. Kelly et al. A hermetic wireless subretinal neurostimulator for vision prostheses | IEEE Transactions on Biomedical Engineering 58(11), 3197–3205 | [DOI](https://doi.org/10.1109/TBME.2011.2165713) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4876049/) | Preclinical hardware study; abstract and packaging body text excerpts | 15 channels, titanium enclosure, leak criterion and measurement noise floor; questionable free-volume unit not verified. |
 | (Suaning et al., 2026, J. Biomed. Mater. Res. B) | Suaning et al. Establishment of High Channel-Count Packaging in Active Implantable Medical Devices for Neuroprosthesis | Journal of Biomedical Materials Research Part B: Applied Biomaterials, 2026 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/41886434/) | Original hardware study; abstract | High-density feedthroughs, interconnect impedance, bonding, and Phoenix99; full text not verified item by item. |
-| (FDA, 2021, Implanted BCI Guidance) | U.S. FDA. Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations | Final guidance, 2021-05-20, III.L.(3), main text p. 20 | [Official page](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing) · [PDF p. 24](https://www.fda.gov/media/120362/download#page=24) | Regulatory guidance; original text and page image verified | Package hermeticity and environmental testing recommendations, limited to the guidance scope. |
+| (FDA, 2021, Implanted BCI Guidance) | U.S. FDA. Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations | Final guidance, 2021-05-20, III.L.(3), main text p. 20 | [Official page](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing) · [PDF p. 24](https://www.fda.gov/media/120362/download#page=24) | Regulatory guidance; original text and page image verified | Package hermeticity and environmental testing recommendations, limited to the guidance scope. |
 | (ISO, 2014, ISO 14708-1) | ISO 14708-1:2014 Implants for surgery — Active implantable medical devices — Part 1: General requirements for safety, marking and for information to be provided by the manufacturer | 2nd edition; confirmed 2019; consulted 2026-12-08 | [ISO catalog](https://www.iso.org/standard/52804.html) | Standards body public scope and version record | General requirements and type tests for active implantable devices; full text not obtained. |

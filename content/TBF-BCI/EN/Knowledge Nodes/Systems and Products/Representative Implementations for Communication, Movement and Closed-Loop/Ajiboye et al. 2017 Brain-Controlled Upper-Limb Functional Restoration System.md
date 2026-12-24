@@ -1,10 +1,11 @@
 ---
 publish: true
-aliases:
-  - FES+iBCI system
-title: Ajiboye et al. 2017 Brain-Controlled Upper-Limb Functional Restoration System
-description: A research system combining an intracortical brain-computer interface, functional electrical stimulation, and a motorized upper-limb support device, validated in a single participant with chronic high cervical spinal cord injury for volitional reaching and grasping.
-created: 2026-12-19T06:26:15.395Z
+type: system
+title: "Ajiboye et al. 2017 Brain-Controlled Upper-Limb Functional Restoration System"
+description: "A research system combining an intracortical brain-computer interface, functional electrical stimulation, and a motorized upper-limb support device, validated in a single participant with chronic high cervical spinal cord injury for volitional reaching and grasping."
+aliases: ["FES+iBCI system"]
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Ajiboye et al. 2017 Brain-Controlled Upper-Limb Functional Restoration System
@@ -90,8 +91,8 @@ The original paper's Fig. 1 gives the system framework and stimulation-pattern e
 
 - [Original research full text and supplementary-material entry (PMC5516547)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5516547/)
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Ajiboye et al., 2017, Lancet) | Ajiboye, A. B., Willett, F. R., Young, D. R., et al. (2017). Restoration of reaching and grasping movements through brain-controlled muscle stimulation in a person with tetraplegia: a proof-of-concept demonstration. | The Lancet, 389(10081), 1821–1830. PMID: 28363483; PMC: PMC5516547. | [DOI: 10.1016/S0140-6736(17)30601-3](https://doi.org/10.1016/S0140-6736\(17\)30601-3); [PMC author-manuscript full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC5516547/) | Original human study; single-subject proof of concept | Verified published author-manuscript main text Methods, Results, Discussion, and figure captions; publisher title and PMC author-manuscript title differ slightly, recorded under the formally published title. Supports this version's architecture, task results, and observed limitations, not population-level clinical efficacy conclusions. |

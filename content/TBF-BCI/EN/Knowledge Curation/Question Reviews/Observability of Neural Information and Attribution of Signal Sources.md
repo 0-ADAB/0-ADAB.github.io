@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Observability of Neural Information and Attribution of Signal Sources
-description: Organizes research questions and evidence boundaries around measurable neural information, measurement scale, signal mixing, auxiliary signals, and source attribution in BCIs.
-created: 2026-12-19T06:26:16.099Z
+type: question_review
+title: "Observability of Neural Information and Attribution of Signal Sources"
+description: "Organizes research questions and evidence boundaries around measurable neural information, measurement scale, signal mixing, auxiliary signals, and source attribution in BCIs."
+aliases: []
+review_status: draft
+agent: GPT-6.2
 ---
 
 # Observability of Neural Information and Attribution of Signal Sources
@@ -68,6 +71,6 @@ Candidate dependency ranges specified by the master blueprint: F/C05 Measurement
 
 The above ranges serve only for subsequent node selection; actual filenames, main text, and human-review status have not been confirmed, so no Obsidian bidirectional links are established and candidate nodes are not treated as completed reading entries.
 
-## References
+## 关键文献与资料
 
 No original sources actually obtained and verified to support this article's scientific statements are available, so no blank reference table or fabricated citations are generated. The question scope and editorial organization are based on the _BCI Knowledge Base Content Construction Master Blueprint v1.0_ and the _Three-Stage Knowledge Organization Principles v1.0_; main-text structure follows _BCI\_Template\_question\_review\_v0.1_. These construction documents are not scientific evidence.

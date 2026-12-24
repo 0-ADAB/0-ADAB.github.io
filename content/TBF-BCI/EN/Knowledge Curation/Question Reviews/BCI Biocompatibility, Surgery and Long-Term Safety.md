@@ -133,6 +133,6 @@ Candidate dependency ranges designated by the master blueprint: F/C05 Measuremen
 
 Specific candidate node numbers are listed in "Sub-Questions and Organizational Framework." Adjacent curation names and numbers serve only as editorial division-of-labor notes; actual files, main text, and human review status have not been confirmed, so no Obsidian wikilinks are created and candidate nodes are not treated as reviewed reading entries.
 
-## References
+## 关键文献与资料
 
 No original materials actually obtained and verified to support this article's scientific statements are available; no empty table is listed and no citations are fabricated. The question scope and candidate dependencies are based on the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; evidence boundaries follow the _Three-Stage Knowledge Organization Principles v1.0_ and the _BCI Knowledge Curation Agent Prompt v1.0_; main-text structure follows _BCI\_Template\_question\_review\_v0.1_. The above construction documents are not scientific evidence.

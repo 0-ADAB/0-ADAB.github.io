@@ -1,13 +1,15 @@
 ---
 publish: true
-aliases:
-  - ErrP
-  - Error-related potential
-  - Error-related potentials
-  - Error-related ERP
+type: signal
 title: Error-Related Potential (ErrP)
 description: Distinguishes the error-related negativity, positivity, feedback, and interaction error potentials; explains error monitoring, observation and classification boundaries, and evidence for online error correction and adaptation.
-created: 2026-12-18T18:02:18.704Z
+aliases:
+- ErrP
+- Error-related potential
+- Error-related potentials
+- Error-related ERP
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Error-Related Potential (ErrP)
@@ -173,9 +175,9 @@ Spüler et al. studied online ErrP error correction in a P300 BCI with healthy p
 
 (Chavarriaga et al., 2014, Front Neurosci; Wessel, 2012, Front Hum Neurosci; Lopes-Dias et al., 2019, Sci Rep)
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/permanent link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Gehring et al., 1993, Psychol Sci | Gehring, Goss, Coles, Meyer, and Donchin (1993). A Neural System for Error Detection and Compensation. | Psychol Sci 4:385–390 | https://doi.org/10.1111/j.1467-9280.1993.tb00586.x | Original research | Publisher and society abstracts; error monitoring and speed–accuracy requirements. |
 | Holroyd & Coles, 2002, Psychol Rev | Holroyd & Coles (2002). The neural basis of human error processing: reinforcement learning, dopamine, and the error-related negativity. | Psychol Rev 109:679–709 | https://pubmed.ncbi.nlm.nih.gov/12374324/ | Theoretical research | PubMed abstract; dopamine and ACC error-monitoring model, not evidence of a confirmed mechanism. |

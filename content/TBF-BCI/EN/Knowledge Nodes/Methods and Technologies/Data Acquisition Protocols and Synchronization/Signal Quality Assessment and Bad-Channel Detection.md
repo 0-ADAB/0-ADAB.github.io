@@ -1,15 +1,19 @@
 ---
 publish: true
-aliases:
-  - Signal quality assessment
-  - Signal quality control
-  - Bad channel detection
-  - Noisy channel detection
-  - EEG quality control
-  - QC
+type: method
 title: Signal Quality Assessment and Bad-Channel Detection
 description: Establishes quality assessment methods for neural recordings spanning acquisition integrity through the validity of channels, time segments, and task features; explains amplitude, noise, spatial prediction, electrode bridging, and modality-specific metrics; and validates the reliability of bad-channel determination and the boundaries of online degradation.
-created: 2026-12-19T06:26:14.977Z
+aliases:
+- Signal quality assessment
+- Signal quality control
+- Bad channel detection
+- Noisy channel detection
+- EEG quality control
+- QC
+- Signal quality assessment
+- Bad channel detection
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Signal Quality Assessment and Bad-Channel Detection
@@ -393,9 +397,9 @@ The ERP impedance comparison by Kappenman and Luck shows that contact state affe
 - Automatic detection and rejection can change trial classes, populations, and temporal distributions and affect effective spatial rank and control performance.
 - The listed parameters must be re-verified according to software, device, task, and independent validation protocols; without performing actual hardware calibration, original-algorithm reproduction, or user-data quality checks, one cannot claim that QC of real recordings has been completed.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Bigdely-Shamlo et al., 2015, Front Neuroinform | Bigdely-Shamlo N, Mullen T, Kothe C, Su KM, Robbins KA. The PREP pipeline: standardized preprocessing for large-scale EEG analysis. | 9:16 | https://doi.org/10.3389/fninf.2015.00016 | Original methods study | Public full text: bad-channel detection, referencing, and Figures 5–6; default parameters are subject to version conditions |
 | Nolan et al., 2010, J Neurosci Methods | Nolan H, Whelan R, Reilly RB. FASTER: Fully Automated Statistical Thresholding for EEG artifact Rejection. | 192:152–162 | https://doi.org/10.1016/j.jneumeth.2010.07.015 | Original study | PubMed abstract; simulated and real data, sensitivity/specificity |

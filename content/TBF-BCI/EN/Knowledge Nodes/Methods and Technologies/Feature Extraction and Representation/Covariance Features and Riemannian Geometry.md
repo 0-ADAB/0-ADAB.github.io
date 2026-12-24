@@ -1,15 +1,17 @@
 ---
 publish: true
-aliases:
-  - Covariance features
-  - Riemannian geometry
-  - SPD matrices
-  - Riemannian covariance classification
-  - MDM
-  - Tangent space classification
+type: method
 title: Covariance Features and Riemannian Geometry
 description: Represents multichannel neural time windows as symmetric positive definite covariance matrices, covering covariance estimation, affine-invariant metrics, Riemannian means, tangent-space classification, cross-domain alignment, and the applicability boundaries of practical BCI validation.
-created: 2026-12-19T06:26:15.057Z
+aliases:
+- Covariance features
+- Riemannian geometry
+- SPD matrices
+- Riemannian covariance classification
+- MDM
+- Tangent space classification
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Covariance Features and Riemannian Geometry
@@ -314,9 +316,9 @@ The original Ledoit–Wolf paper provides the basis for high-dimensional covaria
 - Target-domain centers, templates, or frequency-band selection fitted improperly from test data cause information leakage.
 - Current quantitative evidence comes mainly from original paper abstracts and public documentation; it has not been independently reproduced or systematically reviewed, and no claim is made that Riemannian methods are generally superior to other routes.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, title | Journal/release info | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Barachant et al., 2012, IEEE TBME | Barachant A, Bonnet S, Congedo M, Jutten C. Multiclass brain-computer interface classification by Riemannian geometry. | 59:920–928 | https://doi.org/10.1109/TBME.2011.2172210 | Original BCI study | Abstract and author page; MDM, TSLDA, 65.1% and 70.2% |
 | Congedo et al., 2017, Brain Comput Interfaces | Congedo M, Barachant A, Bhatia R. Riemannian geometry for EEG-based brain-computer interfaces; a primer and a review. | 4:155–174 | https://doi.org/10.1080/2326263X.2017.1297192 | Methods tutorial and review | Publisher abstract; geometry and BCI representation framework |

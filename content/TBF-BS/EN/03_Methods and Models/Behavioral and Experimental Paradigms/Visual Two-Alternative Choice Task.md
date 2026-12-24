@@ -266,11 +266,11 @@ The table below does not treat all studies as the same type of independent repli
 - **Experimental method candidates:** random-dot motion discrimination task, visual signal detection, psychometric curves, saccade tasks, wheel-behavior paradigms, Go/No-Go, two-interval 2AFC, neural population simultaneous recording, optogenetics, microstimulation, reversible neuronal inactivation.
 - **Models and evaluation candidates:** drift-diffusion model, evidence-accumulation model, Bayesian observer model, speed–accuracy tradeoff, [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Effect Size and Confidence Interval|effect size and confidence interval]], internal validity, reproducibility, publication bias, lapse and choice-history models.
 
-## References
+## 关键文献与资料
 
 Body text uses **author–year–journal abbreviation** form, e.g., `(Roitman & Shadlen, 2002, J Neurosci)`, `(Burgess et al., 2017, Cell Rep)`; the bibliography follows the previous Markdown table layout, fully including authors and titles, journal volume/pages, DOI, material type, and main support boundaries. The two 2001 psychometric-function papers by the same author pair are distinguished by `2001a / 2001b`. Large IBL collaborative studies are credited to the consortium; associated data publications must not be miscounted as independent replications.
 
-| Citation in text | Authors and full paper/book title | Journal/publication information | DOI/permanent link | Material type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Newsome & Paré, 1988, J Neurosci) | Newsome WT; Paré EB. _A selective impairment of motion perception following lesions of the middle temporal visual area (MT)_ | J Neurosci 8:2201–2211 (1988) | [DOI](https://doi.org/10.1523/JNEUROSCI.08-06-02201.1988) | Original monkey lesion + visual psychophysics | MT lesions raised visual motion thresholds with less effect on orientation/contrast controls; specific motion task and brain region |
 | (Newsome et al., 1989, Nature) | Newsome WT; Britten KH; Movshon JA. _Neuronal correlates of a perceptual decision_ | Nature 341:52–54 (1989) | [DOI](https://doi.org/10.1038/341052a0) | Original monkey MT single-unit + behavior | Link between neural and psychophysical sensitivity in the same task; coding correlation does not imply causal necessity |

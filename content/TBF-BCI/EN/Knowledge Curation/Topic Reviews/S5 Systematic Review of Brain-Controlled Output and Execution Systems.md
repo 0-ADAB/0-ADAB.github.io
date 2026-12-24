@@ -1,8 +1,11 @@
 ---
 publish: true
-title: S5 Systematic Review of Brain-Controlled Output and Execution Systems
-description: Organizes the S5 systems topic around decoded output, command confirmation, control mapping, assistive autonomy, communication and physical execution, safety boundaries, and feedback interfaces.
-created: 2026-12-19T06:26:15.975Z
+type: topic_review
+title: "S5 Systematic Review of Brain-Controlled Output and Execution Systems"
+description: "Organizes the S5 systems topic around decoded output, command confirmation, control mapping, assistive autonomy, communication and physical execution, safety boundaries, and feedback interfaces."
+aliases: []
+review_status: draft
+agent: GPT-6.2
 ---
 
 # S5 Systematic Review of Brain-Controlled Output and Execution Systems
@@ -193,6 +196,6 @@ There is not yet reviewed node or original evidence support for specific control
 
 The above are candidate mappings; file existence and review status have not yet been verified. Directions for further reading: R-11 neural decoding and models; R-13 closed-loop feedback, learning, and adaptation; R-15 closed-loop brain-environment interaction and real-time system integration; R-23 handwriting, speech and voice neuroprostheses; R-24 brain-controlled computers, robotic arms, and mobility assistance; R-25 brain-controlled electrical stimulation, exoskeletons, and walking restoration; D-12, D-13, D-15; P-05 low latency, reliability, and natural continuous control. Candidate navigation entries N/S5 and N/A02.
 
-## References
+## 关键文献与资料
 
 Editorial basis: BCI Knowledge Base Content Development Master Blueprint v1.0, R-12, N/S5, and corresponding candidate foundation nodes; Three-Stage Knowledge Organization Principles v1.0; Topic Review Template v0.1; Knowledge Curation Agent Prompt v1.0. The above materials are used to determine scope and structure, and do not serve as scientific or device safety evidence. Reviewed foundation nodes and related original materials have not yet been obtained; no scientific citations or reference list are established for now.

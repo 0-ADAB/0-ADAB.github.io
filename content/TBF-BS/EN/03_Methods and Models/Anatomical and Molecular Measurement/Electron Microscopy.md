@@ -263,13 +263,13 @@ Januszewski et al. previously proposed flood-filling network segmentation; Buhma
 - **Data processing and evidence:** brain-region segmentation, three-dimensional image registration, deep-learning neuron segmentation, manual proofreading, synapse identification, data version management, false positives and false negatives, reproducibility, measurement validity.
 - **Cross-evidence associations:** AMPA receptor, functional connectivity, optogenetics, patch clamp, in vivo calcium imaging, [[TBF-BS/EN/04_Evidence and Reasoning/Types of Inference/Correlation and Causation|correlation and causation]].
 
-## References
+## 关键文献与资料
 
 The main text uniformly uses `(Author et al., Year, Journal abbreviation)`, with `&` for two authors and no `et al.` when there is a single first author; institutional collaborative papers use the institution name. Each row contains a **citation key exactly matching the main text**, the full title, journal information, DOI or accessible permanent entry, evidence type, and inferential boundaries.
 
 **Principles of literature vetting:** prioritize original technical papers, application studies across multiple experimental systems, direct comparisons of fixation methods, and data-reconstruction quality-control studies; reviews are labeled separately. The 2024 FlyWire companion papers and the 2025 MICrONS further analyses use data shared with the main resource and cannot be counted as additional independent biological replications. Gray (1959) uses a PubMed permanent entry, and no DOI is fabricated.
 
-| In-text citation | Authors, year, and paper title | Journal and volume/pages | DOI / permanent link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | `(Gray, 1959, J Anat)` | Gray EG (1959). Axo-somatic and axo-dendritic synapses of the cerebral cortex: an electron microscope study. | J Anat 93:420–433 | [Original entry](https://pubmed.ncbi.nlm.nih.gov/13829103/) | Classic original ultrastructural study | Showed ultrastructural differences of cortical chemical synapses and the basis of morphological classification; morphological types cannot alone determine transmitter identity or physiological effects. |
 | `(White et al., 1986, Philos Trans R Soc Lond B Biol Sci)` | White JG, Southgate E, Thomson JN, Brenner S (1986). The structure of the nervous system of the nematode Caenorhabditis elegans. | Philos Trans R Soc Lond B Biol Sci 314:1–340 | [Original entry](https://doi.org/10.1098/rstb.1986.0056) | Classic serial-section connectome | Provided systematic morphology and connectivity reconstruction of the C. elegans nervous system; a single reconstructed individual cannot be treated as the constant network at all developmental stages. |

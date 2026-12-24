@@ -1,8 +1,11 @@
 ---
 publish: true
-title: How Can the Contributions of Brain Activity, EMG and Eye Movements to Decoding Be Distinguished?
-description: Focusing on scalp EEG decoding, distinguishes physical mixing, predictive contribution, and functional dependence among brain-source activity, EMG, and eye-movement-related signals, and organizes evidence and inference boundaries from simultaneous peripheral recordings, signal separation, control decoding, and experimental-condition manipulation.
-created: 2026-12-19T06:26:15.732Z
+type: question
+title: "How Can the Contributions of Brain Activity, EMG and Eye Movements to Decoding Be Distinguished?"
+description: "Focusing on scalp EEG decoding, distinguishes physical mixing, predictive contribution, and functional dependence among brain-source activity, EMG, and eye-movement-related signals, and organizes evidence and inference boundaries from simultaneous peripheral recordings, signal separation, control decoding, and experimental-condition manipulation."
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # How Can the Contributions of Brain Activity, EMG and Eye Movements to Decoding Be Distinguished?
@@ -364,11 +367,11 @@ The selected evidence in this node cannot yet determine generally:
 
 The above are the answer boundaries of the included evidence, not claims that no relevant research exists in the field as a whole. This round did not specifically verify EMG residual levels across motor imagery paradigms, all real-time artifact-processing algorithms, or peripheral independence during long-term clinical use.
 
-## References
+## 关键文献与资料
 
 Verification date: 2026-12-07. Each entry states the actual verification scope; works for which only a formal abstract or body-text excerpt was obtained are not considered fully verified against the full text.
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Goncharova et al., 2003, Clin Neurophysiol) | Goncharova II, McFarland DJ, Vaughan TM, Wolpaw JR. (2003). EMG contamination of EEG: spectral and topographical characteristics. | Clinical Neurophysiology, 114(9), 1580–1593. | [DOI](https://doi.org/10.1016/S1388-2457\(03\)00093-2)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/12948787/) | Human controlled muscle contraction original study | Verified formal abstract: 25 participants, contraction levels, spectra, scalp propagation; does not provide EMG detection thresholds for all tasks. |
 | (Pope et al., 2022, Brain Behav) | Pope KJ et al. (2022). Managing electromyogram contamination in scalp recordings: An approach identifying reliable beta and gamma EEG features of psychoses or other disorders. | Brain and Behavior, 12(9), e2721. | [DOI](https://doi.org/10.1002/brb3.2721)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/35919931/)；[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9480942/) | Human reference recording and methodological analysis | Verified formal abstract, figure captions, and body-text excerpts: neuromuscular-blockade reference in 6 participants, residual EMG, Laplacian conditions; does not directly measure task decoding. |

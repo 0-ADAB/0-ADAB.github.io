@@ -209,11 +209,11 @@ See (Salinas & Abbott, 1994, J Comput Neurosci; Ma et al., 2006, Nat Neurosci; C
 - **Place cells, grid cells, boundary cells:** [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Hippocampus|Hippocampus]]–entorhinal cortex spatial population activity coding and environmental remapping.
 - **Neural signal decoding, multivariate pattern analysis, encoding models:** Complementary methods for population readout and discrimination of representational mechanisms.
 
-## References
+## 关键文献与资料
 
 **Formatting conventions:** The main text uniformly uses `(Author et al., Year, Journal)`; two authors keep both surnames joined with `&`, and a single author is written with the surname only; the "In-text Citation" column in the table exactly matches the citation strings actually used in the main text. Entries are ordered by ascending publication year, and alphabetically by first author within the same year. The sourcing strategy prioritizes journal publisher pages and PubMed/PMC records, checking authors, year, title, journal, volume/pages, and DOI; "verified bibliography and searchable abstracts" **does not equal** obtaining all full texts paper by paper, recalculating all raw data, or completing a formal systematic review.
 
-| In-text Citation | Authors, Year, and Paper Title | Journal/Volume–Pages | DOI/Permanent Entry | Nature of Material | Main Support and Limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Georgopoulos et al., 1982, J Neurosci) | Georgopoulos AP; Kalaska JF; Caminiti R; Massey JT (1982). On the relations between the direction of two-dimensional arm movements and cell discharge in primate motor cortex | J Neurosci 2(11):1527–1537 | [DOI](https://doi.org/10.1523/JNEUROSCI.02-11-01527.1982) | Original macaque single-neuron recording | Directional tuning with approximate cosine fit; observing tuning is not equivalent to proving a summation circuit |
 | (Georgopoulos et al., 1986, Science) | Georgopoulos AP; Schwartz AB; Kettner RE (1986). Neuronal population coding of movement direction | Science 233(4771):1416–1419 | [DOI](https://doi.org/10.1126/science.3749885) | Classic original experiment/algorithm proposal | Weighted summation of neuronal preferred directions can predict reaching direction; not equivalent to the nervous system implementing it this way |

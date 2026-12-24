@@ -253,9 +253,9 @@ BCI 输入不一定是单个最接近运动皮层的接触点。特征选择还�
 
 [[TBF-BCI/ZH/知识节点/方法与技术/脑信号采集与定位/电极定位与影像配准|电极定位与影像配准]]（接触点解剖定位）；[[TBF-BCI/ZH/知识节点/方法与技术/脑信号采集与定位/脑电源定位|脑电源定位]]（源估计与 SEEG 直接电位采样不同，后者仍不是全脑源真值）；[[TBF-BCI/ZH/知识节点/方法与技术/脑信号采集与定位/脑磁图记录（MEG）|脑磁图记录（MEG）]]（另一种电磁观测）。知识库归档路径尚未核对，暂用纯文本。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Alomar et al., 2016, Neurosurg Clin N Am)|Alomar S, Jones J, Maldonado A, Gonzalez-Martinez J. The Stereo-Electroencephalography Methodology|27:83–95|<https://doi.org/10.1016/j.nec.2015.08.003>|临床方法综述|PubMed 摘要；三维癫痫网络方法及边界 |
 | (Mercier et al., 2022, Neuroimage)|Mercier MR et al. Advances in human intracranial electroencephalography research, guidelines and good practices|2022:119438|<https://doi.org/10.1016/j.neuroimage.2022.119438>|研究方法综述及建议|可获取正文 §§1.3、2.1、3；采集、空间采样、重参考及病理质控 |

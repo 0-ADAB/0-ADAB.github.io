@@ -1,14 +1,16 @@
 ---
 publish: true
-aliases:
-  - Character selection task
-  - Copy spelling task
-  - Free spelling task
-  - BCI spelling task
-  - Brain–computer interface spelling task
+type: method
 title: Character Selection and Free Spelling Task
 description: Experimental tasks for selecting characters, editing commands, or word candidates through a brain–computer interface to complete specified text and autonomous communication, covering selection and communication layers, text reference, error-correction cost, user autonomy, and long-term home validation.
-created: 2026-12-19T06:26:14.926Z
+aliases:
+- Character selection task
+- Copy spelling task
+- Free spelling task
+- BCI spelling task
+- Brain–computer interface spelling task
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Character Selection and Free Spelling Task
@@ -511,9 +513,9 @@ This is not repeated evidence from two independent participants. Long-term pract
 
 The above is organized from BCI-AAC evaluation methods and actual spelling and home-use studies. The state machine, logs, mathematical examples, and Chinese input method design suggestions in this article are explicitly marked engineering expressions, not a validated unified standard. Detailed protocols of studies specifically on Chinese BCI spelling and all original study data were not obtained, so the corresponding evidence gaps are retained.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Farwell & Donchin, 1988, Electroencephalogr Clin Neurophysiol) | Lawrence A. Farwell & Emanuel Donchin. Talking off the top of your head: toward a mental prosthesis utilizing event-related brain potentials | Electroencephalogr Clin Neurophysiol 70:510–523 | [DOI](https://doi.org/10.1016/0013-4694\(88\)90149-6) | Foundational human study | Formal abstract: P300 matrix and character selection; complete configuration not verified. |
 | (Nijboer et al., 2008, Clin Neurophysiol) | Femke Nijboer et al. A P300-based brain-computer interface for people with amyotrophic lateral sclerosis | Clin Neurophysiol 119:1909–1916 | [DOI](https://doi.org/10.1016/j.clinph.2008.03.034); [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC2853977/) | Original human study | Methods, Table 2, Results: copy and autonomous expression, different settings and online/offline differences; not recomputed. |

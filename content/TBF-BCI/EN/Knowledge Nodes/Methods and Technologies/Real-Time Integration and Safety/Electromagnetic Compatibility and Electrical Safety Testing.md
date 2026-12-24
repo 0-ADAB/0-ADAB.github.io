@@ -374,9 +374,9 @@ To be supplemented: full texts of applicable formal standards and a clause-by-cl
 
 Neural recording reference and grounding strategies; stimulation and recording timing coordination; closed-loop online debugging; cortical surface electrical stimulation; intracortical microstimulation (ICMS); closed-loop deep brain stimulation (aDBS). Actual archive paths and wikilink targets were not verified, so plain text is retained for now.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (IEC, 60601-1 Ed.3.2)|IEC. Medical electrical equipment — Part 1: General requirements for basic safety and essential performance|2005+A1:2012+A2:2020 consolidated edition|<https://webstore.iec.ch/en/publication/67497>|International standard|Official catalogue, scope, and relationship to particular standards; complete clauses not obtained |
 | (IEC, 60601-1-2 Ed.4.1)|IEC. Medical electrical equipment — Part 1-2: Electromagnetic disturbances — Requirements and tests|2014+A1:2020 consolidated edition|<https://webstore.iec.ch/en/publication/67554>|International standard|Official catalogue and main changes; environment, ports, risk, and criteria; complete level tables not obtained |

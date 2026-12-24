@@ -1,15 +1,17 @@
 ---
 publish: true
-aliases:
-  - Neuropixels
-  - Neuropixels probe
-  - Neuropixels 1.0
-  - Neuropixels 2.0
-  - Neuropixels Ultra
-  - High-density CMOS silicon neural probes
+type: hardware
 title: Neuropixels Neural Probes
 description: A family of high-density penetrating silicon neural probes with integrated CMOS electronics, covering site selection, analog front ends, digitization, generational specifications, motion correction, long-term animal recordings, and human intraoperative evidence.
-created: 2026-12-19T06:26:15.245Z
+aliases:
+- Neuropixels
+- Neuropixels probe
+- Neuropixels 1.0
+- Neuropixels 2.0
+- Neuropixels Ultra
+- High-density CMOS silicon neural probes
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Neuropixels Neural Probes
@@ -330,9 +332,9 @@ Source: (Steinmetz et al., 2021, Science; Ye et al., 2025, Neuron; Chung et al.,
 
 This node has not obtained complete technical manuals, current regulatory labels, or human long-term implantation material and safety test data for all commercial hardware revisions. Human intraoperative use or availability from a research project cannot be used to conclude that a device is approved as a long-term clinical BCI. The specific research version, human study protocol, and permitted uses must be verified independently.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Jun et al., 2017, Nature) | James J. Jun et al. Fully integrated silicon probes for high-density recording of neural activity | Nature 551, 232–236 | [DOI](https://doi.org/10.1038/nature24636) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5955206/) | Original device and animal study; main text and figure fragments | 1.0 structure, frequency bands, noise, impedance, and animal recordings; not applied to other revisions. |
 | (Steinmetz et al., 2021, Science) | Nicholas A. Steinmetz et al. Neuropixels 2.0: A miniaturized high-density probe for stable, long-term brain recordings | Science 372(6539), eabf4588 | [DOI](https://doi.org/10.1126/science.abf4588) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8244810/) | Original device and chronic animal study; main text and Methods | 2.0 geometry, 14-bit paper version, noise, power consumption, long-term recording, and motion correction. |

@@ -262,11 +262,11 @@ Test–retest studies of probabilistic reversal from 2022–2025 also remind us:
 - **Methods and models:** reinforcement learning, Rescorla–Wagner updating, Bayesian state inference, reward devaluation, attentional set shifting, stop-signal paradigm, fMRI decoding, neuropharmacological intervention.
 - **Evidence quality:** construct validity, reliability, reproducibility, causal inference, parameter recovery, model recovery, data leakage.
 
-## References
+## 关键文献与资料
 
 **Compilation rules:** in-text citations are uniformly formatted as `(author, year, journal abbreviation)`; tables use formal journal volume/issue/year rather than the online-first year, and include DOI, material type, and "what it supports and what it cannot support." The literature covers classic primate lesions, rodent interventions, human imaging, computational models, and recent direct test–retest evidence. The bibliography and core results have been checked against public journal, PubMed, or PMC entry points; **all raw data were not recomputed paper by paper**.
 
-| Citation in text | Authors and paper title | Journal and volume/pages | DOI/permanent link | Material type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Dias et al., 1996, Nature) | Dias R.; Robbins T.W.; Roberts A.C. — Dissociation in prefrontal cortex of affective and attentional shifts | Nature 380:69–72 | [DOI](https://doi.org/10.1038/380069a0) | Original primate lesion experiment | Value reversal and attentional dimension shifting are dissociable; specific prefrontal lesions and paradigm limit interpretation. |
 | (O'Doherty et al., 2001, Nat Neurosci) | O'Doherty J.; Kringelbach M.L.; Rolls E.T.; Hornak J.; Andrews C. — Abstract reward and punishment representations in the human orbitofrontal cortex | Nat Neurosci 4:95–102 | [DOI](https://doi.org/10.1038/82959) | Original human fMRI | Orbitofrontal activity during monetary reward/punishment reversal; correlation does not imply necessary mechanism. |

@@ -159,7 +159,7 @@ Information about grasp type and force level does not appear with equal strength
 
 - **Possible new node candidates (not implying they already exist):** primary motor cortex (M1); dorsal premotor cortex (PMd); motor direction tuning; population vector; corticospinal pathway; motor cortical output-null subspace; neural population dynamics; neural manifold; muscle synergies; brain–computer interface; sensory feedback in motor control; representational stability in motor learning.
 
-## References
+## 关键文献与资料
 
 > **Reference organization:** In-text citations use `(author et al., year, journal abbreviation)`; for two authors use `&`, and for a single author retain the surname. The "In-text citation" field of the reference table matches the text item by item. All DOIs are links, and reference types distinguish original research, modeling studies, and reviews; "Evidence support and limitation" is not a quotation from the paper but an editorial evidence evaluation for the question of this node. **Literature search and verification completed as of 2026-10-17.**
 

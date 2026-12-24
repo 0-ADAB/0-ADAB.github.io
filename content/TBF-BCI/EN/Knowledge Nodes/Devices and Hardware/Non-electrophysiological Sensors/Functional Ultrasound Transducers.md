@@ -1,11 +1,13 @@
 ---
 publish: true
-aliases:
-  - Functional ultrasound transducer
-  - fUS transducer
+type: hardware
 title: Functional Ultrasound Transducers
-description: Ultrasound transmit/receive arrays for functional ultrasound brain imaging, covering acoustic-electrical conversion, acoustic interfaces, performance validation, and brain–computer interface application limits.
-created: 2026-12-19T06:26:15.335Z
+description: "Ultrasound transmit/receive arrays for functional ultrasound brain imaging, covering acoustic-electrical conversion, acoustic interfaces, performance validation, and brain–computer interface application limits."
+aliases:
+- Functional ultrasound transducer
+- fUS transducer
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Functional Ultrasound Transducers
@@ -149,9 +151,9 @@ Source: (FDA, 2026 accessed, Ultrasound Imaging; Ultrasound Technologies, 2020, 
 
 Diagnostic ultrasound safety management usually focuses on the thermal index (thermal index, TI), mechanical index (mechanical index, MI), and the as low as reasonably achievable (as low as reasonably achievable, ALARA) principle. These indices are exposure-management information, not directly measured brain-tissue temperature rise or individual risk probability. FDA's general diagnostic ultrasound description cannot replace dedicated safety evaluation for specific research-type fUS sequences, windowed interfaces, or long-term repeated exposure. This node did not verify the complete acoustic safety report or full text of dedicated standards for the corresponding equipment, and provides no general safety limits.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Kim & Roh, 2017, Biomed. Eng. Lett.) | Jin Ho Kim, Yongrae Roh et al. Ultrasonic transducers for medical diagnostic imaging (authorship subject to linked original) | Biomedical Engineering Letters, 2017 | [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC6208471/) | Engineering review; verified structure snippets | Array structures and types; does not prove internal construction of a specific fUS probe. |
 | (Macé et al., 2011, Nat. Methods) | Emilie Macé et al. Functional ultrasound imaging of the brain | Nature Methods, 2011 | [publisher](https://www.nature.com/articles/nmeth.1641) | Original study; abstract | Rat functional ultrasound imaging and plane-wave principle. |

@@ -208,9 +208,9 @@ The following are questions that the evidence in this round cannot yet adequatel
 - How can it be verified that failure mechanisms under accelerated aging conditions are consistent with the dominant mechanisms during long-term human use?
 - What quantitative relationships exist between material damage, particles, or degradation products observed in explanted devices and long-term tissue function and clinical safety outcomes?
 
-## References
+## 关键文献与资料
 
-| Main-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Barrese et al., 2013, J Neural Eng) | Barrese JC, Rao N, Paroo K, et al. Failure mode analysis of silicon-based intracortical microelectrode arrays in non-human primates | Journal of Neural Engineering 10(6), 066014 | https://doi.org/10.1088/1741-2560/10/6/066014 | Original retrospective study | Publisher abstract and PMC full-text snippets; 78 arrays and failure classification, not representative of modern human system lifetimes |
 | (Barrese et al., 2016, J Neural Eng) | Barrese JC, Aceros J, Donoghue JP. Scanning electron microscopy of chronically implanted intracortical microelectrode arrays in non-human primates | Journal of Neural Engineering 13(2), 026003 | https://doi.org/10.1088/1741-2560/13/2/026003 | Original animal study | Publisher and PubMed abstracts; explanted electrode morphology, tissue reactions, and recording changes |

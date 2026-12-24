@@ -155,11 +155,11 @@ At present, method selection should first match the scientific question, chemica
 
 ## Related Nodes
 
-## References
+## 关键文献与资料
 
 **Formatting note:** The main text uses `(Author, Year, Journal abbreviation)` throughout; multiple references are separated by semicolons. The table is arranged by publication year. References are located by DOI or PubMed permanent URL; long author lists are abbreviated in common bibliographic format, and the permanent links can be followed to check complete author information. **A review is a synthesis of evidence, not a new independent replication experiment.**
 
-| In-text Citation | Authors, Year, and Paper Title | Journal (Volume/Pages) | DOI/Permanent Link | Source Type | Main Support and Limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Stamford et al., 1984, Neurosci Lett) | Stamford JA, Kruk ZL, Millar J, Wightman RM (1984). Striatal dopamine uptake in the rat: in vivo analysis by fast cyclic voltammetry. | Neurosci Lett 51(1):133–138 | [Original entry](https://doi.org/10.1016/0304-3940\(84\)90274-X) | Original in vivo methodological experiment | Striatal dopamine signals and drug sensitivity after electrical stimulation; does not represent clearance rates in all brain regions |
 | (Millar & Barnett, 1988, J Neurosci Methods) | Millar J, Barnett TG (1988). Basic instrumentation for fast cyclic voltammetry. | J Neurosci Methods 25(2):91–95 | [Original entry](https://doi.org/10.1016/0165-0270\(88\)90144-6) | Instrumentation methods paper | Early fast-scan circuitry and apparatus; must be considered alongside modern instrumentation standards |

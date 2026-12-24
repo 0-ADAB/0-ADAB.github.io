@@ -211,9 +211,9 @@ The following are questions this round's evidence cannot fully answer; they do n
 - How can applicability across patients, centers, device versions, and real-life environments be validated?
 - How should withdrawal, death, and functional change related to progressive disease be handled to obtain long-term estimates matching clinical goals?
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/body, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Dohle et al., 2025, Adv Sci) | Dohle E, Swanson E, Jovanovic L, et al. Toward the Clinical Translation of Implantable Brain–Computer Interfaces for Motor Impairment: Research Trends and Outcome Measures | Advanced Science, 2025 | https://doi.org/10.1002/advs.202501912 | Systematic review | Full text §3.2, Table 3; 112 papers, 57 published subjects, 23 subjects from other sources |
 | (Rubin et al., 2023, Neurology) | Rubin DB, et al. Interim Safety Profile From the Feasibility Study of the BrainGate Neural Interface System | Neurology, 2023, PMID 36639237 | https://pubmed.ncbi.nlm.nih.gov/36639237/ | Human feasibility study | Abstract; 14 patients, implant-person-days, and safety events |

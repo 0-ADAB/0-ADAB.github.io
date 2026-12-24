@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Neural Writing, Sensory Coding and Stimulation-Recording Coexistence
-description: Organizes research questions around stimulation-evoked perception, artificial sensory coding, bidirectional feedback, stimulation–recording interference, and long-term safety boundaries.
-created: 2026-12-19T06:26:16.103Z
+type: question_review
+title: "Neural Writing, Sensory Coding and Stimulation-Recording Coexistence"
+description: "Organizes research questions around stimulation-evoked perception, artificial sensory coding, bidirectional feedback, stimulation–recording interference, and long-term safety boundaries."
+aliases: []
+review_status: draft
+agent: GPT-6.2
 ---
 
 # Neural Writing, Sensory Coding and Stimulation-Recording Coexistence
@@ -73,6 +76,6 @@ Candidate dependency ranges specified by the master blueprint: F/C05 Measurement
 
 The above ranges serve only for subsequent node selection; actual filenames, main text, and human-review status have not been confirmed, so no Obsidian bidirectional links are established and candidate nodes are not treated as completed reading entries.
 
-## References
+## 关键文献与资料
 
 No original sources actually obtained and verified to support this article's scientific statements are available, so no blank reference table or fabricated citations are generated. The question scope and editorial organization are based on the _BCI Knowledge Base Content Construction Master Blueprint v1.0_ and the _Three-Stage Knowledge Organization Principles v1.0_; main-text structure follows _BCI\_Template\_question\_review\_v0.1_. These construction documents are not scientific evidence.

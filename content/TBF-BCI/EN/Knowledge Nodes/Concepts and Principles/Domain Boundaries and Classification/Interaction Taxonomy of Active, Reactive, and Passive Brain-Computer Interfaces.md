@@ -87,9 +87,9 @@ Two gaps exist at the evidence level. First, state labels for passive BCI mostly
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/Calibration Time and Training Burden|Calibration Time and Training Burden]]: a quantitative entry point for differences in training burden.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/C-096 Classification and Detection Metrics (Accuracy, Sensitivity, AUC)|C-096 Classification and Detection Metrics (Accuracy, Sensitivity, AUC)]]: evaluation conventions for detection performance in reactive and passive BCI.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Zander et al., 2010, Brain-Computer Interfaces) | Zander T. O., Kothe C., Jatzev S., Gaertner M., 2010. Enhancing human-computer interaction with input from active and passive brain-computer interfaces | Brain-Computer Interfaces (Human-Computer Interaction Series), pp. 181–199, Springer | https://doi.org/10.1007/978-1-84996-272-8\_11 | Book chapter (original source of the taxonomy) | Supports the tripartite taxonomy, the grouping of active/reactive types, the positioning of passive BCI as a low-cost interaction channel, and the possibility of superimposing types into hybrid systems; verification was limited to the abstract and chapter metadata, and the full text was not read |
 | (Zander & Kothe, 2011, J Neural Eng) | Zander T. O., Kothe C., 2011. Towards passive brain-computer interfaces: applying brain-computer interface technology to human–machine systems in general | Journal of Neural Engineering, 8(2): 025005 | https://doi.org/10.1088/1741-2560/8/2/025005 | Original theoretical paper | Supports the definition of passive BCI, the RBSD technical core, and the proposals oriented toward healthy users and a unified taxonomy; verification was limited to the abstract |

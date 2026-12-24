@@ -185,11 +185,11 @@ The validity of inference at these layers is affected respectively by signal phy
 - **Analysis models:** General linear model (GLM), functional connectivity, independent component analysis (ICA), multivariate pattern analysis (MVPA), multiple-comparison correction, brain network atlases.
 - **Evidence quality:** [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]], measurement reliability, reverse inference, causal inference, motion artifacts, global signal regression (GSR).
 
-## References
+## 关键文献与资料
 
 **Usage notes:** The main text consistently uses author–year citations of the form "author–year–journal abbreviation"; multiple papers are separated by semicolons. The table below preferentially provides verified formal paper DOIs; the DOI of Dale & Buckner (1997) contains special symbols, so the PubMed permanent link is used here to avoid Obsidian Markdown link parsing problems. **"Source type" distinguishes original research, method development, reviews, and guidelines; guidelines are normative recommendations and cannot be treated as experimental causal evidence.**
 
-| In-text citation | Authors and paper title | Journal / volume/pages | DOI / permanent link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Ogawa et al., 1990, PNAS) | Ogawa S, Lee TM, Kay AR, Tank DW. Brain magnetic resonance imaging with contrast dependent on blood oxygenation. | PNAS, 87(24):9868–9872 | [DOI](https://doi.org/10.1073/pnas.87.24.9868) | Original study / animal experiment | Laid the basis for endogenous deoxyhemoglobin susceptibility contrast; not direct localization of human cognitive activity. |
 | (Kwong et al., 1992, PNAS) | Kwong KK, et al. Dynamic magnetic resonance imaging of human brain activity during primary sensory stimulation. | PNAS, 89(12):5675–5679 | [DOI](https://doi.org/10.1073/pnas.89.12.5675) | Original study / human task experiment | A pioneer of dynamic functional imaging during human sensory stimulation; does not mean direct recording of neural electrical activity. |

@@ -82,7 +82,7 @@ Controversial parts should be clearly flagged: the traditional bulk-flow model o
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Primary Somatosensory Cortex|Primary Somatosensory Cortex]] — Shares MCA supply with the motor cortex.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Sensorimotor Circuits|Sensorimotor Circuits]] — Circuit consequences of vascular injury.
 
-## References
+## 关键文献与资料
 
 | Section | In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/permanent link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

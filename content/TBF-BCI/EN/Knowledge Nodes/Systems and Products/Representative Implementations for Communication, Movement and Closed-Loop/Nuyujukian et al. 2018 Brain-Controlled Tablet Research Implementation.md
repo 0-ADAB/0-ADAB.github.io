@@ -180,8 +180,8 @@ The original paper provides the following locating materials:
 
 This round verified paper main text, figure/table captions, and video-related main-text descriptions; did not watch supplementary videos one by one, nor transcribe all data of the three tables cell by cell. The original paper states raw participant data were not public for privacy reasons and data-access requests can be made to the research team. Complete real-time decoding source code, Bluetooth interface implementation, and raw neural data were not obtained, so complete reproduction of the experiment is not claimed.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Nuyujukian et al., 2018, PLoS One) | Nuyujukian, P., Albites Sanabria, J., Saab, J., Pandarinath, C., Jarosiewicz, B., Blabe, C. H., Franco, B., Mernoff, S. T., Eskandar, E. N., Simeral, J. D., Hochberg, L. R., Shenoy, K. V., & Henderson, J. M. (2018). Cortical control of a tablet computer by people with paralysis. | PLoS ONE, 13(11), e0204566; 2018-11-21; PMID 30462658 | [DOI and open full text](https://doi.org/10.1371/journal.pone.0204566); [PubMed](https://pubmed.ncbi.nlm.nih.gov/30462658/); [PMC6248919](https://pmc.ncbi.nlm.nih.gov/articles/PMC6248919/) | Original human study, three-participant feasibility validation | Verified publisher HTML main text, Methods, Results, Discussion, figure/table captions, and data-availability statement; supports 2018 actual integrated configuration and functional performance, not long-term independent deployment or population clinical-efficacy conclusions. Original paper uses CC0 open license. |

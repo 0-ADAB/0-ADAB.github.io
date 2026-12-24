@@ -86,9 +86,9 @@ Modality is not the determining factor of performance. Differences within a moda
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/Levels of Research Evidence and Bias|Levels of Research Evidence and Bias]]: an assessment framework for differences in the amount of evidence across modalities.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/Calibration Time and Training Burden|Calibration Time and Training Burden]]: the user-side cost of differences between modalities.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/Institution, Year, and Title | Journal/Publication Information | DOI/Permanent Link | Source Type | Main Support and Limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Wolpaw et al., 2002, Clin Neurophysiol) | Wolpaw JR, Birbaumer N, McFarland DJ, Pfurtscheller G, Vaughan TM. 2002. Brain–computer interfaces for communication and control | Clin Neurophysiol, 113(6): 767–791 | https://doi.org/10.1016/S1388-2457(02)00057-3 | Review / definition paper | Supports the definition of BCI and the paradigm dimensions (does not include a modality classification table); bibliographic record verified only |
 | (Lebedev & Nicolelis, 2017, Physiol Rev) | Lebedev MA, Nicolelis MAL. 2017. Brain-Machine Interfaces: From Basic Science to Neuroprostheses and Neurorehabilitation | Physiol Rev, 97(2): 767–837 | https://doi.org/10.1152/physrev.00027.2016 | Peer-reviewed review | Supports organizing the signal taxonomy by recording technology; bibliographic record verified only |

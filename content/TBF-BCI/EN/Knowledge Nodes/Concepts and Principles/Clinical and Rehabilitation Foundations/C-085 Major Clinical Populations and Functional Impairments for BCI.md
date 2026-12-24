@@ -260,7 +260,7 @@ The foremost issue for implanted interfaces is **long-term safety and device lif
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Speech Production and Language Networks|Speech Production and Language Networks]] (to be built): the key differentiating basis in the dysarthria and aphasia section.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Inner Speech and Attempted Speech|Inner Speech and Attempted Speech]] (to be built): potential signal sources for speech decoding in totally locked-in state and late-stage ALS.
 
-## References
+## 关键文献与资料
 
 | Section | In-Text Citation | Authors/Institutions, Year and Title | Journal/Publication Information | DOI/Stable Link | Source Type | Main Support and Limitations |
 | --- | --- | --- | --- | --- | --- | --- |

@@ -1,11 +1,14 @@
 ---
 publish: true
+type: method
+title: "Motor Imagery Paradigm"
+description: "A task of mental simulation of movement without an actual motor requirement, used to study and decode movement-related neural representations and to support research on voluntary control, neurofeedback, and motor rehabilitation."
 aliases:
-  - Motor imagery paradigm
-  - MI paradigm
-title: Motor Imagery Paradigm
-description: A task of mental simulation of movement without an actual motor requirement, used to study and decode movement-related neural representations and to support research on voluntary control, neurofeedback, and motor rehabilitation.
-created: 2026-12-19T06:26:14.953Z
+  - "Motor imagery paradigm"
+  - "MI paradigm"
+  - "Motor imagery paradigm"
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Motor Imagery Paradigm
@@ -236,7 +239,7 @@ This node does not directly classify rehabilitation studies using motor attempt 
 
 (Ang et al., 2012, Front Neurosci) applied FBCSP to these two competition datasets and compared multiclass extensions, feature selection, and cross-session performance. The published evaluation-set mean $\kappa$ was 0.569 for 2a and 0.600 for 2b; these are not accuracies of 56.9% or 60.0%, nor are they closed-loop measured speeds. The paper's tables also show inter-individual differences, and some filter-bank comparisons did not reach statistical significance, so it cannot be concluded that FBCSP is superior to single-band CSP for any MI data.
 
-Reproducibility entry points: [official competition data](https://www.bbci.de/competition/iv/), [FBCSP method paper](https://doi.org/10.3389/fnins.2012.00039). This node verified the description and relevant paper sections without independently re-running the results.
+[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] entry points: [official competition data](https://www.bbci.de/competition/iv/), [FBCSP method paper](https://doi.org/10.3389/fnins.2012.00039). This node verified the description and relevant paper sections without independently re-running the results.
 
 ### Covariance Geometry and Clinical Research
 
@@ -257,9 +260,9 @@ Reproducibility entry points: [official competition data](https://www.bbci.de/co
 
 Related topics (existing knowledge-base file names and links to be verified): motor imagery, sensorimotor rhythm, event-related desynchronization and synchronization, common spatial pattern, filter bank common spatial pattern, motor attempt paradigm, motor execution and observation paradigm.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Pfurtscheller & Neuper, 1997, Neurosci Lett) | G. Pfurtscheller; C. Neuper. 1997. Motor imagery activates primary sensorimotor area in humans | Neuroscience Letters, 239(2–3), 65–68 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/9469657/) | Original study; abstract | Local EEG changes related to unilateral MI; does not represent universal decoding performance |
 | (Pfurtscheller et al., 1999, Neurosci Lett) | G. Pfurtscheller et al. 1999. Visually guided motor imagery activates sensorimotor areas in humans | Neuroscience Letters | [PubMed](https://pubmed.ncbi.nlm.nih.gov/10454155/) | Original study; abstract | Sensorimotor-area EEG modulation during visually cued MI |
@@ -270,4 +273,4 @@ Related topics (existing knowledge-base file names and links to be verified): mo
 | (Tangermann et al., 2012, Front Neurosci) | M. Tangermann et al. 2012. Review of the BCI Competition IV | Frontiers in Neuroscience, 6, 55 | [DOI](https://doi.org/10.3389/fnins.2012.00055) | Competition review; relevant body passages | Tasks, competition splits, and evaluation rules |
 | (Ang et al., 2012, Front Neurosci) | K. K. Ang; Z. Y. Chin; C. Wang; C. Guan; H. Zhang. 2012. Filter Bank Common Spatial Pattern Algorithm on BCI Competition IV Datasets 2a and 2b | Frontiers in Neuroscience, 6, 39 | [DOI](https://doi.org/10.3389/fnins.2012.00039) | Original method study; relevant full-text sections | Sections 2–4, FBCSP, multiclass, cross-session and evaluation results |
 | (Barachant et al., 2012, IEEE Trans Biomed Eng) | A. Barachant et al. 2012. Multiclass brain-computer interface classification by Riemannian geometry | IEEE Transactions on Biomedical Engineering | [PubMed](https://pubmed.ncbi.nlm.nih.gov/22010143/) | Original method study; abstract and authors' description | SPD covariance representation and classification; unverified performance not cited |
-| (Ang et al., 2015, Clin EEG Neurosci) | K. K. Ang et al. 2015. A Randomized Controlled Trial of EEG-Based Motor Imagery Brain-Computer Interface Robotic Rehabilitation for Stroke | Clinical EEG and Neuroscience, October 2015 issue | [DOI](https://doi.org/10.1177/1550059414522229) | Randomized controlled study; abstract and publication information | MI-BCI robotic rehabilitation study; clinical effects not comprehensively verified |
+| (Ang et al., 2015, Clin EEG Neurosci) | K. K. Ang et al. 2015. A Randomized Controlled Trial of EEG-Based [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Imagery\|Motor Imagery]] Brain-Computer Interface Robotic Rehabilitation for Stroke | Clinical EEG and Neuroscience, October 2015 issue | [DOI](https://doi.org/10.1177/1550059414522229) | Randomized controlled study; abstract and publication information | MI-BCI robotic rehabilitation study; clinical effects not comprehensively verified |

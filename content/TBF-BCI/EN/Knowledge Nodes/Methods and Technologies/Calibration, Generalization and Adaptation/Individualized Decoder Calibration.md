@@ -1,13 +1,15 @@
 ---
 publish: true
-aliases:
-  - Individualized decoder calibration
-  - Subject-specific decoder calibration
-  - Personalized BCI calibration
-  - Individual decoder calibration
+type: method
 title: Individualized Decoder Calibration
 description: Estimation of decoding parameters specific to an individual's neural signals, task, and feedback state; open-loop and closed-loop calibration, regularization, coadaptation, self-calibration, and evaluation of calibration cost.
-created: 2026-12-19T06:26:14.997Z
+aliases:
+- Individualized decoder calibration
+- Subject-specific decoder calibration
+- Personalized BCI calibration
+- Individual decoder calibration
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Individualized Decoder Calibration
@@ -337,9 +339,9 @@ The study performed self-paced point-and-click input on an intracortical BCI in 
 
 Currently, studies differ in their definitions of calibration time origin, task difficulty, user experience, and success conditions; a unified optimal calibration duration across methods cannot be computed directly from the above studies. The formulas listed here are standard forms of the corresponding models or explicitly labeled engineering expressions; the original algorithms and data were not independently reproduced. Some sources were available only as abstracts and indexed body snippets and await item-by-item manual full-text verification; `draft` is retained.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Vidaurre et al., 2011, Neural Comput | Vidaurre C, Sannelli C, Müller KR, Blankertz B. Machine-learning-based coadaptive calibration for brain-computer interfaces. | 23(3):791–816 | https://doi.org/10.1162/NECO\_a\_00089 | Original study | PubMed abstract: 11 people, adaptation procedure and timing; full-text hyperparameters not re-verified. |
 | Jarosiewicz et al., 2013, J Neural Eng | Jarosiewicz B et al. Advantages of closed-loop calibration in intracortical brain-computer interfaces for people with tetraplegia. | 10(4):046012 | https://doi.org/10.1088/1741-2560/10/4/046012 | Original human study | Publisher and PubMed abstracts: open- versus closed-loop comparison. |

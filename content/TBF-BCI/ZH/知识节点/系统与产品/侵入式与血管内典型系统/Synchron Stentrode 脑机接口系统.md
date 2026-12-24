@@ -1,12 +1,14 @@
 ---
 publish: true
+type: system
+title: "Synchron Stentrode 脑机接口系统"
+description: "Synchron 血管内支架电极脑机接口的研究系统架构、数字开关解码、SWITCH 与 COMMAND 人体研究、安全性及第二代系统转化进展。"
 aliases:
-  - Stentrode
-  - Stentrode BCI System
-  - Synchron BCI
-title: Synchron Stentrode 脑机接口系统
-description: Synchron 血管内支架电极脑机接口的研究系统架构、数字开关解码、SWITCH 与 COMMAND 人体研究、安全性及第二代系统转化进展。
-created: 2026-12-18T14:40:57.203Z
+  - "Stentrode"
+  - "Stentrode BCI System"
+  - "Synchron BCI"
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Synchron Stentrode 脑机接口系统
@@ -220,9 +222,9 @@ SWITCH 四名植入受试者在十二个月观察期内未出现血管闭塞或�
 
 以上是研究事件而非完整商业硬件版本表。可通过文末 DOI、PMC 和临床登记入口核查。未取得完整原始神经数据、生产级解码代码、完整系统设计文件及植入协议，未实际复现研究。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Oxley et al., 2016, Nat Biotechnol) | Oxley TJ et al. Minimally invasive endovascular stent-electrode array for high-fidelity, chronic recordings of cortical neural activity. | Nat Biotechnol 34, 320–327 | [10.1038/nbt.3428](https://doi.org/10.1038/nbt.3428) | 动物原始研究；摘要 | 血管内记录基础，非人体系统验证 |
 | (Oxley et al., 2021, J Neurointerv Surg) | Oxley TJ et al. Motor neuroprosthesis implanted with neurointerventional surgery improves capacity for activities of daily living tasks in severe paralysis: first in-human experience. | J Neurointerv Surg 13, 102–108；2020 在线发表 | [10.1136/neurintsurg-2020-016862](https://doi.org/10.1136/neurintsurg-2020-016862)；[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7848062/) | 人体原始研究；摘要及检索正文片段 | 两人组合输入及居家使用；全文未完整取得 |

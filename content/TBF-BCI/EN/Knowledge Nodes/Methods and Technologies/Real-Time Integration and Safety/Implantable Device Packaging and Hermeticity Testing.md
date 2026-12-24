@@ -278,9 +278,9 @@ To be supplemented: target device structure and expected lifetime, full text of 
 
 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Biocompatibility|Biocompatibility]] evaluation methods; electrical stimulation safety testing; electromagnetic compatibility and electrical safety testing; fault detection and degradation control; hardware-in-the-loop testing. Plain-text associations retained for now.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Vanhoestenberghe & Donaldson, 2011, Artif Organs)|Vanhoestenberghe A, Donaldson N. The limits of hermeticity test methods for micropackages|2011|<https://doi.org/10.1111/j.1525-1594.2011.01222.x>|Methodological review|Publisher abstract; detection sensitivity limits for micro-cavities, full text not verified |
 | (Vanhoestenberghe & Donaldson, 2013, J Neural Eng)|Vanhoestenberghe A, Donaldson N. Corrosion of silicon integrated circuits and lifetime predictions in implantable electronic devices|10:031002|<https://doi.org/10.1088/1741-2560/10/3/031002>|[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability\|Reliability]] review|PubMed <https://pubmed.ncbi.nlm.nih.gov/23685410/> abstract; corrosion, lifetime, and detection capability, not recomputed |

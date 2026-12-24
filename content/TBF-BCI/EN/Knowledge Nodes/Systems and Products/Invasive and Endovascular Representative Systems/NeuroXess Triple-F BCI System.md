@@ -1,13 +1,15 @@
 ---
 publish: true
+type: system
+title: "NeuroXess Triple-F BCI System"
+description: "NeuroXess's fully-implanted, fully-wireless subdural ECoG system, covering chest-mounted independent power and telemetry modules, motor decoding, hand function substitution, peripheral functional electrical stimulation, intelligent environment interaction, and registered clinical evidence, with early Chinese speech decoding research configurations distinguished."
 aliases:
-  - Triple-F BCI
-  - NeuroXess Triple-F
-  - 三全脑机接口系统
-  - 脑虎科技三全脑机接口
-title: NeuroXess Triple-F BCI System
-description: NeuroXess's fully-implanted, fully-wireless subdural ECoG system, covering chest-mounted independent power and telemetry modules, motor decoding, hand function substitution, peripheral functional electrical stimulation, intelligent environment interaction, and registered clinical evidence, with early Chinese speech decoding research configurations distinguished.
-created: 2026-12-19T06:26:15.390Z
+  - "Triple-F BCI"
+  - "NeuroXess Triple-F"
+  - "三全脑机接口系统"
+  - "脑虎科技三全脑机接口"
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # NeuroXess Triple-F BCI System
@@ -371,9 +373,9 @@ This round did not download or run data, independently reproduce experiments, or
 
 The above are delivered node titles; actual repository paths were not verified, and no unverified double links are generated.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (NeuroXess, n.d., clinical medicine) | Shanghai NeuroXess Technology Co., Ltd. Clinical Medicine | Official website; verified 2026-12-08 | [Official website](https://www.neuroxess.com/clinical-medicine/) | Developer description; search excerpt | Three-F definition, recording and power architecture, not complete specifications |
 | (NeuroXess, n.d., official website) | NeuroXess | Official website; verified 2026-12-08 | [Official website](https://www.neuroxess.com/) | Developer promotion; search excerpt | Official-website Chinese metrics; specific configuration and conditions undetermined |

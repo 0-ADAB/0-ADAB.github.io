@@ -214,11 +214,11 @@ What can be extrapolated is limited to brain-region–task relationships, the cl
 
 > The remaining candidate terms in this section do not yet have pages in this library and are kept as plain text.
 
-## References
+## 关键文献与资料
 
 **Usage note (applies equally to BCI citations):** The main text consistently uses author–year citations in the form "author—year—journal abbreviation"; multiple works are separated by semicolons. The table below prioritizes verified DOIs for formal papers; the DOI for Dale and Buckner (1997) contains special characters, so the PubMed permanent record is used here to avoid Obsidian Markdown link-parsing problems. **"Source type" distinguishes primary research, method development, reviews, and guidelines; guidelines are normative recommendations and cannot be treated as experimental causal evidence.**
 
-| In-text citation | Authors and paper title | Journal/volume–pages | DOI/permanent link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Ogawa et al., 1990, PNAS) | Ogawa S, Lee TM, Kay AR, Tank DW. Brain magnetic resonance imaging with contrast dependent on blood oxygenation. | PNAS, 87(24):9868–9872 | [DOI](https://doi.org/10.1073/pnas.87.24.9868) | Primary research/animal experiment | Establishes the basis of endogenous deoxyhemoglobin susceptibility contrast; not direct localization of human cognitive activity. |
 | (Kwong et al., 1992, PNAS) | Kwong KK, et al. Dynamic magnetic resonance imaging of human brain activity during primary sensory stimulation. | PNAS, 89(12):5675–5679 | [DOI](https://doi.org/10.1073/pnas.89.12.5675) | Primary research/human task experiment | Pioneer of dynamic functional imaging during sensory stimulation in humans; does not imply direct recording of neural electrical activity. |

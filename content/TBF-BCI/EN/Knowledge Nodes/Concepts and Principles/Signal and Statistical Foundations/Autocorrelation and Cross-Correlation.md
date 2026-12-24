@@ -169,9 +169,9 @@ Sources: (Penn State, accessed 2026, STAT 510-1; Penn State, accessed 2026, STAT
 
 Related notes in this batch: [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Time-Domain and Frequency-Domain Representations|Time-Domain and Frequency-Domain Representations]]; [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Coherence|Coherence]]; [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Phase and Amplitude|Phase and Amplitude]]. Related topics such as spike correlograms, functional connectivity, and causal inference also exist; their formal node names and existing maintenance sources remain to be verified across the vault.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Penn State, accessed 2026, STAT 510-1 | Pennsylvania State University. Time Series Basics | STAT 510, Lesson 1 | https://online.stat.psu.edu/stat510/Lesson01 | University course | Weak stationarity, ACF, AR(1); fundamentals of real-valued time series. |
 | Penn State, accessed 2026, STAT 510-8 | Pennsylvania State University. Regression with ARIMA errors, Cross correlation functions, and Relationships between 2 Time Series | STAT 510, Lesson 8 | https://online.stat.psu.edu/stat510/Lesson08 | University course | CCF and lagged regression; uses R’s lag sign convention, while the main text explicitly adopts another convention. |

@@ -1,12 +1,14 @@
 ---
 publish: true
+type: method
+title: "Population vector decoding"
+description: "A method that constructs a weighted vector sum from the preferred directions and discharge activity of neural units to estimate movement direction or generate continuous motor control commands."
 aliases:
   - Population vector decoding
   - Population vector algorithm
   - PVA
-title: Population vector decoding
-description: A method that constructs a weighted vector sum from the preferred directions and discharge activity of neural units to estimate movement direction or generate continuous motor control commands.
-created: 2026-12-18T18:17:50.580Z
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Population vector decoding
@@ -478,9 +480,9 @@ The evidence included in this node supports technical feasibility in specific mo
 
 The nodes above were constructed in this round of serial tasks, but their actual knowledge-base entry names have not been verified, so plain-text association is used and no unconfirmed bidirectional links are established.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Georgopoulos et al., 1982, J Neurosci) | Georgopoulos AP, Kalaska JF, Caminiti R, Massey JT. 1982. On the relations between the direction of two-dimensional arm movements and cell discharge in primate motor cortex | J Neurosci, 2(11), 1527–1537 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/7143039/); [institutional record](https://brain.umn.edu/1982-11-01__On_the_relations_between_the_direction_of_two-dimensional_arm_movements_and_cell_discharge_in_primate_motor_cortex.html) | Original neurophysiological study | Retrievable abstract and institutional record verified; supports directional tuning and the specific cell proportion; full text not verified |
 | (Georgopoulos et al., 1986, Science) | Georgopoulos AP, Schwartz AB, Kettner RE. 1986. Neuronal population coding of movement direction | Science, 233(4771), 1416–1419 | [DOI](https://doi.org/10.1126/science.3749885); [institutional record](https://brain.umn.edu/1986-09-26__Neuronal_population_coding_of_movement_direction.html) | Foundational original study | Abstract and publication information verified; supports the basic method of weighted vector summation; full text not verified page by page |

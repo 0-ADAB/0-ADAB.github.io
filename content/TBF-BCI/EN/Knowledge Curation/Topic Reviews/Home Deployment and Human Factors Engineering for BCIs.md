@@ -238,6 +238,6 @@ Independent-use capability, actual home performance, user experience, caregiving
 
 The above are candidate mappings; actual foundational nodes and review status have not been verified. Further reading directions: R-07, R-12, R-13, R-14, R-15, R-17, R-22, R-24, R-25, R-33, R-34, R-35, R-37, R-38; P-03, P-04, P-05, P-07, P-10, P-11, P-12. Candidate navigation entries: N/E04, N/E06.
 
-## References
+## 关键文献与资料
 
 Editorial basis: R-36 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; _BCI Knowledge Curation Construction Agent Prompt v1.0_. The above files serve only scope and editorial conventions and do not constitute home-deployment, device-safety, or human-factors validation evidence. Reviewed Foundation main text, actual home studies, and original professional materials have not been obtained, so no scientific citations or reference table are generated for now.

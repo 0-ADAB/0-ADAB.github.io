@@ -1,8 +1,11 @@
 ---
 publish: true
-title: BCI Clinical Populations and Rehabilitation Foundations
-description: A topic on the clinical foundations of brain–computer interfaces organized around clinical functional impairment, augmentative communication, functional substitution, rehabilitation training, and clinical outcomes.
-created: 2026-12-19T06:26:15.936Z
+type: topic_review
+title: "BCI Clinical Populations and Rehabilitation Foundations"
+description: "A topic on the clinical foundations of brain–computer interfaces organized around clinical functional impairment, augmentative communication, functional substitution, rehabilitation training, and clinical outcomes."
+aliases: []
+review_status: draft
+agent: GPT-6.2
 ---
 
 # BCI Clinical Populations and Rehabilitation Foundations
@@ -103,6 +106,6 @@ The following are candidate dependencies specified in the Blueprint; the actual 
 
 Further reading directions: R-14 S7 review of brain–computer interface assessment and clinical translation; R-26 brain–computer interface rehabilitation for stroke and spinal cord injury; R-29 passive BCI, cognitive-state monitoring, and consciousness assessment; D-18 comparison of functional-substitution and rehabilitation-training BCIs; D-20 comparison of BCI technical performance metrics and clinical outcome metrics; P-09 the gap among BCI functional improvement, assistive substitution, and clinical evidence. These are only candidate reading entry points, and no unverified wikilinks are established.
 
-## References
+## 关键文献与资料
 
 Editorial basis: R-07 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_, the _Three-Stage Knowledge Organization Principles v1.0_, the _Topic Review Template v0.1_, and the _Knowledge Curation Agent Prompt v1.0_. The above is used to determine the topic scope and structure, and is not clinical scientific evidence. Reviewed nodes and original research materials have not yet been obtained, so scientific citations or a reference list are not generated for now.

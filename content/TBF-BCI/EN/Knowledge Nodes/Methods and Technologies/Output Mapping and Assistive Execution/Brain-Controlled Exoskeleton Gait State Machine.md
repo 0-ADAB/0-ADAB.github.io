@@ -1,16 +1,18 @@
 ---
 publish: true
-aliases:
-  - Brain-controlled exoskeleton gait state machine
-  - BCI exoskeleton
-  - Gait finite state machine
-  - FSM
-  - Hybrid gait control
-  - Brain-controlled lower-limb exoskeleton
-  - Gait phase control
+type: method
 title: Brain-Controlled Exoskeleton Gait State Machine
 description: Explains the hierarchical state machine linking intention states, device modes, and actual gait phases in brain-controlled lower-limb exoskeletons, covering asynchronous start and stop, sequential evidence, sensor fusion, hybrid systems, state constraints, fault verification, and the evidentiary boundaries of human studies and rehabilitation.
-created: 2026-12-19T06:26:15.165Z
+aliases:
+- Brain-controlled exoskeleton gait state machine
+- BCI exoskeleton
+- Gait finite state machine
+- FSM
+- Hybrid gait control
+- Brain-controlled lower-limb exoskeleton
+- Gait phase control
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Brain-Controlled Exoskeleton Gait State Machine
@@ -373,9 +375,9 @@ This resource can support independent research on cross-session neural decoding,
 - Within-group clinical significance and between-group significance, and device-operating function and long-term rehabilitation effects, must be distinguished.
 - This round did not perform real-device testing, human experiments, public dataset reproduction, or safety certification; no actual human exoskeleton drive configuration or execution procedure is provided.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Do et al., 2013, J Neuroeng Rehabil | Do AH, Wang PT, King CE, Chun SN, Nenadic Z. Brain-computer interface controlled robotic gait orthosis. | 10:111 | https://doi.org/10.1186/1743-0003-10-111 | Human proof of concept | Public Methods and abstract; two-state machine, two participants, treadmill condition |
 | López-Larraz et al., 2016, Front Neurosci | López-Larraz E et al. Control of an ambulatory exoskeleton with a brain–machine interface for spinal cord injury gait rehabilitation. | 10:359 | https://doi.org/10.3389/fnins.2016.00359 | Human proof of concept | Public abstract and methods; three healthy and four SCI participants, time-window gating |

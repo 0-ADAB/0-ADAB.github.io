@@ -208,11 +208,11 @@ The significance of the research is to separate three easily confused questions:
 - **Methods and Models Axis:** paired patch clamp, perforated patch clamp, optogenetics, single-molecule tracking, super-resolution microscopy, inhibitory STDP models, homeostatic synaptic plasticity models.
 - **Semantic relations to already-made nodes (wikilinks not automatically created):** "AMPA receptor" mainly relates to excitatory postsynaptic mechanisms; "[[TBF-BS/EN/01_Scientific Questions/Movement and Action/How Does the Cerebellum Contribute to Motor Learning|How Does the Cerebellum Contribute to Motor Learning]]" can be used to compare plasticity mechanisms across circuits; "[[TBF-BS/EN/01_Scientific Questions/Movement and Action/How Does the Brain Select Actions|How Does the Brain Select Actions]]" can be used to compare circuit effects of inhibition in action selection.
 
-## References
+## 关键文献与资料
 
 > **Organizing principle:** layered by research topic rather than one-way filtered by "supporting conclusion." The table below distinguishes original experiments, computational models, reviews, and structural studies; in-text citations use `(Author, year, journal abbreviation)`. DOIs point to formal publications; the "Main support and limitation" column is this node's careful interpretation and cannot replace original methodological details.
 
-| Citation in text | Author, year, and paper title | Journal information | DOI / permalink | Material type | Main support and limitation |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Hensch et al., 1998, Science) | Hensch et al. (1998). Local [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA\|GABA]] circuit control of experience-dependent plasticity in developing visual cortex. | Science 282(5393):1504–1508 | [DOI](https://doi.org/10.1126/science.282.5393.1504) | Original experiment / genetic and pharmacological rescue | Developmental [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA\|GABA]] circuits gate experience-dependent plasticity in visual cortex; not direct proof that every inhibitory synapse undergoes iLTP. |
 | (Kilman et al., 2002, J Neurosci) | Kilman et al. (2002). Activity Deprivation Reduces Miniature IPSC Amplitude by Decreasing the Number of Postsynaptic GABAA Receptors Clustered at Neocortical Synapses. | J Neurosci 22(4):1328–1337 | [DOI](https://doi.org/10.1523/JNEUROSCI.22-04-01328.2002) | Original experiment / cortical cultures | Activity blockade reduces mIPSCs and synaptic [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA\|GABA]]\_A receptor clusters; culture systems are not a universal in vivo law. |

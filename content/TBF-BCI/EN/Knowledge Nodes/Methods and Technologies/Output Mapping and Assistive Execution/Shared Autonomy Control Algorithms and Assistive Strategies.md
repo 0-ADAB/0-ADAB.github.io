@@ -1,15 +1,18 @@
 ---
 publish: true
-aliases:
-  - Shared autonomy
-  - Shared control
-  - Assistive control
-  - Human-robot shared control
-  - Assist-as-needed
-  - AI copilot
+type: method
 title: Shared Autonomy Control Algorithms and Assistive Strategies
 description: Explains goal inference, authority arbitration, hierarchical assistance, probabilistic planning, constrained safety filtering, assist-as-needed, and closed-loop evaluation between BCI users and autonomous systems, distinguishing task performance from user autonomy.
-created: 2026-12-19T06:26:15.146Z
+aliases:
+- Shared autonomy
+- Shared control
+- Assistive control
+- Human-robot shared control
+- Assist-as-needed
+- AI copilot
+- Shared control
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Shared Autonomy Control Algorithms and Assistive Strategies
@@ -351,9 +354,9 @@ Ames et al. (2017) provide theoretical foundations for control barrier functions
 - Results from single-participant or small-sample experiments cannot be extrapolated directly to all patients, modalities, and environments; assistance effects do not equal rehabilitation or long-term recovery of ability.
 - This document has not run real devices, human studies, learning-based planning reproduction, or safety certification, and it does not provide high-risk actuator control solutions that can be deployed directly.
 
-## References
+## 关键文献与资料
 
-| In-text Citation | Authors/Institutions, Year, and Title | Journal/Publication Information | DOI/Stable Link | Source Nature | Main Support and Limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Downey et al., 2016, J Neuroeng Rehabil | Downey JE et al. Blending of brain-machine interface and vision-guided autonomous robotics improves neuroprosthetic arm performance during grasping. | 13:28 | https://doi.org/10.1186/s12984-016-0134-9 | Human BCI closed-loop study | Main-text Results, Fig. 4, Table 2; two participants' tasks and erroneous goals |
 | Javdani et al., 2015, RSS | Javdani S, Srinivasa SS, Bagnell JA. Shared Autonomy via Hindsight Optimization. | Robotics: Science and Systems XI | https://doi.org/10.15607/RSS.2015.XI.032 | Original shared-autonomy algorithm | Abstract and public main text; POMDP, goal probability, and user preference |

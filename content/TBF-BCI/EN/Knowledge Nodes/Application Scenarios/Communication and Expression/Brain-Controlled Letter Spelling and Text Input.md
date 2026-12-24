@@ -188,9 +188,9 @@ Access and storage permissions for neural data, messages, language-model inputs,
 
 This round did not fully verify cross-language clinical comparisons, long-term cost-effectiveness, maintenance support, and population quality-of-life benefit. The above recommendations are application-review matters, not events that have occurred or unified clinical standards.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Farwell & Donchin, 1988, Electroencephalogr Clin Neurophysiol) | Farwell LA, Donchin E. 1988. Talking off the top of your head: toward a mental prosthesis utilizing event-related brain potentials. | [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography\|Electroencephalography]] and Clinical Neurophysiology, 70, 510–523 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/2461285/) · [Publisher](https://www.sciencedirect.com/science/article/pii/0013469488901496) | Foundational human study | Abstract search excerpts and paradigm descriptions from later original studies; direct page access restricted, unverified performance data not cited. |
 | (Birbaumer et al., 1999, Nature) | Birbaumer N et al. 1999. A spelling device for the paralysed. | Nature, 398, 297–298 | [DOI](https://doi.org/10.1038/18581) | Early human study | Publisher and database search excerpts; supports the historical SCP spelling implementation, cases not fully reviewed. |

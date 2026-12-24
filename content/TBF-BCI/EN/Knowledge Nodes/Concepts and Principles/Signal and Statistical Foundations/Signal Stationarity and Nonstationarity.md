@@ -1,14 +1,18 @@
 ---
 publish: true
+type: concept
+title: "Signal Stationarity and Nonstationarity"
+description: "This node defines the criteria for strict stationarity, weak stationarity, and nonstationarity of time series, explains the logical boundaries of stationarity tests (unit root tests and stationarity tests), and presents the practical meaning of the concept in EEG signals and brain–computer interfaces: how distributional drift across time periods, sessions, and individuals causes covariate shift and calibration burden."
 aliases:
+  - stationarity
+  - non-stationarity
   - stationarity
   - non-stationarity
   - weak stationarity
   - wide-sense stationarity
   - strict stationarity
-title: Signal Stationarity and Nonstationarity
-description: "This node defines the criteria for strict stationarity, weak stationarity, and nonstationarity of time series, explains the logical boundaries of stationarity tests (unit root tests and stationarity tests), and presents the practical meaning of the concept in EEG signals and brain–computer interfaces: how distributional drift across time periods, sessions, and individuals causes covariate shift and calibration burden."
-created: 2026-12-18T17:30:39.988Z
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Signal Stationarity and Nonstationarity
@@ -91,9 +95,9 @@ created: 2026-12-18T17:30:39.988Z
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/State-Space Model|State-Space Model]]: An alternative route that explicitly models time-varying parameters as latent states.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Latency and Closed-Loop Bandwidth|Latency and Closed-Loop Bandwidth]]: The mutual constraints between adaptive update rate and latency in closed-loop systems.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Kwiatkowski et al., 1992, J Econometrics) | Kwiatkowski D; Phillips PCB; Schmidt P; Shin Y (1992). Testing the null hypothesis of stationarity against the alternative of a unit root. | J Econometrics 54(1-3):159-178 | [Original entry](https://doi.org/10.1016/0304-4076\(92\)90104-Y) | Peer-reviewed methodological primary literature | Provides a test framework with stationarity as the null hypothesis and gives the statistical formulation of weak stationarity; does not involve EEG data |
 | (Dickey & Fuller, 1979, JASA) | Dickey DA; Fuller WA (1979). Distribution of the Estimators for Autoregressive Time Series with a Unit Root. | JASA 74(366):427-431 | [Original entry](https://doi.org/10.1080/01621459.1979.10482531) | Peer-reviewed methodological primary literature | Provides distribution theory for the unit root (nonstationarity) test; the null hypothesis is opposite in direction to KPSS, and the two are used in a complementary manner |

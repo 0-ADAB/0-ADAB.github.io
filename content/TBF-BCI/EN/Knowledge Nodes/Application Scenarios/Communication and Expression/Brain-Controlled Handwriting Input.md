@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Brain-Controlled Handwriting Input
-description: An assistive communication application that enables character, text, or handwriting input by decoding brain activity related to attempted handwriting or handwriting motor imagery, covering English and Chinese studies, online performance, long-term recalibration, and translation limitations.
-created: 2026-12-19T06:26:15.578Z
+type: application
+title: "Brain-Controlled Handwriting Input"
+description: "An assistive communication application that enables character, text, or handwriting input by decoding brain activity related to attempted handwriting or handwriting motor imagery, covering English and Chinese studies, online performance, long-term recalibration, and translation limitations."
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Brain-Controlled Handwriting Input
@@ -188,9 +191,9 @@ Different writing systems, writing habits, residual cognitive and sensory abilit
 
 This round did not fully verify long-term home use, patient-reported outcomes, cost-effectiveness, cross-language generalization, and changes in natural writing function after system withdrawal, and makes no definitive judgment on these.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Willett et al., 2021, Nature) | Willett FR, Avansino DT, Hochberg LR, Henderson JM, Shenoy KV. 2021. High-performance brain-to-text communication via handwriting. | Nature, 593, 249–254 | [DOI](https://doi.org/10.1038/s41586-021-03506-2) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/33981047/) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8163299/) | Original human study | Verification scope: PubMed abstract, publisher and PMC full-text search excerpts; direct full-text access restricted. Supports real-time input, offline error correction, RNN, and public-code statement; not all trials fully reviewed. |
 | (Fan et al., 2023, NeurIPS) | Fan C et al. 2023. Plug-and-Play Stability for Intracortical Brain-Computer Interfaces: A One-Year Demonstration of Seamless Brain-to-Text Communication. | Advances in Neural Information Processing Systems, 36, 42258–42270 | [Formal conference paper](https://papers.nips.cc/paper/2023/hash/83a14a36de4502bac5b580db36e81858-Abstract-Conference.html) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/38738213/) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11086983/) | Peer-reviewed conference paper; human single-case long-term evaluation | Verification scope: formal conference abstract, PubMed publication information, PMC full-text search excerpts. Supports CORP, 403-day span, and 15 evaluations; same participant as the 2021 English study, not continuous home use. |

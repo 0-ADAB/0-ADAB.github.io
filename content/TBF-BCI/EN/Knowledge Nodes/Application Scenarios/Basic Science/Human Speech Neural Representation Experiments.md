@@ -233,9 +233,9 @@ Based on the above evidence, it is recommended that human research and subsequen
 
 These are risk-management recommendations; they do not indicate that any study has satisfied all of them, nor are they a regulatory-compliance conclusion for a specific region.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Bouchard et al., 2013, Nature) | Kristofer E. Bouchard et al. (2013). Functional organization of human sensorimotor cortex for speech articulation. | Nature 495, 327–332 | [DOI](https://doi.org/10.1038/nature11911); [PubMed](https://pubmed.ncbi.nlm.nih.gov/23426266/); [Erratum](https://doi.org/10.1038/nature12182) | Original human study | Verified abstract, captions of Figs. 1–4, and the full formal erratum; supports articulation topology, overlap, and dynamic organization, not a clinical communication-efficacy study. |
 | (Mesgarani et al., 2014, Science) | Nima Mesgarani et al. (2014). Phonetic feature encoding in human superior temporal gyrus. | Science 343(6174), 1006–1010 | [DOI](https://doi.org/10.1126/science.1245994); [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4350233/) | Original human study | Verified selected passages of the public main text on experiment and results; supports acoustic-phonetic feature selectivity in English natural speech. |

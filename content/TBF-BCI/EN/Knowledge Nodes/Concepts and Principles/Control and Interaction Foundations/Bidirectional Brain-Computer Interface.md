@@ -143,7 +143,7 @@ Genuine tension exists between different types of endpoints: more "natural" sens
 
 > This section contains in-vault links added after copying (2026-12-07); the original forest page's "Related Nodes" was a plain-text list and was not retained. The source path is in the frontmatter `source` field.
 
-## References
+## 关键文献与资料
 
 **Organization rules:** The main text uses `(作者 et al., 年份, 期刊简称)`; two authors retain both surnames, and institutional normative documents use the institution's name. Each row in the table below corresponds one-to-one with an in-text citation. The compilation follows a mixed research lineage: "mechanisms and motor output → peripheral bidirectional prostheses → cortical bidirectional human studies → regulation and ethics." For articles published online first in 2020/2024 with issue publication in 2023/2025, the main text gives priority to the official volume/issue year, with a note in the table. Study type must be read separately from clinical maturity.
 

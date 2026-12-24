@@ -224,11 +224,11 @@ These terms and quality concepts have a methodological literature basis, but **t
 - **Signals and analysis:** action potentials, spike sorting, Kilosort, SpikeInterface, neuronal population coding, cross-correlation, movement drift correction, time synchronization, brain-region registration.
 - **Inference and evidence quality:** measurement reliability, reproducibility, causal inference, pseudoreplication, cell-type identification, sampling bias.
 
-## References
+## 关键文献与资料
 
 The following citations uniformly use the format `(Author et al., Year, journal abbreviation)`; for two authors both surnames are retained, and for a single author the surname is retained. The table lists verifiable DOIs of formal papers, including **original hardware studies, algorithms and ground-truth validation, cross-laboratory replication, reviews/methodological standards, and applied research**. Citing a "methods review/standard" means that it proposes or summarizes methods and should not be passed off as an independent experiment proving a biological causal relationship.
 
-| In-text citation | Authors, year, and paper title | Journal information | DOI/permanent link | Material type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Buzsáki, 2004, Nat Neurosci) | Buzsáki G. Large-scale recording of neuronal ensembles. | Nat Neurosci 7:446–451 (2004) | [DOI](https://doi.org/10.1038/nn1233) | Perspective/technical background | Explains the scientific motivation for measuring population neural activity; does not constitute a Neuropixels performance test. |
 | (Gold et al., 2006, J Neurophysiol) | Gold C, Henze DA, Koch C, Buzsáki G. On the origin of the extracellular action potential waveform: a modeling study. | J Neurophysiol 95:3113–3128 (2006) | [DOI](https://doi.org/10.1152/jn.00979.2005) | Biophysical modeling | Shows that extracellular waveforms are affected by morphology, membrane currents, and electrode position; a model alone cannot determine real cell identity. |

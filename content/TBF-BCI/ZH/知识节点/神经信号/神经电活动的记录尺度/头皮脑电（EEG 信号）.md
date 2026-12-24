@@ -1,14 +1,16 @@
 ---
 publish: true
-aliases:
-  - EEG
-  - Scalp EEG
-  - Scalp electroencephalographic signal
-  - 头皮脑电信号
-  - 脑电信号
+type: signal
 title: 头皮脑电（EEG 信号）
 description: 说明头皮电位的神经电流及体积传导来源、参考与源估计、时频和事件相关特征及主要非侵入式 BCI 范式。
-created: 2026-12-18T14:40:54.795Z
+aliases:
+- EEG
+- Scalp EEG
+- Scalp electroencephalographic signal
+- 头皮脑电信号
+- 脑电信号
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # 头皮脑电（EEG 信号）
@@ -25,7 +27,7 @@ BCI 可以利用事件相关电位、稳态诱发响应或感觉运动节律等�
 
 ### 神经电流与群体叠加
 
-头皮 EEG 的主要可测脑源通常与大群神经元的突触相关跨膜电流有关。皮层锥体细胞树突方向的相似性有利于形成可在头部远处观测的净电场。群体活动的幅度、同步性、几何结构与源方向均影响观测结果。动作电位、主动膜电流与其他过程也参与细胞外电势形成，但常规头皮 EEG 不具备单个神经元尖峰的直接分辨能力。(Buzsáki et al., 2012, Nat Rev Neurosci)
+头皮 EEG 的主要可测脑源通常与大群神经元的突触相关跨膜电流有关。皮层锥体细胞树突方向的相似性有利于形成可在头部远处观测的净电场。群体活动的幅度、同步性、几何结构与源方向均影响观测结果。[[TBF-BCI/ZH/知识节点/概念与原理/神经细胞与电生理/动作电位|动作电位]]、主动膜电流与其他过程也参与细胞外电势形成，但常规头皮 EEG 不具备单个神经元尖峰的直接分辨能力。(Buzsáki et al., 2012, Nat Rev Neurosci)
 
 颅骨电导率与头部各组织的几何、电导差异影响电位的空间分布。远处神经源可以在同一个电极上产生贡献，多个源也可能相互增强或抵消。因此，头皮电压幅度不与局部神经元数量或活动强度存在普遍的线性比例。(Michel & Brunet, 2019, Front Neurol)
 
@@ -88,7 +90,7 @@ $$
 
 本约定中负值为事件相关去同步（ERD），正值为事件相关同步（ERS）。部分文献使用相反分子顺序；跨研究比较须核对符号。(Pfurtscheller & Lopes da Silva, 1999, Clin Neurophysiol)
 
-对于 $N$ 个事件对齐试次 $v_i(t)$，事件相关电位（event-related potential，ERP）的常见估计为
+对于 $N$ 个事件对齐试次 $v_i(t)$，[[TBF-BS/ZH/03_方法与模型轴/神经活动测量/事件相关电位|事件相关电位]]（event-related potential，ERP）的常见估计为
 
 $$
 \bar v(t)=\frac{1}{N}\sum_{i=1}^{N}v_i(t)
@@ -128,7 +130,7 @@ Whitham 等通过比较神经肌肉阻滞前后的头皮 EEG，在其研究条�
 
 | 表征 | 信息及典型 BCI 任务 | 适用边界 |
 | --- | --- | --- |
-| 感觉运动节律（sensorimotor rhythm，SMR） | 运动执行、想象或训练产生的 μ/β 功率变化，可映射为选择或连续光标控制 | 依赖个体节律、训练及空间特征；不直接测量肌肉力或速度 |
+| 感觉运动节律（sensorimotor rhythm，SMR） | [[TBF-BCI/ZH/知识节点/概念与原理/神经表征与认知行为/运动执行\|运动执行]]、想象或训练产生的 μ/β 功率变化，可映射为选择或连续光标控制 | 依赖个体节律、训练及空间特征；不直接测量肌肉力或速度 |
 | P300 等 ERP | 任务相关刺激诱发的时间锁定电位，用于字符或目标选择 | 潜伏期和幅值依任务变化；不是所有响应均固定在 300 ms |
 | 稳态视觉诱发电位（steady-state visual evoked potential，SSVEP） | 周期性视觉刺激相关频率、谐波及相位特征，用于多目标选择 | 常见实现依赖视觉注视及注意；需区别眼电、视觉响应与用户选择 |
 | 慢皮层电位（slow cortical potential，SCP） | 慢电位的自愿调节，可用于经训练的二元控制 | 容易受基线漂移及低频记录条件影响 |
@@ -168,9 +170,9 @@ Chen 等 2015 年的 SSVEP 拼写研究以 40 个字符、0.5 s 刺激窗及个�
 
 (Buzsáki et al., 2012, Nat Rev Neurosci; Michel & Brunet, 2019, Front Neurol; Muthukumaraswamy, 2013, Front Hum Neurosci; McFarland & Wolpaw, 2017, Curr Opin Biomed Eng)
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Buzsáki et al., 2012, Nat Rev Neurosci | Buzsáki、Anastassiou、Koch（2012）. The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes. | Nat Rev Neurosci 13:407–420 | https://doi.org/10.1038/nrn3241 | 综述 | 期刊页面摘要及正文摘录；细胞外电流的多重来源、体积传导与不同记录尺度。 |
 | Pesaran et al., 2018, Nat Neurosci | Pesaran 等（2018）. Investigating large-scale brain dynamics using field potential recordings: analysis and interpretation. | Nat Neurosci 21:903–919 | https://doi.org/10.1038/s41593-018-0171-8 | 方法学综述 | 期刊摘要及正文摘录；场电位分析和推断边界。 |

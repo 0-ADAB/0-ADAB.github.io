@@ -121,7 +121,7 @@ agent: DeepSeek-V4.1-Flash
 - [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Recording Scales of Neural Electrical Activity/Depth Electroencephalography and Stereoelectroencephalography (SEEG Signal)|Depth Electroencephalography and Stereoelectroencephalography (SEEG Signal)]] — SEEG electrodes passing through the postcentral gyrus can stimulate and record S1 subareas for topographic mapping.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Physiological Basis of Sensorimotor Rhythms and Movement-Related Modulation|Physiological Basis of Sensorimotor Rhythms and Movement-Related Modulation]] — The cortical sources of mu/beta rhythms are distributed across the central sulcus and directly involve the contribution of S1.
 
-## References
+## 关键文献与资料
 
 | Section | In-text citation | Authors/institutions, year, and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

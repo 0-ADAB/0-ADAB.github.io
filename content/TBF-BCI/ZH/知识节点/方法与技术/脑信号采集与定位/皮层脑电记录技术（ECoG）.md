@@ -240,9 +240,9 @@ $S,D,I$ 为相对于参考文本的替换、删除、插入词数，$N$ 为参�
 
 [[TBF-BCI/ZH/知识节点/方法与技术/脑信号采集与定位/电极定位与影像配准|电极定位与影像配准]]（阵列空间登记）；[[TBF-BCI/ZH/知识节点/方法与技术/脑信号采集与定位/立体定向脑电记录（SEEG）|立体定向脑电记录（SEEG）]]（不同几何采样）；[[TBF-BCI/ZH/知识节点/方法与技术/脑信号采集与定位/皮层内细胞外电记录|皮层内细胞外电记录]]（微电极场电位与动作电位）；[[TBF-BCI/ZH/知识节点/方法与技术/脑信号采集与定位/神经记录参考与接地策略|神经记录参考与接地策略]]（差分记录与空间滤波）；[[TBF-BCI/ZH/知识节点/方法与技术/脑信号采集与定位/血管内神经电记录|血管内神经电记录]]（血管内电位采样）。实际知识库归档路径未经确认，暂不生成双链。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- | --- |
 | (Mercier et al., 2022, Neuroimage)|Mercier MR et al. Advances in human intracranial electroencephalography research, guidelines and good practices|2022:119438|<https://doi.org/10.1016/j.neuroimage.2022.119438>|方法综述与建议|可访问正文 §§1.3、2、3；采集、定位、参考与伪迹 |
 | (Buzsáki et al., 2012, Nat Rev Neurosci)|Buzsáki G, Anastassiou CA, Koch C. The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes|13:407–420|<https://doi.org/10.1038/nrn3241>|生物物理综述|摘要及可检索正文；细胞外场的来源及不同尺度 |

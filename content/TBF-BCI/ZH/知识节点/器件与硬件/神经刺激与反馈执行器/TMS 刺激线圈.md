@@ -129,8 +129,8 @@ Magstim 的 D70mm Air Film Coil（AFC）具有独立官方产品入口（Magstim
 
 ## 接口与使用条件
 
-- **机械及人体接口：** 线圈位置、朝向和距离会影响感生场分布；需要记录线圈配置及头部相对运动。支架或导航设备属于辅助定位模块（Deng et al., 2013, Brain Stimul.）。
-- **电气接口：** 使用经过验证的线圈与刺激器组合。定制线圈或未经核验的附件可能改变电气、热及机械安全条件（Rossi et al., 2021, Clin. Neurophysiol.）。
+- **机械及人体接口：** 线圈位置、朝向和距离会影响感生场分布；需要记录线圈配置及头部相对运动。支架或导航设备属于辅助定位模块(Deng et al., 2013, Brain Stimul.)。
+- **电气接口：** 使用经过验证的线圈与刺激器组合。定制线圈或未经核验的附件可能改变电气、热及机械安全条件(Rossi et al., 2021, Clin. Neurophysiol.)。
 - **热管理接口：** 按设备所规定的运行条件使用冷却及温度保护，不能从某次短时试验推断长期重复脉冲能力。
 - **声学接口：** 线圈脉冲声与耳部距离、线圈类型、输出及环境有关；听力保护应符合专业安全要求（Koponen et al., 2020, Brain Stimul.；Rossi et al., 2021, Clin. Neurophysiol.）。
 - **联合记录接口：** TMS-EEG 或 TMS-EMG 需核验记录前端的过载恢复、伪迹、时间同步及电极或导线在脉冲场中的安全性。
@@ -140,7 +140,7 @@ Magstim 的 D70mm Air Film Coil（AFC）具有独立官方产品入口（Magstim
 
 在脑状态依赖刺激（brain-state-dependent stimulation）中，TMS 线圈可作为闭环系统的刺激输出端。脑电记录和实时分析系统估计脑状态，控制器根据研究条件触发 TMS；线圈执行电磁刺激。单独的开环 TMS 治疗设备不因具有刺激功能而成为脑机接口。
 
-Zrenner 等（2018）在健康受试者中研究了由实时 EEG 定义的感觉运动区 μ 节律状态与 TMS 诱导可塑性的关系。研究使用毫秒级分辨率的实时分析系统，支持依据脑状态控制刺激时刻的研究可行性。该证据并非线圈独立性能测试，也不能证明所有刺激目标或人群均具有相同效应（Zrenner et al., 2018, Brain Stimul.）。
+Zrenner 等（2018）在健康受试者中研究了由实时 EEG 定义的感觉运动区 μ 节律状态与 TMS 诱导可塑性的关系。研究使用毫秒级分辨率的实时分析系统，支持依据脑状态控制刺激时刻的研究可行性。该证据并非线圈独立性能测试，也不能证明所有刺激目标或人群均具有相同效应(Zrenner et al., 2018, Brain Stimul.)。
 
 需要分别评价脑状态估计误差、触发延迟、实际脉冲时间、感生场分布及生理效应。刺激线圈的电磁性能不能单独决定闭环治疗或神经反馈效果。
 
@@ -156,11 +156,11 @@ Deng 等（2013）在统一的球形头部有限元模型中比较 50 种线圈�
 
 Deng 等（2014）对两种参数化深部线圈与五种商业线圈进行模拟比较。其摘要报告，小线圈在较浅目标具有聚焦优势，但这一优势随目标深度增加而减弱。研究还指出，在其模拟条件下，直接刺激更深目标可能要求超过当时安全指南条件的表浅场强。
 
-这里采用原文的定性结论，不把历史指南条件改写为当前的普遍安全限值，也不将模拟结果解释为特定使用者的可操作刺激剂量（Deng et al., 2014, Clin. Neurophysiol.）。
+这里采用原文的定性结论，不把历史指南条件改写为当前的普遍安全限值，也不将模拟结果解释为特定使用者的可操作刺激剂量(Deng et al., 2014, Clin. Neurophysiol.)。
 
 ### 声学与系统验证
 
-Koponen 等（2020）比较七种 TMS 线圈在匹配刺激强度条件下的声音输出。该研究说明，声学风险评价需同时考虑线圈型号与刺激强度，不能仅按主机相同输出百分比比较。本文未完整核验逐型号声压、测量距离及计权表格，故不列未经核对的数值（Koponen et al., 2020, Brain Stimul.）。
+Koponen 等（2020）比较七种 TMS 线圈在匹配刺激强度条件下的声音输出。该研究说明，声学风险评价需同时考虑线圈型号与刺激强度，不能仅按主机相同输出百分比比较。本文未完整核验逐型号声压、测量距离及计权表格，故不列未经核对的数值(Koponen et al., 2020, Brain Stimul.)。
 
 Zrenner 等（2018）的 EEG 触发研究则支持实时闭环系统可行性。所取得摘要片段不足以核验全部样本、效应量及线圈型号，不补填这些数据。
 
@@ -180,9 +180,9 @@ Zrenner 等（2018）的 EEG 触发研究则支持实时闭环系统可行性。
 
 Rossi 等（2021）专家指南涵盖研究及临床 TMS 的安全评估、操作者培训、声学及植入物相关风险。本文依据公开摘要和相关正文片段，未取得具体线圈完整安全认证或专门标准测试文件。不提供自制线圈、改装刺激器、人体试验输出或个体治疗设置；实际应用须由有相应资质的专业人员根据现行指南与设备说明确定。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Deng et al., 2013, Brain Stimul.) | Zhi-De Deng, Sarah H. Lisanby, Angel V. Peterchev. Electric field depth-focality tradeoff in transcranial magnetic stimulation: simulation comparison of 50 coil designs | Brain Stimulation 6(1), 1–13 | [DOI](https://doi.org/10.1016/j.brs.2012.02.005) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/22483681/) | 原始仿真研究；摘要、图注、正文检索片段 | 线圈几何与半值指标；简化模型，不是人体激活实测。 |
 | (Deng et al., 2014, Clin. Neurophysiol.) | Zhi-De Deng, Sarah H. Lisanby, Angel V. Peterchev. Coil design considerations for deep transcranial magnetic stimulation | Clinical Neurophysiology，2014 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/24411523/) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4020988/) | 原始仿真研究；摘要及正文检索片段 | 深部线圈设计、回路参数及深度聚焦约束；历史安全比较不替代现行指南。 |

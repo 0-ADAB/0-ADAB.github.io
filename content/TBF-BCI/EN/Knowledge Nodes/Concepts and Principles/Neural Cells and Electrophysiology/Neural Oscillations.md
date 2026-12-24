@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Neural Oscillations
-description: Neural oscillations are rhythmic synchronization of neuronal population activity across multiple time scales, manifesting as field-potential or EEG power concentrated in a particular frequency range. This page organizes differences in frequency-band definitions, power-spectrum identification methods, the main generating mechanisms, and their relevance to BCI, marking the level of verification for each item.
-created: 2026-12-18T17:45:02.486Z
+type: concept
+title: "Neural Oscillations"
+description: "Neural oscillations are rhythmic synchronization of neuronal population activity across multiple time scales, manifesting as field-potential or EEG power concentrated in a particular frequency range. This page organizes differences in frequency-band definitions, power-spectrum identification methods, the main generating mechanisms, and their relevance to BCI, marking the level of verification for each item."
+aliases: []
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Neural Oscillations
@@ -125,7 +128,7 @@ Neural oscillations are the direct signal basis of several mainstream BCI paradi
 - [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Calibration, Generalization and Adaptation/Individualized Decoder Calibration|Individualized Decoder Calibration]], [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Calibration, Generalization and Adaptation/Cross-Session Feature Alignment|Cross-Session Feature Alignment]] — engineering responses to band drift.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback|Neurofeedback]] — state-regulation loops using oscillatory power as a feature.
 
-## References
+## 关键文献与资料
 
 | Section | In-text citation | Authors/Institutions, Year, and Title | Journal/Publication Information | DOI/Stable Link | Source Type | Main Support and Limitations |
 | --- | --- | --- | --- | --- | --- | --- |

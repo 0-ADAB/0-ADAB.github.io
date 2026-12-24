@@ -407,9 +407,9 @@ The 2019 software paper by Appelhoff et al. introduced the organization of elect
 - Data organization does not automatically satisfy privacy, ethics, data licensing, or access-control requirements.
 - This round verified only the formal specification web pages, tool documentation, and the public identity/abstracts of papers; no real dataset was available for conversion and independent validation. The complete cross-modal fields, coordinate systems, and uncovered derivative formats should be confirmed item by item against the target version at implementation time.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Gorgolewski et al., 2016, Sci Data | Gorgolewski KJ et al. The brain imaging data structure, a format for organizing and describing outputs of neuroimaging experiments. | 3:160044 | https://doi.org/10.1038/sdata.2016.44 | Original specification paper | Verified against the formal specification reference list; initial positioning of the standard |
 | Poldrack et al., 2024, Imaging Neurosci | Poldrack RA et al. The past, present, and future of the brain imaging data structure (BIDS). | 2; 2024 | https://pmc.ncbi.nlm.nih.gov/articles/PMC11415029/ | Historical and review | Public full-text historical table; distinction between extension incorporation and paper year |

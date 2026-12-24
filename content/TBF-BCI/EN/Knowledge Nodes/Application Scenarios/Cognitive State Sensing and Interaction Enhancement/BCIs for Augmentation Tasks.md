@@ -215,9 +215,9 @@ Augmentation applications for healthy users should make clear whether participat
 
 Shared-autonomy systems should enable users to distinguish their own intentions from actions automatically completed by the machine, and retain reasonable authority to reject, correct, and stop. The above are governance and design principles, not observations that specific research systems infringed privacy or caused discrimination.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Gerson et al., 2006, IEEE TNSRE) | Gerson AD, Parra LC & Sajda P (2006). Cortically coupled computer vision for rapid image search. | IEEE Transactions on Neural Systems and Rehabilitation Engineering, 14(2), 174–179. | [10.1109/TNSRE.2006.875550](https://doi.org/10.1109/TNSRE.2006.875550) | Real-time human image-filtering experiment | Verified PubMed full abstract; 92% is target recall within the top 10% image queue; full-text workflow timing unavailable. |
 | (Prinzel et al., 2003, Hum Factors) | Prinzel LJ III, Freeman FG, Scerbo MW, Mikulka PJ & Pope AT (2003). Effects of a psychophysiological system for adaptive automation on performance, workload, and the event-related potential P300 component. | Human Factors, 45(4), 601–613. | [10.1518/hfes.45.4.601.27092](https://doi.org/10.1518/hfes.45.4.601.27092) | Human controlled experiment on adaptive automation | Verified PubMed abstract; qualitative task results used, unverified sample size and effect sizes not extracted. |

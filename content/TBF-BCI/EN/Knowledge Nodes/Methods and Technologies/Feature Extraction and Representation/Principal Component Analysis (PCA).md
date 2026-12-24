@@ -1,12 +1,14 @@
 ---
 publish: true
+type: method
+title: "Principal Component Analysis (PCA)"
+description: "Constructing low-dimensional linear neural features through orthogonal projection, covariance eigendecomposition and singular value decomposition, covering explained variance, dimensionality selection, whitening, probabilistic PCA, and the boundaries of generalization and interpretation in decoding."
 aliases:
-  - Principal component analysis
-  - PCA
-  - Principal component analysis (PCA)
-title: Principal Component Analysis (PCA)
-description: Constructing low-dimensional linear neural features through orthogonal projection, covariance eigendecomposition and singular value decomposition, covering explained variance, dimensionality selection, whitening, probabilistic PCA, and the boundaries of generalization and interpretation in decoding.
-created: 2026-12-19T06:26:15.050Z
+- Principal component analysis
+- PCA
+- Principal component analysis (PCA)
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Principal Component Analysis (PCA)
@@ -294,9 +296,9 @@ The official scikit-learn 1.9.1 PCA documentation provides centering, SVD solver
 - Fitting PCA before testing, or selecting dimensionality on the final test, constitutes information leakage.
 - Full performance tables, cross-day and online validation not obtained from the original studies must not be filled in from theoretical optimality properties. At this stage no independent algorithm reproduction or in-library duplicate-node check has been completed.
 
-## References
+## 关键文献与资料
 
-| Citation in text | Author/institution, year and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Jolliffe & Cadima, 2016, Philos Trans A | Jolliffe IT, Cadima J. Principal component analysis: a review and recent developments. | 374:20150202 | https://doi.org/10.1098/rsta.2015.0202 | Method review | Publisher abstract and principles; PCA objectives and extensions |
 | Cunningham & Yu, 2014, Nat Neurosci | Cunningham JP, Yu BM. Dimensionality reduction for large-scale neural recordings. | 17:1500–1509 | https://doi.org/10.1038/nn.3776 | Neuroscience methods review | Abstract and figure notes; population dimensionality-reduction objectives and interpretation |

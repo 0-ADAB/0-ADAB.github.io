@@ -1,14 +1,16 @@
 ---
 publish: true
-aliases:
-  - Ocular artifact regression
-  - EOG regression
-  - EMG artifact regression
-  - Myogenic artifact regression
-  - 眼电回归
+type: method
 title: Ocular and EMG Artifact Regression
 description: Propagation models, bidirectional contamination, fixed and adaptive filtering, band-power residualization, and neural-fidelity verification for EEG ocular and EMG reference regression.
-created: 2026-12-19T06:26:15.197Z
+aliases:
+- Ocular artifact regression
+- EOG regression
+- EMG artifact regression
+- Myogenic artifact regression
+- 眼电回归
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Ocular and EMG Artifact Regression
@@ -384,9 +386,9 @@ Constructed multiple linear contamination simulations from real and synthetic EE
 
 The above names correspond to provided node titles; actual knowledge-base file names have not been verified, so plain text is used and no unconfirmed wikilinks are created.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Gratton et al., 1983, Electroencephalogr Clin Neurophysiol) | Gratton G, Coles MG, Donchin E. 1983. A new method for off-line removal of ocular artifact | 55(4):468–484 | [DOI](https://doi.org/10.1016/0013-4694\(83\)90135-9) | classical method | abstract; removing stimulus-locked variation and classified propagation coefficients |
 | (Croft & Barry, 2000, Neurophysiol Clin) | Croft RJ, Barry RJ. 2000. Removal of ocular artifact from the EEG: a review | Neurophysiol Clin | [PubMed](https://pubmed.ncbi.nlm.nih.gov/10740792/) | review | abstract; regression methods and error layering |

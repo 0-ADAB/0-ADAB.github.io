@@ -1,13 +1,15 @@
 ---
 publish: true
-aliases:
-  - BOLD signal
-  - blood oxygenation level-dependent signal
-  - Blood oxygenation level-dependent signal
-  - BOLD fMRI
+type: signal
 title: BOLD fMRI Signal
 description: Explains the formation, spatiotemporal characteristics, and neurovascular coupling evidence for deoxyhemoglobin-related magnetic resonance signals, as well as the interpretive boundaries of real-time brain–computer interfaces.
-created: 2026-12-18T17:57:47.400Z
+aliases:
+- BOLD signal
+- blood oxygenation level-dependent signal
+- Blood oxygenation level-dependent signal
+- BOLD fMRI
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # BOLD fMRI Signal
@@ -128,9 +130,9 @@ Attwell and Laughlin's 2001 gray-matter energy-budget estimate relies on rodent 
 
 (Kim & Ogawa, 2012, J Cereb Blood Flow Metab; Hillman, 2014, Annu Rev Neurosci; Murphy et al., 2013, NeuroImage; Ros et al., 2020, Brain)
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Ogawa et al., 1990, PNAS | Ogawa et al. (1990). Brain magnetic resonance imaging with contrast dependent on blood oxygenation. | PNAS 87:9868–9872 | https://doi.org/10.1073/pnas.87.24.9868 | Original research | Oxygenation-dependent contrast; abstract and publicly available main-text entry. |
 | Kim & Ogawa, 2012, J Cereb Blood Flow Metab | Kim & Ogawa (2012). Biophysical and physiological origins of blood oxygenation level-dependent fMRI signals. | J Cereb Blood Flow Metab 32:1188–1206 | https://doi.org/10.1038/jcbfm.2012.23 | Review | BOLD biophysics, vascular contributions, and spatiotemporal characteristics; relevant sections of the publicly available main text and abstract. |

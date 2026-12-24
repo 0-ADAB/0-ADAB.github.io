@@ -184,11 +184,11 @@ This comparison only illustrates the logic of "denominator competition": the tar
 
 - **Suggested nodes to create or check later:** contrast gain control, response gain, receptive-field center–surround antagonism, cross-orientation suppression, inhibitory stabilization networks, Wilson–Cowan model, stabilized supralinear networks, efficient coding hypothesis, predictive coding, Bayesian inference, visual attention, normalization pool, neural model comparison.
 
-## References
+## 关键文献与资料
 
 > **Editorial note:** The main text uses `(Author, Year, journal abbreviation)` citations; for two authors both surnames are retained, and for three or more authors `et al.` is used. The following is a **representative compilation of research materials, not a preregistered systematic review**. The "material type" and "support/limitations" columns are intended to prevent conflating theoretical fitting, observational correlation, and causal mechanisms. The references below are ordered by publication year.
 
-| In-text citation | Authors, year, and full paper title | Journal/volume/pages | DOI/permanent link | Material type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Wilson & Cowan, 1972, Biophys J) | Wilson, H. R.; Cowan, J. D. (1972). _Excitatory and inhibitory interactions in localized populations of model neurons._ | Biophys J 12(1):1–24 | [10.1016/S0006-3495(72)86068-5](https://doi.org/10.1016/S0006-3495\(72\)86068-5) | Dynamical theory | Proposed excitatory–inhibitory population dynamics; did not directly demonstrate a divisive normalization circuit. |
 | (Heeger, 1992, Vis Neurosci) | Heeger, D. J. (1992). _Normalization of cell responses in cat striate cortex._ | Vis Neurosci 9(2):181–197 | [10.1017/S0952523800009640](https://doi.org/10.1017/S0952523800009640) | Foundational model | Proposed a contrast-dependent normalization framework; a computational explanation, not a circuit proof. |

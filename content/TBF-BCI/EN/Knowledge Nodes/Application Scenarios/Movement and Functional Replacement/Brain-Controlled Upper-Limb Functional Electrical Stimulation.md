@@ -265,9 +265,9 @@ This round did not obtain sufficient BCI-FES-specific long-term adverse-event da
 
 The Organisation for Economic Co-operation and Development (OECD) recommendation on responsible innovation in neurotechnology can serve as a reference for safety, privacy, and inclusive governance; it is not a specification for electrical-stimulation parameters or a medical-device safety certification. (OECD, 2019, OECD/LEGAL/0457)
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Pfurtscheller et al., 2003, Neurosci Lett) | Pfurtscheller G, Müller GR, Pfurtscheller J, Gerner HJ, Rupp R. (2003). 'Thought'--control of functional electrical stimulation to restore hand grasp in a patient with tetraplegia. | Neuroscience Letters, 351(1), 33–36. | [DOI](https://doi.org/10.1016/S0304-3940\(03\)00947-9) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/14550907/) | Original human case study; abstract | EEG β rhythm, foot motor imagery, surface stimulation, and cylinder grasp; not a treatment-efficacy trial. |
 | (Bouton et al., 2016, Nature) | Bouton CE, Shaikhouni A, Annetta NV, et al. (2016). Restoring cortical control of functional movement in a human with quadriplegia. | Nature, 533, 247–250. | [DOI](https://doi.org/10.1038/nature17435) | Original human case study; publisher abstract and related text | Intracortical recording, high-resolution neuromuscular stimulation, and wrist–hand movements; assistive performance is not described as a permanent change in neurological injury level. |

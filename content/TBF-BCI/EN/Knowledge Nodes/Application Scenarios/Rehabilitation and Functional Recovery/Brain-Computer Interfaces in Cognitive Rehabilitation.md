@@ -225,9 +225,9 @@ Cognitive impairment may also affect task comprehension, feedback use, and the i
 
 An EEG index cannot serve directly as a basis for judgment about intelligence, personality, or willingness to recover. Insufficiently validated predictive tools should be avoided if they restrict patients' access to conventional rehabilitation. This node provides no individual treatment prescription, brain-stimulation parameters, or instructions for self-administered invasive intervention.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Wan et al., 2025, J Neuroeng Rehabil) | Chunli Wan et al. (2025). Effects of dual-task mode brain-computer interface based on motor imagery and virtual reality on balance and attention in patients with stroke: a randomized controlled pilot trial. | Journal of NeuroEngineering and Rehabilitation, 2025 | [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12395916/) | Human randomized exploratory trial | Verified abstract, introduction, and selected discussion; 38 randomized, 30 completed, SDMT secondary outcome; no multiple-comparison correction, combined regimen. |
 | (Chen et al., 2023, Neurorehabil Neural Repair) | Pin-Yuan Chen et al. (2023). Effects of [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback\|Neurofeedback]] on Cognitive Function, Productive Activity, and Quality of Life in Patients With Traumatic Brain Injury: A Randomized Controlled Trial. | Neurorehabilitation and Neural Repair 37(5), 277–287 | [DOI](https://doi.org/10.1177/15459683231170539); [PubMed](https://pubmed.ncbi.nlm.nih.gov/37125901/) | Human neurofeedback randomized trial | Verified abstract and publisher inclusion criteria; 87 randomized, short-term cognitive and community-integration outcomes; complete safety and effect sizes pending verification. |

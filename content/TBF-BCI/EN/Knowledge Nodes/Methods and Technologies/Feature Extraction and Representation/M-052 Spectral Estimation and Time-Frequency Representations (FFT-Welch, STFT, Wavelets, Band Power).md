@@ -110,7 +110,7 @@ A typical workflow is band-pass filtering, squaring or taking the Hilbert modulu
 
 The most common error is to apply the Hilbert envelope directly to a broadband signal and mistake beats among multiple components for true modulation. The second arises in normalization: baseline windows of different lengths yield ERD% values that cannot be compared directly; comparing absolute power across subjects is even less reliable because electrode impedance and scalp conductivity both alter scalp amplitude. Within the available search scope this point can be stated only as a mechanistic inference; no literature systematically quantifying this bias was located, although skull thickness has a limited effect, with correlations with alpha power of only $r=-0.36$ to $0.10$ (Hagemann et al., 2008, Clin Neurophysiol). The third is fixed band boundaries: setting bandwidth proportionally to the individual alpha frequency (IAF) is better than a fixed bandwidth (Doppelmayr et al., 1998, Biol Cybern), and subject-specific frequency-band selection in motor imagery also outperforms a fixed 8–30 Hz wide band (Wei & Wei, 2016, J Integr Neurosci), provided that the frequency can be identified rapidly (Iwama & Ushiba, 2024, IEEE Trans Neural Syst Rehabil Eng). Finally, power decreases are read directly as activation: a decrease at a monopolar lead does not necessarily arise from local desynchronization; the reference electrode and volume conduction can produce it as well.
 
-## References
+## 关键文献与资料
 
 | Subsection | In-text Citation | Authors/Institution, Year, and Title | Journal/Publication Details | DOI/Stable Link | Source Type | Main Support and Limitations |
 | --- | --- | --- | --- | --- | --- | --- |

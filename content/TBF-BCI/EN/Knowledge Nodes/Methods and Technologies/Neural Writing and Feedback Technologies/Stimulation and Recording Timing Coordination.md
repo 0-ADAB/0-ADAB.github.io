@@ -1,14 +1,16 @@
 ---
 publish: true
-aliases:
-  - Stimulation and recording timing coordination
-  - Concurrent stimulation and sensing
-  - Stimulation artifact management
-  - Stimulation-recording synchronization
-  - Stimulation artifact timing management
+type: method
 title: Stimulation and Recording Timing Coordination
 description: Coordinates the temporal relationships among neural stimulation, neural electrical signal acquisition, artifact suppression, feature estimation, and feedback control, ensuring effective observation, causality, and closed-loop stability in bidirectional neural interfaces.
-created: 2026-12-19T06:26:15.082Z
+aliases:
+- Stimulation and recording timing coordination
+- Concurrent stimulation and sensing
+- Stimulation artifact management
+- Stimulation-recording synchronization
+- Stimulation artifact timing management
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Stimulation and Recording Timing Coordination
@@ -82,7 +84,7 @@ If the voltages coupled to the two ends of the differential input are $a_+$ and 
 
 Stanslaski et al. note that tissue–electrode impedance mismatch and therapeutic stimulation conditions are important interference factors in simultaneous-recording stimulation systems; Ansó et al. summarize the constraints of joint optimization of recording geometry, impedance, hardware, and software (Stanslaski et al., 2012, IEEE TNSRE; Ansó et al., 2022, J Neural Eng).
 
-Therefore the stimulation electrode, recording electrode, reference, and common-mode control terminal must be recorded separately, and the coupling path evaluated under approved device configurations. The stimulation return path must not be arbitrarily used as the neural-recording reference, and artifacts must not be addressed by altering human grounding or disabling safety protections. Complete differential and grounding theory is covered in "Neural Recording Reference and Grounding Strategies."
+Therefore the stimulation electrode, recording electrode, reference, and common-mode control terminal must be recorded separately, and the coupling path evaluated under approved device configurations. The stimulation return path must not be arbitrarily used as the neural-recording reference, and artifacts must not be addressed by altering human grounding or disabling safety protections. Complete differential and grounding theory is covered in "[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Neural Recording Reference and Grounding Strategies|Neural Recording Reference and Grounding Strategies]]."
 
 ### 4. Time Interleaving, Hardware Blanking, and Algorithmic Blanking
 
@@ -306,11 +308,11 @@ To be supplemented: quantitative comparison of methods under matched conditions 
 
 ## Related Nodes
 
-Neural Recording Reference and Grounding Strategies; Intracortical Extracellular Electrical Recording; Electrocorticography (ECoG) Recording Techniques; Closed-Loop Deep Brain Stimulation (aDBS); Stimulation Parameter Encoding and Sensory Calibration; Brain-Triggered Spinal Cord Electrical Stimulation. Actual archive paths in the knowledge base have not been verified; plain-text associations are used for now.
+[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Neural Recording Reference and Grounding Strategies|Neural Recording Reference and Grounding Strategies]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Intracortical Extracellular Electrical Recording|Intracortical Extracellular Electrical Recording]]; Electrocorticography (ECoG) Recording Techniques; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Neural Writing and Feedback Technologies/Closed-Loop Deep Brain Stimulation (aDBS)|Closed-Loop Deep Brain Stimulation (aDBS)]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Neural Writing and Feedback Technologies/Stimulation Parameter Encoding and Sensory Calibration|Stimulation Parameter Encoding and Sensory Calibration]]; Brain-Triggered Spinal Cord Electrical Stimulation. Actual archive paths in the knowledge base have not been verified; plain-text associations are used for now.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Stanslaski et al., 2012, IEEE TNSRE) | Stanslaski S et al. Design and validation of a fully implantable, chronic, closed-loop neuromodulation device with concurrent sensing and stimulation | 2012 | <https://doi.org/10.1109/TNSRE.2012.2183617> | Original engineering study | Abstract and formal bibliographic identity; concurrent sensing, impedance mismatch, and closed-loop demonstration |
 | (Ansó et al., 2022, J Neural Eng) | Ansó J et al. Concurrent stimulation and sensing in bi-directional brain interfaces: a multi-site translational experience | 19:026025 | <https://doi.org/10.1088/1741-2552/ac59a3> | Engineering methods study | Abstract, public text fragments, and design checklist; synchronization, artifacts, and algorithmic blanking |

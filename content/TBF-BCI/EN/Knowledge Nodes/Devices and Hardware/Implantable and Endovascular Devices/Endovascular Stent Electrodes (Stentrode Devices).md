@@ -257,9 +257,9 @@ As of this material verification (2026-12-08), human evidence used in this artic
 
 The above are related topics provided or built in this batch; file paths and vault-wide bidirectional links after formal import still need verification.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Oxley et al., 2016, Nat. Biotechnol. | Oxley TJ et al. (2016). Minimally invasive endovascular stent-electrode array for high-fidelity, chronic recordings of cortical neural activity | 34(3):320–327 | https://doi.org/10.1038/nbt.3428 | Animal original study (abstract verified) | Sheep chronic recording up to 190 days, vessel patency, and spectral comparison; not human long-term safety evidence. |
 | Opie et al., 2016, J. Neural Eng. | Opie NL et al. (2016). Chronic impedance spectroscopy of an endovascular stent-electrode array | 13(4):046020 | https://doi.org/10.1088/1741-2560/13/4/046020 | Animal original study (abstract verified) | 91-day impedance spectroscopy, 100 Hz phase angle, and tissue integration; interface not judged by impedance magnitude alone. |

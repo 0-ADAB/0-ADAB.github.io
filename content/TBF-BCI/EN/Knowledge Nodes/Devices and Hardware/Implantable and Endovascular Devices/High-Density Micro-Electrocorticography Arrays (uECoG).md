@@ -1,14 +1,16 @@
 ---
 publish: true
-aliases:
-  - Micro-electrocorticography
-  - μECoG
-  - µECoG
-  - High-density micro-ECoG array
-  - 微型皮层脑电阵列
+type: hardware
 title: High-Density Micro-Electrocorticography Arrays (uECoG)
 description: Microelectrode arrays for high-density cortical surface potential recording, covering thin-film structures, spatial sampling, active multiplexing, signal quality, human intraoperative speech decoding, and clinical translation.
-created: 2026-12-19T06:26:15.272Z
+aliases:
+- Micro-electrocorticography
+- μECoG
+- µECoG
+- High-density micro-ECoG array
+- 微型皮层脑电阵列
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # High-Density Micro-Electrocorticography Arrays (μECoG)
@@ -232,9 +234,9 @@ On March 30, 2025, the FDA made a 510(k) substantial equivalence decision for La
 
 Complete long-term safety and reliability reports for all research arrays were not obtained; this article does not provide procedures for implantation, removal, stimulation configuration, or device modification.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Viventi et al., 2011, Nat. Neurosci. | Jonathan Viventi et al. Flexible, foldable, actively multiplexed, high-density electrode array for mapping brain activity in vivo | Nature Neuroscience 14, 1599–1605 | [DOI](https://doi.org/10.1038/nn.2973) · [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC3235709/) | Device and animal study; body | Active matrix, geometry, multiplexing, and spatial recording. |
 | Duraivel et al., 2023, Nat. Commun. | Suseendrakumar Duraivel et al. High-resolution neural recordings improve the accuracy of speech decoding | Nature Communications 14, 6938 | [DOI](https://doi.org/10.1038/s41467-023-42555-1) | Human study; body and figures | LCP array, ESNR, phoneme classification, cross-group comparison limits. |

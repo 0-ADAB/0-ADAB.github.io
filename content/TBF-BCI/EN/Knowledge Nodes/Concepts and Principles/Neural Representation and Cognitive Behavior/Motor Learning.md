@@ -218,9 +218,9 @@ This study provides evidence that contingent neural feedback combined with a reh
 
 Motor observation: action information and observational training; motor execution: the action ability changed by learning; sensorimotor integration: state estimation and feedback; prediction error and error monitoring: adaptation-related error signals; covariate shift and concept drift: distribution changes in human–machine co-adaptation. Formal independent node paths for motor adaptation, motor imagery, reinforcement learning, and rehabilitation evaluation remain to be verified.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Krakauer et al., 2019, Compr. Physiol. | Krakauer JW, Hadjiosif AM, Xu J, Wong AL, Haith AM. Motor Learning | 9(2):613–663 | https://doi.org/10.1002/cphy.c170043 | Specialist review; publisher abstract verified | Adaptation, sequence learning, skill acquisition, and new-mapping learning; the publisher platform also displays a migrated DOI 10.1002/j.2040-4603.2019.tb00069.x. |
 | Kantak & Winstein, 2012, Behav. Brain Res. | Kantak SS, Winstein CJ. Learning–performance distinction and memory processes for motor skills: a focused review and perspective | 228(1):219–231 | https://doi.org/10.1016/j.bbr.2011.11.028 | Review; abstract verified | Distinction between practice performance and delayed retention/transfer. |

@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Benabid 等 2019 全身外骨骼脑控研究实现
-description: 采用双侧无线硬膜外皮层脑电记录、在线神经解码及 EMY 四肢外骨骼，在四肢瘫痪受试者中验证多自由度上肢控制与悬吊辅助步行的研究系统。
-created: 2026-12-18T14:40:57.300Z
+type: system
+title: "Benabid 等 2019 全身外骨骼脑控研究实现"
+description: "采用双侧无线硬膜外皮层脑电记录、在线神经解码及 EMY 四肢外骨骼，在四肢瘫痪受试者中验证多自由度上肢控制与悬吊辅助步行的研究系统。"
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Benabid 等 2019 全身外骨骼脑控研究实现
@@ -121,9 +124,9 @@ created: 2026-12-18T14:40:57.300Z
 
 [Clinatec 公开原始论文全文](https://www.clinatec.fr/wp-content/uploads/The-Lancet-Neurology_PUBLI-BCI.pdf) 可用于逐项复核。论文另有补充方法及视频，本轮未逐项取得并核验；未核验公开源码、原始记录数据及完整机械设计文件，因此不宣称可完整复现该系统。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Benabid et al., 2019, Lancet Neurol) | Benabid, A. L., Costecalde, T., Eliseyev, A., et al. (2019). An exoskeleton controlled by an epidural wireless brain–machine interface in a tetraplegic patient: a proof-of-concept demonstration. | The Lancet Neurology, 18(12), 1112–1122；2019-10-03 在线发表；PMID 31587955 | [DOI](https://doi.org/10.1016/S1474-4422\(19\)30321-7)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/31587955/)；[公开全文](https://www.clinatec.fr/wp-content/uploads/The-Lancet-Neurology_PUBLI-BCI.pdf) | 人体原始研究，概念验证 | 核验 Methods、Results、Discussion 及 Figs. 1、4–6；公开 PDF 为在线发表版，图号用于定位；主要功能数据来自单人，不支持群体临床有效性 |
 | (CEA, 2019, BCI Project) | CEA (2019). An unprecedented neuroprosthetic allows a tetraplegic patient fitted with an exoskeleton to move. | CEA 官方网站，2019-10-04 | [官方技术说明](https://www.cea.fr/english/Pages/News/An-unprecedented-neuroprosthetic-allows-a-tetraplegic-patient-fitted-with-an-exoskeleton-to-move.aspx) | 开发机构公开说明 | 辅助确认开发主体、器件名称、外部设备和应用边界；并非独立临床验证，随访时间口径与论文不同，性能以论文为准 |

@@ -1,13 +1,11 @@
 ---
 publish: true
-aliases:
-  - Sense of Agency and Body Ownership
-  - sense of agency
-  - body ownership
-  - agency and ownership
-title: Sense of Agency and Body Ownership
-description: Sense of agency is the experience of attributing one's actions and their outcomes to oneself, while body ownership is the experience of a body part or tool as part of one's own body; the two can be experimentally dissociated and, in brain-computer interfaces and neural prostheses, jointly determine whether the user treats the system as an extension of their own intention, and both are decoupled from performance. This page defines the two constructs, presents dissociation evidence, measurement methods, latency constraints, and the stratification of evidence.
-created: 2026-12-18T17:43:15.719Z
+type: concept
+title: "Sense of Agency and Body Ownership"
+description: "Sense of agency is the experience of attributing one's actions and their outcomes to oneself, while body ownership is the experience of a body part or tool as part of one's own body; the two can be experimentally dissociated and, in brain-computer interfaces and neural prostheses, jointly determine whether the user treats the system as an extension of their own intention, and both are decoupled from performance. This page defines the two constructs, presents dissociation evidence, measurement methods, latency constraints, and the stratification of evidence."
+aliases: ["Sense of Agency and Body Ownership", "sense of agency", "body ownership", "agency and ownership", "Sense of Agency and Body Ownership"]
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Sense of Agency and Body Ownership
@@ -82,9 +80,9 @@ The stratification of evidence is clear. The rubber-hand illusion and intentiona
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback|Neurofeedback]]: Displaying brain activity back to the user alters the object to which sense of agency is attributed.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Informed Consent and Decision-Making Capacity|Informed Consent and Decision-Making Capacity]]: Attribution of responsibility requires that the user can experience themself as the initiator of action.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors / institution, year, and title | Journal / publication information | DOI / stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Gallagher, 2000, Trends Cogn Sci) | Gallagher S, 2000, Philosophical conceptions of the self: implications for cognitive science | Trends Cogn Sci, 4(1): 14–21 | https://doi.org/10.1016/S1364-6613(99)01417-5 | Theoretical review (philosophy and cognitive science) | Divides the minimal self into two self-referential aspects, agency and ownership; theoretical review, no raw data |
 | (Botvinick & Cohen, 1998, Nature) | Botvinick M, Cohen J, 1998, Rubber hands 'feel' touch that eyes see | Nature, 391(6669): 756 | https://doi.org/10.1038/35784 | Original experiment (brief report) | Establishes the classic manipulation in which synchronous stroking makes the rubber hand experienced as part of oneself; brief report, did not report factor structure |

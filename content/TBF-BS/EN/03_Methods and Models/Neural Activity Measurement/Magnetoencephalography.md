@@ -250,11 +250,11 @@ The same year saw an original engineering and human experiment showing that, thr
 - **Models and analysis:** Current dipole, MEG forward problem, brain electromagnetic inverse problem, MNE, LCMV, DICS, signal space separation, spatial leakage, functional connectivity, source localization, reproducibility.
 - **Applications and networks:** Presurgical epilepsy evaluation, language localization, resting-state brain networks, central executive network.
 
-## References
+## 关键文献与资料
 
 The main text uses `(author et al., year, journal abbreviation)`; two authors are joined by `&`. The reference table contains full titles, journal volumes and pages, DOIs, evidence nature, and support boundaries. **Original recordings, computational methods, peer review, practice guidelines, and commentaries/outlooks are different evidence levels**, indicated separately in the table.
 
-| In-text citation | Authors, year, and paper/material title | Journal, volume/pages | DOI/permanent link | Material type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Cohen, 1972, Science) | Cohen D. (1972). Magnetoencephalography: detection of the brain's electrical activity with a superconducting magnetometer. | Science 175(4022):664–666 | [DOI/Original entry](https://doi.org/10.1126/science.175.4022.664) | Classic original recording | Validated non-invasive measurement of human brain magnetic fields with a superconducting magnetic sensor; not validation of modern whole-head source localization. |
 | (Sutherling et al., 1987, Ann Neurol) | Sutherling WW, Crandall PH, Engel J Jr, Darcey TM, Cahan LD, Barth DS. (1987). The magnetic field of complex partial seizures agrees with intracranial localizations. | Ann Neurol 21(6):548–558 | [DOI/Original entry](https://doi.org/10.1002/ana.410210605) | Original clinical study / limited cases | Compared MEG with intracranial or other localization evidence during seizures; few cases and cannot be generalized to all surgical decisions. |

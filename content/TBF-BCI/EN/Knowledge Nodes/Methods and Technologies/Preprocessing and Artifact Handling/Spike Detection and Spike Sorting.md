@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Spike Detection and Spike Sorting
+type: method
+title: "Spike Detection and Spike Sorting"
 description: "A processing pipeline that converts continuous extracellular voltage recordings into 'neuron identity + spike times': detection thresholds and the false-negative/false-positive trade-off, assumptions in feature extraction, the applicability conditions of sorting algorithm families, and the quality-validation controversy centered on Hill et al. 2011 and its impact on downstream BCI decoding."
-created: 2026-12-19T06:26:15.193Z
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Spike Detection and Spike Sorting
@@ -99,9 +102,9 @@ Invisible bias of automated pipelines. Nonparametric or fully automatic pipeline
 - [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Implantable and Endovascular Devices/Utah Microelectrode Arrays|Utah Microelectrode Arrays]], [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Implantable and Endovascular Devices/Microwire Electrode Arrays|Microwire Electrode Arrays]]: typical recording-site configurations.
 - [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Calibration, Generalization and Adaptation/Online Decoder Updating|Online Decoder Updating]]: the downstream stage of the real-time chain.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Hill et al., 2011, J Neurophysiol) | Hill DN, Curtis JC, Moore SJ, Cash SS, Hatfield P, Jeanneret M, et al. Postmortem life: Why unconfirmed spike sorting is hazardous to interpreting electrophysiological data. | J Neurophysiol (2011) | entry pending verification | position paper / methodological commentary | abstract level (bibliographic record and volume/issue/pages not yet verified field by field; see gaps below). Supports: the claim that common empirical quality criteria are weakly related to true sorting quality and that sorting bias can produce plausible physiological conclusions. Cannot support: any specific bias magnitude or quantitative conclusion for a particular species or array. |
 | (Quiroga et al., 2004, Neural Computation) | Quiroga RQ, Nadasdy Z, Ben-Shaul Y. Unsupervised Spike Detection and Sorting with Wavelets and Superparamagnetic Clustering. | Neural Computation. 2004;16(8):1661-1687. | https://doi.org/10.1162/089976604774201631 | original method study | bibliographic-record level (Crossref verified title, authors, journal, volume/issue/pages, and DOI; body details not obtained). Supports: the existence and composition of the method family of unsupervised detection and sorting with wavelets plus superparamagnetic clustering. Cannot support: the specific formula form of MAD noise estimation and the value of $k$; nor its performance on dense probes. |

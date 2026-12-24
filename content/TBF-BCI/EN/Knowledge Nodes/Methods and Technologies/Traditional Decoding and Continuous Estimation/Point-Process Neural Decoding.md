@@ -218,9 +218,9 @@ Source locations: Introduction, Materials and Methods, Results, Figs. 4–6, S1 
 
 Basis: Truccolo et al. (2005, J Neurophysiol); Deng et al. (2015, Neural Comput, §§1–4, Appendix); Shanechi et al. (2016, PLoS Comput Biol, Discussion). This node establishes no evidence of long-term clinical efficacy in humans and does not infer from this that no related research exists in the field.
 
-## References
+## 关键文献与资料
 
-| Cited in text | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Truccolo et al., 2005, J Neurophysiol) | Truccolo W, Eden UT, Fellows MR, Donoghue JP, Brown EN. 2005. A point process framework for relating neural spiking activity to spiking history, neural ensemble, and extrinsic covariate effects | J Neurophysiol, 93(2), 1074–1089 | [DOI](https://doi.org/10.1152/jn.00697.2004); [PubMed](https://pubmed.ncbi.nlm.nih.gov/15356183/) | Original method study | Verified publication information, abstract, and publisher-retrievable text passages; access to the complete text was restricted |
 | (Brown et al., 2002, Neural Comput) | Brown EN, Barbieri R, Ventura V, Kass RE, Frank LM. 2002. The time-rescaling theorem and its application to neural spike train data analysis | Neural Comput, 14(2), 325–346 | [DOI](https://doi.org/10.1162/08997660252741149); [PubMed](https://pubmed.ncbi.nlm.nih.gov/11802915/) | Original method study | Verified PubMed abstract; supports the time-rescaling theorem and its use in goodness-of-fit testing; full-text derivations not verified |

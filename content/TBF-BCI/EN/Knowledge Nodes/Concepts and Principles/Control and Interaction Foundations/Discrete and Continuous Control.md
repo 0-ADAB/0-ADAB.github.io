@@ -1,10 +1,11 @@
 ---
 publish: true
-aliases:
-  - discrete and continuous control
-title: Discrete and Continuous Control
-description: Distinguishes two types of control objectives at the output end of brain-computer interfaces—discrete selection and continuous trajectories—and compares their decoding targets, evaluation metrics, and modes of error propagation.
-created: 2026-12-18T17:36:50.365Z
+type: concept
+title: "Discrete and Continuous Control"
+description: "Distinguishes two types of control objectives at the output end of brain-computer interfaces—discrete selection and continuous trajectories—and compares their decoding targets, evaluation metrics, and modes of error propagation."
+aliases: ["discrete and continuous control"]
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Discrete and Continuous Control
@@ -76,9 +77,9 @@ This round's search did not cover studies directly comparing the two paradigms i
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Speed-Accuracy Trade-off in Human-Machine Interaction|Speed-Accuracy Trade-off in Human-Machine Interaction]]: the relation between ITR and target acquisition time is developed here.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Human-Machine Co-adaptation|Human-Machine Co-adaptation]]: online decoder adaptation and user learning jointly change closed-loop performance.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Wolpaw et al., 2002, Clin Neurophysiol) | Wolpaw JR, Birbaumer N, McFarland DJ, Pfurtscheller G, Vaughan TM. 2002. Brain–computer interfaces for communication and control | Clin Neurophysiol 113: 767–791 | https://doi.org/10.1016/S1388-2457(02)00057-3 | Review | Supports the BCI task classification and ITR formula and its assumptions of equiprobable targets, uniform errors, and no error correction; verification limited to bibliographic record and DOI, full text not read |
 | (Wolpaw et al., 1998, IEEE Trans Rehabil Eng) | Wolpaw JR, Ramoser H, McFarland DJ, Pfurtscheller G. 1998. EEG-based communication: improved accuracy by response verification | IEEE Trans Rehabil Eng 6: 326–333 | https://doi.org/10.1109/86.712231 | Original research | Supports that response verification can improve accuracy in discrete selection; verification limited to bibliographic record, full text not read |

@@ -235,9 +235,9 @@ Sustained vibration can change motor performance or sensory-related neural activ
 
 This node did not obtain a complete risk analysis, long-term fatigue testing, or medical-device certification report for any specific wearing system, and does not provide individualized vibration stimulation dosage or self-directed rehabilitation training plans. Single- or short-term task results in BCI research cannot prove long-term efficacy.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Chatterjee et al., 2007, J. Neuroeng. Rehabil.) | Aniruddha Chatterjee et al. A brain-computer interface with vibrotactile biofeedback for haptic information | Journal of NeuroEngineering and Rehabilitation 4, 40 | [DOI](https://doi.org/10.1186/1743-0003-4-40) · [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC2104531/) | Original human study; body text | Voice-coil feedback, sample, task results, and location bias. |
 | (TI, accessed 2026, DRV2605) | Texas Instruments. DRV2605 Haptic driver for ERM/LRA with waveform library & auto-resonance tracking | Official product page, accessed 2026-12-08 | [official site](https://www.ti.com/product/DRV2605) | Manufacturer material | Driver structure, functions, and chip specs, not human or mechanical system measurement. |

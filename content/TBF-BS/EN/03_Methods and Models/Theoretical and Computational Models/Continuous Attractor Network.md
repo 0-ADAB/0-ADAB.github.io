@@ -260,11 +260,11 @@ The following is organized by **evidence function**, rather than calling theoret
 - **Methods:** in vivo multi-unit electrophysiology, two-photon calcium imaging, optogenetic interventions, electron-microscopy connectomics, topological data analysis, persistent homology, manifold learning, Bayesian/model comparison.
 - **Directions for relating to existing nodes:** The Hodgkin–Huxley model is the implementation level for neuron-level computation; reinforcement learning models involve the algorithmic level of using internal states for decisions; boundary cells involve external environmental geometry and grid-code correction; for other candidates, first check whether the Vault contains a file with the same or a synonymous name.
 
-## References
+## 关键文献与资料
 
 The following is a **tiered selection of representative original research, methods papers, and reviews**, not a systematic review or a formal meta-analysis. The main text uses an "author—year—journal abbreviation" format; the reference table not only gives DOIs but also records what each study can and cannot support. "Original" and "replication" in the references should be judged by data and experimental independence; reanalysis of the same dataset must not automatically be counted as an independent replication.
 
-| In-text citation | Authors, year, and paper title | Journal information | DOI/permanent link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | `(Wilson & Cowan, 1972, Biophys J)` | Wilson, H. R. & Cowan, J. D. (1972). Excitatory and inhibitory interactions in localized populations of model neurons. | Biophys J 12(1):1–24 | [DOI](https://doi.org/10.1016/S0006-3495%2872%2986068-5) | Theory/dynamical systems | Provided the basis of excitation–inhibition population dynamics; not direct physiological proof of a continuous attractor circuit. |
 | `(Amari, 1977, Biol Cybern)` | Amari, S. (1977). Dynamics of pattern formation in lateral-inhibition type neural fields. | Biol Cybern 27:77–87 | [DOI](https://doi.org/10.1007/BF00337259) | Theory/neural fields | Analyzed local activity bumps and their stability; the model's homogeneity and connectivity assumptions need separate testing. |

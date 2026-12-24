@@ -1,11 +1,13 @@
 ---
 publish: true
+type: method
+title: "Template Matching and Minimum Distance Classification"
+description: "Methods that use predefined or trained class templates to identify the class of a neural signal by minimizing distance or maximizing similarity, covering nearest-mean classification and evoked-potential template decoding."
 aliases:
   - Template matching
   - Minimum distance classification
-title: Template Matching and Minimum Distance Classification
-description: Methods that use predefined or trained class templates to identify the class of a neural signal by minimizing distance or maximizing similarity, covering nearest-mean classification and evoked-potential template decoding.
-created: 2026-12-18T18:06:37.588Z
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Template Matching and Minimum Distance Classification
@@ -430,9 +432,9 @@ The evidence in this article mainly concerns specific evoked-potential classific
 
 The above are plain-text associations only; actual knowledge-base filenames were not verified, and no links are created.
 
-## References
+## 关键文献与资料
 
-| Cited in text | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Kota et al., 2009, IEEE EMBC) | Kota S, Yarlagadda P, Gupta L, Molfese DL. 2009. Central-tendency estimation and nearest-estimate classification of multi-channel evoked potentials | Annu Int Conf IEEE Eng Med Biol Soc, 2009, 2575–2578 | [DOI](https://doi.org/10.1109/IEMBS.2009.5335281); [PubMed](https://pubmed.ncbi.nlm.nih.gov/19965215/) | Original method study | Verified PubMed abstract and bibliographic information; supports evoked-potential central estimation, minimum distance classification, and multi-channel fusion, but not unverified specific experimental parameters |
 | (Spüler et al., 2012, PLoS One) | Spüler M, Rosenstiel W, Bogdan M. 2012. Online Adaptation of a c-VEP Brain-Computer Interface(BCI) Based on Error-Related Potentials and Unsupervised Learning | PLoS One, 7(12), e51077 | [DOI/full text](https://doi.org/10.1371/journal.pone.0051077) | Original online BCI study | Verified the journal Methods, Results, and the main text corresponding to Tables 2–3; supports Euclidean template decisions, adaptation, and actual system evaluation, not independent verification of the basic classifier |

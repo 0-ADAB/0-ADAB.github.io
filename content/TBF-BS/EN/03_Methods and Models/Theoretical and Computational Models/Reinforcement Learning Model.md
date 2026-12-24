@@ -176,11 +176,11 @@ Recent human imaging and network-modeling studies suggest that thalamic–prefro
 
 ## Related Nodes
 
-## References
+## 关键文献与资料
 
 > **Citation convention:** The main text consistently uses `(author, year, journal abbreviation)`; for two authors, both surnames are retained, and for multiple authors `et al.` is used; books/chapters use the publication type in place of a journal. The table below is sorted by publication year, taking into account theoretical foundations, neuroscience validation, methodological limitations, and recent evidence. **Source type** distinguishes theory/review, original observation, experimental intervention, and methods guides; each entry notes its support boundary. Verification is based mainly on publishers, society journals, PubMed, or original author institutional entries.
 
-| In-text citation | Authors, year, and paper/book title | Journal, volume/pages or publisher | DOI/permanent link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | `(Rescorla & Wagner, 1972, Book chapter)` | Rescorla, R. A. & Wagner, A. R. (1972). _A theory of Pavlovian conditioning: Variations in the effectiveness of reinforcement and nonreinforcement._ | In _Classical Conditioning II: Current Theory and Research_, pp. 64–99; Appleton-Century-Crofts | [Original entry](https://wagner.yale.edu/publications) | Classic theoretical chapter | Associative strength updates by prediction error; not a general action-planning algorithm. |
 | `(Sutton, 1988, Mach Learn)` | Sutton, R. S. (1988). _Learning to predict by the methods of temporal differences._ | Machine Learning **3**, 9–44 | [Original entry](https://doi.org/10.1007/BF00115009) | Original method / mathematical study | Proposed TD learning and analyzed properties under specific conditions; not an experimental proof of brain mechanisms. |

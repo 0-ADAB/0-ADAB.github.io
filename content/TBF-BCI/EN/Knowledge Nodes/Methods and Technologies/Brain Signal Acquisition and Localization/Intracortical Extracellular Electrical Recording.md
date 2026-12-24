@@ -277,9 +277,9 @@ To be supplemented: device-level parameters of the extracellular microelectrode 
 
 Electrocorticography (ECoG) (surface population field potentials); stereoelectroencephalography (SEEG) (deep macroelectrode sampling); neural recording reference and grounding strategies (differential potentials and interference control); brain source localization (electromagnetic forward and inverse models, which cannot replace microelectrode observation). The archive path remains to be checked; plain-text associations are used.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year and title | Journal/publication information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Buzsáki et al., 2012, Nat Rev Neurosci)|Buzsáki G, Anastassiou CA, Koch C. The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes|13:407–420|<https://doi.org/10.1038/nrn3241>|Biophysical review|Abstract and retrievable full text; transmembrane currents, extracellular fields and scales |
 | (Einevoll et al., 2013, Nat Rev Neurosci)|Einevoll GT et al. Modelling and analysis of local field potentials for studying the function of cortical circuits|14:770–785|<https://doi.org/10.1038/nrn3599>|Biophysical review|Abstract and relevant publisher text excerpts; LFP, source contributions, CSD |

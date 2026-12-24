@@ -350,9 +350,9 @@ There is currently insufficient evidence to give a uniform signal-decline rate a
 - Can a long-term standardized evaluation be established that reflects population neural information, actual control function, and device reliability?
 - How can adaptive decoding be ensured to compensate for recording changes without delaying evaluation of genuine device abnormalities, tissue risks, and disease progression?
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/organization, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Gilletti & Muthuswamy, 2006, J Neural Eng) | Gilletti A, Muthuswamy J. Brain micromotion around implants in the rodent somatosensory cortex | Journal of Neural Engineering 3(3), 189–195 | https://doi.org/10.1088/1741-2560/3/3/001 | Animal mechanistic study | PubMed record and abstract study purpose; relative micromotion, without using unverified quantitative results |
 | (Biran et al., 2007, J Biomed Mater Res A) | Biran R, Martin DC, Tresco PA. The brain tissue response to implanted silicon microelectrode arrays is increased when the device is tethered to the skull | Journal of Biomedical Materials Research Part A 82A(1), 169–178 | https://doi.org/10.1002/jbm.a.31138 | Animal histological comparison | Wiley and PubMed abstracts; skull tethering, 1–4 week tissue response |

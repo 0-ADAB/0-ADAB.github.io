@@ -160,7 +160,7 @@ There are four main limitations. First, small sample sizes make cross-subject co
 - [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Event-Related and Evoked Signals/G-017 Other Evoked Potentials and Movement-Related Potentials (VEP, ASSR, SEP, MRCP, BP, N200, MMN)|G-017 Other Evoked Potentials and Movement-Related Potentials (VEP, ASSR, SEP, MRCP, BP, N200, MMN)]]: The physiological basis of P300 and SSVEP is covered at that node; this page discusses only dataset protocols.
 - To be built: licensing and compliance review workflow for public datasets (not yet a separate node in this vault); ethics and redistribution practices for BCI datasets (not yet established in this vault).
 
-## References
+## 关键文献与资料
 
 | Section | Citation in text | Author / organization, year and title | Journal / publication information | DOI / stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

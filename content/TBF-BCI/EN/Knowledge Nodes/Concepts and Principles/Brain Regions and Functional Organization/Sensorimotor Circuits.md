@@ -125,7 +125,7 @@ Classic functional divisions mainly describe the **connection biases** between c
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Physiological Basis of Sensorimotor Rhythms and Movement-Related Modulation|Physiological Basis of Sensorimotor Rhythms and Movement-Related Modulation]] — mu/beta mechanisms.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Prediction Error and Error Monitoring|Prediction Error and Error Monitoring]] — Signal manifestations of prediction error.
 
-## References
+## 关键文献与资料
 
 | Section referred to | Citation in text | Authors/institutions, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

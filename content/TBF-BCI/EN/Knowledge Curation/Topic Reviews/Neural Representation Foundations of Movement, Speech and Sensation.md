@@ -85,6 +85,6 @@ The following are candidate knowledge dependencies in the master blueprint, not 
 
 Further reading directions: R-02 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Generation of Neural Electrical Activity and Multi-Scale Recording|Generation of Neural Electrical Activity and Multi-Scale Recording]]; R-04 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Cognitive States, Learning and Plasticity in BCIs|Cognitive States, Learning and Plasticity in BCIs]]; R-08 S1 Systematic Reviews of Neural Signals and Neural Foundations; R-23 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Handwriting, Speech and Voice Neuroprostheses|Handwriting, Speech and Voice Neuroprostheses]]; R-27 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Sensory Feedback and Sensory Neuroprostheses|Sensory Feedback and Sensory Neuroprostheses]]. Formal links will be established after file confirmation and review status are checked.
 
-## References
+## 关键文献与资料
 
 Editorial basis for this draft: R-03 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1. No verifiable scientific sources have been obtained, so no scientific citations or reference table are generated for now.

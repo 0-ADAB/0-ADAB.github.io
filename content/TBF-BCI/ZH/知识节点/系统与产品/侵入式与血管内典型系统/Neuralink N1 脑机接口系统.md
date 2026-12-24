@@ -1,13 +1,15 @@
 ---
 publish: true
+type: system
+title: "Neuralink N1 脑机接口系统"
+description: "Neuralink N1 全植入式无线皮层内脑机接口的公开系统架构、神经解码、人体研究表现、植入线回缩及临床转化状态，区分厂商披露、研究机构记录与正式科学证据。"
 aliases:
-  - Neuralink N1
-  - N1 Implant
-  - N1 System
-  - Link（Neuralink N1 植入体）
-title: Neuralink N1 脑机接口系统
-description: Neuralink N1 全植入式无线皮层内脑机接口的公开系统架构、神经解码、人体研究表现、植入线回缩及临床转化状态，区分厂商披露、研究机构记录与正式科学证据。
-created: 2026-12-18T14:40:57.171Z
+  - "Neuralink N1"
+  - "N1 Implant"
+  - "N1 System"
+  - "Link（Neuralink N1 植入体）"
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Neuralink N1 脑机接口系统
@@ -239,9 +241,9 @@ Blindsight 方向于 2024 年 9 月宣布的认定不应并入 N1 数字控制�
 
 本轮未取得现行 N1 完整设备设计文件、临床原始神经记录、完整解码软件及训练数据，未实际复现实验。2019 年论文和厂商演示资料不足以独立重建人体 N1。未核验后续全部硬件序列号与软件修订版，因而不自行构造统一版本表。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Musk & Neuralink, 2019, J Med Internet Res) | Musk E, Neuralink. An Integrated Brain-Machine Interface Platform With Thousands of Channels. | J Med Internet Res 2019;21(10):e16194 | [10.2196/16194](https://doi.org/10.2196/16194) | 早期原始技术论文；正文相关章节 | Table 2、Electrophysiology：研发系统与动物实验；非临床 N1 规格。注意 e16321 是评论记录而非本论文 DOI |
 | (Neuralink, 2024, PRIME 进展) | Neuralink. PRIME Study Progress Update. | 官网临床进展 | [原文](https://neuralink.com/updates/prime-study-progress-update/) | 厂商正式披露；正文 | 1,024 电极、64 根线、N1/R1/充电器/软件、人体研究启动及首例植入；非完整临床报告 |

@@ -1,11 +1,13 @@
 ---
 publish: true
+type: application
+title: "Brain-Controlled Exoskeletons for Daily Assistance"
+description: "Using brain–computer interfaces to control wearable powered exoskeletons, assisting people with motor impairments to perform tasks such as grasping, upper-limb manipulation, standing and walking; introducing the division of labor between neural and robotic control, real functional evidence, conditions of use, and safety and translational limitations."
 aliases:
-  - BCI-controlled exoskeleton for daily assistance
-  - Brain-controlled assistive exoskeleton
-title: Brain-Controlled Exoskeletons for Daily Assistance
-description: Using brain–computer interfaces to control wearable powered exoskeletons, assisting people with motor impairments to perform tasks such as grasping, upper-limb manipulation, standing and walking; introducing the division of labor between neural and robotic control, real functional evidence, conditions of use, and safety and translational limitations.
-created: 2026-12-19T06:26:15.641Z
+  - "BCI-controlled exoskeleton for daily assistance"
+  - "Brain-controlled assistive exoskeleton"
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Brain-Controlled Exoskeletons for Daily Assistance
@@ -265,9 +267,9 @@ The following table lists risk-check items; except where a study is explicitly n
 
 The Recommendation of the Council on Responsible Innovation in Neurotechnology of the Organisation for Economic Co-operation and Development (OECD) can be used for neural-data protection, safety assessment, and inclusive governance, but is not a specific technical safety standard for exoskeletons. (OECD, 2019, OECD/LEGAL/0457)
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/body, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Kwak et al., 2015, J Neural Eng) | Kwak NS, Müller KR, Lee SW. (2015). A lower limb exoskeleton control system based on steady state visual evoked potentials. | Journal of Neural Engineering, 12(5), 056009. | [DOI](https://doi.org/10.1088/1741-2560/12/5/056009) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/26291321/) | Original human study; abstract and institutional bibliography | 11 healthy participants, SSVEP control, and online performance; route and statistical details not fully verified. |
 | (Soekadar et al., 2016, Sci Robot) | Soekadar SR, Witkowski M, Gómez C, et al. (2016). Hybrid EEG/EOG-based brain/neural hand exoskeleton restores fully independent daily living activities after quadriplegia. | Science Robotics, 1(1), eaag3296. | [DOI](https://doi.org/10.1126/scirobotics.aag3296) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/33157855/) | Original human study; abstract | Six participants, hand exoskeleton, and eating tasks; subject terminology in abstract inconsistent with title; full injury level and long-term use to be verified. |

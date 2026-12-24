@@ -150,8 +150,8 @@ STIMO-BSI 注册号 NCT04632290 由原文核验，仅用于识别历史临床可
 
 原文 Data availability 和 Code availability 均提供 [Zenodo 数据与 MATLAB 辅助脚本入口](https://doi.org/10.5281/zenodo.7680471)。本轮核验原文中的链接声明，但仓储页面直接访问失败，未下载、运行或验证实际文件，也不声称该仓储包含完整在线控制软件及硬件制造资料。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Lorach et al., 2023, Nature) | Lorach, H., Galvez, A., Spagnolo, V., et al. (2023). Walking naturally after spinal cord injury using a brain–spine interface. | Nature, 618, 126–133；2023-05-24 在线发表；PMID 37225984 | [DOI](https://doi.org/10.1038/s41586-023-06094-5)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/37225984/)；[PMC10232367](https://pmc.ncbi.nlm.nih.gov/articles/PMC10232367/) | 人体原始研究，单受试者临床可行性研究 | 核验 PubMed 文献身份及出版商检索返回的摘要、正文、Methods、相关图注和数据声明；出版商及 PMC 全文直接打开受限，未完成全篇、补充材料及不良事件逐项核验。支持特定配置及功能表现，不支持群体疗效。 |

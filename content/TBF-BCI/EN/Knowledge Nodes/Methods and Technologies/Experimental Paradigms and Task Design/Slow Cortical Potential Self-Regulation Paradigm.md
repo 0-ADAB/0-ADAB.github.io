@@ -1,13 +1,15 @@
 ---
 publish: true
-aliases:
-  - Slow cortical potential self-regulation paradigm
-  - SCP self-regulation paradigm
-  - SCP neurofeedback paradigm (neurofeedback implementation)
-  - Slow Cortical Potential Voluntary Regulation Paradigm
+type: method
 title: Slow Cortical Potential Self-Regulation Paradigm
 description: Train participants to voluntarily regulate slow cortical potential shifts relative to baseline through closed-loop neurofeedback, and use reproducible positive- and negative-direction regulation for brain–computer interface control or to study neuromodulation capacity.
-created: 2026-12-18T18:36:49.097Z
+aliases:
+- Slow cortical potential self-regulation paradigm
+- SCP self-regulation paradigm
+- SCP neurofeedback paradigm (neurofeedback implementation)
+- Slow Cortical Potential Voluntary Regulation Paradigm
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Slow Cortical Potential Self-Regulation Paradigm
@@ -302,7 +304,7 @@ The cross-session mean regulation index was 3.68±5.03 μV in the real group and
 
 (Kleih & Botrel, 2024, Front Hum Neurosci) initially recruited 28 chronic stroke participants, of whom 16 completed 8 SCP training sessions; improvement in negative-direction regulation did not reach significance. Some attention tests improved, but no improvement in the impact of attention deficits on daily life was observed, and nonspecific effects could not be excluded. Only 5 showed consistent negative-direction regulation control. The authors characterized the result as inconclusive. This work cannot be used as a general efficacy promise.
 
-Reproducibility resources: Methods, Table 2, and the sham-feedback design of Gevensleben 2014; Methods and Data availability of Kleih & Botrel 2024 (data available on reasonable request to the authors); and the original TTD papers. This node did not obtain all raw EEG, legacy TTD software, and firmware of the above studies, nor rerun the results; not obtaining them is not interpreted as the raw data never having been made available.
+[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] resources: Methods, Table 2, and the sham-feedback design of Gevensleben 2014; Methods and Data availability of Kleih & Botrel 2024 (data available on reasonable request to the authors); and the original TTD papers. This node did not obtain all raw EEG, legacy TTD software, and firmware of the above studies, nor rerun the results; not obtaining them is not interpreted as the raw data never having been made available.
 
 ## Applicability Limits and Failure Conditions
 
@@ -320,15 +322,15 @@ This node found no evidence sufficient to support a single optimal feedback wind
 
 Associated topics (existing knowledge-base filenames and wikilinks to be verified): slow cortical potentials, contingent negative variation, movement-related cortical potentials, direct-current EEG recording, neurofeedback, operant conditioning, eye-movement artifact correction, motor imagery paradigm, auditory stimulus selection paradigm, assistive communication.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Birbaumer, 1999, Neuroscientist) | N. Birbaumer. 1999. Slow Cortical Potentials: Plasticity, Operant Control, and Behavioral Effects | The Neuroscientist 5(2), 74–78 | [DOI](https://doi.org/10.1177/107385849900500211) | Theoretical review; abstract | SCP second-scale shifts, excitability interpretation, and operant training; not a direct membrane-potential measurement |
 | (Birbaumer et al., 1999, Nature) | N. Birbaumer et al. 1999. A spelling device for the paralysed | Nature 398, 297–298 | [DOI](https://doi.org/10.1038/18581) | Original study; journal record and abstract | Early SCP spelling; no inference about CLIS case status or unverified speed |
 | (Hinterberger et al., 2004, IEEE Trans Biomed Eng) | T. Hinterberger; S. Schmidt; N. Neumann; J. Mellinger; B. Blankertz; G. Curio; N. Birbaumer. 2004. Brain-computer communication and slow cortical potentials | IEEE Transactions on Biomedical Engineering | [DOI](https://doi.org/10.1109/TBME.2004.827067) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/15188872/) | Methodological study; abstract | TTD, baseline, individual differences, eye movements, and inter-trial influence |
 | (Kropotov, 2022, Front Hum Neurosci) | J. D. Kropotov. 2022. The enigma of infra-slow fluctuations in the human EEG | Frontiers in Human Neuroscience 16, 928410 | [DOI](https://doi.org/10.3389/fnhum.2022.928410) | Review and theory; relevant text passages | Infra-slow EEG measurement techniques and artifacts; not an SCP-specific control study |
-| (Gevensleben et al., 2014, Front Hum Neurosci) | H. Gevensleben et al. 2014. Neurofeedback of slow cortical potentials: neural mechanisms and feasibility of a placebo-controlled design in healthy adults | Frontiers in Human Neuroscience 8, 990 | [DOI](https://doi.org/10.3389/fnhum.2014.00990) | Original sham-feedback controlled study; relevant full-text sections | Training configuration, regression, Table 2, CNV and regulation results; small sample |
+| (Gevensleben et al., 2014, Front Hum Neurosci) | H. Gevensleben et al. 2014. [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback\|Neurofeedback]] of slow cortical potentials: neural mechanisms and feasibility of a placebo-controlled design in healthy adults | Frontiers in Human Neuroscience 8, 990 | [DOI](https://doi.org/10.3389/fnhum.2014.00990) | Original sham-feedback controlled study; relevant full-text sections | Training configuration, regression, Table 2, CNV and regulation results; small sample |
 | (Pham et al., 2005, Neurorehabil Neural Repair) | M. Pham et al. 2005. An Auditory Brain-Computer Interface Based on the Self-Regulation of Slow Cortical Potentials | Neurorehabilitation and Neural Repair 19(3) | [DOI](https://doi.org/10.1177/1545968305277628) | Original study; journal abstract | Three feedback modalities, 59 people, training conditions; not a universal comparison for all systems |
 | (Ros et al., 2020, Brain) | T. Ros et al. 2020. Consensus on the reporting and experimental design of clinical and cognitive-behavioural neurofeedback studies (CRED-nf checklist) | Brain 143(6), 1674–1685 | [DOI](https://doi.org/10.1093/brain/awaa009) | Research design and reporting consensus; relevant text passages | Controls, nonspecific effects, and reporting framework; not proof of SCP efficacy |
 | (Kübler et al., 2001, Arch Phys Med Rehabil) | A. Kübler et al. 2001. Brain-computer communication: self-regulation of slow cortical potentials for verbal communication | Archives of Physical Medicine and Rehabilitation 82(11), 1533–1539 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/11689972/) | Original training study; abstract | Two cases, 3–8 weeks, language support; cannot be extrapolated to a uniform training period |

@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Artificial Tactile Feedback in Neural Prostheses
-description: For people with upper-limb loss and spinal cord injury, the functional requirements, implementation approaches, human evidence, and translation limitations of conveying prosthesis contact and grasping-related information through neural interfaces.
-created: 2026-12-19T06:26:15.562Z
+type: application
+title: "Artificial Tactile Feedback in Neural Prostheses"
+description: "For people with upper-limb loss and spinal cord injury, the functional requirements, implementation approaches, human evidence, and translation limitations of conveying prosthesis contact and grasping-related information through neural interfaces."
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Artificial Tactile Feedback in Neural Prostheses
@@ -152,9 +155,9 @@ These data describe long-term observations under the specific cortical implantat
 
 For systems involving humans, it is recommended to review informed consent, the right to stop stimulation, rules for access to and storage of neural data, handling of device failure, and long-term follow-up arrangements. Participants should be clearly informed of the difference between device-assisted function and restoration of natural sensation, and the sustainability of use, maintenance costs, and support conditions after withdrawal from the study should be evaluated. These are application review recommendations, not ethical incidents reported in this round's literature.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Raspopovic et al., 2014, Sci Transl Med) | Raspopovic S et al. 2014. Restoring natural sensory feedback in real-time bidirectional hand prostheses. | Science Translational Medicine, 6(222), 222ra19 | [DOI](https://doi.org/10.1126/scitranslmed.3006820) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/24500407/) | Original human study | Verified PubMed bibliographic information and abstract; supports peripheral nerve fascicle stimulation, force levels, and object discrimination; single case, full-text experimental details not verified. |
 | (Tan et al., 2014, Sci Transl Med) | Tan DW et al. 2014. A neural interface provides long-term stable natural touch perception. | Science Translational Medicine, 6(257), 257ra138 | [DOI](https://doi.org/10.1126/scitranslmed.3008669) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/25298320/) | Original human study | Verified PubMed abstract and PMC full-text search excerpts; supports sensory qualities and stability in two amputees; does not represent around-the-clock use. |

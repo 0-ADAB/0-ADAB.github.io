@@ -195,7 +195,7 @@ Further verification may cover G-034 electrooculography (EOG), M-030 event trigg
 
 Related navigation topics are N/S3 and N/T07; related curation notes include D-10, D-11, R-10, and R-32. The above is all a candidate sourcing scope; it does not mean that the actual nodes have been completed or reviewed, and no formal wikilinks are generated.
 
-## References
+## 关键文献与资料
 
 This round has not obtained original scientific materials or implementation documentation capable of supporting preprocessing mechanisms, parameters, suppression effects, or signal-preservation results, so no table of scientific references is listed for now.
 

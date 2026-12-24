@@ -254,9 +254,9 @@ For clinical translation, the basis should be applicable testing of the finished
 - Flexible polymer intracortical electrodes, microwire electrode arrays: site materials in other substrates and structures.
 - Constant-current neural stimulators: the systematic relation between output current and interface polarization.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Cogan, 2008, Annu. Rev. Biomed. Eng. | Cogan SF. Neural Stimulation and Recording Electrodes. | Annu. Rev. Biomed. Eng. 10, 275–309 | https://doi.org/10.1146/annurev.bioeng.10.061807.160518 | Professional review | Abstract and search excerpts; materials, interfaces, and charge mechanisms |
 | Jorfi et al., 2015, J. Neural Eng. | Jorfi M et al. Progress towards biocompatible intracortical microelectrodes for neural interfacing applications. | J. Neural Eng. (2015) | https://pubmed.ncbi.nlm.nih.gov/25460808/ | Professional review | Abstract and main-text search excerpts; materials and chronic failure |

@@ -162,9 +162,9 @@ The study authors classified it as Class IV evidence (Class IV evidence). This i
 
 The above are product-level information still to be verified, not MoveAgain malfunctions or adverse events that have occurred. FDA's 2021 guidance document for implanted BCIs offers recommendations on non-clinical testing and clinical study design; that document is general regulatory guidance, not a test conclusion for MoveAgain. (FDA, 2021, Implanted BCI Guidance)
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Blackrock Neurotech, 2021, MoveAgain announcement) | Blackrock Neurotech. 2021. Blackrock Neurotech's MoveAgain Brain-Computer Interface System Receives Breakthrough Device Designation from the FDA. | Manufacturer website press release, 2021-11-16 | [official announcement](https://blackrockneurotech.com/insights/blackrock-neurotechs-moveagain-brain-computer-interface-system-receives-breakthrough-device-designation-from-the-fda/) | Developer formal announcement; full text | System name, intended use, functional-level architecture, and developer disclosure of Breakthrough Device designation; no complete product validation data. See announcement body and footnote 1. |
 | (Blackrock Neurotech, no date, Our Tech) | Blackrock Neurotech. Our Tech. | Manufacturer website technology page; verified 2026-12-07 | [Our Tech](https://blackrockneurotech.com/our-tech/) | Developer technical introduction; web body | Featured technology / The Utah Array section states core electrode and development positioning; other ecosystem products are not confirmed MoveAgain components. |

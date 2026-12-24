@@ -200,7 +200,7 @@ Related navigation topics are N/S3 and N/T07; related curation notes include D-0
 
 The above is the candidate dependency and in-depth reading scope; actual files and review status have not been confirmed, and no formal Obsidian wikilinks are generated.
 
-## References
+## 关键文献与资料
 
 This round has not obtained scientific materials supporting the mathematical definitions of features, actual computational parameters, data requirements, or task performance, so no table of scientific references is listed for now.
 

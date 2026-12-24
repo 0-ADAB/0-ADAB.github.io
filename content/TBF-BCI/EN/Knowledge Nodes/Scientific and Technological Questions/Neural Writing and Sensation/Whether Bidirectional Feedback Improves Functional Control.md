@@ -247,9 +247,9 @@ A relatively defensible conclusion is: bidirectional feedback has direct human e
 - How do different users learn and integrate feedback, and can benefits be maintained across tasks and in long-term home environments?
 - How can patient-level functional outcomes, negative control events, actual use, and net caregiving burden be reported uniformly?
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (O’Doherty et al., 2011, Nature) | O’Doherty JE, Lebedev MA, Ifft PJ, et al. Active tactile exploration using a brain-machine-brain interface | Nature 479, 228–231 | https://doi.org/10.1038/nature10489 | Animal proof of concept | PubMed and publisher abstracts; active exploration and artificial texture discrimination in two monkeys |
 | (Flesher et al., 2021, Science) | Flesher SN, Downey JE, Weiss JM, et al. A brain-computer interface that evokes tactile sensations improves robotic arm control | Science 372(6544), 831–836 | https://doi.org/10.1126/science.abd0380 | Human bidirectional BCI controlled-condition experiment | Public main-text results and text related to Figs. 2–3; single case, functional time, and success counts |

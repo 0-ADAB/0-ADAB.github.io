@@ -1,12 +1,14 @@
 ---
 publish: true
-aliases:
-  - Transcranial electrical stimulation electrode
-  - tES electrode
-  - 经颅电刺激电极
+type: hardware
 title: tES 刺激电极
 description: 低强度经颅电刺激的电极组件、导电介质、头皮界面、电流分布、性能评价及闭环神经调控的应用边界。
-created: 2026-12-18T14:40:56.803Z
+aliases:
+- Transcranial electrical stimulation electrode
+- tES electrode
+- 经颅电刺激电极
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # tES 刺激电极
@@ -19,7 +21,7 @@ created: 2026-12-18T14:40:56.803Z
 
 ## 器件界定与功能
 
-本节点重点为低强度、非侵入式 tES 中的头皮刺激电极，主要包括经颅直流电刺激（transcranial direct current stimulation，tDCS）、经颅交流电刺激（transcranial alternating current stimulation，tACS）和经颅随机噪声刺激（transcranial random noise stimulation，tRNS）使用的电极。广义 tES 命名还包含其他波形及高强度技术；不将低强度电极的使用条件推广至电休克治疗（ECT）等不同技术（Bikson et al., 2019, Brain Stimul.）。
+本节点重点为低强度、非侵入式 tES 中的头皮刺激电极，主要包括经颅直流电刺激（transcranial direct current stimulation，tDCS）、经颅交流电刺激（transcranial alternating current stimulation，tACS）和经颅随机噪声刺激（transcranial random noise stimulation，tRNS）使用的电极。广义 tES 命名还包含其他波形及高强度技术；不将低强度电极的使用条件推广至电休克治疗（ECT）等不同技术(Bikson et al., 2019, Brain Stimul.)。
 
 | 对象 | 功能与边界 |
 | --- | --- |
@@ -50,7 +52,7 @@ created: 2026-12-18T14:40:56.803Z
 
 金属或其他导体中的电子电流需在电极—电解质界面与离子电流耦合。界面可能同时存在电容性过程与法拉第反应（Faradaic reaction）。材料、极性、电解质成分及电流持续时间可影响电极极化、化学产物和局部温度。直流条件下不能只依据交流阻抗判断电化学耐受性。
 
-对于含 Ag/AgCl 的电极，氯化银与银之间的可逆电化学过程是其重要特征，但实际反应仍受电极状态、凝胶及负载影响。并非任意 Ag/AgCl 记录电极均能安全承担持续刺激（Minhas et al., 2010, J. Neurosci. Methods）。
+对于含 Ag/AgCl 的电极，氯化银与银之间的可逆电化学过程是其重要特征，但实际反应仍受电极状态、凝胶及负载影响。并非任意 Ag/AgCl 记录电极均能安全承担持续刺激(Minhas et al., 2010, J. Neurosci. Methods)。
 
 ### 电极类型与几何结构
 
@@ -122,13 +124,13 @@ $Q$ 的单位为 C；$Q/A$ 为以该面积平均的净电荷密度（C/m²）。
 
 ### 规格与剂量的区别
 
-电极本体尺寸、适用电解质和界面稳定性属于器件指标；实际刺激电流、波形、持续时间、全部电极的空间配置属于实验剂量。研究中使用的某种配置并不构成对其他型号、不同人群或长期使用的许可（Bikson et al., 2019, Brain Stimul.）。
+电极本体尺寸、适用电解质和界面稳定性属于器件指标；实际刺激电流、波形、持续时间、全部电极的空间配置属于实验剂量。研究中使用的某种配置并不构成对其他型号、不同人群或长期使用的许可(Bikson et al., 2019, Brain Stimul.)。
 
 ## 接口与使用条件
 
-- **皮肤与机械接口：** 应依据设备规定核查头皮状态、接触稳定性及实际导电区域；固定结构不能造成非预期电解质扩散或局部不适（Antal et al., 2026, Clin. Neurophysiol.）。
-- **电解质接口：** 导体与电解质组合需经过相应设计验证。不同凝胶、载液材料及导体不可仅因能够导电而任意替换（Minhas et al., 2010, J. Neurosci. Methods）。
-- **电气接口：** 核对刺激器支持的电极类型、输出通道与保护条件；多通道系统需要明确每个电极承担的电流方向与设备控制状态（Bikson et al., 2019, Brain Stimul.）。
+- **皮肤与机械接口：** 应依据设备规定核查头皮状态、接触稳定性及实际导电区域；固定结构不能造成非预期电解质扩散或局部不适(Antal et al., 2026, Clin. Neurophysiol.)。
+- **电解质接口：** 导体与电解质组合需经过相应设计验证。不同凝胶、载液材料及导体不可仅因能够导电而任意替换(Minhas et al., 2010, J. Neurosci. Methods)。
+- **电气接口：** 核对刺激器支持的电极类型、输出通道与保护条件；多通道系统需要明确每个电极承担的电流方向与设备控制状态(Bikson et al., 2019, Brain Stimul.)。
 - **定位接口：** 电极的位置和面积均属于剂量信息，必要时记录实际坐标、头型及完整配置。标准头皮标签不等同于精确的脑内电场靶点。
 - **联合记录接口：** 与 EEG 等记录硬件联用时需考虑刺激伪迹、前端饱和、同步和组合电气安全；不能默认普通 EEG 电极及放大器适用于同时刺激。
 - **专业使用条件：** 实际刺激设置及设备适用性应依专业评估、相应设备说明及获批研究或临床条件确定。
@@ -141,7 +143,7 @@ $Q$ 的单位为 C；$Q/A$ 为以该面积平均的净电荷密度（C/m²）。
 
 Ketz 等（2018）研究了由睡眠脑电慢波检测驱动的闭环 tACS，说明实时脑信号可以用于控制非侵入式电刺激。该研究的目标为睡眠相关记忆，而非运动假体控制或电极台架测试。
 
-应区分神经信号的相位估计、刺激命令时刻、实际输出波形以及刺激后的脑响应。刺激器的同步精度不能直接证明目标脑区达到期望电场或实现临床获益（Ketz et al., 2018, J. Neurosci.）。
+应区分神经信号的相位估计、刺激命令时刻、实际输出波形以及刺激后的脑响应。刺激器的同步精度不能直接证明目标脑区达到期望电场或实现临床获益(Ketz et al., 2018, J. Neurosci.)。
 
 ## 性能验证与研究证据
 
@@ -155,7 +157,7 @@ Minhas 等（2010）以高精度经皮直流刺激电极为研究对象，考察
 
 Ketz 等（2018）纳入 16 名参与者，研究睡眠期间与内源慢波相位及频率相关联的 tACS。实验报告，相对于假刺激条件，真实刺激条件下泛化图像的睡后目标检测表现改善，而重复图像未见显著变化。
 
-这是特定任务中的闭环刺激系统研究结果，并非电极材料独立验证；样本量及实验任务限制了结果外推。本文依据摘要及图注，不补写未核验的效应量、实际电极型号或长期随访结果（Ketz et al., 2018, J. Neurosci.）。
+这是特定任务中的闭环刺激系统研究结果，并非电极材料独立验证；样本量及实验任务限制了结果外推。本文依据摘要及图注，不补写未核验的效应量、实际电极型号或长期随访结果(Ketz et al., 2018, J. Neurosci.)。
 
 ## 安全性、可靠性与适用限制
 
@@ -171,11 +173,11 @@ Ketz 等（2018）纳入 16 名参与者，研究睡眠期间与内源慢波相�
 
 来源：（Minhas et al., 2010, J. Neurosci. Methods；Antal et al., 2026, Clin. Neurophysiol.）。
 
-2026 年正式刊载的 ESBS 与 IFCN 认可的低强度 tES 安全指南汇总了 2017–2025 年的证据，并更新对电极界面、应用条件及安全筛查的建议。该指南的适用范围为其定义的低强度技术，不支持任意自行制作电极或未经验证的设备组合。本文核验指南摘要、出版商相关片段和机构书目信息，未完整核对全部推荐条款，也未取得具体产品安全认证及测试文件，故不提供跨设备安全保证或个体刺激方案（Antal et al., 2026, Clin. Neurophysiol.）。
+2026 年正式刊载的 ESBS 与 IFCN 认可的低强度 tES 安全指南汇总了 2017–2025 年的证据，并更新对电极界面、应用条件及安全筛查的建议。该指南的适用范围为其定义的低强度技术，不支持任意自行制作电极或未经验证的设备组合。本文核验指南摘要、出版商相关片段和机构书目信息，未完整核对全部推荐条款，也未取得具体产品安全认证及测试文件，故不提供跨设备安全保证或个体刺激方案(Antal et al., 2026, Clin. Neurophysiol.)。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Bikson et al., 2019, Brain Stimul.) | Marom Bikson et al. Transcranial electrical stimulation nomenclature | Brain Stimulation 12, 1349–1366 | [DOI](https://doi.org/10.1016/j.brs.2019.07.010) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6851475/) | 专业术语共识；摘要及正文检索片段 | tES 范围、剂量、电极组件、接触面积与配置。 |
 | (Minhas et al., 2010, J. Neurosci. Methods) | Preet Minhas et al. Electrodes for high-definition transcutaneous DC stimulation for applications in drug delivery and electrotherapy, including tDCS | Journal of Neuroscience Methods 190, 188–197 | [DOI](https://doi.org/10.1016/j.jneumeth.2010.05.007) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2920288/) | 原始器件研究；摘要及正文检索片段 | 材料、凝胶、电位、温度、耐受性；非通用安全限值。 |

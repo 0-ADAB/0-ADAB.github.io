@@ -1,13 +1,15 @@
 ---
 publish: true
-aliases:
-  - Optically pumped magnetometer
-  - OPM
-  - 光泵磁强计
-  - 光学泵浦磁力计
+type: hardware
 title: Optically Pumped Magnetometers (OPM)
-description: Optically pumped atomic magnetometers for magnetoencephalography, covering optical polarization, magnetic-field readout, noise and dynamic range, magnetic-environment interfaces, and brain–computer interface research.
-created: 2026-12-19T06:26:15.333Z
+description: "Optically pumped atomic magnetometers for magnetoencephalography, covering optical polarization, magnetic-field readout, noise and dynamic range, magnetic-environment interfaces, and brain–computer interface research."
+aliases:
+- Optically pumped magnetometer
+- OPM
+- 光泵磁强计
+- 光学泵浦磁力计
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Optically Pumped Magnetometers (OPM)
@@ -183,9 +185,9 @@ Source: (Tierney et al., 2019, NeuroImage; Seymour et al., 2022, NeuroImage; Sch
 
 OPMs do not require SQUID-style superconducting cryogenic cooling, but this does not mean no thermal risk, no magnetic-environment requirement, or compatibility with arbitrary accessories. Vapor-cell operating temperature, human-contact surface safety limits, laser class, long-term failure rate, and commercial product certification should be verified for the specific model. This node did not obtain complete product safety test documents and provides no cross-model safety guarantee.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Tierney et al., 2019, NeuroImage) | Tim M. Tierney et al. Optically pumped magnetometers: From quantum origins to multi-channel magnetoencephalography | NeuroImage 199, 598–608 | [DOI](https://doi.org/10.1016/j.neuroimage.2019.05.063) | Specialized review; searched original-text snippets | Optical pumping, optical readout, sensitivity and bandwidth, array conditions; full text not reopened. |
 | (Seymour et al., 2022, NeuroImage) | Robert A. Seymour et al. Interference suppression techniques for OPM-based MEG: Opportunities and challenges | NeuroImage 247, 118834 | [DOI](https://doi.org/10.1016/j.neuroimage.2021.118834) · [PMC8803550](https://pmc.ncbi.nlm.nih.gov/articles/PMC8803550/) | Specialized review; searched original-text snippets | Ambient fields, motion, and dynamic range. |

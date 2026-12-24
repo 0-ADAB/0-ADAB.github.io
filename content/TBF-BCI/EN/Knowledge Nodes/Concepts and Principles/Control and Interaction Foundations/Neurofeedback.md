@@ -103,9 +103,9 @@ The division of labor in visual function is supported by lesion–behavior disso
 - [[TBF-BS/EN/04_Evidence and Reasoning/Types of Inference/Correlation and Causation|Correlation and Causation]]: a correlation between target change and symptom improvement cannot be read as causation.
 - [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Effect Size and Confidence Interval|Effect Size and Confidence Interval]]: small-sample trials must report effect intervals rather than only significance.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Sitaram et al., 2017, Nat Rev Neurosci) | Sitaram R, Ros T, Stoeckel L, Haller S, Scharnowski F, Lewis-Peacock J, et al., 2017, Closed-loop brain training: the science of neurofeedback | Nat Rev Neurosci, 18(2): 86–100 | https://doi.org/10.1038/nrn.2016.164 | Review | Systematically maps the closed-loop training loop, target types, and learning criteria; narrative review without quantitative pooling |
 | (Wolpaw et al., 2002, Clin Neurophysiol) | Wolpaw JR, Birbaumer N, McFarland DJ, Pfurtscheller G, Vaughan TM, 2002, Brain–computer interfaces for communication and control | Clin Neurophysiol, 113(6): 767–791 | https://doi.org/10.1016/S1388-2457(02)00057-3 | Review | Defines the BCI extraction–conversion–feedback loop, supporting "shares a loop with neurofeedback"; no original data |

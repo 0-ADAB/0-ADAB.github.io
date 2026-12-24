@@ -1,16 +1,21 @@
 ---
 publish: true
+type: question
+title: "Which Brain Regions Does Theory of Mind Depend On"
+axis: "Scientific Question"
+category: "Higher Cognition and Social Behavior"
+core: false
+description: "Theory of Mind is primarily associated with the bilateral temporoparietal junction, medial prefrontal cortex, precuneus/posterior cingulate, and related temporal networks; different regions contribute to beliefs, person traits, situational simulation, and interaction updating depending on the task, and a single activated brain region must not be regarded as a general purpose mind-reading center."
 aliases:
   - Neural Basis of Theory of Mind
   - Which Brain Regions Does Theory of Mind Depend On
   - Theory of Mind neural substrates
   - Mentalizing network
-title: Which Brain Regions Does Theory of Mind Depend On
-description: Theory of Mind is primarily associated with the bilateral temporoparietal junction, medial prefrontal cortex, precuneus/posterior cingulate, and related temporal networks; different regions contribute to beliefs, person traits, situational simulation, and interaction updating depending on the task, and a single activated brain region must not be regarded as a general purpose mind-reading center.
-created: 2026-11-28T19:29:13.513Z
 tags:
   - Type/Scientific Question
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Which Brain Regions Does Theory of Mind Depend On
@@ -211,11 +216,11 @@ This note is a research-type narrative node; it has **not completed the register
 
 **Method and evidence candidates to be verified:** false-belief task, social animation task, task-state fMRI, functional localization, transcranial magnetic stimulation, lesion–symptom mapping, fNIRS, coordinate-based meta-analysis, individualized functional connectivity analysis, multivariate neural decoding.
 
-## References
+## 关键文献与资料
 
 The main text uses **(author et al., year, journal abbreviation)**; two-author citations retain both surnames. When the same author has two different studies in the same year and journal, they are distinguished as **2017a / 2017b**. The table below separately labels original experiments, lesion and TMS causal evidence, developmental evidence, systematic/coordinate meta-analyses, theoretical reviews, and machine-learning prediction studies. Each entry has a formal title, journal volume/pages, DOI, and "support and limitations."
 
-| In-text citation | Authors, year, and full paper title | Journal volume/pages | DOI / permalink | Type of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Premack & Woodruff, 1978, Behav Brain Sci) | Premack, D.; Woodruff, G. (1978). _Does the chimpanzee have a theory of mind?_ | Behav Brain Sci 1(4):515–526 | [DOI](https://doi.org/10.1017/S0140525X00076512) | Conceptual origin / primate research | Raised the classic question of mental-state attribution; not a brain-localization study and did not prove chimpanzees have human-like false-belief representations |
 | (Wimmer & Perner, 1983, Cognition) | Wimmer, H.; Perner, J. (1983). _Beliefs about beliefs: Representation and constraining function of wrong beliefs in young children's understanding of deception_ | Cognition 13(1):103–128 | [DOI](https://doi.org/10.1016/0010-0277\(83\)90004-5) | Original behavioral experiment | Established the key paradigm of the explicit false-belief task; performance also affected by language, memory, and task comprehension |

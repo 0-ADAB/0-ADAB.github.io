@@ -109,9 +109,9 @@ WIMAGINE 的植入端位于颅骨开窗处，记录触点朝向硬膜。外部�
 
 2019 年开放全文 Fig. 1、2、7–11 可用于核对结构、外部设备、信号评价及组织学证据。本轮未逐项取得其补充材料，也未核验完整制造图纸、固件、记录软件源码或原始数据的公开状态，不声称能够完整复现。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Charvet et al., 2012, EMBC) | Charvet et al. A wireless 64-channel ECoG recording electronic for implantable monitoring and BCI applications: WIMAGINE. | IEEE EMBC, 2012 | [PubMed 23366009](https://pubmed.ncbi.nlm.nih.gov/23366009/) | 原始工程会议论文 | 摘要核验；早期原型采集配置 |
 | (Mestais et al., 2015, IEEE TNSRE) | Mestais, C. S., Charvet, G., Sauter-Starace, F., et al. WIMAGINE: wireless 64-channel ECoG recording implant for long term clinical applications. | IEEE Trans Neural Syst Rehabil Eng, 23(1), 10–21 | [DOI](https://doi.org/10.1109/TNSRE.2014.2333541)；[PubMed 25014960](https://pubmed.ncbi.nlm.nih.gov/25014960/) | 原始工程研究 | 摘要核验；平台目标、采集及供电指标 |

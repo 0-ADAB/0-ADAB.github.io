@@ -1,12 +1,14 @@
 ---
 publish: true
-aliases:
-  - Auditory stimulus selection paradigm
-  - Auditory ERP selection paradigm (ERP implementation branch)
-  - Auditory selection paradigm
+type: method
 title: Auditory Stimulus Selection Paradigm
 description: Identifies the candidate item or sound stream selected by the user from the identity, spatial location, pitch, or temporal structure of auditory stimuli and their attention-related neural responses.
-created: 2026-12-19T06:26:14.925Z
+aliases:
+- Auditory stimulus selection paradigm
+- Auditory ERP selection paradigm (ERP implementation branch)
+- Auditory selection paradigm
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Auditory Stimulus Selection Paradigm
@@ -172,10 +174,12 @@ Höhne et al. found that behavioral counting and online performance were not com
 Under the classical assumptions of equiprobable candidates, uniformly distributed errors, and one output candidate per selection:
 
 $$
-B=log_2N+Plog_2P+(1-P)log_2rac{1-P}{N-1},qquad ITR=rac{60B}{T_{m sel}}
+B=log_2N+Plog_2P+(1-P)log_2rac{1-P}{N-1},qquad ITR=rac{60B}{T_{
+m sel}}
 $$
 
-$N>1$ is the number of candidates, $P$ is selection accuracy (0–1), $T_{m sel}$ is the mean complete selection time (seconds), and ITR is in bit/min. At the boundary, $0log 0=0$ is used. This is the traditional computational convention, not the true mutual information of arbitrary language models, non-uniform priors, or multi-level interfaces.
+$N>1$ is the number of candidates, $P$ is selection accuracy (0–1), $T_{
+m sel}$ is the mean complete selection time (seconds), and ITR is in bit/min. At the boundary, $0log 0=0$ is used. This is the traditional computational convention, not the true mutual information of arbitrary language models, non-uniform priors, or multi-level interfaces.
 
 If each round contains $L$ stimuli and SOA is constant, $rLcdot SOA$ approximates the stimulus-sequence time; complete time also includes sound cues, attention switching, the final classification window, feedback, and error correction. Dynamic stopping should report the actual number of rounds and the distribution of elapsed times. Character acceleration from text prediction should not be attributed to the EEG decoder itself. (Schreuder et al., 2011, Front Neurosci; Höhne et al., 2011, Front Neurosci)
 
@@ -228,9 +232,9 @@ Reproduction entry points: [author audio and hardware description](https://www.b
 
 Associated topics (in-database file names and wikilinks to be verified): P300 stimulus selection paradigm, tactile stimulus selection paradigm, auditory evoked potentials, auditory steady-state response, selective attention, dynamic stopping, linear discriminant analysis, information transfer rate.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Schreuder et al., 2010, PLoS One) | M. Schreuder; B. Blankertz; M. Tangermann. 2010. A New Auditory Multi-Class Brain-Computer Interface Paradigm: Spatial Hearing as an Informative Cue | PLOS ONE 5(4), e9813 | [DOI](https://doi.org/10.1371/journal.pone.0009813) | Original study; relevant passages of the full text | Spatial sound coding, short intervals, and offline results; not online spelling speed |
 | (Schreuder et al., 2011, Front Neurosci) | M. Schreuder; T. Rost; M. Tangermann. 2011. Listen, You are Writing! Speeding up Online Spelling with a Dynamic Auditory BCI | Frontiers in Neuroscience 5, 112 | [DOI](https://doi.org/10.3389/fnins.2011.00112) | Original study; relevant sections of the full text | AMUSE, dynamic stopping, second-session online speed and participation conditions |

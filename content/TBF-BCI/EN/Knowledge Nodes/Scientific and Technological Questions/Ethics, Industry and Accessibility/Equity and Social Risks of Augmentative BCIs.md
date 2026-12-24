@@ -263,9 +263,9 @@ The following are questions this round's materials cannot fully answer and do no
 - How can reasonable accommodation be distinguished from competitive enhancement, and how can rules be verified not to unnecessarily restrict participation by people with disabilities?
 - Which governance, transparency, and appeal mechanisms can reduce misuse and unfairness while preserving valuable research and applications?
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/body, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Penaloza & Nishio, 2018, Sci Robot) | Penaloza CI, Nishio S. BMI control of a third arm for multitasking | Science Robotics 3(20), eaat1228 | https://doi.org/10.1126/scirobotics.aat1228 | Original human experiment | PubMed abstract; extra robotic-arm control in healthy people, not real social effects |
 | (Kimura et al., 2024, Imaging Neurosci) | Kimura I, Noyama H, Onagawa R, et al. Efficacy of neurofeedback training for improving attentional performance in healthy adults: A systematic review and meta-analysis | Imaging Neuroscience 2, 2024-01-05 | https://doi.org/10.1162/imag\_a\_00053 | Systematic review and meta-analysis | PubMed abstract; 41 qualitative, 15 meta-analysis, sham comparison, adjacent technology |

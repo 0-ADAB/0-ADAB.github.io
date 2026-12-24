@@ -1,12 +1,14 @@
 ---
 publish: true
+type: system
+title: "University of Pittsburgh Bidirectional BCI Research System"
+description: "An intracortical sensorimotor bidirectional BCI developed collaboratively by the University of Pittsburgh and the University of Chicago, using motor cortex neural recordings to control a robotic arm and delivering contact information back through intracortical microstimulation of the somatosensory cortex; covers human functional controlled trials, tactile encoding, and long-term safety evidence."
 aliases:
-  - Pittsburgh bidirectional BCI
-  - Sensorimotor intracortical BCI
-  - Pittsburgh sensorimotor microelectrode BCI
-title: University of Pittsburgh Bidirectional BCI Research System
-description: An intracortical sensorimotor bidirectional BCI developed collaboratively by the University of Pittsburgh and the University of Chicago, using motor cortex neural recordings to control a robotic arm and delivering contact information back through intracortical microstimulation of the somatosensory cortex; covers human functional controlled trials, tactile encoding, and long-term safety evidence.
-created: 2026-12-19T06:26:15.385Z
+  - "Pittsburgh bidirectional BCI"
+  - "Sensorimotor intracortical BCI"
+  - "Pittsburgh sensorimotor microelectrode BCI"
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # University of Pittsburgh Bidirectional BCI Research System
@@ -332,9 +334,9 @@ Reviewable materials include the 2021 paper [PMC full text](https://pmc.ncbi.nlm
 
 This round did not obtain all supplementary materials and complete original human records, did not run research code, and did not complete independent reproduction. Public papers cannot serve as operating instructions for building a human stimulation system on one's own. Exact knowledge-base file paths for device, algorithm, and other nodes were not verified, so no unconfirmed bidirectional links are generated.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (ClinicalTrials.gov, 2026, NCT01894802) | Cortical Recording and Stimulating Array Brain-Machine Interface | NCT01894802; search record indicates update 2026-05-20 | [Registration](https://clinicaltrials.gov/study/NCT01894802) | Original registration search abstract | Study identity and goal; direct access limited by browser verification |
 | (Flesher et al., 2016, Sci Transl Med) | Flesher SN, Collinger JL, Foldes ST et al. Intracortical microstimulation of human somatosensory cortex. | Sci Transl Med 8(361), 361ra141; online 2016-10-13 | [10.1126/scitranslmed.aaf8083](https://doi.org/10.1126/scitranslmed.aaf8083); [PubMed](https://pubmed.ncbi.nlm.nih.gov/27738096/) | Original human study; formal abstract | Artificial touch, location, intensity, and months of observation; full text not fully reviewed |

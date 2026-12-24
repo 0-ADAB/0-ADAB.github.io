@@ -1,15 +1,17 @@
 ---
 publish: true
-aliases:
-  - Longitudinal real-world follow-up
-  - Real-world longitudinal study
-  - Real-world data
-  - Real-world evidence
-  - BCI home-use follow-up
-  - Real-world longitudinal research
+type: method
 title: Longitudinal Follow-Up in Real-World Settings
 description: For long-term real-world use of brain-computer interfaces, establish longitudinal cohorts, exposure and device-version records, multi-source data quality management, clinical and patient-important outcomes, safety monitoring, and analysis of loss-to-follow-up bias, in order to evaluate functional continuity and risk-benefit under real-world conditions.
-created: 2026-12-18T18:38:19.278Z
+aliases:
+- Longitudinal real-world follow-up
+- Real-world longitudinal study
+- Real-world data
+- Real-world evidence
+- BCI home-use follow-up
+- Real-world longitudinal research
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Longitudinal Follow-Up in Real-World Settings
@@ -111,7 +113,7 @@ $$
 T_{ij}=\int_{t_0}^{t_1}I\{X_i(t)=j\}\,dt.
 $$
 
-In practice states are usually observed only at log events or visits; the state between two observations must not be assumed constant without justification. Interval gaps, telemetry interruptions, and clinical events should be flagged separately. If only first discontinuation is studied, the applicability of survival or competing-risk methods should be assessed; if repeated unavailability and recovery are of interest, consider recurrent-event or multistate models. See Long-Term Implant Reliability Testing for specific survival estimation.
+In practice states are usually observed only at log events or visits; the state between two observations must not be assumed constant without justification. Interval gaps, telemetry interruptions, and clinical events should be flagged separately. If only first discontinuation is studied, the applicability of survival or competing-risk methods should be assessed; if repeated unavailability and recovery are of interest, consider recurrent-event or multistate models. See [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Long-Term Implant Reliability Testing|Long-Term Implant Reliability Testing]] for specific survival estimation.
 
 The same user may use multiple BCI modes, external inputs, and backup assistive tools. Functional change cannot be attributed to hardware alone: disease course, training, algorithms, environment, and caregiving may all change. For example, in a 2024 implanted-communication BCI follow-up case, use first increased as eye-tracking tools gradually failed, then decreased when brain-signal control was no longer reliable (Vansteensel et al., 2024, NEJM). That explanation cannot be obtained from changes in use time alone.
 
@@ -298,7 +300,7 @@ For multicenter registries, also evaluate differences in site reporting sensitiv
 
 Longitudinal follow-up in real-world settings links offline algorithms, online tasks, long-term device performance, and patient-important benefit. It can reveal preparation burden, dependence on support, disease changes, failure of alternative tools, interruptions in use, and lifecycle problems that are hard to observe in the laboratory. Especially for progressive neurological disease, whether the device itself keeps working and whether the user can still generate reliable control signals are different questions.
 
-Division of labor with Long-Term Implant Reliability Testing: the latter mainly studies survival of the device and neural interface function, while this node emphasizes patients, devices, support, and real function in real-world settings. Division of labor with Multicenter Clinical Trial Design: the latter focuses on assignment, control, and confirmatory design, while this node focuses on longitudinal observation, real use, and observational bias; randomized trials can also be conducted in real-world settings, so the two are not mutually exclusive. Together with System Usability Scale (SUS) and User Interviews and Adverse Events and Risk-Benefit Assessment, it maintains evidence on patient experience, clinical safety, and real value.
+Division of labor with [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Long-Term Implant Reliability Testing|Long-Term Implant Reliability Testing]]: the latter mainly studies survival of the device and neural interface function, while this node emphasizes patients, devices, support, and real function in real-world settings. Division of labor with [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/Multicenter Clinical Trial Design|Multicenter Clinical Trial Design]]: the latter focuses on assignment, control, and confirmatory design, while this node focuses on longitudinal observation, real use, and observational bias; randomized trials can also be conducted in real-world settings, so the two are not mutually exclusive. Together with [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/System Usability Scale (SUS) and User Interviews|System Usability Scale (SUS) and User Interviews]] and [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/Adverse Events and Risk-Benefit Assessment|Adverse Events and Risk-Benefit Assessment]], it maintains evidence on patient experience, clinical safety, and real value.
 
 ## Representative Studies and Reproduction Information
 
@@ -354,11 +356,11 @@ To be supplemented: real-project follow-up protocols, definitions of target use 
 
 ## Related Nodes
 
-Long-Term Implant Reliability Testing; Multicenter Clinical Trial Design; Adverse Events and Risk-Benefit Assessment; System Usability Scale (SUS) and User Interviews; Medical Device Usability Engineering and Human Factors Validation; Software Version and Model Traceability; Neural Data Encryption and Access Control; Real-Time Processing and Buffer Scheduling. Actual archiving and backlink targets await whole-vault verification.
+[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Long-Term Implant Reliability Testing|Long-Term Implant Reliability Testing]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/Multicenter Clinical Trial Design|Multicenter Clinical Trial Design]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/Adverse Events and Risk-Benefit Assessment|Adverse Events and Risk-Benefit Assessment]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/System Usability Scale (SUS) and User Interviews|System Usability Scale (SUS) and User Interviews]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/Medical Device Usability Engineering and Human Factors Validation|Medical Device Usability Engineering and Human Factors Validation]]; Software Version and Model Traceability; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Neural Data Encryption and Access Control|Neural Data Encryption and Access Control]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Real-Time Processing and Buffer Scheduling|Real-Time Processing and Buffer Scheduling]]. Actual archiving and backlink targets await whole-vault verification.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/body, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitation |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (FDA, 2025, RWE Guidance) | FDA. Use of Real-World Evidence to Support Regulatory Decision-Making for Medical Devices | Official guidance, 2025-12-18 | <https://www.fda.gov/regulatory-information/search-fda-guidance-documents/use-real-world-evidence-support-regulatory-decision-making-medical-devices> | Regulatory guidance | Official HTML; supersedes 2017 version; PDF not read page by page |
 | (AHRQ, 2020, Registry Guide) | Agency for Healthcare Research and Quality. Registries for Evaluating Patient Outcomes: A User's Guide | 4th ed., 2020 | <https://www.ncbi.nlm.nih.gov/books/NBK562575/>；<https://www.ncbi.nlm.nih.gov/books/NBK562581/> | Registry methods guide | Official catalog and registry definition; not read chapter by chapter |

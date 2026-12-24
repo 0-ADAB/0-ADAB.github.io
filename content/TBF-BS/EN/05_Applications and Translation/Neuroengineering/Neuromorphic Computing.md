@@ -1,15 +1,20 @@
 ---
 publish: true
+type: application
+title: "Neuromorphic Computing"
+axis: Applications and Translation
+category: "Neuroengineering"
+core: false
+description: "Neuromorphic computing draws on event coding, parallel connectivity, and local state updates in nervous systems to build hardware and software systems suited to low-latency, low-energy perception, control, and signal processing."
 aliases:
   - Neuromorphic computing
   - Neuromorphic Engineering
   - Brain-Inspired Computing
-title: Neuromorphic Computing
-description: Neuromorphic computing draws on event coding, parallel connectivity, and local state updates in nervous systems to build hardware and software systems suited to low-latency, low-energy perception, control, and signal processing.
-created: 2026-11-29T04:44:53.710Z
 tags:
   - Type/Application
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Neuromorphic Computing
@@ -139,7 +144,7 @@ Additionally, the "safety" of neuromorphic chips mainly concerns false detection
 - **Research objects and mechanisms:** synaptic plasticity, sensorimotor integration, visual pathway, action potential, population neural dynamics, cortical microcircuits.
 - **Evidence and reasoning:** benchmarking and fair comparison, reproducibility, energy-efficiency measurement, out-of-distribution generalization, hardware-in-the-loop validation, grading of proof-of-concept and clinical evidence.
 
-## References
+## 关键文献与资料
 
 **Compilation note:** The main text uses `(Author et al., Year, Journal Abbreviation)`, with both surnames for two authors and a single surname for one author; papers with the same surname, year, and journal are distinguished by author initials (e.g. `Li M et al.` and `Li L et al.`). The reference list gives paper titles, formal publication information, permanent links, **evidence type**, and **conclusions that can/cannot be supported**. Vendor press releases are specifically marked as "vendor material" and are not treated as peer-reviewed experiments. References are roughly ordered by date.
 

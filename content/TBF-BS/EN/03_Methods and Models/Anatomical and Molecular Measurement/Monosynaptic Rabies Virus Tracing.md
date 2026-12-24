@@ -166,11 +166,11 @@ The above complementary relationships are an evidence hierarchy for research des
 - **Concepts suggested for future linking:** synaptic connections, presynaptic neurons, starter cells, cell-type specificity, retrograde tracing, viral tracing, Cre/Flp genetic targeting, neural circuit connectome, excitatory synapses, inhibitory synapses, optogenetics, electrophysiological recording.
 - **Methodological / evidence nodes suggested for future linking:** biosafety, negative controls, false positives and false negatives, connection strength, sampling bias, brain-region registration, reproducibility, structural versus functional connectivity, causal inference.
 
-## References
+## 关键文献与资料
 
 The "main support and limitations" in the table below refer to **the purpose for which this node cites the work** and are not a summary of all findings in each paper. In-text citations correspond one-to-one with "In-text citation" in the table; journal years follow the formally published / verifiable version where possible, and in the few cases where early online publication differs from the print volume, the volume year is used. The 2026 literature consists of published sources; preprints are not treated as independent replications of the same standing.
 
-| In-text citation | Authors, year, and paper title | Journal, volume/pages or article number | DOI / permanent link | Nature of evidence | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Wickersham et al., 2007a, Nat Methods) | Wickersham IR, Finke S, Conzelmann KK & Callaway EM (2007). _Retrograde neuronal tracing with a deletion-mutant rabies virus._ | Nat Methods 4:47–49 | [DOI](https://doi.org/10.1038/nmeth999) | Original method study | Demonstrated that glycoprotein-deleted RV can serve as a retrograde neuronal label; **not equivalent to having performed monosynaptic spread**. |
 | (Wickersham et al., 2007b, Neuron) | Wickersham IR et al. (2007). _Monosynaptic restriction of transsynaptic tracing from single, genetically targeted neurons._ | Neuron 53:639–647 | [DOI](https://doi.org/10.1016/j.neuron.2007.01.033) | Foundational original study | Established the concept and experimental evidence of single-step retrograde transneuronal labeling; not a complete, unbiased measurement of all inputs. |

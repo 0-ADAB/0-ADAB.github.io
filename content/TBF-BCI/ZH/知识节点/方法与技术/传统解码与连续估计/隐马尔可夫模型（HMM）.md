@@ -680,9 +680,9 @@ HMM 后验只是在所选模型和拟合参数下的条件概率，不能自动�
 - [[TBF-BCI/ZH/知识节点/方法与技术/传统解码与连续估计/线性回归与维纳滤波|线性回归与维纳滤波]]：直接连续预测与有限历史窗。
 - [[TBF-BCI/ZH/知识节点/方法与技术/传统解码与连续估计/模板匹配与最小距离分类|模板匹配与最小距离分类]]：离散类别判别。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Paninski, 2007, Columbia HMM Notes) | Paninski L. 2007. Statistical analysis of neural data: Hidden Markov models and applications to multi-state neural models | Columbia University, May 21, 2007, §§1–1.5、2 | [课程讲义](https://sites.stat.columbia.edu/liam/teaching/neurostat-spr07/hmm-notes.pdf) | 高校课程讲义 | 核验 PDF 可提取文本的模型定义、条件依赖、泊松模型及算法章节；截图访问失败，未完成逐页视觉核验 |
 | (Fraser, 2008, SIAM, ch. 2) | Fraser AM. 2008. Hidden Markov Models and Dynamical Systems, Chapter 2: Basic Algorithms | SIAM, pp. 19–46 | [章节 DOI](https://doi.org/10.1137/1.9780898717747.ch2) | 专业学术著作 | 核验章节摘要，支持三类经典问题、前向、Viterbi 和 Baum–Welch 算法；详细公式以讲义及标准代数整理为主 |

@@ -1,12 +1,14 @@
 ---
 publish: true
-aliases:
-  - Self-paced BCI paradigm
-  - Intentional control and no-control paradigm
-  - IC/NC paradigm
+type: method
 title: Self-Paced Control and No-Control State Experimental Paradigm
 description: A continuous experimental paradigm for studying user-initiated brain–computer interface control and unintended activation during non-control periods, covering state definitions, task design, continuous operation, and evaluation.
-created: 2026-12-19T06:26:14.937Z
+aliases:
+- Self-paced BCI paradigm
+- Intentional control and no-control paradigm
+- IC/NC paradigm
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Self-Paced Control and No-Control State Experimental Paradigm
@@ -288,9 +290,9 @@ Participants without motor impairment self-initiated reach-and-grasp actions and
 
 The above limitations are organized from continuous control research, idle-state controls, and performance-reporting principles (Townsend et al., 2004, IEEE TNSRE; Yong et al., 2012, J Neuroeng Rehabil; Pereira et al., 2021, J Neural Eng; Thompson et al., 2014, J Neural Eng). For silent control without an independent subjective reference, it remains necessary to make explicit that intention states can only be inferred through operational definitions and evidence.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Mason & Birch, 2000, IEEE TBME) | S. G. Mason & G. E. Birch. A brain-controlled switch for asynchronous control applications | IEEE Trans Biomed Eng 47:1297–1307 | [DOI](https://doi.org/10.1109/10.871402) | Original study | Abstract: asynchronous switch and offline hit/FPR; counting denominator not verified in full text. |
 | (Townsend et al., 2004, IEEE TNSRE) | George Townsend, Bernhard Graimann & Gert Pfurtscheller. Continuous EEG classification during motor imagery—simulation of an asynchronous BCI | IEEE Trans Neural Syst Rehabil Eng 12:258–265 | [DOI](https://doi.org/10.1109/TNSRE.2004.827220) | Original method study | Abstract: continuous analysis, dwell, and refractory; simulation rather than natural closed loop. |

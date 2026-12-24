@@ -1,8 +1,11 @@
 ---
 publish: true
-title: g.tec EEG Acquisition Platform
-description: The neurophysiological acquisition hardware and software system of g.tec in Austria, represented by the wired g.USBamp and g.HIamp and the wireless g.Nautilus, supporting EEG recording, real-time data access, signal processing, and brain–computer interface experiment integration.
-created: 2026-12-19T06:26:15.477Z
+type: system
+title: "g.tec EEG Acquisition Platform"
+description: "The neurophysiological acquisition hardware and software system of g.tec in Austria, represented by the wired g.USBamp and g.HIamp and the wireless g.Nautilus, supporting EEG recording, real-time data access, signal processing, and brain–computer interface experiment integration."
+aliases: []
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # g.tec EEG Acquisition Platform
@@ -195,11 +198,11 @@ It is recommended to record the actual amplifier model and hardware revision, fi
 
 This round did not install software, connect hardware, download raw data, or actually run synchronization and closed-loop experiments, and did not complete independent reproduction.
 
-## References
+## 关键文献与资料
 
 Verification date: 2026-12-07. The verification year of dynamic web pages is not the publication year. Regulatory material, manufacturer specifications, and original research are used respectively to support the corresponding facts.
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (g.tec, verified 2026, g.USBamp RESEARCH) | g.tec. g.USBamp RESEARCH 16-channel biosignal amplifier | Official product page | [Technical specifications](https://www.gtec.at/product/gusbamp-research-16-channel-biosignal-amplifier/) | Manufacturer technical documentation | Channel, sampling, noise, and latency claims; not independent measurements |
 | (g.tec, verified 2026, g.HIamp Configurator) | g.tec. g.HIamp Configurator | Official configuration page | [Configuration](https://www.gtec.at/product-configurator/g-hiamp/) | Manufacturer material | Channel configuration and PRO / RESEARCH distinction; not independent regulatory verification |

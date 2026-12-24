@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Bouton 等 2016 脑控功能性电刺激系统
-description: 利用皮层内神经记录、非线性运动解码及前臂表面电刺激，在一名慢性颈髓损伤受试者中验证手指、腕部动作与功能性抓握的研究系统。
-created: 2026-12-18T14:40:57.314Z
+type: system
+title: "Bouton 等 2016 脑控功能性电刺激系统"
+description: "利用皮层内神经记录、非线性运动解码及前臂表面电刺激，在一名慢性颈髓损伤受试者中验证手指、腕部动作与功能性抓握的研究系统。"
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Bouton 等 2016 脑控功能性电刺激系统
@@ -119,8 +122,8 @@ created: 2026-12-18T14:40:57.314Z
 - [作者公开上传的论文全文](https://www.researchgate.net/publication/301247939_Restoring_cortical_control_of_functional_movement_in_a_human_with_quadriplegia)
 - [原始研究注册入口](https://clinicaltrials.gov/study/NCT01997125)（注册号由论文 Methods 核对，当前登记详情未完整取得）
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Bouton et al., 2016, Nature) | Bouton, C. E., Shaikhouni, A., Annetta, N. V., et al. (2016). Restoring cortical control of functional movement in a human with quadriplegia. | Nature, 533(7602), 247–250；2016-04-13 在线发表；PMID 27074513 | [DOI: 10.1038/nature17435](https://doi.org/10.1038/nature17435)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/27074513/)；[作者公开全文](https://www.researchgate.net/publication/301247939_Restoring_cortical_control_of_functional_movement_in_a_human_with_quadriplegia) | 人体原始研究，单受试者功能验证 | 文献身份经出版商检索记录及 PubMed 核对；全文通过 ResearchGate 作者上传版本的 HTML 文本核验，出版商全文直接访问失败；主要支持 Figs. 1–4、Methods 及扩展数据图说明，不支持群体疗效或完整长期安全性结论。 |

@@ -1,15 +1,20 @@
 ---
 publish: true
+type: method
+title: "Single-Cell RNA Sequencing"
+axis: Methods and Models
+category: "Anatomical and Molecular Measurement"
+core: false
+description: "By isolating single cells and measuring their RNA expression profiles, studying cell types, molecular states, and population heterogeneity; its statistical classification does not automatically demonstrate function, location, or causal mechanisms."
 aliases:
   - Single-Cell Transcriptome Sequencing
   - Single-Cell RNA-seq
   - scRNA-seq
-title: Single-Cell RNA Sequencing
-description: By isolating single cells and measuring their RNA expression profiles, studying cell types, molecular states, and population heterogeneity; its statistical classification does not automatically demonstrate function, location, or causal mechanisms.
-created: 2026-11-29T04:11:09.610Z
 tags:
   - Type/Method
   - Layer/Observation
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # Single-Cell RNA Sequencing
@@ -168,11 +173,11 @@ To avoid pseudoreplication, one should report separately **the number of samples
 - **Candidate higher-level and adjacent methods:** single-nucleus RNA sequencing (snRNA-seq), spatial transcriptomics, single-cell multiomics, CITE-seq, Patch-seq, in situ hybridization, RNA velocity, pseudotime analysis, single-cell data integration, transcriptomic cell-type annotation.
 - **Evidence and reasoning candidates:** cell types and cell states, batch effects, independent biological replicates, pseudoreplication, differential expression analysis, reproducibility, technical bias, structural and functional connectivity, causal inference.
 
-## References
+## 关键文献与资料
 
 The reference list uses in-text author–year–journal-abbreviation identifiers and provides article titles, journal volume/issue, DOI, evidence type, and **the conclusions and boundaries that each paper can support at this node**. Journal years follow the official volume/issue year; studies do not automatically acquire a higher causal evidence grade because of large samples or more recent publication. The Ning et al. study published online in October 2026 is a peer-reviewed early online version, and the volume/pages and editorial revisions of the final version remain to be confirmed.
 
-| In-text citation | Authors, year, and paper title | Journal volume/pages / article number | DOI / permanent link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Tang et al., 2009, Nat Methods) | Tang F et al. (2009). _mRNA-Seq whole-transcriptome analysis of a single cell._ | Nat Methods 6:377–382 | [DOI](https://doi.org/10.1038/nmeth.1315) | Foundational original study of single-cell sequencing | Single-cell RNA sequencing of a single cell is feasible; not representative of current high-throughput single-cell platform performance. |
 | (Hashimshony et al., 2012, Cell Rep) | Hashimshony T et al. (2012). _CEL-Seq: single-cell RNA-Seq by multiplexed linear amplification._ | Cell Rep 2:666–673 | [DOI](https://doi.org/10.1016/j.celrep.2012.08.003) | Original method study | An earlier framework of molecular barcoding and linear amplification; different from modern high-throughput droplet systems. |

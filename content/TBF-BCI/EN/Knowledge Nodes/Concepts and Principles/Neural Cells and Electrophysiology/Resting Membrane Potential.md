@@ -91,7 +91,7 @@ The resting membrane potential belongs within the scope of BCI knowledge because
 - [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Scalp EEG Recording Technology (EEG)|Scalp EEG Recording Technology (EEG)]]
 - [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Magnetoencephalography Recording (MEG)|Magnetoencephalography Recording (MEG)]]
 
-## References
+## 关键文献与资料
 
 | Section | In-text citation | Authors/Institutions, Year, and Title | Journal/Publication Information | DOI/Stable Link | Source Type | Main Support and Limitations |
 | --- | --- | --- | --- | --- | --- | --- |

@@ -233,7 +233,7 @@ One may further verify M-092 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologi
 
 Related navigation entries are N/S6, N/Q04, and N/T07; related curation entries are D-10, D-11, R-13, R-32, P-04, and P-07. The above are candidate dependencies and reading scopes; actual files and review status are unverified, and no formal Obsidian wikilinks are created.
 
-## References
+## 关键文献与资料
 
 No scientific materials actually supporting method mechanisms, mathematical definitions, calibration costs, generalization performance, or online adaptation results were obtained in this round, so no scientific reference table is listed.
 

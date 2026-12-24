@@ -125,6 +125,6 @@ The following are candidate foundational dependencies specified in the Blueprint
 
 Directions for further reading: R-06 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Physical Measurement and Materials Foundations for BCIs|Physical Measurement and Materials Foundations for BCIs]]; R-08 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/S1 Systematic Review of Neural Signals and Neural Foundations|S1 Systematic Review of Neural Signals and Neural Foundations]]; R-10 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/S3 Systematic Review of Neural Signal Preprocessing and Feature Engineering|S3 Systematic Review of Neural Signal Preprocessing and Feature Engineering]]; R-17 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Implanted and Endovascular BCI Technology Systems|Implanted and Endovascular BCI Technology Systems]]; D-03 Comparison of EEG Electrodes and Wearing Solutions; D-04 Comparison of Intracortical, Cortical Surface, and Endovascular Recording Devices; P-03 Long-Term Implanted Signal Attenuation and Interface Failure. Candidate navigation entries are N/S2 and N/T08.
 
-## References
+## 关键文献与资料
 
 Editorial basis: BCI Knowledge Base Content Development Master Blueprint v1.0, R-09 and N/S2; Three-Stage Knowledge Organization Principles v1.0; Topic Review Template v0.1; Knowledge Curation Agent Prompt v1.0. Actual foundational nodes and primary scientific materials have not been obtained at present; no fabricated device parameters, scientific citations, or reference list are generated.

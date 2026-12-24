@@ -292,9 +292,9 @@ The evidence in this round does not support a unified cross-individual decoding 
 - How can the contributions of shared neural representations, task and language priors, and individual calibration to speech decoding be separated?
 - Can zero-calibration or short-calibration methods sustain safe, reliable functional performance in real closed-loop, cross-day, and home environments?
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/organization, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Saha & Baumert, 2020, Front Comput Neurosci) | Saha S, Baumert M. Intra- and Inter-subject Variability in EEG-Based Sensorimotor Brain Computer Interface: A Review | Frontiers in Computational Neuroscience 13, 87; published 2020-01-21 | https://doi.org/10.3389/fncom.2019.00087 | Small review | Publisher and PMC text; individual differences and covariate shift |
 | (He & Wu, 2020, IEEE TBME) | He H, Wu D. Transfer Learning for Brain-Computer Interfaces: A Euclidean Space Data Alignment Approach | IEEE Transactions on Biomedical Engineering 67(2), 399–410 | https://doi.org/10.1109/TBME.2019.2913914 | Algorithm study | PubMed abstract; MI and ERP, offline and simulated online |

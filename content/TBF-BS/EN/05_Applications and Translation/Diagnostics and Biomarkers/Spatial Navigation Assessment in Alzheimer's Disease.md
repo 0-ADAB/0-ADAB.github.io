@@ -212,7 +212,7 @@ Assessment generally does not require brain implantation, and the tasks themselv
 | Ecological validity, test-retest reliability, reproducibility | Measurement properties and independent replication | Plain text, Vault lookup pending |
 | Medical device regulation, neural data privacy | Application boundaries and translation governance | Plain text, Vault lookup pending |
 
-## References
+## 关键文献与资料
 
 ### Key Literature and Sources
 

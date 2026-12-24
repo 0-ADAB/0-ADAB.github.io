@@ -249,11 +249,11 @@ One must then also specify which **estimation strategy** is used: model averagin
 - **Topic candidates from existing sessions:** reinforcement learning model, Hebbian learning, divisive normalization model, central executive network, AMPA receptor. The first three are more suitable as adjacent entries for this node as a computational framework.
 - **Valuable follow-up nodes:** predictive coding, Bayesian causal inference, ideal observer model, multisensory integration, sensory reliability, neural noise, natural scene statistics, prior and likelihood, probabilistic population coding, neural sampling, efficient coding, model comparison, parameter identifiability, posterior predictive checking, visual illusion, signal detection theory.
 
-## References
+## 关键文献与资料
 
 > **Editorial rule:** the text uses `(Author, Year, Journal Abbreviation)`, with `et al.` for three or more authors and both surnames retained for two authors. References are ordered by publication year. Each entry lists a verification link, the nature of the source, and its scope of support. This list is a **representative collection of references, not a preregistered or systematic review**; conclusions of "near optimality" or "evidence for hierarchical inference" in the literature do not mean brain-wide mechanisms have been confirmed. Literature cutoff: October 2026.
 
-| In-text Citation | Authors, Year, and Full Paper Title | Journal, Volume/Pages | DOI/Permanent Link | Source Type | Main Support and Limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Landy et al., 1995, Vision Res) | M. S. Landy; L. T. Maloney; E. B. Johnston; M. Young (1995). _Measurement and modeling of depth cue combination: in defense of weak fusion_ | Vision Res 35(3):389–412 | [10.1016/0042-6989(94)00176-M](https://doi.org/10.1016/0042-6989\(94\)00176-M) | Review of models and psychophysics | Proposes an experimental framework for weak fusion and cue weights; independent optimal fusion does not hold in every context. |
 | (Rao & Ballard, 1999, Nat Neurosci) | R. P. N. Rao; D. H. Ballard (1999). _Predictive coding in the visual cortex: a functional interpretation of some extra-classical receptive-field effects_ | Nat Neurosci 2:79–87 | [10.1038/4580](https://doi.org/10.1038/4580) | Computational model | Explains some extra-classical receptive-field effects through hierarchical feedback; not direct proof of prediction-error neurons. |

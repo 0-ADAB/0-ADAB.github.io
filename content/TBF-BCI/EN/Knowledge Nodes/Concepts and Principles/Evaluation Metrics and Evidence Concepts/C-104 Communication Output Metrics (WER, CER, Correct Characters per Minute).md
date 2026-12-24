@@ -125,7 +125,7 @@ Within the scope of the search, no BCI-specific reporting standard for communica
 
 There is already practice to follow for the latter two: the 14.2 words/min comparison with the existing device (Metzger et al., 2023, Nature) and listing calibration time separately (Card et al., 2024, N Engl J Med). It is advisable to give CPM under both conventions and a conservative value under the session-time convention; reporting only a single number without stating its convention can leave cross-study differences of several-fold.
 
-## References
+## 关键文献与资料
 
 | Section | In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/persistent link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

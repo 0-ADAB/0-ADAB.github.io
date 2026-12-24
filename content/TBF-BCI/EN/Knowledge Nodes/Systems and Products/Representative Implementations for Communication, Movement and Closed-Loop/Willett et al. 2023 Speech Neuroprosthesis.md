@@ -190,9 +190,9 @@ This page checked the abstract, main text, Table 1, figure captions, and data/co
 
 The following topics are directly related to this page, but currently only empty templates exist in the knowledge base or they have not yet been built; they are listed as pending construction: Utah microelectrode arrays, language model–assisted neural speech decoding, intracortical extracellular recording, speech synthesis and vocoders, signal stationarity and nonstationarity, and cross-session and cross-participant decoding.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Willett et al., 2023, Nature) | Willett FR, Kunz EM, Fan C, Avansino DT, Wilson GH, Choi EY, Kamdar F, Glasser MF, Hochberg LR, Druckmann S, Shenoy KV, Henderson JM. A high-performance speech neuroprosthesis. | Nature. 2023;620(7976):1031-1036; published online 2023-08-23; PMID 37612500; PMCID PMC10468393; CC BY 4.0. | https://doi.org/10.1038/s41586-023-06377-x; https://pmc.ncbi.nlm.nih.gov/articles/PMC10468393/ | Original research (single-case clinical study) | Verified the abstract, main text, Table 1, figure captions, and data/code statements of the open-access PMC full text. Supports: system architecture, training and online workflow, online/offline performance, neural representations, and the authors' stated limitations. Limitations: single case, single etiology and language; all details of the supplementary methods were not obtained, and the study was not independently reproduced; adverse events and long-term safety were not fully checked. |
 | (Willett et al., 2023, bioRxiv) | Willett FR, Kunz EM, Fan C, Avansino DT, et al. A high-performance speech neuroprosthesis. | bioRxiv preprint; 2023-01-21; later published formally in Nature 2023. | https://doi.org/10.1101/2023.01.21.524489 | Preprint | Crossref relation and bibliographic record verified. Supports: version evolution and the preprint entry point. Limitations: preprint content may differ from the published version; the performance values on this page follow the Nature/PMC version, and the two versions were not compared paragraph by paragraph. |

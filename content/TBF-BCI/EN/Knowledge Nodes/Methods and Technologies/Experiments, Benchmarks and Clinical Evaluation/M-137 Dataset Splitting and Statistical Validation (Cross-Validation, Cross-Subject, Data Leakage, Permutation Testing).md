@@ -1,8 +1,12 @@
 ---
 publish: true
-title: Dataset Splitting and Statistical Validation (Cross-Validation / Cross-Subject / Data Leakage / Permutation Testing)
+type: method
+title: "Dataset Splitting and Statistical Validation (Cross-Validation / Cross-Subject / Data Leakage / Permutation Testing)"
 description: "The methodological layer that determines whether a BCI performance number can be trusted: the splitting scheme determines whether the estimator is biased, cross-validation and cross-subject protocols determine whether it generalizes, leakage screening determines whether it is inflated, and permutation testing with confidence intervals determines whether it is significant with single-digit subject counts."
-created: 2026-12-18T18:24:10.606Z
+aliases: []
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
+source: "⟲ Topic correspondence to Brain Science Forest (2026-12-07 second-stage verification record; decisions and candidates see Help Documents/Second-Stage ⟲ Overlap Verification Ledger.md; this page was built by DeepSeek-V4.1-Flash, main text not replaced)"
 ---
 
 # Dataset Splitting and Statistical Validation (Cross-Validation / Cross-Subject / Data Leakage / Permutation Testing)
@@ -151,7 +155,7 @@ Use at least 1000 permutations, increasing accordingly by $1/(N+1)$ when smaller
 
 There are four common errors. Running only 100 permutations yet reporting $p=0.001$, violating the $1/(N+1)$ floor (Phipson et al., 2010, Stat Appl Genet Mol Biol). Treating "accuracy significantly above 0.5" as evidence that "the BCI is usable"; significance only shows better than chance, and the criterion of "merely better than random" has itself been questioned (Müller-Putz et al., 2008, Int J Bioelectromagn). Using conclusions from within-subject permutation to support group-level inferences. And failing to state whether the model was retrained during permutation, leaving readers unable to judge whether the null distribution covers all degrees of freedom of the pipeline.
 
-## References
+## 关键文献与资料
 
 | Section | In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

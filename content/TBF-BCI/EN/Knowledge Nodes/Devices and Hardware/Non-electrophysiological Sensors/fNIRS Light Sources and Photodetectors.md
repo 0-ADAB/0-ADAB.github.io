@@ -1,10 +1,12 @@
 ---
 publish: true
+type: hardware
+title: "fNIRS Light Sources and Photodetectors"
+description: "Light-emitting and photoelectric detection devices for functional near-infrared spectroscopy, covering structure, measurement principles, performance metrics, interfaces, and safety limits."
 aliases:
   - fNIRS light sources and photodetectors
-title: fNIRS Light Sources and Photodetectors
-description: Light-emitting and photoelectric detection devices for functional near-infrared spectroscopy, covering structure, measurement principles, performance metrics, interfaces, and safety limits.
-created: 2026-12-19T06:26:15.320Z
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # fNIRS Light Sources and Photodetectors
@@ -133,9 +135,9 @@ IEC 80601-2-71:2025 is a particular standard for the basic safety and essential 
 
 This node verifies standard identity and applicable objects only from the official public scope; the paid full standard text was not obtained, so specific exposure limits, temperature-rise pass criteria, or conformity test procedures are not listed. Whether any specific hardware meets safety requirements must be judged from its actual configuration and test data.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Althobaiti & Al-Naib, 2020, Appl. Sci.) | Murad Althobaiti, Ibraheem Al-Naib. Recent Developments in Instrumentation of Functional Near-Infrared Spectroscopy Systems | Applied Sciences, 10(18), 6522 | [DOI](https://doi.org/10.3390/app10186522) | Instrumentation review; webpage text verified | Sections 2–5; device categories and CW, FD, TD measurement principles, not proof of current commercial model specifications. |
 | (SfNIRS, consulted 2026, CW Systems) | Society for Functional Near Infrared Spectroscopy. Continuous-Wave fNIRS Systems | Introduction to fNIRS, online course; webpage does not clearly state publication year, consulted 2026 | [society course](https://fnirs.org/courses/introduction-to-fnirs/lessons/continuous-wave-fnirs-systems/) | Professional-society teaching material; webpage text verified | Sections 3–8; sources, detectors, encoding, interfaces, and safety; category descriptions do not replace model datasheets. |

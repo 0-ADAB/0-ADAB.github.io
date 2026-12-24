@@ -1,11 +1,13 @@
 ---
 publish: true
+type: application
+title: "Brain-Controlled Lower-Limb Standing and Walking"
+description: "Uses brain–computer interfaces to control lower-limb electrical stimulation, gait robots, or spinal cord stimulation to assist standing and walking or support gait rehabilitation; presents actual functional evidence, division of neural and mechanical control, body support, and safety conditions for translation."
 aliases:
-  - BCI-controlled standing and walking
-  - BCI-based gait restoration
-title: Brain-Controlled Lower-Limb Standing and Walking
-description: Uses brain–computer interfaces to control lower-limb electrical stimulation, gait robots, or spinal cord stimulation to assist standing and walking or support gait rehabilitation; presents actual functional evidence, division of neural and mechanical control, body support, and safety conditions for translation.
-created: 2026-12-19T06:26:15.638Z
+  - "BCI-controlled standing and walking"
+  - "BCI-based gait restoration"
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Brain-Controlled Lower-Limb Standing and Walking
@@ -293,9 +295,9 @@ The following are application risk-check items and do not mean that all correspo
 - **Informed consent:** Explain the difference between assisted function and voluntary recovery, sample limitations, potential risks, training burden, and long-term support arrangements.
 - **Privacy and equity:** Protect neural recordings, clinical assessments, and home-use data, respect differing individual mobility needs, and do not make recovery of walking the sole success criterion for all disabled people.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (King et al., 2015, J Neuroeng Rehabil) | King CE, Wang PT, McCrimmon CM, Chou CCY, Do AH, Nenadic Z. (2015). The feasibility of a brain-computer interface functional electrical stimulation system for the restoration of overground walking after paraplegia. | Journal of NeuroEngineering and Rehabilitation, 12, 80; 2015-09-24. | [DOI/full text](https://doi.org/10.1186/s12984-015-0068-7) | Original human proof of concept; Methods, Results, caption of Figure 6, and related main text | Single T6 AIS B participant, overground walking, body-weight support, false triggers, ITR, safety conditions; all supplementary files not reviewed. |
 | (López-Larraz et al., 2016, Front Neurosci) | López-Larraz E, Trincado-Alonso F, Rajasekaran V, et al. (2016). Control of an Ambulatory Exoskeleton with a Brain–Machine Interface for Spinal Cord Injury Gait Rehabilitation. | Frontiers in Neuroscience, 10, 359; 2016-08-03. | [DOI/full text](https://doi.org/10.3389/fnins.2016.00359) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4971110/) | Original human feasibility study; abstract, inclusion criteria, and relevant Methods text | EEG gait intent, 3 healthy participants and 4 SCI patients, balance support, and shared control; individual trial results not fully checked. |

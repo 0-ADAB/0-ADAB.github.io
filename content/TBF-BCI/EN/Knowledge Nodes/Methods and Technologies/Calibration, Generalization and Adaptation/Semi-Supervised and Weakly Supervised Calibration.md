@@ -346,9 +346,9 @@ Chen et al. used multi-session P300 EEG in simulations and reported that languag
 
 This node uses verified public abstracts, journal and conference original-research entry points, and partially accessible full-text excerpts. General SSL, label-noise, and consistency formulas are marked as model principles and are not equivalent to measured effects for a specific BCI. Access to some full texts is restricted; source code has not been run, study statistics have not been recomputed, and TBF-specific admission review has not been completed, so `draft` is retained.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Gu et al., 2013, IEEE Trans Biomed Eng | Gu Z, Yu Z, Shen Z, Li Y. An online semi-supervised brain-computer interface. | 60(9):2614–2623 | https://doi.org/10.1109/TBME.2013.2261994 | Original research | PubMed abstract: LS-SVM, eight online participants, calibration duration, and accuracy. |
 | Spüler et al., 2012, PLoS One | Spüler M, Rosenstiel W, Bogdan M. Online Adaptation of a c-VEP Brain-Computer Interface(BCI) Based on Error-Related Potentials and Unsupervised Learning. | 7(12):e51077 | https://doi.org/10.1371/journal.pone.0051077 | Original online study | Publisher abstract: ErrP, online accuracy, and free spelling. |

@@ -214,11 +214,11 @@ source: "复制自脑科学森林：forAccess/03_方法与模型轴/神经活动
 
 > 本节其余候选词在本库尚未建页，保留纯文本。
 
-## 参考资料
+## 关键文献与资料
 
 **使用说明（对 BCI 引用同样适用）：** 正文一律使用“作者—年份—期刊简称”的作者年制引用；多篇以分号分隔。下表优先提供已核查的正式论文 DOI；Dale 与 Buckner（1997）的 DOI 含特殊符号，此处使用 PubMed 永久入口以避免 Obsidian Markdown 链接解析问题。**“资料性质”区分原始研究、方法开发、综述和指南；指南为规范建议，不能当作实验因果证据。**
 
-| 正文引用 | 作者与论文题名 | 期刊／卷页 | DOI／永久链接 | 资料性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Ogawa et al., 1990, PNAS) | Ogawa S, Lee TM, Kay AR, Tank DW. Brain magnetic resonance imaging with contrast dependent on blood oxygenation. | PNAS, 87(24):9868–9872 | [DOI](https://doi.org/10.1073/pnas.87.24.9868) | 原始研究／动物实验 | 奠定内源性去氧血红蛋白磁敏感对比基础；不是对人类认知活动的直接定位。 |
 | (Kwong et al., 1992, PNAS) | Kwong KK, et al. Dynamic magnetic resonance imaging of human brain activity during primary sensory stimulation. | PNAS, 89(12):5675–5679 | [DOI](https://doi.org/10.1073/pnas.89.12.5675) | 原始研究／人类任务实验 | 人类感觉刺激期间的动态功能成像先驱；不意味着直接记录神经电活动。 |

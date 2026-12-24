@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Closed-Loop Brain State Regulation in Parkinson's Disease
-description: Therapeutic closed-loop neuromodulation applications targeting motor symptoms and motor fluctuations in Parkinson's disease, focusing on adaptive deep brain stimulation with local field potential feedback, individualized state markers, clinical evidence, regulatory approval, and safety boundaries.
-created: 2026-12-19T06:26:15.598Z
+type: application
+title: "Closed-Loop Brain State Regulation in Parkinson's Disease"
+description: "Therapeutic closed-loop neuromodulation applications targeting motor symptoms and motor fluctuations in Parkinson's disease, focusing on adaptive deep brain stimulation with local field potential feedback, individualized state markers, clinical evidence, regulatory approval, and safety boundaries."
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Closed-Loop Brain State Regulation in Parkinson's Disease
@@ -172,9 +175,9 @@ For long-term implanted therapies with neural-data sensing capability, informed 
 
 The above are governance requirements based on the characteristics of implanted sensing and automatic stimulation, not statements that a verified privacy breach or loss-of-control incident has occurred in a specific system. Device costs, surgical resources, specialized programming capacity, and payment systems in different regions may affect accessibility; this round did not verify prices, payment coverage, or equity indicators for specific regions and makes no quantitative judgment.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Kühn et al., 2006, Eur J Neurosci) | Kühn AA, Kupsch A, Schneider GH, Brown P (2006). Reduction in subthalamic 8-35 Hz oscillatory activity correlates with clinical improvement in Parkinson's disease. | European Journal of Neuroscience, 23(7), 1956–1960. | [10.1111/j.1460-9568.2006.04717.x](https://doi.org/10.1111/j.1460-9568.2006.04717.x) | Human neurophysiological correlation study | Verified participants, frequency band, and correlation coefficients in PubMed and journal abstracts; does not constitute causal-mechanism confirmation. |
 | (Little et al., 2013, Ann Neurol) | Little S, et al. (2013). Adaptive deep brain stimulation in advanced Parkinson disease. | Annals of Neurology, 74(3), 449–457. | [10.1002/ana.23951](https://doi.org/10.1002/ana.23951) | Short-term human proof of concept | Verified journal original abstract and relevant passages of Results and Discussion; short-term postoperative study cannot replace chronic efficacy evidence. |

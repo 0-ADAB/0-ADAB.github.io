@@ -1,13 +1,15 @@
 ---
 publish: true
-aliases:
-  - Short-separation regression
-  - Short-channel regression
-  - SS regression
-  - Physiological noise correction in fNIRS
+type: method
 title: Short-Separation Channel Regression and Physiological Noise Correction for Hemodynamic Signals
 description: Superficial hemodynamic confounding in functional near-infrared spectroscopy, short-separation channel design, joint generalized linear models, time-lag and dynamic regression, statistical inference, and real-time BCI validation.
-created: 2026-12-19T06:26:15.204Z
+aliases:
+- Short-separation regression
+- Short-channel regression
+- SS regression
+- Physiological noise correction in fNIRS
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Short-Separation Channel Regression and Physiological Noise Correction for Hemodynamic Signals
@@ -369,9 +371,9 @@ Processing throughput on 24-channel data reached 400 samples per second per chan
 - Evidence is concentrated on specific CW-fNIRS experiments and simulation designs. Optimal parameters for high-density diffuse tomography, children, clinical abnormal vascular responses, and cross-session BCI require independent validation.
 - This node has not completed software-run reproduction, full-library deduplication, or TBF-specific evidence-admission checks; some literature was obtained only as abstracts or body-index excerpts, and draft status is retained.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Gagnon et al., 2011, NeuroImage) | Gagnon L et al. 2011. Improved recovery of the hemodynamic response in diffuse optical imaging using short optode separations and state-space modeling | 56(3):1362–1371 | [DOI](https://doi.org/10.1016/j.neuroimage.2011.03.001) | original method | abstract and discussion excerpts; static and dynamic joint estimation |
 | (Yücel et al., 2021, Neurophotonics) | Yücel MA et al. 2021. Best practices for fNIRS publications | 8(1):012101 | [DOI](https://doi.org/10.1117/1.NPh.8.1.012101) | professional guideline | Section 3.5; geometry, physiological confounds, reporting requirements |

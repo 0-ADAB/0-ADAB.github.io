@@ -1,15 +1,19 @@
 ---
 publish: true
-aliases:
-  - Epoching
-  - Trial segmentation
-  - Event annotation
-  - Event-related segmentation
-  - Event labeling
-  - Epoch extraction
+type: method
 title: Epoch Segmentation and Event Annotation
 description: Construct trials and analysis windows from continuous neural recordings according to verified events, states, and temporal rules, and specify sampling indices, annotation semantics, baselines, event overlap, missing-value handling, independent data splits, and online availability.
-created: 2026-12-19T06:26:14.990Z
+aliases:
+- Epoching
+- Trial segmentation
+- Event annotation
+- Event-related segmentation
+- Event labeling
+- Epoch extraction
+- Trial segmentation
+- Event annotation
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Epoch Segmentation and Event Annotation
@@ -364,9 +368,9 @@ BIDS 1.11.2 Events defines time units, origin, duration, optional semantics, and
 - HED/BIDS structural validation is not proof of label truth, clock accuracy, or decoding validity.
 - This round did not execute real data conversion or software reproduction; some original methods were verified only to the abstract and official tool descriptions, and unverified experimental details were not filled in.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Robbins et al., 2021, NeuroImage | Robbins K, Truong D, Appelhoff S, Delorme A, Makeig S. Capturing the nature of events and event context using hierarchical event descriptors (HED). | 245:118766 | https://doi.org/10.1016/j.neuroimage.2021.118766 | Event semantics method study | Journal highlights and metadata; distinction between events and event markers |
 | Robbins et al., 2022, Neuroinformatics | Robbins K, Truong D, Jones A, Callanan I, Makeig S. Building FAIR Functionality: Annotating Events in Time Series Data Using Hierarchical Event Descriptors (HED). | 20:463–481 | https://doi.org/10.1007/s12021-021-09537-4 | Method study | Abstract and publication information; HED reuse |

@@ -213,9 +213,9 @@ $g$ is a cross-study standardized difference, dimensionless, and is not a power 
 
 Attention and selective attention: resource selection and task control; arousal and vigilance: basic readiness and sustained monitoring; bias–variance trade-off: short-window estimation and multi-feature models; covariate shift and concept drift: cross-task and cross-session transfer. The formal independent node paths for NASA-TLX, n-back, and passive BCI are pending verification.
 
-## References
+## 关键文献与资料
 
-| Citation in text | Authors/institution, year, and title | Journal/publication information | DOI/permanent link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | NASA, accessed 2026, TLX | NASA. NASA Task Load Index (TLX) | Official webpage of the Human Systems Integration Division; accessed 2026-12-08 | https://www.nasa.gov/human-systems-integration-division/nasa-task-load-index-tlx/ | Official tool documentation; webpage verified | Six dimensions and weighted average; the page notes its historical reference nature and does not represent a new version specification. |
 | Wickens, 2008, Hum. Factors | Wickens CD. Multiple resources and mental workload | 50(3):449–455 | https://doi.org/10.1518/001872008X288394 | Theoretical review; abstract verified | Multiple resource model, dual-task interference; provides only a partial explanation of workload. |

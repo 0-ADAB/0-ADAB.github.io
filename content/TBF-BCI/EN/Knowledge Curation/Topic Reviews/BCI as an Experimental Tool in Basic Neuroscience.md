@@ -1,8 +1,11 @@
 ---
 publish: true
-title: BCI as an Experimental Tool in Basic Neuroscience
-description: Organizes the BCI scientific-tool topic around neuroscience questions, closed-loop experimental manipulation, motor coding, population learning and plasticity, sensorimotor integration, and human speech representation.
-created: 2026-12-19T06:26:15.943Z
+type: topic_review
+title: "BCI as an Experimental Tool in Basic Neuroscience"
+description: "Organizes the BCI scientific-tool topic around neuroscience questions, closed-loop experimental manipulation, motor coding, population learning and plasticity, sensorimotor integration, and human speech representation."
+aliases: []
+review_status: draft
+agent: GPT-6.2
 ---
 
 # BCI as an Experimental Tool in Basic Neuroscience
@@ -219,6 +222,6 @@ Reviewed Foundation main texts and primary scientific studies are still lacking,
 
 All of the above are candidate dependencies awaiting verification. Directions for further reading: R-02, R-03, R-04, R-05, R-11, R-13, R-21, R-23, R-27, R-32; P-01, P-02, P-04, P-06, P-07. Candidate navigation entries N/A08 and N/F01.
 
-## References
+## 关键文献与资料
 
 Editorial basis: BCI Knowledge Base Content Development Master Blueprint v1.0, R-31; Three-Stage Knowledge Organization Principles v1.0; Topic Review Template v0.1; Knowledge Curation Agent Prompt v1.0. These materials are used only to determine the topic scope and editorial standards and do not constitute evidence for scientific mechanisms. Reviewed Foundation main texts, primary experimental materials, and specific evidence admission criteria have not been obtained; no fabricated scientific citations or reference list are generated.

@@ -241,13 +241,13 @@ Boldogkői et al. synthesized single-step and multi-step transsynaptic viruses a
 - **Adjacent scientific concepts:** anatomical connectivity, synaptic connectivity, functional connectivity, neural circuits, axonal transport, cortical projection, transsynaptic spread, cell type, structural connectome.
 - **Complementary validation and reasoning:** optogenetics, patch clamp, diffusion MR tractography, reproducibility, measurement validity, false positives and false negatives, [[TBF-BS/EN/04_Evidence and Reasoning/Types of Inference/Correlation and Causation|correlation and causation]].
 
-## References
+## 关键文献与资料
 
 **In-text citation format:** `(Author et al., Year, Journal abbreviation)`, with `&` for two authors and semicolons separating multiple citations. Each end-of-text row gives the same citation key, title, journal volume/pages, DOI, nature of source, and evidence support and limitations. Priority is given to original experiments, method comparisons, and counterexamples; reviews are explicitly labeled as reviews and do not masquerade as independent replication experiments.
 
 **Special note:** the Nature article by Chen et al. published online in 2024 is assigned to the 2025 volume/issue on the journal website; the main text codes it by the **first online publication year (2024)** and states both dates explicitly in the bibliographic information; the Miyamichi et al. article was online in 2010 and in volume/issue 2011, and the main text uses the volume/issue year (2011).
 
-| In-text citation | Authors, year, and paper title | Journal and volume/pages | DOI / permanent link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | `(Kristensson & Olsson, 1971, Brain Res)` | Kristensson K, Olsson Y (1971). Retrograde axonal transport of protein. | Brain Res 29(2):363–365 | [DOI](https://doi.org/10.1016/0006-8993\(71\)90044-8) | Classic original experiment | Early evidence that exogenous protein can be transported retrogradely along axons; does not prove that tracers are generally free of uptake bias. |
 | `(Gerfen & Sawchenko, 1984, Brain Res)` | Gerfen CR, Sawchenko PE (1984). An anterograde neuroanatomical tracing method that shows the detailed morphology of neurons, their axons and terminals: Immunohistochemical localization of an axonally transported plant lectin, Phaseolus vulgaris-leucoagglutinin (PHA-L). | Brain Res 290(2):219–238 | [DOI](https://doi.org/10.1016/0006-8993\(84\)90940-5) | Original anterograde tracing method | Established PHA-L anterograde labeling of axons and terminal morphology; seeing terminal-like structures is not equivalent to determining pre/postsynaptic pairing. |

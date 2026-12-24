@@ -1,14 +1,16 @@
 ---
 publish: true
-aliases:
-  - 放大器与模拟前端
-  - 低噪声放大器
-  - 仪表放大器
-  - AFE
-  - 模拟前端
-title: Amplifiers and Analog Front Ends (Low-Noise, Instrumentation Amplifier, AFE)
+type: hardware
+title: "Amplifiers and Analog Front Ends (Low-Noise, Instrumentation Amplifier, AFE)"
 description: "The analog front-end layer in the EEG acquisition chain: low-noise amplification, instrumentation-amplifier differential topology, and trade-offs in noise, CMRR, input impedance, and bandwidth for integrated AFEs."
-created: 2026-12-19T06:26:15.212Z
+aliases:
+  - "放大器与模拟前端"
+  - "低噪声放大器"
+  - "仪表放大器"
+  - "AFE"
+  - "模拟前端"
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Amplifiers and Analog Front Ends (Low-Noise, Instrumentation Amplifier, AFE)
@@ -108,7 +110,7 @@ Mains common mode is often more fatal than the amplifier's own CMRR: impedance m
 - [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Preprocessing and Artifact Handling/M-037 Filtering, Referencing and Baseline Processing (Anti-Aliasing, Bandpass Notch, Re-Referencing, Surface Laplacian, Detrending)|M-037 Filtering, Referencing and Baseline Processing (Anti-Aliasing, Bandpass Notch, Re-Referencing, Surface Laplacian, Detrending)]]: analog-side bandwidth, anti-aliasing, and reference drive are prerequisites for digital-side filtering.
 - Pending: theoretical lower bounds on amplifier noise and power (no separate node yet in this library); electromagnetic compatibility and medical electrical safety of biopotential front ends (not yet established in this library).
 
-## References
+## 关键文献与资料
 
 | Section | In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

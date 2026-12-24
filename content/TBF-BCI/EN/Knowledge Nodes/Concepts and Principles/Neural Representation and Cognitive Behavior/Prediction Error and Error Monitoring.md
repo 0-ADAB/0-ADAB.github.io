@@ -189,9 +189,9 @@ The study shows that machine feedback errors can be an object of neural detectio
 
 Sensorimotor integration: prediction of action consequences and sensory error; attention and selective attention: conflict and control demands; information entropy and mutual information: probabilistic surprise; covariate shift and concept drift: transfer of error-detection models. ErrP, ERN, feedback-related potentials, and reinforcement learning are separate related topics whose formal node paths remain to be verified.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institutions, year, and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Schultz et al., 1997, Science | Schultz W, Dayan P, Montague PR. A neural substrate of prediction and reward | 275(5306):1593–1599 | https://doi.org/10.1126/science.275.5306.1593 | Review of theoretical and physiological research; verified PubMed abstract | Theoretical link between primate dopamine activity and reward prediction error; does not prove all dopamine activity encodes reward error. |
 | Schultz, 2016, Nat. Rev. Neurosci. | Schultz W. [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/Dopamine\|Dopamine]] reward prediction-error signalling: a two-component response | 17(3):183–195 | https://doi.org/10.1038/nrn.2015.26 | Review; verified abstract | Early nonselective detection and subsequent value-related components of the dopamine response. |

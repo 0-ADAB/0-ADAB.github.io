@@ -175,7 +175,7 @@ Candidate nodes requiring further verification include C-006 synchronous and asy
 
 Related navigation topics are N/T05, N/S4, and N/Q05; related curation notes are D-06, D-07, D-12, D-14, D-15, and P-05. The above is a candidate scope for sourcing; actual files and review status have not been verified, and no formal wikilinks are generated.
 
-## References
+## 关键文献与资料
 
 No scientific materials supporting control mode definitions, detection mechanisms, false trigger results, or system performance were obtained in this round, so no table of scientific references is provided for now.
 

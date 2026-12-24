@@ -201,11 +201,11 @@ Fischer and Botterill and colleagues reported leaky expression of recombinase-de
 - **Complementary measurement methods**: optogenetics, patch-clamp recording, monosynaptic rabies virus tracing, tissue clearing, light-sheet microscopy, brain atlas registration, electron microscopy connectomics.
 - **Evidence and bias**: reproducibility, false negatives, measurement validity, selection bias, [[TBF-BS/EN/04_Evidence and Reasoning/Types of Inference/Correlation and Causation|correlation and causation]], cross-validation.
 
-## References
+## 关键文献与资料
 
 **Organization rule**: the main text uses `(Author et al., Year, Journal abbreviation)`; papers by the same author group in the same year but in different journals are distinguished by journal abbreviation. Each entry provides an individually accessible DOI link; "nature of source" indicates whether it is an original experiment, a methods paper, or a review, and "main support and limitations" emphasizes what cannot be extrapolated. The following references are organized by **evidence theme**, not forced into citation order.
 
-| In-text citation | Authors, year, and paper title | Journal and volume/pages | DOI / permanent link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | `(Harris et al., 2012, Curr Protoc Neurosci)` | Harris JA, Oh SW, Zeng H (2012). Adeno-associated viral vectors for anterograde axonal tracing with fluorescent proteins in nontransgenic and cre driver mice. | Curr Protoc Neurosci, Ch. 1, Unit 1.20 | [DOI](https://doi.org/10.1002/0471142301.ns0120s59) | Methods protocol | Protocols for anterograde AAV labeling and Cre driver mice; operational material that does not prove functional synaptic connectivity in any specific brain region. |
 | `(Oh et al., 2014, Nature)` | Oh SW, Harris JA, Ng L, et al. (2014). A mesoscale connectome of the mouse brain. | Nature 508:207–214 | [DOI](https://doi.org/10.1038/nature13186) | Large-scale original research / resource | AAV-EGFP anterograde projections and serial two-photon imaging constructed a mesoscale projection matrix of the mouse brain; injection spread and projection thresholds affect estimates. |

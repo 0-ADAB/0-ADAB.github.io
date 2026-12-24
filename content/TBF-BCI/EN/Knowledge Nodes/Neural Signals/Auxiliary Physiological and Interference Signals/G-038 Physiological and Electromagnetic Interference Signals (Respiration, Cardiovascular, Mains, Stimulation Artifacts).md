@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Physiological and Electromagnetic Interference Signals (Respiration and Cardiovascular, Mains, Stimulation Artifacts)
-description: The generation mechanisms, spectral and spatial characteristics, and suppression methods of three classes of interference — respiratory and cardiovascular, mains and electromagnetic, and stimulation-evoked; they share a physical origin with auxiliary physiological signals, and differ only in whether they are used as information.
-created: 2026-12-18T18:18:01.557Z
+type: signal
+title: "Physiological and Electromagnetic Interference Signals (Respiration and Cardiovascular, Mains, Stimulation Artifacts)"
+description: "The generation mechanisms, spectral and spatial characteristics, and suppression methods of three classes of interference — respiratory and cardiovascular, mains and electromagnetic, and stimulation-evoked; they share a physical origin with auxiliary physiological signals, and differ only in whether they are used as information."
+aliases: []
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Physiological and Electromagnetic Interference Signals (Respiration and Cardiovascular, Mains, Stimulation Artifacts)
@@ -71,7 +74,7 @@ Artifact amplitude can exceed the target evoked component by several orders of m
 
 On the hardware side there are three approaches: alternating stimulation and recording (blanking or channel multiplexing), switching off the input within the artifact window; constant-current stimulators ensuring positive–negative charge balance to reduce polarization residue (Merrill et al., 2005, J Neurosci Methods); and improving the amplifier's fast-recovery capability to shorten the saturation dead time (Samiei & Hashemi, 2021, IEEE J Solid-State Circuits). On the software side there are average template subtraction aligned to the stimulation onset (Hashimoto et al., 2002, J Neurosci Methods), local curve fitting with interpolation replacement (Wagenaar & Potter, 2002, J Neurosci Methods; Heffer & Fallon, 2008, J Neurosci Methods), estimation-and-subtraction exploiting the invariance of artifact across trials with the same stimulation (Mena et al., 2017, PLoS Comput Biol), and frameworks that chain detection–estimation–removal–evaluation into a unified pipeline (Erez et al., 2010, J Neurosci Methods). The costs must be written into the methods: blanking discards data outright, and the dead time cannot be reduced to zero even when fitting compresses it below 2 ms (Wagenaar & Potter, 2002, J Neurosci Methods); template subtraction depends on the stability of the artifact across trials, and residuals rise when stimulation parameters or electrode impedance drift; alternating recording trades a restricted observable time window for freedom from saturation, and the difference in recovery time between the stimulation channel and adjacent channels is precisely the quantitative expression of that restriction (Brown et al., 2008, IEEE Trans Biomed Circuits Syst). Closed-loop stimulation brings the trade-off to the fore: to stimulate and record simultaneously, system configuration, front-end tolerance, and back-end processing must be co-designed across all three layers (Zhou et al., 2018, Curr Opin Neurobiol).
 
-## References
+## 关键文献与资料
 
 | Section | In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

@@ -198,11 +198,11 @@ The cross-day unit-tracking algorithm UnitMatch can track activity changes of ca
 
 **Candidate related terms (currently in plain text):** Patch clamp, voltage clamp, current clamp, extracellular action potentials, single-unit recording, multi-unit activity, local field potential (LFP), current source density (CSD), neuronal firing rate, spike sorting, neuronal population coding, neural oscillations, phase synchronization, hippocampal place cells, grid cells, Neuropixels, Utah array, optogenetics, FSCV, functional magnetic resonance imaging, calcium imaging, brain–computer interface, replication and reproducibility, NWB data standard.
 
-## References
+## 关键文献与资料
 
 **Compilation method:** The main text uses `(author, year, journal abbreviation)`; for two authors both surnames are listed, multiple authors use `et al.`, and multiple references are separated by semicolons. Tables are ordered by formal publication year, with DOI, material type, and support boundary appended. Original experiments, methods/models, algorithm benchmarks, protocols, and reviews are labeled separately; reviews are not counted as independent experimental replications. A few studies were first published online in the previous year; the table uses the formal volume/year and notes this.
 
-| In-text citation | Authors, year, and paper title | Journal volume/pages | DOI/permanent link | Material type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Hubel & Wiesel, 1959, J Physiol) | Hubel DH, Wiesel TN. Receptive fields of single neurones in the cat's striate cortex. | J Physiol 148:574–591 | [DOI](https://doi.org/10.1113/jphysiol.1959.sp006308) | Classic original single-unit experiment | Provides early extracellular evidence for receptive fields of visual cortical neurons; does not show that all species or brain regions share the same organization. |
 | (O’Keefe & Dostrovsky, 1971, Brain Res) | O'Keefe J, Dostrovsky J. The hippocampus as a spatial map. Preliminary evidence from unit activity in the freely-moving rat. | Brain Res 34:171–175 | [DOI](https://doi.org/10.1016/0006-8993\(71\)90358-1) | Original in vivo single-unit study in freely moving animals | Place-related firing was recorded, an early line of spatial-cell evidence; it does not directly prove causal necessity for spatial navigation. |

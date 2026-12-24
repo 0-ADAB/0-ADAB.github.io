@@ -282,11 +282,11 @@ Based on the verified studies in this node, the following questions cannot yet r
 
 The above are specific questions that the selected evidence cannot adequately answer, not assertions that no relevant research exists in the field as a whole. Specific clinical populations, non-motor EEG paradigms, and cross-device long-term validation were not comprehensively verified in this node, and their conclusions should be evaluated together with the corresponding studies.
 
-## References
+## 关键文献与资料
 
 The following sources are all used in the main text; verification date: 2026-12-07. The verification scope is stated in the last column; statements supported by formal abstracts have not been expanded into conclusions verified against the full text.
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Pfurtscheller et al., 1997, Electroencephalogr Clin Neurophysiol) | Pfurtscheller G, Neuper C, Flotzinger D, Pregenzer M. (1997). EEG-based discrimination between imagination of right and left hand movement. | [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography\|Electroencephalography]] and Clinical Neurophysiology, 103(6), 642–651. | [DOI](https://doi.org/10.1016/S0013-4694\(97\)00080-1)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/9546492/) | Original experimental study | Verified PubMed abstract: left/right-hand imagery, online accuracy, repeated-session ERD/ERS; 3-participant sample, does not support long-term fixed-model performance. |
 | (Tangermann et al., 2012, Front Neurosci) | Tangermann M et al. (2012). Review of the BCI Competition IV. | Frontiers in Neuroscience, 6, 55. | [DOI / full text](https://doi.org/10.3389/fnins.2012.00055) | Review of competition organizers' data and benchmark results | Verified publisher full text Sections 5.2–5.6 and Table 3: four-class motor imagery, cross-day testing, κ, delay, and EOG restrictions; not an online control validation. |

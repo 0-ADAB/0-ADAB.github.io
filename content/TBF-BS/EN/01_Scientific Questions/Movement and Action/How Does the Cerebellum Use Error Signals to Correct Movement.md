@@ -229,11 +229,11 @@ Next use time-window-specific interventions: change CF/molecular-layer interneur
 - **Methods and Models Axis:** sensory prediction error; forward internal model; feedforward control strategies; state-space learning models; VOR gain adaptation; saccade double-step paradigm; prism adaptation; visuomotor rotation; clamped visual feedback; split-belt walking; optogenetics; TMS; two-photon calcium imaging.
 - **Evidence and Reasoning Axis:** causal separation of learning and action execution; necessity/sufficiency; correlation and teaching signals; cross-task generalization; signal coding and model identifiability; compensation after genetic manipulation.
 
-## References
+## 关键文献与资料
 
 **Format convention:** The text uses `(author et al., year, journal abbreviation)`, retaining both surnames for two-author papers; the table below maps citation keys to formal English titles, journal volumes/pages, verifiable DOIs, original research/review/model status, and boundaries of support. This table is a **narrative selection of evidence**, not a systematic review, and "citation count" is not treated as a grade of evidence quality.
 
-| In-text citation | Authors, year, and paper title | Journal, volume/pages | DOI / permanent entry | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Marr, 1969, J Physiol) | Marr, D. (1969). A theory of cerebellar cortex. | J Physiol 202:437–470 | [DOI](https://doi.org/10.1113/jphysiol.1969.sp008820) | Computational theory | A classic theory of associative learning in the cerebellar cortex; the original contains a synaptic-facilitation idea and is not directly equivalent to the Albus model. |
 | (Albus, 1971, Math Biosci) | Albus, J. S. (1971). A theory of cerebellar function. | Math Biosci 10:25–61 | [DOI](https://doi.org/10.1016/0025-5564\(71\)90051-4) | Computational theory | Explains error teaching through vector coding and synaptic plasticity; not direct verification of cellular mechanisms. |

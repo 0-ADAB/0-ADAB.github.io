@@ -112,9 +112,9 @@ The interface is the first link in the electrical pathway of a BCI: the field po
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Foreign Body Response and Glial Scar|Foreign Body Response and Glial Scar]]—long-term effects of tissue response at the implant interface on interfacial electrical state.
 - To be built: microelectrode materials and surface coatings; neural recording reference and grounding strategies; gel/electrolyte formulations and skin preparation.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author(s)/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Franks et al., 2005, IEEE Trans Biomed Eng) | Franks W., Schenker I., Schmutz P., Hierlemann A. Impedance Characterization and Modeling of Electrodes for Biomedical Applications | IEEE Transactions on Biomedical Engineering. 2005;52(7):1295–1302 | https://doi.org/10.1109/TBME.2005.847523 | Primary research / device modeling | Abstract-level verification: supports the "$C_{dl}\parallel R_{ct}$ in series with $R_s$" equivalent circuit, the three materials Pt/Pt black/TiN, the two sizes 1 cm² and 900 µm², agreement of EIS fits with theoretical expressions, and changes in interfacial impedance with coatings and incubation time. The full text was not read; specific fitted values, element values, and electrode geometry details are outside the scope of what this node cites. |
 | (Ragheb & Geddes, 1991, Ann Biomed Eng) | Ragheb T., Geddes L.A. The polarization impedance of common electrode metals operated at low current density | Annals of Biomedical Engineering. 1991;19(2):151–163 | https://doi.org/10.1007/BF02368466 | Primary research / interfacial measurement | Full-abstract-level verification (PubMed abstract includes methods and conclusions): supports $R=A/f^{\alpha}$, $X_C=B/f^{\beta}$, area $S$ scaling, the conditions 0.005 cm² / 0.9% saline / 100 Hz–20 kHz / 0.025 mA/cm², and the refutation of the Warburg and Fricke constant-phase models. Conditions are limited to low current density and the eight listed metals and cannot be extrapolated to coated electrodes or the in vivo environment. |

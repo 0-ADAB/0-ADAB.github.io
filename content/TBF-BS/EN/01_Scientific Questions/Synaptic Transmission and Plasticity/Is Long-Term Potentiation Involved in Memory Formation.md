@@ -220,11 +220,11 @@ But **"cross-laboratory, cross-method convergence" ≠ "strict independent repli
 - **Method and Model axis:** in-vivo long-term potentiation recording; synaptic tagging and capture; two-pathway electrical stimulation; optogenetic synaptic depotentiation and repotentiation; AMPAR surface exocytosis imaging; dual-eGRASP; engram-cell labeling and reactivation; behavioral-timescale synaptic plasticity.
 - **Evidence and Reasoning axis:** necessity and sufficiency; targeting specificity; genetic compensation; distinguishing behavioral performance from memory storage; independent replication; interpretation of negative results.
 
-## References
+## 关键文献与资料
 
 **Formatting convention:** in-text citations are `(Author et al., year, journal abbreviation)`; for two authors both surnames are retained. The reference table includes full English titles, volume/pages/article number, verifiable DOI, nature of the study, and **main support and limitations**. The following is roughly ordered by year and is a **selected set of key sources** for a research-style argument, not an exhaustive systematic review.
 
-| In-text citation | Authors, year, and title | Journal, volume/pages/article | DOI / permalink | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Bliss & Lømo, 1973, J Physiol) | Bliss, T. V. P., & Lømo, T. (1973). Long-lasting potentiation of synaptic transmission in the dentate area of the anaesthetized rabbit following stimulation of the perforant path. | J Physiol 232:331–356 | [DOI](https://doi.org/10.1113/jphysiol.1973.sp010273) | Original experiment / anesthetized rabbit | Classic LTP phenomenon discovery; the persistent enhancement induced by electrical stimulation was not a memory-formation experiment. |
 | (Bliss & Gardner-Medwin, 1973, J Physiol) | Bliss, T. V. P., & Gardner-Medwin, A. R. (1973). Long-lasting potentiation of synaptic transmission in the dentate area of the unanaesthetized rabbit following stimulation of the perforant path. | J Physiol 232:357–374 | [DOI](https://doi.org/10.1113/jphysiol.1973.sp010274) | Original experiment / awake rabbit | Shows lasting enhancement also occurs in awake animals; part of the same early experimental series as the anesthetized-rabbit study, not proof of a memory mechanism. |

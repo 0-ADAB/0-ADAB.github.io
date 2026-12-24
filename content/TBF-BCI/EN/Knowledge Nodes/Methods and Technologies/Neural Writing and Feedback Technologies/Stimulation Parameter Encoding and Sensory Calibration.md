@@ -1,14 +1,16 @@
 ---
 publish: true
-aliases:
-  - Stimulation parameter encoding
-  - Sensory calibration
-  - Sensory feedback encoding
-  - Psychophysical calibration
-  - 感觉反馈刺激编码
+type: method
 title: Stimulation Parameter Encoding and Sensory Calibration
 description: Mapping external sensory or feedback variables into constrained neural electrical stimulation parameters, and calibrating the location, intensity, quality, discriminability, and stability of evoked sensations through psychophysical measurement and functional tasks.
-created: 2026-12-19T06:26:15.085Z
+aliases:
+- Stimulation parameter encoding
+- Sensory calibration
+- Sensory feedback encoding
+- Psychophysical calibration
+- 感觉反馈刺激编码
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Stimulation Parameter Encoding and Sensory Calibration
@@ -210,9 +212,9 @@ To be supplemented: independent psychophysical validation of combined multielect
 
 Extracellular cortical recording; electrocorticography (ECoG); stimulation–recording timing coordination; closed-loop deep brain stimulation (aDBS); brain-triggered spinal cord stimulation. Actual knowledge-base archive paths have not been verified; plain text is used for now.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitation |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Graczyk et al., 2016, Sci Transl Med) | Graczyk EL et al. The neural basis of perceived intensity in natural and artificial touch | 8:362ra142 | <https://doi.org/10.1126/scitranslmed.aaf5187> | Human psychophysical primary study | Abstract and public text excerpts; two people, intensity discrimination and ACR |
 | (Flesher et al., 2016, Sci Transl Med) | Flesher SN et al. Intracortical microstimulation of human somatosensory cortex | 2016 | <https://doi.org/10.1126/scitranslmed.aaf8083> | Human primary study | PubMed abstract; hand projected sensation and amplitude modulation, full text restricted |

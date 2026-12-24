@@ -1,15 +1,17 @@
 ---
 publish: true
-aliases:
-  - depth electroencephalographic signal
-  - SEEG
-  - sEEG
-  - stereoelectroencephalographic signal
-  - Depth EEG
-  - Stereoelectroencephalographic signal
+type: signal
 title: Depth Electroencephalography and Stereoelectroencephalography (SEEG Signal)
 description: Explains the formation of depth macroelectrode field potentials, gray–white matter spatial mixing, re-referencing and time–frequency features, and human-study evidence on SEEG motor and event-related BCIs.
-created: 2026-12-18T18:03:45.490Z
+aliases:
+- depth electroencephalographic signal
+- SEEG
+- sEEG
+- stereoelectroencephalographic signal
+- Depth EEG
+- Stereoelectroencephalographic signal
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Depth Electroencephalography and Stereoelectroencephalography (SEEG Signal)
@@ -202,9 +204,9 @@ Routine clinical SEEG use and research recordings are usually not designed for l
 
 (Buzsáki et al., 2012, Nat Rev Neurosci; Mercier et al., 2022, NeuroImage; McCarty et al., 2022, eNeuro; Jensen et al., 2025, J Neural Eng)
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Buzsáki et al., 2012, Nat Rev Neurosci | Buzsáki, Anastassiou, Koch (2012). The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes. | Nat Rev Neurosci 13:407–420 | https://doi.org/10.1038/nrn3241 | Review | Publisher abstract and main-text indexed excerpts on current sources, recording forms, and locality; full text was not reviewed page by page. |
 | Mercier et al., 2022, NeuroImage | Mercier et al. (2022). Advances in human intracranial electroencephalography research, guidelines and good practices. | NeuroImage 260:119438 | https://doi.org/10.1016/j.neuroimage.2022.119438 | Methods review and practice recommendations | Publisher abstract and PMC main-text indexed excerpts; intracranial electrophysiology data, terminology, artifacts, and interpretation. |

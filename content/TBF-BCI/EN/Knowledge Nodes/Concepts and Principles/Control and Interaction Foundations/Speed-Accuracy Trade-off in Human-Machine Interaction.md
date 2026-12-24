@@ -1,13 +1,11 @@
 ---
 publish: true
-aliases:
-  - Speed-Accuracy Trade-off in Human-Machine Interaction
-  - Speed–Accuracy Trade-off
-  - speed-accuracy tradeoff
-  - SAT
-title: Speed–Accuracy Trade-off in Human–Machine Interaction
-description: The speed–accuracy trade-off means that, under the same interaction channel and decision rule, shortening the time per operation usually comes at the cost of a higher error rate; speed and accuracy therefore form a reachable frontier rather than two metrics that can be optimized independently. Discrete selection uses ITR and continuous positioning uses Fitts throughput to combine the two into comparable metrics, but both have strict assumptions, and error costs are not symmetric.
-created: 2026-12-18T17:35:01.148Z
+type: concept
+title: "Speed–Accuracy Trade-off in Human–Machine Interaction"
+description: "The speed–accuracy trade-off means that, under the same interaction channel and decision rule, shortening the time per operation usually comes at the cost of a higher error rate; speed and accuracy therefore form a reachable frontier rather than two metrics that can be optimized independently. Discrete selection uses ITR and continuous positioning uses Fitts throughput to combine the two into comparable metrics, but both have strict assumptions, and error costs are not symmetric."
+aliases: ["Speed-Accuracy Trade-off in Human-Machine Interaction", "Speed–Accuracy Trade-off", "Speed–Accuracy Trade-off", "speed-accuracy tradeoff", "SAT"]
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Speed–Accuracy Trade-off in Human–Machine Interaction
@@ -99,9 +97,9 @@ Within the scope of the present search, no verifiable source with a consistent c
 - [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Effect Size and Confidence Interval|Effect Size and Confidence Interval]]: boundaries for interpreting empirical numbers from single cases and small samples.
 - [[TBF-BS/EN/04_Evidence and Reasoning/Types of Inference/Correlation and Causation|Correlation and Causation]]: associations between throughput and task parameters should not be given causal interpretations.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/affiliation, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Fitts, 1954, J Exp Psychol) | Fitts, P. M., 1954, The information capacity of the human motor system in controlling the amplitude of movement | Journal of Experimental Psychology, 47(6), 381–391 | https://doi.org/10.1037/h0055392 | Original theoretical paper | Crossref bibliography checked; supports ID definition and linear MT relationship; object is human hand/arm movement |
 | (Felton et al., 2009, J Neural Eng) | Felton, E. A., Radwin, R. G., Wilson, J. A., Williams, J. C., 2009, Evaluation of a modified Fitts law brain–computer interface target acquisition task in able and motor disabled individuals | Journal of Neural Engineering, 6(5), 056002 | https://doi.org/10.1088/1741-2560/6/5/056002 | Original experiment | PMC full text read; supports measured ID, MT, regression slopes, and bit rates; small sample, only 2 motor-disabled participants completed the two-dimensional task |

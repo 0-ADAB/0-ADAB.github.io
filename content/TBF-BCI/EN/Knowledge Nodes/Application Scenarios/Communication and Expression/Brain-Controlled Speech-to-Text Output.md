@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Brain-Controlled Speech-to-Text Output
-description: An assistive communication application that generates text by decoding brain activity related to attempted speech or inner speech, covering English, bilingual, and Mandarin studies, online decoding performance, long-term home use, and expression-autonomy limitations.
-created: 2026-12-19T06:26:15.587Z
+type: application
+title: "Brain-Controlled Speech-to-Text Output"
+description: "An assistive communication application that generates text by decoding brain activity related to attempted speech or inner speech, covering English, bilingual, and Mandarin studies, online decoding performance, long-term home use, and expression-autonomy limitations."
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Brain-Controlled Speech-to-Text Output
@@ -217,9 +220,9 @@ The vocabulary, language, articulatory ability, task prompts, and training data 
 
 This round did not systematically verify the noninvasive scalp-EEG speech-to-text route, long-term population quality of life, cost-effectiveness, or comparative effectiveness across etiologies, and makes no general clinical conclusions from them. The above application-review recommendations are understood separately from published observations.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Moses et al., 2021, N Engl J Med) | Moses DA et al. 2021. Neuroprosthesis for Decoding Speech in a Paralyzed Person with Anarthria. | New England Journal of Medicine, 385, 217–227 | [DOI](https://doi.org/10.1056/NEJMoa2027540) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/34260835/) | Original human single-case study | Verification scope: PubMed abstract and journal full-text search excerpts; supports ECoG small-vocabulary real-time sentence decoding and language-model comparison. Full text not fully reviewed. |
 | (Willett et al., 2023, Nature) | Willett FR et al. 2023. A high-performance speech neuroprosthesis. | Nature, 620 | [DOI](https://doi.org/10.1038/s41586-023-06377-x) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/37612500/) | Original human single-case study | Verification scope: abstract, publisher full-text search excerpts; supports vocabulary, WER, speed, phonemes, and different speech tasks. Not all trials reviewed. |

@@ -1,12 +1,14 @@
 ---
 publish: true
-aliases:
-  - Motor Attempt Paradigm
-  - Motor attempt paradigm
-  - Attempted movement paradigm
+type: method
 title: Attempted Movement Paradigm
 description: By asking participants to actually attempt to produce voluntary movements, recording and decoding neural activity associated with movement attempts, for use in movement intention detection, assistive control, and closed-loop motor rehabilitation.
-created: 2026-12-18T18:31:33.229Z
+aliases:
+- Motor Attempt Paradigm
+- Motor attempt paradigm
+- Attempted movement paradigm
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Attempted Movement Paradigm
@@ -155,9 +157,9 @@ The existing citations have not established optimal MA parameters that apply uni
 
 Related topics (existing knowledge-base filenames and backlinks to be verified): motor imagery paradigm, motor execution and observation paradigm, sensorimotor rhythm, movement-related cortical potential, hybrid brain–computer interface.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Pfurtscheller & Lopes da Silva, 1999, Clin Neurophysiol) | G. Pfurtscheller; F. H. Lopes da Silva. 1999. Event-related EEG/MEG synchronization and desynchronization: basic principles | Clinical Neurophysiology, 110(11), 1842–1857 | [DOI](https://doi.org/10.1016/S1388-2457\(99\)00141-8) | Review; abstract verified | Distinction between ERP and ERD/ERS; does not provide MA clinical performance |
 | (Foldes et al., 2017, J Neurophysiol) | S. T. Foldes; D. J. Weber; J. L. Collinger. 2017. Altered modulation of sensorimotor rhythms with chronic paralysis | Journal of Neurophysiology, 118(4), 2412–2420 | [DOI](https://doi.org/10.1152/jn.00878.2016) · [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC5646191/) | Original research; relevant full-text passages verified | Abstract, results Figs. 3–5, discussion; MEG stratified by residual EMG |

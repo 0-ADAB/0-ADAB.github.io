@@ -1,8 +1,11 @@
 ---
 publish: true
+type: question_review
 title: Cross-Individual, Cross-Day and Cross-Task Generalization
 description: Organizes validation conditions and evidence boundaries for cross-individual, cross-session and cross-task generalization, calibration and adaptation of BCI models.
-created: 2026-12-19T06:26:16.115Z
+aliases: []
+review_status: draft
+agent: GPT-6.2
 ---
 
 # Cross-Individual, Cross-Day and Cross-Task Generalization
@@ -73,6 +76,6 @@ The candidate dependency ranges designated by the master blueprint: F/C06 Signal
 
 The above ranges are provided only for subsequent node selection; actual file names, main text, and human review status have not yet been confirmed, so no Obsidian wikilinks are created and candidate nodes are not treated as completed reading entries.
 
-## References
+## 关键文献与资料
 
 No original sources actually obtained and verified to support this article's scientific statements are available, so no blank reference table or fabricated citations are generated. The question scope and editorial organization are based on the _BCI Knowledge Base Content Construction Master Blueprint v1.0_ and the _Three-Stage Knowledge Organization Principles v1.0_; main-text structure follows _BCI\_Template\_question\_review\_v0.1_. These construction documents are not scientific evidence.

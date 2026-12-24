@@ -1,12 +1,14 @@
 ---
 publish: true
+type: application
+title: "Responsive Neurostimulation for Epilepsy (Adjacent Application)"
+description: "An implanted closed-loop neuromodulation application for drug-resistant epilepsy that triggers electrical stimulation based on detected intracranial EEG activity to reduce clinical seizure frequency, focusing on clinical evidence, implementation workflow, safety, and indication boundaries in adults with focal epilepsy."
 aliases:
   - 癫痫响应式神经刺激
   - Responsive neurostimulation for epilepsy
   - RNS for epilepsy
-title: Responsive Neurostimulation for Epilepsy (Adjacent Application)
-description: An implanted closed-loop neuromodulation application for drug-resistant epilepsy that triggers electrical stimulation based on detected intracranial EEG activity to reduce clinical seizure frequency, focusing on clinical evidence, implementation workflow, safety, and indication boundaries in adults with focal epilepsy.
-created: 2026-12-19T06:26:15.608Z
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Responsive Neurostimulation for Epilepsy (Adjacent Application)
@@ -154,9 +156,9 @@ For an implanted treatment that records neural data long term, informed consent 
 
 Cost, distribution of medical teams, insurance coverage, and actual accessibility for patients in different regions are location-dependent. This round obtained no data sufficient to support specific costs or payment-coverage rates and makes no quantitative judgment.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Kwan et al., 2010, Epilepsia) | Kwan P, et al. (2010). Definition of drug resistant epilepsy: Consensus proposal by the ad hoc Task Force of the ILAE Commission on Therapeutic Strategies. | Epilepsia, 51(6), 1069–1077. | [10.1111/j.1528-1167.2009.02397.x](https://doi.org/10.1111/j.1528-1167.2009.02397.x) | ILAE expert consensus | Core DRE definition verified in the abstract; not a basis for specific implant indications. |
 | (Heck et al., 2014, Epilepsia) | Heck CN, et al. (2014). Two-year seizure reduction in adults with medically intractable partial onset epilepsy treated with responsive neurostimulation: Final results of the RNS System Pivotal trial. | Epilepsia, 55(3), 432–441. | [10.1111/epi.12534](https://doi.org/10.1111/epi.12534) | Multicenter randomized double-blind sham-controlled trial with open-label follow-up | Journal full-text Methods, Results, Tables 1–2, Figures 2–5 verified; distinguishes double-blind evaluation from subsequent open-label. |

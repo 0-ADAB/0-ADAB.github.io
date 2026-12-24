@@ -377,9 +377,9 @@ To be supplemented: verification of authorized full-text clauses of IEC 62366-1 
 
 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/System Usability Scale (SUS) and User Interviews|System Usability Scale (SUS) and User Interviews]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/Multicenter Clinical Trial Design|Multicenter Clinical Trial Design]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/Adverse Events and Risk-Benefit Assessment|Adverse Events and Risk-Benefit Assessment]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Hardware-in-the-Loop Testing|Hardware-in-the-Loop Testing]]; Fault Detection and Degraded Control; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Electrical Stimulation Safety Testing|Electrical Stimulation Safety Testing]]; Software Version and Model Traceability. Actual archiving and backlink targets await whole-vault verification.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/body, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitation |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (IEC, 62366-1:2015+A1:2020) | IEC. Medical devices — Part 1: Application of usability engineering to medical devices | Consolidated 2015 and 2020 amendment edition | <https://webstore.iec.ch/en/publication/67220> | International standard | Official catalog and scope; authorized full text not obtained |
 | (IEC, TR 62366-2:2016) | IEC. Medical devices — Part 2: Guidance on the application of usability engineering to medical devices | 2016 | <https://webstore.iec.ch/en/publication/24664> | Technical report | Official catalog; supporting guidance, not an independent normative requirement |

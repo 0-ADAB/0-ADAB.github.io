@@ -291,9 +291,9 @@ To be supplemented: independent ground-truth studies of different digitization d
 
 10–20 and 10–10 electrode placement systems (standard labels); EEG source localization (forward and inverse models); cortical EEG recording techniques (ECoG); stereotactic EEG recording (SEEG). The actual filing and backlinks in the knowledge base were not checked, so for now the association is by topic text only.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Clausner et al., 2017, Front Neurosci)|Clausner T et al. Photogrammetry-Based Head Digitization for Rapid and Accurate Localization of EEG Electrodes and MEG Fiducial Markers Using a Single Digital SLR Camera|11:264|<https://doi.org/10.3389/fnins.2017.00264>|Original methodological study|Methods, Results, and Fig. 6 accessible; static phantom and multiple error definitions |
 | (Fitzpatrick et al., 1998, IEEE TMI)|Fitzpatrick JM, West JB, Maurer CR Jr. Predicting error in rigid-body point-based registration|17:694–702|<https://pubmed.ncbi.nlm.nih.gov/9874293/>|Original methodological study|Abstract; the distinction between FRE and TRE, complete analytical error formulas not verified |

@@ -267,9 +267,9 @@ Guo et al. examined probability calibration of modern networks and gave single-p
 
 Related topics (to be confirmed across the whole base): confidence thresholds and rejection, online decoder updating, semi-supervised and weakly supervised calibration, cross-session feature alignment.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Gal & Ghahramani, 2016, ICML | Gal Y; Ghahramani Z (2016). Dropout as a Bayesian Approximation: Representing Model Uncertainty in Deep Learning | PMLR 48:1050–1059 | https://proceedings.mlr.press/v48/gal16.html | Original method | Conference abstract and bibliographic information; approximate Bayesian interpretation of dropout, not a BCI validation |
 | Kendall & Gal, 2017, NeurIPS | Kendall A; Gal Y (2017). What Uncertainties Do We Need in Bayesian Deep Learning for Computer Vision? | NeurIPS 30 | https://proceedings.neurips.cc/paper\_files/paper/2017/file/2650d6089a6d640c5e85b2b88265dc2b-Paper.pdf | Original method | Retrieved body snippets; two types of uncertainty and probabilistic loss, vision tasks |

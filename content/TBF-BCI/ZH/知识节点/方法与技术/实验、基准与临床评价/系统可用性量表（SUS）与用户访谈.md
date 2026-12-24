@@ -262,9 +262,9 @@ SUS 和访谈使 BCI 研究从单纯优化算法分数拓展到真实使用负�
 
 [[TBF-BCI/ZH/知识节点/方法与技术/实验、基准与临床评价/医疗器械可用性工程与人因验证|医疗器械可用性工程与人因验证]]；[[TBF-BCI/ZH/知识节点/方法与技术/实验、基准与临床评价/多中心临床试验设计|多中心临床试验设计]]；[[TBF-BCI/ZH/知识节点/方法与技术/实验、基准与临床评价/不良事件与风险收益评估|不良事件与风险收益评估]]；[[TBF-BCI/ZH/知识节点/方法与技术/实时集成与安全/闭环在线调试|闭环在线调试]]；[[TBF-BCI/ZH/知识节点/方法与技术/实时集成与安全/长期植入可靠性试验|长期植入可靠性试验]]。双链目标及全库归档待核。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Brooke, 1996, SUS)|Brooke J. SUS: A quick and dirty usability scale|1996, Usability Evaluation in Industry|<https://germanupa.de/sites/default/files/2021-12/brooke1996sus.pdf>|原始量表章节|PDF第4–5页图像核验；十条及计分、施测时点 |
 | (ISO, 9241-11:2018)|ISO. Ergonomics of human-system interaction — Part 11: Usability: Definitions and concepts|2018|<https://www.iso.org/standard/63500.html>|国际标准|官方范围及公开术语引用；未取完整条款 |

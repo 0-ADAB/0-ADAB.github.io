@@ -1,10 +1,12 @@
 ---
 publish: true
+type: system
+title: "BrainFlow Neural Data Interface"
+description: "BrainFlow is an open-source software library for biosignal acquisition, parsing, and analysis, supporting brain-computer interface application development through a unified device interface, standardized data access, and independent signal-processing and model-inference modules."
 aliases:
   - BrainFlow
-title: BrainFlow Neural Data Interface
-description: BrainFlow is an open-source software library for biosignal acquisition, parsing, and analysis, supporting brain-computer interface application development through a unified device interface, standardized data access, and independent signal-processing and model-inference modules.
-created: 2026-12-19T06:26:15.461Z
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # BrainFlow Neural Data Interface
@@ -184,11 +186,11 @@ The MIT license contains a no-warranty clause; this round did not verify indepen
 
 When reproducing the research, it is advisable to retain the BrainFlow version and source revision number, programming language and runtime environment, device model and firmware, connection parameters, channel and reference settings, actual sampling rate, preset, buffer capacity, data-read method, time-synchronization scheme, and subsequent processing parameters. The above records serve to distinguish configuration differences and do not constitute a reproduction experiment already performed.
 
-## References
+## 关键文献与资料
 
 All online materials were verified on 2026-12-07. The `stable` documentation is dynamically updated; the verification year in a citation is the access year, not the first publication time. Developer descriptions are used to support software capabilities and configurations, independent research is used to support actual application facts, and the two do not substitute for each other.
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (BrainFlow, 5.24.0, PyPI) | BrainFlow / Andrey Parfenov. brainflow 5.24.0 | PyPI, 2026-11-08 | [Fixed version page](https://pypi.org/project/brainflow/5.24.0/) | Official package release metadata and project description | Software positioning, C/C++ implementation, version and license description; does not prove all bindings or device performance |
 | (BrainFlow, 2018, MIT License) | Andrey Parfenov / BrainFlow. MIT License | Official license; copyright year 2018 | [License](https://brainflow.readthedocs.io/en/stable/License.html) | Formal license text | Open-source license and no-warranty clause; copyright year does not equal first release date |

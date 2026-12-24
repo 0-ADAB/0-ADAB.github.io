@@ -1,13 +1,15 @@
 ---
 publish: true
+type: system
+title: "Utrecht 全植入式脑机接口（Utrecht BCI）"
+description: "乌得勒支神经假体研究中的全植入式硬膜下皮层脑电通信系统，涵盖数字开关、独立居家使用、长期信号变化、夜间照护呼叫与最终停止使用的证据。"
 aliases:
-  - Utrecht BCI
-  - Utrecht NeuroProsthesis
-  - Utrecht Neural Prosthesis
-  - UNP
-title: Utrecht 全植入式脑机接口（Utrecht BCI）
-description: 乌得勒支神经假体研究中的全植入式硬膜下皮层脑电通信系统，涵盖数字开关、独立居家使用、长期信号变化、夜间照护呼叫与最终停止使用的证据。
-created: 2026-12-18T14:40:57.223Z
+  - "Utrecht BCI"
+  - "Utrecht NeuroProsthesis"
+  - "Utrecht Neural Prosthesis"
+  - "UNP"
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Utrecht 全植入式脑机接口（Utrecht BCI）
@@ -194,9 +196,9 @@ UNP 登记号为 [NCT02224469](https://clinicaltrials.gov/study/NCT02224469)，�
 
 2026 年另有关于 ALS 运动皮层灰质减少与 ECoG-BCI 控制能力关系的跨研究预印本，涉及 UNP 与 CortiCom；本轮仅核验其存在和研究范围，不作为已确认的因果或临床性能结论。(2026, medRxiv, motor cortex grey matter)
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Vansteensel et al., 2016, N Engl J Med) | Vansteensel MJ et al. Fully Implanted Brain–Computer Interface in a Locked-In Patient with ALS. | N Engl J Med 375, 2060–2066 | [10.1056/NEJMoa1608085](https://doi.org/10.1056/NEJMoa1608085)；[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5326682/) | 人体原始研究；正文 | Methods、Results、Fig. 1–3；单例，补充材料未全面核验 |
 | (Pels et al., 2019, Clin Neurophysiol) | Pels EGM et al. Stability of a chronic implanted brain-computer interface in late-stage amyotrophic lateral sclerosis. | Clin Neurophysiol 130, 1798–1803 | [10.1016/j.clinph.2019.07.020](https://doi.org/10.1016/j.clinph.2019.07.020)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/31401488/) | 同一病例随访；摘要及图注 | 三年控制表现、功率和阻抗；全文访问受限 |

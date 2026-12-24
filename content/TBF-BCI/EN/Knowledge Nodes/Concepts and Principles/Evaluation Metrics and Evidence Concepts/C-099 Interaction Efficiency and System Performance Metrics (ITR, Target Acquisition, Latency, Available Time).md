@@ -1,8 +1,12 @@
 ---
 publish: true
-title: Interaction Efficiency and System Performance Metrics (ITR, Target Acquisition, Latency, Available Time)
-description: The family of metrics that measures how fast, reliable, and dependable a BCI is to use—information transfer rate, target acquisition time and task success rate, Fitts' law and throughput, false-trigger rate and rejection rate, end-to-end latency and jitter, and system uptime and failure rate—including their definitions, measurement conventions, typical magnitudes, and reporting standards.
-created: 2026-12-18T18:01:39.403Z
+type: concept
+title: "Interaction Efficiency and System Performance Metrics (ITR, Target Acquisition, Latency, Available Time)"
+description: "The family of metrics that measures how fast, reliable, and dependable a BCI is to use—information transfer rate, target acquisition time and task success rate, Fitts' law and throughput, false-trigger rate and rejection rate, end-to-end latency and jitter, and system uptime and failure rate—including their definitions, measurement conventions, typical magnitudes, and reporting standards."
+aliases: []
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
+source: "⟲ Topic correspondence to Brain Science Forest (stage-2 verification record, 2026-12-07; for verdicts and candidates, see Help Documentation/Stage-2 ⟲ Overlap Verification Ledger.md; this page was substantiated by DeepSeek-V4.1-Flash and does not replace the main text)"
 ---
 
 # Interaction Efficiency and System Performance Metrics (ITR, Target Acquisition, Latency, Available Time)
@@ -255,7 +259,7 @@ One must report total observation duration and follow-up start and end, the defi
 
 Penetrating arrays should additionally report the curve of valid channel count over time and the criterion threshold (Colachis et al., 2021, J Neural Eng); home-use systems should report preparation time and the distribution of session duration (Holz et al., 2015, Arch Phys Med Rehabil).
 
-## References
+## 关键文献与资料
 
 | Section | In-text citation | Authors/institutions, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

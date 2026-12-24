@@ -221,11 +221,11 @@ The relevant distinctions are supported by classic comparisons and topical revie
 - **[[TBF-BS/EN/02_Research Objects and Scales/02_Research Objects and Scales|02_Research Objects and Scales]] Axis:** central executive network, default mode network, salience network, thalamo–cortical loop, frontoparietal control network.
 - **[[TBF-BS/EN/04_Evidence and Reasoning/04_Evidence and Reasoning|04_Evidence and Reasoning]] Axis:** causal inference, reproducibility, parameter identifiability, model misspecification, measurement reliability, external validation, prior sensitivity.
 
-## References
+## 关键文献与资料
 
 **Organization notes:** The main text uniformly uses "author—year—journal abbreviation", e.g. `(Friston et al., 2003, NeuroImage)`; two authors use `&`. When the same first author has multiple papers in the same year and the same journal, `a`, `b` are used to ensure a one-to-one mapping, e.g. `(Zeidman et al., 2019a, NeuroImage)`. The table below is in ascending order of publication year, with the same year ordered by first author and title. **Method original papers, simulations, cross-modal comparisons, empirical applications, methodological reviews, and test-retest validations** in the literature are labeled separately; they cannot be regarded as independent replications merely because they are all "DCM studies".
 
-| In-text citation | Authors, year, and paper title | Journal / volume-pages | DOI / permanent entry | Nature of evidence | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Friston et al., 2003, NeuroImage) | Friston KJ; Harrison L; Penny W (2003). Dynamic causal modelling | NeuroImage 19(4):1273–1302 | [DOI](https://doi.org/10.1016/S1053-8119\(03\)00202-7) | Classic method original paper | Proposed the task fMRI bilinear neural state model and measurement forward model; does not prove the candidate network exhausts the truth |
 | (Penny et al., 2004, NeuroImage) | Penny WD; Stephan KE; Mechelli A; Friston KJ (2004). Comparing dynamic causal models | NeuroImage 22(3):1157–1172 | [DOI](https://doi.org/10.1016/j.neuroimage.2004.03.026) | Bayesian model comparison method and application | Demonstrated that candidate DCM structure / modulation hypotheses can be compared using model evidence; results depend on the prespecified model space |

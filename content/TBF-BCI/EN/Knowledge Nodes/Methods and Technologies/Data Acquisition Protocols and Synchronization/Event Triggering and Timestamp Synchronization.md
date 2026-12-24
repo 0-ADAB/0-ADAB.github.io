@@ -1,15 +1,18 @@
 ---
 publish: true
-aliases:
-  - Event triggering
-  - Event marking
-  - Trigger synchronization
-  - Event timestamp synchronization
-  - TTL trigger
-  - Event timestamp alignment
+type: method
 title: Event Triggering and Timestamp Synchronization
 description: Defines the relationships among physical events, digital triggers, event markers, and the sampling clock, explaining trigger encoding, time mapping, fixed-delay and jitter correction, physical-reference measurement, and online validation of event timing in BCI.
-created: 2026-12-19T06:26:14.974Z
+aliases:
+- Event triggering
+- Event marking
+- Trigger synchronization
+- Event timestamp synchronization
+- TTL trigger
+- Event marking
+- Event timestamp alignment
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Event Triggering and Timestamp Synchronization
@@ -265,9 +268,9 @@ The `find_events` and `events_from_annotations` documentation of MNE-Python prov
 - Real online control is also limited by marker and data arrival times.
 - The current evidence was checked against published paper main texts, some results, and official software documentation; it was not measured on the user's hardware and cannot constitute an actual latency guarantee.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author(s) / institution, year, and title | Journal / release information | DOI / stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Appelhoff & Stenner, 2021, Behav Res Methods | Appelhoff S, Stenner T. In COM we trust: Feasibility of USB-based event marking. | 53:2450–2455 | https://doi.org/10.3758/s13428-021-01571-z | Original comparative study | Main-text Results, around Table 1, and Discussion; trigger-dispatch path |
 | Bridges et al., 2020, PeerJ | Bridges D, Pitiot A, MacAskill MR, Peirce JW. The timing mega-study: comparing a range of experiment generators, both lab-based and online. | 8:e9414 | https://doi.org/10.7717/peerj.9414 | Original measurement study | Discussion; software and browser timing differences |

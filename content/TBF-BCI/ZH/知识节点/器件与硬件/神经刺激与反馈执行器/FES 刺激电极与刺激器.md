@@ -1,16 +1,18 @@
 ---
 publish: true
-aliases:
-  - Functional electrical stimulation electrodes and stimulators
-  - FES electrodes and stimulator
+type: hardware
 title: FES 刺激电极与刺激器
 description: 用于功能性电刺激的外周神经肌肉电极与脉冲发生器，涵盖输出机制、负载、控制接口、闭环证据和安全限制。
-created: 2026-12-18T14:40:56.781Z
+aliases:
+- Functional electrical stimulation electrodes and stimulators
+- FES electrodes and stimulator
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # FES 刺激电极与刺激器
 
-> **一句话介绍：** 功能性电刺激（functional electrical stimulation，FES）刺激电极与刺激器通过受控电脉冲激活外周神经肌肉系统，以产生或辅助具有功能意义的运动，是运动神经假体及部分脑机接口的输出执行硬件（Marquez-Chin & Popovic, 2020, Biomed. Eng. Online）。
+> **一句话介绍：** 功能性电刺激（functional electrical stimulation，FES）刺激电极与刺激器通过受控电脉冲激活外周神经肌肉系统，以产生或辅助具有功能意义的运动，是运动神经假体及部分脑机接口的输出执行硬件(Marquez-Chin & Popovic, 2020, Biomed. Eng. Online)。
 
 ## 快速理解
 
@@ -37,7 +39,7 @@ created: 2026-12-18T14:40:56.781Z
 
 表面电极通常包含导电层、与皮肤耦合的导电介质、机械背衬及连接部件；多片电极阵列可提供不同空间位置的刺激通道。植入式电极则可能布置于肌肉、神经附近或神经内部，其材料、电极界面和安全评价不能直接套用表面电极条件（Popović, 2014, J. Electromyogr. Kinesiol.；Marquez-Chin & Popovic, 2020, Biomed. Eng. Online）。
 
-电刺激引起组织中的电势及电场变化，使可兴奋细胞膜极化。当相应神经纤维达到兴奋条件时，可引发动作电位并通过神经肌肉接头产生肌肉收缩。刺激对神经纤维的招募依赖空间位置、组织条件与波形。神经支配严重受损时，常规以运动神经为靶点的 FES 不一定能够产生预期运动（Marquez-Chin & Popovic, 2020, Biomed. Eng. Online）。
+电刺激引起组织中的电势及电场变化，使可兴奋细胞膜极化。当相应神经纤维达到兴奋条件时，可引发动作电位并通过神经肌肉接头产生肌肉收缩。刺激对神经纤维的招募依赖空间位置、组织条件与波形。神经支配严重受损时，常规以运动神经为靶点的 FES 不一定能够产生预期运动(Marquez-Chin & Popovic, 2020, Biomed. Eng. Online)。
 
 ### 刺激器的硬件模块
 
@@ -66,11 +68,11 @@ $$
 Q=\int_{t_1}^{t_2} I(t)\,dt
 $$
 
-$Q$ 为该时间区间的电荷（C），$I(t)$ 为瞬时电流（A）。理想矩形单相脉冲的电荷为电流与相持续时间之积。以电极有效接触面积估计的平均电荷密度不能描述局部电流集中。双相电荷平衡可以降低部分净电荷相关风险，但不能单独证明组织安全（Marquez-Chin & Popovic, 2020, Biomed. Eng. Online）。
+$Q$ 为该时间区间的电荷（C），$I(t)$ 为瞬时电流（A）。理想矩形单相脉冲的电荷为电流与相持续时间之积。以电极有效接触面积估计的平均电荷密度不能描述局部电流集中。双相电荷平衡可以降低部分净电荷相关风险，但不能单独证明组织安全(Marquez-Chin & Popovic, 2020, Biomed. Eng. Online)。
 
 ### 多通道与功能动作
 
-多通道输出可在控制逻辑下组织不同肌肉的激活时序。动作产生还受到肌肉疲劳、关节活动范围、肢体负载及神经肌肉状态影响。多电极空间选择性并不保证能够独立招募所有目标肌肉。开环控制依据预定时序输出，闭环控制则利用任务、运动或神经反馈调整控制状态（Popović, 2014, J. Electromyogr. Kinesiol.）。
+多通道输出可在控制逻辑下组织不同肌肉的激活时序。动作产生还受到肌肉疲劳、关节活动范围、肢体负载及神经肌肉状态影响。多电极空间选择性并不保证能够独立招募所有目标肌肉。开环控制依据预定时序输出，闭环控制则利用任务、运动或神经反馈调整控制状态(Popović, 2014, J. Electromyogr. Kinesiol.)。
 
 ## 关键技术规格与性能
 
@@ -108,15 +110,15 @@ $Q$ 为该时间区间的电荷（C），$I(t)$ 为瞬时电流（A）。理想�
 
 ## 接口与使用条件
 
-- **人体组织接口：** 表面电极需与实际皮肤状态和目标神经肌肉解剖相匹配。植入式接口涉及额外手术、封装及长期组织风险（Popović, 2014, J. Electromyogr. Kinesiol.）。
+- **人体组织接口：** 表面电极需与实际皮肤状态和目标神经肌肉解剖相匹配。植入式接口涉及额外手术、封装及长期组织风险(Popović, 2014, J. Electromyogr. Kinesiol.)。
 - **电气接口：** 电极、线缆和输出级需要按实际型号验证兼容性；接触面积减小或连接异常可能导致非预期局部电流密度。
 - **控制接口：** 外部控制应具有明确的允许命令、刺激状态及停止机制；实际输出应与触发记录对应。不能假定所有刺激器均开放实时控制接口。
 - **联合记录接口：** EEG 或 EMG 记录与 FES 同时使用时需评估电刺激伪迹、前端饱和及组合电气安全。刺激命令时间与实际脉冲时间应区分。
-- **专业使用条件：** 电极位置及刺激设置由具备资质的专业人员依据设备说明、功能评估和患者情况确定；本节点不提供自行实施治疗的参数方案（FDA, 1999, Powered Muscle Stimulator Guidance）。
+- **专业使用条件：** 电极位置及刺激设置由具备资质的专业人员依据设备说明、功能评估和患者情况确定；本节点不提供自行实施治疗的参数方案(FDA, 1999, Powered Muscle Stimulator Guidance)。
 
 ## 与脑机接口的关系
 
-在运动恢复或功能辅助型脑机接口（brain–computer interface，BCI）中，FES 是将解码结果转换为人体运动的执行端。脑电等信号经过意图识别后触发刺激，产生肌肉收缩，并可能通过感觉传入提供反馈。刺激与意图在时间上的对应是闭环研究的重要设计变量（Biasiucci et al., 2018, Nat. Commun.）。
+在运动恢复或功能辅助型脑机接口（brain–computer interface，BCI）中，FES 是将解码结果转换为人体运动的执行端。脑电等信号经过意图识别后触发刺激，产生肌肉收缩，并可能通过感觉传入提供反馈。刺激与意图在时间上的对应是闭环研究的重要设计变量(Biasiucci et al., 2018, Nat. Commun.)。
 
 应区分两种目标：神经假体可在刺激开启时辅助功能动作；康复研究则考察干预后自主运动能力是否改善。即时刺激产生运动不等同于自主功能恢复，也不证明神经可塑性机制已经得到充分验证。
 
@@ -128,11 +130,11 @@ Biasiucci 等（2018）针对慢性卒中伴中重度运动障碍人群，比较
 
 主要功能结局涉及上肢 Fugl-Meyer 评估（FMA-UE）。该研究支持特定慢性卒中人群及闭环干预设计的临床研究价值；不构成对单个刺激器的独立台架性能验证。假反馈组也涉及刺激，不能将结果理解为简单的有刺激与无刺激对照。
 
-本节点核验了摘要及出版商方法检索片段，未完整取得全文及补充资料，因此不补填刺激器具体型号、输出参数、逐组效应值或全部统计模型（Biasiucci et al., 2018, Nat. Commun.）。
+本节点核验了摘要及出版商方法检索片段，未完整取得全文及补充资料，因此不补填刺激器具体型号、输出参数、逐组效应值或全部统计模型(Biasiucci et al., 2018, Nat. Commun.)。
 
 ### 工程验证的独立评价
 
-刺激器输出测试应区分正常负载、负载变化及异常条件，核对幅度、波形、时序和输出限制。电极验证应独立考察接触、材料、机械稳定性及适用的生物安全要求。临床任务表现则需考察目标运动及个体耐受情况。FDA 的动力肌肉刺激器指南列有输出特性及标签信息等要求，但它不是针对所有植入式或闭环 FES 系统的统一认证结论（FDA, 1999, Powered Muscle Stimulator Guidance）。
+刺激器输出测试应区分正常负载、负载变化及异常条件，核对幅度、波形、时序和输出限制。电极验证应独立考察接触、材料、机械稳定性及适用的生物安全要求。临床任务表现则需考察目标运动及个体耐受情况。FDA 的动力肌肉刺激器指南列有输出特性及标签信息等要求，但它不是针对所有植入式或闭环 FES 系统的统一认证结论(FDA, 1999, Powered Muscle Stimulator Guidance)。
 
 ## 安全性、可靠性与适用限制
 
@@ -152,9 +154,9 @@ FDA 指南列出动力肌肉刺激器的禁忌、警告及注意事项，并指�
 
 IEC 60601-2-10 第 2.2 版（2023 年 1 月）涉及其定义范围内神经和肌肉刺激器的安全及基本性能。FDA 共识标准数据库提供该版本的认可信息。本节点只核验公开范围和版本，未取得标准全文，故不列电流、能量、漏电及保护测试的合格限值（FDA, 2026查阅, IEC 60601-2-10 Recognition）。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Marquez-Chin & Popovic, 2020, Biomed. Eng. Online) | Cesar Marquez-Chin, Milos R. Popovic. Functional electrical stimulation therapy for restoration of motor function after spinal cord injury and stroke: a review | BioMedical Engineering OnLine 19, 34 | [DOI](https://doi.org/10.1186/s12938-020-00773-4) | 专业综述；核验相关正文 | 刺激机理、波形、组织接口、功能及疲劳；非个体处方。 |
 | (Popović, 2014, J. Electromyogr. Kinesiol.) | Dejan B. Popović. Advances in functional electrical stimulation (FES) | Journal of Electromyography and Kinesiology，2014 | [DOI](https://doi.org/10.1016/j.jelekin.2014.09.008) | 综述；核验摘要及出版商片段 | 表面及植入电极、功能辅助与神经假体。 |

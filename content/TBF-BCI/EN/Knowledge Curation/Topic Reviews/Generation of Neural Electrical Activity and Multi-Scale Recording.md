@@ -87,6 +87,6 @@ The following are only candidate dependencies in the master blueprint; node exis
 
 Further reading directions: D-05 Comparison of SUA, MUA, LFP, ECoG, and EEG Signals; R-03 Neural Representation Foundations of Movement, Speech, and Sensation; R-08 [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Systematic Review|Systematic Review]] of S1 Neural Signals and Neural Foundations. Unverified bidirectional links are not established for now.
 
-## References
+## 关键文献与资料
 
 Editorial basis for this draft: R-02 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1. No verifiable scientific sources have been obtained, so no fabricated citations or blank reference table are generated.

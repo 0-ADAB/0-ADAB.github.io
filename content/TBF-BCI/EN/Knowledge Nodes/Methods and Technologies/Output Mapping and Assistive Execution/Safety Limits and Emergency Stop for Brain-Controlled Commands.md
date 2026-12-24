@@ -1,17 +1,19 @@
 ---
 publish: true
-aliases:
-  - BCI command safety limiting
-  - Command saturation
-  - Emergency stop
-  - Protective stop
-  - Safety filter
-  - Safety limiting
-  - Brain-controlled emergency stop
-  - Safety supervision
+type: method
 title: Safety Limits and Emergency Stop for Brain-Controlled Commands
 description: Explains the amplitude, rate, and feasibility limits on BCI requests, together with data freshness, independent safety supervision, protective stop, emergency stop, restart authorization, and validation evidence; distinguishes software algorithms from actual safety functions.
-created: 2026-12-19T06:26:15.170Z
+aliases:
+- BCI command safety limiting
+- Command saturation
+- Emergency stop
+- Protective stop
+- Safety filter
+- Safety limiting
+- Brain-controlled emergency stop
+- Safety supervision
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Safety Limits and Emergency Stop for Brain-Controlled Commands
@@ -325,9 +327,9 @@ Some ISO and IEC standard texts are available only on a paid basis; this node ci
 - The absence of incidents in a small sample and high classification accuracy cannot prove that risk is sufficiently low; the scope, version, and complete clauses of standards must be verified independently.
 - This round did not conduct actual device risk assessment, stop testing, fault-injection benches, human trials, or safety certification, and this article does not serve as a directly deployable safety controller or emergency stop configuration.
 
-## References
+## 关键文献与资料
 
-| Citation in text | Author/institution, year, and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | ISO 12100:2010 | ISO. Safety of machinery — General principles for design — Risk assessment and risk reduction. | 2010; official catalogue | https://www.iso.org/standard/51528.html | International standard | Risk assessment methods; official scope, complete paid text not obtained |
 | ISO 13850:2015 | ISO. Safety of machinery — Emergency stop function — Principles for design. | 2015; official catalogue | https://www.iso.org/standard/59970.html | International standard | Emergency stop principles and scope; complete text not reviewed |
@@ -336,7 +338,7 @@ Some ISO and IEC standard texts are available only on a paid basis; this node ci
 | ISO 10218-1:2025 | ISO. Robotics — Safety requirements — Part 1: Industrial robots. | 2025; Ed.3 | https://www.iso.org/standard/73933.html | International standard | Scope of industrial robots and explicit exclusion of medical robots, etc. |
 | ISO 14971:2019 | ISO. Medical devices — Application of risk management to medical devices. | 2019; Ed.3 | https://www.iso.org/standard/14971.html | International standard | Medical device risk management; not general device limits |
 | EU, 2023/1230, Annex III and Art.54 | European Union. Regulation (EU) 2023/1230 on machinery. | Annex III 1.2.4.3; Art.54; consolidated text | https://eur-lex.europa.eu/eli/reg/2023/1230/en | Official regulation | Public stop and reset principles and the general application date 2027-01-20 |
-| FDA, 2021, Implanted BCI Guidance | FDA. Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation — Non-clinical Testing and Clinical Considerations. | 2021-05; Final Guidance | https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing | Regulatory guidance | Scope of implanted BCI research; not full product certification |
+| FDA, 2021, Implanted BCI Guidance | FDA. Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation — Non-clinical Testing and Clinical Considerations. | 2021-05; Final Guidance | https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing | Regulatory guidance | Scope of implanted BCI research; not full product certification |
 | US CFR, 2025, §890.3480 | Office of the Federal Register. Powered lower extremity exoskeleton. | 21 CFR §890.3480; 2025-04-01 annual edition | https://www.govinfo.gov/app/details/CFR-2025-title21-vol8/CFR-2025-title21-vol8-sec890-3480 | Official annual edition of a regulation | A specific U.S. prescription device class and its special controls |
 | Ames et al., 2017, IEEE TAC | Ames AD et al. Control Barrier Function Based Quadratic Programs for Safety Critical Systems. | 62:3861–3876 | https://doi.org/10.1109/TAC.2016.2638961 | Original control theory | Theoretical safe sets and optimization; not BCI certification |
 | López-Larraz et al., 2016, Front Neurosci | López-Larraz E et al. Control of an ambulatory exoskeleton with a brain–machine interface for spinal cord injury gait rehabilitation. | 10:359 | https://doi.org/10.3389/fnins.2016.00359 | Human proof of concept | Abstract and public full text; cue-based gating, counterfactual false activation |

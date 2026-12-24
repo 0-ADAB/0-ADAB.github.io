@@ -93,9 +93,9 @@ The evidence structure of this page relies mainly on regulatory texts, supplemen
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Total Lifecycle Cost and Payment Accessibility|Total Lifecycle Cost and Payment Accessibility]] — Economic accessibility after market access.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Equity and Accessibility in Neurotechnology|Equity and Accessibility in Neurotechnology]] — How access pathways affect actual availability to different populations.
 
-## References
+## 关键文献与资料
 
-| No. | Document title | Author/institution | Year | Source type | Link |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 |---|---|---|---|---|---|
 | S1 | Regulation on the Supervision and Administration of Medical Devices (State Council Order No. 739, amended by State Council Order No. 797, effective 2025-01-20) | State Council | 2021/2025 amendment | Administrative regulation (full text on government website) | https://www.samr.gov.cn/rzjgs/zcfg/art/2021/art\_080c6dd958204f6885410080853e78f1.html |
 | S2 | Provisions for the Administration of Medical Device Registration and Filing (State Administration for Market Regulation Order No. 47) | State Administration for Market Regulation | 2021 | Departmental rule (full text on government website) | https://www.gov.cn/zhengce/2021-08/31/content\_5723519.htm |

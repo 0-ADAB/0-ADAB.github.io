@@ -1,8 +1,11 @@
 ---
 publish: true
-title: BCI Functional Improvement, Assistive Replacement and the Clinical Evidence Gap
-description: Organizes clinical-translation evidence and inference boundaries around technical feasibility, assistive functional substitution, neural recovery, clinical outcomes, study design, and translation to daily life.
-created: 2026-12-19T06:26:16.074Z
+type: question_review
+title: "BCI Functional Improvement, Assistive Replacement and the Clinical Evidence Gap"
+description: "Organizes clinical-translation evidence and inference boundaries around technical feasibility, assistive functional substitution, neural recovery, clinical outcomes, study design, and translation to daily life."
+aliases: []
+review_status: draft
+agent: GPT-6.2
 ---
 
 # BCI Functional Improvement, Assistive Replacement and the Clinical Evidence Gap
@@ -128,6 +131,6 @@ Candidate dependency ranges specified by the master blueprint: F/C08 Clinical an
 
 Specific candidate node IDs are listed in "Sub-Questions and Organizational Framework." Adjacent curation names and IDs serve only to explain editorial division of labor; actual files, main text, and human-review status have not been confirmed, so no Obsidian bidirectional links are established and candidate nodes are not treated as reviewed reading entries.
 
-## References
+## 关键文献与资料
 
 No original materials actually obtained and verified to support this article's scientific statements are available; no empty table is listed and no citations are fabricated. The question scope and candidate dependencies are based on the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; evidence boundaries follow the _Three-Stage Knowledge Organization Principles v1.0_ and the _BCI Knowledge Curation Agent Prompt v1.0_; the main-text structure follows _BCI\_Template\_question\_review\_v0.1_. The above construction documents are not scientific evidence.

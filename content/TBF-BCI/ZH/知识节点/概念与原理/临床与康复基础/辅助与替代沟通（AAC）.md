@@ -132,9 +132,9 @@ AAC 进入 BCI 知识范围，是因为它为 BCI 提供了一个已经成熟的
 - （待建设：AAC 服务供给与设备获取落差）
 - （待建设：混合接入通道与自动切换策略）
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (ASHA, 2024, Practice Portal: AAC) | American Speech-Language-Hearing Association. Augmentative and Alternative Communication (Practice Portal) | ASHA Practice Portal， Professional Issues 栏目 | https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/ | 专业学会官方指南 | 官方指南核验。支持 AAC 定义、augmentative/alternative/temporary 三分、手段清单、适用人群与流行病学估算（含转引 Beukelman & Light 2020、Elliott et al. 2020、Funke et al. 2018）。该页为临床实践指引而非系统评价，其中的患病率数字为二次引用，未回原始队列核验。 |
 | (Light, 1989, Augment Altern Commun) | Light, J. Toward a definition of communicative competence for individuals using augmentative and alternative communication systems | Augmentative and Alternative Communication, 5(2) | https://doi.org/10.1080/07434618912331275126 | 理论原始文献 | 仅题录核验。支持「交流能力由语言、操作、社会、策略四成分构成」这一框架归属；未读原文，四成分的具体表述与限定条件未逐句核对。 |

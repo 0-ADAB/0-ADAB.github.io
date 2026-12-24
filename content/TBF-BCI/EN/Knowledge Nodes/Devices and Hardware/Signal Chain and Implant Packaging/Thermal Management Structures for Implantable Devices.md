@@ -1,14 +1,16 @@
 ---
 publish: true
-aliases:
-  - Implant thermal management
-  - Thermal management structure for implantable devices
-  - Implant heat spreading
-  - 植入式热管理
-  - 植入器件散热结构
+type: hardware
 title: Thermal Management Structures for Implantable Devices
 description: Structures and monitoring hardware that manage electronics losses, tissue absorption, and localized temperature rise in implanted neural interfaces, covering heat conduction, bioheat models, packaging thermal paths, passive heat dissipation, temperature monitoring, and validation evidence.
-created: 2026-12-19T06:26:15.233Z
+aliases:
+- Implant thermal management
+- Thermal management structure for implantable devices
+- Implant heat spreading
+- 植入式热管理
+- 植入器件散热结构
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Thermal Management Structures for Implantable Devices
@@ -263,9 +265,9 @@ The public catalog of ISO 14708-1:2014 covers general safety requirements and ty
 
 Specific devices must undergo professional evaluation combining normal and abnormal operation, heat source distribution, measurement and model errors, actual tissue, intended use duration, and formal safety standards. This note did not obtain complete thermal safety test reports for specific products, the full text of standards, or independent long-term human tissue thermal data, and does not provide recommendations on human operating power, stimulation dosage, or self-modification of implanted devices.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Kim et al., 2007, IEEE Trans. Neural Syst. Rehabil. Eng.) | Sohee Kim, Prashant Tathireddy, Richard A. Normann, Florian Solzbacher. Thermal impact of an active 3-D microelectrode array implanted in the brain | IEEE TNSRE 15(4), 493–501 | [DOI](https://doi.org/10.1109/TNSRE.2007.908429) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/18198706/) | Original thermal study; abstract | Finite elements, in vitro and in vivo validation, 0.029 °C/mW model slope. |
 | (Pennes, 1948, J. Appl. Physiol.) | Harry H. Pennes. Analysis of tissue and arterial blood temperatures in the resting human forearm | Journal of Applied Physiology 1(2), 93–122 | [DOI](https://doi.org/10.1152/jappl.1948.1.2.93) | Classic bioheat study; bibliography and publisher record | Historical source of the bioheat model; not a brain implant study. |
@@ -273,6 +275,6 @@ Specific devices must undergo professional evaluation combining normal and abnor
 | (Whalen & Fried, 2023, J. Neural Eng.) | Andrew J. Whalen, Shelley I. Fried. Thermal safety considerations for implantable micro-coil design | Journal of Neural Engineering 20(4), 2023 | [DOI](https://doi.org/10.1088/1741-2552/ace79a) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10467159/) | Original bench and simulation study; abstract | Water-bath temperature rise, conductor material, and hot spots; not human parameters. |
 | (Wu et al., 2025, Device) | Mingzheng Wu et al. Analysis and management of thermal loads generated in vivo by miniaturized optoelectronic implantable devices | Device, published online 2025-08-21 | [DOI](https://doi.org/10.1016/j.device.2025.100898) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12376052/) | Original study; abstract and relevant body text of Figures 5–6 | Heat conduction and insulation structures, photothermal coupling, in vitro and in vivo validation. |
 | (Wang et al., 2017, IEEE Trans. Neural Syst. Rehabil. Eng.) | Jiaqi Wang et al. Neural Probes with Integrated Temperature Sensors for Monitoring Retina and Brain Implantation and Stimulation | IEEE TNSRE 25(9), 1663–1673 | [DOI](https://doi.org/10.1109/TNSRE.2016.2634584) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/28362612/) | Original probe study; abstract | Flexible probe integrating a gold resistive temperature sensor. |
-| (Stujenske et al., 2015, Cell Rep.) | Joseph M. Stujenske, Timothy Spellman, Joshua A. Gordon. Modeling the Spatiotemporal Dynamics of Light and Heat Propagation for In Vivo Optogenetics | Cell Reports 12(3), 525–534 | [DOI](https://doi.org/10.1016/j.celrep.2015.06.036) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4512881/) | Original animal study and model; abstract | Photothermal-related neural firing changes and temperature model validation. |
+| (Stujenske et al., 2015, Cell Rep.) | Joseph M. Stujenske, Timothy Spellman, Joshua A. Gordon. Modeling the Spatiotemporal Dynamics of Light and Heat Propagation for In Vivo [[TBF-BS/EN/03_Methods and Models/Causal Interventions/Optogenetics\|Optogenetics]] | Cell Reports 12(3), 525–534 | [DOI](https://doi.org/10.1016/j.celrep.2015.06.036) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4512881/) | Original animal study and model; abstract | Photothermal-related neural firing changes and temperature model validation. |
 | (Steinmetz et al., 2021, Science) | Nicholas A. Steinmetz et al. Neuropixels 2.0: A miniaturized high-density probe for stable, long-term brain recordings | Science 372(6539), eabf4588 | [DOI](https://doi.org/10.1126/science.abf4588) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8244810/) | Original device study; technical body text excerpt | Base power consumption and shank temperature rise in brain; not long-term human safety. |
 | (ISO, 2014, ISO 14708-1) | ISO 14708-1:2014 Implants for surgery — Active implantable medical devices — Part 1: General requirements for safety, marking and for information to be provided by the manufacturer | 2nd edition, confirmed 2019; consulted 2026-12-08 | [ISO catalog](https://www.iso.org/standard/52804.html) | Public standard catalog | General scope; full text or complete thermal limit clauses not obtained. |

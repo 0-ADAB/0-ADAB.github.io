@@ -1,12 +1,14 @@
 ---
 publish: true
-aliases:
-  - LFP
-  - Local field potential
-  - Local field potential (LFP)
+type: signal
 title: Extracellular Local Field Potential (LFP)
 description: Describes the multi-source generation, volume conduction, time–frequency representation, CSD estimation, and motor brain–computer interface evidence of continuous extracellular potentials within tissue.
-created: 2026-12-18T18:02:48.546Z
+aliases:
+- LFP
+- Local field potential
+- Local field potential (LFP)
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Extracellular Local Field Potential (LFP)
@@ -134,9 +136,9 @@ In 2013, Flint et al. further used fixed decoders with either LFP or unsorted MS
 
 (Buzsáki et al., 2012, Nat Rev Neurosci; Einevoll et al., 2013, Nat Rev Neurosci; Pesaran et al., 2018, Nat Neurosci; Flint et al., 2013, J Neural Eng)
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/Institutions, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Buzsáki et al., 2012, Nat Rev Neurosci | Buzsáki, Anastassiou, Koch (2012). The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes. | Nat Rev Neurosci 13:407–420 | https://doi.org/10.1038/nrn3241 | Review | Journal abstract and excerpts from the main text; multiple sources of extracellular currents, volume conduction, and different recording scales. |
 | Einevoll et al., 2013, Nat Rev Neurosci | Einevoll, Kayser, Logothetis, Panzeri (2013). Modelling and analysis of local field potentials for studying the function of cortical circuits. | Nat Rev Neurosci 14:770–785 | https://doi.org/10.1038/nrn3599 | Review | Journal abstract and excerpts from the main text; LFP frequency range, sources, forward and inverse problems. |

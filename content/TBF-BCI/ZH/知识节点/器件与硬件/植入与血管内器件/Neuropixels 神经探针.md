@@ -1,15 +1,17 @@
 ---
 publish: true
-aliases:
-  - Neuropixels
-  - Neuropixels probe
-  - Neuropixels 1.0
-  - Neuropixels 2.0
-  - Neuropixels Ultra
-  - 高密度CMOS硅神经探针
+type: hardware
 title: Neuropixels 神经探针
 description: 集成CMOS电子学的高密度穿透式硅神经探针系列，涵盖位点选择、模拟前端、数字化、代际规格、运动校正、长期动物记录及人体术中证据。
-created: 2026-12-18T14:40:56.648Z
+aliases:
+- Neuropixels
+- Neuropixels probe
+- Neuropixels 1.0
+- Neuropixels 2.0
+- Neuropixels Ultra
+- 高密度CMOS硅神经探针
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Neuropixels 神经探针
@@ -277,17 +279,17 @@ Jun等（2017）在清醒小鼠中使用两支探针，同时分离出741个推�
 
 Ye等（2025）比较更小、更密集的电极位点对记录和分类的影响。研究在其数据及处理框架中报告密集空间采样带来的尖峰检测及识别收益，并保留电极缩小导致阻抗及噪声增加的工程代价。具体噪声统计见规格表。
 
-论文使用适于密集空间记录的DARTsort，并包含对记录数据进行重采样或模拟不同几何的分析。真实设备记录、模拟降采样比较及算法贡献应分别理解，不能将整体改善完全归因于单个位点尺寸，也不能将结果推广至所有脑区、动物和分类软件。本文核验Figure 1、研究正文及STAR Methods相关内容（Ye et al., 2025, Neuron）。
+论文使用适于密集空间记录的DARTsort，并包含对记录数据进行重采样或模拟不同几何的分析。真实设备记录、模拟降采样比较及算法贡献应分别理解，不能将整体改善完全归因于单个位点尺寸，也不能将结果推广至所有脑区、动物和分类软件。本文核验Figure 1、研究正文及STAR Methods相关内容(Ye et al., 2025, Neuron)。
 
 ### 2026年Quad Base群体行为研究：预印本证据
 
 Chang等（2026）在bioRxiv报告使用两支Quad Base探针进行3,072通道的小鼠记录，研究目标导向舔舐动作序列及超过20个脑区的群体活动。研究使用通道子采样比较标准NP 2.0式配置，报告增加同时通道对发现部分群体动力学结构的价值。
 
-这是截至2026-12-08检索时获得的预印本证据，不标为已通过同行评议的正式论文。3,072是两支探针同时工作的通道总数，不是神经元总数；数据子采样分析也不等同于使用真实标准NP 2.0设备的独立随机对照。本文不将预印本结果作为临床验证或TBF证据准入已通过的结论（Chang et al., 2026, bioRxiv）。
+这是截至2026-12-08检索时获得的预印本证据，不标为已通过同行评议的正式论文。3,072是两支探针同时工作的通道总数，不是神经元总数；数据子采样分析也不等同于使用真实标准NP 2.0设备的独立随机对照。本文不将预印本结果作为临床验证或TBF证据准入已通过的结论(Chang et al., 2026, bioRxiv)。
 
 ### 人体术中研究
 
-Paulk等（2022）报道在人类神经外科术中利用Neuropixels变型，同时获得超过200个良好分离的皮层单单位。研究显示高密度硅探针能够在特定人体术中研究条件下获取神经元群体活动。这不是连续家庭使用、慢性全植入或临床神经假体试验（Paulk et al., 2022, Nat. Neurosci.）。
+Paulk等（2022）报道在人类神经外科术中利用Neuropixels变型，同时获得超过200个良好分离的皮层单单位。研究显示高密度硅探针能够在特定人体术中研究条件下获取神经元群体活动。这不是连续家庭使用、慢性全植入或临床神经假体试验(Paulk et al., 2022, Nat. Neurosci.)。
 
 Chung等的术中安全性病例系列于2025年8月在线发表，2026年1月正式刊载。该研究报告56名连续患者的术中记录情况，保留了记录失败及器件断裂等不良工程结果。
 
@@ -330,9 +332,9 @@ Chung等的术中安全性病例系列于2025年8月在线发表，2026年1月�
 
 本节点未取得所有商业硬件修订的完整技术手册、现行监管标签、人体长期植入材料与安全试验资料。不能依据人体术中使用或研究项目供应状态认定其已获准作为长期临床BCI。具体研究版本、人体研究协议和允许的用途必须独立核验。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Jun et al., 2017, Nature) | James J. Jun et al. Fully integrated silicon probes for high-density recording of neural activity | Nature 551, 232–236 | [DOI](https://doi.org/10.1038/nature24636) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5955206/) | 原始器件与动物研究；正文及图表片段 | 1.0结构、频带、噪声、阻抗及动物记录；不套用至其他修订。 |
 | (Steinmetz et al., 2021, Science) | Nicholas A. Steinmetz et al. Neuropixels 2.0: A miniaturized high-density probe for stable, long-term brain recordings | Science 372(6539), eabf4588 | [DOI](https://doi.org/10.1126/science.abf4588) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8244810/) | 原始器件与慢性动物研究；正文及Methods | 2.0几何、14 bit论文版本、噪声、功耗、长期记录与运动校正。 |

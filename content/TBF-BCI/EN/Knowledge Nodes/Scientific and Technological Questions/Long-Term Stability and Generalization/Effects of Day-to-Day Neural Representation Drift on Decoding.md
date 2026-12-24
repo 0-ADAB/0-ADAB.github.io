@@ -253,9 +253,9 @@ Based on Gallego et al., 2020, Nat Neurosci; Degenhart et al., 2020, Nat Biomed 
 - Can unlabeled drift metrics prospectively identify genuine functional failure with acceptable false-alarm and missed-detection rates?
 - How does task-specific sensitivity to cross-day error determine the actual need for reassessment and adaptation?
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/organization, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Perge et al., 2013, J Neural Eng) | Perge JA, Homer ML, Malik WQ, et al. Intra-day signal instabilities affect decoding performance in an intracortical neural interface system | Journal of Neural Engineering 10(3), 036004 | https://doi.org/10.1088/1741-2560/10/3/036004 | Human recording and functional observation | PubMed abstract and PMC Discussion; intra-day changes and technical/physiological attribution limits |
 | (Gallego et al., 2020, Nat Neurosci) | Gallego JA, Perich MG, Chowdhury RH, Solla SA, Miller LE. Long-term stability of cortical population dynamics underlying consistent behavior | Nature Neuroscience 23, 260–270 | https://doi.org/10.1038/s41593-019-0555-4 | Non-human primate longitudinal neurophysiology | Publisher bibliographic data, PMC abstract, and alignment method; natural movement, not clinical BCI |

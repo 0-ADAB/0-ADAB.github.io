@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Can Offline Decoding Performance Be Translated into Online Control?
-description: Organizing experimental evidence between offline decoding and online closed-loop control in brain–computer interfaces, explaining the feasibility of translation, performance differences, feedback and latency mechanisms, calibration and evaluation conditions, and delimiting the predictive power of offline metrics.
-created: 2026-12-19T06:26:15.744Z
+type: question
+title: "Can Offline Decoding Performance Be Translated into Online Control?"
+description: "Organizing experimental evidence between offline decoding and online closed-loop control in brain–computer interfaces, explaining the feasibility of translation, performance differences, feedback and latency mechanisms, calibration and evaluation conditions, and delimiting the predictive power of offline metrics."
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Can Offline Decoding Performance Be Translated into Online Control?
@@ -285,11 +288,11 @@ The following cannot be given general answers by the evidence verified in this n
 
 These are the answer boundaries of the included evidence, not a statement that the field lacks research.
 
-## References
+## 关键文献与资料
 
 Verification date: 2026-12-07. The table below notes formal abstracts, searchable text excerpts, and full-text sections accessed, respectively. Some PMC or publisher full-text pages were access-restricted; such sources were not marked as fully verified in full text.
 
-| In-text citation | Author/body, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Thompson et al., 2014, J Neural Eng) | Thompson DE et al. (2014). Performance measurement for brain–computer or brain–machine interfaces: a tutorial. | Journal of Neural Engineering, 11(3), 035001. | [DOI](https://doi.org/10.1088/1741-2560/11/3/035001); [PubMed](https://pubmed.ncbi.nlm.nih.gov/24838070/); [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4185283/) | Methodological tutorial | Formal abstract and searchable text excerpts: offline and online evaluation, communication and control-interface metrics; PMC full-text page revisit restricted. |
 | (Chen et al., 2017, PLoS One) | Chen J, Zhang D, Engel AK, Gong Q, Maye A. (2017). Application of a single-flicker online SSVEP BCI for spatial navigation. | PLOS ONE, 12(5), e0178385. | [DOI/full text](https://doi.org/10.1371/journal.pone.0178385) | Original human experimental study | Methods, Results, descriptions related to Tables 1–2, and Figure 4 verified: offline and online navigation performance, correlation, and failure case; online accuracy estimated by target-distance method. |

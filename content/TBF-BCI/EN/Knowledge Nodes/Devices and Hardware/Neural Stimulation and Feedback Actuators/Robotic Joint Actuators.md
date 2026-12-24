@@ -1,12 +1,14 @@
 ---
 publish: true
-aliases:
-  - Robotic joint actuator
-  - Robot joint actuator
-  - 机器人关节驱动器
+type: hardware
 title: Robotic Joint Actuators
 description: Drive components that generate joint torque and motion in robots and rehabilitation exoskeletons, covering motors and transmission, compliance, dynamics, control interfaces, and human-robot interaction safety.
-created: 2026-12-19T06:26:15.290Z
+aliases:
+- Robotic joint actuator
+- Robot joint actuator
+- 机器人关节驱动器
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Robotic Joint Actuators
@@ -240,9 +242,9 @@ Source: (Dalla Gasperina et al., 2021, Front. Robot. AI; Yu et al., 2020, IEEE/A
 
 The consolidated version of IEC 80601-2-78:2019 with its 2024 amendment applies, within its defined scope, to medical robots that physically interact with patients with impaired motor function and support rehabilitation, assessment, compensation, or alleviation. The official public scope also lists exclusions, such as external limb prostheses and electric wheelchairs. This standard cannot be mechanically applied to all industrial or consumer robot joints, nor can actuator rated specs replace whole-machine basic safety and essential performance verification. This node verified only the public scope, did not obtain the full text or specific-device compliance reports, and does not list general safety torque, speed, pressure, or stopping-time limits.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Dalla Gasperina et al., 2021, Front. Robot. AI) | Stefano Dalla Gasperina, Luca Roveda, Alessandra Pedrocchi, Francesco Braghin, Marta Gandolla. Review on Patient-Cooperative Control Strategies for Upper-Limb Rehabilitation Exoskeletons | Frontiers in Robotics and AI 8, 745018 | [DOI](https://doi.org/10.3389/frobt.2021.745018) · [publisher body](https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2021.745018/full) | Specialized review; verified relevant body sections | Control hierarchy, compliance, actuation, and sensing; not proof of a specific joint's performance. |
 | (Yu et al., 2020, IEEE/ASME Trans. Mechatron.) | Shuangyue Yu et al. Quasi-Direct Drive Actuation for a Lightweight Hip Exoskeleton With High Backdrivability and High Bandwidth | IEEE/ASME Transactions on Mechatronics 25(4), 1794–1802 | [DOI](https://doi.org/10.1109/TMECH.2020.2995134) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7971415/) | Original engineering study; verified abstract, institutional record, and body-text snippets | Transmission and back-drive model, QDD prototype, and measured performance; not all curves and conditions fully obtained. |

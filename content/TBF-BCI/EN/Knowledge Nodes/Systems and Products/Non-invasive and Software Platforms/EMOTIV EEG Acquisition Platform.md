@@ -1,8 +1,11 @@
 ---
 publish: true
-title: EMOTIV EEG Acquisition Platform
-description: EMOTIV's wearable EEG acquisition hardware and software system, covering fixed-electrode headsets, configurable electrode caps, the Cortex data-access interface, and recording and brain-computer interface applications.
-created: 2026-12-19T06:26:15.468Z
+type: system
+title: "EMOTIV EEG Acquisition Platform"
+description: "EMOTIV's wearable EEG acquisition hardware and software system, covering fixed-electrode headsets, configurable electrode caps, the Cortex data-access interface, and recording and brain-computer interface applications."
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # EMOTIV EEG Acquisition Platform
@@ -168,11 +171,11 @@ Source: (Duvinage et al., 2013, Biomed Eng Online; EMOTIV, verified 2026, Insigh
 
 It is advisable to record the actual model, firmware, Cortex version and license, connection, output sampling rate and bit depth, channel positions and order, reference, electrode material, contact quality, interpolation flags, event path, physical timing, and export format. Proprietary state metrics require recording model and training configurations. This round did not connect a device, purchase a license, execute a data subscription, download raw data, or independently reproduce experiments.
 
-## References
+## 关键文献与资料
 
 Verification date: 2026-12-07. The verification year of a dynamic document does not equal its publication year.
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (EMOTIV, verified 2026, Homepage) | EMOTIV. Official homepage | Official homepage | [Entry](https://www.emotiv.com/) | Manufacturer material | Product and use statements; not an independent regulatory record |
 | (EMOTIV, verified 2026, Cortex Getting Started) | EMOTIV. Getting Started | Cortex API | [Document](https://emotiv.gitbook.io/cortex-api) | Developer description | Interface licensing and model differences |

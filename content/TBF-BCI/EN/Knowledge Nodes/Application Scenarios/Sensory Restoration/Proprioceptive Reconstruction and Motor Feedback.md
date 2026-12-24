@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Proprioceptive Reconstruction and Motor Feedback
-description: Application requirements, implementation approaches, validating evidence, and translation limits of brain–computer interfaces in providing movement-state information through natural sensory afference, artificial sensory stimulation, or substitute feedback.
-created: 2026-12-19T06:26:15.560Z
+type: application
+title: "Proprioceptive Reconstruction and Motor Feedback"
+description: "Application requirements, implementation approaches, validating evidence, and translation limits of brain–computer interfaces in providing movement-state information through natural sensory afference, artificial sensory stimulation, or substitute feedback."
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Proprioceptive Reconstruction and Motor Feedback
@@ -153,9 +156,9 @@ For exoskeleton and FES approaches, it is recommended that specific protocol rev
 
 For follow-up studies involving humans, it is recommended that participants be clearly informed of the distinction between assistive effects and sustained recovery, avoiding presentation of experimental feedback as complete sensory restoration; informed consent, the user's right to stop control, rules for access to and storage of neural data, and support arrangements after device withdrawal should also be reviewed. What is listed here are review recommendations for this application, not observed ethical incidents.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Proske & Gandevia, 2012, Physiol Rev) | Proske U, Gandevia SC. 2012. The proprioceptive senses: their roles in signaling body shape, body position and movement, and muscle force. | Physiological Reviews, 92(4), 1651–1697 | [DOI](https://doi.org/10.1152/physrev.00048.2011) | Physiology review | Verification scope: journal full-text search excerpts and abstract. Supports definitions, peripheral receptors, and kinesthesia; not clinical BCI efficacy evidence. |
 | (Suminski et al., 2010, J Neurosci) | Suminski AJ, Tkach DC, Fagg AH, Hatsopoulos NG. 2010. Incorporating feedback from multiple sensory modalities enhances brain-machine interface control. | Journal of Neuroscience, 30(50), 16777–16787 | [DOI](https://doi.org/10.1523/JNEUROSCI.3967-10.2010) | Original animal study | Verification scope: PubMed abstract and Figure 1–2 captions. Supports the relationship between exoskeleton movement feedback and task performance; animal study. |

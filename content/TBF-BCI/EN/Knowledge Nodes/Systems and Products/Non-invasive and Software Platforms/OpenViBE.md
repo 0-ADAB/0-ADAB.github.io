@@ -251,11 +251,11 @@ Source: (Dreyer et al., 2023, Sci Data, OV-Scenarios)
 
 For reproduction, it is advisable to record the OpenViBE release number, source commit, operating system and dependencies, actual devices and drivers, scenario XML, plug-in configurations, sampling rate, data-block size, event codes, training data, model parameters, and feedback device. Time-sensitive experiments in particular should additionally measure physical stimulus and output latency. This round did not install the software, execute scenarios, or independently reproduce experiments.
 
-## References
+## 关键文献与资料
 
 Verification date: 2026-12-07. Institutional reports, project registrations, and device-manufacturer documents are used to support public functions and historical records; original studies are used to support specific experimental configurations and results. The verification year of a dynamic page is not its first publication time. Restricted access to the official project website and source repository is noted in the main text.
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Renard et al., 2010, Presence) | Renard Y, Lotte F, Gibert G, Congedo M, Maby E, Delannoy V, Bertrand O, Lécuyer A. OpenViBE: An Open-Source Software Platform to Design, Test, and Use Brain–Computer Interfaces in Real and Virtual Environments | Presence: Teleoperators and Virtual Environments, 19(1), 35–53, 2010 | [DOI](https://doi.org/10.1162/pres.19.1.35); [full text hosted by a university course](https://www.cs.ucf.edu/courses/cap6121/spr16/readings/OpenViBEPaper.pdf) | Original system paper; verified relevant full-text passages and key pages | §4–11, Fig. 1, 7, 9, Table 1; historical architecture, license, online experiments, and computational load; validated by the development team, not a performance guarantee for all current versions |
 | (Lécuyer & Renard, 2009, ERCIM News) | Lécuyer A, Renard Y. OpenViBE: Open-Source Software for Brain-Computer Interfaces | ERCIM News, No. 78, 2009-07-07 | [original team introduction](https://ercim-news.ercim.eu/en78/rd/openvibe-open-source-software-for-brain-computer-interfaces) | Contemporary project introduction by the developers | Joint development and design positioning; not an independent performance study |

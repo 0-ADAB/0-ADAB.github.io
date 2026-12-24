@@ -238,9 +238,9 @@ The evidentiary uncertainty of research treatment, conventional rehabilitation o
 
 This node does not provide individual training prescriptions or device control parameters and does not recommend replacing clinical rehabilitation with unverified home virtual training.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Vourvopoulos et al., 2019, Front Hum Neurosci) | Athanasios Vourvopoulos et al. (2019). Effects of a Brain-Computer Interface With Virtual Reality (VR) [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback\|Neurofeedback]]: A Pilot Study in Chronic Stroke Patients. | Frontiers in Human Neuroscience 13, 210 | [DOI](https://doi.org/10.3389/fnhum.2019.00210); [Publisher full text](https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2019.00210/full) | Human single-group exploratory study | Verified Results, Discussion, and related content in full text; four patients, direct virtual arm feedback, no significant group clinical outcome. |
 | (Nicolelis et al., 2022, Sci Rep) | Miguel A. L. Nicolelis et al. (2022). Training with noninvasive brain–machine interface, tactile feedback, and locomotion to enhance neurological recovery in individuals with complete paraplegia: a randomized pilot study. | Scientific Reports, 2022-11-29 | [DOI](https://doi.org/10.1038/s41598-022-24864-5); [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9709065/) | Human randomized exploratory trial | Verified intervention description and Fig. 2 classification results in public full text; multicomponent intervention, cannot separate VR's independent contribution. |

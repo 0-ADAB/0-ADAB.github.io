@@ -1,13 +1,16 @@
 ---
 publish: true
-aliases:
-  - SUA
-  - Single-unit activity
-  - single-unit activity
-  - single-unit discharge
+type: signal
 title: Single-Unit Activity (SUA)
 description: Describes the extracellular formation, sorting and quality metrics, event representations, and evidence boundaries of single-unit discharges in invasive brain–computer interfaces.
-created: 2026-12-18T18:02:18.727Z
+aliases:
+- SUA
+- Single-unit activity
+- single-unit activity
+- single-unit activity
+- single-unit discharge
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Single-Unit Activity (SUA)
@@ -179,9 +182,9 @@ Cross-day validation should separately evaluate recorded signals, unit identity,
 
 (Buzsáki et al., 2012, Nat Rev Neurosci; Hill et al., 2011, J Neurosci; Magland et al., 2020, eLife; Carmena et al., 2003, PLoS Biol; Chestek et al., 2011, J Neural Eng)
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Buzsáki et al., 2012, Nat Rev Neurosci | Buzsáki, Anastassiou, Koch (2012). The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes. | Nat Rev Neurosci 13:407–420 | https://doi.org/10.1038/nrn3241 | Review | Extracellular currents, potentials, and spike origins; relevant excerpts from open-access main text, point-source equation is a simplified model. |
 | Hill et al., 2011, J Neurosci | Hill, Mehta, Kleinfeld (2011). Quality metrics to accompany spike sorting of extracellular signals. | J Neurosci | https://pmc.ncbi.nlm.nih.gov/articles/PMC3123734/ | Methods research | Waveform checks, refractory period, and contamination estimation, Quality metrics section; open-access main text. |

@@ -1,11 +1,11 @@
 ---
 publish: true
-aliases:
-  - Motor Imagery
-  - MI
-title: Motor Imagery
-description: Motor imagery (MI) is the cognitive process of mentally rehearsing an action without actual muscle contraction; the ERD/ERS it induces in sensorimotor cortex can be decoded as a BCI control signal, but it is limited by individual differences and training costs.
-created: 2026-12-18T18:00:37.937Z
+type: concept
+title: "Motor Imagery"
+description: "Motor imagery (MI) is the cognitive process of mentally rehearsing an action without actual muscle contraction; the ERD/ERS it induces in sensorimotor cortex can be decoded as a BCI control signal, but it is limited by individual differences and training costs."
+aliases: ["Motor Imagery", "MI"]
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Motor Imagery
@@ -114,9 +114,9 @@ Listed stratified by evidence type, distinguishing original observations, method
 - [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Neural Writing and Feedback Technologies/M-111 Visual, Auditory and Tactile Feedback Design|M-111 Visual, Auditory and Tactile Feedback Design]]: the feedback link in MI training and online use.
 - To be built: motor imagery experimental paradigms (methodology node, not yet established in this library); event-related desynchronization/synchronization (ERD/ERS) (signal or methodology node, not yet established in this library; treated here as a conceptual explanation).
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Jeannerod, 1995, Neuropsychologia) | Jeannerod M., 1995, Mental imagery in the motor context | Neuropsychologia, 33(11): 1419–1432 | https://doi.org/10.1016/0028-3932(95)00073-C | Theoretical review (review-style argument by the author himself) | Supports "imagery and execution share representations, are subject to the same kinematic constraints, show similar cortical activation, and have short-term storage of a representation copy"; abstract-level verification only, full text not obtained. |
 | (Pfurtscheller & Lopes da Silva, 1999, Clin Neurophysiol) | Pfurtscheller G. & Lopes da Silva F. H., 1999, Event-related EEG/MEG synchronization and desynchronization: basic principles | Clinical Neurophysiology, 110(11): 1842–1857 | https://doi.org/10.1016/S1388-2457(99)00141-8 | Foundational methodological review | Supports the definition of ERD/ERS, its non-phase-locked nature, band specificity, and coexistence of ERD/ERS; abstract-level verification only, full text not obtained. |

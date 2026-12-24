@@ -152,9 +152,9 @@ The following are questions the evidence of this round cannot answer, not claims
 
 Further answers require original fault test reports for the corresponding device version, complete algorithm validation materials, and clinical use evidence.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/organization, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (FDA, 2021, Implanted BCI Guidance) | FDA. 2021. Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations | Final guidance, 2021-05-20; includes 2023 software guidance addendum | [Official PDF](https://www.fda.gov/media/120362/download) | Regulatory guidance | Verified III.B–C (printed pp. 7–8), III.L (printed pp. 16–21, etc.), and addendum; not experimental results |
 | (FDA, 2023, Device Software Functions) | FDA. 2023. Content of Premarket Submissions for Device Software Functions | Final guidance, June 2023 | [Official page](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/content-premarket-submissions-device-software-functions) | Regulatory guidance | Verified publication page and addendum to the 2021 guidance; unverified detailed clauses not cited |

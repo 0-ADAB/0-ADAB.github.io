@@ -224,9 +224,9 @@ Implicit neural input does not represent authorization for every machine decisio
 
 The above are application-design and ethical-governance requirements, not verified infringement incidents or legal-compliance conclusions about specific systems.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Prinzel et al., 2003, Hum Factors) | Prinzel LJ III, Freeman FG, Scerbo MW, Mikulka PJ & Pope AT (2003). Effects of a psychophysiological system for adaptive automation on performance, workload, and the event-related potential P300 component. | Human Factors, 45(4), 601–613 (PubMed bibliography). | [10.1518/hfes.45.4.601.27092](https://doi.org/10.1518/hfes.45.4.601.27092) | Human controlled experiment on adaptive automation | Verified PubMed, SAGE abstract, and NASA NTRS record; supports paired/random switching and qualitative performance results; full sample and effect sizes unavailable; publisher's last page shows 614, slightly differing from the PubMed bibliography. |
 | (Ferrez & Millán, 2008, IEEE TBME) | Ferrez PW & Millán JDR (2008). Error-related EEG potentials generated during simulated brain-computer interaction. | IEEE Transactions on Biomedical Engineering, 55(3), 923–929. | [10.1109/TBME.2007.908083](https://doi.org/10.1109/TBME.2007.908083) | Human error-related potential experiment | Verified PubMed and Idiap institutional repository full abstract; supports five volunteers and correct/error single-trial recognition rates; not general asynchronous error-correction or field safety evidence. |

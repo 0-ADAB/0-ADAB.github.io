@@ -1,11 +1,13 @@
 ---
 publish: true
-aliases:
-  - Functional electrical stimulation electrodes and stimulators
-  - FES electrodes and stimulator
+type: hardware
 title: FES Stimulation Electrodes and Stimulators
 description: Peripheral neuromuscular electrodes and pulse generators for functional electrical stimulation, covering output mechanisms, loads, control interfaces, closed-loop evidence, and safety limits.
-created: 2026-12-19T06:26:15.273Z
+aliases:
+- Functional electrical stimulation electrodes and stimulators
+- FES electrodes and stimulator
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # FES Stimulation Electrodes and Stimulators
@@ -152,9 +154,9 @@ The FDA guidance lists contraindications, warnings, and precautions for powered 
 
 IEC 60601-2-10 Edition 2.2 (January 2023) addresses safety and essential performance of nerve and muscle stimulators within its defined scope. The FDA consensus standards database provides recognition information for that edition. This node only verified public scope and version and did not obtain the standard full text, so it does not list acceptance limits for current, energy, leakage, or protection tests (FDA, accessed 2026, IEC 60601-2-10 Recognition).
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Marquez-Chin & Popovic, 2020, Biomed. Eng. Online) | Cesar Marquez-Chin, Milos R. Popovic. Functional electrical stimulation therapy for restoration of motor function after spinal cord injury and stroke: a review | BioMedical Engineering OnLine 19, 34 | [DOI](https://doi.org/10.1186/s12938-020-00773-4) | Professional review; relevant body verified | Stimulation mechanism, waveform, tissue interface, function, fatigue; not individual prescription. |
 | (Popović, 2014, J. Electromyogr. Kinesiol.) | Dejan B. Popović. Advances in functional electrical stimulation (FES) | Journal of Electromyography and Kinesiology, 2014 | [DOI](https://doi.org/10.1016/j.jelekin.2014.09.008) | Review; abstract and publisher snippets verified | Surface and implanted electrodes, function assist and neuroprosthesis. |

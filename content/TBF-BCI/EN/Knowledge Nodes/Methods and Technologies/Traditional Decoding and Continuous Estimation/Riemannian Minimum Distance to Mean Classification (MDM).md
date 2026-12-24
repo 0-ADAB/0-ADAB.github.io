@@ -1,14 +1,16 @@
 ---
 publish: true
+type: method
+title: "Riemannian Minimum Distance to Mean Classification (MDM)"
+description: "A supervised classification method that represents neural signals as symmetric positive-definite matrices, uses class Riemannian means as prototypes, and classifies by affine-invariant Riemannian distance."
 aliases:
   - Riemannian mean minimum distance classification
   - Minimum Distance to Mean
   - Minimum Distance to Riemannian Mean
   - MDM
   - MDRM
-title: Riemannian Minimum Distance to Mean Classification (MDM)
-description: A supervised classification method that represents neural signals as symmetric positive-definite matrices, uses class Riemannian means as prototypes, and classifies by affine-invariant Riemannian distance.
-created: 2026-12-18T18:06:35.246Z
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Riemannian Minimum Distance to Mean Classification (MDM)
@@ -359,9 +361,9 @@ Sources: Barachant et al. (2012, IEEE TBME, §§II–VI); pyRiemann Contributors
 
 The evidence included in this node supports the technical feasibility of specific EEG classification tasks; it is insufficient on its own to prove long-term independent use, clinical functional improvement, or stable performance in arbitrary cross-domain scenarios.
 
-## References
+## 关键文献与资料
 
-| Cited in text | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Barachant et al., 2012, IEEE TBME) | Barachant A, Bonnet S, Congedo M, Jutten C. 2012. Multiclass Brain-Computer Interface Classification by Riemannian Geometry | IEEE Trans Biomed Eng, 59(4), 920–928; published online in 2011 | [DOI](https://doi.org/10.1109/TBME.2011.2172210); [PubMed](https://pubmed.ncbi.nlm.nih.gov/22010143/); [HAL v1](https://hal.science/hal-00681328v1/document#page=2) | Original method and experimental study | Verified the abstract and the text of §§II–VI, Algorithm 1, and Table I in the archive; PDF screenshots were restricted; supports the MDRM principle and the specific motor-imagery experiments |
 | (BCI Competition IV Organizers, 2008, Data sets 2a) | BCI Competition IV Organizers. 2008. BCI Competition IV: Data sets 2a | Official competition webpage; Data sets section | [Official entry](https://www.bbci.de/competition/iv/index.html) | Official dataset materials | Verified channels, sampling rate, tasks, number of subjects, and data provider; does not support measured classification performance |

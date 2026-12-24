@@ -221,11 +221,11 @@ Photodetectors can sample quickly, but sensor binding/unbinding kinetics, cellul
 - **Methods tools:** pyPhotometry, pMAT, PASTa, FiPhoPHA.
 - **Candidates the user has previously made nodes for:** [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/Serotonin|Serotonin]], functional magnetic resonance imaging, Neuropixels electrode; only add wikilinks after verifying the actual file paths and publication status.
 
-## References
+## 关键文献与资料
 
 **Arrangement rule:** The main text uses an author–year system of the form `(Author et al., Year, Journal abbreviation)`, retaining both surnames for two-author papers and connecting multiple papers with semicolons; the table below uses verified formal paper DOIs and states **the source type, the conclusions its evidence can support, and the limits that should not be crossed**. Original papers, method comparisons, reviews, commentaries, and software protocols must not substitute for one another or be counted twice as independent validation.
 
-| In-text citation | Authors, year, and paper title | Journal information | DOI / permanent link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Adelsberger et al., 2005, Nat Neurosci) | Adelsberger H, Garaschuk O, Konnerth A. Cortical calcium waves in resting newborn mice. | Nat Neurosci 8:988–990 (2005) | [DOI](https://doi.org/10.1038/nn1502) | Original method / newborn mouse study | An early in vivo optical-fiber calcium-signal observation; targeted at newborn mouse cortex and cannot be regarded as validation of broad use in adult animals. |
 | (Chen et al., 2013, Nature) | Chen TW, Wardill TJ, Sun Y, et al. Ultrasensitive fluorescent proteins for imaging neuronal activity. | Nature 499:295–300 (2013) | [DOI](https://doi.org/10.1038/nature12354) | Original sensor study / GCaMP6 | Improved sensitivity and kinetics of calcium indicators; calcium signals are not ground truth for neuronal firing. |

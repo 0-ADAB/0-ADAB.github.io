@@ -303,6 +303,6 @@ The absence of corresponding materials from the knowledge base does not mean tha
 
 All of the above are candidate dependencies awaiting verification; the actual node texts and review status have not yet been confirmed. Directions for further reading: R-14, R-16 through R-21, R-22 through R-30, R-33 through R-37; P-09, P-10, P-11, P-12. Candidate navigation entries N/H2 and N/E06.
 
-## References
+## 关键文献与资料
 
 Editorial basis: BCI Knowledge Base Content Development Master Blueprint v1.0, R-38 and related candidate nodes; Three-Stage Knowledge Organization Principles v1.0; Topic Review Template v0.1; Knowledge Curation Agent Prompt v1.0. The above materials are used only to determine the topic scope, candidate objects, and editorial standards, and do not constitute evidence for industry, market, product, regulatory, or economic evaluation. Reviewed Foundation main texts, primary research, formal product and regulatory materials, and cost sources have not been obtained; consequently, no scientific citations or reference list are generated at present.

@@ -1,8 +1,11 @@
 ---
 publish: true
-title: History of Brain-Computer Interfaces and Evolution of Key Paradigms
-description: Traces, by paradigm succession, the four-stage evolution of brain-computer interfaces from the 1973 introduction of the concept to high-bandwidth decoding and closed loops, and explains the basis for the periodization and its interpretive limits.
-created: 2026-12-18T17:59:46.976Z
+type: concept
+title: "History of Brain-Computer Interfaces and Evolution of Key Paradigms"
+description: "Traces, by paradigm succession, the four-stage evolution of brain-computer interfaces from the 1973 introduction of the concept to high-bandwidth decoding and closed loops, and explains the basis for the periodization and its interpretive limits."
+aliases: []
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # History of Brain-Computer Interfaces and Evolution of Key Paradigms
@@ -65,9 +68,9 @@ The third limitation is extrapolation: the performance figures of the fourth sta
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Imagery|Motor Imagery]]: The main contemporary continuation of the first stage's endogenous modulation paradigm.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Synchronous and Asynchronous BCI Control Modes|Synchronous and Asynchronous BCI Control Modes]]: The control-timing issue on which the fourth stage's self-paced conversation depends.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/Institution, Year, and Title | Journal/Publication Information | DOI/Permanent Link | Source Type | Main Support and Limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Vidal, 1973, Annu Rev Biophys Bioeng) | Vidal JJ. Toward direct brain-computer communication | Annu Rev Biophys Bioeng, 1973, 2: 157–180 | 10.1146/annurev.bb.02.060173.001105 | Original paper (concept proposal) | Supports the problem formulation of direct brain–computer communication and the visual evoked potential cursor demonstration; verification covered volume, issue, pages, and publication year, and experimental parameters were not checked item by item |
 | (Pfurtscheller & Aranibar, 1977, Electroencephalogr Clin Neurophysiol) | Pfurtscheller G, Aranibar A. Event-related cortical desynchronization detected by power measurements of scalp EEG | Electroencephalogr Clin Neurophysiol, 1977, 42(6): 817–826 | 10.1016/0013-4694(77)90235-8 | Original paper (methodological foundation) | Supports the power measurement method for ERD; volume, issue, and pages were verified via PubMed esummary, and key points of the abstract were not checked sentence by sentence |

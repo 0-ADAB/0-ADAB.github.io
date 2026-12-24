@@ -256,10 +256,10 @@ Cross-laboratory reports of abnormal cortical firing in certain GCaMP6 mouse lin
 - **Molecular and cellular candidates**: calcium ions, GCaMP, AMPA receptors, NMDA receptors, voltage-gated calcium channels, calmodulin, action potentials, synaptic plasticity, dendritic spines.
 - **Network and application candidates**: place cells, boundary cells, hippocampal spatial coding, central executive network, functional MRI.
 
-## References
+## 关键文献与资料
 
 **Notes on the literature table:** The main text uses `(author et al., year, journal abbreviation)`; for two authors both surnames are kept, for a single author only the surname. Each row corresponds one-to-one to an author–year citation in the main text and is organized by **official journal volume/issue year**; studies published online in 2025 but assigned to a 2026 volume are marked separately in the journal column to avoid year confusion. Types strictly distinguish original experiments, computational analyses, data resources, and methods reviews.
-| In-text citation | Authors, year, and paper title | Journal and volume/pages | DOI/permalink | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Tsien, 1980, Biochemistry) | Tsien RY (1980). New calcium indicators and buffers with high selectivity against magnesium and protons: design, synthesis, and properties of prototype structures. | Biochemistry 19(11):2396–2404 | [DOI Original entry](https://doi.org/10.1021/bi00552a018) | Original chemical method study | Early framework for Ca²⁺-selective probes/buffers; probe binding properties do not mean no calibration is needed in living cells. |
 | (Grynkiewicz et al., 1985, J Biol Chem) | Grynkiewicz G, Poenie M, Tsien RY (1985). A new generation of Ca2+ indicators with greatly improved fluorescence properties. | J Biol Chem 260(6):3440–3450 | [DOI Original entry](https://doi.org/10.1016/S0021-9258\(19\)83641-4) | Original indicator development | Basis of Fura-class dyes/ratiometric fluorescence measurement; spectra, pH, and calcium calibration must be considered. |

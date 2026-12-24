@@ -192,9 +192,9 @@ FDA 510(k) 文件提供指定用途下的器械评价依据，而非长期神经
 
 公开复现入口：[nbme2025 分析代码](https://github.com/precision-neuroscience/nbme2025)，由 Hettick 等正式论文的代码可用性声明列出，涉及神经数据处理、可视化和模型训练。本轮未运行代码或独立复现结果；亦未获得商业器械全套设计文件、所有人体原始记录和临床操作协议。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (FDA, 2025, K242618) | FDA. Layer 7-T — 510(k) K242618. | 2025-03-30 决定；510(k) summary | [数据库](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K242618)；[原始文件](https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242618.pdf) | 正式监管文件；决定函及摘要相关页 | 许可范围、器械分类、结构、使用约束；核验 PDF 第 1、5、6、9 页相关文字及部分页面图像 |
 | (Hettick et al., 2026, Nat Biomed Eng) | Hettick M, Ho E et al. Minimally invasive implantation of scalable high-density cortical microelectrode arrays for multimodal neural decoding and stimulation. | Nat Biomed Eng 10, 1206–1221 (2026)；2025-10-02 在线发表 | [10.1038/s41551-025-01501-w](https://doi.org/10.1038/s41551-025-01501-w)；[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13278958/) | 原始工程、动物及人体试点研究；摘要、图注及公开正文片段 | 阵列架构、递送、组织学、五人试点及代码声明；存在开发方利益关系，未全面核验全文 |

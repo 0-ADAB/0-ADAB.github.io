@@ -210,11 +210,11 @@ Inference should be divided into four levels: **regional activation/correlation*
 - **Scientific question candidates:** how working memory is maintained, how cognitive control changes with task switching, how the brain selects actions (a template was provided previously), how the basal ganglia participate in action selection and inhibition (a template was provided previously), how emotion influences decision-making, how social context changes goal selection.
 - **Method and reasoning candidates:** Stroop paradigm, AX-CPT, response inhibition tasks, single-unit recording, iEEG/ECoG, TMS, network lesion mapping, representational similarity analysis, cross-temporal decoding, neural population geometry, reproducibility.
 
-## References
+## 关键文献与资料
 
 Literature uses the **in-text author–year–journal-abbreviation** form (e.g., `(Miller & Cohen, 2001, Annu Rev Neurosci)`), with three or more authors abbreviated as `et al.` and multiple works combined with semicolons. The table is arranged roughly in chronological order of when the evidence appeared, and marks the material type, main support, and limitations. **Reviews, models, primary recordings, lesions, and interventions are not treated as equivalent levels of evidence.**
 
-| In-text citation | Authors and full paper title | Journal/publication information | DOI/permanent link | Material type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Fuster & Alexander, 1971, Science) | Fuster JM; Alexander GE. _Neuron activity related to short-term memory_ | Science 173:652–654 (1971) | [DOI](https://doi.org/10.1126/science.173.3997.652) | Original single-unit recording | Early evidence of persistent activity during the monkey delay-response period; correlated firing is not by itself causal proof |
 | (Gratton et al., 1992, J Exp Psychol Gen) | Gratton G; Coles MGH; Donchin E. _Optimizing the use of information: Strategic control of activation of responses_ | J Exp Psychol Gen 121:480–506 (1992) | [DOI](https://doi.org/10.1037/0096-3445.121.4.480) | Original behavioral experiment | Proposed that previous-trial and task strategy affect conflict performance; cannot uniquely localize a brain-region mechanism from this |

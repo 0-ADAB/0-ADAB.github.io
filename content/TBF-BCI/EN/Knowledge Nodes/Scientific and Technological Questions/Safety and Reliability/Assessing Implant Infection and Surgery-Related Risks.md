@@ -232,9 +232,9 @@ The following are questions that the evidence of this round cannot yet adequatel
 - What are the outcomes of infection retention, explantation, and reimplantation for different devices, and how should functional recovery and caregiving burden be evaluated?
 - Which preventive measures have direct, independent, and reproducible clinical validation in BCI-specific populations?
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/organization, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Rubin et al., 2023, Neurology) | Rubin DB, Ajiboye AB, Barefoot L, et al. Interim Safety Profile From the Feasibility Study of the BrainGate Neural Interface System | Neurology 100(11), e1177–e1192 | https://doi.org/10.1212/WNL.0000000000201707 | Original human feasibility study | [Public full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC10074470/), Methods, Results, Discussion; 14 participants, not representative of all BCI |
 | (Mitchell et al., 2023, JAMA Neurol) | Mitchell P, et al. Assessment of Safety of a Fully Implanted Endovascular Brain-Computer Interface for Severe Paralysis in 4 Patients: The Stentrode With Thought-Controlled Digital Switch (SWITCH) Study | JAMA Neurology, 2023; PMID 36622685 | https://jamanetwork.com/journals/jamaneurology/fullarticle/2799839 | Original human feasibility study | Body text and Table 2; 4 implanted participants with 12-month follow-up, no cross-architecture comparison; erratum PMID 36972039 pending recheck |

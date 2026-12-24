@@ -179,11 +179,11 @@ This node mainly discusses mammalian sensory-guided or goal-directed actions and
 
 **Candidate methods and evidence:** Stop-signal task, optogenetics, deep brain stimulation, in vivo single-neuron recording, calcium imaging, evidence-accumulation models, reinforcement learning, causal inference, reproducibility.
 
-## References
+## 关键文献与资料
 
 The following use confirmed **author–year–journal abbreviation** as in-text citation keys; all DOIs point to the formally published versions. The nature of the sources is explicitly distinguished as original research, theoretical model, review, or methodological consensus; "support and limitations" records how far one can reasonably infer, and not all papers should be treated as independent replications of equal strength on the same question.
 
-| In-text citation | Authors, year, and paper title | Journal, volume/pages | DOI / permanent link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Logan & Cowan, 1984, Psychol Rev) | Logan, G. D.; Cowan, W. B. (1984). _On the ability to inhibit thought and action: A theory of an act of control._ | Psychol Rev 91(3):295–327 | [DOI](https://doi.org/10.1037/0033-295X.91.3.295) | Theoretical / behavioral model | Proposes a race model of stopping and execution; not neural-mechanism evidence for the basal ganglia |
 | (Albin et al., 1989, Trends Neurosci) | Albin, R. L.; Young, A. B.; Penney, J. B. (1989). _The functional anatomy of basal ganglia disorders._ | Trends Neurosci 12(10):366–375 | [DOI](https://doi.org/10.1016/0166-2236\(89\)90074-X) | Classic model / review | Proposes the direct/indirect pathway framework of disease; not a cell-by-cell empirical law |

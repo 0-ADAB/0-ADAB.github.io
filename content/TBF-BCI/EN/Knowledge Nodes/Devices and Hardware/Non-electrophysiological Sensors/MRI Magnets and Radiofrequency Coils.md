@@ -1,11 +1,13 @@
 ---
 publish: true
+type: hardware
+title: "MRI Magnets and Radiofrequency Coils"
+description: "Physical structure, measurement principles, performance metrics, and brain–computer interface boundaries of the main magnet and radiofrequency transmit/receive coils of magnetic resonance imaging."
 aliases:
   - MRI magnets and radiofrequency coils
   - MRI 主磁体与 RF 线圈
-title: MRI Magnets and Radiofrequency Coils
-description: Physical structure, measurement principles, performance metrics, and brain–computer interface boundaries of the main magnet and radiofrequency transmit/receive coils of magnetic resonance imaging.
-created: 2026-12-19T06:26:15.324Z
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # MRI Magnets and Radiofrequency Coils
@@ -163,9 +165,9 @@ IEC 60601-2-33:2022 is the particular standard for basic safety and essential pe
 
 This node verifies only the standard's public description; the full standard text was not obtained, so specific SAR limits, operating-mode criteria, or acceptance test procedures are not listed, nor is any specific magnet, RF coil, or research accessory judged to comply with the standard on that basis.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Moser et al., 2009, Eur. J. Nucl. Med. Mol. Imaging) | Ewald Moser, Andreas Stadlbauer, Christian Windischberger, Harald H. Quick, Mark E. Ladd. Magnetic resonance imaging methodology | European Journal of Nuclear Medicine and Molecular Imaging, 36, 30–41; published online 2008 | [DOI](https://doi.org/10.1007/s00259-008-0938-3) | Methodology review; relevant webpage text verified | Hardware sections and Fig. 1; supports three magnet types and hardware responsibilities; its historical market description is not adopted as a current market conclusion. The publication page also lists a corrigendum whose full text was not verified. |
 | (Gruber et al., 2018, J. Magn. Reson. Imaging) | Bernhard Gruber et al. RF coils: A practical guide for nonphysicists | Journal of Magnetic Resonance Imaging, 2018 | [DOI](https://doi.org/10.1002/jmri.26187) | RF hardware review; relevant publisher webpage text verified | Transmit/receive, resonance matching, coil structures, decoupling, SNR, and high-field limits; not proof of specific model specifications. |

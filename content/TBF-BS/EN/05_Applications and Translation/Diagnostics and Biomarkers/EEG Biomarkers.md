@@ -240,11 +240,11 @@ For highly sensitive medical decisions such as coma and disorders of consciousne
 - **Diseases and problems:** Epilepsy, nonconvulsive status epilepticus, disorders of consciousness, hypoxic brain injury, Alzheimer's disease, dementia with Lewy bodies, mild cognitive impairment, ADHD, depression, and psychotic disorders.
 - **Evidence and ethics:** Sensitivity and specificity, positive predictive value, spectrum bias, inter-device drift, reproducibility, clinical utility, neural data privacy, trustworthiness of medical AI.
 
-## References
+## 关键文献与资料
 
 Note: The text uses `(Author et al., Year, Journal abbreviation)`; two critical-care consensus papers by the same authors in the same year are distinguished as `2015a` and `2015b`, and institutional sources use the institution name. The table lists the full title, original DOI or official permanent entry, source category, supported conclusions, and limitations. **Online verification cutoff: 2026-10-17.** Some standards and recommendations have multiple journal publication versions (e.g., the IFCN/ILAE 2023 routine EEG standard); this table counts only one bibliographic entry per guideline to avoid mistakenly treating it as multiple independent replications.
 
-| In-text citation | Authors, year, and full title | Journal/institution and volume-pages | DOI/permanent link | Nature of source | Main support and evidence limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (FDA-NIH, 2025, BEST) | US Food and Drug Administration / NIH. About Biomarkers and Qualification; BEST (Biomarkers, EndpointS, and other Tools) glossary. | FDA / NIH official biomarker definition and classification page (webpage verified 2026-10-17) | [Original/Official entry](https://www.fda.gov/drugs/biomarker-qualification-program/about-biomarkers-and-qualification) | Regulatory terminology resource | Introduces distinctions among diagnostic, predictive, prognostic, monitoring, and pharmacodynamic/response uses; the definition is not proof of approval for any specific EEG indicator. |
 | (Peltola et al., 2023, Epilepsia) | Peltola ME et al. Routine and sleep EEG: minimum recording standards of the International Federation of Clinical Neurophysiology and the International League Against Epilepsy. | Epilepsia. 2023;64(3):602–618. | [Original/Official entry](https://doi.org/10.1111/epi.17448) | IFCN/ILAE standard and systematic review | Minimum requirements for routine and sleep EEG acquisition; some evidence is low or moderate, combined with expert consensus. |

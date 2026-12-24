@@ -286,9 +286,9 @@ IEC 80601-2-78:2019 and its 2024 amendment concern basic safety and essential pe
 
 FDA K200574 is a US substantial equivalence record for a specific historical version, not permission for a BCI combined system, nor equivalent to permission in other countries, all current indications, or suitability for every patient. This article does not provide individualized training or advice on self-using medical exoskeletons.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Cha et al., 2025, Ann. Rehabil. Med.) | Jun Min Cha, Juntaek Hong, Jehyun Yoo, Dong-Wook Rha. Wearable Robots for Rehabilitation and Assistance of Gait: A Narrative Review | Annals of Rehabilitation Medicine 49(4), 187–195 | [DOI](https://doi.org/10.5535/arm.250093) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12411867/) | Narrative review; abstract and body snippets | Rigid and soft devices, rehabilitation and assistance uses, translation limits; not systematic efficacy evaluation. |
 | (Shahid et al., 2018, Biomimetics) | Talha Shahid, Darwin Gouwanda, Surya G. Nurzaman, Alpha A. Gopalai. Moving toward Soft Robotics: A Decade Review of the Design of Hand Exoskeletons | Biomimetics 3(3), 17 | [DOI](https://doi.org/10.3390/biomimetics3030017) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6352684/) | Technical review; abstract and actuation section | 45 hand exoskeleton designs, pneumatic and cable transmission; not model specifications. |

@@ -1,8 +1,11 @@
 ---
 publish: true
-title: What Are the Photosensitivity Risks and Usage Restrictions of Visual Evoked Paradigms?
-description: Organizes research on photosensitive seizure risk, stimulation parameters and individual susceptibility, display content restrictions, clinical screening, and visual fatigue in visually evoked brain–computer interfaces, distinguishing the evidence boundaries of risk reduction, usage tolerability, and actual safety validation.
-created: 2026-12-19T06:26:15.778Z
+type: question
+title: "What Are the Photosensitivity Risks and Usage Restrictions of Visual Evoked Paradigms?"
+description: "Organizes research on photosensitive seizure risk, stimulation parameters and individual susceptibility, display content restrictions, clinical screening, and visual fatigue in visually evoked brain–computer interfaces, distinguishing the evidence boundaries of risk reduction, usage tolerability, and actual safety validation."
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # What Are the Photosensitivity Risks and Usage Restrictions of Visual Evoked Paradigms?
@@ -190,9 +193,9 @@ The following are questions this round's evidence cannot adequately answer; they
 - Can methods that improve visual comfort simultaneously reduce PPR or clinical seizure risk at equivalent task utility?
 - Which adverse-event records and long-term use evaluations can support continuous-use restrictions and resumption conditions for specific patient groups?
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/organization, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Fisher et al., 2022, Epilepsia) | Fisher RS, Acharya JN, Baumer FM, et al. Visually sensitive seizures: An updated review by the Epilepsy Foundation | Epilepsia, 63(4), 739–768 | [DOI](https://doi.org/10.1111/epi.17175) | Non-systematic clinical review | PubMed abstract and bibliographic information; PPR vs clinical seizure distinction, risk factors; not a BCI seizure-rate study |
 | (Fisher et al., 2026, Epilepsia) | Fisher RS, Wilkins A, Takahashi Y, et al. Visually-provoked seizures: Consensus of the Epilepsy Foundation Working Group | Epilepsia, 67(2), 565–581; published online 2025-11-24 | [DOI](https://doi.org/10.1111/epi.18702) | Expert consensus | PubMed and publisher abstracts; clinical assessment and media risk-reduction recommendations; no formal systematic review |

@@ -1,8 +1,12 @@
 ---
 publish: true
-title: Clinical Trial Design and Clinical Outcome Assessment (RCT/Single-Case/Scales/FM/GRASSP-SCIM)
+type: method
+title: "Clinical Trial Design and Clinical Outcome Assessment (RCT/Single-Case/Scales/FM/GRASSP-SCIM)"
 description: "The clinical effectiveness of BCI cannot be inferred from decoding accuracy: it must be demonstrated through a design matched to the question (RCT, single-case, crossover), a calculable sample size, feasible controls and blinding, and a hierarchical set of outcome scales; existing BCI trials are generally weak on all four."
-created: 2026-12-19T06:26:14.909Z
+aliases: []
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
+source: "⟲ Topic corresponds to Brain Science Forest (2026-12-07 second-stage verification record; determinations and candidates see Help Documentation/Stage-2 ⟲ Overlap Verification Ledger.md; this page was substantiated by DeepSeek-V4.1-Flash without replacing the main text)"
 ---
 
 # Clinical Trial Design and Clinical Outcome Assessment (RCT/Single-Case/Scales/FM/GRASSP-SCIM)
@@ -135,7 +139,7 @@ GRASSP version 1 contains five subscales — strength, dorsal sensation, palmar 
 
 The spinal cord injury population has three particularities. First, the participant pool is small: eligible candidates with cervical injury, especially complete injury, are limited, so multicenter recruitment is the norm. Second, recovery potential is limited: spontaneous recovery plateaus around 6 months after injury, and the GRASSP MCID is anchored precisely on patients' global self-rated change at this time point (Kalsi-Ryan et al., 2022, J Neurotrauma), so baseline window and follow-up timing must align with the natural recovery curve; otherwise the intervention effect cannot be separated from natural recovery. Third, autonomic dysfunction: injuries above T6 are prone to orthostatic hypotension and orthostatic intolerance, with symptoms including dizziness, blurred vision, and even syncope (Wecht et al., 2018, Auton Neurosci), while prehension performance and SCIM mobility items both require maintaining a seated posture for relatively long periods. Implementation should record pre-test blood pressure and posture, allow completion in separate sessions, and state whether head-mounted devices and cables limit upper-limb movement and affect scoring. The literature in this section was verified on December 7, 2026.
 
-## References
+## 关键文献与资料
 
 | Section | In-text citation | Authors/Institution, year, and title | Journal/Publication information | DOI/Stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

@@ -132,7 +132,7 @@ P300 拼写器是朴素贝叶斯出现最多的场景，但方式与直觉不同
 
 在运动想象与事件相关电位（event-related potential, ERP）分类中它通常不是首选，线性判别分析与支持向量机仍是主流基准 (Lotte et al., 2007, J Neural Eng; Lotte et al., 2018, J Neural Eng)。可核到的系统性对照不多：一项感觉运动节律 BCI 研究报告离线仿真中随机森林比正则化 LDA 高约 3 个百分点，首次证明可在线运行，且性能在很宽参数范围内恒定 (Steyrl et al., 2016, Biomed Tech)；另一项单试次研究用它解码默读与出声言语，六类任务中默读准确率为 67±9%、出声为 75±7% (Tottrup et al., 2019, IEEE Int Conf Rehabil Robot)。现有检索范围内（PubMed 与 Crossref，检索词为 random forest 与 EEG、P300、motor imagery、brain-computer interface 的组合）未见覆盖多数据集、多分类器的系统性对照，故不宜给出跨研究的平均增益。
 
-## 参考资料
+## 关键文献与资料
 
 | 归属小节 | 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
 | --- | --- | --- | --- | --- | --- | --- |

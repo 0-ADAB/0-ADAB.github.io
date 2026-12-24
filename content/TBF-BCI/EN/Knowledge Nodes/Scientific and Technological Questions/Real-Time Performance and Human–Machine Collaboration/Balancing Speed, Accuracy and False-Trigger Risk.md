@@ -211,9 +211,9 @@ The following questions cannot yet be answered by the evidence verified in this 
 
 The above nodes have been delivered in earlier tasks and are currently cited as plain text.
 
-## References
+## 关键文献与资料
 
-| Main-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Thompson et al., 2014, J Neural Eng) | Thompson DE, Quitadamo LR, Mainardi L, et al. 2014. Performance measurement for brain–computer or brain–machine interfaces: a tutorial. | Journal of Neural Engineering, 11(3):035001. | [DOI](https://doi.org/10.1088/1741-2560/11/3/035001) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4185283/) | Expert consensus-style methodological tutorial | Verified publisher and PMC indexed abstracts and paragraphs on utility and idle performance; direct access to PMC was restricted; not a mandatory safety standard. |
 | (Han et al., 2020, Electronics) | Han CH, Müller KR, Hwang HJ. 2020. Brain-Switches for Asynchronous Brain–Computer Interfaces: A [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Systematic Review\|Systematic Review]]. | Electronics, 9(3):422. | [DOI](https://doi.org/10.3390/electronics9030422) · [Full text](https://www.mdpi.com/2079-9292/9/3/422) | Systematic review | Verified relevant content in Introduction and Methods; covers 2000–2019; supports two-stage gating and evaluation definitions. |

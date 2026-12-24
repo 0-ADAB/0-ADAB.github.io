@@ -1,13 +1,15 @@
 ---
 publish: true
+type: system
+title: "BrainGate BCI Research System"
+description: "The identity, version-by-version architecture, neural decoding and device control, functional validation, home use, and long-term safety and reliability evidence of the BrainGate and BrainGate2 human intracortical brain–computer interface research systems."
 aliases:
-  - BrainGate
-  - BrainGate2
-  - BrainGate Neural Interface System
-  - BrainGate2 Neural Interface System
-title: BrainGate BCI Research System
-description: The identity, version-by-version architecture, neural decoding and device control, functional validation, home use, and long-term safety and reliability evidence of the BrainGate and BrainGate2 human intracortical brain–computer interface research systems.
-created: 2026-12-19T06:26:15.343Z
+  - "BrainGate"
+  - "BrainGate2"
+  - "BrainGate Neural Interface System"
+  - "BrainGate2 Neural Interface System"
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # BrainGate BCI Research System
@@ -317,9 +319,9 @@ Source: (Willett et al., 2021, Nature; Willett et al., 2021, Dryad; Willett et a
 
 This node prioritizes published representative evidence and does not seek to exhaust all BrainGate papers, algorithm iterations, or preprints. Preprints such as Brain2voice 2.0 in 2026 were not included as evidence of completed clinical functionality.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (BrainGate, undated, Clinical Trials) | BrainGate. Clinical Trials. | Research team official website; verified 2026-12-07 | [Official research page](https://www.braingate.org/clinical-trials/) | Formal research-institution description; web text | BrainGate2 system identity, feasibility goals, and participating institutions; not marketing authorization or an effectiveness report |
 | (UC Davis, 2026, BrainGate2 recruitment record) | University of California, Davis. BrainGate2: Feasibility Study of an Intracortical Neural Interface System for Persons With Tetraplegia. | NCT00912041; page marked updated May 2026 | [UC Davis recruitment record](https://clinicaltrials.ucdavis.edu/trial/NCT00912041); [registry entry](https://clinicaltrials.gov/study/NCT00912041) | Institutional clinical recruitment record; web text | Summary, Eligibility, Details: purpose, plan, and recruitment status; complete historical versions of registry platform not verified |

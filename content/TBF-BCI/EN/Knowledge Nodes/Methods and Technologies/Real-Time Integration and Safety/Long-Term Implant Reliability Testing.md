@@ -314,9 +314,9 @@ To be supplemented: the actual configuration and risk-relevant endpoints of the 
 
 Implanted Device Packaging and Hermeticity Testing; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Biocompatibility Evaluation Methods|Biocompatibility Evaluation Methods]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Intracortical Extracellular Electrical Recording|Intracortical Extracellular Electrical Recording]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Neural Writing and Feedback Technologies/Intracortical Microstimulation (ICMS)|Intracortical Microstimulation (ICMS)]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Electrical Stimulation Safety Testing|Electrical Stimulation Safety Testing]]; Fault Detection and Degraded Control; Adverse Events and Risk–Benefit Assessment. Archives and backlinks have not been checked.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year and title | Journal / release information | DOI / stable link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Sponheim et al., 2021, J Neural Eng) | Sponheim C et al. Longevity and reliability of chronic unit recordings using the Utah, intracortical multi-electrode arrays | 18 (2021):066044 | <https://doi.org/10.1088/1741-2552/ac3eaf>；<https://pubmed.ncbi.nlm.nih.gov/34847547/> | Longitudinal animal and human primary study | Abstract and PMC full-text search; 55 arrays, 19 subjects, 622 days; not recalculated |
 | (Bjånes et al., 2025, Acta Biomater) | Bjånes DA et al. Quantifying physical degradation alongside recording and stimulation performance of 980 intracortical microelectrodes chronically implanted in three humans for 956-2130 days | 198:188–206 | <https://doi.org/10.1016/j.actbio.2025.02.030>；<https://pmc.ncbi.nlm.nih.gov/articles/PMC12282554/> | Human materials and function primary study | Formal abstract and HTML full-text search; 2024 preprint not mixed in |

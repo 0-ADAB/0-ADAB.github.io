@@ -1,8 +1,11 @@
 ---
 publish: true
-title: How Can Neural Data Leakage and Unauthorized Control Be Prevented?
+type: question
+title: "How Can Neural Data Leakage and Unauthorized Control Be Prevented?"
 description: "Across the full lifecycle of BCI neural data from acquisition to deletion, organizes verifiable answers, evidence, and boundaries from existing studies on two classes of risk: unauthorized acquisition or inference of neural data, and unauthorized control or modification of device output."
-created: 2026-12-19T06:26:15.776Z
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # How Can Neural Data Leakage and Unauthorized Control Be Prevented?
@@ -51,7 +54,7 @@ Protections given in reviews and regulatory documents can be organized by layer 
 - **Data and purpose layer:** Evaluate acquisition scope, processing necessity, and transparency according to purpose (EDPS & AEPD, 2024, TechDispatch 1/2024, §4.2).
 - **Transmission and storage layer:** Confidentiality and integrity must be verified separately. Encryption cannot substitute for authentication, authorization, or integrity protection, nor can it restrict authorized applications from out-of-task inference. This round verified only the FDA guidance publication page; specific control clauses remain to be checked in the full text (FDA, 2026, FDA-2021-D-1158).
 - **Model and computation layer:** Existing EEG identity-protection experiments support reducing the accuracy of specific identification models through data transformation; the concrete BCI protection effects of federated learning, secure multi-party computation, and similar directions were not verified in this round and are not listed as proven effective (Meng et al., 2023, IEEE TNSRE, Identity Protection).
-- **System and process layer:** FDA provides design and premarket submission recommendations for medical devices with cybersecurity risks; for networked devices meeting the applicability conditions of Section 524B, premarket submissions must include a postmarket vulnerability management plan, cybersecurity maintenance and update procedures, and a software bill of materials (SBOM) (FDA, 2026, Cybersecurity FAQs) (FDA, 2026, FDA-2021-D-1158). Corresponding privacy-side threat modeling methods include LINDDUN and LIINE4DU oriented to data protection principles (Beltrán, 2026, APF).
+- **System and process layer:** FDA provides design and premarket submission recommendations for medical devices with cybersecurity risks; for networked devices meeting the applicability conditions of Section 524B, premarket submissions must include a postmarket vulnerability management plan, cybersecurity maintenance and update procedures, and a software bill of materials (SBOM) (FDA, 2026, Cybersecurity FAQs; FDA, 2026, FDA-2021-D-1158). Corresponding privacy-side threat modeling methods include LINDDUN and LIINE4DU oriented to data protection principles (Beltrán, 2026, APF).
 - **User and control layer:** Distinguish authorization for data processing from authority to control the device; where actual motion or stimulation output is involved, verify the effectiveness of risk control for the specific device as well (EDPS & AEPD, 2024, TechDispatch 1/2024; FDA, 2026, FDA-2021-D-1158).
 
 ## Key Studies and Evidence
@@ -101,9 +104,9 @@ The following are questions this round's material cannot adequately answer; they
 - The actual effectiveness of layered defenses in long-term implanted, home, and clinical environments, and the incidence and harm consequences of security incidents; sufficient longitudinal field data were not obtained in this round (Beltrán, 2026, APF).
 - The boundary of law-enforcement or third-party access to neural data, and whether "neurorights" should be established as new rights, remain grounded normative debates; EDPS/AEPD and related reviews note that some uses may be unlawful, but legal application requires case-specific judgment (EDPS & AEPD, 2024, TechDispatch 1/2024; Beltrán, 2026, APF).
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/organization, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Beltrán, 2026, APF) | Beltrán M. Interfacing Human Brains: What Could Go Wrong? | APF 2025, LNCS 16183, 77–101; published online 2025-10-11, publisher recommends citing 2026 | https://doi.org/10.1007/978-3-032-07574-1\_4 | Conference research paper | Publication information and abstract; privacy threat model, does not prove actual protection effectiveness |
 | (EDPS & AEPD, 2024, TechDispatch 1/2024) | EDPS & AEPD (2024). TechDispatch #1/2024 — Neurodata | Joint technical brief of the European Data Protection Supervisor and the Spanish Data Protection Agency, 2024-06-03 | https://www.edps.europa.eu/data-protection/our-work/publications/techdispatch/2024-06-03-techdispatch-12024-neurodata\_en | Regulatory technical brief | Supports neural data risks, conditional classification as special-category data, minimization and proportionality, transparency and fairness requirements; normative document rather than experimental study |

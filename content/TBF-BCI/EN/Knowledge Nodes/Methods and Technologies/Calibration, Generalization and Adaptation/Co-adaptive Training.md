@@ -1,13 +1,16 @@
 ---
 publish: true
-aliases:
-  - Co-adaptive training
-  - Coadaptive BCI
-  - Mutual learning in BCI
-  - Human-machine co-adaptation
+type: method
 title: Co-adaptive Training
 description: User skill learning and decoder adaptation in the human–machine loop, feedback and task-difficulty design, dual timescales, evidence of neuroplasticity, training retention, and functional evaluation.
-created: 2026-12-19T06:26:15.005Z
+aliases:
+- Co-adaptive training
+- Coadaptive BCI
+- Mutual learning in BCI
+- Human-machine co-adaptation
+- Human-machine co-adaptation
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Co-adaptive Training
@@ -311,9 +314,9 @@ Two groups of ten each compared supervised and semi-supervised retraining in MI 
 
 This node has organized evidence from published original-paper abstracts, partially open full texts, and data-availability statements. The two-learner dynamics and control-mixture formulas are explicitly labeled mechanistic illustrations, not established equations of human neural learning. Raw data were not reproduced, and figure-by-figure effect sizes and long-term clinical functional outcomes were not verified for all studies; `draft` is retained.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Vidaurre et al., 2011, Neural Comput | Vidaurre C, Sannelli C, Müller KR, Blankertz B. Machine-learning-based coadaptive calibration for brain-computer interfaces. | 23(3):791–816 | https://doi.org/10.1162/NECO\_a\_00089 | Original research | Abstract: 11 participants, adaptation stages, and individual SMR observations. |
 | Perdikis et al., 2018, PLoS Biol | Perdikis S, Tonin L, Saeedi S, Schneider C, Millán JDR. The Cybathlon BCI race: Successful longitudinal mutual learning with two tetraplegic users. | 16(5):e2003787 | https://doi.org/10.1371/journal.pbio.2003787 ; https://doi.org/10.5281/zenodo.841764 | Human longitudinal study | Open abstract and Data Availability: three-level mutual learning, two users, data entry point. |

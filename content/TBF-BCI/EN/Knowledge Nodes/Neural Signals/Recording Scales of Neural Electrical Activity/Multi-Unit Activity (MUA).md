@@ -1,13 +1,15 @@
 ---
 publish: true
-aliases:
-  - MUA
-  - Multi-unit activity
-  - Multiunit activity
-  - multi-unit activity
+type: signal
 title: Multi-Unit Activity (MUA)
 description: Distinguishes multi-unit spike counts from continuous high-frequency voltage representations and explains neural-population sources, quantification conventions, movement decoding, and long-term stability boundaries.
-created: 2026-12-18T18:02:40.448Z
+aliases:
+- MUA
+- Multi-unit activity
+- Multiunit activity
+- multi-unit activity
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Multi-Unit Activity (MUA)
@@ -127,9 +129,9 @@ Long-term decoding stability, channel waveform stability, cell identity stabilit
 
 (Buzsáki et al., 2012, Nat Rev Neurosci; Perel et al., 2015, J Neurophysiol; Chestek et al., 2011, J Neural Eng; Flint et al., 2013, J Neural Eng)
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Buzsáki et al., 2012, Nat Rev Neurosci | Buzsáki, Anastassiou, Koch (2012). The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes. | Nat Rev Neurosci 13:407–420 | https://doi.org/10.1038/nrn3241 | Review | Journal-page abstract and main-text excerpts; multiple sources of extracellular currents, volume conduction, and different recording scales. |
 | Stark & Abeles, 2007, J Neurosci | Stark & Abeles (2007). Predicting movement from multiunit activity. | J Neurosci 27:8387–8394 | https://doi.org/10.1523/JNEUROSCI.1321-07.2007 | Original research | PubMed abstract, Fig. 1–2 legends, and PMC methods excerpts; RMS-type MUA and animal movement prediction. |

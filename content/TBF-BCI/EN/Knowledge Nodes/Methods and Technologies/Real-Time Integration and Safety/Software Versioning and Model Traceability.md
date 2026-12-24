@@ -334,9 +334,9 @@ To be supplemented: the actual data structures of the target knowledge base and 
 
 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Closed-Loop Online Debugging|Closed-Loop Online Debugging]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Fault Detection and Degraded-Mode Control|Fault Detection and Degraded-Mode Control]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Latency Measurement and Clock Synchronization Verification|Latency Measurement and Clock Synchronization Verification]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Neural Writing and Feedback Technologies/Stimulation and Recording Timing Coordination|Stimulation and Recording Timing Coordination]]; Neural Recording Reference and Grounding Strategy. The actual knowledge base archive paths and bidirectional links have not yet been verified.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (IEC, 62304:2006+A1:2015)|IEC. Medical device software — Software life cycle processes|2006 and 2015 amendment|<https://webstore.iec.ch/en/publication/6792>|International standard|Official catalog, amendment, and validity status; complete clauses not obtained |
 | (ISO, 14971:2019)|ISO. Medical devices — Application of risk management to medical devices|2019|<https://www.iso.org/standard/14971>|International standard|Official scope; risk management process |

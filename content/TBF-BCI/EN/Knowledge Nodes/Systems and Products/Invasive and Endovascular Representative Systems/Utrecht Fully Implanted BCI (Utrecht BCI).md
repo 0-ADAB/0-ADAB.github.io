@@ -196,9 +196,9 @@ This round verified the Dryad entry listed in the papers but did not download or
 
 There is also a 2026 cross-study preprint on the relationship between motor-cortex gray-matter loss in ALS and ECoG-BCI control ability, involving UNP and CortiCom; this round verified only its existence and research scope, not as a confirmed causal or clinical-performance conclusion. (2026, medRxiv, motor cortex grey matter)
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Vansteensel et al., 2016, N Engl J Med) | Vansteensel MJ et al. Fully Implanted Brain–Computer Interface in a Locked-In Patient with ALS. | N Engl J Med 375, 2060–2066 | [10.1056/NEJMoa1608085](https://doi.org/10.1056/NEJMoa1608085); [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5326682/) | original human study; main text | Methods, Results, Fig. 1–3; single case, supplementary materials not fully verified |
 | (Pels et al., 2019, Clin Neurophysiol) | Pels EGM et al. Stability of a chronic implanted brain-computer interface in late-stage amyotrophic lateral sclerosis. | Clin Neurophysiol 130, 1798–1803 | [10.1016/j.clinph.2019.07.020](https://doi.org/10.1016/j.clinph.2019.07.020); [PubMed](https://pubmed.ncbi.nlm.nih.gov/31401488/) | follow-up of the same case; abstract and figure captions | three-year control performance, power, and impedance; full-text access limited |

@@ -1,16 +1,18 @@
 ---
 publish: true
-aliases:
-  - Dwell time control
-  - Dwell-to-select
-  - Selection confirmation
-  - Point-and-click BCI
-  - Cumulative dwell
-  - Target confirmation
-  - Dwell selection
+type: method
 title: Selection Confirmation and Dwell-Time Control
 description: Explains continuous and cumulative dwell, independent clicks, candidate confirmation, temporal gating, sequential evidence, misselection, and interaction efficiency evaluation in BCI pointing and selection, clarifying the distinctions among target contact, intent, and actual commitment.
-created: 2026-12-19T06:26:15.176Z
+aliases:
+- Dwell time control
+- Dwell-to-select
+- Selection confirmation
+- Point-and-click BCI
+- Cumulative dwell
+- Target confirmation
+- Dwell selection
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Selection Confirmation and Dwell-Time Control
@@ -283,9 +285,9 @@ The formal journal study by Forenzo et al. (2025) added click output to two-dime
 - Discrete ITR, Fitts throughput, character rate, and non-control misselection rate are not unconditionally interchangeable.
 - This article did not use real participant data to validate thresholds or software; parameter examples are simulated and do not constitute permission for high-risk execution.
 
-## References
+## 关键文献与资料
 
-| Main-text citation | Authors/institutions, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | McFarland & Wolpaw, 2003, Appl Psychophysiol Biofeedback | McFarland DJ, Wolpaw JR. EEG-based communication and control: speed-accuracy relationships. | 28:217–231 | https://doi.org/10.1023/A:1024685214655 | Original human EEG study | PubMed abstract; four targets, gain, and dwell relationships |
 | Pandarinath et al., 2017, eLife | Pandarinath C et al. High performance communication by people with paralysis using an intracortical brain-computer interface. | 6:e18554 | https://doi.org/10.7554/eLife.18554 | Human intracortical BCI study | Indexed method excerpts and Fig.1 caption; cumulative dwell and clicking |

@@ -122,7 +122,7 @@ PSPs are the main cellular current source of scalp EEG, ECoG, and LFP, and are a
 - [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Recording Scales of Neural Electrical Activity/Scalp Electroencephalography (EEG Signal)|Scalp Electroencephalography (EEG Signal)]], [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Recording Scales of Neural Electrical Activity/Electrocorticography (ECoG Signal)|Electrocorticography (ECoG Signal)]], and [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Recording Scales of Neural Electrical Activity/Extracellular Local Field Potential (LFP)|Extracellular Local Field Potential (LFP)]]: three recording modalities.
 - [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Scalp EEG Recording Technology (EEG)|Scalp EEG Recording Technology (EEG)]]: the acquisition-technology level.
 
-## References
+## 关键文献与资料
 
 | Section | In-text citation | Authors/Institutions, Year, and Title | Journal/Publication Information | DOI/Stable Link | Source Type | Main Support and Limitations |
 | --- | --- | --- | --- | --- | --- | --- |

@@ -429,9 +429,9 @@ Evidence to be supplemented: systematic quantitative ranges of individual errors
 
 The 10–20 and 10–10 electrode placement systems (electrode layout); [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Electrode Localization and Image Registration|Electrode Localization and Image Registration]] (individual forward model); [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Stereoelectroencephalography Recording (SEEG)|Stereoelectroencephalography Recording (SEEG)]] (local intracranial potential validation and its coverage limits). The above names are based on the provided nodes or the nodes in this round; actual knowledge-base archive paths and bidirectional links remain to be verified.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Hallez et al., 2007, J Neuroeng Rehabil)|Hallez H et al. Review on solving the forward problem in EEG source analysis|4:46|<https://doi.org/10.1186/1743-0003-4-46>|Methods review|Forward equations, boundary conditions, head models, and BEM/FEM/FDM; accessible body text |
 | (Michel & Brunet, 2019, Front Neurol)|Michel CM, Brunet D. EEG Source Imaging: A Practical Review of the Analysis Steps|10:325|<https://doi.org/10.3389/fneur.2019.00325>|Methods review|Individual MRI, electrode registration, forward and inverse modeling, validation boundaries; accessible body text |

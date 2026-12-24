@@ -219,11 +219,11 @@ Open field and light–dark box each have independent behavioral and pharmacolog
 - **Evidence and Reasoning Axis / Evidence Quality:** Measurement validity; statistical power; external validity; reproducibility; experimental unit and pseudoreplication; behavioral confounds; animal welfare and reporting standards.
 - **Scientific Questions Axis:** How the brain selects actions; how defensive behavior forms; how anxiety-related avoidance is regulated by neural circuits; how locomotor capacity affects readouts of emotional behavior paradigms.
 
-## References
+## 关键文献与资料
 
 **Citation format:** the body text uniformly uses `(author et al., year, journal abbreviation)`; two-author citations retain both surnames, and institutional standards use the institution's name. The bibliography includes **author/title, formal journal volume/pages, DOI/permanent entry, evidence type, and what it supports and does not support**. This table is **a narrative selection checked against public academic sources, not a preregistered systematic review**; different evidence levels cannot simply be added together by count.
 
-| Citation in text | Authors, year, and paper title | Journal, volume/pages, or institution | DOI/permanent link | Material type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Handley & Mithani, 1984, Naunyn Schmiedebergs Arch Pharmacol) | Handley, S. L., & Mithani, S. (1984). Effects of alpha-adrenoceptor agonists and antagonists in a maze-exploration model of 'fear'-motivated behaviour. | Naunyn Schmiedebergs Arch Pharmacol 327:1–5 | [Original entry](https://doi.org/10.1007/BF00504983) | Original pharmacological experiment/early maze | Early experimental precedent for open/enclosed arm conflict; not a clinical efficacy study for human anxiety disorders. |
 | (Pellow et al., 1985, J Neurosci Methods) | Pellow, S., Chopin, P., File, S. E., & Briley, M. (1985). Validation of open:closed arm entries in an elevated plus-maze as a measure of anxiety in the rat. | J Neurosci Methods 14:149–167 | [Original entry](https://doi.org/10.1016/0165-0270\(85\)90031-7) | Original validation/rat pharmacology, physiology, behavior | Classic validation of open-arm avoidance and drug responses; drugs and apparatus conditions limit generalizability. |

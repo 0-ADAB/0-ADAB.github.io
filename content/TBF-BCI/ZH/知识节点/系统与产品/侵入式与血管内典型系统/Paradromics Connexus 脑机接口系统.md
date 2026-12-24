@@ -1,12 +1,14 @@
 ---
 publish: true
+type: system
+title: "Paradromics Connexus 脑机接口系统"
+description: "Paradromics Connexus 全植入式皮层内微电极脑机接口的系统组成、神经解码、动物长期记录、人体言语通信及 Connect-One 临床转化证据。"
 aliases:
-  - Connexus BCI
-  - Connexus Brain-Computer Interface
-  - Connexus Direct Data Interface
-title: Paradromics Connexus 脑机接口系统
-description: Paradromics Connexus 全植入式皮层内微电极脑机接口的系统组成、神经解码、动物长期记录、人体言语通信及 Connect-One 临床转化证据。
-created: 2026-12-18T14:40:57.182Z
+  - "Connexus BCI"
+  - "Connexus Brain-Computer Interface"
+  - "Connexus Direct Data Interface"
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Paradromics Connexus 脑机接口系统
@@ -255,9 +257,9 @@ IDE 许可和研究方案修改许可均不等同于商业上市许可。厂商�
 
 本轮未获得生产级器件设计文件、人体原始神经记录、完整解码器代码或临床性能评价数据，未独立复现实验。Argo 及微导线相关论文不是现行临床 Connexus 的完整复现方案。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Obaid et al., 2020, Sci Adv) | Obaid A et al. Massively parallel microwire arrays integrated with CMOS chips for neural recording. | Sci Adv 6(12), eaay2789 | [10.1126/sciadv.aay2789](https://doi.org/10.1126/sciadv.aay2789) | 原始技术研究；公开全文检索片段 | 微导线与 CMOS 集成；非临床 Connexus 性能 |
 | (Sahasrabuddhe et al., 2021, J Neural Eng) | Sahasrabuddhe K et al. The Argo: a high channel count recording system for neural recording in vivo. | J Neural Eng 18(1), 015002 | [10.1088/1741-2552/abd0ce](https://doi.org/10.1088/1741-2552/abd0ce)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/33624614/) | 原始工程及动物研究；摘要、图注 | Argo 容量、采样率和动物记录；利益关系披露 |

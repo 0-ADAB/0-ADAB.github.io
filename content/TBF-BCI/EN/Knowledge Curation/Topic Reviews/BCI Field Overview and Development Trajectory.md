@@ -85,6 +85,6 @@ The following are candidate dependencies in the blueprint, not files confirmed t
 
 Further reading directions: R-02 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Generation of Neural Electrical Activity and Multi-Scale Recording|Generation of Neural Electrical Activity and Multi-Scale Recording]]; R-03 Neural Representation Foundations of Movement, Speech, and Sensation; R-15 Closed-Loop Brain–Environment Systems and Real-Time System Integration. These are currently listed only as curation reading directions, not as verified knowledge dependencies.
 
-## References
+## 关键文献与资料
 
 Editorial basis for this draft: R-01 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1. The above files serve only to determine scope and structure and are not scientific evidence. No verifiable original scientific sources were obtained in this round, so no scientific reference table is established for now.

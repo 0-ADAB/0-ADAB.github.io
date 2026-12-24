@@ -1,11 +1,13 @@
 ---
 publish: true
+type: application
+title: "Brain-Controlled Robotic Arm Grasping and Manipulation"
+description: "Using brain–computer interfaces to control external robotic arms or neuroprostheses to perform reaching, grasping, transport, and release tasks, introducing human studies, shared control, bidirectional sensory feedback, functional evaluation, and translational limitations."
 aliases:
-  - Brain-controlled robotic arm
-  - BCI-controlled robotic arm
-title: Brain-Controlled Robotic Arm Grasping and Manipulation
-description: Using brain–computer interfaces to control external robotic arms or neuroprostheses to perform reaching, grasping, transport, and release tasks, introducing human studies, shared control, bidirectional sensory feedback, functional evaluation, and translational limitations.
-created: 2026-12-19T06:26:15.644Z
+  - "Brain-controlled robotic arm"
+  - "BCI-controlled robotic arm"
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Brain-Controlled Robotic Arm Grasping and Manipulation
@@ -234,9 +236,9 @@ The following are risk-management and ethics-check recommendations, not claims t
 
 The OECD Recommendation on Responsible Innovation in Neurotechnology provides a governance basis for safety assessment, protection of personal brain data, and inclusiveness, but does not constitute specific performance thresholds for robotic arms or medical-device safety certification. (OECD, 2019, OECD/LEGAL/0457)
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/body, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Hochberg et al., 2012, Nature) | Hochberg LR, Bacher D, Jarosiewicz B, et al. (2012). Reach and grasp by people with tetraplegia using a neurally controlled robotic arm. | Nature, 485, 372–375. | [DOI](https://doi.org/10.1038/nature11076) · [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC3640850/) | Original human study; relevant sections of author-manuscript full text | Participants, Table 1, Figure 2, and text; three-dimensional reaching, grasping, coffee drinking, assistance, and failure conditions. |
 | (Collinger et al., 2013, Lancet) | Collinger JL, Wodlinger B, Downey JE, et al. (2013). High-performance neuroprosthetic control by an individual with tetraplegia. | The Lancet, 381(9866), 557–564. | [DOI](https://doi.org/10.1016/S0140-6736\(12\)61816-9) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/23253623/) | Original human study; abstract | 13 weeks of training, seven-dimensional control, target-reaching success rate; full-text training and statistical details not fully verified. |

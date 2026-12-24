@@ -1,13 +1,11 @@
 ---
 publish: true
-aliases:
-  - Biocompatibility
-  - Biological Evaluation of Medical Devices
-  - ISO 10993
-  - Biological Safety
-title: Biocompatibility
-description: Biocompatibility is an evaluative concept for medical devices or materials producing an appropriate host response in a specific application; its standardized framework is the risk-management process of the ISO 10993 series.
-created: 2026-12-18T17:40:05.055Z
+type: concept
+title: "Biocompatibility"
+description: "Biocompatibility is an evaluative concept for medical devices or materials producing an appropriate host response in a specific application; its standardized framework is the risk-management process of the ISO 10993 series."
+aliases: ["Biocompatibility", "Biological Evaluation of Medical Devices", "ISO 10993", "Biological Safety"]
+review_status: needs_review
+agent: Qwen3.8-Flash
 ---
 
 # Biocompatibility
@@ -96,9 +94,9 @@ BCI devices simultaneously involve different contact interfaces—conductors (Pt
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Electrode-Electrolyte Interface|Electrode-Electrolyte Interface]]—interfacial materials and electrolyte formulations, which are direct objects of host-response and sensitization evaluation.
 - Not yet built in this library, mentioned here in plain text only: medical device risk management, medical device lifecycle and regulatory pathways, implant encapsulation and materials.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/organization, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Williams, 2008, Biomaterials) | Williams DF; 2008; On the mechanisms of biocompatibility | Biomaterials 29(20):2941-2953 | 10.1016/j.biomaterials.2008.04.023; PMID 18440630 | Review (theory and mechanisms) | Supports: the use-relative definition of biocompatibility and the host-response mechanism framework. Limitations: publisher withheld the abstract (Semantic Scholar API returned abstract:null); this library verified title, volume/issue, and single-author identity via bibliographic APIs and several citing articles → title and publication information only (2026-12-07); no quantitative conclusions are drawn from it. |
 | (Anderson et al., 2008, Semin Immunol) | Anderson JM, Rodriguez A, Chang DT; 2008; Foreign body reaction to biomaterials | Semin Immunol 20(2):86-100 | 10.1016/j.smim.2007.11.004; PMCID PMC2327202; PMID 18162407 | Review (author manuscript, open full text) | Supports: the sequence of post-implantation events and time ranges for each phase; regulation of FBR by surface chemistry/topography (first 2–4 weeks); particle size <5 μm phagocytosed, >10 μm inducing FBGCs; frustrated phagocytosis and oxidative degradation of materials; failure of Pellethane pacemaker electrode insulation; in vitro cytokine screening and endotoxin interference. Limitations: mainly subcutaneous/soft tissue and in vitro human blood-derived models, limited extrapolation to central neural interfaces. Full-text level (2026-12-07). |

@@ -312,9 +312,9 @@ Studies should ensure participants understand the difference between device assi
 
 Rehabilitation research should not evaluate user benefit solely by whether the person can walk, but also in light of their own needs, living environment, upper-limb function, and autonomy. For users who already have reliable wheelchairs or other assistive means, a new BCI approach should be evaluated on actual function and risk burden together, rather than presupposing a necessarily higher life value.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Rupp et al., 2021, Top Spinal Cord Inj Rehabil) | Ruediger Rupp et al. (2021). International Standards for Neurological Classification of Spinal Cord Injury: Revised 2019. | Topics in Spinal Cord Injury Rehabilitation, formally published 2019 revision | [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/) | International clinical classification standard | Verified relevant original content and version information; supports interpretation of historical study grading, not a full description of the new-version classification. |
 | (ASIA, 2026, ISNCSCI Resources) | American Spinal Injury Association (2026). ISNCSCI Resources / New 2026 ISNCSCI. | ASIA official resources page; ninth edition | [Resources page](https://asia-spinalinjury.org/isncsci-resources/)；[New-edition publication DOI](https://doi.org/10.46292/sci26-00067) | Standards organization official material | Verified ninth-edition release and publication record, 2026-12-07; new-version full text not reviewed item by item. |

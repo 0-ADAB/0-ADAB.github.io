@@ -187,11 +187,11 @@ In the same subjects, under the same set of local functional localizers, create 
 - **Methods and evidence**: lesion–symptom mapping, connectome lesion mapping, individualized fMRI, ECoG/single-neuron recording, TMS, cross-language experiments on Chinese reading.
 - **Suggested relationships**: this node should form question–mechanism–evidence cross-axis links with "Lexical semantic access", "Syntactic and semantic composition", and "Aphasia network disconnection", rather than treating functional terms as Markdown nodes that do not yet exist.
 
-## References
+## 关键文献与资料
 
 **Table convention:** "in-text citations" are strictly consistent with the author–year–journal abbreviation in the text. For multi-author papers, to save reading space the author column lists the first author abbreviated with _et al._; full author lists can be checked against the DOI original. References are sorted by publication year; the nature of each source clearly distinguishes original research, synthetic analyses, and reviews, and states the boundary of support. **Literature search/check date: 2026-10-17**.
 
-| In-text citation | Authors and paper title | Journal information | DOI / permanent link | Source type | Main support and limitation |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Paulesu et al., 1993, Nature) | Paulesu, E., Frith, C. D., & Frackowiak, R. S. J. — The neural correlates of the verbal component of working memory | Nature 362:342–345 | [DOI](https://doi.org/10.1038/362342a0) | Original research｜PET | early functional-imaging evidence of a phonological-repetition/short-term maintenance network; cannot prove SMG exclusively handles word-meaning comprehension |
 | (Constable et al., 2004, NeuroImage) | Constable, R. T. et al. — Sentence complexity and input modality effects in sentence comprehension: an fMRI study | NeuroImage 22:11–21 | [DOI](https://doi.org/10.1016/j.neuroimage.2004.01.001) | Original research｜fMRI | spoken/reading input and syntactic complexity have different effects; activation is not necessity |

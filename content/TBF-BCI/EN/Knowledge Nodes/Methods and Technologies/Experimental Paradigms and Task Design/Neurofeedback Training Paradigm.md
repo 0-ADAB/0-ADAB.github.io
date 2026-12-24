@@ -600,9 +600,9 @@ These limitations come from neurofeedback reviews, the CRED-nf consensus, contro
 
 This node does not prescribe universal training bands, fixed reward rates, uniform feedback latencies, or clinical courses of treatment. The formulas and workflow examples here are mathematical expressions of reproducible experimental variables and cannot replace actual device verification, formal research protocols, and disease-specific clinical evidence. CRED-nf is a consensus on experimental design and reporting; following the checklist does not mean that an intervention has been proven effective.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Sitaram et al., 2017, Nat Rev Neurosci) | Ranganatha Sitaram et al. Closed-loop brain training: the science of neurofeedback | Nat Rev Neurosci 18:86–100 | [DOI](https://doi.org/10.1038/nrn.2016.164); [2019 author correction](https://doi.org/10.1038/s41583-019-0161-1) | Professional review | Abstract and Key Points: definitions of neurofeedback, targets, and learning mechanisms; the review is not treated as uniform efficacy evidence. |
 | (Ros et al., 2020, Brain) | Tomas Ros et al. Consensus on the reporting and experimental design of clinical and cognitive-behavioural neurofeedback studies (CRED-nf checklist) | Brain 143:1674–1685 | [DOI](https://doi.org/10.1093/brain/awaa009); [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC7296848/) | Professional consensus | Excerpts related to Items 1–5 and discussion of behavioral endpoints were obtained: preregistration, controls, artifacts, feedback, and regulation evaluation; not a certification of clinical efficacy. |

@@ -217,9 +217,9 @@ For research involving human neural recording and stimulation, it is recommended
 
 These are risk-management concerns raised by this entry and do not mean any study has completed them item by item, nor are they a regulatory-compliance conclusion for a specific jurisdiction. Specific human experiments and clinical applications must follow approved research protocols and applicable norms.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (O'Doherty et al., 2011, Nature) | Joseph E. O'Doherty et al. (2011). Active tactile exploration using a brain-machine-brain interface. | Nature, 479(7372), 228–231 | [DOI](https://doi.org/10.1038/nature10489); [PubMed](https://pubmed.ncbi.nlm.nih.gov/21976021/) | Original animal study | Abstract and captions of Figs. 1–4: two monkeys, virtual-object discrimination, recording-stimulation time multiplexing; does not support human efficacy or subjective sensory properties. |
 | (Tabot et al., 2015, Neurobiol Dis) | Gregg A. Tabot et al. (2015). Restoring tactile and proprioceptive sensation through a brain interface. | Neurobiology of Disease, November 2015 issue; published online 2014 | [DOI](https://doi.org/10.1016/j.nbd.2014.08.029); [PMC full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC4362964/) | Academic review | Read relevant main-text sections and descriptions of Figs. 1–2: somatosensory function, S1 somatotopy, sensory encoding, and translation issues; not standalone clinical efficacy evidence. |

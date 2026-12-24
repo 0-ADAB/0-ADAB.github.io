@@ -93,9 +93,9 @@ Three core judgments:
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Informed Consent and Decision-Making Capacity|Informed Consent and Decision-Making Capacity]] — Risk disclosure and assessment of decision-making capacity (this page is still a skeleton)
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Total Lifecycle Cost and Payment Accessibility|Total Lifecycle Cost and Payment Accessibility]] — Costs of failure, recall, and reimplantation
 
-## References
+## 关键文献与资料
 
-| No. | Source | Type/institution | Date | Core conclusions/use | Link |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 |---|---|---|---|---|---|
 | S1 | ISO 14971:2019 Medical devices — Application of risk management to medical devices | International standard / ISO | 2019-12-10 | Specifies risk management terminology, principles, and process; applies throughout the lifecycle; does not specify acceptable levels; may be incorporated into a QMS | https://www.ndls.org.cn/standard/detail/0d32278dd05ca810df07337c707b7ba6 |
 | S2 | GB/T 42062-2022 Medical devices — Application of risk management to medical devices | National standard / Standardization Administration | Published 2022-10-14, implemented 2023-11-01 | National adoption of ISO 14971:2019; currently effective | https://www.ndls.org.cn/standard/detail/01fef0a87427fdaa3686c695f52fd790 |

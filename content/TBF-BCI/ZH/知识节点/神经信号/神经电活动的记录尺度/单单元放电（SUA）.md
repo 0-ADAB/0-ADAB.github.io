@@ -1,14 +1,16 @@
 ---
 publish: true
-aliases:
-  - SUA
-  - Single-unit activity
-  - 单单位活动
-  - 单单元活动
-  - 单单位放电
+type: signal
 title: 单单元放电（SUA）
 description: 描述单神经单元放电的细胞外形成过程、分选与质量指标、事件表征及侵入式脑机接口的证据边界。
-created: 2026-12-18T14:40:54.776Z
+aliases:
+- SUA
+- Single-unit activity
+- 单单位活动
+- 单单元活动
+- 单单位放电
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # 单单元放电（SUA）
@@ -25,7 +27,7 @@ created: 2026-12-18T14:40:54.776Z
 
 ### 动作电位与细胞外尖峰
 
-动作电位（action potential，AP）是神经细胞膜电位的快速再生性变化，伴随跨膜离子电流及膜电容电流。细胞外尖峰（extracellular spike）是电极位置上由相关电流形成的电势变化。波形由电流源的空间配置、细胞形态、轴突与树突活动、组织电导率以及电极位置决定；其极性、宽度及峰峰值不是细胞内动作电位形态的直接复制。(Buzsáki et al., 2012, Nat Rev Neurosci; Hill et al., 2011, J Neurosci)
+[[TBF-BCI/ZH/知识节点/概念与原理/神经细胞与电生理/动作电位|动作电位]]（action potential，AP）是神经细胞膜电位的快速再生性变化，伴随跨膜离子电流及膜电容电流。细胞外尖峰（extracellular spike）是电极位置上由相关电流形成的电势变化。波形由电流源的空间配置、细胞形态、轴突与树突活动、组织电导率以及电极位置决定；其极性、宽度及峰峰值不是细胞内动作电位形态的直接复制。(Buzsáki et al., 2012, Nat Rev Neurosci; Hill et al., 2011, J Neurosci)
 
 在均匀、无限、各向同性导体的准静态点电流源近似下，单个电流源对距离 $r$ 处的细胞外电势贡献可表示为：
 
@@ -56,7 +58,7 @@ $J$ 是模型中的单元数；$t_{ji}$ 为单元 $j$ 的第 $i$ 次放电时刻
 | 阈值越过事件（threshold crossing） | 满足检测阈值的候选事件；可能来自一个或多个细胞，也可能来自噪声。 |
 | SUA | 经分离与质量评价后归属于一个推定单元的尖峰序列。 |
 | 多单元活动（multi-unit activity，MUA） | 多个未充分分离的神经元的汇总活动；具体可指事件数或高频信号的聚合表征，须注明定义。 |
-| 局部场电位（local field potential，LFP） | 通常经低频处理的细胞外电压，包含多种跨膜电流贡献；与尖峰频带的划分并非绝对生理分界。 |
+| [[TBF-BS/ZH/03_方法与模型轴/神经活动测量/局部场电位\|局部场电位]]（local field potential，LFP） | 通常经低频处理的细胞外电压，包含多种跨膜电流贡献；与尖峰频带的划分并非绝对生理分界。 |
 
 (Buzsáki et al., 2012, Nat Rev Neurosci; Rey et al., 2015, Brain Res Bull; Chestek et al., 2011, J Neural Eng)
 
@@ -175,14 +177,14 @@ Hochberg 等于 2006 年报告一名四肢瘫痪者利用皮层内神经群体�
 - **单元身份：** 一个分选簇是推定神经单元，而非无条件确认的生物学单神经元。单电极、通道编号、阈值事件数不等于单元数量。
 - **生理含义：** SUA 反映可检出的放电，不直接记录亚阈值膜电位或所有突触输入。尖峰极性或宽度不能单独确定兴奋／抑制细胞身份。
 - **抽样偏差：** 未检出尖峰可能是低幅值、遮蔽或分选错误；记录到的单元不代表局部全部神经元。
-- **相关与因果：** 单元对行为变量的调制或解码贡献不证明其是该行为的必要原因。
+- **[[TBF-BCI/ZH/知识节点/概念与原理/信号与统计基础/相关与因果|相关与因果]]：** 单元对行为变量的调制或解码贡献不证明其是该行为的必要原因。
 - **稳定与应用：** 跨日同单元身份、长期信号质量和闭环性能应分别验证。动物或人体概念验证不等同于长期临床有效性。
 
 (Buzsáki et al., 2012, Nat Rev Neurosci; Hill et al., 2011, J Neurosci; Magland et al., 2020, eLife; Carmena et al., 2003, PLoS Biol; Chestek et al., 2011, J Neural Eng)
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Buzsáki et al., 2012, Nat Rev Neurosci | Buzsáki、Anastassiou、Koch（2012）. The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes. | Nat Rev Neurosci 13:407–420 | https://doi.org/10.1038/nrn3241 | 综述 | 细胞外电流、电势与尖峰来源；公开正文相关摘录，点源式为简化模型。 |
 | Hill et al., 2011, J Neurosci | Hill、Mehta、Kleinfeld（2011）. Quality metrics to accompany spike sorting of extracellular signals. | J Neurosci | https://pmc.ncbi.nlm.nih.gov/articles/PMC3123734/ | 方法研究 | 波形检查、不应期及污染估计，Quality metrics 段落；公开正文。 |

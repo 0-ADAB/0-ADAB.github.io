@@ -254,9 +254,9 @@ Based on Atcherson et al., 2007, Brain Topogr; Ng et al., 2022, Sensors; Peltola
 - How do fixed and adaptive models compare in long-term performance, failure rate, and calibration burden?
 - Under conditions of independent patient donning versus caregiver donning, can device-specific repeatability standards tied to actual function be established?
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Atcherson et al., 2007, Brain Topogr) | Atcherson SR, Gould HJ, Pousson MA, Prout TM. Variability of electrode positions using electrode caps | Brain Topography 20(2), 105–111 | https://doi.org/10.1007/s10548-007-0036-z | Human positioning study | PubMed-indexed abstract; 10 people, 3 measurements, and position variation |
 | (Seeck et al., 2017, Clin Neurophysiol) | Seeck M, Koessler L, Bast T, et al. The standardized EEG electrode array of the IFCN | Clinical Neurophysiology 128(10), 2070–2077 | https://doi.org/10.1016/j.clinph.2017.06.254 | Professional positioning guideline | Publisher and PubMed abstract; proportional placement and clinical array |

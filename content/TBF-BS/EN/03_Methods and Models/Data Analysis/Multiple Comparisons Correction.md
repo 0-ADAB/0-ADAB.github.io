@@ -194,11 +194,11 @@ See (Winkler et al., 2014, NeuroImage; Kriegeskorte et al., 2009, Nat Neurosci; 
 - **Neural signal decoding, multivariate pattern analysis (MVPA), encoding models:** multi-model, multi-region, multi-time-point comparison and cross-validation.
 - **Permutation tests, hypothesis testing, general linear model, statistical power, effect size, confidence interval, false discovery rate, family-wise error rate, threshold-free cluster enhancement (TFCE), brain network analysis, network-based statistic (NBS):** to be created, or to be verified as to whether canonical nodes already exist.
 
-## References
+## 关键文献与资料
 
 **Editorial note:** In-text citations uniformly use the form `(Author et al., Year, Journal)`; two authors are joined with `&`, and a single author is given by surname only. Two papers by Groppe et al. in the same journal in 2011 are disambiguated as `2011a/2011b`. The table below is ordered by formal publication year, and alphabetically by first author within the same year; one 2024 preprint is marked separately. DOI or permanent links, authors, titles, journals, and abstracts were verified against accessible publisher, PubMed, society, or library information; **this does not mean that every full text was read or all data were recomputed**.
 
-| In-text citation | Authors, year, and article/book title | Journal/volume/pages | DOI/permanent entry | Nature of evidence | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Holm, 1979, Scand J Stat) | Holm S (1979). A simple sequentially rejective multiple test procedure | Scand J Stat 6(2):65–70 | [Original entry/permanent entry](https://www.jstor.org/stable/4615733) | Original statistical methods paper | Holm step-down correction can strongly control FWER under arbitrary dependence; the test family must first be defined |
 | (Simes, 1986, Biometrika) | Simes RJ (1986). An improved Bonferroni procedure for multiple tests of significance | Biometrika 73(3):751–754 | [Original entry/permanent entry](https://doi.org/10.1093/biomet/73.3.751) | Original statistical methods paper | Simes global test and improved threshold; validity depends on the corresponding distributional conditions |

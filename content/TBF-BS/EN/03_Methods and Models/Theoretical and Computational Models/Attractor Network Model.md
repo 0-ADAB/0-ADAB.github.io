@@ -285,11 +285,11 @@ These requirements apply to treating attractor models as **rigorous research too
 - **Scientific questions awaiting verification:** working-memory maintenance, memory retrieval, abrupt versus gradual representational change, neural state transitions, evidence accumulation, path integration, stability of cortical states.
 - **Potential cross-axis associations:** neural correlation and causal inference, reproducibility, model identifiability, perturbation design, and competing explanations.
 
-## References
+## 关键文献与资料
 
 **Literature strategy:** classical theory, original experiments, intervention evidence, competing models, cross-system reviews, and recent theory are presented in layers. This is a **representative literature selection** for a research-oriented knowledge node, not a systematic review or quantitative meta-analysis. The main text uses `(Author et al., Year, Journal abbreviation)`, retaining both surnames for two authors; at the end, the full title, publication information, DOI or stable paper entry, nature of evidence, and inference limitations are recorded item by item. No unconfirmed DOI is fabricated.
 
-| Main-text citation | Authors, year, and paper title | Journal / publication information | DOI / permanent link | Nature of material | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | `(Marr, 1971, Philos Trans R Soc Lond B)` | Marr, D. (1971). Simple memory: a theory for archicortex. | Philos Trans R Soc Lond B 262(841):23–81 | [DOI](https://doi.org/10.1098/rstb.1971.0078) | Early neural memory theory | Proposes a computational hypothesis of hippocampal memory; not equivalent to empirically confirming a specific attractor circuit. |
 | `(Wilson & Cowan, 1972, Biophys J)` | Wilson, H. R. & Cowan, J. D. (1972). Excitatory and inhibitory interactions in localized populations of model neurons. | Biophys J 12(1):1–24 | [DOI](https://doi.org/10.1016/S0006-3495%2872%2986068-5) | Theory / population dynamics | Demonstrates conditions for multistability, hysteresis, and limit cycles in excitatory–inhibitory systems; not all recurrent populations must be attractor memories. |

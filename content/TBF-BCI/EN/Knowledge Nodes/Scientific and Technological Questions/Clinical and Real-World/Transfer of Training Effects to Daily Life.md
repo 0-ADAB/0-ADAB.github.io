@@ -181,9 +181,9 @@ The following are shortcomings of this round's evidence and do not represent con
 - How can absence of transfer be distinguished from lack of opportunity for actual use?
 - Which real-world measurement approaches can reliably evaluate activities important to patients and long-term change?
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/body, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Chen & Yun, 2026, J Med Internet Res) | Chen H, Yun G. Efficacy of Brain-Computer Interface Therapy for Upper Limb Rehabilitation in Chronic Stroke: [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Systematic Review\|Systematic Review]] and [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Meta-Analysis\|Meta-Analysis]] of Randomized Controlled Trials | Journal of Medical Internet Research 28, e79132 | https://doi.org/10.2196/79132 | Systematic review and meta-analysis | Formal version abstract and discussion; activity measures, prediction intervals, and follow-up |
 | (Card et al., 2024, N Engl J Med) | Card NS, Wairagkar M, Iacobacci C, et al. An Accurate and Rapidly Calibrating Speech Neuroprosthesis | New England Journal of Medicine 391, 609–618 | https://doi.org/10.1056/NEJMoa2314132 | Original human case study | Formal abstract; spontaneous conversation and cumulative use, not independent causal effect of training |

@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Closed-Loop Experiments on Motor Cortex Coding
-description: Using brain–computer interfaces as a tool for motor neuroscience experiments, this node organizes the experimental paradigms, evidence, and interpretive boundaries of directional tuning, population coding, intention estimation, feedback control, the output-null space, and preparatory-period representations in the motor cortex.
-created: 2026-12-19T06:26:15.525Z
+type: application
+title: "Closed-Loop Experiments on Motor Cortex Coding"
+description: "Using brain–computer interfaces as a tool for motor neuroscience experiments, this node organizes the experimental paradigms, evidence, and interpretive boundaries of directional tuning, population coding, intention estimation, feedback control, the output-null space, and preparatory-period representations in the motor cortex."
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Closed-Loop Experiments on Motor Cortex Coding
@@ -326,9 +329,9 @@ For actual mechanical effectors, it is recommended that research designs specify
 
 The above are recommendations for research design and risk management; they do not indicate that each cited study has satisfied them item by item, nor do they constitute a regulatory compliance conclusion for any particular region.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Georgopoulos et al., 1982, J Neurosci) | A. P. Georgopoulos, J. F. Kalaska, R. Caminiti, J. T. Massey (1982). On the relations between the direction of two-dimensional arm movements and cell discharge in primate motor cortex. | J Neurosci 2(11), 1527–1537 | [DOI](https://doi.org/10.1523/JNEUROSCI.02-11-01527.1982); [PubMed](https://pubmed.ncbi.nlm.nih.gov/7143039/) | Original animal study | Public excerpts of the original abstract support direction-related changes in 241/323 cells; a basic natural-movement study, not a real-time brain-control result. |
 | (Georgopoulos et al., 1986, Science) | A. P. Georgopoulos et al. (1986). Neuronal population coding of movement direction. | Science, 1986-09-26 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/3749885/) | Original animal study | Public excerpts of the original abstract support population-vector estimation of three-dimensional movement direction; complete original algorithm details were not fully verified. |

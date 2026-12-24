@@ -118,9 +118,9 @@ The stimulation path of BCI (intracortical microstimulation, DBS, FES, visual/au
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Electrode Polarization and Charge Balance|Electrode Polarization and Charge Balance]]—charge-balancing mechanisms and recharge strategies for biphasic/multiphasic waveforms.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Electrode-Electrolyte Interface|Electrode-Electrolyte Interface]] and [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Electrode Impedance|Electrode Impedance]]—double-layer capacitance, interfacial equivalent circuits, and small-signal impedance conventions.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/organization, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Cogan, 2008, Annu Rev Biomed Eng) | Cogan SF; 2008; Neural stimulation and recording electrodes | Annu Rev Biomed Eng 10:275-309 | 10.1146/annurev.bioeng.10.061807.160518; PMID 18429704 | Review (Annual Review) | Supports: Faradaic/non-Faradaic charge-transfer classification, the materials landscape, and the general safety framework. Limitations: this library checked the bibliographic record via the reference lists of Cogan et al. 2016 and Zheng et al. 2021 and did not read the full text directly → title and publication information only (verification date 2026-12-07). |
 | (Cogan et al., 2016, J Neural Eng) | Cogan SF, Ludwig KA, Welle CG, Takmakov P; 2016; Tissue damage thresholds during therapeutic electrical stimulation | J Neural Eng 13(2):021001 | 10.1088/1741-2560/13/2/021001; PMCID PMC5386002; PMID 26792176 | Systematic review (open-access full text) | Supports: Shannon $k$=1.5–2.0 and its applicability; sources and conditions of 30/12/60 μC/cm² and 4 nC/phase; in vivo CIC lower than in saline (Pt/AIROF about 10-fold, SIROF about 4-fold); AIROF potential lower limit and ISO 14708-3 regulatory status. Limitations: mainly animal data for therapeutic stimulation, not long-term human BCI evidence. Full-text level (2026-12-07). |

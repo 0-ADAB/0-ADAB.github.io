@@ -223,9 +223,9 @@ Multisensor fusion can increase preparation, synchronization, and maintenance re
 
 Reasonable human oversight should be retained for automated decisions, avoiding the substitution of individual monitoring for reasonable task allocation, work environment, and organizational safety management. The above are application-governance and design requirements, not factual reports of privacy infringement or discrimination by specific systems.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Zander & Kothe, 2011, J Neural Eng) | Zander TO & Kothe C (2011). Towards passive brain-computer interfaces: applying brain-computer interface technology to human-machine systems in general. | Journal of Neural Engineering, 8(2), 025005. | [10.1088/1741-2560/8/2/025005](https://doi.org/10.1088/1741-2560/8/2/025005) | Conceptual and methodological review | Verified PubMed abstract and publisher bibliography; supports the pBCI concept, not as functional-benefit evidence. |
 | (NASA, undated, NASA-TLX) | National Aeronautics and Space Administration. NASA Task Load Index (TLX). | NASA Human Systems Integration Division official page. | [NASA-TLX](https://www.nasa.gov/human-systems-integration-division/nasa-task-load-index-tlx/) | Official scale description | Verified six dimensions and weighted composite scoring; verification date 2026-12-07; not ground truth of EEG workload. |

@@ -1,8 +1,11 @@
 ---
 publish: true
-title: MEG, fNIRS, fMRI and fUS Brain-Computer Interfaces
-description: Organizes the magnetoencephalography, near-infrared spectroscopy, functional magnetic resonance imaging, and functional ultrasound BCI topic around measured physical quantities, sensors and recording conditions, data processing, task decoding, and research boundaries.
-created: 2026-12-19T06:26:15.957Z
+type: topic_review
+title: "MEG, fNIRS, fMRI and fUS Brain-Computer Interfaces"
+description: "Organizes the magnetoencephalography, near-infrared spectroscopy, functional magnetic resonance imaging, and functional ultrasound BCI topic around measured physical quantities, sensors and recording conditions, data processing, task decoding, and research boundaries."
+aliases: []
+review_status: draft
+agent: GPT-6.2
 ---
 
 # MEG, fNIRS, fMRI and fUS Brain-Computer Interfaces
@@ -206,6 +209,6 @@ Specific physical mechanisms, signal interpretation, quantitative metrics, onlin
 
 All of the above are Blueprint candidate mappings; formal documents and review status have not yet been verified. Directions for further reading: R-06, R-08, R-09, R-10, R-11, R-13, R-19, R-20, R-29; D-02, D-09; P-01. Candidate navigation entries N/T02 and N/T03.
 
-## References
+## 关键文献与资料
 
 Editorial basis: BCI Knowledge Base Content Development Master Blueprint v1.0, R-18 and corresponding candidate nodes; Three-Stage Knowledge Organization Principles v1.0; Topic Review Template v0.1; Knowledge Curation Agent Prompt v1.0. The above documents do not constitute scientific evidence for physical mechanisms or technical performance. Reviewed Foundation main texts and primary studies have not yet been obtained; no scientific citations or reference list are established for now.

@@ -93,9 +93,9 @@ Resting SMR strength itself can predict subsequent control performance (r=0.53, 
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Neural Oscillations|Neural Oscillations]], [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Neural Synchrony and Phase Coupling|Neural Synchrony and Phase Coupling]], [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Postsynaptic Potential|Postsynaptic Potential]]: synchronous synaptic currents and extracellular field principles underlying rhythm generation.
 - To be developed: quantitative metrics and statistical tests for ERD/ERS; quantitative morphological criteria for the mu waveform.
 
-## References
+## 关键文献与资料
 
-| Citation in text | Authors/institution, year, and title | Journal/publication information | DOI/permanent link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Jasper & Penfield, 1949, Arch Psychiatr Nervenkr) | Jasper H. & Penfield W., 1949, Electrocorticograms in man: effect of voluntary movement upon the electrical activity of the precentral gyrus | Archiv für Psychiatrie und Nervenkrankheiten, 183: 163–174 | https://doi.org/10.1007/BF01062488 | Original observation (intraoperative cortical recording) | Supports the early observation that voluntary movement alters electrical activity in the precentral region; bibliographic-level verification only |
 | (Chatrian et al., 1959, Electroencephalogr Clin Neurophysiol) | Chatrian G. E., Petersen M. C. & Lazarte J. A., 1959, The blocking of the rolandic wicket rhythm and some central changes related to movement | [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography\|Electroencephalography]] and Clinical Neurophysiology, 11(3): 497–510 | https://doi.org/10.1016/0013-4694(59)90048-3 | Original observation | Supports the naming of Rolandic wicket rhythm and its blocking with movement; bibliographic-level verification only |

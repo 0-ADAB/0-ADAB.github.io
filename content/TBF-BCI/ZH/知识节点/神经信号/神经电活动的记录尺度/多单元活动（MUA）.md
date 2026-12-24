@@ -1,13 +1,15 @@
 ---
 publish: true
-aliases:
-  - MUA
-  - Multi-unit activity
-  - Multiunit activity
-  - 多单位活动
+type: signal
 title: 多单元活动（MUA）
 description: 区分多单元尖峰计数与连续高频电压表征，说明神经群体来源、定量口径、运动解码及长期稳定性边界。
-created: 2026-12-18T14:40:54.785Z
+aliases:
+- MUA
+- Multi-unit activity
+- Multiunit activity
+- 多单位活动
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # 多单元活动（MUA）
@@ -127,9 +129,9 @@ Chestek 等研究猕猴长期植入阵列，发现采用阈值越过事件可在
 
 (Buzsáki et al., 2012, Nat Rev Neurosci; Perel et al., 2015, J Neurophysiol; Chestek et al., 2011, J Neural Eng; Flint et al., 2013, J Neural Eng)
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Buzsáki et al., 2012, Nat Rev Neurosci | Buzsáki、Anastassiou、Koch（2012）. The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes. | Nat Rev Neurosci 13:407–420 | https://doi.org/10.1038/nrn3241 | 综述 | 期刊页面摘要及正文摘录；细胞外电流的多重来源、体积传导与不同记录尺度。 |
 | Stark & Abeles, 2007, J Neurosci | Stark & Abeles（2007）. Predicting movement from multiunit activity. | J Neurosci 27:8387–8394 | https://doi.org/10.1523/JNEUROSCI.1321-07.2007 | 原始研究 | PubMed 摘要、图 1–2 图注及 PMC 方法摘录；RMS 型 MUA、动物运动预测。 |

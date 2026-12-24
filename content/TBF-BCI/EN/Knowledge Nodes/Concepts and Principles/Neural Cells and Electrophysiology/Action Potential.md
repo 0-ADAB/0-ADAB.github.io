@@ -99,7 +99,7 @@ Action potentials are the direct or indirect source of several BCI signal modali
 - [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Event-Related and Evoked Signals/G-017 Other Evoked Potentials and Movement-Related Potentials (VEP, ASSR, SEP, MRCP, BP, N200, MMN)|G-017 Other Evoked Potentials and Movement-Related Potentials (VEP, ASSR, SEP, MRCP, BP, N200, MMN)]] — event-related population potentials.
 - [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Magnetic, Hemodynamic, and Optical Signals/BOLD fMRI Signal|BOLD fMRI Signal]] — a hemodynamic signal indirectly linked to metabolic cost.
 
-## References
+## 关键文献与资料
 
 | Section of attribution | In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

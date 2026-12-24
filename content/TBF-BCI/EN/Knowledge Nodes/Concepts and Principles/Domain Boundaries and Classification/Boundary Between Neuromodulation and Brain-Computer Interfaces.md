@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Boundary Between Neuromodulation and Brain-Computer Interfaces
-description: Distinguishes neuromodulation from brain-computer interfaces by two criteria—central readout and external output—and explains how to handle the overlap zone and cases where the criteria fail.
-created: 2026-12-18T18:02:53.155Z
+type: concept
+title: "Boundary Between Neuromodulation and Brain-Computer Interfaces"
+description: "Distinguishes neuromodulation from brain-computer interfaces by two criteria—central readout and external output—and explains how to handle the overlap zone and cases where the criteria fail."
+aliases: []
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Boundary Between Neuromodulation and Brain-Computer Interfaces
@@ -67,9 +70,9 @@ There is no consensus in the literature on classificatory boundaries; usage of n
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/Levels of Research Evidence and Bias|Levels of Research Evidence and Bias]]: evidence levels must be aligned first when comparing efficacy across fields.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/C-108 Clinical and User Outcome Metrics (MCID, ADL, Quality of Life)|C-108 Clinical and User Outcome Metrics (MCID, ADL, Quality of Life)]]: shared outcome scales must be distinguished by indication.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Kringelbach et al., 2007, Nat Rev Neurosci) | Kringelbach ML, Jenkinson N, Owen SLF, Aziz TZ. 2007. Translational principles of deep brain stimulation | Nature Reviews Neuroscience, 8(8): 623–635 | 10.1038/nrn2196 | Review | Supports the defining characterization of DBS as neuromodulation and the uncertainty of its mechanisms; verification limited to abstract |
 | (Lozano & Lipsman, 2013, Neuron) | Lozano AM, Lipsman N. 2013. Probing and Regulating Dysfunctional Circuits Using Deep Brain Stimulation | Neuron, 77(3): 406–424 | 10.1016/j.neuron.2013.01.020 | Review | Supports the dual "probing + regulation" characterization; verification limited to bibliographic record and abstract |

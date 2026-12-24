@@ -176,6 +176,6 @@ Candidate dependency ranges specified by the master blueprint: F/C10 Ethics and 
 
 Specific candidate nodes are listed in "Sub-Questions and Organizational Framework." Adjacent curation numbers serve only to explain editorial division of labor. Since actual files, node main text, and human-review status have not been verified, no Obsidian bidirectional links are established and candidate dependencies are not treated as reviewed reading entries.
 
-## References
+## 关键文献与资料
 
 No original materials actually obtained and verified to support this article's scientific, technical, ethical, or institutional statements are available; no empty table or fabricated citations are generated. The question scope and candidate dependencies are based on the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; evidence boundaries follow the _Three-Stage Knowledge Organization Principles v1.0_ and the _BCI Knowledge Curation Agent Prompt v1.0_; main-text structure follows _BCI\_Template\_question\_review\_v0.1_. These construction documents are editorial-organization grounds, not scientific evidence or proof of current norms.

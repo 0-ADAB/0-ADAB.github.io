@@ -130,7 +130,7 @@ Related navigation topics are N/T05 and N/S4; related curation candidates includ
 
 Actual foundation node files and review status have not been confirmed in this round, and no formal Obsidian wikilinks are established.
 
-## References
+## 关键文献与资料
 
 This round has not obtained original scientific materials supporting the specific mechanisms, task performance, or usage conditions of the four paradigms, so no table of scientific references is listed for now.
 

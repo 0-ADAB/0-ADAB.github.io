@@ -284,11 +284,11 @@ In this stable one-dimensional continuous system, if one mistakenly sets (h=50,\
 - **Suggested to verify/build separately:** Wilson–Cowan model, neural mass models, neural field models, mean-field approximations, excitation–inhibition balance, inhibition-stabilized networks (ISN), stabilized supralinear networks (SSN), spiking neural networks, attractor networks, continuous attractors, rate RNNs, low-rank RNNs, chaotic neural networks, working memory, neural population dynamics, model identifiability, and neural-recording observation models.
 - **Possible hierarchy:** Treat "rate model" as an upper-level computational method; treat "Wilson–Cowan," "continuous attractor," "neural mass model," and "stabilized supralinear network" as specialized topics; do not mistake application cases for strict synonyms of the model.
 
-## References
+## 关键文献与资料
 
 > **Bibliographic arrangement:** The main text uses the author–year–journal format `(author et al., year, journal abbreviation)`; two authors retain both surnames. Sources are sorted by formal publication year and cover original theory, mathematical analysis, model–experiment comparisons, neural perturbations, methodological counterexamples, and recent research. **This is a representative bibliography for manual item-by-item verification, not a preregistered systematic review or quantitative meta-analysis.** For papers published online in 2026 whose final volume/pages are not yet confirmed, no speculative numbers are given.
 
-| In-text citation | Authors, year, and full paper title | Journal and volume/pages | DOI/permanent link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Wilson & Cowan, 1972, Biophys J) | Hugh R. Wilson; Jack D. Cowan (1972). _Excitatory and inhibitory interactions in localized populations of model neurons_ | Biophys J 12(1):1–24 | [10.1016/S0006-3495(72)86068-5](https://doi.org/10.1016/S0006-3495\(72\)86068-5) | Foundational mathematical model | Coupled nonlinear differential equations for E/I populations can produce multistability and oscillations; not a direct circuit identification of each cortical cell class. |
 | (Wilson & Cowan, 1973, Kybernetik) | Hugh R. Wilson; Jack D. Cowan (1973). _A mathematical theory of the functional dynamics of cortical and thalamic nervous tissue_ | Kybernetik 13(2):55–80 | [10.1007/BF00288786](https://doi.org/10.1007/BF00288786) | Neural field theory | Extended the population model to spatially distributed networks in cortex and thalamus; parameters and spatial scale are modeling assumptions. |

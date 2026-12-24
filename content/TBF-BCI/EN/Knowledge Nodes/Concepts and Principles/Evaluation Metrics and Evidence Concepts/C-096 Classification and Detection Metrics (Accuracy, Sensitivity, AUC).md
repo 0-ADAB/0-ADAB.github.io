@@ -1,8 +1,12 @@
 ---
 publish: true
+type: concept
 title: Classification and Detection Metrics (Accuracy, Sensitivity, AUC)
 description: The family of performance measures for discriminative tasks in BCI—accuracy and balanced accuracy, sensitivity and specificity, precision, F1 score, and ROC AUC—including their definitions, calculation formulas, failure modes under class imbalance, and reporting standards.
-created: 2026-12-18T17:59:00.782Z
+aliases: []
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
+source: "⟲ Topic correspondence to Brain Science Forest (stage-2 verification record, 2026-12-07; for verdicts and candidates, see Help Documentation/Stage-2 ⟲ Overlap Verification Ledger.md; this page was substantiated by DeepSeek-V4.1-Flash and does not replace the main text)"
 ---
 
 # Classification and Detection Metrics (Accuracy, Sensitivity, AUC)
@@ -137,7 +141,7 @@ The formalization of the F-measure can be traced to van Rijsbergen's information
 
 Fawcett's introduction systematically covers ROC construction, AUC calculation, and classifier comparison, and discusses interpretation under imbalance and cost sensitivity; it is the most cited introductory review on the subject (Fawcett, 2006, Pattern Recognit Lett). Hanley and McNeil give the probabilistic interpretation of AUC and a standard-error estimator under the binormal assumption (Hanley & McNeil, 1982, Radiology). DeLong et al. solved the problem of comparing correlated ROC curves, and their nonparametric covariance estimator remains a common implementation for AUC confidence intervals (DeLong et al., 1988, Biometrics). McClish proposed partial ROC curve analysis because full-curve integration is diluted by irrelevant intervals, and this is the standard source for pAUC (McClish, 1989, Med Decis Making). Sokolova and Lapalme systematically review common metrics for classification tasks, analyzing applicability conditions and failure modes item by item (Sokolova & Lapalme, 2009, Inf Process Manag).
 
-## References
+## 关键文献与资料
 
 | Section | In-text citation | Authors/institutions, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

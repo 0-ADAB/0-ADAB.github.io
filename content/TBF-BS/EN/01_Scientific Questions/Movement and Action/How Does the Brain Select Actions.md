@@ -171,11 +171,11 @@ The key criterion is whether an intervention **can specifically change choice co
 - **Research Objects and Scales Axis:** basal ganglia, striatum, direct pathway, indirect pathway, subthalamic nucleus, superior colliculus, dorsal premotor cortex, primary motor cortex, midbrain dopamine neurons.
 - **Methods and Models Axis:** evidence-accumulation models, drift-diffusion models, reinforcement learning, goal-devaluation tasks, stop-signal tasks, optogenetics, single-unit recording, population dynamics.
 
-## References
+## 关键文献与资料
 
 **Editorial convention:** The text uniformly uses `(author, year, journal abbreviation)`; two authors retain both surnames, and multiple authors use `et al.`; the reference table shows authors, full English titles, bibliographic information, verifiable DOIs, the nature of the source, and boundaries of support. The table below is a **thematic selection of evidence**, not a PRISMA-compliant systematic review. Studies published online in 2025 and assigned to volume issues in 2026 are cited uniformly by the **formal volume year 2026**.
 
-| In-text citation | Authors, year, and paper title | Journal and bibliographic information | DOI / permanent link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Mink, 1996, Prog Neurobiol) | Mink, J. W. (1996). The basal ganglia: focused selection and inhibition of competing motor programs. | Prog Neurobiol 50:381–425 | [DOI](https://doi.org/10.1016/S0301-0082\(96\)00042-1) | Review / theory | Proposes the classic model of basal ganglia inhibition of competing programs; not a direct test of all actions. |
 | (Redgrave et al., 1999, Neuroscience) | Redgrave, P., Prescott, T. J., & Gurney, K. (1999). The basal ganglia: a vertebrate solution to the selection problem? | Neuroscience 89:1009–1023 | [DOI](https://doi.org/10.1016/S0306-4522\(98\)00319-4) | Theory / review | Interprets the basal ganglia as a selection mechanism in resource competition; a model is not a final conclusion. |

@@ -217,6 +217,6 @@ Specific EEG physiological sources, signal mechanisms of paradigms, algorithm su
 
 The above are candidate mappings, not reviewed formal knowledge dependencies. Directions for further reading: R-02, R-06, R-09, R-10, R-11, R-12, R-13, R-14, R-15, R-21, R-26, R-29; D-03, D-06, D-07, D-08, D-09, D-10, D-11. Candidate navigation entries N/T02, N/T05, N/T08.
 
-## References
+## 关键文献与资料
 
 Editorial basis: BCI Knowledge Base Content Development Master Blueprint v1.0, R-16, N/T02, N/T05, N/T08, and related candidate nodes; Three-Stage Knowledge Organization Principles v1.0; Topic Review Template v0.1; Knowledge Curation Agent Prompt v1.0. The above documents are used to determine scope, classification, and production standards, and are not evidence of scientific or product performance. Reviewed Foundation main texts and related primary materials have not been obtained; no scientific citations or reference list are established at present.

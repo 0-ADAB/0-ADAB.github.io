@@ -1,14 +1,16 @@
 ---
 publish: true
-aliases:
-  - Cross-session feature alignment
-  - Cross-session data alignment
-  - Inter-session alignment
-  - Across-day neural alignment
-  - Cross-day feature alignment
+type: method
 title: Cross-Session Feature Alignment
 description: Statistical and spatial drift of feature coordinates across different recording sessions of the same user, Euclidean and Riemannian covariance alignment, Procrustes, tangent space, CCA, neural manifold and latent dynamics alignment, and prospective validation.
-created: 2026-12-19T06:26:15.021Z
+aliases:
+- Cross-session feature alignment
+- Cross-session data alignment
+- Inter-session alignment
+- Across-day neural alignment
+- Cross-day feature alignment
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Cross-Session Feature Alignment
@@ -562,9 +564,9 @@ The study compared RPA, TSA, and Hermitian positive-definite covariance produced
 
 Alignment can support model reuse only when the chosen model is identifiable, shared structure exists, and validation succeeds. The general formulas and algebraic derivations in this article are distinguished from the specific implementations of the original papers; some method papers only yielded abstracts or open-text excerpts, and full hyperparameters, comparisons, and reproduction code remain to be verified item by item. No independent algorithm reproduction was performed, and the `draft` review status is retained.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitation |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Zanini et al., 2018, IEEE Trans Biomed Eng | Zanini P, Congedo M, Jutten C, Said S, Berthoumieu Y. Transfer Learning: A Riemannian Geometry Framework With Applications to Brain-Computer Interfaces. | 65(5):1107–1116 | https://doi.org/10.1109/TBME.2017.2742541 | Original method | PubMed abstract: SPD affine alignment, cross-session and cross-subject, validation on two datasets. |
 | Degenhart et al., 2020, Nat Biomed Eng | Degenhart AD et al. Stabilization of a brain–computer interface via the alignment of low-dimensional spaces of neural activity. | 4:672–685 | https://doi.org/10.1038/s41551-020-0542-9 | Animal online original study | Publisher abstract and later method description: stable manifold, alignment without intent labels. |

@@ -247,6 +247,6 @@ Scientific evidence is not yet available to confirm specific write-in mechanisms
 
 The above are candidate mappings; node files and review records have not been verified. Further reading directions: R-01, R-04, R-12, R-13, R-14, R-15, R-17, R-18, R-20, R-25, R-27, R-29, R-35; D-16. Candidate navigation entries N/T04, N/A05, N/A04.
 
-## References
+## 关键文献与资料
 
 Editorial basis: R-19 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_ and corresponding candidate nodes; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; _BCI Knowledge Curation Construction Agent Prompt v1.0_. The above materials serve only to determine scope, classification, and production conventions and are not scientific or clinical safety evidence. Reviewed Foundation main text and original materials have not been obtained, so no scientific citations or reference table are generated for now.

@@ -126,7 +126,7 @@ Coupling is the **physical prerequisite for an entire class of noninvasive BCIs*
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Meningeal and Cerebrovascular Anatomy|Meningeal and Cerebrovascular Anatomy]], [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Neurons and Glial Cells|Neurons and Glial Cells]] — anatomical basis of blood vessels and structural background of astrocytes and vascular endfeet.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Action Potential|Action Potential]], [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Synaptic Transmission|Synaptic Transmission]], [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Neural Population Activity|Neural Population Activity]] — millisecond-scale neural quantities, belonging to a different level from second-scale blood-flow signals.
 
-## References
+## 关键文献与资料
 
 | Section | In-text citation | Authors/Institutions, Year, and Title | Journal/Publication Information | DOI/Stable Link | Source Type | Main Support and Limitations |
 | --- | --- | --- | --- | --- | --- | --- |

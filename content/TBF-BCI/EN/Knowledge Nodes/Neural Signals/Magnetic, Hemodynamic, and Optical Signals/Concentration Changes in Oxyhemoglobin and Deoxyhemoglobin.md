@@ -1,15 +1,17 @@
 ---
 publish: true
-aliases:
-  - ΔHbO
-  - ΔHbR
-  - ΔHbO₂
-  - ΔHHb
-  - Hemoglobin concentration changes
-  - hemoglobin concentration changes
+type: signal
 title: Concentration Changes in Oxyhemoglobin and Deoxyhemoglobin
 description: Describes the physiological origins, optical conversion models, units, confounders, and fNIRS brain–computer interface applications of cerebral blood-oxygen-related concentration changes.
-created: 2026-12-18T17:59:47.030Z
+aliases:
+- ΔHbO
+- ΔHbR
+- ΔHbO₂
+- ΔHHb
+- Hemoglobin concentration changes
+- hemoglobin concentration changes
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Concentration Changes in Oxyhemoglobin and Deoxyhemoglobin
@@ -137,9 +139,9 @@ Online use must account for the hemodynamic response time, feature window, and p
 
 (Scholkmann et al., 2014, NeuroImage; Tachtsidis & Scholkmann, 2016, Neurophotonics; Yücel et al., 2021, Neurophotonics; Naseer & Hong, 2015, Front Hum Neurosci)
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Scholkmann et al., 2014, NeuroImage | Scholkmann et al. (2014). A review on continuous wave functional near-infrared spectroscopy and imaging instrumentation and methodology. | NeuroImage 85:6–27 | https://pubmed.ncbi.nlm.nih.gov/23684868/ | Review | Optical models, units, and conditions; abstract and relevant excerpts from the published main text. |
 | Delpy et al., 1988, Phys Med Biol | Delpy et al. (1988). Estimation of optical pathlength through tissue from direct time of flight measurement. | Phys Med Biol 33:1433–1442 | https://doi.org/10.1088/0031-9155/33/12/008 | Original methodological research | Optical pathlength in scattering tissue; bibliographic information and abstract entry. |

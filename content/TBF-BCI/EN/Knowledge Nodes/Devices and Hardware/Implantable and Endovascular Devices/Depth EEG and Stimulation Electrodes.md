@@ -226,9 +226,9 @@ The FDA's 2023 K223269 is a regulatory record for specific Spencer Probe depth e
 - Microwire electrode arrays, microelectrode materials, and surface coatings: micro-macro composite structures and electrochemical interfaces.
 - Implantable pulse generators (IPGs) and constant-current neural stimulators: stimulation generation and control components.
 
-## References
+## 关键文献与资料
 
-| In-text Citation | Authors/Institution, Year, and Title | Journal/Publication Details | DOI/Stable Link | Source Type | Main Support and Limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- | --- |
 | FDA, 2023, K223269 | FDA. Spencer Probe Depth Electrodes, K223269. | 510(k), 2023-05-18 | https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K223269 | Regulatory Record | Official database and regulatory-document index excerpt; temporary use; PDF not reviewed in full. |
 | DIXI, 2026 accessed, MICRODEEP | DIXI medical. MICRODEEP Depth Electrodes. | Official product page, accessed 2026-12-08 | https://diximedical.com/en-us/solutions/microdeep | Manufacturer Specification | Webpage text; product-family ranges, not independent testing. |

@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Metzger et al. 2023 Speech and Digital Avatar Interface
-description: An implanted speech neuroprosthesis research system achieving text, synthesized speech, and digital facial avatar output based on high-density electrocorticography recording and deep-learning sequence decoding.
-created: 2026-12-19T06:26:15.422Z
+type: system
+title: "Metzger et al. 2023 Speech and Digital Avatar Interface"
+description: "An implanted speech neuroprosthesis research system achieving text, synthesized speech, and digital facial avatar output based on high-density electrocorticography recording and deep-learning sequence decoding."
+aliases: []
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Metzger et al. 2023 Speech and Digital Avatar Interface
@@ -167,9 +170,9 @@ The revision involves one sentence in the main text, Figs. 1 and 5, Extended Dat
 
 This round obtained the original study abstract, main-text fragments and figure captions returned by publisher and PMC searches, and the author correction main text. Direct opening of publisher and PMC full text was restricted; complete supplementary methods, correction supplementary notes, source code, and raw data were not obtained item by item, and the experiment was not actually reproduced. Reproduction work needs particular verification of channel-order correction and data versions and cannot rely only on anatomical mapping in early author manuscripts.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Metzger et al., 2023, Nature) | Metzger, S. L., Littlejohn, K. T., Silva, A. B., et al. (2023). A high-performance neuroprosthesis for speech decoding and avatar control. | Nature, 620(7976), 1037–1046; published online 2023-08-23; PMID 37612505 | [DOI](https://doi.org/10.1038/s41586-023-06443-4); [PubMed](https://pubmed.ncbi.nlm.nih.gov/37612505/); [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10826467/) | Original human study, single-participant multimodal communication validation | Verified document identity, abstract, retrieved main text and figure captions, including text performance, some speech-synthesis metrics, and digital-avatar functions; complete methods and supplementary materials not obtained, anatomical analyses must be combined with 2024 correction |
 | (Metzger et al., 2024, Nature) | Metzger, S. L., Littlejohn, K. T., Silva, A. B., et al. (2024). Author Correction: A high-performance neuroprosthesis for speech decoding and avatar control. | Nature, 631, E13; 2024-07-04; PMID 38965438 | [DOI](https://doi.org/10.1038/s41586-024-07735-z); [PubMed](https://pubmed.ncbi.nlm.nih.gov/38965438/) | Formal author correction | Verified publisher-returned correction main text; supports channel-order error and its scope, does not provide new independent human functional validation; correction supplementary PDF not verified |

@@ -252,9 +252,9 @@ Motor observation and motor learning: movement-related tasks and changes in abil
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Neural Prosthesis|Neural Prosthesis]]: a downstream control device that takes execution features as reference.
 - To be built: event-related desynchronization/synchronization (ERD/ERS; this library has not yet established an independent node).
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Purves et al., 2001, Neuroscience | Purves D, Augustine GJ, Fitzpatrick D et al., eds. Neuroscience, 2nd ed. Lower Motor Neuron Circuits and Motor Control / Neural Centers Responsible for Movement | Sinauer Associates, NCBI Bookshelf | https://www.ncbi.nlm.nih.gov/books/NBK10979/ | Neuroscience textbook; chapter main text and relevant sections verified | Local motor circuits, lower motor neurons, motor units; related section https://www.ncbi.nlm.nih.gov/books/NBK10995/. |
 | Lemon, 2008, Annu. Rev. Neurosci. | Lemon RN. Descending pathways in motor control | 31:195–218 | https://doi.org/10.1146/annurev.neuro.31.060407.125547 | Specialist review; abstract verified | Multiple descending pathways and the whole motor network; not a unidirectional cortex-command model. |

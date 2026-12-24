@@ -167,11 +167,11 @@ Reproduction entry points:
 
 It is advisable to save software and plugin versions, MATLAB environment, original-data identifiers, reference mode, event coding, filtering and epoching parameters, ICA algorithm and random seed, component-removal rationale, and statistical design. Operation history aids reproduction but does not replace a complete environment record. This round did not actually install the software, download experimental data, or independently reproduce results.
 
-## References
+## 关键文献与资料
 
 Verification date: 2026-12-07. Online tutorials are dynamic pages; the verification year does not represent the publication year. The original paper, developer descriptions, and plugin studies support different claims respectively.
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Delorme & Makeig, 2004, J Neurosci Methods) | Delorme A, Makeig S. EEGLAB: an open source toolbox for analysis of single-trial EEG dynamics including independent component analysis | Journal of Neuroscience Methods, 134(1), 9–21 | [DOI](https://doi.org/10.1016/j.jneumeth.2003.10.009); [PubMed](https://pubmed.ncbi.nlm.nih.gov/15102499/) | Original software paper; formal abstract | Identity, architecture, historical license, and functions; full text not fully verified |
 | (EEGLAB, verified 2026, History) | EEGLAB. The first two decades of EEGLAB | Official historical review | [Document](https://eeglab.org/others/The_first_decade_of_EEGLAB.html) | Developer material | Early versions and operation history |

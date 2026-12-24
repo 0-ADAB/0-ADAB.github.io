@@ -1,13 +1,15 @@
 ---
 publish: true
-aliases:
-  - Continuous pursuit task
-  - Continuous target tracking task
-  - Pursuit tracking paradigm
-  - Continuous target tracking paradigm
-title: Continuous Target Tracking Task
+type: method
+title: "Continuous Target Tracking Task"
 description: Evaluates the continuous control capability of brain–computer interfaces using continuously changing targets and online movement feedback, covering target dynamics, control mapping, proxy labels, trajectory error, latency, and closed-loop validation.
-created: 2026-12-19T06:26:14.957Z
+aliases:
+- Continuous pursuit task
+- Continuous target tracking task
+- Pursuit tracking paradigm
+- Continuous target tracking paradigm
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Continuous Target Tracking Task
@@ -432,7 +434,7 @@ In clinical extrapolation, laboratory trajectory tracking, real assistive activi
 - Training: 8 training sessions, with groups performing the corresponding tasks according to study assignment; a physical robotic-arm experiment was also included.
 - Physical experiment: 6 of 19 candidates passed a pre-specified control-performance screening; a square workspace of 0.48 m side length was used, and inverse kinematics converted endpoint positions into robotic-arm joint actions.
 - Interpretation of evidence: the original abstract reports training learning and online imaging gains, but the relative improvements depend on the original definitions. Relative improvement multiples are not reinterpreted here as absolute accuracy. Physical results come from screened participants and are not unconditional population performance.
-- Reproducibility entry: [research data DOI](https://doi.org/10.5061/dryad.v46p2jh), from the PubMed data registration; not downloaded or re-run.
+- [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] entry: [research data DOI](https://doi.org/10.5061/dryad.v46p2jh), from the PubMed data registration; not downloaded or re-run.
 
 (Edelman et al., 2019, Sci Robot, Abstract and Materials and Methods)
 
@@ -466,9 +468,9 @@ Entry: [Scientific Data data description](https://doi.org/10.1038/s41597-024-040
 
 The above is based on task dynamics, the original CP studies, and continuous BCI evaluation guidelines (Edelman et al., 2019, Sci Robot; Forenzo et al., 2024, PNAS Nexus; Thompson et al., 2014, J Neural Eng). The mathematical examples and engineering checking rules given here are for reproduction design, not best parameters or clinical standards already jointly validated by all studies.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Edelman et al., 2019, Sci Robot) | B. J. Edelman et al. Noninvasive neuroimaging enhances continuous neural tracking for robotic device control | Science Robotics 4:eaaw6844 | [DOI](https://doi.org/10.1126/scirobotics.aaw6844); [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC6814169/) | Original human study | Abstract and obtained Methods excerpts: random targets, training, and robot mapping; data not fully re-run; physical subjects were screened. |
 | (Forenzo et al., 2024, PNAS Nexus) | Dylan Forenzo, Hao Zhu, Jenn Shanahan, Jaehyun Lim & Bin He. Continuous tracking using deep learning-based decoding for noninvasive brain–computer interface | PNAS Nexus 3:pgae145 | [DOI](https://doi.org/10.1093/pnasnexus/pgae145); [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC11060102/) | Original human study | Methods, Results, Discussion and Figs. 2, 3, 5: continuous labels, online comparison, and lag; the normalization statement in the text needs verification against code. |

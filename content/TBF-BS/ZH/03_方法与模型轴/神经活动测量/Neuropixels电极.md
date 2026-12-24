@@ -224,11 +224,11 @@ agent: "GPT-6"
 - **信号与分析：** [[TBF-BCI/ZH/知识节点/概念与原理/神经细胞与电生理/动作电位|动作电位]]、spike sorting、Kilosort、SpikeInterface、神经元群体编码、交叉相关、运动漂移校正、时间同步、脑区配准。
 - **推断与证据质量：** 测量信度、[[TBF-BS/ZH/04_证据与推理轴/证据质量/可重复性|可重复性]]、因果推断、伪重复、细胞类型识别、采样偏差。
 
-## 参考资料
+## 关键文献与资料
 
 以下引文统一采用 `(作者 et al., 年份, 期刊简称)` 格式；两位作者保留双方姓氏，单作者保留姓氏。表中所列为可核查的正式论文 DOI，包含**原始硬件研究、算法与地面真值验证、跨实验室重复、综述／方法标准和应用研究**。引用“方法综述／标准”表示它们提出或总结方法，不应冒充证明某项生物学因果关系的独立实验。
 
-| 正文引用 | 作者、年份与论文题名 | 期刊信息 | DOI／永久链接 | 资料性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Buzsáki, 2004, Nat Neurosci) | Buzsáki G. Large-scale recording of neuronal ensembles. | Nat Neurosci 7:446–451 (2004) | [DOI](https://doi.org/10.1038/nn1233) | 观点／技术背景 | 说明群体神经活动测量的科学动机；不构成 Neuropixels 性能测试。 |
 | (Gold et al., 2006, J Neurophysiol) | Gold C, Henze DA, Koch C, Buzsáki G. On the origin of the extracellular action potential waveform: a modeling study. | J Neurophysiol 95:3113–3128 (2006) | [DOI](https://doi.org/10.1152/jn.00979.2005) | 生物物理建模 | 说明胞外波形受形态、膜电流和电极位置影响；模型不能单独确定真实细胞身份。 |

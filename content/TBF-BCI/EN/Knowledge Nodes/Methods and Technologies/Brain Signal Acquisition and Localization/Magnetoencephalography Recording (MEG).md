@@ -276,11 +276,11 @@ What can be extrapolated to BCI is the conclusions concerning temporal time cour
 - Electrode localization and image co-registration: fundamental methods for aligning spatial coordinates with individual anatomy.
   Formal knowledge-base link targets have not yet been confirmed; these are recorded by topic name for now.
 
-## References
+## 关键文献与资料
 
 The main text uses `(author et al., year, journal abbreviation)`; two authors use `&`. The reference table includes full titles, journal volumes/pages, DOIs, evidence type, and support boundaries. **Original records, computational methods, peer review, practice guidelines, and commentaries/prospects are different levels of evidence**, each noted separately in the table.
 
-| In-text citation | Authors, year, and paper/material title | Journal, volume, pages | DOI/permanent link | Nature of material | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Cohen, 1972, Science) | Cohen D. (1972). [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Magnetoencephalography\|Magnetoencephalography]]: detection of the brain's electrical activity with a superconducting magnetometer. | Science 175(4022):664–666 | [DOI original](https://doi.org/10.1126/science.175.4022.664) | Classic original record | Validates that superconducting magnetic sensors can non-invasively measure human brain magnetic fields; not a validation of modern whole-head source localization capability. |
 | (Sutherling et al., 1987, Ann Neurol) | Sutherling WW, Crandall PH, Engel J Jr, Darcey TM, Cahan LD, Barth DS. (1987). The magnetic field of complex partial seizures agrees with intracranial localizations. | Ann Neurol 21(6):548–558 | [DOI original](https://doi.org/10.1002/ana.410210605) | Clinical original study / limited cases | Compares MEG during seizures with intracranial or other localization evidence; small case count, cannot be generalized to all surgical decisions. |

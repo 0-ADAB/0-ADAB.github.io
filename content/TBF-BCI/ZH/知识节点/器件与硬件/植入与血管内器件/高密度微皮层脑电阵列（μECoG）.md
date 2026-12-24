@@ -1,14 +1,16 @@
 ---
 publish: true
-aliases:
-  - Micro-electrocorticography
-  - μECoG
-  - µECoG
-  - High-density micro-ECoG array
-  - 微型皮层脑电阵列
+type: hardware
 title: 高密度微皮层脑电阵列（μECoG）
 description: 用于高密度皮层表面电位记录的微型电极阵列，涵盖薄膜结构、空间采样、主动复用、信号质量、人体术中语音解码及临床转化。
-created: 2026-12-18T14:40:56.759Z
+aliases:
+- Micro-electrocorticography
+- μECoG
+- µECoG
+- High-density micro-ECoG array
+- 微型皮层脑电阵列
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # 高密度微皮层脑电阵列（μECoG）
@@ -212,9 +214,9 @@ Duraivel等对4名能正常言语的患者进行术中μECoG研究，并与11名
 
 ### 1,024位点人体术中映射
 
-Konrad等（2025）报告8名接受脑肿瘤相关手术的患者，4例进行感觉诱发电位相关运动区映射，4例进行清醒语言映射。研究报告0.4 mm尺度的相位反转定位表现，并观察到语言相关beta活动。这是特定术中映射证据，不能将0.4 mm推广为任意脑区或信号的绝对空间分辨率（Konrad et al., 2025, J. Neural Eng.）。
+Konrad等（2025）报告8名接受脑肿瘤相关手术的患者，4例进行感觉诱发电位相关运动区映射，4例进行清醒语言映射。研究报告0.4 mm尺度的相位反转定位表现，并观察到语言相关beta活动。这是特定术中映射证据，不能将0.4 mm推广为任意脑区或信号的绝对空间分辨率(Konrad et al., 2025, J. Neural Eng.)。
 
-Hettick等论文2025年在线、2026年正式卷期刊载，包含猪、尸体及5名人体术中研究。动物慢性组织观察为42天；不能将其写成人体慢性植入42天。多名作者与开发公司存在雇佣、顾问或持股关系，应在评价独立性时保留这一信息（Hettick et al., 2026, Nat. Biomed. Eng.）。两个临床系列是否有重合未完整核实，不累计为13名独立受试者。
+Hettick等论文2025年在线、2026年正式卷期刊载，包含猪、尸体及5名人体术中研究。动物慢性组织观察为42天；不能将其写成人体慢性植入42天。多名作者与开发公司存在雇佣、顾问或持股关系，应在评价独立性时保留这一信息(Hettick et al., 2026, Nat. Biomed. Eng.)。两个临床系列是否有重合未完整核实，不累计为13名独立受试者。
 
 ## 安全性、可靠性与适用限制
 
@@ -228,13 +230,13 @@ Hettick等论文2025年在线、2026年正式卷期刊载，包含猪、尸体�
 | 伪迹与定位误差 | 声学、运动、电磁和错误配准可能影响神经解释。 |
 | 临床外推 | 术中短时记录、动物慢性研究和长期临床BCI并非同一级证据。 |
 
-FDA于2025年3月30日对Layer 7-T作出510(k)实质等同性决定，适用范围为少于30天的临时皮层表面记录、监测及刺激。官方摘要还注明单次使用、不具MRI兼容性、专业医疗环境使用。本节点核对监管原文PDF第4、6页，不将此许可写成长期全植入BCI已获准上市（FDA, 2025, K242618）。其他研究器件不得借用该许可。
+FDA于2025年3月30日对Layer 7-T作出510(k)实质等同性决定，适用范围为少于30天的临时皮层表面记录、监测及刺激。官方摘要还注明单次使用、不具MRI兼容性、专业医疗环境使用。本节点核对监管原文PDF第4、6页，不将此许可写成长期全植入BCI已获准上市(FDA, 2025, K242618)。其他研究器件不得借用该许可。
 
 本文未取得全部研究阵列的完整长期安全和可靠性报告，不提供植入、拆除、刺激配置或器件改造流程。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Viventi et al., 2011, Nat. Neurosci. | Jonathan Viventi et al. Flexible, foldable, actively multiplexed, high-density electrode array for mapping brain activity in vivo | Nature Neuroscience 14, 1599–1605 | [DOI](https://doi.org/10.1038/nn.2973) · [全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC3235709/) | 器件及动物研究；正文 | 有源矩阵、几何、复用及空间记录。 |
 | Duraivel et al., 2023, Nat. Commun. | Suseendrakumar Duraivel et al. High-resolution neural recordings improve the accuracy of speech decoding | Nature Communications 14, 6938 | [DOI](https://doi.org/10.1038/s41467-023-42555-1) | 人体研究；正文及图表 | LCP阵列、ESNR、音素分类，跨组比较限制。 |

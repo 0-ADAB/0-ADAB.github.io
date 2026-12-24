@@ -1,11 +1,11 @@
 ---
 publish: true
-aliases:
-  - human–machine co-adaptation
-  - mutual learning
-title: Human–Machine Co-adaptation
-description: User learning and online decoder updates occur simultaneously within the closed loop, producing two-timescale nonstationarity; evaluation must separate user learning effects from algorithmic improvements.
-created: 2026-12-18T17:36:35.380Z
+type: concept
+title: "Human–Machine Co-adaptation"
+description: "User learning and online decoder updates occur simultaneously within the closed loop, producing two-timescale nonstationarity; evaluation must separate user learning effects from algorithmic improvements."
+aliases: ["human–machine co-adaptation", "mutual learning"]
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Human–Machine Co-adaptation
@@ -60,9 +60,9 @@ Attribution is the main gap: most studies report joint effects, separation desig
 
 The following is a **framework for the research and clinical translation workflow**, not an operational guide for individuals to independently carry out implantation, stimulation, or parameter tuning.
 
-4. **Establish decoding and safety control.** Collect labelled movement intentions and signals, and complete calibration, model training, and in-the-loop adaptation; set hardware and software safeguards against false triggering, latency, sustained grasping, excessive contact force, and unintended movement. Experimental high-dimensional control does not guarantee equal reliability in the home environment (Wodlinger et al., 2015, J Neural Eng) (Trout et al., 2025, Nat Commun).
-5. **Evaluate the sensory and functional closed loop.** Conduct comparable tests across visual feedback alone, added feedback, different stimulation encodings, and shared control, recording task-specific completion rate, grip-force control, movement time, cognitive burden, and the user’s subjective sensory quality (Valle et al., 2018, Neuron) (George et al., 2019, Sci Robot).
-6. **Carry out long-term follow-up and ongoing support.** Track wear time, skin burden, device failures, interface stability, repairs, retraining, and reasons for abandonment; implant recipients especially need long-term monitoring and alternative support plans after malfunction or trial cessation (Ortiz-Catalan et al., 2020, N Engl J Med) (NEJM, 2022, Correction) (Biddiss & Chau, 2007, Am J Phys Med Rehabil).
+4. **Establish decoding and safety control.** Collect labelled movement intentions and signals, and complete calibration, model training, and in-the-loop adaptation; set hardware and software safeguards against false triggering, latency, sustained grasping, excessive contact force, and unintended movement. Experimental high-dimensional control does not guarantee equal reliability in the home environment (Wodlinger et al., 2015, J Neural Eng; Trout et al., 2025, Nat Commun).
+5. **Evaluate the sensory and functional closed loop.** Conduct comparable tests across visual feedback alone, added feedback, different stimulation encodings, and shared control, recording task-specific completion rate, grip-force control, movement time, cognitive burden, and the user’s subjective sensory quality (Valle et al., 2018, Neuron; George et al., 2019, Sci Robot).
+6. **Carry out long-term follow-up and ongoing support.** Track wear time, skin burden, device failures, interface stability, repairs, retraining, and reasons for abandonment; implant recipients especially need long-term monitoring and alternative support plans after malfunction or trial cessation (Ortiz-Catalan et al., 2020, N Engl J Med; NEJM, 2022, Correction) (Biddiss & Chau, 2007, Am J Phys Med Rehabil).
 
 > Source: excerpted from the Brain Science Forest page `05_Application and Translation Axis/Neuroengineering/Neuroprosthetic Control.md` (merged in Phase 2 on 2026-12-07, blueprint entry C-079, assessment: partially similar); the remaining sections have been completed through routine construction.
 
@@ -79,9 +79,9 @@ The following is a **framework for the research and clinical translation workflo
 - [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Effect Size and Confidence Interval|Effect Size and Confidence Interval]]: reporting requirements for longitudinal designs.
 - [[TBF-BS/EN/04_Evidence and Reasoning/Types of Inference/Correlation and Causation|Correlation and Causation]]: attribution of joint improvement.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/affiliation, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Vidaurre et al., 2011, J Neural Eng) | Vidaurre C, Sannelli C, Müller KR, Blankertz B. Co-adaptive calibration to improve BCI efficiency. 2011 | J Neural Eng 8:025009 | https://doi.org/10.1088/1741-2560/8/2/025009 | Original research (EEG co-adaptive calibration) | Supports that 20%–25% of users cannot gain sensorimotor-rhythm control and that co-adaptation is effective for novices and non-responders; verification limited to the abstract, without per-participant data or statistical details |
 | (Vidaurre et al., 2011, Neural Comput) | Vidaurre C, Sannelli C, Müller KR, Blankertz B. Machine-learning-based coadaptive calibration for brain-computer interfaces. 2011 | Neural Comput 23:791–816 | https://doi.org/10.1162/neco\_a\_00089 | Original research (offline-calibration-free pipeline) | Supports that 6 of 11 volunteers achieved usable performance in 3–6 minutes, non-responders gained significant control within 60 minutes, and unsupervised tracking of drift gave unbiased performance estimates; verification limited to the abstract |

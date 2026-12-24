@@ -1,23 +1,25 @@
 ---
 publish: true
-aliases:
-  - Biocompatibility evaluation
-  - Biological evaluation of medical devices
-  - Biological safety assessment
-  - ISO 10993
-  - Biological evaluation of neural interfaces
+type: method
 title: Biocompatibility Evaluation Methods
 description: Based on the intended use of a medical device, human exposure, and lifecycle risks, this method integrates material and chemical characterization, toxicological risk, and evidence from in vitro and local implantation responses to evaluate the biological safety of neural interface devices and its relationship to long-term function.
-created: 2026-12-18T18:05:55.505Z
+aliases:
+- Biocompatibility evaluation
+- Biological evaluation of medical devices
+- Biological safety assessment
+- ISO 10993
+- Biological evaluation of neural interfaces
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Biocompatibility Evaluation Methods
 
-> **In a sentence:** Biocompatibility evaluation is a method used within risk management to select and integrate appropriate evidence on biological safety according to the final medical device composition, mode and duration of contact, chemical exposure, and tissue–device interactions, rather than a set of fixed tests that can establish safety for all conditions of use (ISO, 10993-1:2025; FDA, 2023, ISO 10993-1 Guidance).
+> **In a sentence:** [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Biocompatibility|Biocompatibility]] evaluation is a method used within risk management to select and integrate appropriate evidence on biological safety according to the final medical device composition, mode and duration of contact, chemical exposure, and tissue–device interactions, rather than a set of fixed tests that can establish safety for all conditions of use (ISO, 10993-1:2025; FDA, 2023, ISO 10993-1 Guidance).
 
 ## Quick Understanding
 
-Biocompatibility is not an absolute property of a material apart from its use. When the same material is made into a scalp electrode, an endovascular electrode, a cortical surface array, or a chronically implanted intracortical microelectrode, the contacted tissue, duration of exposure, actual surface, chemical release, mechanical effects, and tissue responses may all differ.
+[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Biocompatibility|Biocompatibility]] is not an absolute property of a material apart from its use. When the same material is made into a scalp electrode, an endovascular electrode, a cortical surface array, or a chronically implanted intracortical microelectrode, the contacted tissue, duration of exposure, actual surface, chemical release, mechanical effects, and tissue responses may all differ.
 
 The focus of biological evaluation is to identify potential biological hazards from the intended use and device lifecycle, integrate material, chemical, toxicological, in vitro, nonclinical, and clinical evidence, and determine whether unresolved biological risks remain. It is not equivalent to merely performing the three tests for cytotoxicity, sensitization, and irritation, nor does it mean that every device must complete every test in the ISO 10993 series.
 
@@ -193,7 +195,7 @@ FDA Recognition No. 2-313 grants partial recognition of ISO 10993-1:2025, with a
 
 The record makes clear that FDA will accept declarations of conformity to the older ISO 10993-1:2018 (Recognition No. 2-258) in support of premarket submissions until July 1, 2029, and will no longer accept declarations under that recognition number after the transition period. This transition relates to FDA's specific declaration-of-conformity policy; it is not a globally harmonized effective date, nor does it establish that any product automatically conforms to either the older or the newer edition (FDA, Recognition 2-313).
 
-FDA's formal 2023 guidance on ISO 10993-1 remains independently applicable; the official release page for the 2024 document _Chemical Analysis for Biocompatibility Assessment of Medical Devices_ designates it as a draft, so it cannot be treated as a formally implemented final requirement (FDA, 2023, ISO 10993-1 Guidance; FDA, 2024, Chemical Analysis Draft). The authorized full texts of the standards and a clause-by-clause verification of the complete guidance were not obtained for this review; specific mandatory test parameters are therefore not given, nor is the current FDA recognition status of every substandard exhausted.
+FDA's formal 2023 guidance on ISO 10993-1 remains independently applicable; the official release page for the 2024 document _Chemical Analysis for [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Biocompatibility|Biocompatibility]] Assessment of Medical Devices_ designates it as a draft, so it cannot be treated as a formally implemented final requirement (FDA, 2023, ISO 10993-1 Guidance; FDA, 2024, Chemical Analysis Draft). The authorized full texts of the standards and a clause-by-clause verification of the complete guidance were not obtained for this review; specific mandatory test parameters are therefore not given, nor is the current FDA recognition status of every substandard exhausted.
 
 ### 3. China's GB/T 16886 Series
 
@@ -301,7 +303,7 @@ The main catalogue entries for the ISO 10993 series, the complete public HTML en
 
 ## Applicability Limits and Failure Conditions
 
-- Biocompatibility depends on the final device, contact, and lifecycle; it cannot be replaced by a single material name or certification.
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Biocompatibility|Biocompatibility]] depends on the final device, contact, and lifecycle; it cannot be replaced by a single material name or certification.
 - Cytotoxicity, chemical characterization, local implantation responses, hemocompatibility, and systemic toxicity cannot substitute for one another.
 - Extraction conditions, detection limits, unknowns, local exposure, and degradation can limit toxicological interpretation.
 - Animal tissue responses, human material degradation, and changes in neural function are different forms of evidence; they cannot automatically establish long-term efficacy or absence of injury in humans.
@@ -315,9 +317,9 @@ To be supplemented: the biological evaluation plan for the target BCI, final mat
 
 Encapsulation and hermeticity testing of implantable devices; intracortical extracellular electrical recording; intracortical microstimulation (ICMS); electrocorticography (ECoG); endovascular neural electrical recording; electrical stimulation safety testing; electromagnetic compatibility and electrical safety testing. The actual knowledge-base filing locations and wikilink targets were not verified.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/organization, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (ISO, 10993-1:2025) | ISO. Biological evaluation of medical devices — Part 1: Requirements and general principles for the evaluation of biological safety within a risk management process | Sixth edition, 2025-11 | <https://www.iso.org/standard/10993-1> | International standard | Official catalogue and FDA public scope; full clauses not obtained |
 | (ISO, 10993-3:2026) | ISO. Biological evaluation of medical devices — Part 3: Evaluation of genotoxicity, carcinogenicity, reproductive toxicity and developmental toxicity | Published 2026-08-06 | <https://www.iso.org/standard/10993-3> | International standard | Official catalogue; new edition published, not the 2014 edition or a draft |
@@ -331,7 +333,7 @@ Encapsulation and hermeticity testing of implantable devices; intracortical extr
 | (ISO, TC194 Catalogue) | ISO/TC 194. Biological and clinical evaluation of medical devices — Catalogue | Retrieved 2026-12-08 | <https://www.iso.org/committee/54508/x/catalogue/> | Official standards catalogue | Versions and drafts of other substandards; full clauses not obtained |
 | (FDA, Recognition 2-313) | FDA. Recognized Consensus Standards: ISO 10993-1 Sixth edition 2025-11 | Recognized 2026-05-25; page updated 2026-09-28 | <https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfstandards/detail.cfm?standard__identification_no=47116> | Regulatory recognition record | Complete public HTML; partial-recognition exceptions, genotoxicity notice, and 2029-07-01 transition |
 | (FDA, 2023, ISO 10993-1 Guidance) | FDA. Use of International Standard ISO 10993-1, Biological evaluation of medical devices — Part 1: Evaluation and testing within a risk management process | Final guidance, 2023-09 | <https://www.fda.gov/regulatory-information/search-fda-guidance-documents/use-international-standard-iso-10993-1-biological-evaluation-medical-devices-part-1-evaluation-and> | Regulatory guidance | Official release page; risk-based evaluation, PDF not verified page by page |
-| (FDA, 2024, Chemical Analysis Draft) | FDA. Chemical Analysis for Biocompatibility Assessment of Medical Devices | Draft, 2024-09 | <https://www.fda.gov/regulatory-information/search-fda-guidance-documents/chemical-analysis-biocompatibility-assessment-medical-devices> | Regulatory draft | Official page explicitly labels it Draft; cannot be treated as a formally implemented requirement |
+| (FDA, 2024, Chemical Analysis Draft) | FDA. Chemical Analysis for [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Biocompatibility\|Biocompatibility]] Assessment of Medical Devices | Draft, 2024-09 | <https://www.fda.gov/regulatory-information/search-fda-guidance-documents/chemical-analysis-biocompatibility-assessment-medical-devices> | Regulatory draft | Official page explicitly labels it Draft; cannot be treated as a formally implemented requirement |
 | (SAMR, GB/T 16886.1-2022) | National standard. Biological evaluation of medical devices — Part 1: Evaluation and testing within a risk management process | GB/T 16886.1-2022 | <https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=1650E4742A3734023A1E10CF0BCA0AE0> | Chinese national standard | Official catalogue; full text and clause-by-clause differences from the new ISO edition not obtained |
 | (SAMR, GB/T 16886.6-2022) | National standard. Biological evaluation of medical devices — Part 6: Tests for local effects after implantation | GB/T 16886.6-2022 | <https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=5A2811BAA7074D4D9DC6C2EB8F5A2518> | Chinese national standard | Official catalogue; full text not obtained |
 | (SAMR, GB/T 16886.18-2022) | National standard. Biological evaluation of medical devices — Part 18: Chemical characterization of medical device materials within a risk management process | GB/T 16886.18-2022 | <https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=5C2ED3BD981AFDD5F98638B4C195EC6A> | Chinese national standard | Official catalogue; full text not obtained |

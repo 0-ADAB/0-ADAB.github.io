@@ -77,9 +77,9 @@ First, "preservation of modulation" is not all-or-nothing: single-case evidence 
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Clinical and Rehabilitation Foundations/C-085 Major Clinical Populations and Functional Impairments for BCI|C-085 Major Clinical Populations and Functional Impairments for BCI]]: definition of the populations for which attempted movement tasks are suitable.
 - To be developed: locked-in syndrome (a clinical/concept node, not yet established in this library); functional electrical stimulation (FES) (a technical node, not yet established in this library).
 
-## References
+## 关键文献与资料
 
-| Citation in text | Authors/institution, year, and title | Journal/publication information | DOI/permanent link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Shoham et al., 2001, Nature) | Shoham S, Halgren E, Maynard EM, Normann RA. 2001. Motor-cortical activity in tetraplegics | Nature 413(6858):793 | 10.1038/35101651 | Primary observation (correspondence/short report) | Bibliographic-level verification: bibliographic record only; abstract or full text not obtained; used only to support the title-level statement that "the motor cortex of tetraplegic patients retains activity for attempted movements" |
 | (Kennedy & Bakay, 1998, Neuroreport) | Kennedy PR, Bakay RAE. 1998. Restoration of neural output from a paralyzed patient by a direct brain connection | Neuroreport 9(8):1707-1711 | 10.1097/00001756-199806010-00007 | Primary observation (single case) | Abstract-level verification: a locked-in ALS patient achieved on/off voluntary control of neural signals via neurotrophic electrodes; single-case sample |

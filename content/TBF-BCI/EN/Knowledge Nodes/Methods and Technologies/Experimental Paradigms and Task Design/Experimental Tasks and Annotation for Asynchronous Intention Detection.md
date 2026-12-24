@@ -1,12 +1,14 @@
 ---
 publish: true
-aliases:
-  - Asynchronous intention detection task design
-  - Asynchronous movement intention detection
-  - Asynchronous Movement Intention Detection and Event Annotation
+type: method
 title: Experimental Tasks and Annotation for Asynchronous Intention Detection
 description: For the detection of self-initiated intention events in continuous neural signals, clarifying task objectives, reference events, proxy timestamps, uncertainty, continuous labels, and event-level validation protocols.
-created: 2026-12-18T18:34:34.509Z
+aliases:
+- Asynchronous intention detection task design
+- Asynchronous movement intention detection
+- Asynchronous Movement Intention Detection and Event Annotation
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Experimental Tasks and Annotation for Asynchronous Intention Detection
@@ -445,7 +447,7 @@ For other intention-detection tasks such as movement-free speech BCIs, motor-ima
 - **Signals and methods:** 0.1–1 Hz slow cortical potentials; a 500 ms neural-amplitude window and linear discriminant analysis; EMG was also examined.
 - **Results:** in the healthy participants of the first experiment, the time at which the detection rate significantly exceeded chance was on average 460±85 ms before the measurable movement onset, and EMG activation averaged 263±40 ms before the action. The mean maximum moment-by-moment TPR was 0.76±0.07, with the peak at 167±68 ms before the action.
 - **Evidence boundary:** 460 ms is the time point significantly above chance used in the group analysis, not the average online lead time per action; the peak TPR and that lead time point correspond to different times. The non-movement-period analysis also cannot be converted directly into long-duration continuous-event FP/min.
-- **Reproducibility location:** §2, §3.1, §3.3–3.4, Table 2, and Figs. 10, 14, 16.
+- **[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] location:** §2, §3.1, §3.3–3.4, Table 2, and Figs. 10, 14, 16.
 
 (Lew et al., 2012, Front Neuroeng)
 
@@ -480,7 +482,7 @@ Participants without motor disorders self-initiated reach-and-grasp with gaze sh
 - **Features:** low-pass at 3.5 Hz, downsampled to 10 Hz, using a history window and classified with shrinkage linear discriminant analysis (sLDA); the window length and detection offset relative to movement onset were selected during training.
 - **Evaluation:** the event tolerance range was from 0.5 s before to 1 s after movement onset, with a 1 s refractory period. The threshold was adjusted per participant on self-paced runs to control the false-detection operating point; under a maximum of 1 FP/min the mean TPR was 31.8±29.8%, with an actual mean of 0.8±0.3 FP/min.
 - **Limitations:** cued training and self-paced runs differed in some neural responses; the operating-point threshold was adjusted using self-paced run data, and no online feedback evaluation was performed. The training reference still relied on measurable movement onset, so this cannot be taken to establish that using cue labels in patients without movement would achieve the same result.
-- **Reproducibility:** §2.3–2.5, Figs. 2–4, Results, and Discussion; Data Availability states that raw data are available from the authors, but the data were not obtained or run in this node.
+- **[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]]:** §2.3–2.5, Figs. 2–4, Results, and Discussion; Data Availability states that raw data are available from the authors, but the data were not obtained or run in this node.
 
 (Crell et al., 2025, Front Hum Neurosci)
 
@@ -505,9 +507,9 @@ Jochumsen and Niazi collected six functional lower-limb actions—sit-to-stand, 
 
 The above limits are assembled from studies on movement-preparation interpretation, original asynchronous detection, attempt tasks, and rapid training (Schurger et al., 2012, PNAS; Lew et al., 2012, Front Neuroeng; Ofner et al., 2019, Sci Rep; Pereira et al., 2021, J Neural Eng; Crell et al., 2025, Front Hum Neurosci). This node has not obtained a unified cross-paradigm ground-truth standard for intention onset; reference windows, clinical operating points, and automatic-annotation thresholds need to retain their task conditions and should not serve as unconditional recommended parameters.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Lew et al., 2012, Front Neuroeng) | Eileen Lew, Ricardo Chavarriaga, Stefano Silvoni & José del R. Millán. Detection of self-paced reaching movement intention from EEG signals | Front Neuroeng 5:13 | [DOI](https://doi.org/10.3389/fneng.2012.00013) | Original research | §2–4, Table 2, and Figs. 10, 14, 16: self-paced reaching, EMG reference, moment-by-moment detection; not a continuous event-level lead time. |
 | (Ofner et al., 2019, Sci Rep) | Patrick Ofner, Andreas Schwarz, Joana Pereira, Daniela Wyss, Renate Wildburger & Gernot R. Müller-Putz. Attempted Arm and Hand Movements can be Decoded from Low-Frequency EEG from Persons with Spinal Cord Injury | Sci Rep 9:7134 | [DOI](https://doi.org/10.1038/s41598-019-43594-9)；[full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC6509331/) | Original human study | Abstract and closed-loop task method excerpt: SCI, vocal reports, delay differences; not all true-positive window details were obtained. |
@@ -519,4 +521,4 @@ The above limits are assembled from studies on movement-preparation interpretati
 | (Niazi et al., 2011, J Neural Eng) | Imran Khan Niazi et al. Detection of movement intention from single-trial movement-related cortical potentials | J Neural Eng 8:066009 | [DOI](https://doi.org/10.1088/1741-2560/8/6/066009) | Original human study | Abstract: execution, imagery, stroke attempts, and detection performance; complete label details not verified. |
 | (Liu et al., 2018, IEEE TNSRE) | Dong Liu et al. EEG-Based Lower-Limb Movement Onset Decoding: Continuous Classification and Asynchronous Detection | IEEE Trans Neural Syst Rehabil Eng 26:1626–1635 | [DOI](https://doi.org/10.1109/TNSRE.2018.2855053) | Original research | Abstract: self-paced ankle plantarflexion, continuous classification, and asynchronous detection; healthy individuals, unverified values not supplemented. |
 | (BIDS, 1.11.2, Events) | Brain Imaging Data Structure. Events | BIDS 1.11.2, verified on 2026-12-09 | [versioned documentation](https://bids-specification.readthedocs.io/en/v1.11.2/modality-agnostic-files/events.html) | Open-data specification | Event timing, duration, categories, and custom fields; does not prescribe scientific ground truth for neural intention annotation. |
-| (NEMAR, v1.0.2, nm000149) | NEMAR. BNCI 2019-001 Motor Imagery dataset for Spinal Cord Injury patients | nm000149 v1.0.2, verified on 2026-12-09 | [data entry](https://www.nemar.org/dataset/nm000149?v=v1.0.2) | Database record | Data object and task description; catalog-level verification, raw records not downloaded or reproduced. |
+| (NEMAR, v1.0.2, nm000149) | NEMAR. BNCI 2019-001 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Imagery\|Motor Imagery]] dataset for Spinal Cord Injury patients | nm000149 v1.0.2, verified on 2026-12-09 | [data entry](https://www.nemar.org/dataset/nm000149?v=v1.0.2) | Database record | Data object and task description; catalog-level verification, raw records not downloaded or reproduced. |

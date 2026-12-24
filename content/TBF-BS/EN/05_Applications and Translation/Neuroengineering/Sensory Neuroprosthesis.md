@@ -164,7 +164,7 @@ Here "mature" does not mean the same accessibility in every region, age group, e
 | Randomized controlled trial, reproducibility, medical device regulation | Evidence strength and translation constraints | To be verified whether a node already exists |
 | Neuroethics, disability rights, assistive technology | Equity, cultural autonomy, long-term accessibility | To be verified whether a node already exists |
 
-## References
+## 关键文献与资料
 
 ### Key Literature and Sources
 

@@ -276,11 +276,11 @@ MEG 在 BCI 系统中对应最前端的信号获取环节：它提供毫秒级�
 - [[TBF-BCI/ZH/知识节点/方法与技术/脑信号采集与定位/电极定位与影像配准|电极定位与影像配准]]：空间坐标与个体解剖对齐的基础方法。
   知识库正式链接目标尚未确认，暂以主题名称记录。
 
-## 参考资料
+## 关键文献与资料
 
 正文采用 `(作者 et al., 年份, 期刊简称)`；两作者用 `&`。参考文献表含完整题名、期刊卷页、DOI、证据性质和支持边界。**原始记录、计算方法、同行复核、实践指南、评论／展望是不同证据等级**，表内分别注明。
 
-| 正文引用 | 作者、年份与论文／资料题名 | 期刊、卷页 | DOI／永久链接 | 资料性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Cohen, 1972, Science) | Cohen D. (1972). Magnetoencephalography: detection of the brain's electrical activity with a superconducting magnetometer. | Science 175(4022):664–666 | [DOI 原文](https://doi.org/10.1126/science.175.4022.664) | 经典原始记录 | 验证超导磁传感器可无创测量人脑磁场；不是现代全头源定位能力的验证。 |
 | (Sutherling et al., 1987, Ann Neurol) | Sutherling WW, Crandall PH, Engel J Jr, Darcey TM, Cahan LD, Barth DS. (1987). The magnetic field of complex partial seizures agrees with intracranial localizations. | Ann Neurol 21(6):548–558 | [DOI 原文](https://doi.org/10.1002/ana.410210605) | 临床原始研究／有限病例 | 对比癫痫发作时 MEG 与颅内或其他定位证据；病例数少，不能推广全部手术决策。 |

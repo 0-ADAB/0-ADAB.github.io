@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Benabid et al. 2019 Whole-Body Exoskeleton Brain-Control Research Implementation
-description: A research system that combines bilateral wireless epidural cortical EEG recording, online neural decoding, and an EMY four-limb exoskeleton to verify multi-degree-of-freedom upper-limb control and suspension-assisted walking in a tetraplegic participant.
-created: 2026-12-19T06:26:15.400Z
+type: system
+title: "Benabid et al. 2019 Whole-Body Exoskeleton Brain-Control Research Implementation"
+description: "A research system that combines bilateral wireless epidural cortical EEG recording, online neural decoding, and an EMY four-limb exoskeleton to verify multi-degree-of-freedom upper-limb control and suspension-assisted walking in a tetraplegic participant."
+aliases: []
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Benabid et al. 2019 Whole-Body Exoskeleton Brain-Control Research Implementation
@@ -121,9 +124,9 @@ The paper's Fig. 5 records changes in decoding software during the study: at mon
 
 [Full text of the original public paper (Clinatec)](https://www.clinatec.fr/wp-content/uploads/The-Lancet-Neurology_PUBLI-BCI.pdf) can be used for item-by-item verification. The paper also has supplementary methods and video, which were not obtained and verified item by item in this round; public source code, raw record data, and complete mechanical design files were not verified, so complete reproduction of the system is not claimed.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Benabid et al., 2019, Lancet Neurol) | Benabid, A. L., Costecalde, T., Eliseyev, A., et al. (2019). An exoskeleton controlled by an epidural wireless brain–machine interface in a tetraplegic patient: a proof-of-concept demonstration. | The Lancet Neurology, 18(12), 1112–1122; published online 2019-10-03; PMID 31587955 | [DOI](https://doi.org/10.1016/S1474-4422\(19\)30321-7); [PubMed](https://pubmed.ncbi.nlm.nih.gov/31587955/); [Public full text](https://www.clinatec.fr/wp-content/uploads/The-Lancet-Neurology_PUBLI-BCI.pdf) | Original human study, proof of concept | Methods, Results, Discussion, and Figs. 1, 4–6 verified; public PDF is the online-published version, figure numbers used for location; main functional data from a single participant, not supporting population clinical efficacy |
 | (CEA, 2019, BCI Project) | CEA (2019). An unprecedented neuroprosthetic allows a tetraplegic patient fitted with an exoskeleton to move. | CEA official website, 2019-10-04 | [Official technical note](https://www.cea.fr/english/Pages/News/An-unprecedented-neuroprosthetic-allows-a-tetraplegic-patient-fitted-with-an-exoskeleton-to-move.aspx) | Developer institution's public statement | Supports confirming developer, device names, external equipment, and application boundaries; not independent clinical validation, follow-up time definition differs from the paper, performance follows the paper |

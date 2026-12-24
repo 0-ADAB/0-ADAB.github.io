@@ -108,7 +108,7 @@ When reaching for a cup we simultaneously change arm posture, hand velocity, joi
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Primary Somatosensory Cortex|Primary Somatosensory Cortex]] — Faces M1 across the central sulcus and constitutes the other half of the sensorimotor loop.
 - [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Recording Scales of Neural Electrical Activity/Electrocorticography (ECoG Signal)|Electrocorticography (ECoG Signal)]] — A semi-invasive recording method covering the surface of M1, an alternative to the intracranial recording route of this node.
 
-## References
+## 关键文献与资料
 
 | Section | In-text citation | Authors/institutions, year, and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

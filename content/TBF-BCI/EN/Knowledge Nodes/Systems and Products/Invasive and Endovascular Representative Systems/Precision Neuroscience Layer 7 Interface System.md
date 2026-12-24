@@ -1,11 +1,13 @@
 ---
 publish: true
+type: system
+title: "Precision Neuroscience Layer 7 Interface System"
+description: "The high-density cortical-surface microelectrode interface platform of Precision Neuroscience, covering the research configuration, the Layer 7-T short-term-use device, intraoperative functional localization and neural decoding evidence, and the boundaries of long-term implant development."
 aliases:
-  - Layer 7 Cortical Interface
-  - Layer 7
-title: Precision Neuroscience Layer 7 Interface System
-description: The high-density cortical-surface microelectrode interface platform of Precision Neuroscience, covering the research configuration, the Layer 7-T short-term-use device, intraoperative functional localization and neural decoding evidence, and the boundaries of long-term implant development.
-created: 2026-12-19T06:26:15.369Z
+  - "Layer 7 Cortical Interface"
+  - "Layer 7"
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Precision Neuroscience Layer 7 Interface System
@@ -190,9 +192,9 @@ FDA 510(k) documents provide a basis for device evaluation under the specified i
 
 Public reproduction entry: [nbme2025 analysis code](https://github.com/precision-neuroscience/nbme2025), listed in the code-availability statement of the formal paper by Hettick et al., covering neural data processing, visualization, and model training. This round did not run the code or independently reproduce results, nor did it obtain complete design files for the commercial device, all raw human recordings, or clinical operating protocols.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (FDA, 2025, K242618) | FDA. Layer 7-T — 510(k) K242618. | 2025-03-30 decision; 510(k) summary | [database](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K242618); [original document](https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242618.pdf) | formal regulatory document; decision letter and summary relevant pages | cleared scope, device classification, structure, use constraints; verified text on PDF pages 1, 5, 6, 9 and some page images |
 | (Hettick et al., 2026, Nat Biomed Eng) | Hettick M, Ho E et al. Minimally invasive implantation of scalable high-density cortical microelectrode arrays for multimodal neural decoding and stimulation. | Nat Biomed Eng 10, 1206–1221 (2026); published online 2025-10-02 | [10.1038/s41551-025-01501-w](https://doi.org/10.1038/s41551-025-01501-w); [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13278958/) | original engineering, animal, and human-pilot study; abstract, figure captions, and public text excerpts | array architecture, delivery, histology, five-person pilot, and code statement; developer interests, full text not fully verified |

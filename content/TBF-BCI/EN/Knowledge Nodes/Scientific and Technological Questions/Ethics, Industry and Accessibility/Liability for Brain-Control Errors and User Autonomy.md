@@ -171,9 +171,9 @@ Basis: Davidoff, 2020, Rutgers J Bioeth; Burwell et al., 2017, BMC Med Ethics; N
 - Which shared-control approaches can improve function while preserving the user's genuine ability to choose and refuse?
 - How do existing judicial systems handle specific disputes arising from brain-control device errors? Direct legal sources must be verified separately for each jurisdiction.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Davidoff, 2020, Rutgers J Bioeth) | Davidoff EJ. Agency and Accountability: Ethical Considerations for Brain-Computer Interfaces | Rutgers Journal of Bioethics 11, 9–20 | https://pmc.ncbi.nlm.nih.gov/articles/PMC7654969/ | Ethical analysis | Abstract and main text; systematic processing stages and responsibility questions |
 | (Burwell et al., 2017, BMC Med Ethics) | Burwell S, Sample M, Racine E. Ethical aspects of brain computer interfaces: a scoping review | BMC Medical Ethics, 2017 | https://pmc.ncbi.nlm.nih.gov/articles/PMC5680604/ | Scoping review | Searchable content of the responsibility section; differing ethical positions |

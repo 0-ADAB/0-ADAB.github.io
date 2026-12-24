@@ -1,12 +1,14 @@
 ---
 publish: true
-aliases:
-  - Constant-current neural stimulator
-  - Current-controlled neural stimulator
-  - 恒流型神经刺激器
+type: hardware
 title: Constant-Current Neurostimulators
 description: Hardware that delivers controlled stimulation waveforms to neural electrodes in a current-controlled manner, covering compliance voltage, charge management, multi-channel readout, performance validation, and safety limits.
-created: 2026-12-19T06:26:15.285Z
+aliases:
+- Constant-current neural stimulator
+- Current-controlled neural stimulator
+- 恒流型神经刺激器
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Constant-Current Neurostimulators
@@ -211,9 +213,9 @@ Source: (Merrill et al., 2005, J. Neurosci. Methods; Cogan, 2008, Annu. Rev. Bio
 
 The public scope of ISO 14708-3:2017 concerns active implantable medical devices for electrical stimulation of the central or peripheral nervous system. It should not be taken as a unified certification basis for all laboratory external stimulators. This node verified only the public scope and did not obtain the full text or specific product conformity test reports, so it does not list cross-application safety current, charge density, leakage, or isolation limits (ISO, 2017, ISO 14708-3). Specific use must follow applicable equipment and professional norms.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Merrill et al., 2005, J. Neurosci. Methods) | Daniel R. Merrill, Marom Bikson, John G. R. Jefferys. Electrical stimulation of excitable tissue: design of efficacious and safe protocols | 141(2), 171–198 | [DOI](https://doi.org/10.1016/j.jneumeth.2004.10.020) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/15661300/) | Professional review; abstract verified | Charge transfer, interface models, stimulation safety principles; not specific model specs. |
 | (Cogan, 2008, Annu. Rev. Biomed. Eng.) | Stuart F. Cogan. Neural stimulation and recording electrodes | Annual Review of Biomedical Engineering 10, 275–309 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/18429704/) | Professional review; public abstract search snippet verified | Electrode materials, reversible charge injection, potential limits; full text not verified. |

@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Moses 等 2021 言语神经假体
-description: 采用128通道硬膜下高密度皮层脑电记录、言语事件检测、单词分类及语言模型，在一名脑干卒中后构音不能受试者中实现实时文本句子通信的研究系统。
-created: 2026-12-18T14:40:57.378Z
+type: system
+title: "Moses 等 2021 言语神经假体"
+description: "采用128通道硬膜下高密度皮层脑电记录、言语事件检测、单词分类及语言模型，在一名脑干卒中后构音不能受试者中实现实时文本句子通信的研究系统。"
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Moses 等 2021 言语神经假体
@@ -164,8 +167,8 @@ Fig. 4 使用十折交叉验证分析不同训练数据范围。该结果属于�
 
 [PMC全文与补充材料入口](https://pmc.ncbi.nlm.nih.gov/articles/PMC8972947/)提供公开作者稿和补充文件入口。本轮已核验正文及图注，未逐项获取补充PDF和视频，也未核验可执行代码及原始数据的公开范围，不声称已复现该实验。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Moses et al., 2021, NEJM) | Moses, D. A., Metzger, S. L., Liu, J. R., et al. (2021). Neuroprosthesis for Decoding Speech in a Paralyzed Person with Anarthria. | New England Journal of Medicine, 385(3), 217–227；2021-07-15；PMID 34260835 | [DOI: 10.1056/NEJMoa2027540](https://doi.org/10.1056/NEJMoa2027540)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/34260835/)；[PMC8972947](https://pmc.ncbi.nlm.nih.gov/articles/PMC8972947/) | 人体原始研究，单受试者临床研究 | 已核验公开作者稿全文的Methods、Results、Discussion及Figs. 1–4图注，并通过PubMed核对文献身份；补充材料未逐项核验。支持本配置的通信可行性及长期记录表现，不支持开放词汇、独立家庭部署或群体临床有效性结论。 |

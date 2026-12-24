@@ -200,9 +200,9 @@ The NIH BRAIN Initiative device catalog lists use of the NeuroPort array shorter
 
 This article has not obtained complete IFUs, independent electrochemical data, or human long-term material failure reports for each commercial variant, and does not provide implantation, modification, or stimulation parameter protocols.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Campbell et al., 1991, IEEE TBME | P. K. Campbell et al. A silicon-based, three-dimensional neural interface: manufacturing processes for an intracortical electrode array | IEEE TBME 38(8), 758–768 | [DOI](https://doi.org/10.1109/10.83588) | Original research; abstract | Early structure and materials. |
 | Jones et al., 1992, Ann. Biomed. Eng. | K. E. Jones, P. K. Campbell, R. A. Normann. A glass/silicon composite intracortical electrode array | Ann Biomed Eng 20(4), 423–437 | [DOI](https://doi.org/10.1007/BF02368134) | Original research; abstract | Composite substrate structure. |

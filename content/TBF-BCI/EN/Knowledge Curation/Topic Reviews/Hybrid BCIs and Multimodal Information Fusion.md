@@ -202,6 +202,6 @@ The mechanisms of specific fusion methods, independent contributions of each mod
 
 The above are candidate dependencies; formal node main text and review records have not been obtained. Further reading directions: R-10, R-11, R-12, R-15, R-16, R-18, R-21; D-09, D-14, D-15; P-01, P-04, P-07. Candidate navigation entries N/T03 and N/T06.
 
-## References
+## 关键文献与资料
 
 Editorial basis: R-20 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_ and related candidate nodes; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; _BCI Knowledge Curation Construction Agent Prompt v1.0_. The above serve only scope and organizational conventions and are not scientific evidence. Reviewed Foundation main text and original studies have not been obtained, so no fabricated citations or scientific reference table are generated.

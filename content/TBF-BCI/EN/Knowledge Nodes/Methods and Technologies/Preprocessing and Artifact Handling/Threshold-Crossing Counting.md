@@ -295,7 +295,7 @@ Two positions coexist in the literature; this page presents both without adjudic
 - [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/M-137 Dataset Splitting and Statistical Validation (Cross-Validation, Cross-Subject, Data Leakage, Permutation Testing)|M-137 Dataset Splitting and Statistical Validation (Cross-Validation, Cross-Subject, Data Leakage, Permutation Testing)]], [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/M-142 Offline Evaluation, Online Closed-Loop Evaluation and Reproduction|M-142 Offline Evaluation, Online Closed-Loop Evaluation and Reproduction]]: methodological prerequisites for comparative conclusions.
 - Built: [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Recording Scales of Neural Electrical Activity/Multi-Unit Activity (MUA)|Multi-Unit Activity (MUA)]]; pending (plain-text placeholders, nodes not yet established): amplitude cancellation, high-γ power–spike coupling, Schmitt trigger and hysteresis deduplication, count-data regression models.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |

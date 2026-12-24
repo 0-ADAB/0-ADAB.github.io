@@ -1,12 +1,14 @@
 ---
 publish: true
-aliases:
-  - Artifact subspace reconstruction
-  - ASR
-  - Artifact subspace reconstruction (Chinese alias)
+type: method
 title: Artifact Subspace Reconstruction (ASR)
 description: An EEG transient artifact correction method based on robust calibration, directional thresholds, sliding-window principal component decomposition, and covariance-constrained reconstruction.
-created: 2026-12-19T06:26:15.186Z
+aliases:
+- Artifact subspace reconstruction
+- ASR
+- Artifact subspace reconstruction (Chinese alias)
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Artifact Subspace Reconstruction (ASR)
@@ -311,9 +313,9 @@ During reproduction, pin the EEGLAB, plugin, MATLAB/port version, commit hash, a
 
 This round checked the public calibration, detection, and reconstruction code of the core Euclidean ASR; for some classic studies and the sleep-improvement paper only abstracts or body indices were obtained, and no reproduction experiments were run and no dynamic-repository commit was pinned.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Mullen et al., 2015, IEEE Trans Biomed Eng) | Mullen TR et al. 2015. Real-Time Neuroimaging and Cognitive Monitoring Using Wearable Dry EEG | IEEE Trans Biomed Eng 62(11) | [10.1109/TBME.2015.2481482](https://doi.org/10.1109/TBME.2015.2481482); [open repository](https://escholarship.org/uc/item/24h701z6) | Original system study | Abstract and body index; real-time processing chain and system feasibility |
 | (Chang et al., 2020, IEEE Trans Biomed Eng) | Chang CY, Hsu SH, Pion-Tonachini L, Jung TP. 2020. Evaluation of Artifact Subspace Reconstruction for Automatic Artifact Components Removal in Multi-Channel EEG Recordings | 67(4):1114–1121 | [10.1109/TBME.2019.2930186](https://doi.org/10.1109/TBME.2019.2930186) | Original evaluation study | Complete abstract; 20 driving EEG recordings, component metrics, and the 20–30 parameter range |

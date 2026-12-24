@@ -271,9 +271,9 @@ The FDA 2021 implanted BCI guidance provides recommendations for nonclinical val
 - Deep EEG and stimulation electrodes: macro contacts combined with microwires in deep interfaces.
 - Neural recording cables and shielding components, Neuropixels neural probes: signal interconnects and other high-channel-count technologies.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | A microwire technique, 1978 | A microwire technique for recording single neurons in unrestrained animals. | 1978, PMID 361174 | https://pubmed.ncbi.nlm.nih.gov/361174/ | Early method study | Abstract; recording technique in freely moving animals |
 | Nicolelis et al., 2003, PNAS | Nicolelis MAL et al. Chronic, multisite, multielectrode recordings in macaque monkeys. | PNAS 100, 11041–11046 | https://doi.org/10.1073/pnas.1934665100 | Chronic animal study | Abstract; per-animal wire counts, recording results, and observation periods |

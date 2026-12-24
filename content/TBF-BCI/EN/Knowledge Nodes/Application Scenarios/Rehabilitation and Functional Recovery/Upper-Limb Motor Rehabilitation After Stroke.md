@@ -268,9 +268,9 @@ Informed consent, the right to withdraw, access permissions for neural data and 
 
 This node does not provide individual training prescriptions, stimulation parameters, or advice to replace acute stroke treatment.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Bernhardt et al., 2017, Int J Stroke) | Julie Bernhardt et al. (2017). Agreed definitions and a shared vision for new standards in stroke recovery research: The Stroke Recovery and Rehabilitation Roundtable taskforce. | International Journal of Stroke, 2017 | [DOI](https://doi.org/10.1177/1747493017711816) | Expert consensus | Verified publisher and staging-related index; temporal staging does not represent individual recovery limits. |
 | (Wang et al., 2024, Med) | Anxin Wang et al. (2024). Rehabilitation with brain-computer interface and upper limb motor function in ischemic stroke: A randomized controlled trial. | Med 5(6), 559–569.e4 | [DOI](https://doi.org/10.1016/j.medj.2024.02.014); [PubMed](https://pubmed.ncbi.nlm.nih.gov/38642555/) | Multicenter human randomized controlled trial | Verified original abstract index and publicly available publisher design; 296 people, one-month primary outcome, open-label; full text and safety details pending verification. |

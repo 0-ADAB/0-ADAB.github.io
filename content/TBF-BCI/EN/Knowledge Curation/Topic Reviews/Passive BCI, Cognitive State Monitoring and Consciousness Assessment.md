@@ -199,6 +199,6 @@ Reviewed foundational main text and original research have not been obtained, so
 
 The above are candidate dependencies; formal node main text and review status have not been verified. Subsequent reading directions: R-04, R-07, R-10, R-11, R-14, R-16, R-22, R-28, R-30, R-33; P-01, P-02, P-04, P-07, P-11. Candidate navigation entries N/A06 and N/F03.
 
-## References
+## 关键文献与资料
 
 Editorial basis: _BCI Knowledge Base Content Construction Master Blueprint v1.0_ R-29; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; Knowledge Curation Agent Prompt v1.0. The above materials determine scope and norms and do not constitute evidence of cognitive mechanisms or clinical assessment. Reviewed Foundation main text, original research, and specific evidence-admission rules are still lacking; no scientific citations or reference table are generated.

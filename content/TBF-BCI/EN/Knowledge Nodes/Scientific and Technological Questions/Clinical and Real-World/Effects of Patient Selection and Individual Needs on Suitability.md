@@ -234,9 +234,9 @@ The following are questions that the evidence in this round cannot adequately an
 - How can representational bias caused by communication barriers or insufficient caregiving resources be reduced in clinical studies while preserving necessary risk controls?
 - For rehabilitation BCIs, which clinical phenotypes have reliable interactions with treatment response? Further verification is needed for specific diseases, interventions, and control conditions.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Brannigan et al., 2024, J Neural Eng) | Brannigan JFM, Liyanage K, Horsfall HL, Bashford L, Muirhead W, Fry A. Brain-computer interfaces patient preferences: a systematic review | Journal of Neural Engineering 21(6), 061005 | https://doi.org/10.1088/1741-2552/ad94a6 | Systematic review | Publisher abstract and institutional bibliography; patient preferences and disease differences, not validation of clinical selection strategies |
 | (Huggins et al., 2011, Amyotroph Lateral Scler) | Huggins JE, Wren PA, Gruis KL. What would brain-computer interface users want? Opinions and priorities of potential users with amyotrophic lateral sclerosis | Amyotrophic Lateral Sclerosis 12(5), 318–324 | https://doi.org/10.3109/17482968.2011.572978 | Original survey | Publisher and PubMed abstracts; preferences of 61 ALS patients |

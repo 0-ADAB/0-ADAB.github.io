@@ -1,10 +1,11 @@
 ---
 publish: true
-aliases:
-  - Handwriting BCI
-title: Willett et al. 2021 Handwriting Decoding Interface
-description: A BCI research system that uses intracortical neural recording and a recurrent neural network to convert movement-related neural activity during attempted handwriting by a participant with tetraplegia into a character sequence in real time.
-created: 2026-12-19T06:26:15.439Z
+type: system
+title: "Willett et al. 2021 Handwriting Decoding Interface"
+description: "A BCI research system that uses intracortical neural recording and a recurrent neural network to convert movement-related neural activity during attempted handwriting by a participant with tetraplegia into a character sequence in real time."
+aliases: ["Handwriting BCI"]
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Willett et al. 2021 Handwriting Decoding Interface
@@ -183,8 +184,8 @@ The original study provides public neural data and offline reproduction code, wi
 
 This round verified paper main text, figure captions, tables, and public-repository entrances; did not download or run data and code, nor verify supplementary methods and videos item by item. What the authors made public is an offline reproduction implementation of core findings, and it should not be taken to mean complete implant hardware and a real-time clinical system can be directly reproduced. No unverified knowledge-base wikilinks were created.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Willett et al., 2021, Nature) | Willett, F. R., Avansino, D. T., Hochberg, L. R., Henderson, J. M., & Shenoy, K. V. High-performance brain-to-text communication via handwriting. | Nature, 593, 249–254; 2021; PMID 33981047 | [DOI](https://doi.org/10.1038/s41586-021-03506-2); [PMC8163299](https://pmc.ncbi.nlm.nih.gov/articles/PMC8163299/); [PubMed](https://pubmed.ncbi.nlm.nih.gov/33981047/) | Original human study, single-participant feasibility validation | Verified public author-manuscript main text, Figs. 1–4 captions, Table 1, and related extended-data descriptions; supports handwriting decoding, online and offline performance, and calibration analysis. Supplementary methods not verified item by item, does not support population efficacy or complete safety conclusions. |

@@ -228,6 +228,6 @@ Specific clinical effects, regulatory classifications, current approval status, 
 
 The above are candidate dependencies pending verification. Further reading directions: R-07, R-14, R-17, R-26, R-32, R-33, R-34, R-36, R-37, R-38; P-09, P-10, P-11, P-12. Candidate navigation entries: N/E05, N/H1.
 
-## References
+## 关键文献与资料
 
 Editorial basis: R-35 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; _BCI Knowledge Curation Construction Agent Prompt v1.0_. The above materials serve only to determine topic scope and editorial conventions and do not constitute clinical or legal-regulatory evidence. Reviewed Foundation main text, original clinical studies, and formal regulatory documents have not been obtained, so no scientific citations or reference table are generated for now.

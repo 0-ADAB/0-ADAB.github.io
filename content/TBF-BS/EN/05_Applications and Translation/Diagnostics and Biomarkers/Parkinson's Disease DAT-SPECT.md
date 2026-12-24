@@ -168,7 +168,7 @@ As of April 2026, the US label reports:
 - **Evidence and Reasoning:** Diagnostic sensitivity and specificity, predictive values at different prevalences, clinical reference standard bias, open-label randomized trials, the distinction between diagnostic change and patient benefit, SWEDD, multicenter external validation, reproducibility.
 - **Applications and Translation:** Patient selection for neuromodulation, adjunctive diagnosis in movement disorder specialty care, radiation protection for imaging examinations.
 
-## References
+## 关键文献与资料
 
 **Bibliographic conventions:** In-text citations use `(Author et al., Year, journal abbreviation)`; for a single author only the surname is given, and documents issued by institutions use the institution's abbreviation. Sources are ordered by the year of the formal journal volume/issue (if available) or by publication date. The table lists **bibliographic information, DOI/permanent link, nature of evidence, specific support and limitations**; duplicate cohorts are not counted as independent experiments.
 

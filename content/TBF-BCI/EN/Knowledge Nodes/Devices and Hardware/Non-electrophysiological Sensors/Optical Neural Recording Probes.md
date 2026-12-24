@@ -1,11 +1,13 @@
 ---
 publish: true
-aliases:
-  - Optical neural recording probe
-  - Fluorescence neural recording probe
+type: hardware
 title: Optical Neural Recording Probes
-description: Optical fibers, micro-optoelectronic and imaging probes for collecting neural-activity-related fluorescence, covering optical interfaces, signal conversion, specifications, validation, and biosafety limits.
-created: 2026-12-19T06:26:15.329Z
+description: "Optical fibers, micro-optoelectronic and imaging probes for collecting neural-activity-related fluorescence, covering optical interfaces, signal conversion, specifications, validation, and biosafety limits."
+aliases:
+- Optical neural recording probe
+- Fluorescence neural recording probe
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Optical Neural Recording Probes
@@ -183,9 +185,9 @@ A reference wavelength or reference fluorescence channel can help identify some 
 
 Long-term implantation safety additionally requires independent consideration of encapsulation integrity, material biocompatibility, mechanical stability, and safety evidence for the corresponding biological markers. The main prototype evidence listed in this node comes from animal studies; no specific safety-certification material supporting long-term human implantation was obtained; no general excitation-power ceiling or human-use safety guarantee is provided.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Simpson et al., 2024, Neuron) | Eleanor H. Simpson et al. Lights, fiber, action! A primer on in vivo fiber photometry | Neuron 112, 718–739 | [DOI](https://doi.org/10.1016/j.neuron.2023.11.016) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10939905/) | Specialized review; abstract and searched body snippets | Photometry, sensors, optical paths, NEP, multimodal recording; full text not verified section by section. |
 | (Gunaydin et al., 2014, Cell) | Lisa A. Gunaydin et al. Natural Neural Projection Dynamics Underlying Social Behavior | Cell 157, 1535–1551 | [DOI](https://doi.org/10.1016/j.cell.2014.05.017) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4123133/) | Original study; methods and abstract snippets | Single fiber, NA, modulation, and neural-projection activity recording. |

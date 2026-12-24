@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Flesher et al. 2021 Bidirectional Robotic Arm Interface
-description: A system that controls a robotic arm via motor-cortex neural recording and converts robot-hand contact information into somatosensory cortex microstimulation, validating the functional value of artificial tactile feedback in a single participant with tetraplegia.
-created: 2026-12-19T06:26:15.411Z
+type: system
+title: "Flesher et al. 2021 Bidirectional Robotic Arm Interface"
+description: "A system that controls a robotic arm via motor-cortex neural recording and converts robot-hand contact information into somatosensory cortex microstimulation, validating the functional value of artificial tactile feedback in a single participant with tetraplegia."
+aliases: []
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Flesher et al. 2021 Bidirectional Robotic Arm Interface
@@ -136,8 +139,8 @@ The original paper's Fig. 1 provides the bidirectional interface structure, torq
 
 The original paper's data-availability statement points to the main text and supplementary materials. In this round, access to the supplementary-methods PDF encountered a CAPTCHA and its content was not actually obtained; supplementary videos were not watched item by item, and the availability of executable source code, raw neural recordings, and complete mechanical design files was not verified, so complete reproduction conditions cannot be claimed.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Flesher et al., 2021, Science) | Flesher, S. N., Downey, J. E., Weiss, J. M., Hughes, C. L., Herrera, A. J., Tyler-Kabara, E. C., Boninger, M. L., Collinger, J. L., & Gaunt, R. A. (2021). A brain-computer interface that evokes tactile sensations improves robotic arm control. | Science, 372(6544), 831–836; 2021-05-21; PMID 34016775 | [DOI: 10.1126/science.abd0380](https://doi.org/10.1126/science.abd0380); [PMC8715714](https://pmc.ncbi.nlm.nih.gov/articles/PMC8715714/); [PubMed](https://pubmed.ncbi.nlm.nih.gov/34016775/) | Original human study, single-participant condition comparison | Public author-manuscript main text, Table 1, Fig. 1–3 captions, and Discussion verified; supplementary-methods access limited; supports functional improvement in the specific experiment, does not support population efficacy or complete safety conclusions |

@@ -233,9 +233,9 @@ The following questions cannot yet be adequately answered by the evidence verifi
 
 The above nodes have been delivered in previous tasks and are currently cited as plain text.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (NASA, undated, NASA-TLX) | National Aeronautics and Space Administration. NASA Task Load Index (TLX). | NASA Human Systems Integration Division official page. | [NASA official description](https://www.nasa.gov/human-systems-integration-division/nasa-task-load-index-tlx/) | Official measurement tool description | Verified the official index's description of subjective workload and six-dimension scoring; not a fatigue diagnostic criterion. |
 | (Käthner et al., 2014, Biol Psychol) | Käthner I, Wriessnegger SC, Müller-Putz GR, Kübler A, Halder S. 2014. Effects of mental workload and fatigue on the P300, alpha and theta band power during operation of an ERP (P300) brain-computer interface. | Biological Psychology, 102:118–129. | [DOI](https://doi.org/10.1016/j.biopsycho.2014.07.014) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/25088378/) | Original human experiment | Verified bibliographic details and full abstract; supports load manipulation and repeated-use-related changes; full text not obtained. |

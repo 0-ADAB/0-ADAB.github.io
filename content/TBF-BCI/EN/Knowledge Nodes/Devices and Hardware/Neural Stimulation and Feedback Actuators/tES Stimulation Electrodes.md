@@ -1,12 +1,14 @@
 ---
 publish: true
-aliases:
-  - Transcranial electrical stimulation electrode
-  - tES electrode
-  - 经颅电刺激电极
+type: hardware
 title: tES Stimulation Electrodes
 description: Electrode components, conductive media, scalp interface, current distribution, performance evaluation, and application boundaries of closed-loop neuromodulation for low-intensity transcranial electrical stimulation.
-created: 2026-12-19T06:26:15.277Z
+aliases:
+- Transcranial electrical stimulation electrode
+- tES electrode
+- 经颅电刺激电极
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # tES Stimulation Electrodes
@@ -173,9 +175,9 @@ Source: (Minhas et al., 2010, J. Neurosci. Methods; Antal et al., 2026, Clin. Ne
 
 The low-intensity tES safety guidelines endorsed by ESBS and IFCN and formally published in 2026 summarize evidence from 2017–2025 and update recommendations on electrode interfaces, application conditions, and safety screening. The scope of that guideline is the low-intensity techniques it defines and does not support arbitrary self-made electrodes or unverified device combinations. This article verified the guideline abstract, relevant publisher snippets, and institutional bibliographic information, did not fully check all recommendation clauses, and did not obtain specific product safety certification and testing documents, so it provides no cross-device safety assurance or individual stimulation regimen (Antal et al., 2026, Clin. Neurophysiol.).
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Bikson et al., 2019, Brain Stimul.) | Marom Bikson et al. Transcranial electrical stimulation nomenclature | Brain Stimulation 12, 1349–1366 | [DOI](https://doi.org/10.1016/j.brs.2019.07.010) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6851475/) | Professional terminology consensus; abstract and body search snippets | tES scope, dose, electrode assembly, contact area, and montage. |
 | (Minhas et al., 2010, J. Neurosci. Methods) | Preet Minhas et al. Electrodes for high-definition transcutaneous DC stimulation for applications in drug delivery and electrotherapy, including tDCS | Journal of Neuroscience Methods 190, 188–197 | [DOI](https://doi.org/10.1016/j.jneumeth.2010.05.007) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2920288/) | Original device study; abstract and body search snippets | Materials, gel, potential, temperature, tolerance; not universal safety limits. |

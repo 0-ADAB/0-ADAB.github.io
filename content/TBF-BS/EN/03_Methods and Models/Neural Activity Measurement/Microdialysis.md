@@ -251,13 +251,13 @@ Even if the analyzer is sensitive enough, the probe can alter the surrounding mi
 - **Neurological disease and clinical:** Traumatic brain injury, subarachnoid hemorrhage, brain ischemia, spreading depolarization, lactate/pyruvate ratio (LPR), neurocritical multimodal monitoring.
 - **Evidence and inference:** [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]], detection limit, tissue reaction, non-synaptic sources, drug clearance, causal inference, statistical pseudoreplication.
 
-## References
+## 关键文献与资料
 
 **Literature convention:** The main text uses `(author et al., year, journal abbreviation)`; single authors retain the surname, two authors retain both surnames, and multiple citations are separated by semicolons. The following references are ordered by developmental chronology, listing real DOIs, evidence types, and applicable boundaries; **methods reviews, clinical consensuses, and original experiments are not treated as the same kind of evidence, and the year a meeting was held is not miswritten as the formal publication year of the paper.**
 
 **Clinical consensus year note:** The report of the 2014 international forum was published in 2015; the 2025 Delphi expert survey was published in 2026, and in-text citations use the paper publication years respectively.
 
-| In-text citation | Authors, year, and full paper title | Journal/volume/pages | DOI/permanent link | Material type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Zetterström et al., 1983, J Neurochem) | Zetterström T, Sharp T, Marsden CA, Ungerstedt U. In vivo measurement of dopamine and its metabolites by intracerebral dialysis: changes after d-amphetamine. | J Neurochem 41(6):1769–1773 (1983) | [DOI](https://doi.org/10.1111/j.1471-4159.1983.tb00893.x) | Early original experiment/DA and metabolites | Detected pharmacological changes in extracellular DA and metabolites in relevant rat brain regions; not a real-time release rate at individual synapses. |
 | (Zetterström & Ungerstedt, 1984, Eur J Pharmacol) | Zetterström T, Ungerstedt U. Effects of apomorphine on the in vivo release of dopamine and its metabolites, studied by brain dialysis. | Eur J Pharmacol 97(1–2):29–36 (1984) | [DOI](https://doi.org/10.1016/0014-2999%2884%2990509-0) | Early original pharmacological experiment | Different changes in DA and metabolites after drug perturbation; release and reuptake mechanisms must be interpreted separately. |

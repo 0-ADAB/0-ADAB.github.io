@@ -1,13 +1,15 @@
 ---
 publish: true
-aliases:
-  - MEG environmental noise suppression
-  - MEG interference rejection
-  - Magnetic interference suppression in MEG
-  - MEG 环境磁干扰抑制
+type: method
 title: MEG Environmental Noise Suppression
 description: Distinguishing MEG environmental and sensor noise, magnetic shielding and active compensation, reference denoising, SSP, SSS/tSSS/eSSS, OPM homogeneous field correction, and source-space verification.
-created: 2026-12-19T06:26:15.201Z
+aliases:
+- MEG environmental noise suppression
+- MEG interference rejection
+- Magnetic interference suppression in MEG
+- MEG 环境磁干扰抑制
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # MEG Environmental Noise Suppression
@@ -506,9 +508,9 @@ Estimated the uniform background field from a whole-head OPM array and drove eac
 
 The above associations are based on provided node titles; actual full-library file names remain to be checked, so plain text is used.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Taulu & Kajola, 2005, J Appl Phys) | Taulu S, Kajola M. 2005. Presentation of electromagnetic multichannel data: The signal space separation method | 97:124905 | [Institutional original entry](https://imaging.mrc-cbu.cam.ac.uk/meg/maxintro?action=AttachFile\&do=get\&target=Taulu_JAP_05.pdf) | original method | bibliography and original index; source-free region, multipole basis |
 | (IFCN, 2018, MEG guidelines) | 2018. IFCN-endorsed practical guidelines for clinical magnetoencephalography (MEG) | Clin Neurophysiol; IFCN guidelines | [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6045462/) | professional guideline | environmental noise categories, SSP/SSS/tSSS, empty room and head position |

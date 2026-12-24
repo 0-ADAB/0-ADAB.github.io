@@ -1,13 +1,15 @@
 ---
 publish: true
+type: method
+title: "SSVEP Frequency-Phase Encoding Paradigm"
+description: "Marks candidate targets through the frequency, initial phase, or joint encoding of periodic visual stimuli, and decodes user selection using the spectral and temporal structure of steady-state visually evoked potentials."
 aliases:
-  - SSVEP frequency-phase coding paradigm
-  - SSVEP frequency and phase coding
-  - Joint frequency-phase modulation paradigm
-  - Joint frequency-phase modulation (JFPM)
-title: SSVEP Frequency-Phase Encoding Paradigm
-description: Marks candidate targets through the frequency, initial phase, or joint encoding of periodic visual stimuli, and decodes user selection using the spectral and temporal structure of steady-state visually evoked potentials.
-created: 2026-12-18T18:33:59.653Z
+  - "SSVEP frequency-phase coding paradigm"
+  - "SSVEP frequency and phase coding"
+  - "Joint frequency-phase modulation paradigm"
+  - "Joint frequency-phase modulation (JFPM)"
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # SSVEP Frequency-Phase Encoding Paradigm
@@ -297,9 +299,9 @@ No evidence supports taking 0.2 Hz, 0.35π, or 0.5π as optimal values for all t
 
 Related topics (filenames and double links to be verified): steady-state visually evoked potential, canonical correlation analysis, filter-bank canonical correlation analysis, visual stimulus timing, information transfer rate, code-modulated visually evoked potential paradigm (c-VEP), P300 stimulus selection paradigm.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Norcia et al., 2015, J Vis) | A. M. Norcia; L. G. Appelbaum; J. M. Ales; B. R. Cottereau; B. Rossion. 2015. The steady-state visual evoked potential in vision research: A review | Journal of Vision, 15(6), 4 | [DOI](https://doi.org/10.1167/15.6.4) | Review; abstract and figure/text descriptions | Periodic stimuli, harmonics, amplitude-phase representation; not a spelling performance study |
 | (Chen et al., 2015, PNAS) | X. Chen et al. 2015. High-speed spelling with a noninvasive brain-computer interface | PNAS, 112(44), E6058–E6067 | [DOI](https://doi.org/10.1073/pnas.1508080112) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4640776/) | Original research; abstract and text excerpts, full-text opening restricted | 40 targets, JFPM, short windows, online results; unverified details not supplemented |

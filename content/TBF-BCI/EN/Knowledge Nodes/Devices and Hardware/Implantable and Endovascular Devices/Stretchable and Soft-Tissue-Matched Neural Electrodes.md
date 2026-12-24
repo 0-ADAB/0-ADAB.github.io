@@ -1,14 +1,17 @@
 ---
 publish: true
-aliases:
-  - Stretchable neural electrode
-  - Soft neural interface
-  - Tissue-matched neural electrode
-  - Ultraflexible neural probe
-  - Flexible and stretchable neural electrodes
+type: hardware
 title: Stretchable and Soft-Tissue-Matched Neural Electrodes
 description: Compliant, stretchable, and soft-tissue-matched electrode technologies aimed at reducing mechanical mismatch between neural tissue and electronic devices, covering materials, structural mechanics, conductive stability, interface durability, and chronic animal validation.
-created: 2026-12-19T06:26:15.251Z
+aliases:
+- Stretchable neural electrode
+- Soft neural interface
+- Tissue-matched neural electrode
+- Ultraflexible neural probe
+- Flexible and stretchable neural electrodes
+- Soft neural interface
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Stretchable and Soft-Tissue-Matched Neural Electrodes
@@ -253,9 +256,9 @@ Source: (Minev et al., 2015, Science; Liu et al., 2015, Nat. Nanotechnol.; Luan 
 
 This node is a functional technology category and does not specify a unified allowable strain, modulus, or cycle count; these metrics must correspond to the material, structure, test environment, and intended use. Complete human regulatory labels, long-term human safety reports, and all supplementary test data for the above research devices were not obtained; animal studies are not described as approved human chronic implantation products.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Minev et al., 2015, Science | Ivan R. Minev et al. Electronic dura mater for long-term multimodal neural interfaces | Science 347(6218), 159–163 | [DOI](https://doi.org/10.1126/science.1260318) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/25574019/) | Original research; abstract | e-dura multifunctional structure and animal validation; complete individual conditions not verified. |
 | Liu et al., 2015, Nat. Nanotechnol. | Jia Liu et al. Syringe-injectable electronics | Nature Nanotechnology 10, 629–636 | [DOI](https://doi.org/10.1038/nnano.2015.115) | Original research; abstract | Open mesh structure and tissue integration; not a long-term human trial. |

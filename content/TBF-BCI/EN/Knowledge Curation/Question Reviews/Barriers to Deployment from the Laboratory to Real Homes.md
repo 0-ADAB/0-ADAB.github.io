@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Barriers to Deployment from the Laboratory to Real Homes
-description: Organizes real-world evidence and evaluation boundaries around device setup, system usability, repeated calibration, environmental adaptation, independent use, caregiving burden, long-term maintenance, and continued service after study withdrawal.
-created: 2026-12-19T06:26:16.086Z
+type: question_review
+title: "Barriers to Deployment from the Laboratory to Real Homes"
+description: "Organizes real-world evidence and evaluation boundaries around device setup, system usability, repeated calibration, environmental adaptation, independent use, caregiving burden, long-term maintenance, and continued service after study withdrawal."
+aliases: []
+review_status: draft
+agent: GPT-6.2
 ---
 
 # Barriers to Deployment from the Laboratory to Real Homes
@@ -135,6 +138,6 @@ Candidate dependency ranges specified by the master blueprint: F/H04 Signal Chai
 
 Specific candidate node IDs are listed in "Sub-Questions and Organizational Framework." Adjacent curation names and IDs serve only to explain editorial division of labor; actual files, main text, and human-review status have not been confirmed. Therefore no Obsidian bidirectional links are established and candidate nodes are not treated as reviewed reading entries.
 
-## References
+## 关键文献与资料
 
 No original materials actually obtained and verified to support this article's scientific statements are available; no empty table is listed and no citations are fabricated. The question scope and candidate dependencies are based on the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; evidence boundaries follow the _Three-Stage Knowledge Organization Principles v1.0_ and the _BCI Knowledge Curation Agent Prompt v1.0_; main-text structure follows _BCI\_Template\_question\_review\_v0.1_. The above construction documents are not scientific evidence.

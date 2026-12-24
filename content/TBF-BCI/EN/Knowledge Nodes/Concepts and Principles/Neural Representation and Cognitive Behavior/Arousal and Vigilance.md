@@ -231,9 +231,9 @@ The study also suggests that ocular signals can provide information different fr
 
 Attention and selective attention: objects of attention and executive control; prediction error and error monitoring: task failure and neural evaluation; time-domain and frequency-domain representation: EEG and ERP measurement; covariate shift and concept drift: transfer of state models. Formal independent node paths for sleep staging, PVT, passive BCI, and consciousness assessment remain to be verified.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Oken et al., 2006, Clin. Neurophysiol. | Oken BS, Salinsky MC, Elsas SM. Vigilance, alertness, or sustained attention: physiological basis and measurement | 117(9):1885–1901 | https://doi.org/10.1016/j.clinph.2006.01.017 | Review; abstract and PMC search snippets verified | Terminological differences, multisystem mechanisms, and EEG, eye-movement, autonomic, and behavioral measures. |
 | van Schie et al., 2021, Sleep Med. | van Schie MKM, Lammers GJ, Fronczek R, Middelkoop HAM, van Dijk JG. Vigilance: discussion of related concepts and proposal for a definition | 83:175–181 | https://doi.org/10.1016/j.sleep.2021.04.038 | Conceptual review; abstract verified | A terminological definition proposal in the sleep-medicine context, not a unified field standard. |

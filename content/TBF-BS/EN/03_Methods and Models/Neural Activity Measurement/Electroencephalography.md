@@ -264,13 +264,13 @@ The above relationships are a synthesis of cross-method research designs, with r
 | Brain–computer interface / neurofeedback | Control and translation uses of EEG signals | Verify whether they belong to the Applications and Translation axis |
 | [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility\|Reproducibility]] | Standards, statistics, and cross-sample validation in EEG research | Check the Vault first to avoid duplication with cross-topic nodes |
 
-## References
+## 关键文献与资料
 
 The main text uses the format `(author et al., year, journal abbreviation)`; for two authors both surnames are retained, e.g. `(Michel & Brunet, 2019, Front Neurol)`. The tables below distinguish **original research, prospective clinical studies, systematic reviews, normative guidelines, theoretical reviews, and algorithmic tools**, and state the evidence-support scope of each item. Unless otherwise noted, the DOI is the permanent entry for the paper and does not mean the full text is freely accessible.
 
 ### A. Biophysics, Source Localization, and Recording Standards
 
-| In-text citation | Authors, year, and paper title | Journal information | DOI/permanent link | Material type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Berger, 1929, Arch Psychiatr Nervenkr) | Berger H (1929). Über das Elektrenkephalogramm des Menschen. | Arch Psychiatr Nervenkr 87:527–570 | [DOI](https://doi.org/10.1007/BF01797193) | Historical original report | Early classic report of human scalp EEG; does not represent an established modern signal-source model. |
 | (Buzsáki et al., 2012, Nat Rev Neurosci) | Buzsáki G, Anastassiou CA, Koch C (2012). The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes. | Nat Rev Neurosci 13:407–420 | [DOI](https://doi.org/10.1038/nrn3241) | Cross-scale biophysical review | Explains the effects of transmembrane currents, synchrony, and geometry on EEG; cannot uniquely decompose the sources of each channel on this basis. |

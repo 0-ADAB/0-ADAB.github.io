@@ -223,11 +223,11 @@ Which model to use is determined by **the observable to be explained and the req
 - **Suggested future splits:** Leaky integrate-and-fire model (LIF), exponential integrate-and-fire model (EIF), adaptive exponential integrate-and-fire model (AdEx), generalized integrate-and-fire model (GLIF/GIF), quadratic integrate-and-fire model (QIF), first-passage-time model, point processes and neural coding, parameter identifiability.
 - **Cross-axis candidates:** Membrane time constant, action potential, excitation–inhibition balance, neuronal firing adaptation, dendritic computation, axon initial segment, reproducibility.
 
-## References
+## 关键文献与资料
 
 **Compilation note:** The main text consistently uses `(author, year, journal abbreviation)`; two papers by the same author in the same year are distinguished by `a/b`; for two authors, both surnames are retained. The table distinguishes **original experiments, model/mathematical theory, method evaluations, reviews, software, and historical literature**, and notes the applicable boundary of each source. The references are a research-oriented **representative selection**, not a systematic literature review. The 2007 Lapicque record is a modern translation of the 1907 paper; the translation year must not be taken as the year the model was originally proposed.
 
-| In-text citation | Authors and paper title | Journal / volume/pages | DOI/permanent link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | `(Lapicque, 1907, J Physiol Pathol Gen)` | Lapicque L. _Recherches quantitatives sur l'excitation électrique des nerfs traitée comme une polarisation_ | J Physiol Pathol Gen 9:620–635 (1907) | [Historical original](https://fr.wikisource.org/wiki/Recherches_quantitatives_sur_l%27excitation_%C3%A9lectrique_des_nerfs_trait%C3%A9e_comme_une_polarisation) | Historical original paper | Historical source of electrical excitation and time-constant ideas; not a modern complete LIF software implementation; no DOI in the original, so a digitized original entry is provided |
 | `(Abbott, 1999, Brain Res Bull)` | Abbott LF. _Lapicque's introduction of the integrate-and-fire model neuron (1907)_ | Brain Res Bull 50:303–304 (1999) | [10.1016/S0361-9230(99)00161-6](https://doi.org/10.1016/S0361-9230\(99\)00161-6) | Historical review | Explained the relationship between Lapicque and the IF model; a later historical interpretation rather than a new experiment |

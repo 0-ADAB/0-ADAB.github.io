@@ -222,7 +222,7 @@ Related navigation entries are N/A02, N/A03, N/E05; related curation entries are
 
 One may further verify actually existing nodes on clinical functional impairment, motor assistance, rehabilitation training, clinical scales, intervention studies, and long-term follow-up. Actual files, review status, and sources have not been confirmed, and no formal Obsidian wikilinks are created.
 
-## References
+## 关键文献与资料
 
 No original scientific materials supporting functional-substitution effects, rehabilitation mechanisms, clinical outcomes, or long-term maintenance were obtained in this round, so no scientific reference table is listed.
 

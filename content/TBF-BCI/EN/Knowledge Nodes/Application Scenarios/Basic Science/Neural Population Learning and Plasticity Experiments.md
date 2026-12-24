@@ -292,9 +292,9 @@ Animal studies should meet corresponding animal-ethics approval and welfare requ
 
 The above are risk-management suggestions for this entry, do not indicate that cited studies have satisfied all requirements item by item, and do not constitute a regulatory-compliance conclusion for a specific jurisdiction.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Fetz, 1969, Science) | Eberhard E. Fetz (1969). Operant conditioning of cortical unit activity. | Science 163(3870), 955–958 | [DOI](https://doi.org/10.1126/science.163.3870.955); [PubMed](https://pubmed.ncbi.nlm.nih.gov/4974291/) | Original animal study | Original PubMed abstract verified; supports operant reinforcement of single-unit activity, not evidence of population manifold or synaptic mechanism. |
 | (Ganguly & Carmena, 2009, PLoS Biol) | Karunesh Ganguly, Jose M. Carmena (2009). Emergence of a stable cortical map for neuroprosthetic control. | PLoS Biology 7(7), e1000153 | [DOI](https://doi.org/10.1371/journal.pbio.1000153); [PubMed](https://pubmed.ncbi.nlm.nih.gov/19621062/) | Original animal study | Abstract, Figs. 1–4 and perturbation captions verified; supports fixed-mapping across-day skill and population tuning stability, synaptic mechanism not located. |

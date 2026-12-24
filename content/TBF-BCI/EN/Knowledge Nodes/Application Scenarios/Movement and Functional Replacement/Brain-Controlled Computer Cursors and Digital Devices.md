@@ -237,9 +237,9 @@ The following requirements are for system design and use evaluation and do not i
 
 The OECD Recommendation on Responsible Innovation in Neurotechnology supports governance principles such as safety assessment, inclusiveness, and protection of personal brain data. It provides no uniform acceptance thresholds for cursor accuracy or throughput, nor is it a safety certification for specific products. (OECD, 2019, OECD/LEGAL/0457)
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/body, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Wolpaw & McFarland, 2004, PNAS) | Wolpaw JR, McFarland DJ. (2004). Control of a two-dimensional movement signal by a noninvasive brain-computer interface in humans. | Proceedings of the National Academy of Sciences, 101(51), 17849–17854. | [DOI](https://doi.org/10.1073/pnas.0403504101) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC535103/) | Original human study; abstract and accessible full-text passages | EEG two-dimensional control, participants with SCI, and closed-loop tasks; not real long-term digital-access validation. |
 | (Hochberg et al., 2006, Nature) | Hochberg LR, et al. (2006). Neuronal ensemble control of prosthetic devices by a human with tetraplegia. | Nature, 442, 164–171. | [DOI](https://doi.org/10.1038/nature04970) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/16838014/) | Original human study; abstract | Neural cursor, simulated email, and external-device control; not all experimental parameters fully verified. |

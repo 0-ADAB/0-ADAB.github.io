@@ -313,9 +313,9 @@ Long leads may undergo inductive coupling in externally applied time-varying ele
 - [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Implantable and Endovascular Devices/Stretchable and Soft-Tissue-Matched Neural Electrodes|Stretchable and Soft-Tissue-Matched Neural Electrodes]]: Mechanical adaptation to soft tissue and electrical stability under deformation.
 - Other related topics (library filenames to be confirmed): percutaneous connections and fully implantable connection modules, implantable hermetic packaging, neural recording cables and shielding components, implantable pulse generators (IPGs), endovascular stent electrodes (Stentrode devices).
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors / institution, year, and title | Journal / publication information | DOI / stable link | Type of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Koch et al., 2019, J. Neural Eng. | Koch J, Schuettler M, Pasluosta C, Stieglitz T. Electrical connectors for neural implants: design, state of the art and future challenges of an underestimated component | J Neural Eng. 16(6):061002 | https://doi.org/10.1088/1741-2552/ab36df | Specialist review | Verified PubMed abstract; supports contact physics, insulation, and engineering boundaries of implanted connectors, not certification of specific products |
 | FDA, 2021, Implanted BCI Guidance | FDA. Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations | Final guidance dated 2021-05-20; includes a note on subsequent software guidance | https://www.fda.gov/media/120362/download | Regulatory guidance | Verified the original device description and Leads and Connectors sections, including screenshots of printed pages 18–19; not mandatory uniform test limits |

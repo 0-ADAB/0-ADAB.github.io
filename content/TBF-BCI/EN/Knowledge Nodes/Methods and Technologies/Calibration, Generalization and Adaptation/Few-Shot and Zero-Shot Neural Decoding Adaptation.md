@@ -1,14 +1,16 @@
 ---
 publish: true
-aliases:
-  - Few-shot neural decoding
-  - Zero-shot neural decoding
-  - Few-shot adaptation
-  - Zero-calibration BCI
-  - Low-sample calibration
+type: method
 title: Few-Shot and Zero-Shot Neural Decoding Adaptation
 description: Neural decoding under strictly limited target-domain labels using pretraining, meta-learning, parameter-efficient adaptation, or cross-domain shared structure, evaluated by target-data availability and independent test protocols.
-created: 2026-12-19T06:26:15.010Z
+aliases:
+- Few-shot neural decoding
+- Zero-shot neural decoding
+- Few-shot adaptation
+- Zero-calibration BCI
+- Low-sample calibration
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Few-Shot and Zero-Shot Neural Decoding Adaptation
@@ -254,9 +256,9 @@ Ng and Guan extended the organization of meta-tasks from conventional task class
 
 Related topics (pending full-vault confirmation): individualized decoder calibration, transfer learning and domain adaptation, cross-session feature alignment, semi-supervised and weakly supervised calibration, uncertainty estimation and out-of-distribution detection.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Finn et al., 2017, ICML | Finn C; Abbeel P; Levine S (2017). Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks | PMLR 70:1126–1135 | https://proceedings.mlr.press/v70/finn17a.html | Original method | Conference abstract and full-text index; support/query two-level adaptation, not BCI original validation |
 | Azabou et al., 2023, NeurIPS | Azabou M et al. (2023). A Unified, Scalable Framework for Neural Population Decoding | NeurIPS 36 | https://papers.nips.cc/paper\_files/paper/2023/hash/8ca113d122584f12a6727341aaf58887-Abstract-Conference.html | Original research | Formal conference abstract; multi-session scale, event tokens, few-label adaptation |

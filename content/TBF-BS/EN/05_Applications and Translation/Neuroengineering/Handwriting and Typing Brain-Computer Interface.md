@@ -194,7 +194,7 @@ A 2024 systematic review of patient preferences noted that the speeds and accura
 | Candidate Related Nodes | Suggested Relationship | Link Handling |
 | --- | --- | --- |
 
-## References
+## 关键文献与资料
 
 ### Key Literature and Sources
 

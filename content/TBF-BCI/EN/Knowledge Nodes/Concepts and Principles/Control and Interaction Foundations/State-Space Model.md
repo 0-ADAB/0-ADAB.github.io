@@ -166,9 +166,9 @@ Three synthesis judgments:
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Discrete and Continuous Control|Discrete and Continuous Control]]: evaluation differences between continuous state estimation and discrete classification decoding.
 - [[TBF-BS/EN/04_Evidence and Reasoning/Types of Inference/Correlation and Causation|Correlation and Causation]]: latent states are statistical constructs; interpretability is not causal mechanism.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Kalman, 1960, J Basic Eng) | Kalman, R. E., 1960, A New Approach to Linear Filtering and Prediction Problems | J Basic Eng 82(1): 35–45 | https://doi.org/10.1115/1.3662552 | Original methodological paper | State-space formulation, recursive filtering, and observability concept; no neural data |
 | (Särkkä, 2013, Bayesian Filtering and Smoothing) | Särkkä, S., 2013, Bayesian Filtering and Smoothing | Cambridge University Press, 2013 | https://doi.org/10.1017/CBO9781139344203 | Textbook | Unified recursions for Bayesian filtering and smoothing, EKF/UKF/particle filtering, and parameter estimation; does not cover empirical BCI work |

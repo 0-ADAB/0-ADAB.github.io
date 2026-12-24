@@ -189,11 +189,11 @@ Patch2MAP in 2025 linked recordings, super-resolution structure, and protein loc
 
 ## Related Nodes
 
-## References
+## 关键文献与资料
 
 The table uses citation forms **verbatim identical** to those in the main text `(author, year, journal abbreviation)`. Papers are arranged by official volume/issue publication year; longer author lists use the standard academic `et al.` abbreviation, and full author lists and journal metadata can be accessed directly via DOI. References distinguish original experiments, models/algorithms, research protocols, methods reviews, and scholarly comments, and do not count reviews or comments as independent experimental replications.
 
-| In-text citation | Authors, year, and paper title | Journal (volume/pages) | DOI/permalink | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Neher & Sakmann, 1976, Nature) | Neher E, Sakmann B. Single-channel currents recorded from membrane of denervated frog muscle fibres. | Nature 260:799–802 | [DOI](https://doi.org/10.1038/260799a0) | Seminal original experiment | Single-channel recording of muscle acetylcholine receptors; not verified for all neurons and channel types. |
 | (Neher et al., 1978, Pflugers Arch) | Neher E, Sakmann B, Steinbach JH. The extracellular patch clamp: a method for resolving currents through individual open channels in biological membranes. | Pflugers Arch 375:219–228 | [DOI](https://doi.org/10.1007/BF00584247) | Instrumentation and original experiment | Current isolation from extracellular attached patches; early seal conditions are not fully equivalent to modern high-resistance seals. |

@@ -104,9 +104,9 @@ SNR 贯穿 BCI 信号链的四个环节，且各环节口径不同：
 - [[TBF-BCI/ZH/知识节点/概念与原理/信号与统计基础/概率分布与贝叶斯推断|概率分布与贝叶斯推断]]：噪声的概率模型与不确定性的量化。
 - [[TBF-BCI/ZH/知识节点/概念与原理/信号与统计基础/效应量与置信区间|效应量与置信区间]]：SNR 决定单试次估计的精度上限。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Shannon, 1948, Bell Syst Tech J) | Shannon, C. E. — A Mathematical Theory of Communication | Bell System Technical Journal, 1948, 27(3): 379–423 | 10.1002/j.1538-7305.1948.tb01338.x | 奠基理论论文 | 支持功率比口径与 C = B·log₂(1+SNR)；通信理论语境，非 BCI 实证 |
 | (Welch, 1967, IEEE Trans Audio Electroacoust) | Welch, P. D. — The use of fast Fourier transform for the estimation of power spectra: A method based on time averaging over short, modified periodograms | IEEE Transactions on Audio and Electroacoustics, 1967, 15(2): 70–73 | 10.1109/TAU.1967.1161901 | 原始方法论文 | 支持谱估计中分段—平均—分辨率折中；不涉及 EEG 专用口径 |

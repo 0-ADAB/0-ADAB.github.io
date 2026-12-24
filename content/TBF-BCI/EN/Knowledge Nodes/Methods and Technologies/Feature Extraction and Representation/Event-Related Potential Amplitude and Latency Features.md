@@ -1,14 +1,16 @@
 ---
 publish: true
-aliases:
-  - ERP amplitude and latency features
-  - Event-related potential quantification
-  - ERP scoring
-  - Fractional area latency
-  - ERP amplitude and latency
+type: method
 title: Event-Related Potential Amplitude and Latency Features
 description: Defines the mean amplitude, peak, area, fractional area and fractional peak latency of event-locked potentials, and analyzes the estimation and validation conditions under baseline, noise, filtering, timing jitter and single-trial decoding.
-created: 2026-12-19T06:26:15.054Z
+aliases:
+- ERP amplitude and latency features
+- Event-related potential quantification
+- ERP scoring
+- Fractional area latency
+- ERP amplitude and latency
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Event-Related Potential Amplitude and Latency Features
@@ -274,9 +276,9 @@ The original RIDE study demonstrated decomposition of components by latency vari
 - Jackknife group timing estimates, single-trial templates and online character classification are not interchangeable.
 - Verification so far consists mainly of journal abstracts and some formal full text; ERP CORE, RIDE and the original speller code have not been independently run, and unverified effect sizes and clinical thresholds are not filled in.
 
-## References
+## 关键文献与资料
 
-| Citation in text | Author/institution, year and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Clayson et al., 2013, Psychophysiology | Clayson PE, Baldwin SA, Larson MJ (2013). How does noise affect amplitude and latency measurement of event-related potentials (ERPs)? A methodological critique and simulation study. | 50:174–186 | https://doi.org/10.1111/psyp.12001 | Simulation and empirical methods study | Abstract; noise sensitivity of mean, extremum and centroid |
 | Kiesel et al., 2008, Psychophysiology | Kiesel A, Miller J, Jolicœur P, Brisson B (2008). Measurement of ERP latency differences: A comparison of single-participant and jackknife-based scoring methods. | 45:250–274 | https://doi.org/10.1111/j.1469-8986.2007.00618.x | Simulation study | Abstract; relative threshold, fractional area, jackknife |

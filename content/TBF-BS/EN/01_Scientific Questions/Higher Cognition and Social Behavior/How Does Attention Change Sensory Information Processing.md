@@ -215,11 +215,11 @@ This note is a **narrative research node with graded original evidence**, not a 
 
 **Method and model candidates:** spatial cueing task, feature-attention task, visual search, signal detection theory, multi-electrode recording, single-cell tuning curves, noise-correlation analysis, EEG alpha and gamma, TMS, reversible inactivation, normalization model, auditory stream decoding, 7T laminar fMRI.
 
-## References
+## 关键文献与资料
 
 The main text uses `(author et al., year, journal abbreviation)`; two-author citations retain both surnames. Every entry below contains a formal paper title, journal volume/pages, DOI/permalink, source type, and **what it can/cannot support**. The table deliberately distinguishes original recordings, causal interventions, computational models, system-level discussions, and recent single-study evidence; the same experiment cited in multiple reviews cannot be counted as multiple independent replications.
 
-| In-text citation | Authors, year, and full paper title | Journal volume/pages | DOI / permalink | Type of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Moran & Desimone, 1985, Science) | Moran J.; Desimone R. (1985). _Selective attention gates visual processing in the extrastriate cortex_ | Science 229(4715):782–784 | [DOI](https://doi.org/10.1126/science.4023713) | Primate single-unit recording | Competing stimuli within V4 and other cortex are selected by spatial attention; not all V1 neurons necessarily increase in the same direction |
 | (Corbetta et al., 1990, Science) | Corbetta M.; Miezin F. M.; Dobmeyer S.; Shulman G. L.; Petersen S. E. (1990). _Attentional modulation of neural processing of shape, color, and velocity in humans_ | Science 248(4962):1556–1559 | [DOI](https://doi.org/10.1126/science.2360050) | Human PET task imaging | Cortical activity changes when attending to different visual attributes; PET has coarse spatial/temporal granularity |

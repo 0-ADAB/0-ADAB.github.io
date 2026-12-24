@@ -1,13 +1,15 @@
 ---
 publish: true
-aliases:
-  - ErrP
-  - Error-related potential
-  - Error-related potentials
-  - 错误相关 ERP
+type: signal
 title: 错误相关电位（ErrP）
 description: 区分错误相关负波、正波、反馈及交互错误电位，说明错误监测、观测与分类边界及在线纠错和适应证据。
-created: 2026-12-18T14:40:54.653Z
+aliases:
+- ErrP
+- Error-related potential
+- Error-related potentials
+- 错误相关 ERP
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # 错误相关电位（ErrP）
@@ -173,9 +175,9 @@ Spüler 等在健康参与者及严重运动障碍者的 P300 BCI 中研究在�
 
 (Chavarriaga et al., 2014, Front Neurosci; Wessel, 2012, Front Hum Neurosci; Lopes-Dias et al., 2019, Sci Rep)
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Gehring et al., 1993, Psychol Sci | Gehring、Goss、Coles、Meyer、Donchin（1993）. A Neural System for Error Detection and Compensation. | Psychol Sci 4:385–390 | https://doi.org/10.1111/j.1467-9280.1993.tb00586.x | 原始研究 | 出版商及学会摘要；错误监测、速度准确要求。 |
 | Holroyd & Coles, 2002, Psychol Rev | Holroyd & Coles（2002）. The neural basis of human error processing: reinforcement learning, dopamine, and the error-related negativity. | Psychol Rev 109:679–709 | https://pubmed.ncbi.nlm.nih.gov/12374324/ | 理论研究 | PubMed 摘要；多巴胺与 ACC 错误监测模型，不作确定机制证据。 |

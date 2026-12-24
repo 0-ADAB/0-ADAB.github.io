@@ -10,7 +10,7 @@ agent: GPT-6.2
 
 # Farwell–Donchin P300 拼写系统
 
-> **一句话介绍：** Farwell 与 Donchin 于 1988 年报告了一种利用视觉行列刺激诱发的 P300 [[TBF-BS/ZH/03_方法与模型轴/神经活动测量/事件相关电位|事件相关电位]]（event-related potential，ERP）识别目标字符，并通过计算机实现文字输入和语音输出的非侵入式脑机接口（Farwell & Donchin, 1988, Electroencephalogr Clin Neurophysiol）。
+> **一句话介绍：** Farwell 与 Donchin 于 1988 年报告了一种利用视觉行列刺激诱发的 P300 [[TBF-BS/ZH/03_方法与模型轴/神经活动测量/事件相关电位|事件相关电位]]（event-related potential，ERP）识别目标字符，并通过计算机实现文字输入和语音输出的非侵入式脑机接口(Farwell & Donchin, 1988, Electroencephalogr Clin Neurophysiol)。
 
 ## 快速理解
 
@@ -43,7 +43,7 @@ agent: GPT-6.2
 | 信号处理 | 刺激后 600 ms 分析窗；重复试次累积判决 | 相邻分析窗可发生时间重叠 | 同上，pp. 513–515 |
 | 输出 | 屏幕文字、退格命令 BKSP、语音命令 TALK；Votrax 语音合成器 | 在线先导实验 | 同上，Fig. 1、p. 512 |
 
-表内简写均对应文末完整文献（Farwell & Donchin, 1988, Electroencephalogr Clin Neurophysiol）。
+表内简写均对应文末完整文献(Farwell & Donchin, 1988, Electroencephalogr Clin Neurophysiol)。
 
 计算机具体型号、模数转换位深、CRT 刷新率、刺激亮度及端到端处理延迟尚未核验，不根据现代设备规格补写。
 
@@ -167,9 +167,9 @@ $$
 
 后续分类研究见 Krusienski 等（2006），但该研究并非原系统固件或硬件的直接版本说明。本轮未核验原始源码、脑电数据集、完整硬件连接图或显示器标定文件的可获得性，不能保证精确复现原实验。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Farwell & Donchin, 1988, Electroencephalogr Clin Neurophysiol) | Farwell, L. A., & Donchin, E. (1988). Talking off the top of your head: toward a mental prosthesis utilizing event-related brain potentials. | Electroencephalography and Clinical Neurophysiology, 70(6), 510–523；PMID 2461285 | [DOI: 10.1016/0013-4694(88)90149-6](https://doi.org/10.1016/0013-4694\(88\)90149-6)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/2461285/)；[作者网站论文 PDF](https://www.farwellbrainfingerprinting.com/pdf/Farwell-Donchin-1988-Talking-Off-the-Top-of-Your-Head-BCI-brain-computer-interface.pdf)；[可检索全文文本](https://www.academia.edu/53441385/Talking_off_the_top_of_your_head_A_mental_prosthesis_utilizing_event_related_brain_potentials) | 人体原始研究 | 文献身份及摘要经 PubMed、出版商记录核验；正文通过可检索全文文本和作者网站索引片段核验，包括 Methods、Data analysis、Table III、Discussion。PDF 直接访问失败，未完成原始版面及图像逐页核验；不支持患者临床有效性结论。 |
 | (Krusienski et al., 2006, J Neural Eng) | Krusienski et al. (2006). A comparison of classification techniques for the P300 Speller. | Journal of Neural Engineering, 3(4)；PMID 17124334 | [DOI: 10.1088/1741-2560/3/4/007](https://doi.org/10.1088/1741-2560/3/4/007)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/17124334/) | 后续原始分类比较研究 | 本轮核验摘要；仅用于识别后续方法研究，不承担 1988 年系统参数或性能证据。 |

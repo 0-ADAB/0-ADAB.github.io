@@ -100,7 +100,7 @@ Think of the nervous system as a set of circuits that rewires itself: connection
 - [[TBF-BCI/EN/Knowledge Nodes/Application Scenarios/Basic Science/Neural Population Learning and Plasticity Experiments|Neural Population Learning and Plasticity Experiments]] — a collection of experimental cases on this topic.
 - Short-term plasticity (C-013), mechanisms of postsynaptic potential integration (C-014) — to be built
 
-## References
+## 关键文献与资料
 
 | Section of attribution | In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

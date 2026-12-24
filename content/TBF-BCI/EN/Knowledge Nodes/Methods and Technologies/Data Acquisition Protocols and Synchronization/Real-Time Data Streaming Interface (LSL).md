@@ -1,14 +1,16 @@
 ---
 publish: true
-aliases:
-  - Lab Streaming Layer
-  - LSL
-  - liblsl
-  - pylsl
-  - Real-time neural data streaming interface
+type: method
 title: Real-Time Data Streaming Interface (LSL)
 description: Centered on the Lab Streaming Layer publish–subscribe architecture, stream metadata, timestamps and network time correction, chunk transfer, buffering, reconnection recovery, XDF recording, and real-time processing acceptance, explaining its interface semantics and real-time boundaries in BCI.
-created: 2026-12-19T06:26:14.983Z
+aliases:
+- Lab Streaming Layer
+- LSL
+- liblsl
+- pylsl
+- Real-time neural data streaming interface
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Real-Time Data Streaming Interface (LSL)
@@ -265,9 +267,9 @@ The LSL 1.13 general documentation describes clocks and XDF; the liblsl 1.13 API
 - Sub-millisecond alignment accuracy does not equal sub-millisecond data arrival or hard real-time control; offline correction cannot prove online causality.
 - In this round, no pylsl/XDF experiments were run and no hardware measurements were made; no actual device latency, certification, or safety guarantee is provided.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Kothe et al., 2025, Imaging Neurosci | Kothe C et al. The lab streaming layer for synchronized multimodal recording. | 3; 2025-09-12 | https://doi.org/10.1162/IMAG.a.136 | Original system study | Main-text architecture, time correction, Figs. 4–6; results for specific configurations |
 | LSL, 1.13, Introduction | Lab Streaming Layer. Introduction. | 1.13 documentation | https://labstreaminglayer.readthedocs.io/info/intro.html | Official documentation | Core components, streams, XDF |

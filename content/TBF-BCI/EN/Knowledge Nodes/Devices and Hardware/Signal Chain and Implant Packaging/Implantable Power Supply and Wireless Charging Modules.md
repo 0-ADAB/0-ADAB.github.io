@@ -1,15 +1,17 @@
 ---
 publish: true
-aliases:
-  - Implantable power supply
-  - Wireless charging module
-  - Implantable wireless power transfer
-  - Transcutaneous energy transfer
-  - WPT
-  - 植入式无线供能模块
+type: hardware
 title: Implantable Power Supply and Wireless Charging Modules
 description: Energy storage, trans-tissue wireless energy coupling, rectification and regulation, charging management, and thermal-safety hardware in implanted neural interfaces, covering non-rechargeable and rechargeable architectures, engineering specifications, and clinical charging burden.
-created: 2026-12-19T06:26:15.229Z
+aliases:
+- Implantable power supply
+- Wireless charging module
+- Implantable wireless power transfer
+- Transcutaneous energy transfer
+- WPT
+- 植入式无线供能模块
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Implantable Power Supply and Wireless Charging Modules
@@ -308,9 +310,9 @@ ISO 14708-3:2017 applies to active implantable medical devices intended for elec
 
 This article obtained only the public scope of the standards, research abstracts and portions of the body text, and vendor model webpages. Complete charging-protection tests, product-specific tissue thermal-safety data, or certification reports were not obtained. It cannot claim the listed devices satisfy all implant-safety requirements, nor does it provide human power levels, coil design, charging-control parameters, or implantation/modification schemes. Actual device charging and maintenance follow the official instructions and professional guidance for the corresponding model.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Agarwal et al., 2017, IEEE Rev. Biomed. Eng.) | Kush Agarwal, Rangarajan Jegadeesan, Yong-Xin Guo, Nitish V. Thakor. Wireless Power Transfer Strategies for Implantable Bioelectronics | IEEE Reviews in Biomedical Engineering 10, 136–161 | [DOI](https://doi.org/10.1109/RBME.2017.2683520) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/28328511/) | Academic review; abstract | Inductive, capacitive, ultrasound, midfield and far-field powering, and safety tradeoffs. |
 | (Khan et al., 2020, Sensors) | Sadeque Reza Khan, Sumanth Kumar Pavuluri, Gerard Cummins, Marc P. Y. Desmulliez. Wireless Power Transfer Techniques for Implantable Medical Devices: A Review | Sensors 20(12), 3487 | [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC7349694/) | Academic review; abstract and bibliographic information | Implant receiver size, distance, efficiency, tissue safety, and multiple powering architectures. |
@@ -320,4 +322,4 @@ This article obtained only the public scope of the standards, research abstracts
 | (Medtronic, accessed 2026, Percept RC) | Medtronic. Percept RC neurostimulator | U.S. official model webpage, accessed 2026-12-08 | [Website](https://www.medtronic.com/en-us/healthcare-professionals/products/neurological/deep-brain-stimulation/electrical-stimulation-systems/percept-rc-neurostimulator.html) | Manufacturer material | B35300, conditional charging time, and nominal service life. |
 | (Jakobs et al., 2020, J. Neurosurg.) | Martin Jakobs et al. A multicenter, open-label, controlled trial on acceptance, convenience, and complications of rechargeable internal pulse generators for deep brain stimulation: the Multi Recharge Trial | Journal of Neurosurgery 133(3), 821–829; online 2019, volume 2020 | [DOI](https://doi.org/10.3171/2019.5.JNS19360) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/31419794/) | Multicenter human survey study; abstract | 195 people, charging burden, failure, and therapy interruption; not a model-specific independent charging test. |
 | (ISO, 2017, ISO 14708-3) | ISO 14708-3:2017 Implants for surgery — Active implantable medical devices — Part 3: Implantable neurostimulators | 2nd edition; reaffirmed 2026 | [Official catalog](https://www.iso.org/standard/60539.html) | Public standard scope | Applicable scope of implantable neurostimulators and type-test nature; full text not obtained. |
-| (FDA, 2021, Implanted BCI Guidance) | U.S. FDA. Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations | Final guidance, May 2021 | [Official guidance](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing) | Public scope of regulatory guidance | Background on non-clinical and clinical validation of implanted BCI; not device approval. |
+| (FDA, 2021, Implanted BCI Guidance) | U.S. FDA. Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations | Final guidance, May 2021 | [Official guidance](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing) | Public scope of regulatory guidance | Background on non-clinical and clinical validation of implanted BCI; not device approval. |

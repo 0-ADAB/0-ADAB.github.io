@@ -1,16 +1,18 @@
 ---
 publish: true
-aliases:
-  - Cursor trajectory mapping
-  - Cursor gain adaptation
-  - Control-display gain
-  - BCI cursor control
-  - Velocity decoder
-  - Cursor gain
-  - Continuous cursor control
+type: method
 title: Cursor Trajectory Mapping and Gain Adjustment
 description: Explains continuous BCI cursor position, velocity, and incremental mapping; analyzes the decoding matrix, gain, exponential smoothing, bias, noise, and human–machine closed-loop dynamics; and gives empirical boundaries for individualized parameter tuning, trajectory evaluation, and the speed–accuracy trade-off.
-created: 2026-12-19T06:26:15.144Z
+aliases:
+- Cursor trajectory mapping
+- Cursor gain adaptation
+- Control-display gain
+- BCI cursor control
+- Velocity decoder
+- Cursor gain
+- Continuous cursor control
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Cursor Trajectory Mapping and Gain Adjustment
@@ -317,9 +319,9 @@ Jarosiewicz et al. (2015) showed that software could automatically mitigate nons
 - Users adapt to control dynamics; offline reconstruction scores and simulation optimality do not guarantee true online optimality.
 - This round did not run decoding or parameter searches on actual participant data; examples are mathematical simulations only, and specific thresholds and gains require independent validation.
 
-## References
+## 关键文献与资料
 
-| In-text Citation | Authors/Institutions, Year, and Title | Journal/Publication Information | DOI/Stable Link | Source Nature | Main Support and Limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | McFarland & Wolpaw, 2003, Appl Psychophysiol Biofeedback | McFarland DJ, Wolpaw JR. EEG-based communication and control: speed-accuracy relationships. | 28:217–231 | https://doi.org/10.1023/A:1024685214655 | Original human EEG study | Abstract; four targets and gain adjustment |
 | Willett et al., 2017a, J Neural Eng | Willett FR et al. Feedback control policies employed by people using intracortical brain–computer interfaces. | 14:016001 | https://doi.org/10.1088/1741-2560/14/1/016001 | Human closed-loop study | Abstract and Cursor Dynamics; feedback, gain, and smoothing |

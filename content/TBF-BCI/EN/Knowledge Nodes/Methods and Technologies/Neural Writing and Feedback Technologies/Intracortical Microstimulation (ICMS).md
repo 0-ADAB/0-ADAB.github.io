@@ -282,9 +282,9 @@ To be supplemented: full data and code reproduction of the 2026 formal study, th
 
 Intracortical extracellular electrical recording; cortical surface electrical stimulation; stimulation parameter encoding and sensory calibration; stimulation–recording timing coordination; closed-loop online tuning; electromagnetic compatibility and electrical safety testing. Archive paths and double-link targets have not been verified; plain text is used for now.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitation |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Histed et al., 2009, Neuron) | Histed MH, Bonin V, Reid RC. Direct activation of sparse, distributed populations of cortical neurons by electrical microstimulation | 63:508–522 | <https://doi.org/10.1016/j.neuron.2009.07.016> | Animal-mechanism primary study | Formal abstract and public text excerpts; not a human activation radius |
 | (Flesher et al., 2016, Sci Transl Med) | Flesher SN et al. Intracortical microstimulation of human somatosensory cortex | 2016-10-19 | <https://doi.org/10.1126/scitranslmed.aaf8083> | Human primary study | Formal abstract; feasibility of sensory restoration |

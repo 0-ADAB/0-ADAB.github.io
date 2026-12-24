@@ -240,9 +240,9 @@ To be supplemented: complete quantitative human comparisons of different subdura
 
 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Electrode Localization and Image Registration|Electrode Localization and Image Registration]] (array spatial registration); Stereotactic [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography|Electroencephalography]] (SEEG) (sampling with different geometry); [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Intracortical Extracellular Electrical Recording|Intracortical Extracellular Electrical Recording]] (microelectrode field potentials and action potentials); [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Neural Recording Reference and Grounding Strategies|Neural Recording Reference and Grounding Strategies]] (differential recording and spatial filtering); Intravascular Neural Electrical Recording (intravascular potential sampling). The actual knowledge-base archive path has not been confirmed, so no bidirectional links are generated for now.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Mercier et al., 2022, Neuroimage)|Mercier MR et al. Advances in human intracranial electroencephalography research, guidelines and good practices|2022:119438|<https://doi.org/10.1016/j.neuroimage.2022.119438>|Methodological review and recommendations|Accessible body text §§1.3, 2, 3; acquisition, localization, reference, and artifacts |
 | (Buzsáki et al., 2012, Nat Rev Neurosci)|Buzsáki G, Anastassiou CA, Koch C. The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes|13:407–420|<https://doi.org/10.1038/nrn3241>|Biophysical review|Abstract and retrievable body text; origins of extracellular fields and different scales |

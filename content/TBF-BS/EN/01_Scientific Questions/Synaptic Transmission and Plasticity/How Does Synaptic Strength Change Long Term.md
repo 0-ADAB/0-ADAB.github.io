@@ -170,11 +170,11 @@ Classic field-potential experiments and later single-cell recording studies them
 - **Scientific question candidates:** how the brain selects actions, how the basal ganglia participate in action selection and inhibition (a template was provided previously), how learning changes neural circuits, how memory traces are maintained, how sleep affects synaptic plasticity.
 - **Method and reasoning candidates:** field potential recording, whole-cell patch clamp, two-photon imaging, glutamate uncaging, genetic intervention, causal inference, reproducibility.
 
-## References
+## 关键文献与资料
 
 **Organization principle:** the main text uses `(author et al., year, journal abbreviation)`, with two-author papers retaining both surnames; the reference table corresponds item by item to in-text citations, distinguishes original experiments, theoretical models, and reviews, and notes "what it supports / does not support." All links in the table point to DOIs; reviews or single new results are not counted as independent replications.
 
-| In-text citation | Authors and full paper title | Journal/volume/pages/year | DOI/permanent entry | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Bliss & Lømo, 1973, J Physiol) | Bliss TVP; Lømo T. _Long-lasting potentiation of synaptic transmission in the dentate area of the anaesthetized rabbit following stimulation of the perforant path_ | J Physiol 232:331–356 (1973) | [DOI](https://doi.org/10.1113/jphysiol.1973.sp010273) | Original experiment | classic recording of long-lasting enhancement in the dentate gyrus of anesthetized rabbits; population field potentials cannot directly locate the expression mechanism of a single synapse |
 | (Dudek & Bear, 1992, PNAS) | Dudek SM; Bear MF. _Homosynaptic long-term depression in area [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/CA1\|CA1]] of hippocampus and effects of N-methyl-D-aspartate receptor blockade_ | PNAS 89:4363–4367 (1992) | [DOI](https://doi.org/10.1073/pnas.89.10.4363) | Original experiment | low-frequency stimulation induces [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/CA1\|CA1]] LTD; NMDAR dependence in specific slice conditions does not represent all LTD |

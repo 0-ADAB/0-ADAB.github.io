@@ -250,9 +250,9 @@ The following are questions that the evidence verified in this node cannot yet a
 
 The above nodes have been delivered in earlier construction tasks and are currently cited as plain text.
 
-## References
+## 关键文献与资料
 
-| Main-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Perge et al., 2013, J Neural Eng) | Perge JA, et al. 2013. Intra-day signal instabilities affect decoding performance in an intracortical neural interface system. | Journal of Neural Engineering, 10(3):036004. | [DOI](https://doi.org/10.1088/1741-2560/10/3/036004) · [PMC full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC3693851/) | Original human iBCI study and computational simulation | Verified PMC full-text Methods, Results 3.4–3.5, Fig. 5–7, Table 1; uses per-person statistics from the main text and distinguishes measured from simulated findings. |
 | (Marathe & Taylor, 2015, J Neural Eng) | Marathe AR, Taylor DM. 2015. The impact of command signal power distribution, processing delays, and speed scaling on neurally-controlled devices. | Journal of Neural Engineering, 12(4):046031. | [PubMed](https://pubmed.ncbi.nlm.nih.gov/26170261/) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4547796/) | Original human closed-loop simulation study | Verified PubMed and PMC indexed abstracts and bibliographic information; direct page access was restricted, full text was not obtained, and unverified exact effect sizes are not reported. |

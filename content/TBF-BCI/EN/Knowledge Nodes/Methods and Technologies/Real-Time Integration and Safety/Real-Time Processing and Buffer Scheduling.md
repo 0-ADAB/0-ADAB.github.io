@@ -241,9 +241,9 @@ To be completed: measured load on the target hardware, task WCET/blocking eviden
 
 Latency measurement and clock synchronization verification; closed-loop online debugging; fault detection and degraded-mode control; hardware-in-the-loop testing; software version and model traceability. Archiving and bidirectional links are pending verification.
 
-## References
+## 关键文献与资料
 
-| Cited in text | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Wilson et al., 2010, IEEE TBME)|Wilson JA, Mellinger J, Schalk G, Williams JC. A procedure for measuring latencies in brain-computer interfaces|57(7), 2010|<https://pubmed.ncbi.nlm.nih.gov/20403781/>; <https://pmc.ncbi.nlm.nih.gov/articles/PMC3161621/>|Original engineering study|Abstract and searchable HTML text; block-processing and latency examples, not recomputed |
 | (Liu & Layland, 1973, J ACM)|Liu CL, Layland JW. Scheduling Algorithms for Multiprogramming in a Hard-Real-Time Environment|20:46–61|<https://doi.org/10.1145/321738.321743>; <https://ntrs.nasa.gov/citations/19730036159>|Classical theoretical study|Literature record and abstract; ideal single-processor model, proofs not verified page by page |

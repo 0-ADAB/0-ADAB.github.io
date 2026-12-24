@@ -94,7 +94,7 @@ Tactile feedback suits three types of occasions. One is scenarios where vision a
 
 Evaluation requires at least four types of metrics: discrimination accuracy, response time, dual-task cost, and subjective comfort and wearability. The first three are objective task metrics; the fourth determines whether the device can be worn long term, and the two often disagree. Tactile evaluation is less reproducible than visual and auditory evaluation, with results strongly dependent on actuator model, placement site and tightness, contact area, and pressure; the same participant can differ severalfold in threshold when switching devices (Gu & Griffin, 2011, Somatosens Mot Res); even for the same touchscreen device, contact pressure lowers thresholds above 210 Hz and raises those below it (Kim et al., 2021, Sensors). Reports must give device parameters, placement site, and contact conditions together, otherwise cross-study comparison is meaningless; in the BCI context one should also report the number of training sessions and the pre-training baseline, otherwise one cannot distinguish poor mapping design from not yet having learned (Eidel & Kübler, 2022, Sci Rep).
 
-## References
+## 关键文献与资料
 
 | Section | In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

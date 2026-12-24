@@ -1,14 +1,11 @@
 ---
 publish: true
-aliases:
-  - Inner Speech
-  - Attempted Speech
-  - Covert Speech
-  - Imagined Speech
-  - Silent Speech
-title: Inner Speech and Attempted Speech
-description: Inner speech refers to the mental activity of speech without overt vocalization or articulatory movement; attempted speech refers to the state in which an individual genuinely intends to speak but peripheral output is blocked by paralysis or impaired articulation. Both produce speech-related modulation recordable from the cortex and are the two sources of silent tasks for speech brain–computer interfaces.
-created: 2026-12-18T17:48:29.013Z
+type: concept
+title: "Inner Speech and Attempted Speech"
+description: "Inner speech refers to the mental activity of speech without overt vocalization or articulatory movement; attempted speech refers to the state in which an individual genuinely intends to speak but peripheral output is blocked by paralysis or impaired articulation. Both produce speech-related modulation recordable from the cortex and are the two sources of silent tasks for speech brain–computer interfaces."
+aliases: ["Inner Speech", "Attempted Speech", "Covert Speech", "Imagined Speech", "Silent Speech"]
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Inner Speech and Attempted Speech
@@ -49,7 +46,7 @@ An effective route is to first decode cortical activity into articulatory moveme
 
 ## Relation to Brain–Computer Interfaces
 
-Inner speech and attempted speech are the two sources of silent tasks for speech BCIs, and they are also the task basis that distinguishes speech BCIs from typing-based BCIs. The attempted speech route has formed a continuous chain of clinical validation: a locked-in patient controlled a speech synthesizer in real time to produce vowels (Guenther et al., 2009, PLoS One); patients with anarthria achieved word-by-word output and sentence synthesis through intracortical decoding of attempted speech (Moses et al., 2021, N Engl J Med); an intracortical array achieved high-throughput text output of 62 words/min, with a word error rate of 9.1% on a 50-word vocabulary and 23.8% on a 125,000-word vocabulary (Willett et al., 2023, Nature); high-density subdural recordings achieved decoding with a median of 78 words/min and a word error rate of 25%, simultaneously synthesizing speech and driving a digital avatar (Metzger et al., 2023, Nature). A review notes that the common task in this field is restoring speech from the cortex of paralyzed individuals (Stavisky & Rezaii, 2025, Annu Rev Biomed Eng).
+Inner speech and attempted speech are the two sources of silent tasks for speech BCIs, and they are also the task basis that distinguishes [[TBF-BCI/EN/Knowledge Nodes/Application Scenarios/Communication and Expression/Speech Brain-Computer Interfaces|speech BCIs]] from typing-based BCIs. The attempted speech route has formed a continuous chain of clinical validation: a locked-in patient controlled a speech synthesizer in real time to produce vowels (Guenther et al., 2009, PLoS One); patients with anarthria achieved word-by-word output and sentence synthesis through intracortical decoding of attempted speech (Moses et al., 2021, N Engl J Med); an intracortical array achieved high-throughput text output of 62 words/min, with a word error rate of 9.1% on a 50-word vocabulary and 23.8% on a 125,000-word vocabulary (Willett et al., 2023, Nature); high-density subdural recordings achieved decoding with a median of 78 words/min and a word error rate of 25%, simultaneously synthesizing speech and driving a digital avatar (Metzger et al., 2023, Nature). A review notes that the common task in this field is restoring speech from the cortex of paralyzed individuals (Stavisky & Rezaii, 2025, Annu Rev Biomed Eng).
 
 Feasibility and limitations coexist for the inner speech route: imagined spoken vowels and consonants can be classified in ECoG (Pei et al., 2011, J Neural Eng), and imagined speech control based on the "electrocorticographic speech network" has also been demonstrated (Leuthardt et al., 2011, J Neural Eng); however, accuracy under inner speech conditions is significantly lower than under heard and overt conditions (Martin et al., 2016, Sci Rep), so current clinical systems almost all use attempted speech rather than inner speech tasks. Task and corpus design (stimulus sets, closed/open vocabularies, calibration methods) is covered by [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experimental Paradigms and Task Design/Speech Decoding Task and Corpus Design|Speech Decoding Task and Corpus Design]]; language-model post-processing of decoding output is covered by [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Deep Learning and Sequence Decoding/Language Model-Assisted Neural Speech Decoding|Language Model-Assisted Neural Speech Decoding]]. For comparison with overt speech recording and the mechanisms of speech production themselves, see [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Speech Production and Language Networks|Speech Production and Language Networks]].
 
@@ -87,9 +84,9 @@ First, wording for inner speech and attempted speech is not uniform in the liter
 - [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Representative Implementations for Communication, Movement and Closed-Loop/Willett et al. 2023 Speech Neuroprosthesis|Willett et al. 2023 Speech Neuroprosthesis]], [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Representative Implementations for Communication, Movement and Closed-Loop/Metzger et al. 2023 Speech and Digital Avatar Interface|Metzger et al. 2023 Speech and Digital Avatar Interface]], [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Representative Implementations for Communication, Movement and Closed-Loop/Moses et al. 2021 Speech Neuroprosthesis|Moses et al. 2021 Speech Neuroprosthesis]], [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Invasive and Endovascular Representative Systems/UCSF BRAVO Speech BCI Research System|UCSF BRAVO Speech BCI Research System]], [[TBF-BCI/EN/Knowledge Nodes/Application Scenarios/Communication and Expression/Brain-Controlled Speech-to-Text Output|Brain-Controlled Speech-to-Text Output]]: representative systems and applications that use attempted speech as the task.
 - To be developed: questionnaires and phenomenological measures of inner speech (a cognitive psychology node, not yet established in this library); speech synthesis and vocoders (a technical node, not yet established in this library).
 
-## References
+## 关键文献与资料
 
-| Citation in text | Authors/institution, year, and title | Journal/publication information | DOI/permanent link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Alderson-Day & Fernyhough, 2015, Psychol Bull) | Alderson-Day B, Fernyhough C. 2015. Inner speech: development, cognitive functions, phenomenology, and neurobiology | Psychological Bulletin 141(5):931-965 | 10.1037/bul0000021 | Review | Bibliographic-level verification: bibliographic record only; used to support the definition-level and review-level statements that "inner speech is the experience of speech without vocalization and involves cortical networks overlapping with overt speech" |
 | (Jones & Fernyhough, 2007, Conscious Cogn) | Jones SR, Fernyhough C. 2007. Thought as action: Inner speech, self-monitoring, and auditory verbal hallucinations | Consciousness and Cognition 16(2):391-399 | 10.1016/j.concog.2005.12.003 | Theory/research interpretation | Abstract-level verification: the forward-model–self-monitoring framework of inner speech as action and its explanation of auditory hallucinations; a theoretical framework, not BCI measurement |

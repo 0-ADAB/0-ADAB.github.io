@@ -1,13 +1,15 @@
 ---
 publish: true
-aliases:
-  - Bad channel interpolation and epoch rejection
-  - Bad channel repair
-  - Epoch rejection
-  - Bad channel repair and epoch rejection
+type: method
 title: Bad-Channel Interpolation and Epoch Rejection
 description: Identification of persistent and epoch-level bad channels in EEG, the mathematical principles of spatial interpolation, cross-validation-based epoch rejection, and bias and rank control in downstream analysis.
-created: 2026-12-19T06:26:15.191Z
+aliases:
+- Bad channel interpolation and epoch rejection
+- Bad channel repair
+- Epoch rejection
+- Bad channel repair and epoch rejection
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Bad-Channel Interpolation and Epoch Rejection
@@ -506,9 +508,9 @@ Reproduction pointers: results and discussion of the open full text, especially 
 
 This round verified the detection criteria and experimental tables of the open PREP full text, the algorithm and objective function of the open Autoreject archive, the versioned formulas and usage documentation of MNE 1.8, and the validation study of spherical spline effects on phase synchrony. The full-text experimental details of the classic Perrin and FASTER papers were not fully verified; no independent data-reproduction experiments were run, and the dynamic code entry points were not pinned to commits.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Perrin et al., 1989, Electroencephalogr Clin Neurophysiol) | Perrin F, Pernier J, Bertrand O, Echallier JF. 1989. Spherical splines for scalp potential and current density mapping | 72(2):184–187 | [10.1016/0013-4694(89)90180-6](https://doi.org/10.1016/0013-4694\(89\)90180-6) | Original method | Classic bibliographic information; mathematical principles combined with versioned MNE documentation; full-text experiments not fully verified |
 | (Bigdely-Shamlo et al., 2015, Front Neuroinform) | Bigdely-Shamlo N, Mullen T, Kothe C, Su KM, Robbins KA. 2015. The PREP pipeline: standardized preprocessing for large-scale EEG analysis | 9:16 | [10.3389/fninf.2015.00016](https://doi.org/10.3389/fninf.2015.00016) | Open original study | Noisy channel detection, robust referencing, interpolation, Tables 2–4, and downstream classification; inconsistent RANSAC window-length description |

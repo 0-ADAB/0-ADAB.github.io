@@ -199,9 +199,9 @@ The following are questions that the current evidence in this node cannot yet ad
 
 The related nodes above have been delivered in earlier construction tasks, so plain-text citations are used for now.
 
-## References
+## 关键文献与资料
 
-| Main-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Downey et al., 2016, J Neuroeng Rehabil) | Downey JE, Weiss JM, Muelling K, et al. 2016. Blending of brain-machine interface and vision-guided autonomous robotics improves neuroprosthetic arm performance during grasping. | Journal of NeuroEngineering and Rehabilitation, 13:28. | [DOI](https://doi.org/10.1186/s12984-016-0134-9) · [Journal full text](https://link.springer.com/article/10.1186/s12984-016-0134-9) | Original human iBCI study | Verified Methods, Results, Discussion, and related figure/table legends in the journal full text; supports grasping assistance, arbitration, and error-correction examples; did not watch the supplementary videos themselves. |
 | (Douglas et al., 2026, Front Hum Neurosci) | Douglas H, Di Vincenzo M, Dossa RFJ, Nunziante L, Sujit S, Arulkumaran K. 2026. Levels of shared autonomy in brain-robot interfaces: enabling multi-robot multi-human collaboration for activities of daily living. | Frontiers in Human Neuroscience, 19:1718713; published 2026-01-15. | [DOI](https://doi.org/10.3389/fnhum.2025.1718713) · [Journal full text](https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2025.1718713/full) | Original human multimodal BRI study | Verified Sections 3.6, 4–5, Tables 1, 3, A2 in the journal full text; note the paired statistical unit, nonsignificant pairwise comparisons, simulated environment, and multimodal limitations. |

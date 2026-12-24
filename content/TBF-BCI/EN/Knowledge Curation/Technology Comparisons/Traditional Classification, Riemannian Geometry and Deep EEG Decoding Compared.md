@@ -193,7 +193,7 @@ Priority may be given to verifying M-069 Linear Discriminant Analysis (LDA), M-1
 
 Actual files, text, and review status have not been confirmed, and no formal Obsidian wikilinks are created.
 
-## References
+## 关键文献与资料
 
 No scientific sources supporting mathematical definitions, performance, generalization, or deployment conclusions for these models were obtained in this round, so no scientific reference table is listed.
 

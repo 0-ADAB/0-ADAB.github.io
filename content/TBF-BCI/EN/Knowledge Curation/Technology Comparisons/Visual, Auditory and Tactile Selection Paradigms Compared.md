@@ -131,7 +131,7 @@ Related navigation topics are N/T05, N/A01, and N/E04; related curation candidat
 
 The above is the candidate sourcing scope and reading entry points. Actual node files and review status have not yet been verified, and no formal Obsidian wikilinks are established.
 
-## References
+## 关键文献与资料
 
 This round has not obtained original scientific materials supporting selection paradigms for different sensory channels, conditions of use, or task performance, so no table of scientific references is listed for now.
 

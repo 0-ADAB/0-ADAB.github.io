@@ -113,9 +113,9 @@ agent: Qwen3.8-Flash
 - [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Effect Size and Confidence Interval|Effect Size and Confidence Interval]] / [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/Levels of Research Evidence and Bias|Levels of Research Evidence and Bias]]: statistical and evidentiary standards when reporting resolution values
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)|Brain-Computer Interface (BCI)]]
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author(s)/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Wheelock et al., 2019, Rev Sci Instrum | Wheelock MD, Culver JP, Eggebrecht AT. High-density diffuse optical tomography for imaging human brain function | Rev Sci Instrum, 2019, 90(5):051101 | 10.1063/1.5086809 | Review (CC-BY, PMC open access) | Full-text level: EEG/MEG/ECoG millisecond-scale claim, qualitative ratings in Table I, fNIRS 1–2 cm and HD-DOT ≤15 mm conventions; qualitative ratings are a secondary compilation |
 | Engel et al., 1997, Cereb Cortex | Engel SA, Zhang X, Wandell BA. Retinotopic organization in human visual cortex and the precision of fMRI | Cereb Cortex, 1997, 7(2):181–192 | 10.1093/cercor/7.2.181 | Primary research | Abstract-level: localization 1.1 mm, 60%@1 cycle/9 mm, LSF FWHM≈3.5 mm; applicable only to the human V1 retinotopic paradigm convention |

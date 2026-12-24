@@ -1,12 +1,15 @@
 ---
 publish: true
+type: concept
+title: "Feedback Control and Stability"
+description: "Feedback control and stability examines the ability of a closed-loop system to maintain a target state under disturbances, noise, and delay, and the criteria for doing so; this page defines loop gain, gain margin, phase margin, and the sensitivity function, gives the arithmetic relation by which delay consumes phase margin, and explains why open-loop decoding accuracy cannot be used to infer closed-loop stability. On the BCI side, it distinguishes the human forward-model loop from the artificial decoding loop and uses noninvasive cursor control, invasive decoder adaptation, and delay simulation studies to show that interface delay, user nonstationarity, and decoder parameter drift are the main sources of instability, whereas existing BCI studies almost never report stability margins in the control-theoretic sense."
 aliases:
   - feedback control and stability
   - Feedback Control and Stability
   - closed-loop stability
-title: Feedback Control and Stability
-description: Feedback control and stability examines the ability of a closed-loop system to maintain a target state under disturbances, noise, and delay, and the criteria for doing so; this page defines loop gain, gain margin, phase margin, and the sensitivity function, gives the arithmetic relation by which delay consumes phase margin, and explains why open-loop decoding accuracy cannot be used to infer closed-loop stability. On the BCI side, it distinguishes the human forward-model loop from the artificial decoding loop and uses noninvasive cursor control, invasive decoder adaptation, and delay simulation studies to show that interface delay, user nonstationarity, and decoder parameter drift are the main sources of instability, whereas existing BCI studies almost never report stability margins in the control-theoretic sense.
-created: 2026-12-18T17:36:15.199Z
+  - closed-loop stability
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 ## One-Sentence Definition
@@ -96,9 +99,9 @@ Two integrated judgments:
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Speed-Accuracy Trade-off in Human-Machine Interaction|Speed-Accuracy Trade-off in Human-Machine Interaction]]: The behavioral trade-off between speed and accuracy in closed-loop tasks.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Operant Conditioning|Operant Conditioning]]: The behavioral foundation of how users learn loop behavior.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors / institution / year / title | Journal or publication information | DOI or stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Åström & Murray, 2008, Ch. 9) | Åström, K. J., & Murray, R. M. — Feedback Systems: An Introduction for Scientists and Engineers | Princeton University Press, 2008, Chapter 9 Loop Analysis (Nyquist criterion, stability margins) | 10.1515/9781400828739 | Control theory textbook (Crossref and publisher information verified) | Supports the definitions of the Nyquist criterion and gain/phase margins and their use as criteria; derivations were not checked page by page here, formulas are transcribed using standard textbook statements, and chapter number was checked against the official preface |
 | (Wolpert & Miall, 1996) | Wolpert, D. M., & Miall, R. C. — Forward Models for Physiological Motor Control | Neural Networks, 1996, 9(8): 1265–1279 | 10.1016/S0893-6080(96)00035-4 | Theoretical review | Supports "a forward model uses the current state and motor commands to predict the next state"; does not address stability criteria or frequency responses |

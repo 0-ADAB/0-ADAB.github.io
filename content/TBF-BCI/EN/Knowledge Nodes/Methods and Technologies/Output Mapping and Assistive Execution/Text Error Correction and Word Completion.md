@@ -1,16 +1,18 @@
 ---
 publish: true
-aliases:
-  - Text error correction
-  - Word completion
-  - Predictive spelling
-  - Language model assisted BCI
-  - Autocorrect
-  - Word prediction
-  - Brain-controlled spelling error correction
+type: method
 title: Text Error Correction and Word Completion
 description: Explains probabilistic language priors, noisy channels, candidate search, dynamic spelling, edit distance, word completion, user confirmation, and semantic fidelity in BCI communication, distinguishing the contributions of neural recognition and language assistance.
-created: 2026-12-19T06:26:15.157Z
+aliases:
+- Text error correction
+- Word completion
+- Predictive spelling
+- Language model assisted BCI
+- Autocorrect
+- Word prediction
+- Brain-controlled spelling error correction
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Text Error Correction and Word Completion
@@ -296,9 +298,9 @@ Ferrez and Millán (2008) studied ErrP validation procedures in simulated BCI; t
 - When language-assistance outputs are used as training labels, self-reinforcing bias may develop and requires independent confirmation and online causal validation.
 - This round did not run real BCI corpora, user tests, or language-model reproduction; there is no direct quantitative validation for Chinese-specific paradigms, and the relevant parts are methodological derivations and engineering boundaries.
 
-## References
+## 关键文献与资料
 
-| In-text Citation | Authors/Institutions, Year, and Title | Journal/Publication Information | DOI/Stable Link | Source Nature | Main Support and Limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Ryan et al., 2011, Int J Hum Comput Interact | Ryan DB et al. Predictive spelling with a P300-based brain-computer interface: Increasing the rate of communication. | 27:69–84 | https://doi.org/10.1080/10447318.2011.535754 | Human controlled study | Abstract; 24 participants, completion time, and selection accuracy |
 | Speier et al., 2012, J Neural Eng | Speier W et al. Natural language processing with dynamic classification improves P300 speller accuracy and bit rate. | 9:016004 | https://doi.org/10.1088/1741-2560/9/1/016004 | Original method study | Journal and PubMed records; language and dynamic classification |

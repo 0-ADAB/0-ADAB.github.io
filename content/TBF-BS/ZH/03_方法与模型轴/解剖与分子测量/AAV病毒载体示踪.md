@@ -201,11 +201,11 @@ Fischer 与 Botterill 等以不同方法报告重组酶依赖 AAV 漏表达；Ho
 - **互补测量方法**：[[TBF-BS/ZH/03_方法与模型轴/因果干预/光遗传学|光遗传学]]、膜片钳记录、狂犬病毒单突触示踪、组织透明化、光片显微镜、脑图谱配准、电子显微镜连接组学。
 - **证据与偏倚**：[[TBF-BS/ZH/04_证据与推理轴/证据质量/可重复性|可重复性]]、假阴性、[[TBF-BS/ZH/04_证据与推理轴/证据质量/测量有效性|测量有效性]]、选择偏倚、[[TBF-BS/ZH/04_证据与推理轴/推断类型/相关与因果|相关与因果]]、交叉验证。
 
-## 参考资料
+## 关键文献与资料
 
 **编排规则**：正文使用 `(作者 et al., 年份, 期刊简称)`；同一年同作者组而期刊不同的论文，以期刊简称区分。每篇均提供可单独访问的 DOI 入口；“资料性质”说明是原始实验、方法论文还是综述，“主要支持与限制”强调不可外推的部分。以下参考资料按**证据主题**组织，不按引用先后强行排序。
 
-| 正文引用 | 作者、年份及论文题名 | 期刊与卷页 | DOI／永久链接 | 资料性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | `(Harris et al., 2012, Curr Protoc Neurosci)` | Harris JA, Oh SW, Zeng H (2012). Adeno-associated viral vectors for anterograde axonal tracing with fluorescent proteins in nontransgenic and cre driver mice. | Curr Protoc Neurosci, Ch. 1, Unit 1.20 | [DOI](https://doi.org/10.1002/0471142301.ns0120s59) | 方法流程 | 顺行 AAV 标记与 Cre 驱动小鼠流程；是操作性资料，不证明任何特定脑区具有功能性突触连接。 |
 | `(Oh et al., 2014, Nature)` | Oh SW, Harris JA, Ng L, et al. (2014). A mesoscale connectome of the mouse brain. | Nature 508:207–214 | [DOI](https://doi.org/10.1038/nature13186) | 大规模原始研究／资源 | AAV-EGFP 顺行投射与连续双光子成像构建小鼠脑中尺度投射矩阵；注射范围和投射阈值影响估计。 |

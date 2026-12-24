@@ -39,7 +39,7 @@ agent: "GPT-6"
 **Boundaries that need to be clarified:**
 
 - **Motor BCI is not all of BCI.** Systems based on P300, steady-state visually evoked potentials (SSVEP), or speech intention do not necessarily use motor intention as their core signal, although they can also indirectly operate devices via on-screen menus. A typical research feature of a motor BCI is that movement-related brain activity is mapped to a control variable (Wolpaw et al., 2002, Clin Neurophysiol; Willett et al., 2021, Nature).
-- **Visual feedback ≠ neural “writing.”** A user correcting after seeing a robotic hand move already constitutes a closed loop in the general cybernetic sense; only when sensory information is artificially fed back via electrical stimulation of the somatosensory cortex/peripheral nerves does it involve the neural read–write circuit focused on in the earlier “**Bidirectional Brain-Computer Interface**” node (Hochberg et al., 2012, Nature; Flesher et al., 2021, Science).
+- **Visual feedback ≠ neural “writing.”** A user correcting after seeing a robotic hand move already constitutes a closed loop in the general cybernetic sense; only when sensory information is artificially fed back via electrical stimulation of the somatosensory cortex/peripheral nerves does it involve the neural read–write circuit focused on in the earlier “**[[TBF-BS/EN/05_Applications and Translation/Neuroengineering/Bidirectional Brain-Computer Interface|Bidirectional Brain-Computer Interface]]**” node (Hochberg et al., 2012, Nature; Flesher et al., 2021, Science).
 - **A neuroprosthesis is not necessarily a brain–computer interface.** Prostheses driven by residual electromyography, peripheral nerves, or manual switches have their own independent technological routes; without directly reading brain activity, they cannot all be called motor BCIs.
 
 ## Scientific Basis and Key Prerequisites
@@ -159,14 +159,14 @@ It is especially important to **separate neural decoding from machine shared aut
 
 ## Related Nodes
 
-- **Bidirectional Brain-Computer Interface**: Shares the motor-decoding portion with this node and additionally emphasizes artificial sensory writing into the somatosensory cortex or peripheral nerves. Do not confuse visual closed loops with neural sensory feedback.
+- **[[TBF-BS/EN/05_Applications and Translation/Neuroengineering/Bidirectional Brain-Computer Interface|Bidirectional Brain-Computer Interface]]**: Shares the motor-decoding portion with this node and additionally emphasizes artificial sensory writing into the somatosensory cortex or peripheral nerves. Do not confuse visual closed loops with neural sensory feedback.
 - **Neuroprosthetic control**: Covers peripheral nerves, residual EMG, robotic arms, prosthesis control, and motor function restoration; only the direct brain-signal readout portion strictly overlaps with this node.
 - **[[TBF-BS/EN/05_Applications and Translation/Neuroengineering/Closed-Loop Neuromodulation|Closed-Loop Neuromodulation]]**: Focuses on dynamically selecting therapeutic stimulation after state detection; not every closed-loop neuromodulation device decodes motor intention.
 - **Brain-computer interface, motor cortex (M1), primary somatosensory cortex (S1), motor imagery, sensorimotor rhythms, EEG, ECoG, cortical microelectrode arrays, neural decoding, functional electrical stimulation (FES), brain–spine interface, rehabilitation neuroplasticity, clinical trial design, medical device safety, neural privacy.**
 
 **Suggested division of content:** This node centers on the **uses, algorithms, and patient function of “motor intention readout → external action control/rehabilitation feedback”**; other nodes respectively carry artificial sensory encoding, peripheral EMG prostheses, and symptom-feedback modulation, so that a single original study is not treated as independent replicated evidence across multiple entries.
 
-## References
+## 关键文献与资料
 
 **Citation format:** The text uses `(Author et al., Year, Journal abbreviation)`; the reference table provides bibliographic information, verifiable links, study type, and support limitations. Note in particular: iBCI single cases, different papers on the same participant, and meta-analyses of overlapping original trials **must not be treated as mutually independent clinical replications**. Years in the table follow the official publication issue, with first online dates and errata noted where necessary.
 

@@ -1,13 +1,15 @@
 ---
 publish: true
-aliases:
-  - P300
-  - P3
-  - P300 potential
-  - P300 ERP
+type: signal
 title: P300 Potential
 description: Explains the event-related potential mechanisms of P3a/P3b, amplitude and latency, single-trial representation, gaze dependence, and human evidence for target-selection BCIs.
-created: 2026-12-18T17:58:40.462Z
+aliases:
+- P300
+- P3
+- P300 potential
+- P300 ERP
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # P300 Potential
@@ -166,9 +168,9 @@ Preliminary ALS trials by Sellers and Donchin support the possibility of patient
 
 (Polich, 2007, Clin Neurophysiol; Brunner et al., 2010, J Neural Eng; Wolpaw et al., 2018, Neurology)
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/permanent link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Sutton et al., 1965, Science | Sutton, Braren, Zubin, and John (1965). Evoked-potential correlates of stimulus uncertainty. | Science 150:1187–1188 | https://pubmed.ncbi.nlm.nih.gov/5852977/ | Original research | PubMed abstract; stimulus uncertainty and a positive component at about 300 ms. |
 | Polich, 2007, Clin Neurophysiol | Polich (2007). Updating P300: an integrative theory of P3a and P3b. | Clin Neurophysiol 118:2128–2148 | https://pmc.ncbi.nlm.nih.gov/articles/PMC2715154/ | Review and theoretical model | Full text actually accessed; §2, §3, Figure 5, and discussion of source studies; the cognitive explanation is a model rather than the only mechanism. |

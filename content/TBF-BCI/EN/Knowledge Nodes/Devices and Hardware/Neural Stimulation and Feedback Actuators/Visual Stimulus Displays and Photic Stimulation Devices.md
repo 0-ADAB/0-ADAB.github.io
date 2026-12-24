@@ -299,9 +299,9 @@ Increasing display refresh rate, lowering one luminance metric, using diffused L
 
 Complete photobiological safety assessment reports for the research displays above were not obtained, and current certifications of specific head-mounted devices and LED stimulators were not verified. Therefore this node makes no definitive commitment about safety class, patient suitability, or long-term use for unverified devices.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/organization, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Šuštar Habjan et al., 2025, Doc. Ophthalmol.) | M. Šuštar Habjan et al. ISCEV standard for clinical visual evoked potentials (2025 update) | Documenta Ophthalmologica 151(2), 97–112 | [DOI](https://doi.org/10.1007/s10633-025-10042-1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12436483/) | Professional society standard; full text | Pattern and flash stimulus metrics, display time zero, optical and recording calibration; clinical transient VEP, not a BCI stimulation protocol. |
 | (Elze & Tanner, 2012, PLoS One) | Tobias Elze, Thomas G. Tanner. Temporal properties of liquid crystal displays: implications for vision science experiments | PLoS ONE 7(9), e44048 | [DOI](https://doi.org/10.1371/journal.pone.0044048) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/22984458/) | Independent display-measurement study; abstract and bibliographic information | LCD photometric and temporal properties, limits of manufacturer specifications; model-by-model measured curves not verified item by item. |

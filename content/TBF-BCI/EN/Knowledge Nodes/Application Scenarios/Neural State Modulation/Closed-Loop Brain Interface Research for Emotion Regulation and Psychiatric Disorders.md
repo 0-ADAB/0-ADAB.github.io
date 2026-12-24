@@ -229,9 +229,9 @@ A statistical relationship between neural recordings and symptom self-ratings is
 
 Real-time fMRI neurofeedback depends on scanning conditions and professional support; implantable closed-loop research additionally involves invasive procedures, individualized biomarker discovery, programming, and long-term maintenance. Feasibility within a particular study cannot be directly generalized to routine outpatient or home self-use. Treatment burden, cost, insurance coverage, distribution of medical resources, and patient preferences all require independent real-world evaluation; this round did not obtain material sufficient for quantitative judgment. (Young et al., 2017, Am J Psychiatry; UCSF, undated, NCT04004169; González Méndez et al., 2022, J Clin Med)
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Sani et al., 2018, Nat Biotechnol) | Sani OG, et al. (2018). Mood variations decoded from multi-site intracranial human brain activity. | Nature Biotechnology, 36(10), 954–961. | [10.1038/nbt.4200](https://doi.org/10.1038/nbt.4200) | Human neural decoding study | Verified PubMed abstract and journal bibliographic information; supports 7 epilepsy-monitoring subjects, mood self-ratings, and individualized models; unverified performance numbers not used. |
 | (Young et al., 2017, Am J Psychiatry) | Young KD, et al. (2017). Randomized Clinical Trial of Real-Time fMRI [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Amygdala\|Amygdala]] [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback\|Neurofeedback]] for Major Depressive Disorder: Effects on Symptoms and Autobiographical Memory Recall. | American Journal of Psychiatry, 174(8), 748–755. | [10.1176/appi.ajp.2017.16060637](https://doi.org/10.1176/appi.ajp.2017.16060637) | Double-blind randomized controlled trial | Verified PubMed abstract and visible abstract and bibliographic information in PMC; supports grouping, two training sessions, and one-week outcome; not used to establish long-term efficacy. |

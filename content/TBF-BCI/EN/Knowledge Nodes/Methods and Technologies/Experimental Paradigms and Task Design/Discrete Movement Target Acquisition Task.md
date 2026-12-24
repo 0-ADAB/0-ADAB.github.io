@@ -1,13 +1,15 @@
 ---
 publish: true
-aliases:
-  - Discrete target acquisition task
-  - Center-out task
-  - Point-to-point target acquisition
-  - Discrete target acquisition paradigm
+type: method
 title: Discrete Movement Target Acquisition Task
 description: A brain–computer interface motor control task with explicit start conditions, target regions, and selection endpoints, covering center-out, random point-to-point, grid selection, control mapping, speed–accuracy, and trajectory evaluation.
-created: 2026-12-19T06:26:14.934Z
+aliases:
+- Discrete target acquisition task
+- Center-out task
+- Point-to-point target acquisition
+- Discrete target acquisition paradigm
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Discrete Movement Target Acquisition Task
@@ -54,7 +56,7 @@ These are related task families rather than six mutually exclusive algorithms; f
 
 Inputs include neural recordings, the target and start state, controller configuration, actual feedback, and selection rules. Outputs include at least per-trial target identity, controlled object trajectory, selection events, times, and outcomes. Studies need to predefine the target space, degrees of freedom allowed for control, participant action instructions, success and failure criteria, and feedback mode.
 
-The task can be used with intracortical brain–computer interfaces (Intracortical brain–computer interface, iBCI), electroencephalography (Electroencephalography, EEG) BCI, or other recording methods, but different recording modalities, signal dimensions, users, and decoders cannot be ranked horizontally by success rate alone. If the study uses eye movement, EMG, a joystick, or automatic navigation assistance, the roles of neural input and other inputs should be made explicit.
+The task can be used with intracortical brain–computer interfaces (Intracortical brain–computer interface, iBCI), electroencephalography ([[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography|Electroencephalography]], EEG) BCI, or other recording methods, but different recording modalities, signal dimensions, users, and decoders cannot be ranked horizontally by success rate alone. If the study uses eye movement, EMG, a joystick, or automatic navigation assistance, the roles of neural input and other inputs should be made explicit.
 
 This node maintains only experimental methods for finite target acquisition. Continuous moving-target tracking maintains sustained error under a moving reference; reach-and-grasp and object manipulation maintain contact, posture, and object state; character selection maintains actual communication content and text error correction. They may reuse target acquisition methods but should not duplicate their complete evaluation systems.
 
@@ -423,9 +425,9 @@ The tutorial originated from a 2013 international BCI conference workshop and or
 
 These limitations are organized from the BCI evaluation consensus and several human target acquisition studies (Thompson et al., 2014, J Neural Eng; Simeral et al., 2011, J Neural Eng; Gilja et al., 2015, Nat Med; Pandarinath et al., 2017, eLife). The state machine, metric examples, and suggested configurations given in this article are explicitly marked mathematical definitions or experimental design restatements and are not presented as new empirical conclusions; the complete specification of a specific ISO version and all original paper code have not been obtained.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Fitts, 1954, J Exp Psychol) | Paul M. Fitts. The information capacity of the human motor system in controlling the amplitude of movement | J Exp Psychol 47:381–391 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/13174710/) | Foundational study | Bibliographic record verified; historical source, the Shannon form used in this article is supported separately by the Thompson tutorial. |
 | (Simeral et al., 2011, J Neural Eng) | John D. Simeral, Sung-Phil Kim, Michael J. Black, John P. Donoghue & Leigh R. Hochberg. Neural control of cursor trajectory and click by a human with tetraplegia 1000 days after implant of an intracortical microelectrode array | J Neural Eng 8:025027 | [DOI](https://doi.org/10.1088/1741-2560/8/2/025027) | Original human study | Abstract: long-term implant, 5 days, velocity and click, two task types and correct rate; single case with daily calibration. |

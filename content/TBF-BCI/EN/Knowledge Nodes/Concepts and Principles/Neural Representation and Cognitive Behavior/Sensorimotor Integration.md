@@ -231,9 +231,9 @@ Sadtler et al. (2014, Nature) manipulated the mapping between neural population 
 
 Prediction error and error monitoring: sensory error and task error; observability and identifiability: structural boundaries of state estimation; covariate shift and concept drift: human–machine co-adaptation; attention and selective attention: selection of task-relevant information. The formal node paths for motor control, motor adaptation, sensory feedback, and bidirectional BCI are pending verification.
 
-## References
+## 关键文献与资料
 
-| Citation in text | Authors/institution, year, and title | Journal/publication information | DOI/permanent link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Wolpert et al., 1995, Science | Wolpert DM, Ghahramani Z, Jordan MI. An internal model for sensorimotor integration | 269(5232):1880–1882 | https://doi.org/10.1126/science.7569931 | Original human study; abstract verified | Hand-position estimation after movement in a dark environment and external force manipulation; supports the internal model framework. |
 | Shadmehr et al., 2010, Annu. Rev. Neurosci. | Shadmehr R, Smith MA, Krakauer JW. Error Correction, Sensory Prediction, and Adaptation in Motor Control | 33:89–108 | https://doi.org/10.1146/annurev-neuro-060909-153135 | Review; publisher abstract verified | Feedback delay and noise, forward models, and adaptation; does not represent all motor control mechanisms. |

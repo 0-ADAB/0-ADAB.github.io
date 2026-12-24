@@ -207,9 +207,9 @@ aDBS 属于治疗性闭环神经接口：记录脑信号用于估计状态，系
 
 [[TBF-BCI/ZH/知识节点/方法与技术/神经写入与反馈技术/刺激与记录时序协调|刺激与记录时序协调]]；[[TBF-BCI/ZH/知识节点/方法与技术/神经写入与反馈技术/刺激参数编码与感觉标定|刺激参数编码与感觉标定]]（参数和输出表征，但治疗目标不同）；[[TBF-BCI/ZH/知识节点/方法与技术/脑信号采集与定位/皮层内细胞外电记录|皮层内细胞外电记录]]；[[TBF-BCI/ZH/知识节点/方法与技术/脑信号采集与定位/立体定向脑电记录（SEEG）|立体定向脑电记录（SEEG）]]；[[TBF-BCI/ZH/知识节点/方法与技术/脑信号采集与定位/神经记录参考与接地策略|神经记录参考与接地策略]]。实际归档位置未核对，暂以主题文本关联。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Little et al., 2013, Ann Neurol)|Little S et al. Adaptive deep brain stimulation in advanced Parkinson disease|74:449–457|<https://doi.org/10.1002/ana.23951>|人体急性原始研究|公开手稿 <https://pmc.ncbi.nlm.nih.gov/articles/PMC3886292/> 及出版商讨论片段；8人、盲评及刺激时间 |
 | (Oehrn et al., 2024, Nat Med)|Oehrn CR et al. Chronic adaptive deep brain stimulation versus conventional stimulation in Parkinson’s disease: a blinded randomized feasibility trial|30:3345–3356|<https://doi.org/10.1038/s41591-024-03196-z>|人体盲法随机可行性研究|摘要及公开手稿 <https://pmc.ncbi.nlm.nih.gov/articles/PMC11826929/> 可检索片段；4人及个体标志物 |

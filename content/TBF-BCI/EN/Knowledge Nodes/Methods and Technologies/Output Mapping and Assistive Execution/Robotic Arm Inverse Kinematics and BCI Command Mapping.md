@@ -1,16 +1,18 @@
 ---
 publish: true
-aliases:
-  - Robot arm inverse kinematics
-  - BCI robot arm command mapping
-  - Inverse kinematics
-  - IK
-  - Jacobian inverse kinematics
-  - Robotic arm kinematics
-  - Brain-controlled robotic arm command mapping
+type: method
 title: Robotic Arm Inverse Kinematics and BCI Command Mapping
 description: Explains mapping of continuous and discrete BCI commands to robot task space and joint space, coordinate transformations, analytical and numerical inverse kinematics, singularities, redundancy, constrained solving, and human closed-loop evidence.
-created: 2026-12-19T06:26:15.160Z
+aliases:
+- Robot arm inverse kinematics
+- BCI robot arm command mapping
+- Inverse kinematics
+- IK
+- Jacobian inverse kinematics
+- Robotic arm kinematics
+- Brain-controlled robotic arm command mapping
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Robotic Arm Inverse Kinematics and BCI Command Mapping
@@ -375,9 +377,9 @@ The formal study by Forenzo et al. (2025) added independent clicking to two-dime
 - Machine assistance improving task performance does not equal an increase in the user's independent neural control dimensions or accuracy.
 - This document provides only mathematical simulations and research evidence; no real robotic arm, human experiment, or safety validation was run, and it is not a deployment plan for real actuators.
 
-## References
+## 关键文献与资料
 
-| In-text Citation | Authors/Institutions, Year, and Title | Journal/Publication Information | DOI/Stable Link | Source Nature | Main Support and Limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Lynch & Park, 2017, Modern Robotics | Lynch KM, Park FC. Modern Robotics: Mechanics, Planning, and Control. Chapter 6: Inverse Kinematics. | Cambridge University Press; 2017 | https://modernrobotics.northwestern.edu/chapters/chapter6/ | Textbook and official supplementary resources | Analytical/numerical IK, Newton method, and pose representation |
 | Wampler, 1986, IEEE TSMC | Wampler CW. Manipulator inverse kinematic solutions based on vector formulations and damped least-squares methods. | 16:93–101 | https://doi.org/10.1109/TSMC.1986.289285 | Classical original method | Publication information and abstract; DLS objective |

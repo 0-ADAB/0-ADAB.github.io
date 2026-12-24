@@ -188,9 +188,9 @@ It is recommended to clearly inform users of the implant purpose, expected senso
 
 The above are application review recommendations of this node, not ethical events reported in the literature, nor do they constitute clinical-indication judgments or operating standards.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (NIDCD, 核验于2026-12-07, Cochlear Implants) | National Institute on Deafness and Other Communication Disorders. Cochlear Implants. | Official NIH/NIDCD educational webpage | [Official webpage](https://www.nidcd.nih.gov/health/cochlear-implants) | Official professional education | Verification scope: official webpage search excerpt; supports cochlear-implant target and auditory-rehabilitation background; does not replace product labeling or individual efficacy evidence. |
 | (FDA, 2000, P000015) | U.S. Food and Drug Administration. Nucleus 24 Auditory Brainstem Implant System. | U.S. original PMA record P000015 | [FDA approval record](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P000015) | Official regulatory record | Verification scope: FDA database search excerpt, direct page access limited; supports original approval target, NF2 and age conditions; current full labeling or all supplemental approvals not verified. |

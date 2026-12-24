@@ -220,13 +220,13 @@ A 2021 cross-method electrophysiological control study suggests that under typic
 - **Neuroscience questions:** Neuronal population coding, sensory selectivity, plasticity, cell-type identification, behavior—brain activity confounding, neurovascular coupling.
 - **Evidence and method quality:** Measurement reliability, reproducibility, phototoxicity, causal inference, statistical pseudoreplication, physiological perturbation caused by the tool itself.
 
-## References
+## 关键文献与资料
 
 **Citation convention:** The main text uniformly uses `(author et al., year, journal abbreviation)`, with the surname kept for single authors and both surnames kept for two authors; multiple citations are joined with semicolons. The table below is arranged by first-publication chronology and provides full titles, formal journal volume/pages, DOIs, evidence types, and support boundaries; for instrument papers containing hybrid two-/three-photon schemes, these are explicitly labeled and not miswritten as common performance of conventional two-photon imaging.
 
 **Publication-year note:** `Zhong et al., 2026, Nat Methods` uses the formal journal volume/year 2026; the article was first published online in December 2025; the `2025` in its DOI does not conflict with the volume/year.
 
-| In-text citation | Authors, year, and paper title | Journal information | DOI/permanent link | Material type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Denk et al., 1990, Science) | Denk W, Strickler JH, Webb WW. Two-photon laser scanning fluorescence microscopy. | Science 248(4951):73–76 (1990) | [DOI](https://doi.org/10.1126/science.2321027) | Foundational original research/optical principle | Demonstrated that nonlinear two-photon excitation can yield intrinsic optical sectioning in a microscope; does not directly validate neural functional indicators. |
 | (Hopt & Neher, 2001, Biophys J) | Hopt A, Neher E. Highly nonlinear photodamage in two-photon fluorescence microscopy. | Biophys J 80(4):2029–2036 (2001) | [DOI](https://doi.org/10.1016/S0006-3495%2801%2976173-5) | Original experiment/photodamage | Photodamage can rise nonlinearly with excitation conditions; thresholds from one microscope configuration cannot be applied directly to all tissues. |

@@ -1,13 +1,15 @@
 ---
 publish: true
-aliases:
-  - functional ultrasound signal
-  - fUS signal
-  - Functional ultrasound signal
-  - fUSI signal
+type: signal
 title: Functional Ultrasound Cerebral Blood Flow and Blood Volume Signals
 description: Describes blood scattering, Doppler power, and relative cerebral blood volume representations in functional ultrasound, together with its neurovascular coupling, movement-intention decoding, and limitations of the human acoustic window.
-created: 2026-12-18T17:59:23.755Z
+aliases:
+- functional ultrasound signal
+- fUS signal
+- Functional ultrasound signal
+- fUSI signal
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Functional Ultrasound Cerebral Blood Flow and Blood Volume Signals
@@ -134,9 +136,9 @@ Practical BCI requires considering window length, hemodynamic delay, classificat
 
 (Montaldo et al., 2022, Annu Rev Neurosci; Nunez-Elizalde et al., 2022, Neuron; Griggs et al., 2024, Nat Neurosci; Rabut et al., 2024, Sci Transl Med; Soloukey et al., 2025, Sci Adv)
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Macé et al., 2011, Nat Methods | Macé et al. (2011). Functional ultrasound imaging of the brain. | Nat Methods 8:662–664 | https://doi.org/10.1038/nmeth.1641 | Original research | Ultrafast fUS and functional mapping in animals; abstract and supplementary video description. |
 | Macé et al., 2013, IEEE Trans Ultrason Ferroelectr Freq Control | Macé et al. (2013). Functional ultrasound imaging of the brain: theory and basic principles. | IEEE Trans Ultrason Ferroelectr Freq Control | https://pubmed.ncbi.nlm.nih.gov/23475916/ | Methodological research | Micro-Doppler and ultrafast compounding, signal averaging; abstract and method description. |

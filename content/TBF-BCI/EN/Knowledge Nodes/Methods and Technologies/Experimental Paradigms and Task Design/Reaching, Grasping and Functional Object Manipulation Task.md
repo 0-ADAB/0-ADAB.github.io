@@ -1,12 +1,15 @@
 ---
 publish: true
-aliases:
-  - Reach-to-grasp task
-  - Functional object manipulation task
-  - Reach, grasp and object transfer task
+type: method
 title: Reaching, Grasping, and Functional Object Manipulation Task
 description: Methods for evaluating neural control of a robotic arm or one's own limb to perform reaching, grasping, transport, release, and everyday functional tasks, covering multiple degrees of freedom, contact states, sensory feedback, assistive control, and functional assessment.
-created: 2026-12-18T18:36:28.464Z
+aliases:
+- Reach-to-grasp task
+- Functional object manipulation task
+- Reach, grasp and object transfer task
+- Reach-to-grasp task
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Reaching, Grasping, and Functional Object Manipulation Task
@@ -464,9 +467,9 @@ Replication location: Fig. 1–2, Table 1, and related main text; [Paper](https:
 
 The above limits come from task conditions and clinical measurement evidence in human object-manipulation and sensory-feedback studies (Hochberg et al., 2012, Nature; Wodlinger et al., 2015, J Neural Eng; Flesher et al., 2021, Science; Koh et al., 2006, J Rehabil Med). Mathematical expressions, phase definitions, and log fields in this note are operational compilations and constructed examples, not new empirical findings or certified safe control protocols.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / publication information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Hochberg et al., 2012, Nature) | Leigh R. Hochberg et al. Reach and grasp by people with tetraplegia using a neurally controlled robotic arm | Nature 485:372–375 | [DOI](https://doi.org/10.1038/nature11076) | Original human study | Abstract and main-text touch-grasp and drinking passages: two people, object geometry, different denominators, and safety aborts; not representative of long-term independent use. |
 | (Collinger et al., 2013, Lancet) | Jennifer L. Collinger et al. High-performance neuroprosthetic control by an individual with tetraplegia | Lancet 381:557–564 | [DOI](https://doi.org/10.1016/S0140-6736\(12\)61816-9) | Original human study | Abstract and Methods summary: single case, seven dimensions, 13 weeks; full score details not obtained. |

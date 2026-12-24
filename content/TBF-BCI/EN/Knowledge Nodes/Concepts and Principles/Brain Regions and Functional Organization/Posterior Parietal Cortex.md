@@ -113,7 +113,7 @@ The field contains several parcellation frameworks that answer different questio
 - [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Event-Related and Evoked Signals/P300 Potential|P300 Potential]] — The posterior parietal lobe is one of the main generators of P3b, directly determining the separability of P300-BCI.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Physiological Basis of Sensorimotor Rhythms and Movement-Related Modulation|Physiological Basis of Sensorimotor Rhythms and Movement-Related Modulation]] — The cortical sources of mu/beta desynchronization include covarying activity of the posterior parietal lobe and sensorimotor areas.
 
-## References
+## 关键文献与资料
 
 | Section referred to | Citation in text | Authors/institutions, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

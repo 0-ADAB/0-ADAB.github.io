@@ -1,12 +1,14 @@
 ---
 publish: true
+type: system
+title: "Synchron Stentrode BCI System"
+description: "The research system architecture, digital-switch decoding, SWITCH and COMMAND human studies, safety, and second-generation system translation progress of the Synchron endovascular stent-electrode brain–computer interface."
 aliases:
-  - Stentrode
-  - Stentrode BCI System
-  - Synchron BCI
-title: Synchron Stentrode BCI System
-description: The research system architecture, digital-switch decoding, SWITCH and COMMAND human studies, safety, and second-generation system translation progress of the Synchron endovascular stent-electrode brain–computer interface.
-created: 2026-12-19T06:26:15.372Z
+  - "Stentrode"
+  - "Stentrode BCI System"
+  - "Synchron BCI"
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Synchron Stentrode BCI System
@@ -220,9 +222,9 @@ One-year safety observations of the first-generation cohort cannot be automatica
 
 The above are research events, not a complete commercial hardware-version table. Verification is possible through the DOIs, PMC, and clinical-registry entry points at the end of the article. Complete raw neural data, production decoding code, complete system design files, and implantation protocols were not obtained, and the research was not actually reproduced.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Oxley et al., 2016, Nat Biotechnol) | Oxley TJ et al. Minimally invasive endovascular stent-electrode array for high-fidelity, chronic recordings of cortical neural activity. | Nat Biotechnol 34, 320–327 | [10.1038/nbt.3428](https://doi.org/10.1038/nbt.3428) | original animal study; abstract | basis of endovascular recording, not human system verification |
 | (Oxley et al., 2021, J Neurointerv Surg) | Oxley TJ et al. Motor neuroprosthesis implanted with neurointerventional surgery improves capacity for activities of daily living tasks in severe paralysis: first in-human experience. | J Neurointerv Surg 13, 102–108; published online 2020 | [10.1136/neurintsurg-2020-016862](https://doi.org/10.1136/neurintsurg-2020-016862); [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7848062/) | original human study; abstract and search-text excerpts | two-person combined input and home use; full text not fully obtained |

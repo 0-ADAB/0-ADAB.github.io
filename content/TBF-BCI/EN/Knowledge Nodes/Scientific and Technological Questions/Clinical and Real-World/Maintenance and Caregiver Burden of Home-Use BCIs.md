@@ -223,9 +223,9 @@ The following are questions that the material in this round cannot adequately an
 - Which device simplifications or support approaches can reduce caregiver burden while preserving function and safety, and can be independently validated?
 - How should home training, therapist guidance, and maintenance burden be evaluated for different home rehabilitation BCIs?
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Wolpaw et al., 2018, Neurology) | Wolpaw JR, Bedlack RS, Reda DJ, et al. Independent home use of a brain-computer interface by people with amyotrophic lateral sclerosis | Neurology 91(3), e258–e267 | [DOI](https://doi.org/10.1212/WNL.0000000000005812); [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6059033/) | Original longitudinal home study | Relevant main-text methods, use, and technical support results; maintenance hours, use opportunities, withdrawal, and subjective burden |
 | (Vansteensel et al., 2016, N Engl J Med) | Vansteensel MJ, et al. Fully Implanted Brain–Computer Interface in a Locked-In Patient with ALS | New England Journal of Medicine, 2016 | https://doi.org/10.1056/NEJMoa1608085 | Original case study | Publisher main-text home-use passages; external equipment assistance and actual communication |

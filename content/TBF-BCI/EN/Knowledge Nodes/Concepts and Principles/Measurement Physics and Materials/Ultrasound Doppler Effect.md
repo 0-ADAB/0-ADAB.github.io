@@ -1,19 +1,11 @@
 ---
 publish: true
-aliases:
-  - Doppler effect
-  - Doppler shift
-  - TCD
-  - transcranial Doppler ultrasound
-  - fTCD
-  - fUS
-  - functional ultrasound imaging
-  - MI/TI
-  - mechanical index
-  - thermal index
-title: Ultrasound Doppler Effect
-description: The ultrasound Doppler frequency-shift equation and CW/PW mechanisms, the physics and acoustic-window limits of transcranial Doppler (TCD/fTCD), its relationship to functional ultrasound imaging, and the evidence boundaries of MI/TI safety indices.
-created: 2026-12-18T17:50:45.103Z
+type: concept
+title: "Ultrasound Doppler Effect"
+description: "The ultrasound Doppler frequency-shift equation and CW/PW mechanisms, the physics and acoustic-window limits of transcranial Doppler (TCD/fTCD), its relationship to functional ultrasound imaging, and the evidence boundaries of MI/TI safety indices."
+aliases: ["Doppler effect", "Doppler shift", "Doppler shift", "Doppler effect", "TCD", "transcranial Doppler ultrasound", "fTCD", "fUS", "functional ultrasound imaging", "MI/TI", "mechanical index", "thermal index"]
+review_status: needs_review
+agent: Qwen3.8-Flash
 ---
 
 # Ultrasound Doppler Effect
@@ -80,7 +72,7 @@ $f_D = \dfrac{2 f_0 v \cos\theta}{c}$
 - Human transcranial ultrafast blood-flow imaging has peer-reviewed clinical papers (Demené et al., 2021, Nat Biomed Eng—this library verified only the title and publication information).
 - Example of sub-diffraction-limit evidence: ULM through an intact skull in anesthetized squirrel monkeys reported a system resolution of 9.5 μm (FRC convention) and a smallest visible vessel of 23 μm (Orset et al., 2025, bioRxiv—preprint, non-human primate, not peer-reviewed).
 - Relationship to conventional Doppler flow imaging: fUS/ultrafast Doppler replaces PW range-gate scanning with coherent plane-wave transmission and clutter filtering, yet it is still essentially Doppler/energy detection of moving scatterers; its space–time trade-off is discussed under the conventions of [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Spatial Resolution and Temporal Resolution|Spatial Resolution and Temporal Resolution]] (the functional ultrasound methods node is yet to be built).
-- Boundary restatement: focused ultrasound neuromodulation (tFUS) stimulates tissue with ultrasound and is not a Doppler imaging readout; see [[TBF-BS/EN/03_Methods and Models/Causal Interventions/Focused Ultrasound Neuromodulation|Focused Ultrasound Neuromodulation]].
+- Boundary restatement: [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Neural Writing and Feedback Technologies/Focused Ultrasound Neuromodulation|focused ultrasound neuromodulation]] (tFUS) stimulates tissue with ultrasound and is not a Doppler imaging readout; see [[TBF-BS/EN/03_Methods and Models/Causal Interventions/Focused Ultrasound Neuromodulation|Focused Ultrasound Neuromodulation]].
 
 ### Safety Output Indices MI and TI (Framework Verified, Numerical Values Unverified)
 
@@ -123,9 +115,9 @@ $f_D = \dfrac{2 f_0 v \cos\theta}{c}$
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)|Brain-Computer Interface (BCI)]]
 - Functional ultrasound imaging methods node: yet to be built (this library currently has no corresponding node; related magnitudes are given in the fUS subsection above)
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Babington et al., 2024, J Ultrason | Babington EA, Amedu C, Anyasor E, Reeve R. Non-contrast ultrasound assessment of blood flow in clinical practice | J Ultrason, 2024, 24(98) | 10.15557/jou.2024.0029 | Review (PMC open access) | Full-text level: Doppler equation, CW/PW/range gating/PRF/aliasing, PDI angle independence; does not contain 1540 m/s, the term Nyquist, or spectral-broadening details |
 | Aaslid et al., 1982, J Neurosurg | Aaslid R, Lindegaard KF, Markus H, Nornes H. Noninvasive transcranial Doppler ultrasound recording of flow velocity in basal cerebral arteries | J Neurosurg, 1982, 57(6):769–774 | 10.3171/jns.1982.57.6.0769 | Original research | Abstract level: range-gate technique, temporal window above the zygomatic arch, MCA/ACA/PCA mean velocities in 50 healthy adults; no general-population window success rate |

@@ -259,9 +259,9 @@ For participants with low BCI detection ability or marked fatigue, inability to 
 
 This node does not provide individual treatment prescriptions for electrode placement, stimulation amplitude, pulse width, or frequency, nor does it support self-administering human stimulation without professional assessment.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Osuagwu et al., 2016, J Neural Eng) | Bethel C. A. Osuagwu, Leslie Wallace, Matthew Fraser, Aleksandra Vuckovic (2016). Rehabilitation of hand in subacute tetraplegic patients based on brain computer interface and functional electrical stimulation: a randomised pilot study. | Journal of Neural Engineering 13(6), 065002 | [DOI](https://doi.org/10.1088/1741-2560/13/6/065002)；[University of Glasgow repository](https://eprints.gla.ac.uk/128112/) | Human randomized exploratory trial | Verified institutional repository original abstract and publication record; 12 people, 20 sessions, neurophysiological and strength results; complete between-group statistics and follow-up not verified. |
 | (Biasiucci et al., 2018, Nat Commun) | Andrea Biasiucci et al. (2018). Brain-actuated functional electrical stimulation elicits lasting arm motor recovery after stroke. | Nature Communications 9, 2421 | [DOI](https://doi.org/10.1038/s41467-018-04673-z)；[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6010454/) | Human double-blind sham-feedback controlled original study | Verified Results, Discussion, Methods, and related figures/tables text; 27 people, primary functional outcome, follow-up, and safety; retains the original sequential and balanced-allocation limitations. |

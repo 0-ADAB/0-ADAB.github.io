@@ -356,9 +356,9 @@ The research code and raw data were not downloaded or run, and the algorithms we
 
 Only delivered node titles are listed; actual ingestion paths and wikilinks have not been verified.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Johns Hopkins Medicine, undated, BCI research) | Brain-Computer Interface Clinical Trials | Hospital website, verified 2026-12-08 | [website](https://www.hopkinsmedicine.org/neurology-neurosurgery/clinical-trials/brain-computer-interface) | Formal research-institution statement; body text | CortiCom identity, 128 electrodes, past research and INTENT boundary |
 | (Johns Hopkins Medicine, undated, INTENT) | Interfacing with NeuroTechnology to Expand Neural Throughput (INTENT) | Hospital clinical-research page | [institutional registration](https://www.hopkinsmedicine.org/clinical-trials/results/irb00516445) | Institutional research record; search abstract | NCT07521930; not the original CortiCom |

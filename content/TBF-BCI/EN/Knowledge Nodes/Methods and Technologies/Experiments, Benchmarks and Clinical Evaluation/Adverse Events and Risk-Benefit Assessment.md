@@ -1,14 +1,16 @@
 ---
 publish: true
-aliases:
-  - Adverse event assessment
-  - Benefit-risk assessment
-  - Clinical safety evaluation
-  - BCI clinical risk-benefit analysis
-  - Adverse Event and Benefit-Risk Assessment
+type: method
 title: Adverse Events and Risk-Benefit Assessment
 description: For clinical research on brain–computer interfaces and the medical device lifecycle, standardizes the recording and statistics of adverse events, device deficiencies, exposure, and outcomes, and conducts risk-benefit evaluation by integrating clinical benefit, harm, alternatives, patient preferences, and uncertainty of evidence.
-created: 2026-12-18T18:33:14.146Z
+aliases:
+- Adverse event assessment
+- Benefit-risk assessment
+- Clinical safety evaluation
+- BCI clinical risk-benefit analysis
+- Adverse Event and Benefit-Risk Assessment
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Adverse Events and Risk-Benefit Assessment
@@ -292,7 +294,7 @@ The formal PubMed abstract, journal DOI, and searched PMC HTML passages were ver
 
 (Hahn et al., 2026, Nat Med) analyzed long-term recording and motor decoding in 14 BrainGate participants, 20 arrays, and 2,289 recording sessions. The longest recording duration in the study was about 7.3 years. This evidence helps understand the sustainability of long-term neural recording and function, but it is not a newly added independent safety cohort of 14 people, nor a tally of clinical benefit or device adverse events for all participants. The study overlaps in study population with the Rubin 2023 report, so the numbers of people cannot simply be added.
 
-This pass verified the formal abstract and DOI; direct access to the full text was restricted, so no recomputation was done. It is cross-maintained with the "Long-Term Implant Reliability Testing" node to avoid treating long-term technical performance as independent clinical safety evidence.
+This pass verified the formal abstract and DOI; direct access to the full text was restricted, so no recomputation was done. It is cross-maintained with the "[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Long-Term Implant Reliability Testing|Long-Term Implant Reliability Testing]]" node to avoid treating long-term technical performance as independent clinical safety evidence.
 
 ### 4. Standards and Regulatory Materials
 
@@ -315,16 +317,16 @@ To be supplemented: complete risk-management documents for the target device, fo
 
 Long-term implant reliability testing; biocompatibility evaluation methods; electrical stimulation safety testing; electromagnetic compatibility and electrical safety testing; fault detection and degradation control; neural data encryption and access control; hardware-in-the-loop testing; MOABB benchmark evaluation. Actual archiving and wikilink targets have not been verified.
 
-## References
+## 关键文献与资料
 
-| Citation in text | Author / organization, year and title | Journal / publication information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (ISO, 14971:2019)|ISO. Medical devices — Application of risk management to medical devices|2019|<https://www.iso.org/standard/14971>|International standard|Official scope; risk-management process, full text not obtained |
 | (ISO, 14155:2026)|ISO. Clinical investigation of medical devices for human subjects — Good clinical practice|2026, 4th edition|<https://www.iso.org/standard/14155>; <https://www.iso.org/obp/ui?_escaped_fragment_=iso%3Astd%3Aiso%3A14155%3Aed-4%3Av1%3Aen>|International standard|Official catalog and public terminology preview; events, risks, and clinical investigations; full clauses not obtained |
 | (ISO, TS 24971-2:2026)|ISO. Medical devices — Guidance on the application of ISO 14971 — Part 2: Machine learning in artificial intelligence|2026|<https://www.iso.org/standard/24971-2>|International technical specification|Official scope; machine-learning-specific risks, full text not obtained |
 | (FDA, 2019, Benefit-Risk Guidance)|FDA. Factors to Consider When Making Benefit-Risk Determinations in Medical Device Premarket Approval and De Novo Classifications|2019-08|<https://www.fda.gov/regulatory-information/search-fda-guidance-documents/factors-consider-when-making-benefit-risk-determinations-medical-device-premarket-approval-and-de>|Regulatory guidance|Official publication page; use-specific benefit–risk, PDF not verified page by page |
 | (FDA, 2019, Uncertainty Guidance)|FDA. Consideration of Uncertainty in Making Benefit-Risk Determinations in Medical Device Premarket Approvals, De Novo Classifications, and Humanitarian Device Exemptions|2019-08|<https://www.fda.gov/regulatory-information/search-fda-guidance-documents/consideration-uncertainty-making-benefit-risk-determinations-medical-device-premarket-approvals-de>|Regulatory guidance|Official publication page; uncertainty of evidence |
-| (FDA, 2021, Implanted BCI)|FDA. Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation — Non-clinical Testing and Clinical Considerations|2021-05|<https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing>|Regulatory guidance|Official publication page; scope of implanted BCI studies |
+| (FDA, 2021, Implanted BCI)|FDA. Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation — Non-clinical Testing and Clinical Considerations|2021-05|<https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing>|Regulatory guidance|Official publication page; scope of implanted BCI studies |
 | (FDA, 2026, Patient Preference Guidance)|FDA. Incorporating Voluntary Patient Preference Information over the Total Product Life Cycle|2026-03, formal guidance|<https://www.fda.gov/regulatory-information/search-fda-guidance-documents/incorporating-voluntary-patient-preference-information-over-total-product-life-cycle>|Regulatory guidance|Official publication page and scope; voluntary PPI, not verified page by page |
 | (FDA, IDE Reports)|FDA. IDE Reports|Official HTML page, retrieved 2026-12-08|<https://www.fda.gov/medical-devices/investigational-device-exemption-ide/ide-reports>|Regulatory note|UADE reporting example under 21 CFR 812.150; not a requirement in all jurisdictions |
 | (Rubin et al., 2023, Neurology)|Rubin DB et al. Interim Safety Profile From the Feasibility Study of the BrainGate Neural Interface System|100(11):e1177–e1192|<https://doi.org/10.1212/WNL.0000000000201707>; <https://pmc.ncbi.nlm.nih.gov/articles/PMC10074470/>|Prospective human feasibility safety study|Abstract and searched HTML body; 14 people, 12,203 participant-days, 68 related AEs, and 6 related SAEs |

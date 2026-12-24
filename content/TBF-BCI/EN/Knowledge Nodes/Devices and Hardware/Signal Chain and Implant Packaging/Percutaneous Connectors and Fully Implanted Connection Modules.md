@@ -1,14 +1,16 @@
 ---
 publish: true
-aliases:
-  - Percutaneous connector
-  - Percutaneous pedestal
-  - Fully implanted interconnect module
-  - Hermetic feedthrough
-  - 植入式神经接口连接模块
+type: hardware
 title: Percutaneous Connectors and Fully Implanted Connection Modules
 description: Connection hardware that crosses the skin or package boundary in implanted neural interfaces, covering percutaneous pedestals, implant headers, hermetic feedthroughs, internal interconnects, wireless data and power interfaces, long-term reliability, and human study evidence.
-created: 2026-12-19T06:26:15.241Z
+aliases:
+- Percutaneous connector
+- Percutaneous pedestal
+- Fully implanted interconnect module
+- Hermetic feedthrough
+- 植入式神经接口连接模块
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Percutaneous Connectors and Fully Implanted Connection Modules
@@ -275,9 +277,9 @@ Source: (Dalrymple et al., 2025, Bioelectron. Med.; Rubin et al., 2023, Neurolog
 
 The FDA 2021 implanted BCI guidance addresses non-clinical testing and clinical study considerations for devices related to patients with paralysis or amputation. This note verified the official guidance page and its scope and does not claim that all connection modules meet the guidance recommendations or have marketing authorization. Compatibility, sealing tests, complete biocompatibility evaluation, and regulatory status must be verified for actual models and versions.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Dalrymple et al., 2025, Bioelectron. Med.) | Ashley N. Dalrymple et al. Overcoming failure: improving acceptance and success of implanted neural interfaces | Bioelectronic Medicine 11, 6 | [DOI](https://doi.org/10.1186/s42234-025-00168-7) | Review; abstract and body text excerpts | Connections, packaging, leads, and failure mechanisms. |
 | (Yang et al., 2020, Front. Bioeng. Biotechnol.) | Weiyang Yang, Yan Gong, Wen Li. A Review: Electrode and Packaging Materials for Neurophysiology Recording Implants | Frontiers in Bioengineering and Biotechnology 8, 622923; online January 2021 | [DOI](https://doi.org/10.3389/fbioe.2020.622923) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7873964/) | Review; abstract and body text excerpts | Packaging materials and polymer permeation constraints; cited by journal volume year. |
@@ -287,4 +289,4 @@ The FDA 2021 implanted BCI guidance addresses non-clinical testing and clinical 
 | (Simeral et al., 2021, IEEE Trans. Biomed. Eng.) | John D. Simeral et al. Home Use of a Percutaneous Wireless Intracortical Brain-Computer Interface by Individuals With Tetraplegia | IEEE Transactions on Biomedical Engineering 68(7), 2313–2325 | [DOI](https://doi.org/10.1109/TBME.2021.3069119) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8218873/) | Human feasibility study; abstract and body text excerpts | Percutaneous wireless rather than fully implanted; 192 electrodes, 24 h case. |
 | (Vansteensel et al., 2016, N. Engl. J. Med.) | Mariska J. Vansteensel et al. Fully Implanted Brain–Computer Interface in a Locked-In Patient with ALS | New England Journal of Medicine 375, 2060–2066 | [DOI](https://doi.org/10.1056/NEJMoa1608085) | Single-case original human study; body text excerpts | Fully implanted composition, home use, spelling; not independent device testing. |
 | (Vansteensel et al., 2024, N. Engl. J. Med.) | Mariska J. Vansteensel et al. Longevity of a Brain–Computer Interface for Amyotrophic Lateral Sclerosis | New England Journal of Medicine 391, 619–626 | [DOI](https://doi.org/10.1056/NEJMoa2314598) | Single-case longitudinal follow-up; abstract and body text excerpts | Seven-year use and discontinuation in the same participant. |
-| (FDA, 2021, Implanted BCI Guidance) | U.S. FDA. Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations | Final guidance, May 2021; consulted 2026-12-08 | [FDA official entry](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing) | Regulatory guidance public description | Scope of non-clinical testing and clinical study considerations; not product authorization. |
+| (FDA, 2021, Implanted BCI Guidance) | U.S. FDA. Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations | Final guidance, May 2021; consulted 2026-12-08 | [FDA official entry](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing) | Regulatory guidance public description | Scope of non-clinical testing and clinical study considerations; not product authorization. |

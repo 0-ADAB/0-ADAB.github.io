@@ -1,11 +1,11 @@
 ---
 publish: true
-aliases:
-  - Motor Planning
-  - Motor Intention
-title: Neural Representation of Motor Planning and Motor Intention
-description: Motor planning is the preparatory process of specifying action parameters, whereas motor intention is a goal-level intention; the two share preparatory activity in premotor, supplementary motor, and posterior parietal areas and can be decoded before behavior, but their signals overlap heavily.
-created: 2026-12-18T17:46:42.988Z
+type: concept
+title: "Neural Representation of Motor Planning and Motor Intention"
+description: "Motor planning is the preparatory process of specifying action parameters, whereas motor intention is a goal-level intention; the two share preparatory activity in premotor, supplementary motor, and posterior parietal areas and can be decoded before behavior, but their signals overlap heavily."
+aliases: ["Motor Planning", "Motor Intention"]
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Neural Representation of Motor Planning and Motor Intention
@@ -95,9 +95,9 @@ The limitation lies in the overlap of intention and planning signals. The BP als
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Synchronous and Asynchronous BCI Control Modes|Synchronous and Asynchronous BCI Control Modes]]: Self-paced start–stop control supported by preparatory-period detection belongs to the asynchronous mode.
 - To be developed: online systems and clinical validation of motor intention decoding (systems/applications nodes, not yet established in this library).
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institutions, year, and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Kornhuber & Deecke, 1965, Pflügers Arch) | Kornhuber H. H. & Deecke L., 1965, Hirnpotentialänderungen bei Willkürbewegungen und passiven Bewegungen des Menschen: Bereitschaftspotential und reafferente Potentiale | Pflügers Archiv für die gesamte Physiologie des Menschen und der Tiere, 284: 1–17 | https://doi.org/10.1007/BF00412364 | Original experiment (foundational report) | Supports the first report of the phenomenon that "a slow negative EEG change (BP) precedes voluntary movement"; item-level verification (Crossref metadata), abstract and full text not obtained |
 | (Libet et al., 1983, Brain) | Libet B., Gleason C. A., Wright E. W. & Pearl D. K., 1983, Time of conscious intention to act in relation to onset of cerebral activity (readiness-potential): the unconscious initiation of a freely voluntary act | Brain, 106(Pt 3): 623–642 | https://doi.org/10.1093/brain/106.3.623 (PMID 6640273) | Original experiment | Supports RP onset preceding the reported time of conscious intention (type II mean about 350 ms, minimum about 150 ms; type I mean about 800 ms; 5 participants, at least 6 experiments each); abstract-level verification only; timing measurement depends on participants' recollection of clock-face position |

@@ -194,11 +194,11 @@ The main changes across the historical studies were the progression from early t
 
 For reproduction, it is advisable to record the actual electrode configuration, sampling rate, software version, processing window, training parameters, feedback task, success criteria, caregiver operations, and technical support conditions separately. In this round the system was not run, raw data were not obtained, no experiment was reproduced, and no complete historical software snapshot was obtained.
 
-## References
+## 关键文献与资料
 
 Verification date: 2026-12-07. The following distinguishes the scope of abstract versus full-text verification.
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Wolpaw & McFarland, 1994, Electroencephalogr Clin Neurophysiol) | Wolpaw JR, McFarland DJ. Multichannel EEG-based brain-computer communication | [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography\|Electroencephalography]] and Clinical Neurophysiology, 90(6), 444–449 | [DOI](https://doi.org/10.1016/0013-4694\(94\)90135-X); [PubMed](https://pubmed.ncbi.nlm.nih.gov/7515787/) | Original study; abstract | Early two-channel μ rhythm control; full-text configuration not verified |
 | (Wolpaw & McFarland, 2004, PNAS) | Wolpaw JR, McFarland DJ. Control of a two-dimensional movement signal by a noninvasive brain-computer interface in humans | PNAS, 101(51), 17849–17854 | [DOI](https://doi.org/10.1073/pnas.0403504101); [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC535103/) | Original human study; relevant full-text sections | Methods, Results, Table 1, Fig. 1, 3, 4; four-person continuous control, not a robotic arm or clinical efficacy trial |

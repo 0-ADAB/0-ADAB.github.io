@@ -186,11 +186,11 @@ This separation **is itself a modeled measurement**, not an unambiguous cut betw
 - **Power spectral density, aperiodic 1/f activity, SPRiNT, IRASA, Morlet wavelet, multitaper method, Hilbert transform, phase–amplitude coupling, burst detection:** Signal-processing sub-methods to be built up step by step.
 - **[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]], statistical inference, artifact control, neural signal decoding, functional connectivity, source reconstruction:** Inference boundaries and technical complementarity.
 
-## References
+## 关键文献与资料
 
 **Key literature and organization notes:** The main text uniformly uses `(Author et al., Year, Journal)`; two authors use `&`, and a single author keeps the single surname. References are listed in ascending order of **the journal's official publication year**, with the same year ordered alphabetically by first author; the 2026 guideline is **online ahead of print / no final volume-pages yet**. Materials are divided into original experiments, simulations and methodological validation, reviews, guidelines, and software papers, to avoid conflating evidence levels. Metadata verification is based mainly on public journal pages, PubMed / PMC bibliographic records, and abstracts; no claim is made of having read all full texts one by one, recomputed all data, or verified independent replication across studies.
 
-| In-text citation | Authors, year, and paper title | Journal / volume-pages | DOI / permanent entry | Nature of evidence | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Makeig, 1993, Electroencephalogr Clin Neurophysiol) | Makeig S (1993). Auditory event-related dynamics of the EEG spectrum and effects of exposure to tones | Electroencephalogr Clin Neurophysiol 86(4):283–293 | [DOI](https://doi.org/10.1016/0013-4694\(93\)90110-H) | Original EEG experiment / method proposal | Proposed event-related spectral perturbation (ERSP); the specific auditory paradigm cannot represent all sensory tasks |
 | (Tallon-Baudry et al., 1996, J Neurosci) | Tallon-Baudry C; Bertrand O; Delpuech C; Pernier J (1996). Stimulus specificity of phase-locked and non-phase-locked 40 Hz visual responses in human | J Neurosci 16(13):4240–4249 | [DOI](https://doi.org/10.1523/JNEUROSCI.16-13-04240.1996) | Original human EEG experiment | Distinguished stimulus-related phase-locked and non-phase-locked 40 Hz activity; does not prove a universal binding mechanism |

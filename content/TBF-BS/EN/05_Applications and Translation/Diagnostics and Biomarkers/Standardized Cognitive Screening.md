@@ -231,11 +231,11 @@ Universal screening of asymptomatic populations may also crowd out diagnostic re
 - **Methods and Models:** Psychometrics, sensitivity and specificity, ROC curves, positive predictive value, clinical decision thresholds, longitudinal change models.
 - **Evidence and Reasoning:** Diagnostic accuracy, external validation, QUADAS-2, spectrum bias, reproducibility, measurement invariance, equity and clinical benefit.
 
-## References
+## 关键文献与资料
 
 **Compilation conventions:** The main text cites sources as `(Author et al., Year, journal abbreviation)`, and institutional documents as `(Institution, Year, document name)`. Because two DETeCD-ADRD documents share the same first author, year, and journal, `2025a` and `2025b` are used for disambiguation. The reference list gives titles, volume/pages, DOI/permanent entry, nature of the source, and the conclusions and limitations it supports. **Literature search cutoff: 2026-10-17; licensing terms are subject to the official website at the time of citation.**
 
-| In-text citation | Authors, year, and full title | Journal/institution and volume/pages | DOI/permanent link | Nature of source | Core support and evidence limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Folstein et al., 1975, J Psychiatr Res) | Folstein MF, Folstein SE, McHugh PR. "Mini-mental state": A practical method for grading the cognitive state of patients for the clinician. | J Psychiatr Res. 1975;12(3):189–198. | [DOI/Original entry](https://doi.org/10.1016/0022-3956\(75\)90026-6) | Original scale study | Established the MMSE; does not prove a fixed threshold applies to all populations. |
 | (Pfeffer et al., 1982, J Gerontol) | Pfeffer RI et al. Measurement of functional activities in older adults in the community. | J Gerontol. 1982;37(3):323–329. | [DOI/Original entry](https://doi.org/10.1093/geronj/37.3.323) | Original functional scale study | FAQ evidence of change in daily function; etiology cannot be determined from a functional scale alone. |

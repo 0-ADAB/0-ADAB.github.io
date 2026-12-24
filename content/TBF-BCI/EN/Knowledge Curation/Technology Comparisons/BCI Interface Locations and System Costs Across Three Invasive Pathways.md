@@ -106,7 +106,7 @@ Related navigation topics are N/T01, N/T08, and N/S2; related curation candidate
 
 All of the above are candidate dependencies or reading scopes; the actual node files and review status have not been verified, so no formal Obsidian wikilinks are created.
 
-## References
+## 关键文献与资料
 
 No original studies, standards, or technical documents supporting a technical comparison were obtained in this round, so no scientific reference table is listed.
 

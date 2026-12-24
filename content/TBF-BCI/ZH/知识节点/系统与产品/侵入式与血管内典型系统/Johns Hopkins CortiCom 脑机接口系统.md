@@ -356,9 +356,9 @@ Wallner 等于2026-11-25发表研究，使用一名双64通道ECoG植入参与�
 
 仅列已交付节点标题，实际入库路径及双链尚未核验。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Johns Hopkins Medicine, 无日期, BCI研究) | Brain-Computer Interface Clinical Trials | 医院官网，核验2026-12-08 | [官网](https://www.hopkinsmedicine.org/neurology-neurosurgery/clinical-trials/brain-computer-interface) | 研究机构正式说明；正文 | CortiCom身份、128电极、既往研究与INTENT边界 |
 | (Johns Hopkins Medicine, 无日期, INTENT) | Interfacing with NeuroTechnology to Expand Neural Throughput (INTENT) | 医院临床研究页面 | [机构登记](https://www.hopkinsmedicine.org/clinical-trials/results/irb00516445) | 机构研究记录；检索摘要 | NCT07521930；非原CortiCom |

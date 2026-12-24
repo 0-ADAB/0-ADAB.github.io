@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Human-Machine Co-adaptation, User Autonomy and Cognitive Load
-description: Organizes research questions and evaluation boundaries around joint human–machine learning, decoder adaptation, shared control, user autonomy, and cognitive load in BCI use.
-created: 2026-12-19T06:26:16.082Z
+type: question_review
+title: "Human-Machine Co-adaptation, User Autonomy and Cognitive Load"
+description: "Organizes research questions and evaluation boundaries around joint human–machine learning, decoder adaptation, shared control, user autonomy, and cognitive load in BCI use."
+aliases: []
+review_status: draft
+agent: GPT-6.2
 ---
 
 # Human-Machine Co-adaptation, User Autonomy and Cognitive Load
@@ -73,6 +76,6 @@ Candidate dependency ranges specified by the master blueprint: F/C04 Neural Repr
 
 The above ranges serve only for subsequent node selection; actual filenames, main text, and human-review status have not been confirmed. Therefore no Obsidian bidirectional links are established, and candidate nodes are not treated as completed reading entries.
 
-## References
+## 关键文献与资料
 
 No original sources actually obtained and verified to support this article's scientific statements are available, so no blank reference table or fabricated citations are generated. The question scope and editorial organization are based on the _BCI Knowledge Base Content Construction Master Blueprint v1.0_ and the _Three-Stage Knowledge Organization Principles v1.0_; main-text structure follows _BCI\_Template\_question\_review\_v0.1_. These construction documents are not scientific evidence.

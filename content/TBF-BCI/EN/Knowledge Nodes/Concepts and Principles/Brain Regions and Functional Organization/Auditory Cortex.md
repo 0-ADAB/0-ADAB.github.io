@@ -1,13 +1,11 @@
 ---
 publish: true
-aliases:
-  - auditory cortex
-  - A1
-  - primary auditory cortex
-  - PAC
-title: Auditory Cortex
-description: The auditory cortex is a set of cortical areas on the upper surface of the temporal lobe along Heschl's gyrus, organized hierarchically into core, belt, and parabelt. It exhibits tonotopy and represents binaural cues; it is a key node for auditory steady-state responses, auditory attention decoding, and auditory neural prostheses.
-created: 2026-12-18T17:57:05.531Z
+type: concept
+title: "Auditory Cortex"
+description: "The auditory cortex is a set of cortical areas on the upper surface of the temporal lobe along Heschl's gyrus, organized hierarchically into core, belt, and parabelt. It exhibits tonotopy and represents binaural cues; it is a key node for auditory steady-state responses, auditory attention decoding, and auditory neural prostheses."
+aliases: ["auditory cortex", "A1", "primary auditory cortex", "PAC"]
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Auditory Cortex
@@ -115,7 +113,7 @@ created: 2026-12-18T17:57:05.531Z
 - [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Recording Scales of Neural Electrical Activity/Scalp Electroencephalography (EEG Signal)|Scalp Electroencephalography (EEG Signal)]] — The main non-invasive recording modality for ASSR and auditory attention decoding.
 - [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Recording Scales of Neural Electrical Activity/Electrocorticography (ECoG Signal)|Electrocorticography (ECoG Signal)]] — High-spatial-resolution evidence from the human auditory cortex comes mainly from ECoG recordings.
 
-## References
+## 关键文献与资料
 
 | Section referred to | Citation in text | Authors/institutions, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

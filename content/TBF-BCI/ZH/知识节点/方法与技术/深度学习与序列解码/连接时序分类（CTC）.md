@@ -1,18 +1,20 @@
 ---
 publish: true
-aliases:
-  - 连接主义时序分类
-  - 连接时序分类
-  - Connectionist Temporal Classification
-  - CTC
+type: method
 title: 连接时序分类（CTC）
 description: 一种对单调离散标签序列的未知对齐进行边缘化的训练目标与解码框架，适用于神经言语解码。
-created: 2026-12-18T14:40:55.767Z
+aliases:
+- 连接主义时序分类
+- 连接时序分类
+- Connectionist Temporal Classification
+- CTC
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # 连接时序分类（CTC）
 
-> **一句话介绍：** 连接时序分类（Connectionist Temporal Classification，CTC）通过对所有合法的输入—标签对齐路径求和，训练无需逐帧标签的序列识别模型（Graves et al., 2006, ICML）。
+> **一句话介绍：** 连接时序分类（Connectionist Temporal Classification，CTC）通过对所有合法的输入—标签对齐路径求和，训练无需逐帧标签的序列识别模型(Graves et al., 2006, ICML)。
 
 ## 快速理解
 
@@ -76,7 +78,7 @@ $$
 
 ### 推断与条件独立假设
 
-贪心解码先逐步取最大概率标签，再应用 $B$；前缀束搜索（prefix beam search）保留多个前缀，分别累积以空白和非空白结尾的概率。有限束宽会产生搜索近似。语言模型可以在前缀扩展时加入序列评分，但并非 CTC 的必要组成（Hannun, 2017, Distill）。
+贪心解码先逐步取最大概率标签，再应用 $B$；前缀束搜索（prefix beam search）保留多个前缀，分别累积以空白和非空白结尾的概率。有限束宽会产生搜索近似。语言模型可以在前缀扩展时加入序列评分，但并非 CTC 的必要组成(Hannun, 2017, Distill)。
 
 CTC 的路径因子分解假定给定输入后各输出时间步条件独立。编码器仍可利用过去或未来的输入上下文；该假设不是神经活动在时间上独立，也不是模型没有上下文（Graves et al., 2006, ICML；Hannun, 2017, Distill）。
 
@@ -138,7 +140,7 @@ $$
 | $c=\mathrm{last}(\ell)$ | $\ell$（非空白结尾） | $p_nq_t(c)$ |
 | $c=\mathrm{last}(\ell)$ | $\ell+c$（非空白结尾） | $p_bq_t(c)$ |
 
-空前缀没有最后字符，所有非空白符均可直接扩展。对同一前缀合并全部贡献后，按 $p_b+p_n$ 排序剪枝。添加语言模型时应只在相应语言单位实际扩展时计算一次增量评分，而不能对同一重复标签的每帧反复加分。此递推是 Hannun 教程 Inference 的数学整理；不剪枝时得到精确分布，有限束宽则是近似（Hannun, 2017, Distill）。
+空前缀没有最后字符，所有非空白符均可直接扩展。对同一前缀合并全部贡献后，按 $p_b+p_n$ 排序剪枝。添加语言模型时应只在相应语言单位实际扩展时计算一次增量评分，而不能对同一重复标签的每帧反复加分。此递推是 Hannun 教程 Inference 的数学整理；不剪枝时得到精确分布，有限束宽则是近似(Hannun, 2017, Distill)。
 
 ### 与其他序列训练方法的机制区别
 
@@ -258,9 +260,9 @@ CTC 的标签也可选择字符或其他有序符号，但不能直接替代连�
 
 （Graves et al., 2006, ICML；Hannun, 2017, Distill；PyTorch, 2.15, CTCLoss）
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Graves et al., 2006, ICML) | Alex Graves, Santiago Fernández, Faustino Gomez & Jürgen Schmidhuber. Connectionist Temporal Classification: Labelling Unsegmented Sequence Data with Recurrent Neural Networks | ICML 2006:369–376 | [DOI](https://doi.org/10.1145/1143844.1143891)；[作者公开稿](https://www.cs.toronto.edu/~graves/icml_2006.pdf) | 原始方法论文 | 已核验 §2–4 与摘要；原始验证为语音识别，不是BCI。 |
 | (Hannun, 2017, Distill) | Awni Hannun. Sequence Modeling With CTC | Distill, 2017 | [DOI](https://doi.org/10.23915/distill.00008) | 技术教程 | 对齐、搜索、语言模型与独立性；非临床证据。 |

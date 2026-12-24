@@ -1,14 +1,16 @@
 ---
 publish: true
+type: method
+title: "Code-Modulated Visual Evoked Potential Paradigm (c-VEP)"
+description: "Modulate candidate visual stimuli with pseudorandom codes or other deterministic time sequences, and identify the target the user is attending to via spatiotemporal templates of code-correlated visual evoked potentials or a response-prediction model."
 aliases:
-  - Code-Modulated Visual Evoked Potential Paradigm
-  - Encoded Visual Evoked Potential Paradigm
-  - Code-modulated visual evoked potential paradigm
-  - c-VEP paradigm
-  - cVEP paradigm
-title: Code-Modulated Visual Evoked Potential Paradigm (c-VEP)
-description: Modulate candidate visual stimuli with pseudorandom codes or other deterministic time sequences, and identify the target the user is attending to via spatiotemporal templates of code-correlated visual evoked potentials or a response-prediction model.
-created: 2026-12-18T18:37:49.020Z
+  - "Code-Modulated Visual Evoked Potential Paradigm"
+  - "Encoded Visual Evoked Potential Paradigm"
+  - "Code-modulated visual evoked potential paradigm"
+  - "c-VEP paradigm"
+  - "cVEP paradigm"
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Code-Modulated Visual Evoked Potential Paradigm (c-VEP)
@@ -283,7 +285,7 @@ Data and code: [full paper and Data Availability](https://doi.org/10.1371/journa
 
 The study supports the communication feasibility of c-VEP without prior label calibration under specific experimental conditions. This node verified the abstract and the archive's description of the four training regimes, but has not fully verified item-by-item accuracy, the online participant subset, and all duration conventions for each regime, so corresponding specific performance values are not written in.
 
-Reproducibility entry: [paper on PubMed](https://pubmed.ncbi.nlm.nih.gov/33690182/), [NEMAR data v1.0.3](https://www.nemar.org/dataset/nm000214?v=v1.0.3).
+[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] entry: [paper on PubMed](https://pubmed.ncbi.nlm.nih.gov/33690182/), [NEMAR data v1.0.3](https://www.nemar.org/dataset/nm000214?v=v1.0.3).
 
 ## Applicability Limits and Failure Conditions
 
@@ -300,9 +302,9 @@ This node provides no optimal code length, code family, refresh rate, or shift a
 
 Associated topics (filenames and wikilinks to be verified): visual evoked potentials, broad-band visual evoked potentials, maximum-length sequences, linear feedback shift registers, Gold codes, canonical correlation analysis, reconvolution, SSVEP frequency/phase encoding paradigm, P300 stimulus selection paradigm.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Bin et al., 2011, J Neural Eng) | G. Bin; X. Gao; Y. Wang; Y. Li; B. Hong; S. Gao. 2011. A high-speed BCI based on code modulation VEP | Journal of Neural Engineering, 8(2), 025015 | [DOI](https://doi.org/10.1088/1741-2560/8/2/025015) | Original study; PubMed abstract | 32 targets, shifted codes, CCA, 5-person online ITR; full timing not verified |
 | (Wei et al., 2016, PLoS One) | Q. Wei; S. Feng; Z. Lu. 2016. Stimulus Specificity of Brain-Computer Interfaces Based on Code Modulation Visual Evoked Potentials | PLOS ONE, 11(5), e0156416 | [DOI](https://doi.org/10.1371/journal.pone.0156416) | Original study; relevant full-text sections | Table 1, Methods 2–4, Results; stimulus parameters, cyclic-shift templates, offline limitations |

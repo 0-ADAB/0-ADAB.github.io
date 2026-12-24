@@ -276,9 +276,9 @@ WISCI II 反映步行所需辅助器具和协助程度，不是百分比。6 到
 
 脊髓硬膜外电刺激、REW-MSLM、感觉运动神经可塑性：相关主题，尚未确认对应知识库节点，不生成未验证双链。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Lorach et al., 2023, Nature) | Lorach H, Galvez A, Spagnolo V et al. Walking naturally after spinal cord injury using a brain–spine interface. | Nature 618, 126–133 (2023) | [10.1038/s41586-023-06094-5](https://doi.org/10.1038/s41586-023-06094-5)；[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10232367/) | 人体原始研究；开放正文、Methods、图注 | 系统核心证据，Fig. 1–4、Extended Data Fig. 1、3、6、7、Adverse events；单例，未独立复现 |
 | (Human Research Switzerland, 无日期, STIMO-BSI) | Human Research Switzerland. Brain-controlled spinal cord stimulation in patients with spinal cord injury. | 瑞士官方研究门户 | [研究门户](https://www.humanforschung-schweiz.ch/en/trial-search/study-detail/55288/translate/en/?cHash=512b0cc0d502502270dabe2d1103a88f)；[NCT04632290](https://clinicaltrials.gov/study/NCT04632290) | 官方登记门户；检索摘要 | 研究登记身份；未复核最新完整原始记录 |

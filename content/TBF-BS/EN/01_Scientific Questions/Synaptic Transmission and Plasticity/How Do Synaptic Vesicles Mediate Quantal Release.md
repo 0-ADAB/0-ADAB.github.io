@@ -187,11 +187,11 @@ These formulas are experimental statistical models, not claims that every biolog
 - **Upstream mechanism candidates:** synaptic vesicle, vesicle loading, active zone, Ca²⁺ channel, Ca²⁺ nanodomain, SNARE complex, Synaptotagmin, Complexin, Munc13, Munc18, RIM protein.
 - **Measurement and reasoning candidates:** miniature postsynaptic current, quantal analysis, release probability, readily releasable pool (RRP), presynaptic Ca²⁺ uncaging, live-cell fluorescent vesicle tracing, ultrafast cryo-electron microscopy, cryo-electron tomography, fluorescent transmitter sensor.
 
-## References
+## 关键文献与资料
 
 **Citation rules:** the main text uses the `(author et al., year, journal abbreviation)` format; two-author papers retain both surnames, and multiple papers are joined with semicolons. The table below is arranged in approximate chronological order grouped by research history and mechanism; authors and full paper titles, journal volume/pages, and DOIs are all listed, while **original experiment/review/research boundary** is indicated, so that a single new result is not passed off as consensus.
 
-| In-text citation | Authors and full paper title | Journal information | DOI/permanent link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Fatt & Katz, 1952, J Physiol) | Fatt P; Katz B. _Spontaneous subthreshold activity at motor nerve endings_ | J Physiol 117:109–128 (1952) | [DOI](https://doi.org/10.1113/jphysiol.1952.sp004735) | Original electrophysiology | early discovery of miniature end-plate potentials; miniature events do not directly show fused vesicles |
 | (del Castillo & Katz, 1954, J Physiol) | del Castillo J; Katz B. _Quantal components of the end-plate potential_ | J Physiol 124:560–573 (1954) | [DOI](https://doi.org/10.1113/jphysiol.1954.sp005129) | Original statistics/electrophysiology | statistical basis for quantal transmitter release; fitting assumptions must match electrophysiological recording conditions |

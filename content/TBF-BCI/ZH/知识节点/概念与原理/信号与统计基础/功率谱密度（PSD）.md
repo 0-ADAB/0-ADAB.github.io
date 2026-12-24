@@ -227,9 +227,9 @@ Keil 等针对频域与时频域分析给出的报告指南也指出，已发表
 
 以下主题与本页直接相关，但知识库中目前仅有空模板或尚未建设，列为待建设：[[TBF-BCI/ZH/知识节点/概念与原理/信号与统计基础/信噪比（SNR）|信噪比（SNR）]]、[[TBF-BCI/ZH/知识节点/概念与原理/信号与统计基础/信号平稳性与非平稳性|信号平稳性与非平稳性]]、事件相关去同步／同步（ERD/ERS）、相干性与相位同步、交叉谱、频谱参数化（1/f 与峰值拟合）、多窗谱估计的实现。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Schuster, 1898, Terr Magn) | Schuster A. On the investigation of hidden periodicities with application to a supposed 26 day period of meteorological phenomena. | Terrestrial Magnetism. 1898;3(1):13-41. | https://doi.org/10.1029/TM003i001p00013 | 原始理论文献 | Crossref 元数据核验。支持：周期图方法的历史来源。限制：不含现代偏差—方差分析，本页仅用于方法溯源。 |
 | (Wiener, 1930, Acta Math) | Wiener N. Generalized harmonic analysis. | Acta Mathematica. 1930;55:117-258. | https://doi.org/10.1007/BF02546511 | 原始理论文献 | Crossref 元数据核验。支持：广义调和分析框架，PSD 与自相关关系的理论来源之一。限制：数学文献，不涉及有限样本估计。 |

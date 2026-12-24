@@ -257,9 +257,9 @@ These events are not a complete hardware-revision record. Verifiable entry point
 
 This round did not obtain production-grade device design files, raw human neural recordings, complete decoder code, or clinical performance-evaluation data, and did not independently reproduce experiments. The Argo and microwire papers are not complete reproduction protocols for the current clinical Connexus.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Obaid et al., 2020, Sci Adv) | Obaid A et al. Massively parallel microwire arrays integrated with CMOS chips for neural recording. | Sci Adv 6(12), eaay2789 | [10.1126/sciadv.aay2789](https://doi.org/10.1126/sciadv.aay2789) | original technology research; public full-text search excerpt | microwire and CMOS integration; not clinical Connexus performance |
 | (Sahasrabuddhe et al., 2021, J Neural Eng) | Sahasrabuddhe K et al. The Argo: a high channel count recording system for neural recording in vivo. | J Neural Eng 18(1), 015002 | [10.1088/1741-2552/abd0ce](https://doi.org/10.1088/1741-2552/abd0ce); [PubMed](https://pubmed.ncbi.nlm.nih.gov/33624614/) | original engineering and animal study; abstract, figure captions | Argo capacity, sampling rate, and animal recordings; interest disclosure |

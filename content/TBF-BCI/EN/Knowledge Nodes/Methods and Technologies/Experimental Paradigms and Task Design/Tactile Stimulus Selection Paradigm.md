@@ -1,12 +1,14 @@
 ---
 publish: true
-aliases:
-  - Tactile stimulus selection paradigm
-  - Vibrotactile stimulus selection paradigm (vibrotactile implementation)
-  - Tactile selection paradigm
+type: method
 title: Tactile Stimulus Selection Paradigm
 description: By delivering tactile stimulation at different body locations or with different temporal structures, attention-related somatosensory evoked EEG responses are used to identify candidate targets, supporting assistive communication and discrete control.
-created: 2026-12-19T06:26:14.944Z
+aliases:
+- Tactile stimulus selection paradigm
+- Vibrotactile stimulus selection paradigm (vibrotactile implementation)
+- Tactile selection paradigm
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Tactile Stimulus Selection Paradigm
@@ -169,7 +171,7 @@ Experiment 2 involved another group of 11 healthy participants and six stimulato
 | Mechanical output | Carrier frequency, actual displacement/acceleration, contact area, envelope | Perception and mechanical propagation |
 | Timing | Onset, offset, SOA, target interval, repetitions per round | Response overlap, adaptation, and selection speed |
 | EEG | Channels, reference, sampling rate, filtering, synchronization | Signal quality, spatial and temporal information |
-| Model | Feature window, classifier, calibration, accumulation, stopping | Reliability and latency |
+| Model | Feature window, classifier, calibration, accumulation, stopping | [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability\|Reliability]] and latency |
 | Interaction | Command mapping, feedback, confirmation, and idle state | Real-world usability and safety |
 
 The rated output of a motor does not equal its output at skin contact; nominal frequency should not replace measured timing and intensity. Spatial distances between tactile locations are also not directly transferable perceptual discrimination thresholds.
@@ -267,12 +269,12 @@ Reproduction entry points: the full-text links and Methods sections of the above
 
 Related topics (existing file names and bidirectional links to be checked): P300 stimulus selection paradigm, auditory stimulus selection paradigm, somatosensory evoked potentials, steady-state somatosensory evoked potentials, tactile stimulator, selective attention, stepwise linear discriminant analysis, assistive communication.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institutions, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Brouwer & van Erp, 2010, Front Neurosci) | A.-M. Brouwer; J. B. F. van Erp. 2010. A tactile P300 brain-computer interface | Frontiers in Neuroscience 4, 19 | [DOI](https://doi.org/10.3389/fnins.2010.00019) | Original research; relevant full-text sections | Experiments 1–3, Table 1; number of locations, stimulators, SOA, SWLDA; does not provide universally optimal parameters |
 | (Müller-Putz et al., 2006, IEEE Trans Neural Syst Rehabil Eng) | G. R. Müller-Putz; R. Scherer; C. Neuper; G. Pfurtscheller. 2006. Steady-state somatosensory evoked potentials: suitable brain signals for brain-computer interfaces? | IEEE Transactions on Neural Systems and Rehabilitation Engineering 14(1), 30–37 | [DOI](https://doi.org/10.1109/TNSRE.2005.863842) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/16562629/) | Original research; abstract | SSSEP with both index fingers; 2 of 4 participants reached 70–80%; complete parameters not verified |
-| (Guger et al., 2017, Front Neurosci) | C. Guger; R. Spataro; B. Z. Allison; A. Heilinger; R. Ortner; W. Cho; V. La Bella. 2017. Complete Locked-in and Locked-in Patients: Command Following Assessment and Communication with Vibro-Tactile P300 and Motor Imagery Brain-Computer Interface Tools | Frontiers in Neuroscience 11, 251 | [DOI](https://doi.org/10.3389/fnins.2017.00251) · [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC5418541/) | Original clinical feasibility study; abstract and relevant full-text passages | VT2/VT3, 12 ALS patients, communication duration and selection testing; small sample rather than long-term efficacy |
+| (Guger et al., 2017, Front Neurosci) | C. Guger; R. Spataro; B. Z. Allison; A. Heilinger; R. Ortner; W. Cho; V. La Bella. 2017. Complete Locked-in and Locked-in Patients: Command Following Assessment and Communication with Vibro-Tactile P300 and [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Imagery\|Motor Imagery]] Brain-Computer Interface Tools | Frontiers in Neuroscience 11, 251 | [DOI](https://doi.org/10.3389/fnins.2017.00251) · [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC5418541/) | Original clinical feasibility study; abstract and relevant full-text passages | VT2/VT3, 12 ALS patients, communication duration and selection testing; small sample rather than long-term efficacy |
 | (Kaufmann et al., 2014, J Neuroeng Rehabil) | T. Kaufmann et al. 2014. Toward brain-computer interface based wheelchair control utilizing tactually-evoked event-related potentials | Journal of NeuroEngineering and Rehabilitation 11, 7 | [DOI](https://doi.org/10.1186/1743-0003-11-7) · [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC3898245/) | Original system study; relevant descriptions in the main text | Experimental wheelchair-control use; draws no conclusions on safety or long-term independent use |
 | (Heilinger et al., 2018, Front Neurosci) | A. Heilinger; R. Ortner; V. La Bella; Z. R. Lugo; C. Chatelle; S. Laureys; R. Spataro; C. Guger. 2018. Performance Differences Using a Vibro-Tactile P300 BCI in LIS-Patients Diagnosed With Stroke and ALS | Frontiers in Neuroscience 12, 514 | [DOI](https://doi.org/10.3389/fnins.2018.00514) · [2021 erratum](https://doi.org/10.3389/fnins.2020.637905) | Retrospective original study; relevant full-text sections and erratum | Methods, Results; classification differences by etiology and communication failure in the stroke group; sample overlap and inconsistent denominators, avoid extrapolation |

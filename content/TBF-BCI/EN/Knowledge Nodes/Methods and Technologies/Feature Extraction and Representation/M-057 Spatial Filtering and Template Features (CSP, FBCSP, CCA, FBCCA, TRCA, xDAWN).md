@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Spatial Filtering and Template Features (CSP/FBCSP/CCA/FBCCA/TRCA/xDAWN)
+type: method
+title: "Spatial Filtering and Template Features (CSP/FBCSP/CCA/FBCCA/TRCA/xDAWN)"
 description: "Six methods that project multichannel EEG onto a few discriminative directions: CSP and FBCSP for motor imagery, CCA and FBCCA for SSVEP, TRCA for task-related components, and xDAWN for evoked-response enhancement; all share one logic of 'defining projections by class structure'."
-created: 2026-12-19T06:26:15.045Z
+aliases: []
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Spatial Filtering and Template Features (CSP/FBCSP/CCA/FBCCA/TRCA/xDAWN)
@@ -151,7 +154,7 @@ The most typical use is the P300 speller, in which xDAWN was proposed and valida
 
 The first limitation is the requirement for precise stimulus timing: templates are built by time-locked averaging, so trigger delays, screen refresh, and timestamp offsets systematically shift the template. Second is sensitivity to latency jitter: inter-subject and inter-trial latency differences blur the averaged template; adding fixed delays of -55 to 55 ms and random jitter of 0 to 55 ms to test data caused marked performance drops for both (Barachant & Congedo, 2014, arXiv). Template quality improves with more trials; with few trials $\hat{P}$ is noisy. As with CSP, the covariance has dimension $C\times C$; when the number of channels approaches or exceeds the number of samples per trial, the matrix is ill-conditioned and requires dimensionality reduction or regularization (Barachant & Congedo, 2014, arXiv). In addition, the method works only for stimulus-locked components, not for non-time-locked components such as induced oscillations; multiclass use requires estimating a filter bank per class and concatenating them, with parameter count growing linearly with the number of classes (pyRiemann developers, 2026, pyRiemann Docs).
 
-## References
+## 关键文献与资料
 
 | Section | Main-text citation | Authors/institution, year, and title | Journal/publication details | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

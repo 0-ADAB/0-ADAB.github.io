@@ -192,9 +192,9 @@ Conventional SQUID-MEG is non-invasive magnetic-field recording and does not req
 
 NIH MEG Core's public safety specification supports attention to training, environmental ventilation, and oxygen monitoring for liquid-helium use. This specification is a facility-specific safety-management document, not a general product-certification standard for all SQUID-MEG equipment. This node did not verify current safety certification, failure rates, or maintenance life of specific commercial models, and therefore provides no general numerical limits or safety guarantees.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Bonavolontà et al., 2025, Sensors) | Carmela Bonavolontà, Antonio Vettoliere, Pierpaolo Sorrentino, Carmine Granata. Superconducting Quantum Magnetometers for Brain Investigations | Sensors, 25(15), 4625 | [DOI](https://doi.org/10.3390/s25154625) | Specialized review; publisher text verified | Sections 2, 4; SQUID principles, feedback, flux transformation, system structure, and limits; not proof of specific product specs. |
 | (Brookes et al., 2022, Trends Neurosci.) | Matthew J. Brookes et al. [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Magnetoencephalography\|Magnetoencephalography]] with optically pumped magnetometers (OPM-MEG): the next generation of functional neuroimaging | Trends in Neurosciences, 45(8), 621–634 | [DOI](https://doi.org/10.1016/j.tins.2022.05.008) · [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC10465236/) | Specialized review; text verified | Introduction and technical-advantage sections; signals, insulation, and motion limits of conventional cryogenic SQUID; OPM development expectations not treated as universally achieved. |

@@ -241,9 +241,9 @@ A January 2026 announcement described a future development direction of increasi
 
 This round did not obtain the current complete N1 device design files, raw clinical neural recordings, complete decoding software, and training data, and did not actually reproduce experiments. The 2019 paper and manufacturer demonstration materials are insufficient to independently reconstruct the human N1. Subsequent hardware serial numbers and software revisions were not fully verified, so a unified version table is not constructed here.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Musk & Neuralink, 2019, J Med Internet Res) | Musk E, Neuralink. An Integrated Brain-Machine Interface Platform With Thousands of Channels. | J Med Internet Res 2019;21(10):e16194 | [10.2196/16194](https://doi.org/10.2196/16194) | early original technical paper; relevant sections of the main text | Table 2, Electrophysiology: development system and animal experiments; not clinical N1 specifications. Note e16321 is a commentary record, not this paper's DOI |
 | (Neuralink, 2024, PRIME progress) | Neuralink. PRIME Study Progress Update. | official clinical progress | [original](https://neuralink.com/updates/prime-study-progress-update/) | formal manufacturer disclosure; main text | 1,024 electrodes, 64 threads, N1/R1/charger/software, human research launch and first implant; not a complete clinical report |

@@ -1,13 +1,15 @@
 ---
 publish: true
-aliases:
-  - c-VEP
-  - cVEP
-  - Code-modulated visual evoked potential
-  - 码调制视觉诱发电位
+type: signal
 title: 码调制视觉诱发反应（c-VEP 信号）
 description: 解释编码视觉刺激、序列相关性、重卷积响应模型、时序同步及模板解码与个体差异的 BCI 证据。
-created: 2026-12-18T14:40:54.634Z
+aliases:
+- c-VEP
+- cVEP
+- Code-modulated visual evoked potential
+- 码调制视觉诱发电位
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # 码调制视觉诱发反应（c-VEP 信号）
@@ -203,9 +205,9 @@ Thielen 等 2021 年进一步比较全部类别训练、部分数据、单类别
 
 (Norcia et al., 2015, J Vis; Martínez-Cagigal et al., 2021, J Neural Eng; Thielen, 2025, Biomed Phys Eng Express; Epilepsy Foundation Working Group, 2026, Epilepsia)
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Norcia et al., 2015, J Vis | Norcia、Appelbaum、Ales、Cottereau、Rossion（2015）. The steady-state visual evoked potential in vision research: A review. | J Vis 15(6):4 | https://doi.org/10.1167/15.6.4 | 综述 | 期刊图示文字、摘要及正文索引摘录；频域、相位、谐波和周期刺激；PMC 打开时遇验证限制。 |
 | Martínez-Cagigal et al., 2021, J Neural Eng | Martínez-Cagigal 等（2021）. Brain-computer interfaces based on code-modulated visual evoked potentials (c-VEP): a literature review. | J Neural Eng 18(6) | https://doi.org/10.1088/1741-2552/ac38cf | 系统性文献综述 | PubMed 完整摘要；70 项纳入研究、编码及识别技术范围；未逐项检查所有纳入研究。 |

@@ -186,9 +186,9 @@ Thus, the conclusion this section can offer is limited: single-case evidence has
 - [[TBF-BCI/EN/Knowledge Nodes/Application Scenarios/Rehabilitation and Functional Recovery/BCI-Combined FES Rehabilitation Training|BCI-Combined FES Rehabilitation Training]]: A concrete implementation of a replacement pathway used as a vehicle for restoration training.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Clinical and Rehabilitation Foundations/Augmentative and Alternative Communication (AAC)|Augmentative and Alternative Communication (AAC)]]: The relationship and boundary between communication-oriented replacement technologies and BCI.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/permanent link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Millán et al., 2010, Front Neurosci) | Millán JdR, Rupp R, Müller-Putz GR, et al., 2010. Combining brain–computer interfaces and assistive technologies: state-of-the-art and challenges | Front Neurosci 4:161 | 10.3389/fnins.2010.00161 | Review/position paper | Abstract-level verification: supports a framework classifying BCI applications into communication and control, motor replacement, entertainment, and motor restoration; full text not obtained, and specific criteria for each category were not checked item by item. |
 | (Levin et al., 2009, Neurorehabil Neural Repair) | Levin MF, Kleim JA, Wolf SL, 2009. What do motor "recovery" and "compensation" mean in patients following stroke? | Neurorehabil Neural Repair 23(4):313–319 | 10.1177/1545968308328727 | Viewpoint/conceptual definition paper | Abstract-level verification: supports inconsistent use of recovery and compensation terminology and the need to define them at the neuronal, motor performance, and functional activity levels within the ICF framework; measurement methods for any given level cannot be inferred from it. |

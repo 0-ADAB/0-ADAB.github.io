@@ -213,13 +213,13 @@ Control bases are mainly found in (Pesaran et al., 2018, Nat Neurosci; Schomburg
 | [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Coherence\|Coherence]] / Phase–amplitude coupling / Volume conduction | Data analysis and causal-inference boundaries | Check whether it belongs to the methods axis or the evidence axis |
 | Deep brain stimulation / Adaptive DBS | LFP closed-loop feedback applications | Establish verified links with clinical translation nodes |
 
-## References
+## 关键文献与资料
 
 The table below is grouped as **biophysical and measurement foundations → signal processing and statistics → neural circuit original experiments → cross-method and clinical applications**. The main text uses the English citation form "(author, year, journal abbreviation)", e.g. `(Buzsáki et al., 2012, Nat Rev Neurosci)`; two authors retain both surnames. DOI permanent links are given preferentially.
 
 ### A. Biophysical foundations, signal sources, and spatial interpretation
 
-| In-text citation | Authors, year, and title | Journal, volume/pages | DOI/permanent link | Material type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Buzsáki et al., 2012, Nat Rev Neurosci) | Buzsáki G, Anastassiou CA, Koch C (2012). The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes. | Nat Rev Neurosci 13:407–420 | [DOI](https://doi.org/10.1038/nrn3241) | Theoretical review | Organizes transmembrane currents, geometric configurations, and synchrony; does not support equating LFP with a single synaptic process. |
 | (Einevoll et al., 2013, Nat Rev Neurosci) | Einevoll GT, Kayser C, Logothetis NK, Panzeri S (2013). Modelling and analysis of local field potentials for studying the function of cortical circuits. | Nat Rev Neurosci 14:770–785 | [DOI](https://doi.org/10.1038/nrn3599) | Methods and models review | Summarizes forward models, signal analysis, and circuit interpretation; inference depends on model parameters. |

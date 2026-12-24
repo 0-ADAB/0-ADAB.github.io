@@ -102,6 +102,6 @@ The following groups are candidate dependencies designated by the master bluepri
 
 Further reading directions: R-02 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Generation of Neural Electrical Activity and Multi-Scale Recording|Generation of Neural Electrical Activity and Multi-Scale Recording]]; R-09 S2 Review of BCI Acquisition and Hardware Systems; R-17 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Implanted and Endovascular BCI Technology Systems|Implanted and Endovascular BCI Technology Systems]]; R-18 MEG, fNIRS, fMRI and fUS BCIs; D-02 Comparison of Electrical, Magnetic, Optical, Blood-Flow and Ultrasound Acquisition Technologies. Formal bidirectional links will be built after node existence and review status are confirmed.
 
-## References
+## 关键文献与资料
 
 Editorial basis: R-06 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; _BCI Knowledge Curation Construction Agent Prompt v1.0_. The above files serve only to determine scope and structure. Original sources for physical mechanisms, material properties, or device verification have not been obtained, so no scientific citations or literature table are generated for now.

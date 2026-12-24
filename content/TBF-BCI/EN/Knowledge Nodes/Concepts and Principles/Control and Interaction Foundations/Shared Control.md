@@ -1,16 +1,16 @@
 ---
 publish: true
-aliases:
-  - shared control
-  - shared autonomy
-title: Shared Control
-description: The mechanism by which humans and automation share and arbitrate control authority within the same task, and the evaluation criteria for reporting machine contributions separately from neural decoding accuracy.
-created: 2026-12-18T17:28:03.919Z
+type: concept
+title: "Shared Control"
+description: "The mechanism by which humans and automation share and arbitrate control authority within the same task, and the evaluation criteria for reporting machine contributions separately from neural decoding accuracy."
+aliases: ["shared control", "shared autonomy"]
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Shared Control
 
-> **One-sentence definition:** Shared control (shared control) refers to a mode of human-machine collaboration in which the user and an automated system simultaneously contribute control signals during the continuous execution of the same task and combine them into the final action according to established arbitration rules. Its preconditions are that the two parties' objectives can be decomposed into complementary parts and that the system can obtain information online about the user's intentions or state (Parasuraman et al., 2000, IEEE Trans Syst Man Cybern A) (Dragan & Srinivasa, 2013, Int J Robot Res).
+> **One-sentence definition:** Shared control (shared control) refers to a mode of human-machine collaboration in which the user and an automated system simultaneously contribute control signals during the continuous execution of the same task and combine them into the final action according to established arbitration rules. Its preconditions are that the two parties' objectives can be decomposed into complementary parts and that the system can obtain information online about the user's intentions or state (Parasuraman et al., 2000, IEEE Trans Syst Man Cybern A; Dragan & Srinivasa, 2013, Int J Robot Res).
 
 ## Quick Understanding
 
@@ -56,14 +56,14 @@ The authority spectrum is a conceptual rather than an empirically measured scale
 
 ### The Type of Feedback Determines the Distance Between "Controllable" and "Comfortable to Use"
 
-Without stable sensory feedback, users often need to keep watching the prosthesis to correct grip force and object position. Peripheral nerve stimulation, cutaneous stimulation, microstimulation of the somatosensory cortex, and surgical interfaces that allow joint state to influence remaining muscle proprioception all provide different feedback pathways; the perceived position, intensity, naturalness, and temporal stability are not equivalent (Tan et al., 2014, Sci Transl Med) (Valle et al., 2018, Neuron) (Marasco et al., 2021, Sci Robot).
+Without stable sensory feedback, users often need to keep watching the prosthesis to correct grip force and object position. Peripheral nerve stimulation, cutaneous stimulation, microstimulation of the somatosensory cortex, and surgical interfaces that allow joint state to influence remaining muscle proprioception all provide different feedback pathways; the perceived position, intensity, naturalness, and temporal stability are not equivalent (Tan et al., 2014, Sci Transl Med; Valle et al., 2018, Neuron) (Marasco et al., 2021, Sci Robot).
 
-- **Artificial touch:** Through contact sensors → stimulation encoding → nerve/skin stimulation, this allows the user to distinguish contact or regulate grip force; it is highly sensitive to encoding method, perceived location, and safe intensity (Raspopovic et al., 2014, Sci Transl Med) (George et al., 2019, Sci Robot).
+- **Artificial touch:** Through contact sensors → stimulation encoding → nerve/skin stimulation, this allows the user to distinguish contact or regulate grip force; it is highly sensitive to encoding method, perceived location, and safe intensity (Raspopovic et al., 2014, Sci Transl Med; George et al., 2019, Sci Robot).
 - **Position sense/kinesthesia:** Joint-position feedback is not the same as touch. Small-sample studies show that the two can be delivered simultaneously through an implanted peripheral interface, but the position-discrimination tasks in these experiments should not be equated with full proprioceptive restoration (D'Anna et al., 2019, Sci Robot).
 
 ### Establishing Decoding and Safety Control
 
-**Establish decoding and safety control.** Collect labeled action intentions and signals, and carry out calibration, model training, and in-the-loop adaptation; set hardware and software safeguards against false triggers, latency, persistent grasping, excessive contact force, and unintended movement. Experiment-grade high-dimensional control does not guarantee the same reliability in the home environment (Wodlinger et al., 2015, J Neural Eng) (Trout et al., 2025, Nat Commun).
+**Establish decoding and safety control.** Collect labeled action intentions and signals, and carry out calibration, model training, and in-the-loop adaptation; set hardware and software safeguards against false triggers, latency, persistent grasping, excessive contact force, and unintended movement. Experiment-grade high-dimensional control does not guarantee the same reliability in the home environment (Wodlinger et al., 2015, J Neural Eng; Trout et al., 2025, Nat Commun).
 
 > Source: Excerpted from the Brain Science Forest page `05_应用与转化轴/神经工程/神经假肢控制.md` (incorporated in phase two on 2026-12-07; blueprint item C-078; assessment: partially similar)
 
@@ -96,9 +96,9 @@ In particular, **neural decoding and machine shared autonomy must be separated i
 
 (The original evidence on closed loops and shared autonomy in motor BCI is in `运动脑机接口_已交付`; it has been created and carries a suffix in its filename, so no link is created for now.)
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Parasuraman et al., 2000, IEEE Trans Syst Man Cybern A) | Parasuraman R, Sheridan T, Wickens C, 2000, A model for types and levels of human interaction with automation | IEEE Trans Syst Man Cybern A, 30(3): 286–297 | 10.1109/3468.844354 | Journal article · conceptual framework (verification limited to abstract) | Supports: automation can be applied to four types of functions, each ranging along a continuum from fully manual to fully automatic. Limitation: the framework originated in aviation and process control and has not been validated in BCI. |
 | (Dragan & Srinivasa, 2013, Int J Robot Res) | Dragan AD, Srinivasa SS, 2013, A policy-blending formalism for shared control | Int J Robot Res, 32(7): 790–805 | 10.1177/0278364913490324 | Journal article · formalization and user study (verification limited to abstract) | Supports: policy blending consists of two components, intention prediction and arbitration, and arbitration should be contextualized according to both parties' confidence. Limitation: robotic manipulation tasks, not neural-signal input. |

@@ -128,9 +128,9 @@ Offline averaged responses aligned to cues are a physiological representation; o
 
 (Pfurtscheller & Lopes da Silva, 1999, Clin Neurophysiol; Neuper et al., 2006, Prog Brain Res; Wolpaw & McFarland, 2004, PNAS)
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/Institutions, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Pfurtscheller & Lopes da Silva, 1999, Clin Neurophysiol | Pfurtscheller & Lopes da Silva (1999). Event-related EEG/MEG synchronization and desynchronization: basic principles. | Clin Neurophysiol 110:1842–1857 | https://doi.org/10.1016/S1388-2457(99)00141-8 | Review | Definitions, computations, and physiological boundaries; abstract and relevant published content. |
 | Pfurtscheller & Aranibar, 1977, Electroencephalogr Clin Neurophysiol | Pfurtscheller & Aranibar (1977). Event-related cortical desynchronization detected by power measurements of scalp EEG. | Electroencephalogr Clin Neurophysiol 42:817–826 | https://pubmed.ncbi.nlm.nih.gov/67933/ | Original research | Scalp EEG power method; title, bibliographic record, and abstract access point. |

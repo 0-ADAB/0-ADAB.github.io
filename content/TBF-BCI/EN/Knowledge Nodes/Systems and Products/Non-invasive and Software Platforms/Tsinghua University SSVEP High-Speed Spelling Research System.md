@@ -186,11 +186,11 @@ For reproduction, it is advisable to record the display model, refresh rate and 
 
 In this round no data were downloaded, no flickering stimulation was actually generated, no decoding program was run, and no experiment was reproduced; no complete historical prototype source code or individual model parameters were obtained.
 
-## References
+## 关键文献与资料
 
 Verification date: 2026-12-07. The formal publication year and the online publication year of a paper may differ; original research, data descriptions, and archive metadata each support the corresponding facts.
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Chen et al., 2015, PNAS) | Chen X, Wang Y, Nakanishi M, Gao X, Jung TP, Gao S. High-speed spelling with a noninvasive brain-computer interface | PNAS, 112(44), E6058–E6067, 2015 | [DOI](https://doi.org/10.1073/pnas.1508080112); [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4640776/) | Original human study; abstract and results sections, Table 2 | 40-target JFPM, peak ITR, uncued task and error correction; full-text re-access restricted, hardware parameters not comprehensively re-verified |
 | (Nakanishi et al., 2018, IEEE Trans Biomed Eng) | Nakanishi M, Wang Y, Chen X, Wang YT, Gao X, Jung TP. Enhancing Detection of SSVEPs for a High-Speed Brain Speller Using Task-Related Component Analysis | IEEE Transactions on Biomedical Engineering, 65(1), 104–112; published online 2017, formally published 2018 | [DOI](https://doi.org/10.1109/TBME.2017.2694818); [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5783827/) | Original human experiment; methods, results, and Table I–II | TRCA, online calibration, stimulation timing and performance; short-term task in healthy adults, not long-term patient validation |

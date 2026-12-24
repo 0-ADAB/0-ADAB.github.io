@@ -1,11 +1,13 @@
 ---
 publish: true
-aliases:
-  - P300-based stimulus selection paradigm
-  - P300-based BCI selection paradigm
+type: method
 title: P300 Stimulus Selection Paradigm
 description: Infers the candidate item a user attends to by arranging target and non-target stimuli and detecting target-related event-related EEG responses, enabling discrete selection, spelling, and command entry.
-created: 2026-12-18T18:32:29.393Z
+aliases:
+- P300-based stimulus selection paradigm
+- P300-based BCI selection paradigm
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # P300 Stimulus Selection Paradigm
@@ -226,11 +228,11 @@ Current evidence cannot determine an optimal SOA, number of repetitions, or elec
 
 Related topics (existing knowledge-base filenames and double links to be verified): P300 event-related potential, oddball paradigm, event-related potential classification, stepwise linear discriminant analysis, information transfer rate, steady-state visually evoked potential paradigm.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
-| (Farwell & Donchin, 1988, Electroencephalogr Clin Neurophysiol) | L. A. Farwell; E. Donchin. 1988. Talking off the top of your head: toward a mental prosthesis utilizing event-related brain potentials | Electroencephalography and Clinical Neurophysiology, 70(6), 510–523 | [DOI](https://doi.org/10.1016/0013-4694\(88\)90149-6) · [Institutional archive](https://digitalcommons.usf.edu/psy_facpub/293/) | Foundational original research; archive abstract and subsequent original research descriptions of the design verified | P300 matrix communication principle; unverified detailed performance parameters not used |
+| (Farwell & Donchin, 1988, Electroencephalogr Clin Neurophysiol) | L. A. Farwell; E. Donchin. 1988. Talking off the top of your head: toward a mental prosthesis utilizing event-related brain potentials | [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography\|Electroencephalography]] and Clinical Neurophysiology, 70(6), 510–523 | [DOI](https://doi.org/10.1016/0013-4694\(88\)90149-6) · [Institutional archive](https://digitalcommons.usf.edu/psy_facpub/293/) | Foundational original research; archive abstract and subsequent original research descriptions of the design verified | P300 matrix communication principle; unverified detailed performance parameters not used |
 | (Polich, 2007, Clin Neurophysiol) | J. Polich. 2007. Updating P300: An Integrative Theory of P3a and P3b | Clinical Neurophysiology, 118(10), 2128–2148 | [DOI](https://doi.org/10.1016/j.clinph.2007.04.019) | Theoretical review; available abstract/text excerpts verified | P3a/P3b and latency and amplitude variability; neural source localization not developed |
 | (Townsend et al., 2010, Clin Neurophysiol) | G. Townsend et al. 2010. A novel P300-based brain-computer interface stimulus presentation paradigm: moving beyond rows and columns | Clinical Neurophysiology, 121(7), 1109–1120 | [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC2879474/) | Original controlled study; relevant full-text sections verified | Figure 1, Sections 2.3–2.5, Table 1, Section 3.2; encoding, parameters, online performance, and error-correction metrics |
 | (Brunner et al., 2010, J Neural Eng) | P. Brunner et al. 2010. Does the 'P300' speller depend on eye gaze? | Journal of Neural Engineering, 7(5), 056013 | [DOI](https://doi.org/10.1088/1741-2560/7/5/056013) | Original research; abstract and available text excerpts verified | Comparison of gaze conditions in 17 people; eye-movement dependence of the traditional visual matrix |

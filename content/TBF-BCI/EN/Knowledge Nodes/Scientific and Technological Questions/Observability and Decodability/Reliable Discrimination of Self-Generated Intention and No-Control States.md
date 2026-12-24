@@ -1,8 +1,11 @@
 ---
 publish: true
-title: How Can Self-Generated Intention and No-Control States Be Reliably Distinguished?
-description: Organizing experimental and engineering evidence for voluntary initiation and no-control-state detection in asynchronous brain–computer interfaces, clarifying the evaluation basis for intention labels, continuous detection, output rejection, false triggers and missed detections, and the inference boundaries of non-target activity and long-term use.
-created: 2026-12-19T06:26:15.747Z
+type: question
+title: "How Can Self-Generated Intention and No-Control States Be Reliably Distinguished?"
+description: "Organizing experimental and engineering evidence for voluntary initiation and no-control-state detection in asynchronous brain–computer interfaces, clarifying the evaluation basis for intention labels, continuous detection, output rejection, false triggers and missed detections, and the inference boundaries of non-target activity and long-term use."
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # How Can Self-Generated Intention and No-Control States Be Reliably Distinguished?
@@ -423,11 +426,11 @@ Based on the evidence verified in this node, the following questions cannot yet 
 
 The above are the answer boundaries of the materials included in this node, not a statement that the field lacks research on these topics. Unsupervised long-term deployment, all mixed-control strategies, dedicated stop-intention decoding, and medical-device risk-management standards were not specifically verified, and no judgment is made here about the feasibility of these research directions.
 
-## References
+## 关键文献与资料
 
 Verification date: 2026-12-07. The table below records the sources and scope actually verified in this round; formal abstracts and text excerpts are not considered complete full-text review.
 
-| In-text citation | Author/body, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Mason & Birch, 2000, IEEE Trans Biomed Eng) | Mason SG, Birch GE. (2000). A brain-controlled switch for asynchronous control applications. | IEEE Transactions on Biomedical Engineering, 47(10), 1297–1307. | [DOI](https://doi.org/10.1109/10.871402); [PubMed](https://pubmed.ncbi.nlm.nih.gov/11059164/) | Original asynchronous brain-switch study | Formal abstract verified: 1–4 Hz features, offline detection and false-positive ranges; evaluation denominators and event rules not fully verified. |
 | (Fatourechi et al., 2008, J Neural Eng) | Fatourechi M, Ward RK, Birch GE. (2008). A self-paced brain-computer interface system with a low false positive rate. | Journal of Neural Engineering, 5(1), 9–23. | [DOI](https://doi.org/10.1088/1741-2560/5/1/002); [PubMed](https://pubmed.ncbi.nlm.nih.gov/18310807/) | Original multi-feature asynchronous detection study | Formal abstract verified: movement-related potentials, μ/β rhythms, multiple classifiers, 4 participants; detailed online parameters and false-trigger values not verified. |

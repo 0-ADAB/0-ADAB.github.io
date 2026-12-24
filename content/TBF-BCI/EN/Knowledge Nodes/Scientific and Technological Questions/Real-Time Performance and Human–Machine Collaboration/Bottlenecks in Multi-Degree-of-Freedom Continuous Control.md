@@ -1,10 +1,12 @@
 ---
 publish: true
+type: question
+title: "What Are the Bottlenecks in Continuous Multi-Degree-of-Freedom Control?"
+description: "Distinguishes output degrees of freedom from independent continuous control capability in brain–computer interfaces, and synthesizes the limitations and experimental evidence concerning neural representation, decoding and calibration, learning, sensory feedback, and long-term stability in multi-degree-of-freedom motor control."
 aliases:
-  - What limits continuous multi-degree-of-freedom control in BCIs?
-title: What Are the Bottlenecks in Continuous Multi-Degree-of-Freedom Control?
-description: Distinguishes output degrees of freedom from independent continuous control capability in brain–computer interfaces, and synthesizes the limitations and experimental evidence concerning neural representation, decoding and calibration, learning, sensory feedback, and long-term stability in multi-degree-of-freedom motor control.
-created: 2026-12-19T06:26:15.796Z
+  - "What limits continuous multi-degree-of-freedom control in BCIs?"
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # What Are the Bottlenecks in Continuous Multi-Degree-of-Freedom Control?
@@ -181,9 +183,9 @@ The following questions cannot yet be adequately answered by the evidence verifi
 
 - _How Does Closed-Loop Latency Affect Control Performance?_: Further discusses the relationships among time delay, decoding error, gain, and feedback correction. A delivered draft of that node has been obtained, so a plain-text citation is used for now.
 
-## References
+## 关键文献与资料
 
-| Main-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Collinger et al., 2013, Lancet) | Collinger JL, Wodlinger B, Downey JE, et al. 2013. High-performance neuroprosthetic control by an individual with tetraplegia. | Lancet, 381(9866), 557–564. | [DOI](https://doi.org/10.1016/S0140-6736\(12\)61816-9) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/23253623/) | Original human iBCI study | Verified bibliographic information, abstract, and PMC-indexed full text; supports seven-dimensional robotic-arm control and training conditions; single-person study. |
 | (Wodlinger et al., 2015, J Neural Eng) | Wodlinger B, Downey JE, Tyler-Kabara EC, Schwartz AB, Boninger ML, Collinger JL. 2015. Ten-dimensional anthropomorphic arm control in a human brain-machine interface: difficulties, solutions, and limitations. | Journal of Neural Engineering, 12(1), 016011; published online in 2014, cited as 2015 per the formal volume/issue. | [DOI](https://doi.org/10.1088/1741-2560/12/1/016011) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/25514320/) | Original human iBCI study | Verified structured abstract indexed by PubMed and the journal; supports ten-dimensional output, population tuning, and object calibration; did not obtain a full text that could be completely verified. |

@@ -1,15 +1,17 @@
 ---
 publish: true
-aliases:
-  - Electrocorticography grid electrode
-  - ECoG grid
-  - Subdural strip electrode
-  - Cortical grid and strip electrodes
-  - 硬膜下网格电极
-  - 皮层脑电条带
+type: hardware
 title: ECoG Grids and Strip Electrodes
 description: Grid and strip electrodes used for cortical surface EEG recording, clinical functional localization, and specific stimulation applications, covering anatomical location, contact geometry, signal interfaces, models and regulatory scope, human BCI evidence, and clinical risks.
-created: 2026-12-19T06:26:15.268Z
+aliases:
+- Electrocorticography grid electrode
+- ECoG grid
+- Subdural strip electrode
+- Cortical grid and strip electrodes
+- 硬膜下网格电极
+- 皮层脑电条带
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # ECoG Grids and Strip Electrodes
@@ -249,9 +251,9 @@ The K191186 technical summary lists performance validation such as electrical pa
 
 On January 25, 2020, the FDA made a 510(k) substantial equivalence decision for the subdural electrodes listed in Ad-Tech K191186, with a scope of temporary (less than 30 days) brain surface recording, monitoring, and specified stimulation. The indications on the 3rd PDF page, the contraindications and use comparison on the 8th page, and the technical characteristics on the 9th page were image-verified. This product family is not for continuous stimulation; it cannot serve as evidence for long-term therapeutic stimulation, home use, or long-term BCI indications. Current IFUs and independent long-term failure data for all specific models were not obtained; clinical use should follow the actual product label and professional requirements (FDA, 2020, K191186).
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Branco et al., 2023, Eur. J. Neurosci. | Mariana P. Branco et al. Nine decades of electrocorticography: A comparison between epidural and subdural recordings | European Journal of Neuroscience, 2023 | [DOI](https://doi.org/10.1111/ejn.15941) | Review; abstract and body excerpts | Epidural/subdural, conventional geometry, and high-density classification. |
 | Volkova et al., 2019, Front. Neuroinform. | Ksenia Volkova et al. Decoding Movement From Electrocorticographic Activity: A Review | Frontiers in Neuroinformatics 13, 74 | [DOI](https://doi.org/10.3389/fninf.2019.00074) | Review; body excerpts | ECoG geometry, recording, and motor BCI background. |

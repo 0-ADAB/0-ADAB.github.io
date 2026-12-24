@@ -276,7 +276,7 @@ The distinction from N2b is the most critical: MMN requires no attention, appear
 
 The distinction from P300/P3a lies in polarity and function: P3a appears after MMN and is related to novel stimuli and attentional orienting; in the same dataset the MMN at 180–230 ms and the P3a at 250–350 ms can be separated in both time and function (Herrera-Diaz et al., 2023, Front Neurol). There is also a mismatch positivity (mismatch positivity, MMP) of opposite polarity to MMN, reported to be related to particular types of stimulus change; the present search did not obtain a verifiable primary source on MMP, so it is mentioned here only as an opposite-polarity contrast, and its specific eliciting conditions remain to be verified.
 
-## References
+## 关键文献与资料
 
 | Section | In-text citation | Authors/institution, year, and title | Journal/publisher information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

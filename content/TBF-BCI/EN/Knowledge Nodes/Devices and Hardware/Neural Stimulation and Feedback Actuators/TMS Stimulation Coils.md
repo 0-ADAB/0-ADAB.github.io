@@ -1,12 +1,14 @@
 ---
 publish: true
-aliases:
-  - Transcranial magnetic stimulation coil
-  - TMS coil
-  - 经颅磁刺激线圈
+type: hardware
 title: TMS Stimulation Coils
 description: Pulsed coils for transcranial magnetic stimulation, tissue-induced electric fields, coil geometry and depth-focality tradeoffs, closed-loop interfaces, and safety limits.
-created: 2026-12-19T06:26:15.278Z
+aliases:
+- Transcranial magnetic stimulation coil
+- TMS coil
+- 经颅磁刺激线圈
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # TMS Stimulation Coils
@@ -178,9 +180,9 @@ Source: (Rossi et al., 2021, Clin. Neurophysiol.; Deng et al., 2013, Brain Stimu
 
 The Rossi et al. (2021) expert guidelines cover safety assessment, operator training, and acoustic and implant-related risks for research and clinical TMS. This article is based on public abstracts and related body snippets and did not obtain complete safety certification or specific standard test files for a given coil. It does not provide self-made coils, modified stimulators, human trial output, or individual treatment settings; actual application must be determined by appropriately qualified professionals under current guidelines and device instructions.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Deng et al., 2013, Brain Stimul.) | Zhi-De Deng, Sarah H. Lisanby, Angel V. Peterchev. Electric field depth-focality tradeoff in transcranial magnetic stimulation: simulation comparison of 50 coil designs | Brain Stimulation 6(1), 1–13 | [DOI](https://doi.org/10.1016/j.brs.2012.02.005) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/22483681/) | Original simulation study; abstract, figure captions, body search snippets | Coil geometry and half-value metrics; simplified model, not human activation measurement. |
 | (Deng et al., 2014, Clin. Neurophysiol.) | Zhi-De Deng, Sarah H. Lisanby, Angel V. Peterchev. Coil design considerations for deep transcranial magnetic stimulation | Clinical Neurophysiology, 2014 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/24411523/) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4020988/) | Original simulation study; abstract and body search snippets | Deep coil design, loop parameters, depth-focality constraints; historical safety comparison does not replace current guidelines. |

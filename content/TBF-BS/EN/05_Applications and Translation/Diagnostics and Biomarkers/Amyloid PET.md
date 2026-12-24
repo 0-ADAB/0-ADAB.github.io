@@ -172,7 +172,7 @@ The 2025 AUC rated **determining eligibility for approved anti-Aβ treatment** a
 
 **Editorial delimitation suggestion:** This node focuses on "how nuclear medicine tests are used for diagnosis and translation"; place Aβ aggregation protein mechanisms in the molecular node, treatment risks and efficacy in the anti-Aβ treatment node, and image quantification and reading algorithms separately in the Methods and Models axis, to avoid repetitive encyclopedia-style accumulation.
 
-## References
+## 关键文献与资料
 
 **Citation and evidence rules:** Use the author-year-journal abbreviation format, e.g. `(Rabinovici et al., 2025, Alzheimers Dement)`; combine multiple references with semicolons. The table below contains **item-by-item verifiable** bibliographic information of more than 32 characters, DOIs or institutional permanent links, evidence types, and "what can/cannot be demonstrated." FDA/DailyMed labels, CMS payment decisions, and society expert consensus are **regulatory/normative materials** and must not be described as independent original experiments. Some clinical utility studies share IDEAS/New IDEAS participants; never count independent cohorts by the number of papers.
 

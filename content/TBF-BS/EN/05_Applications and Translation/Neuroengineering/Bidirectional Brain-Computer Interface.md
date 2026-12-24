@@ -143,7 +143,7 @@ There are real tensions between different types of endpoints: more "natural" sen
 
 **Knowledge-base organization suggestion:** At the "Neuroprosthesis Control" node, emphasize actuators/algorithms/patient function; at "[[TBF-BS/EN/05_Applications and Translation/Neuroengineering/Closed-Loop Neuromodulation|Closed-Loop Neuromodulation]]," emphasize pathological-state detection and therapeutic feedback; this node highlights only **bidirectional neural signal read/write, sensory coding, human–device co-adaptation, and strict clinical evidence boundaries**.
 
-## References
+## 关键文献与资料
 
 **Editing rules:** The main text uses `(Author et al., Year, Journal abbreviation)`; two-author citations retain both surnames; institutional normative documents use the institution name. Every row in the table below can be matched one-to-one with an in-text citation. Compiled along a mixed research thread of "mechanisms and motor output → peripheral bidirectional prostheses → cortical bidirectional human studies → regulation and ethics." For articles published online first in 2020/2024 and in journal issues in 2023/2025, the main text prefers the formal volume/issue year, with notes in the table. The nature of the research must be read separately from clinical maturity.
 

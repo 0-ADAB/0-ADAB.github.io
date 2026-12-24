@@ -166,11 +166,11 @@ Reproduction entry points:
 
 Research reproduction should record software and hardware versions, electrode layout, training and calibration protocols, stimulator configuration, feedback conditions, actual completed dose, concurrent rehabilitation programs, blinding, primary outcomes, dropouts, and follow-up. Complete source code and raw patient data were not obtained, and the system was not actually run nor the experiment independently reproduced.
 
-## References
+## 关键文献与资料
 
 Verification date: 2026-12-07. The following distinguishes developer studies, controlled trials, and manufacturer materials; manufacturer promotion is not used in place of clinical comparative evidence.
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Cho et al., 2016, Eur J Transl Myol) | Cho W, Sabathiel N, Ortner R, Lechner A, Irimia DC, Allison BZ, Edlinger G, Guger C. Paired Associative Stimulation Using Brain-Computer Interfaces for Stroke Rehabilitation: A Pilot Study | European Journal of Translational Myology, 26(3), 6132 | [DOI](https://doi.org/10.4081/ejtm.2016.6132) | Developer-team original case; abstract and figure captions | Early system identity, feedback bar, and ten training sessions; not a controlled trial |
 | (Sebastián-Romagosa et al., 2020, Front Neurosci) | Sebastián-Romagosa M, Cho W, Ortner R, Murovec N, Von Oertzen TJ, Kamada K, Allison BZ, Guger C. Brain Computer Interface Treatment for Motor Rehabilitation of Upper Extremity of Stroke Patients—A Feasibility Study | Frontiers in Neuroscience, 2020 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/33192277/) | Original single-group study; formal abstract | FMA-UE, MAS, follow-up, and association with recognition performance; full text not fully re-checked |

@@ -1,13 +1,15 @@
 ---
 publish: true
-aliases:
-  - c-VEP
-  - cVEP
-  - Code-modulated visual evoked potential
-  - Code-modulated visual evoked potentials
+type: signal
 title: Code-Modulated Visual Evoked Potentials (c-VEP Signal)
 description: Explains coded visual stimulation, sequence correlations, the reconvolution response model, timing synchronization, template decoding, individual differences, and BCI evidence.
-created: 2026-12-18T18:00:05.190Z
+aliases:
+- c-VEP
+- cVEP
+- Code-modulated visual evoked potential
+- Code-modulated visual evoked potentials
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Code-Modulated Visual Evoked Potentials (c-VEP Signal)
@@ -203,9 +205,9 @@ Typical c-VEP spelling depends on the user receiving sufficient visual input and
 
 (Norcia et al., 2015, J Vis; Martínez-Cagigal et al., 2021, J Neural Eng; Thielen, 2025, Biomed Phys Eng Express; Epilepsy Foundation Working Group, 2026, Epilepsia)
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/permanent link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Norcia et al., 2015, J Vis | Norcia, Appelbaum, Ales, Cottereau, and Rossion (2015). The steady-state visual evoked potential in vision research: A review. | J Vis 15(6):4 | https://doi.org/10.1167/15.6.4 | Review | Journal figure captions, abstract, and full-text indexed excerpts; frequency domain, phase, harmonics, and periodic stimulation; a verification restriction was encountered when opening the PMC page. |
 | Martínez-Cagigal et al., 2021, J Neural Eng | Martínez-Cagigal et al. (2021). Brain-computer interfaces based on code-modulated visual evoked potentials (c-VEP): a literature review. | J Neural Eng 18(6) | https://doi.org/10.1088/1741-2552/ac38cf | Systematic literature review | Full PubMed abstract; 70 included studies, scope of coding and identification techniques; not every included study was checked individually. |

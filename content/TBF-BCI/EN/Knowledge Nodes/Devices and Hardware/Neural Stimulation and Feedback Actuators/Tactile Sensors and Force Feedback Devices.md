@@ -223,9 +223,9 @@ Sources: (Pacchierotti et al., 2017, IEEE Trans. Haptics; Yuan et al., 2017, Sen
 
 Devices used in rehabilitation or medical settings require further verification of applicable populations, control safety, mechanical limits, risk management, and clinical evidence. Complete safety-standard testing or long-term human-use reports for specific medical products were not obtained, so no cross-device maximum safe force, torque, pressure, or feedback-latency limits are provided.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/organization, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Dahiya et al., 2010, IEEE Trans. Robot.) | Ravinder S. Dahiya, Giorgio Metta, Maurizio Valle, Giulio Sandini. Tactile Sensing—From Humans to Humanoids | IEEE Transactions on Robotics 26(1), 2010 | [DOI](https://doi.org/10.1109/TRO.2009.2033627) · [Institutional record](https://eprints.gla.ac.uk/85291/) | Engineering review; abstract and bibliographic snippets | Classification and design background of robotic tactile sensing; full text not verified item by item. |
 | (Yuan et al., 2017, Sensors) | Wenzhen Yuan, Siyuan Dong, Edward H. Adelson. GelSight: High-Resolution Robot Tactile Sensors for Estimating Geometry and Force | Sensors 17(12), 2762 | [DOI](https://doi.org/10.3390/s17122762) · [Publisher text](https://www.mdpi.com/1424-8220/17/12/2762) | Original design and technical review; text search snippets | Optical tactile principles, geometric resolution, and force estimation; different prototypes cannot be merged. |

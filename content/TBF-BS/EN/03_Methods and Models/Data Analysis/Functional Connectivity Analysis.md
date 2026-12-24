@@ -196,11 +196,11 @@ Main methodological evidence is given in (Friston et al., 2003, NeuroImage; Hone
 - **Research Objects and Scales / Neural Pathways and Networks:** central executive network, default mode network, salience network, frontoparietal control network, sensorimotor network.
 - **Evidence and Reasoning / Evidence Quality:** reproducibility, causal inference, statistical power, measurement reliability, study confounding.
 
-## References
+## 关键文献与资料
 
 **Editorial conventions:** In-text citations use `(first author et al., year, journal abbreviation)`; a single author is given by surname only, two authors are joined with `&`, and three or more authors use `et al.`. Multiple citations are separated by semicolons. The bibliography is ordered by **formal publication year in ascending order, then by first-author surname within the same year**; for occasional studies published online in advance but with a formal volume/issue belonging to the following year, the final volume/issue year is used. In-text citations correspond exactly to the "In-text citation" column. Bibliographic information and abstracts visible from the publisher, PubMed, or PMC were checked first; reviews, methodological benchmarks, primary experiments, and small-sample tests are not counted as mutually independent replications.
 
-| In-text citation | Authors, year, and article title | Journal/volume/pages | DOI/permanent entry | Nature of evidence | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Friston et al., 1993, J Cereb Blood Flow Metab) | Friston KJ; Frith CD; Liddle PF; Frackowiak RSJ (1993). Functional connectivity: the principal-component analysis of large (PET) data sets | J Cereb Blood Flow Metab 13(1):5–14 | [DOI](https://doi.org/10.1038/jcbfm.1993.4) | Original PET network methods study | Gives a functional connectivity definition in the sense of temporal correlation and a PCA paradigm; does not support direct causal inference from correlation |
 | (Biswal et al., 1995, Magn Reson Med) | Biswal B; Yetkin FZ; Haughton VM; Hyde JS (1995). Functional connectivity in the motor cortex of resting human brain using echo-planar MRI | Magn Reson Med 34(4):537–541 | [DOI](https://doi.org/10.1002/mrm.1910340409) | Classic primary resting-state fMRI experiment | Demonstrates resting low-frequency BOLD correlation in the motor system; sample and instrumentation conditions differ from today's large studies |

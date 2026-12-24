@@ -231,9 +231,9 @@ Different modalities require different equipment, analysts, and clinical resourc
 
 This round did not obtain sufficient data on long-term communication retention, frequency of use in daily care, quality-of-life gain, or cost-effectiveness. Actual application must remain centered on patient benefit, clinical need, and reproducible evidence.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Owen et al., 2006, Science) | Owen AM, Coleman MR, Boly M, Davis MH, Laureys S & Pickard JD (2006). Detecting awareness in the vegetative state. | Science, 313(5792), 1402. | [10.1126/science.1130197](https://doi.org/10.1126/science.1130197) | fMRI case report | PubMed abstract and bibliography verified; supports mental-imagery-task-related activity, no communication established. |
 | (Schnakers et al., 2009, BMC Neurol) | Schnakers C, et al. (2009). Diagnostic accuracy of the vegetative and minimally conscious state: clinical consensus versus standardized neurobehavioral assessment. | BMC Neurology, 9, 35. | [PubMed PMID 19622138](https://pubmed.ncbi.nlm.nih.gov/19622138/); [PMC full-text entry](https://pmc.ncbi.nlm.nih.gov/articles/PMC2718857/) | Prospective behavioral-assessment comparison | PubMed abstract and visible PMC Background and Conclusion paragraphs verified; the 41% corresponds only to this study's clinical-consensus VS subgroup. |

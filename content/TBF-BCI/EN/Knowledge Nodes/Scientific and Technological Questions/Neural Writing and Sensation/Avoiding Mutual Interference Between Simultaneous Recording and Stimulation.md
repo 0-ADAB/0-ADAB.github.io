@@ -229,9 +229,9 @@ Based on: Weiss et al., 2019, J Neural Eng; Culaclii et al., 2018, IEEE TBCAS; S
 - How can device-specific comprehensive evaluation be conducted among functional benefit, stimulation burden, recording gaps, and control reliability?
 - Can consistent definitions of recovery time, signal fidelity, and closed-loop performance tests be established across devices and studies?
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Zhou et al., 2018, Curr Opin Neurobiol) | Zhou A, Johnson BC, Muller R. Toward true closed-loop neuromodulation: artifact-free recording during stimulation | Current Opinion in Neurobiology 50, 119–127 | https://doi.org/10.1016/j.conb.2018.01.012 | Engineering review | Abstract and publication page; joint suppression by system configuration, front-end, and back-end |
 | (Weiss et al., 2019, J Neural Eng) | Weiss JM, Flesher SN, Franklin R, Collinger JL, Gaunt RA. Artifact-free recordings in human bidirectional brain-computer interfaces | Journal of Neural Engineering 16(1), 016002; online 2018-11-16 | https://doi.org/10.1088/1741-2552/aae748 | Human engineering validation | PubMed abstract; synchronous blanking and filtering, 740 μs spike-detection recovery |

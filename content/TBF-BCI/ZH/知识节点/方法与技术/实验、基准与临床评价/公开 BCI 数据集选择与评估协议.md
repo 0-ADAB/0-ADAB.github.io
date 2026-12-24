@@ -239,9 +239,9 @@ statistics:
 
 [[TBF-BCI/ZH/知识节点/方法与技术/实验、基准与临床评价/MOABB 基准评估|MOABB 基准评估]]；[[TBF-BCI/ZH/知识节点/方法与技术/实验、基准与临床评价/多中心临床试验设计|多中心临床试验设计]]；[[TBF-BCI/ZH/知识节点/方法与技术/实时集成与安全/软件版本与模型可追溯|软件版本与模型可追溯]]；[[TBF-BCI/ZH/知识节点/方法与技术/实时集成与安全/实时处理与缓冲调度|实时处理与缓冲调度]]；[[TBF-BCI/ZH/知识节点/方法与技术/实时集成与安全/神经数据加密与访问控制|神经数据加密与访问控制]]。双链目标待核。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Jayaram & Barachant, 2018, J Neural Eng)|Jayaram V, Barachant A. MOABB: trustworthy algorithm benchmarking for BCIs|2018, 15:066011|<https://pubmed.ncbi.nlm.nih.gov/30177583/>|方法原始研究|索引摘要；统一基准，未复算 |
 | (PhysioNet, EEGMMIDB v1.0.0)|EEG Motor Movement/Imagery Dataset|2009, v1.0.0|<https://doi.org/10.13026/C28G6P>；<https://physionet.org/content/eegmmidb/1.0.0/>|官方数据|完整HTML说明和目录；未下载 |

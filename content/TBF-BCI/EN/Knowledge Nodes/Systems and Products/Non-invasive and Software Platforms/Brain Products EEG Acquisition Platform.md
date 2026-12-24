@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Brain Products EEG Acquisition Platform
-description: The research EEG acquisition hardware and software system of Brain Products (Germany), covering laboratory and mobile amplifiers, electrode systems, event synchronization, data recording, and analysis software.
-created: 2026-12-19T06:26:15.459Z
+type: system
+title: "Brain Products EEG Acquisition Platform"
+description: "The research EEG acquisition hardware and software system of Brain Products (Germany), covering laboratory and mobile amplifiers, electrode systems, event synchronization, data recording, and analysis software."
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Brain Products EEG Acquisition Platform
@@ -172,11 +175,11 @@ Verifiable entry points:
 
 For reproduction, it is advisable to record the actual model, hardware revision, firmware, recording software and connector versions, channels and reference, sampling rate, coupling and filtering, trigger path, physical event timing, network configuration, and handling of lost data. This article did not run the devices, download experimental data, or independently reproduce experiments.
 
-## References
+## 关键文献与资料
 
 Verification date: 2026-12-07. The verification year of a dynamic webpage does not represent its publication date; manufacturer specifications and original measured evidence are used separately.
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Brain Products, verified 2026, BrainAmp) | Brain Products GmbH. BrainAmp series | Official technical page | [Document](https://www.brainproducts.com/solutions/brainamp/) | Manufacturer specifications | Classic-model channels, sampling, noise, transmission, and MR restrictions |
 | (Brain Products, verified 2026, actiCHamp) | Brain Products GmbH. actiCHamp series | Official technical page | [Document](https://www.brainproducts.com/solutions/actichamp/) | Manufacturer specifications | Channel combinations, sampling, bandwidth, and noise |

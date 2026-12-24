@@ -1,15 +1,17 @@
 ---
 publish: true
-aliases:
-  - Confidence thresholding
-  - Reject option
-  - Selective classification
-  - Abstention
-  - BCI rejection
-  - Confidence gating
+type: method
 title: Confidence Thresholding and Rejection
 description: BCI decision confidence and probability calibration, selective classification, cost-sensitive rejection, no-control state detection, sequential evidence accumulation, dynamic stopping, and risk–coverage evaluation.
-created: 2026-12-19T06:26:15.018Z
+aliases:
+- Confidence thresholding
+- Reject option
+- Selective classification
+- Abstention
+- BCI rejection
+- Confidence gating
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Confidence Thresholding and Rejection
@@ -441,9 +443,9 @@ The three sources support respectively probability calibration, selective risk�
 
 This node has verified public abstracts of the original papers, formal publication information, and part of open method full texts. Where original metric denominators or complete experimental details were not obtained, the text retains the original definitions and states the limitations. General statistical formulas are separated from BCI empirical studies; the original algorithms have not been run, data recomputed, or real-device control safety verified, so `draft` is retained.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Chow, 1970, IEEE Trans Inf Theory | Chow CK. On optimum recognition error and reject tradeoff. | 16(1):41–46 | https://doi.org/10.1109/TIT.1970.1054406 | Theory | Publisher abstract: error–rejection tradeoff and optimal rule; standard Bayes form is a mathematical interpretation. |
 | Ganeshkumar et al., 2017, EMBC | Ganeshkumar M, Ang KK, So RQ. Reject option to reduce false prediction rates for EEG-motor imagery based BCI. | 2017:2964–2967 | https://doi.org/10.1109/EMBC.2017.8037479 | Original method | PubMed abstract: FBCSP, rejection and trial-coverage numbers, false-detection denominator pending verification. |

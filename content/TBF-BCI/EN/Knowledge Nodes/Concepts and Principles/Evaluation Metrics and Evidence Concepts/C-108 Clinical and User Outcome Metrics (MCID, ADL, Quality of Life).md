@@ -209,7 +209,7 @@ Response shift should be considered at the design stage—for example, a then-te
 
 For the BCI field, no dedicated QoL reporting standard was found within the scope of the present search; the closest is a preliminary inventory of patient-centered outcome constructs (Andresen, 2015, Disabil Rehabil Assist Technol), positioned as a construct list rather than a reporting checklist. For now only the generic PRO guidance can be followed (US Food and Drug Administration, 2009).
 
-## References
+## 关键文献与资料
 
 | Section | In-text citation | Authors/institution, year and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

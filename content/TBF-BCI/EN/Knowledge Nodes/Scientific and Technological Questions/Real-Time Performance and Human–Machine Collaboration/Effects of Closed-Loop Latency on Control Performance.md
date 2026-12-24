@@ -1,10 +1,12 @@
 ---
 publish: true
+type: question
+title: "How does closed-loop latency affect control performance?"
+description: "Synthesizes system latency and sensory feedback delay in continuous motor-control BCIs and their relationships to decoding error, control gain, and user adaptation, explaining existing experimental results, control-theoretic interpretations, and limits of inference."
 aliases:
-  - How does closed-loop latency affect control performance?
-title: How does closed-loop latency affect control performance?
-description: Synthesizes system latency and sensory feedback delay in continuous motor-control BCIs and their relationships to decoding error, control gain, and user adaptation, explaining existing experimental results, control-theoretic interpretations, and limits of inference.
-created: 2026-12-19T06:26:15.810Z
+  - "How does closed-loop latency affect control performance?"
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # How does closed-loop latency affect control performance?
@@ -161,9 +163,9 @@ The following are questions that the current evidence in this node cannot yet ad
 - Given the same mean latency, how the magnitude and temporal structure of latency jitter affect continuous control performance.
 - How much latency user adaptation and predictive decoding can compensate during long-term use, and when trade-offs arise between prediction error and feedback correction.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Wilson et al., 2010, IEEE Trans Biomed Eng) | Wilson JA, Mellinger J, Schalk G, Williams JC. 2010. A procedure for measuring latencies in brain-computer interfaces. | IEEE Transactions on Biomedical Engineering, 57(7), 1785–1797. | [DOI](https://doi.org/10.1109/TBME.2010.2047259) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/20403781/) | Original methods study | Verified bibliographic details, abstract, and the Output Latency and System Latency and System Jitter sections in the PMC indexed main text; supports measurement definitions but does not provide a unified control threshold. |
 | (Willett et al., 2013, J Neural Eng) | Willett FR, Suminski AJ, Fagg AH, Hatsopoulos NG. 2013. Improving brain-machine interface performance by decoding intended future movements. | Journal of Neural Engineering, 10(2), 026011. | [DOI](https://doi.org/10.1088/1741-2560/10/2/026011) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/23428966/) | Original animal BCI study | Verified PubMed abstract, legends for Figs. 1–7, and relevant paragraphs of the PMC indexed main text; direct latency manipulation and predictive compensation; single-animal study. |

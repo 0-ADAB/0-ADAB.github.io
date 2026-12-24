@@ -20,18 +20,18 @@ agent: "GPT-6"
 
 # SST中间神经元
 
-> **一句话定义：** SST中间神经元（somatostatin-expressing interneurons，亦称 SOM⁺/SST⁺ interneurons）通常指中枢神经系统中表达\*\*生长抑素（somatostatin, SST）\*\*的抑制性神经元群体；在大脑皮层和海马，它们常以 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 能传递影响锥体细胞树突、其他中间神经元及局部网络，但由多个形态、投射、分子和发育亚型构成，不能当作单一种类。(Rudy et al., 2011, Dev Neurobiol) (Yavorska & Wehr, 2016, Front Neural Circuits)
+> **一句话定义：** SST中间神经元（somatostatin-expressing interneurons，亦称 SOM⁺/SST⁺ interneurons）通常指中枢神经系统中表达\*\*生长抑素（somatostatin, SST）\*\*的抑制性神经元群体；在大脑皮层和海马，它们常以 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 能传递影响锥体细胞树突、其他中间神经元及局部网络，但由多个形态、投射、分子和发育亚型构成，不能当作单一种类。(Rudy et al., 2011, Dev Neurobiol; Yavorska & Wehr, 2016, Front Neural Circuits)
 
 ## 快速理解
 
-许多神经元的胞体决定是否输出动作电位，但输入信号常先在延伸很远的树突上汇聚。**一部分 SST 中间神经元擅长调节这些输入在树突上的整合**：它们可以抑制顶端树突的局部电活动，改变哪些输入能转化为神经元放电，也可以抑制其他中间神经元，从而解除原本施加在兴奋性细胞上的抑制。(Silberberg & Markram, 2007, Neuron) (Lovett-Barron et al., 2012, Nat Neurosci) (Pfeffer et al., 2013, Nat Neurosci)
+许多神经元的胞体决定是否输出动作电位，但输入信号常先在延伸很远的树突上汇聚。**一部分 SST 中间神经元擅长调节这些输入在树突上的整合**：它们可以抑制顶端树突的局部电活动，改变哪些输入能转化为神经元放电，也可以抑制其他中间神经元，从而解除原本施加在兴奋性细胞上的抑制。(Silberberg & Markram, 2007, Neuron; Lovett-Barron et al., 2012, Nat Neurosci) (Pfeffer et al., 2013, Nat Neurosci)
 
 可从四个层次理解这一类细胞：
 
-- **身份：** “SST”主要是肽/基因表达标记，而不是一个完整的形态学、放电或行为功能定义；SST⁺群体内部有 Martinotti、非 Martinotti 和具有长程投射特征的亚型。(Ma et al., 2006, J Neurosci) (Naka et al., 2019, eLife) (Liu et al., 2026, Nat Neurosci)
-- **突触：** 它们通常以 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 作为快速抑制性递质，也可通过慢性 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_B 机制调节突触前释放；这与释放 SST 神经肽并通过 SSTR 受体发挥调制作用不是同一件事。(Urban-Ciecko et al., 2015, Curr Biol) (Liguz-Lecznar et al., 2016, Front Neural Circuits)
-- **网络：** SST→树突抑制与 VIP→SST→锥体细胞的去抑制通路可以共存，但均取决于脑区、层次和状态；并不是所有 SST 细胞都只连接树突。(Lee et al., 2013, Nat Neurosci) (Cottam et al., 2013, J Neurosci)
-- **功能：** SST 可参与感觉输入过滤、树突计算、网络节律和经验依赖可塑性；不同学习范式、层次和亚群中的作用有时方向相反。(Adesnik et al., 2012, Nature) (Veit et al., 2017, Nat Neurosci) (Park et al., 2025, Cell Rep) (Kanigowski & Urban-Ciecko, 2025, J Neural Transm)
+- **身份：** “SST”主要是肽/基因表达标记，而不是一个完整的形态学、放电或行为功能定义；SST⁺群体内部有 Martinotti、非 Martinotti 和具有长程投射特征的亚型。(Ma et al., 2006, J Neurosci; Naka et al., 2019, eLife) (Liu et al., 2026, Nat Neurosci)
+- **突触：** 它们通常以 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 作为快速抑制性递质，也可通过慢性 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_B 机制调节突触前释放；这与释放 SST 神经肽并通过 SSTR 受体发挥调制作用不是同一件事。(Urban-Ciecko et al., 2015, Curr Biol; Liguz-Lecznar et al., 2016, Front Neural Circuits)
+- **网络：** SST→树突抑制与 VIP→SST→锥体细胞的去抑制通路可以共存，但均取决于脑区、层次和状态；并不是所有 SST 细胞都只连接树突。(Lee et al., 2013, Nat Neurosci; Cottam et al., 2013, J Neurosci)
+- **功能：** SST 可参与感觉输入过滤、树突计算、网络节律和经验依赖可塑性；不同学习范式、层次和亚群中的作用有时方向相反。(Adesnik et al., 2012, Nature; Veit et al., 2017, Nat Neurosci) (Park et al., 2025, Cell Rep; Kanigowski & Urban-Ciecko, 2025, J Neural Transm)
 
 ## 概念界定与边界
 
@@ -43,7 +43,7 @@ agent: "GPT-6"
 
 ### 2. SST、PV 与 VIP 的分类关系
 
-经典啮齿动物新皮层研究常将抑制性神经元粗分为 **PV 类、SST 类与 5-HT3aR 类（其中包含 VIP 细胞）**。该分组是有用的第一层分类，并不意味着存在三种各自完全同质、跨脑区一一对应的类型。单细胞组学和多模态分类已经在 SST 大类内部辨别出大量亚型。(Rudy et al., 2011, Dev Neurobiol) (Tasic et al., 2018, Nature) (Gouwens et al., 2020, Cell)
+经典啮齿动物新皮层研究常将抑制性神经元粗分为 **PV 类、SST 类与 5-HT3aR 类（其中包含 VIP 细胞）**。该分组是有用的第一层分类，并不意味着存在三种各自完全同质、跨脑区一一对应的类型。单细胞组学和多模态分类已经在 SST 大类内部辨别出大量亚型。(Rudy et al., 2011, Dev Neurobiol; Tasic et al., 2018, Nature) (Gouwens et al., 2020, Cell)
 
 | 类别（常见皮层情境） | 常见突出特点 | 不能机械套用的说法 |
 | --- | --- | --- |
@@ -51,17 +51,17 @@ agent: "GPT-6"
 | SST 相关细胞 | 许多亚型与树突、层间整合及其他抑制细胞连接 | 所有 SST 都是慢放电、只作用于远端树突的 Martinotti |
 | VIP 相关细胞 | 在多种皮层回路中优先抑制 SST 等抑制性细胞 | VIP 激活在任何条件下都会增强锥体细胞输出 |
 
-这种比较只是一张概念地图，实际电路需要按照细胞身份、层次、兴奋/抑制输入和活动状态重新确认。(Tremblay et al., 2016, Neuron) (Pfeffer et al., 2013, Nat Neurosci) (Karnani et al., 2016, Neuron)
+这种比较只是一张概念地图，实际电路需要按照细胞身份、层次、兴奋/抑制输入和活动状态重新确认。(Tremblay et al., 2016, Neuron; Pfeffer et al., 2013, Nat Neurosci) (Karnani et al., 2016, Neuron)
 
 ### 3. Martinotti 与非 Martinotti 是核心形态边界
 
-**Martinotti 细胞**通常具有从较深皮层层次向浅层、尤其 L1 延伸的轴突，并可抑制锥体细胞顶端树突相关结构；**非 Martinotti SST 细胞**的轴突可集中作用于 L4 等区域，存在不同膜电与突触连接特征。小鼠桶状皮层的单细胞形态学与层间回路映射支持两种互补的抑制子网络，但这一分法并没有穷尽全部 SST 亚型。(Ma et al., 2006, J Neurosci) (Nigro et al., 2018, J Neurosci) (Naka et al., 2019, eLife)
+**Martinotti 细胞**通常具有从较深皮层层次向浅层、尤其 L1 延伸的轴突，并可抑制锥体细胞顶端树突相关结构；**非 Martinotti SST 细胞**的轴突可集中作用于 L4 等区域，存在不同膜电与突触连接特征。小鼠桶状皮层的单细胞形态学与层间回路映射支持两种互补的抑制子网络，但这一分法并没有穷尽全部 SST 亚型。(Ma et al., 2006, J Neurosci; Nigro et al., 2018, J Neurosci) (Naka et al., 2019, eLife)
 
 **特别注意：** 2026 年发育单细胞资源将小鼠 SST 大类概括为 Martinotti、非 Martinotti 和长程投射三个发育相关群组；其中“发育轨迹”更多根据表达分布与统计模型估计，不能等同于已经对每个细胞从出生到成熟实施了完整体内命运追踪。(Liu et al., 2026, Nat Neurosci)
 
 ### 4. 海马与皮层不能混成同一电路
 
-海马 CA1 有部分 **SST⁺树突靶向细胞**，包含常被讨论的 oriens–lacunosum moleculare（OLM）相关亚群。OLM 在 CA1 的层次定位、输入输出和神经调制条件与皮层 Martinotti 细胞不同，不宜将海马 OLM 写成“皮层 Martinotti 的另一名称”，也不能把全部 SST 标签当作 OLM 的精确指示器。(Leão et al., 2012, Nat Neurosci) (Royer et al., 2012, Nat Neurosci)
+海马 CA1 有部分 **SST⁺树突靶向细胞**，包含常被讨论的 oriens–lacunosum moleculare（OLM）相关亚群。OLM 在 CA1 的层次定位、输入输出和神经调制条件与皮层 Martinotti 细胞不同，不宜将海马 OLM 写成“皮层 Martinotti 的另一名称”，也不能把全部 SST 标签当作 OLM 的精确指示器。(Leão et al., 2012, Nat Neurosci; Royer et al., 2012, Nat Neurosci)
 
 ### 5. 长程投射并非所有 SST 细胞的禁区
 
@@ -71,7 +71,7 @@ agent: "GPT-6"
 
 ### A. 放电、电生理与细胞自身的树突整合
 
-不同 SST 亚型可出现低阈值/适应性放电等多种表型，不宜把“**SST = 固定低阈值放电**”写成必要条件。清醒小鼠桶状皮层记录发现，一部分浅层 SST 细胞在安静觉醒时持续活动，并随主动感觉行为改变膜电状态；与某些 PV 细胞的典型快放电相比，SST 的活动时间窗更依赖亚型、输入及脑状态。(Ma et al., 2006, J Neurosci) (Gentet et al., 2012, Nat Neurosci) (Nigro et al., 2018, J Neurosci)
+不同 SST 亚型可出现低阈值/适应性放电等多种表型，不宜把“**SST = 固定低阈值放电**”写成必要条件。清醒小鼠桶状皮层记录发现，一部分浅层 SST 细胞在安静觉醒时持续活动，并随主动感觉行为改变膜电状态；与某些 PV 细胞的典型快放电相比，SST 的活动时间窗更依赖亚型、输入及脑状态。(Ma et al., 2006, J Neurosci; Gentet et al., 2012, Nat Neurosci) (Nigro et al., 2018, J Neurosci)
 
 2025 年的突触定位与树突电生理研究进一步表明，在其所测皮层 SST 细胞中，兴奋性输入可以经 **NMDAR 依赖的超线性整合**形成不同于所测 PV 神经元的较宽时间整合窗口；计算模型提供机制一致性，但仍需在其他 SST 亚型、不同发育期和物种复核。(Morabito et al., 2025, Neuron)
 
@@ -79,27 +79,27 @@ agent: "GPT-6"
 
 配对细胞记录显示，锥体细胞的活动可以招募 Martinotti 细胞，再通过一个额外的抑制性突触环节反馈至相邻锥体细胞。这是经典的**双突触反馈抑制**路径，可使局部网络根据兴奋活动历史改变树突输入的有效性。(Silberberg & Markram, 2007, Neuron)
 
-树突电位不只是胞体膜电位的线性延伸。树突抑制的作用与树突 Ca²⁺ 事件、输入位置及同时到达的兴奋性信号有关。早期活体研究表明深层抑制网络能调节树突感觉编码；但其细胞鉴别方法不足以证明这完全由 SST 单一亚型承担。海马 CA1 的更直接功能实验说明，改变树突相关抑制可以调整神经元输入-输出变换。(Murayama et al., 2009, Nature) (Lovett-Barron et al., 2012, Nat Neurosci)
+树突电位不只是胞体膜电位的线性延伸。树突抑制的作用与树突 Ca²⁺ 事件、输入位置及同时到达的兴奋性信号有关。早期活体研究表明深层抑制网络能调节树突感觉编码；但其细胞鉴别方法不足以证明这完全由 SST 单一亚型承担。海马 CA1 的更直接功能实验说明，改变树突相关抑制可以调整神经元输入-输出变换。(Murayama et al., 2009, Nature; Lovett-Barron et al., 2012, Nat Neurosci)
 
 ### C. 非 Martinotti SST：层间门控
 
-不能从“部分 SST 轴突到达 L1”推论“SST 只调节顶端树突”。对小鼠桶状皮层的亚型重建识别出不同 L5 SST 形态，一组非 Martinotti 亚型可明显靶向 L4。高精度连接映射和体内光遗传工作还指出：Martinotti 相关回路与非 Martinotti 相关回路可分别偏向 L2/3–L5 和 L4 兴奋性细胞。(Nigro et al., 2018, J Neurosci) (Naka et al., 2019, eLife)
+不能从“部分 SST 轴突到达 L1”推论“SST 只调节顶端树突”。对小鼠桶状皮层的亚型重建识别出不同 L5 SST 形态，一组非 Martinotti 亚型可明显靶向 L4。高精度连接映射和体内光遗传工作还指出：Martinotti 相关回路与非 Martinotti 相关回路可分别偏向 L2/3–L5 和 L4 兴奋性细胞。(Nigro et al., 2018, J Neurosci; Naka et al., 2019, eLife)
 
 这种层间差异可能有助于区分不同层接收的外部感觉输入和其他皮层输入，不过“自下而上/自上而下的专职开关”依然属于建立在特定回路图谱上的功能解释，不是所有感觉皮层都已通过行为层因果干预证实的统一原则。(Naka et al., 2019, eLife)
 
 ### D. 快与慢两种 GABA 能作用，以及生长抑素肽效应
 
-SST 细胞常通过 **[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_A 受体**产生较快的突触抑制，并且在特定条件下还能通过 **[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_B 受体**影响较慢的神经网络和突触前释放。小鼠桶状皮层的成对记录与药理干预显示，SST 自发活动可以引发突触前 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_B 调节，使局部兴奋性连接的传递效率可逆下降。(Urban-Ciecko et al., 2015, Curr Biol) (Urban-Ciecko & Barth, 2016, Nat Rev Neurosci)
+SST 细胞常通过 **[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_A 受体**产生较快的突触抑制，并且在特定条件下还能通过 **[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_B 受体**影响较慢的神经网络和突触前释放。小鼠桶状皮层的成对记录与药理干预显示，SST 自发活动可以引发突触前 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_B 调节，使局部兴奋性连接的传递效率可逆下降。(Urban-Ciecko et al., 2015, Curr Biol; Urban-Ciecko & Barth, 2016, Nat Rev Neurosci)
 
 此外，细胞所表达的**生长抑素神经肽**可作用于代谢型 SSTR 受体进行调制，但这与上述 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_A/[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_B 路径的分子机制不同。对一个“SST⁺细胞光刺激改变兴奋性”的现象，仅凭身份标签并不能分辨究竟是 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 快抑制、[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_B 调节、神经肽释放还是继发的网络效应。需要受体阻断、释放动力学与相应遗传/药理学对照。(Liguz-Lecznar et al., 2016, Front Neural Circuits)
 
 ### E. SST 与 VIP/PV 的去抑制微回路
 
-在经典小鼠 V1 回路图谱中，VIP 类细胞偏向抑制 SST 类细胞，从而在某些情况下减少后者对锥体细胞的抑制，实现**抑制的抑制（disinhibition）**；SST 自身也可以抑制 PV 类等其他中间神经元。此处应区分“抑制性连接概率/强度”与“净锥体细胞放电效应”，二者不总是同向。(Pfeffer et al., 2013, Nat Neurosci) (Pi et al., 2013, Nature) (Cottam et al., 2013, J Neurosci)
+在经典小鼠 V1 回路图谱中，VIP 类细胞偏向抑制 SST 类细胞，从而在某些情况下减少后者对锥体细胞的抑制，实现**抑制的抑制（disinhibition）**；SST 自身也可以抑制 PV 类等其他中间神经元。此处应区分“抑制性连接概率/强度”与“净锥体细胞放电效应”，二者不总是同向。(Pfeffer et al., 2013, Nat Neurosci; Pi et al., 2013, Nature) (Cottam et al., 2013, J Neurosci)
 
-运动皮层向躯体感觉皮层的反馈能招募 VIP→SST 路径；小鼠运动/觉醒状态下 VIP 介导的去抑制也与视觉皮层响应增益有关。但这些研究不能推广为“任何自上而下输入都会关闭 SST 细胞”，因为不同区域和回路可能同时招募 SST、PV 以及其他神经元。(Lee et al., 2013, Nat Neurosci) (Fu et al., 2014, Cell)
+运动皮层向躯体感觉皮层的反馈能招募 VIP→SST 路径；小鼠运动/觉醒状态下 VIP 介导的去抑制也与视觉皮层响应增益有关。但这些研究不能推广为“任何自上而下输入都会关闭 SST 细胞”，因为不同区域和回路可能同时招募 SST、PV 以及其他神经元。(Lee et al., 2013, Nat Neurosci; Fu et al., 2014, Cell)
 
-值得保留的一组相互制约的发现是：Pfeffer 等在所测小鼠 V1 回路中报告 SST→SST **直接化学抑制连接相对稀少**；Karnani 等则观察到 SST 群体可以通过直接或间接兴奋、神经调制、去抑制及耦合机制表现出群体协同活动。**“缺少某种直接抑制连接”并不等于“无法进行协同网络活动”**。(Pfeffer et al., 2013, Nat Neurosci) (Karnani et al., 2016, Neuron)
+值得保留的一组相互制约的发现是：Pfeffer 等在所测小鼠 V1 回路中报告 SST→SST **直接化学抑制连接相对稀少**；Karnani 等则观察到 SST 群体可以通过直接或间接兴奋、神经调制、去抑制及耦合机制表现出群体协同活动。**“缺少某种直接抑制连接”并不等于“无法进行协同网络活动”**。(Pfeffer et al., 2013, Nat Neurosci; Karnani et al., 2016, Neuron)
 
 ### F. 视觉和听觉感觉处理
 
@@ -124,7 +124,7 @@ SST 细胞常通过 **[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GA
 
 ### I. 发育与经验依赖可塑性
 
-在发育早期，小鼠皮层深层 SST 细胞可以暂时接收较强的丘脑皮层输入，早期连接对后续 PV 前馈抑制回路成熟具有作用。2024 年纵向成像进一步发现，SST 细胞参与调节幼年皮层由广域同步活动向较稀疏、去相关活动的转变。研究涉及的发育时间窗及因果操作不能直接外推至成年皮层。(Tuncdemir et al., 2016, Neuron) (Mòdol et al., 2024, Neuron)
+在发育早期，小鼠皮层深层 SST 细胞可以暂时接收较强的丘脑皮层输入，早期连接对后续 PV 前馈抑制回路成熟具有作用。2024 年纵向成像进一步发现，SST 细胞参与调节幼年皮层由广域同步活动向较稀疏、去相关活动的转变。研究涉及的发育时间窗及因果操作不能直接外推至成年皮层。(Tuncdemir et al., 2016, Neuron; Mòdol et al., 2024, Neuron)
 
 2025 年两项研究提供重要的**情境差异**：
 
@@ -143,50 +143,50 @@ SST 细胞常通过 **[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GA
 
 ### 证据链 1：分类的多方法交叉支持
 
-小鼠转基因标记与电生理、形态重建、层间回路映射、单细胞 RNA 测序和 Patch-seq 共同显示：SST 是多亚型大类，而非单一形态。**这些是多方法的相互约束，不等于所有研究在同一样本中直接重复了同一实验。**(Ma et al., 2006, J Neurosci) (Nigro et al., 2018, J Neurosci) (Naka et al., 2019, eLife) (Tasic et al., 2018, Nature) (Gouwens et al., 2020, Cell)
+小鼠转基因标记与电生理、形态重建、层间回路映射、单细胞 RNA 测序和 Patch-seq 共同显示：SST 是多亚型大类，而非单一形态。**这些是多方法的相互约束，不等于所有研究在同一样本中直接重复了同一实验。**(Ma et al., 2006, J Neurosci; Nigro et al., 2018, J Neurosci) (Naka et al., 2019, eLife; Tasic et al., 2018, Nature) (Gouwens et al., 2020, Cell)
 
-人鼠比较证实分类在某些层级上可以对齐，细胞比例和表达却可能不同；2026 年小鼠发育图谱补充亚型起源假说，不应误当作人类亚型发育的直接重复。(Hodge et al., 2019, Nature) (Liu et al., 2026, Nat Neurosci)
+人鼠比较证实分类在某些层级上可以对齐，细胞比例和表达却可能不同；2026 年小鼠发育图谱补充亚型起源假说，不应误当作人类亚型发育的直接重复。(Hodge et al., 2019, Nature; Liu et al., 2026, Nat Neurosci)
 
 ### 证据链 2：树突门控存在不同证据层级
 
-从配对记录中的 Martinotti 双突触回路，到活体树突感觉活动，再到海马 CA1 的干预和学习任务，可构成“解剖连接—生理作用—行为情境”的证据链。然而这些实验的脑区及细胞鉴别不同，不能自动合并成“所有 SST 具有相同树突门控因果必要性”。(Silberberg & Markram, 2007, Neuron) (Murayama et al., 2009, Nature) (Lovett-Barron et al., 2012, Nat Neurosci) (Lovett-Barron et al., 2014, Science)
+从配对记录中的 Martinotti 双突触回路，到活体树突感觉活动，再到海马 CA1 的干预和学习任务，可构成“解剖连接—生理作用—行为情境”的证据链。然而这些实验的脑区及细胞鉴别不同，不能自动合并成“所有 SST 具有相同树突门控因果必要性”。(Silberberg & Markram, 2007, Neuron; Murayama et al., 2009, Nature) (Lovett-Barron et al., 2012, Nat Neurosci; Lovett-Barron et al., 2014, Science)
 
 ### 证据链 3：从 VIP→SST 到网络实际效应
 
-VIP→SST 的抑制性连接、运动/行为状态相关的去抑制、SST→PV 靶细胞效应，分别来自连接图谱、通路干预和感觉处理研究。SST 群体之间即使缺少普遍的直接 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 化学互抑，也可通过其他连接和网络机制表现合作活动，因此应区分**直接细胞连接、间接网络效果和行为结果**。(Pfeffer et al., 2013, Nat Neurosci) (Pi et al., 2013, Nature) (Lee et al., 2013, Nat Neurosci) (Cottam et al., 2013, J Neurosci) (Karnani et al., 2016, Neuron)
+VIP→SST 的抑制性连接、运动/行为状态相关的去抑制、SST→PV 靶细胞效应，分别来自连接图谱、通路干预和感觉处理研究。SST 群体之间即使缺少普遍的直接 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 化学互抑，也可通过其他连接和网络机制表现合作活动，因此应区分**直接细胞连接、间接网络效果和行为结果**。(Pfeffer et al., 2013, Nat Neurosci; Pi et al., 2013, Nature) (Lee et al., 2013, Nat Neurosci; Cottam et al., 2013, J Neurosci) (Karnani et al., 2016, Neuron)
 
 ### 证据链 4：感官回路与振荡不存在唯一统一模型
 
-视觉皮层周围抑制、视觉增益模型、听觉频率选择和特定 γ 同步研究，分别使用不同的细胞、刺激和测量条件。它们共同支持 SST 回路可塑造感觉信息处理，却不能合并成“所有感觉皮层的 SST 都执行一个固定的减法/γ 发生器”。(Adesnik et al., 2012, Nature) (Wilson et al., 2012, Nature) (Kato et al., 2017, Neuron) (Veit et al., 2017, Nat Neurosci)
+视觉皮层周围抑制、视觉增益模型、听觉频率选择和特定 γ 同步研究，分别使用不同的细胞、刺激和测量条件。它们共同支持 SST 回路可塑造感觉信息处理，却不能合并成“所有感觉皮层的 SST 都执行一个固定的减法/γ 发生器”。(Adesnik et al., 2012, Nature; Wilson et al., 2012, Nature) (Kato et al., 2017, Neuron; Veit et al., 2017, Nat Neurosci)
 
 ### 证据链 5：发育、学习和状态的可复核问题
 
-早期 SST→PV 连接参与皮层发育；2024 年幼年网络去相关研究提供相近的发育层次证据。2025 年两种学习范式还测出层次/任务依赖的不同抑制方向，这一“方向不统一”本身应成为后续研究设计的重要对照，而不是被删除的负面信息。(Tuncdemir et al., 2016, Neuron) (Mòdol et al., 2024, Neuron) (Park et al., 2025, Cell Rep) (Kanigowski & Urban-Ciecko, 2025, J Neural Transm)
+早期 SST→PV 连接参与皮层发育；2024 年幼年网络去相关研究提供相近的发育层次证据。2025 年两种学习范式还测出层次/任务依赖的不同抑制方向，这一“方向不统一”本身应成为后续研究设计的重要对照，而不是被删除的负面信息。(Tuncdemir et al., 2016, Neuron; Mòdol et al., 2024, Neuron) (Park et al., 2025, Cell Rep; Kanigowski & Urban-Ciecko, 2025, J Neural Transm)
 
 ### 证据链 6：近期新机制与独立重复的区分
 
-2025 年 SST 树突 NMDAR 整合工作与 2026 年发育图谱、稀有 Sst–Chodl 长程回路实验将研究对象扩展到不同时间尺度与细胞类型。这些研究有明确原始实验或资源支持，但截至本稿整理时不能写作“已在各物种得到充分独立重复”。(Morabito et al., 2025, Neuron) (Liu et al., 2026, Nat Neurosci) (Ratliff et al., 2026, Nature)
+2025 年 SST 树突 NMDAR 整合工作与 2026 年发育图谱、稀有 Sst–Chodl 长程回路实验将研究对象扩展到不同时间尺度与细胞类型。这些研究有明确原始实验或资源支持，但截至本稿整理时不能写作“已在各物种得到充分独立重复”。(Morabito et al., 2025, Neuron; Liu et al., 2026, Nat Neurosci) (Ratliff et al., 2026, Nature)
 
 **可重复性说明：** 本节点整合同行评审原始研究、领域综述和具有不同结论的条件性研究，未执行预注册复现实验、[[TBF-BS/ZH/04_证据与推理轴/研究设计/系统评价|系统评价]]、荟萃分析或对全部原始数据/代码的重跑。没有可靠依据时不提供统一效应量、重复成功率或“证明全部回路皆如此”的说法。
 
 ## 当前较稳定的认识
 
-1. **SST中间神经元是异质性的 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 能细胞大类。** 不能用 SST 染色或 SST-Cre 标记唯一确定形态、树突靶区、放电模式和功能；多模态与回路研究均支持内部细分。(Ma et al., 2006, J Neurosci) (Nigro et al., 2018, J Neurosci) (Gouwens et al., 2020, Cell)
-2. **特定 SST 亚型能够控制树突输入与层间信息处理。** Martinotti/非 Martinotti 的互补连接已获得多种实验方法支持，但存在脑区与亚型限制。(Silberberg & Markram, 2007, Neuron) (Naka et al., 2019, eLife)
-3. **SST 与 VIP、PV 和兴奋性神经元之间存在功能重要的抑制/去抑制连接。** 直接连接与净网络效应并不等同。(Pfeffer et al., 2013, Nat Neurosci) (Lee et al., 2013, Nat Neurosci) (Cottam et al., 2013, J Neurosci)
-4. **SST 细胞能够因果性影响若干特定感觉与海马计算。** 视觉周围抑制、听觉频率调谐、海马树突抑制以及部分 γ 活动都有条件性证据，但均无单一普适回路解释。(Adesnik et al., 2012, Nature) (Kato et al., 2017, Neuron) (Lovett-Barron et al., 2014, Science) (Veit et al., 2017, Nat Neurosci)
-5. **SST 回路受发育、行为状态和经验调节。** 其活动/突触输出随脑区、层次、学习条件与发育时点变化，不能只用“兴奋/抑制增强还是减弱”一轴概括。(Gentet et al., 2012, Nat Neurosci) (Tuncdemir et al., 2016, Neuron) (Park et al., 2025, Cell Rep) (Kanigowski & Urban-Ciecko, 2025, J Neural Transm)
+1. **SST中间神经元是异质性的 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 能细胞大类。** 不能用 SST 染色或 SST-Cre 标记唯一确定形态、树突靶区、放电模式和功能；多模态与回路研究均支持内部细分。(Ma et al., 2006, J Neurosci; Nigro et al., 2018, J Neurosci) (Gouwens et al., 2020, Cell)
+2. **特定 SST 亚型能够控制树突输入与层间信息处理。** Martinotti/非 Martinotti 的互补连接已获得多种实验方法支持，但存在脑区与亚型限制。(Silberberg & Markram, 2007, Neuron; Naka et al., 2019, eLife)
+3. **SST 与 VIP、PV 和兴奋性神经元之间存在功能重要的抑制/去抑制连接。** 直接连接与净网络效应并不等同。(Pfeffer et al., 2013, Nat Neurosci; Lee et al., 2013, Nat Neurosci) (Cottam et al., 2013, J Neurosci)
+4. **SST 细胞能够因果性影响若干特定感觉与海马计算。** 视觉周围抑制、听觉频率调谐、海马树突抑制以及部分 γ 活动都有条件性证据，但均无单一普适回路解释。(Adesnik et al., 2012, Nature; Kato et al., 2017, Neuron) (Lovett-Barron et al., 2014, Science; Veit et al., 2017, Nat Neurosci)
+5. **SST 回路受发育、行为状态和经验调节。** 其活动/突触输出随脑区、层次、学习条件与发育时点变化，不能只用“兴奋/抑制增强还是减弱”一轴概括。(Gentet et al., 2012, Nat Neurosci; Tuncdemir et al., 2016, Neuron) (Park et al., 2025, Cell Rep; Kanigowski & Urban-Ciecko, 2025, J Neural Transm)
 
 ## 争议与推断边界
 
-- **不是所有 SST 都是 Martinotti。** 小鼠 L4 相关非 Martinotti 回路与稀有长程 Sst–Chodl 群体对“局部顶端树突抑制型 SST”的单一刻板描述构成直接限制。(Nigro et al., 2018, J Neurosci) (Naka et al., 2019, eLife) (Ratliff et al., 2026, Nature)
-- **SST 肽与 SST 阳性细胞的效应不能混淆。** 标记到细胞、刺激到细胞或记录到 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_B 反应，均不足以单独证明 SSTR 激活或神经肽参与。(Urban-Ciecko et al., 2015, Curr Biol) (Liguz-Lecznar et al., 2016, Front Neural Circuits)
-- **不能将 SST–PV–VIP 回路画成无条件成立的单向箭头链。** SST 可以影响 PV；群体活动可能通过间接反馈与耦合协同；脑区、状态与靶细胞会改变 net effect。(Pfeffer et al., 2013, Nat Neurosci) (Cottam et al., 2013, J Neurosci) (Karnani et al., 2016, Neuron)
-- **不能把 SST 简化成“减法”或“γ唯一发生器”。** 这些是特定刺激/模型条件的结果，视觉、听觉、运动及状态相关回路存在重要差异。(Wilson et al., 2012, Nature) (Kato et al., 2017, Neuron) (Veit et al., 2017, Nat Neurosci)
-- **学习变化的方向不是固定的。** 2025 年浅层奖励关联实验与第 4 层厌恶性条件学习实验测得不同方向，需要按层次、任务和具体输入分开解释，尚不构成互相完全相同条件下的直接失败复现。(Park et al., 2025, Cell Rep) (Kanigowski & Urban-Ciecko, 2025, J Neural Transm)
+- **不是所有 SST 都是 Martinotti。** 小鼠 L4 相关非 Martinotti 回路与稀有长程 Sst–Chodl 群体对“局部顶端树突抑制型 SST”的单一刻板描述构成直接限制。(Nigro et al., 2018, J Neurosci; Naka et al., 2019, eLife) (Ratliff et al., 2026, Nature)
+- **SST 肽与 SST 阳性细胞的效应不能混淆。** 标记到细胞、刺激到细胞或记录到 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_B 反应，均不足以单独证明 SSTR 激活或神经肽参与。(Urban-Ciecko et al., 2015, Curr Biol; Liguz-Lecznar et al., 2016, Front Neural Circuits)
+- **不能将 SST–PV–VIP 回路画成无条件成立的单向箭头链。** SST 可以影响 PV；群体活动可能通过间接反馈与耦合协同；脑区、状态与靶细胞会改变 net effect。(Pfeffer et al., 2013, Nat Neurosci; Cottam et al., 2013, J Neurosci) (Karnani et al., 2016, Neuron)
+- **不能把 SST 简化成“减法”或“γ唯一发生器”。** 这些是特定刺激/模型条件的结果，视觉、听觉、运动及状态相关回路存在重要差异。(Wilson et al., 2012, Nature; Kato et al., 2017, Neuron) (Veit et al., 2017, Nat Neurosci)
+- **学习变化的方向不是固定的。** 2025 年浅层奖励关联实验与第 4 层厌恶性条件学习实验测得不同方向，需要按层次、任务和具体输入分开解释，尚不构成互相完全相同条件下的直接失败复现。(Park et al., 2025, Cell Rep; Kanigowski & Urban-Ciecko, 2025, J Neural Transm)
 - **睡眠效应仅对特定 Sst–Chodl 小鼠回路建立了强的激活因果证据。** “足以促进睡眠”不等于“自然睡眠必须由它启动”，也不意味着多数皮层 SST 神经元都负责睡眠。(Ratliff et al., 2026, Nature)
 - **病理推断要区分表达与细胞数量。** 人类尸检 SST 水平降低不能在没有谱系追踪和细胞计数条件下证明该类神经元死亡，更不能直接从相关性推断抑郁症的单一因果或治疗有效性。(Tripp et al., 2011, Neurobiol Dis)
-- **跨物种与方法学限制：** 小鼠遗传驱动系、急性脑片、活体神经元成像、单细胞转录簇及人类尸检分别回答不同问题；人鼠表达差异和光遗传驱动/沉默的非自然活动模式必须纳入讨论。(Taniguchi et al., 2011, Neuron) (Hodge et al., 2019, Nature) (Gouwens et al., 2020, Cell)
+- **跨物种与方法学限制：** 小鼠遗传驱动系、急性脑片、活体神经元成像、单细胞转录簇及人类尸检分别回答不同问题；人鼠表达差异和光遗传驱动/沉默的非自然活动模式必须纳入讨论。(Taniguchi et al., 2011, Neuron; Hodge et al., 2019, Nature) (Gouwens et al., 2020, Cell)
 
 ## 相关节点
 
@@ -200,7 +200,7 @@ VIP→SST 的抑制性连接、运动/行为状态相关的去抑制、SST→PV 
 
 > 统一使用正文作者—年份—期刊简称引文；下表严格区分原始实验、方法学资源、领域综述以及竞争性结果。“主要支持与限制”描述论文的推断范围，**不代表它在所有物种、脑区和实验室已经得到独立重复**。
 
-| 正文引用 | 作者、年份与论文题名 | 期刊卷页／文章号 | DOI／永久链接 | 资料性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Rudy et al., 2011, Dev Neurobiol) | Rudy, B., Fishell, G., Lee, S. & Hjerling-Leffler, J. (2011) — _Three groups of interneurons account for nearly 100% of neocortical GABAergic neurons_ | Dev Neurobiol 71: 45–61 | [10.1002/dneu.20853](https://doi.org/10.1002/dneu.20853) | 分类整合/综述 | 主要面向啮齿动物新皮层，PV/SST/5HT3aR 是粗分类而非所有亚型的唯一分法。 |
 | (Tremblay et al., 2016, Neuron) | Tremblay, R., Lee, S. & Rudy, B. (2016) — _GABAergic Interneurons in the Neocortex: From Cellular Properties to Circuits_ | Neuron 91: 260–292 | [10.1016/j.neuron.2016.06.033](https://doi.org/10.1016/j.neuron.2016.06.033) | 领域综述 | 总结主要中间神经元类群、连接及功能；非新的原始因果实验。 |

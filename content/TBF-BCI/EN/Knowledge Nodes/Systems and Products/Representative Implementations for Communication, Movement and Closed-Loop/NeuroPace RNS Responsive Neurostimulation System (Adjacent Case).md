@@ -1,11 +1,11 @@
 ---
 publish: true
-aliases:
-  - NeuroPace RNS System
-  - RNS System
-title: NeuroPace RNS Responsive Neurostimulation System (Adjacent Case)
-description: An implantable responsive neurostimulation system for adjunctive treatment of drug-resistant focal epilepsy, automatically triggering electrical stimulation based on intracranial EEG detection results, with long-term recording and clinical parameter adjustment.
-created: 2026-12-19T06:26:15.432Z
+type: system
+title: "NeuroPace RNS Responsive Neurostimulation System (Adjacent Case)"
+description: "An implantable responsive neurostimulation system for adjunctive treatment of drug-resistant focal epilepsy, automatically triggering electrical stimulation based on intracranial EEG detection results, with long-term recording and clinical parameter adjustment."
+aliases: ["NeuroPace RNS System", "RNS System"]
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # NeuroPace RNS Responsive Neurostimulation System (Adjacent Case)
@@ -215,9 +215,9 @@ The system received original FDA approval in 2013. The 2024 manual distinguishes
 
 Proprietary firmware, complete detector code, raw patient data, or manufacturing documents were not obtained, and complete reproduction of the commercial system is not claimed.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (FDA, 2013, P100026) | U.S. Food and Drug Administration. NeuroPace RNS System: Premarket Approval P100026. | 2013-11-14, U.S. FDA | [PMA record](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P100026); [approval letter](https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100026A.pdf); [safety and effectiveness summary](https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100026B.pdf) | Regulatory document | Verified official search record and indications in approval-document index; original database page direct access failed, all supplemental approvals not checked item by item |
 | (NeuroPace, 2024, RNS-320 Physician Manual) | NeuroPace, Inc. RNS System Physician Manual for the RNS Neurostimulator Model RNS-320. | DN 1019727 Rev. 3, 2024-11; firmware 7.101 | [Official PDF](https://neuropace.com/wp-content/uploads/2021/02/neuropace-rns-system-manual-320.pdf) | Manufacturer's formal technical description | Verified relevant chapter PDF text and Fig. 3 page image, Tables 1, 4, 5, 7; supports specified-version configuration, specifications, and warnings, not independent efficacy evidence |

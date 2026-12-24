@@ -299,9 +299,9 @@ Chen 等展示高速度的非侵入式拼写，使用个体模板和短时视觉
 
 关联主题（文件名与双链待核对）：稳态视觉诱发电位、典型相关分析、滤波器组典型相关分析、视觉刺激时序、信息传输率、[[TBF-BCI/ZH/知识节点/方法与技术/实验范式与任务设计/码调制视觉诱发电位范式（c-VEP）|码调制视觉诱发电位范式（c-VEP）]]、[[TBF-BCI/ZH/知识节点/方法与技术/实验范式与任务设计/P300 刺激选择范式|P300 刺激选择范式]]。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Norcia et al., 2015, J Vis) | A. M. Norcia; L. G. Appelbaum; J. M. Ales; B. R. Cottereau; B. Rossion. 2015. The steady-state visual evoked potential in vision research: A review | Journal of Vision, 15(6), 4 | [DOI](https://doi.org/10.1167/15.6.4) | 综述；摘要与正文图示说明 | 周期刺激、谐波、幅相表示；不是拼写性能研究 |
 | (Chen et al., 2015, PNAS) | X. Chen et al. 2015. High-speed spelling with a noninvasive brain-computer interface | PNAS, 112(44), E6058–E6067 | [DOI](https://doi.org/10.1073/pnas.1508080112) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4640776/) | 原始研究；摘要及正文片段，全文打开受限 | 40 目标、JFPM、短窗、在线结果；不补写未核验细节 |

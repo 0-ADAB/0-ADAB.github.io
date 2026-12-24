@@ -348,9 +348,9 @@ To be supplemented: the clauses and versions of IEC electrical safety and EEG-sp
 
 10–20 and 10–10 electrode placement systems; electrocorticographic recording (ECoG); stereotactic EEG recording (SEEG); intracortical extracellular electrical recording; intravascular neural electrical recording; EEG source localization. All of the above are methods related to this node; formal archiving and wikilink targets have not yet been confirmed.
 
-## References
+## 关键文献与资料
 
-| Citation in text | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- | --- |
 | (Mercier et al., 2022, Neuroimage)|Mercier MR et al. Advances in human intracranial electroencephalography research, guidelines and good practices|2022:119438|<https://doi.org/10.1016/j.neuroimage.2022.119438>|Methodological review and recommendations|Main text §§1.3.2, 3.3, 4.2.3.8; online reference/ground and re-referencing explanations |
 | (Metting van Rijn et al., 1990, Med Biol Eng Comput)|Metting van Rijn AC, Peper A, Grimbergen CA. High-quality recording of bioelectric events. Part 1. Interference reduction, theory and practice|1990|<https://pubmed.ncbi.nlm.nih.gov/2277538/>|Bioelectric engineering methods paper|Abstract and the authors' public webpage <https://www.biosemi.com/publications/artikel3.htm>; interference and impedance-mismatch model |

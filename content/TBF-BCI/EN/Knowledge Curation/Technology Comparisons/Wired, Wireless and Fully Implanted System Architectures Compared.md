@@ -210,7 +210,7 @@ Related navigation topics are N/SX, N/T06, and N/E03; related curation notes inc
 
 A formal version should further verify actually existing signal transmission, power supply, packaging, synchronization, system safety, and named-system nodes. The candidate dependencies above have not been verified against actual files or review status, and no formal Obsidian wikilinks are established.
 
-## References
+## 关键文献与资料
 
 This round did not obtain scientific materials or technical documentation supporting system architecture, communication performance, power consumption, packaging, long-term reliability, or safety, so no table of scientific references is provided for now.
 

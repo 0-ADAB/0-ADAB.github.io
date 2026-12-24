@@ -221,9 +221,9 @@ The following questions cannot yet be answered by the evidence verified in this 
 
 All of the above nodes have been delivered in earlier tasks, so plain-text citations are used for now.
 
-## References
+## 关键文献与资料
 
-| Main-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Merel et al., 2015, PLoS Comput Biol) | Merel J, Pianto DM, Cunningham JP, Paninski L. 2015. Encoder-Decoder Optimization for Brain-Computer Interfaces. | PLOS Computational Biology, 11(6):e1004288. | [DOI](https://doi.org/10.1371/journal.pcbi.1004288) · [Journal full text](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004288) | Theoretical research, computation, and human-in-the-loop simulation | Verified journal abstract, joint optimization framework in Results, and text around Eq. 14; the theoretical optimality conclusions have explicit model conditions and are not clinical validation. |
 | (Ganguly & Carmena, 2009, PLoS Biol) | Ganguly K, Carmena JM. 2009. Emergence of a Stable Cortical Map for [[TBF-BS/EN/05_Applications and Translation/Neuroengineering/Neuroprosthetic Control\|Neuroprosthetic Control]]. | PLOS Biology, 7(7):e1000153. | [DOI](https://doi.org/10.1371/journal.pbio.1000153) · [Journal full text](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1000153) | Original animal BCI study | Verified abstract, Results, Discussion, and text corresponding to Fig. S4; supports skills and consolidation of neural activity patterns under a fixed mapping. |

@@ -124,7 +124,7 @@ Related navigation topics are N/T01, N/T08, and N/S2. Related curation notes inc
 
 Actual foundation node files, review status, and corresponding sources have not yet been verified; therefore, only the names of candidate dependencies are retained, and no formal Obsidian wikilinks are established.
 
-## References
+## 关键文献与资料
 
 This round has not obtained scientific materials actually supporting device structure, recording performance, long-term reliability, or safety conclusions, so no table of scientific references is listed for now.
 

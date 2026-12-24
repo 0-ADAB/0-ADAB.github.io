@@ -303,9 +303,9 @@ To be supplemented: individualized human endovascular lead-field and actual loca
 
 Electrocorticography (ECoG) (population field potentials and surface sampling); [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Intracortical Extracellular Electrical Recording|Intracortical Extracellular Electrical Recording]] (parenchymal microelectrodes, distinct from endovascular macroelectrodes); [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Neural Recording Reference and Grounding Strategies|Neural Recording Reference and Grounding Strategies]] (reference and common-mode interference); [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Electrode Localization and Image Registration|Electrode Localization and Image Registration]] (individual anatomical coordinates); [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/EEG Source Localization|EEG Source Localization]] (electromagnetic forward and inverse models); [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Functional Ultrasound Imaging (fUS)|Functional Ultrasound Imaging (fUS)]] (different measurement target). Actual archive paths have not been verified, so topical text is used for now.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Buzsáki et al., 2012, Nat Rev Neurosci)|Buzsáki G, Anastassiou CA, Koch C. The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes|13:407–420|<https://doi.org/10.1038/nrn3241>|Biophysics review|Abstract and searchable body text; neural currents and extracellular fields |
 | (Hallez et al., 2007, J Neuroeng Rehabil)|Hallez H et al. Review on solving the forward problem in EEG source analysis|4:46|<https://doi.org/10.1186/1743-0003-4-46>|Methods review|Uses the general forward equation already verified in the EEG source localization node; not an endovascular-specific model |

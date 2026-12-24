@@ -1,13 +1,15 @@
 ---
 publish: true
-aliases:
-  - Passive cognitive state monitoring
-  - Passive brain-computer interface paradigm
-  - pBCI cognitive state monitoring
-  - Cognitive monitoring paradigm
+type: method
 title: Passive Cognitive State Monitoring Paradigm
 description: Without requiring users to actively issue brain-control commands, neural recordings are used to estimate task-related cognitive states, covering operational definitions, state elicitation, reference labels, confound control, and online monitoring evaluation.
-created: 2026-12-19T06:26:14.939Z
+aliases:
+- Passive cognitive state monitoring
+- Passive brain-computer interface paradigm
+- pBCI cognitive state monitoring
+- Cognitive monitoring paradigm
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Passive Cognitive State Monitoring Paradigm
@@ -31,7 +33,7 @@ The main feature of a passive brain-computer interface (pBCI) is that it uses br
 | Active BCI | The user actively generates neural patterns to issue commands | The primary goal is control intention, not natural cognitive state |
 | Reactive BCI | The user selects or attends to stimuli to produce an identifiable response | The presence or absence of external stimuli is not the sole criterion for passive BCI |
 | Passive cognitive monitoring | Cognitive state is estimated from neural activity during a primary task | The monitored signal does not require the user to actively generate it as a command |
-| Neurofeedback | Neural variables are fed back to the user to train self-regulation | The primary target of intervention is the regulation of neural variables |
+| [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback\|Neurofeedback]] | Neural variables are fed back to the user to train self-regulation | The primary target of intervention is the regulation of neural variables |
 | Neuroadaptive interface | State estimates are used to change system behavior | Involves decision-making and closed-loop intervention beyond monitoring |
 | Non-neural behavioral monitoring | Responses, eye movements, operation logs, etc. are used to predict state | Can serve as a baseline or multimodal input, but should not by itself be called a brain-computer interface |
 
@@ -133,7 +135,7 @@ Hogervorst et al. simultaneously recorded EEG, ECG, respiration, skin conductanc
 | EEG | Scalp potentials, spectra, event-related components | EMG, eye movements, referencing scheme, task-related sensory input |
 | Pupil / eye movements | Pupil size, fixation, blinks, and eye closure | Illumination, visual task, calibration, and missing data |
 | ECG / heart rate variability | Inter-beat intervals and their variability | Respiration, posture, movement, medication, and time window |
-| Skin conductance | Skin-conductance-related changes | Arousal, emotion, temperature, movement |
+| Skin conductance | Skin-conductance-related changes | [[TBF-BS/EN/02_Research Objects and Scales/Whole-Brain States and Physiological Processes/Arousal\|Arousal]], emotion, temperature, movement |
 | Behavior | Reaction time, operational errors, trajectory performance | Task difficulty, strategy, motor ability, and practice |
 
 If the research goal is purely brain-signal monitoring, it should be clearly indicated which auxiliary signals are used for labeling or artifact rejection and which enter the inference. When actual deployment permits multimodal input, the joint effect can be evaluated, but all predictive information cannot be interpreted as coming from neural activity.
@@ -464,17 +466,17 @@ This is evidence for using expectation-violation-related brain responses in impl
 
 The above limitations are organized from the verified load studies, experience-sampling studies, and cross-task studies (Brouwer et al., 2012, J Neural Eng; Hogervorst et al., 2014, Front Neurosci; Compton et al., 2024, Cogn Affect Behav Neurosci; Wang et al., 2024, IEEE JBHI). Within the scope verified in this node, no unified neural ground truth or unified operating point applicable to all cognitive states, tasks, and individuals has been obtained. The mathematical definitions and engineering check recommendations in this article should be used according to the specific research object.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors / institution, year, and title | Journal / publication information | DOI / stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Zander & Kothe, 2011, J Neural Eng) | Thorsten O. Zander & Christian Kothe. Towards passive brain-computer interfaces: applying brain-computer interface technology to human-machine systems in general | J Neural Eng 8:025005 | [DOI](https://doi.org/10.1088/1741-2560/8/2/025005); [abstract](https://pubmed.ncbi.nlm.nih.gov/21436512/) | Conceptual review | Abstract and the authors' study description: definitions of passive BCI and cognitive monitoring; not evidence of a uniform effect. |
 | (Brouwer et al., 2012, J Neural Eng) | Anne-Marie Brouwer et al. Estimating workload using EEG spectral power and ERPs in the n-back task | J Neural Eng 9:045008 | [DOI](https://doi.org/10.1088/1741-2560/9/4/045008) | Original study | Published abstract: n-back, spectral / ERP comparison, time scales, and results; full methods not verified. |
 | (Hogervorst et al., 2014, Front Neurosci) | Maarten A. Hogervorst, Anne-Marie Brouwer & Jan B. F. van Erp. Combining and comparing EEG, peripheral physiology and eye-related measures for the assessment of mental workload | Front Neurosci 8:322 | [DOI](https://doi.org/10.3389/fnins.2014.00322); [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC4196537/) | Original study | Methods, Fig. 3, and Discussion: confound control, scales, multisensor comparison, and non-significant gain; simulated online. |
-| (Lim et al., 2018, IEEE TNSRE) | W. L. Lim, O. Sourina & L. P. Wang. STEW: Simultaneous Task EEG Workload Data Set | IEEE TNSRE 26:2106–2114 | [DOI](https://doi.org/10.1109/TNSRE.2018.2872924) | Original data study | Abstract: 48 participants, SIMKAP, ratings, and three-level classification; data not downloaded. |
+| (Lim et al., 2018, IEEE TNSRE) | W. L. Lim, O. Sourina & L. P. Wang. STEW: Simultaneous Task EEG [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Workload\|Workload]] Data Set | IEEE TNSRE 26:2106–2114 | [DOI](https://doi.org/10.1109/TNSRE.2018.2872924) | Original data study | Abstract: 48 participants, SIMKAP, ratings, and three-level classification; data not downloaded. |
 | (Cao et al., 2019, Sci Data) | Zehong Cao, Chun-Hsiang Chuang, Jung-Kai King & Chin-Teng Lin. Multi-channel EEG recordings during a sustained-attention driving task | Scientific Data 6:19 | [DOI](https://doi.org/10.1038/s41597-019-0027-4) | Original data description | Abstract and data description: continuous driving, event time markers; reaction time is a behavioral reference, not a direct drowsiness ground truth. |
 | (Compton et al., 2024, Cogn Affect Behav Neurosci) | Rebecca J. Compton et al. Effects of task context on EEG correlates of mind-wandering | Cogn Affect Behav Neurosci 24:72–86 | [DOI](https://doi.org/10.3758/s13415-023-01138-9); [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC10827903/) | Original study | Methods and Discussion: experience probes, task context, neural results, and exclusion limitations; not an online decoding validation. |
 | (Hinss et al., 2023, Sci Data) | Marcel F. Hinss et al. Open multi-session and multi-task EEG cognitive Dataset for passive brain-computer Interface Applications | Scientific Data 10:85 | [DOI](https://doi.org/10.1038/s41597-022-01898-y) | Original data description | Abstract, Data Records: multi-task, multi-session, and BIDS; no download or reproduction performed. |
-| (Wang et al., 2024, IEEE JBHI) | Tao Wang et al. Using Semi-Supervised Domain Adaptation to Enhance EEG-Based Cross-Task Mental Workload Classification Performance | IEEE J Biomed Health Inform 28:7032–7039 | [DOI](https://doi.org/10.1109/JBHI.2024.3452410) | Original algorithm study | Abstract: cross-task and semi-supervised adaptation; target-domain data details not verified. |
+| (Wang et al., 2024, IEEE JBHI) | Tao Wang et al. Using Semi-Supervised Domain Adaptation to Enhance EEG-Based Cross-Task Mental [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Workload\|Workload]] Classification Performance | IEEE J Biomed Health Inform 28:7032–7039 | [DOI](https://doi.org/10.1109/JBHI.2024.3452410) | Original algorithm study | Abstract: cross-task and semi-supervised adaptation; target-domain data details not verified. |
 | (Zander et al., 2016, PNAS) | Thorsten O. Zander, Laurens R. Krol, Niels P. Birbaumer & Klaus Gramann. Neuroadaptive technology enables implicit cursor control based on medial prefrontal cortex activity | PNAS 113:14898–14903 | [DOI](https://doi.org/10.1073/pnas.1605155114); [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC5206562/) | Original human study | Results and Methods: expectation violation, neural classification, and implicit adaptation; limited to the experimental context. |
 | (NASA, official TLX documentation) | National Aeronautics and Space Administration. NASA Task Load Index (TLX) | Official web page, verified on 2026-12-09 | [NASA official documentation](https://www.nasa.gov/human-systems-integration-division/nasa-task-load-index-tlx/) | Official scale description | Six subscales and weighted subjective load assessment; not a direct measurement of neural state. |

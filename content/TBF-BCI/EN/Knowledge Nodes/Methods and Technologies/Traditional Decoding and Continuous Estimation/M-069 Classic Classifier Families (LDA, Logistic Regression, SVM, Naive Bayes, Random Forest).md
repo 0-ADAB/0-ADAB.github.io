@@ -132,7 +132,7 @@ It can output feature importance: the accumulated decrease in impurity across sp
 
 In motor imagery and event-related potential (ERP) classification it is usually not the first choice, and linear discriminant analysis and support vector machines remain the mainstream benchmarks (Lotte et al., 2007, J Neural Eng; Lotte et al., 2018, J Neural Eng). Verifiable systematic comparisons are few: one sensorimotor rhythm BCI study reported that random forest was about 3 percentage points better than regularized LDA in offline simulation, demonstrated for the first time that it can run online, and showed that performance was constant over a very wide parameter range (Steyrl et al., 2016, Biomed Tech); another single-trial study used it to decode covert and overt speech, with accuracies of 67±9% for covert and 75±7% for overt speech across six tasks (Tottrup et al., 2019, IEEE Int Conf Rehabil Robot). Within the retrieved literature (PubMed and Crossref, with search terms combining random forest with EEG, P300, motor imagery, and brain-computer interface), no systematic comparison covering multiple datasets and multiple classifiers was found, so an average cross-study gain should not be stated.
 
-## References
+## 关键文献与资料
 
 | Owning subsection | In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

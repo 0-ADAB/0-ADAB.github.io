@@ -1,18 +1,11 @@
 ---
 publish: true
-aliases:
-  - modified Beer–Lambert law
-  - MBLL
-  - differential MBLL
-  - dMBLL
-  - Beer–Lambert law
-  - BLL
-  - differential pathlength factor
-  - DPF
-  - partial pathlength
-title: Modified Beer–Lambert Law
-description: The modified Beer–Lambert law linearly links changes in light attenuation in scattering tissue to changes in chromophore concentration through a differential pathlength factor; because the geometric term is unknown, it can yield only relative changes in concentration.
-created: 2026-12-18T17:40:10.077Z
+type: concept
+title: "Modified Beer–Lambert Law"
+description: "The modified Beer–Lambert law linearly links changes in light attenuation in scattering tissue to changes in chromophore concentration through a differential pathlength factor; because the geometric term is unknown, it can yield only relative changes in concentration."
+aliases: ["modified Beer–Lambert law", "MBLL", "differential MBLL", "dMBLL", "Beer–Lambert law", "BLL", "differential pathlength factor", "DPF", "partial pathlength"]
+review_status: needs_review
+agent: Qwen3.8-Flash
 ---
 
 # Modified Beer–Lambert Law
@@ -161,9 +154,9 @@ Mean optical pathlength is a property of all detected photons, whereas "how much
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/C-100 Continuous Decoding Metrics (Correlation Coefficient, R2, RMSE)|C-100 Continuous Decoding Metrics (Correlation Coefficient, R2, RMSE)]]: evaluation conventions when relative concentration changes serve as targets of continuous decoding.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)|Brain-Computer Interface (BCI)]]: the parent concept.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Delpy et al., 1988, Phys Med Biol) | Delpy D. T., Cope M., van der Zee P., Arridge S., Wray S. & Wyatt J., 1988, Estimation of optical pathlength through tissue from direct time of flight measurement | Physics in Medicine and Biology, 33(12): 1433–1442 | https://doi.org/10.1088/0031-9155/33/12/008 (PMID 3237772) | Original methodological study (time-domain time of flight + Monte Carlo + phantoms + rat head) | Abstract-level verification only: supports "quantification in scattering media requires knowledge of the optical pathlength, which can be estimated from picosecond pulse time of flight," "the mean of the temporally dispersed pulse is related to the pathlength used in quantitative spectroscopy," and "the pathlength across the rat head is 5.3±0.3 times the head diameter"; the MBLL formula wording is taken from Oshina & Spigulis (2021)'s citation of this paper |
 | (Cope et al., 1988, Adv Exp Med Biol) | Cope M., Delpy D. T., Reynolds E. O., Wray S., Wyatt J. & van der Zee P., 1988, Methods of quantitating cerebral near infrared spectroscopy data | Advances in Experimental Medicine and Biology, 222: 183–189 | https://doi.org/10.1007/978-1-4615-9510-6\_21 (PMID 3129910) | Conference-proceedings-style methodological report (no public abstract) | Verified only at title and publication-information level; used to illustrate the contemporaneous origin of MBLL; does not support any formula, numerical value, or limitation entry in this node |

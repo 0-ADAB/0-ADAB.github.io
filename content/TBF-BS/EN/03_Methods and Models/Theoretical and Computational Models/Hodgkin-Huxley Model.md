@@ -225,11 +225,11 @@ NEURON provides a simulation environment for multicompartment membrane current m
 - **Molecules, cells, and mechanisms**: action potential, voltage-gated sodium channel, voltage-gated potassium channel, Nav1.2/Nav1.6, axon initial segment, dendritic backpropagation, membrane potential, reversal potential, gating current, ion channel stochasticity.
 - **Cross-topic connections**: excitability and threshold, neural coding, reproducibility, model identifiability, evidence and causal inference.
 
-## References
+## 关键文献与资料
 
 > **Citation convention:** The main text uniformly uses `(Author, Year, Journal abbreviation)`; the four 1952 _J Physiol_ studies by the same author combination are labeled `1952a–1952d` in the order of the table in this article, to avoid confusing the four. The literature table marks "nature of the material" and "main support/limitations"; material type is not a ranking of evidence strength. This table is not a systematic review or an exhaustive search of all years.
 
-| Main-text citation | Authors, year, and full title | Journal, volume, and pages | DOI / permanent link | Nature of material | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | `(Hodgkin & Huxley, 1939, Nature)` | A. L. Hodgkin; A. F. Huxley (1939). _Action Potentials Recorded from Inside a Nerve Fibre_ | Nature 144: 710–711 | [doi:10.1038/144710a0](https://doi.org/10.1038/144710a0) | Original electrophysiological experiment | Demonstrated that action potentials can be recorded from inside the giant axon; did not give the later conductance gating equations. |
 | `(Hodgkin & Katz, 1949, J Physiol)` | A. L. Hodgkin; B. Katz (1949). _The effect of sodium ions on the electrical activity of the giant axon of the squid_ | J Physiol 108(1): 37–77 | [doi:10.1113/jphysiol.1949.sp004310](https://doi.org/10.1113/jphysiol.1949.sp004310) | Original ion-manipulation experiment | Supports the dependence of the action potential on extracellular Na⁺; does not directly measure the molecular structure of each channel. |

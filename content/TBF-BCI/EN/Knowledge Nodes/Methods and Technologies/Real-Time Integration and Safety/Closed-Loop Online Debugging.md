@@ -325,9 +325,9 @@ To be supplemented: independent benchmarks of real-time scheduling and worst-cas
 
 Stimulation–Recording Timing Coordination; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Neural Recording Reference and Grounding Strategies|Neural Recording Reference and Grounding Strategies]]; Stimulation Parameter Coding and Sensory Calibration; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Neural Writing and Feedback Technologies/Closed-Loop Deep Brain Stimulation (aDBS)|Closed-Loop Deep Brain Stimulation (aDBS)]]; Brain-Triggered Spinal Cord Electrical Stimulation; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Electromagnetic Compatibility and Electrical Safety Testing|Electromagnetic Compatibility and Electrical Safety Testing]]. Actual archives and backlinks have not been checked.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year and title | Journal / release information | DOI / stable link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Schalk et al., 2004, IEEE TBME) | Schalk G et al. [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Non-invasive and Software Platforms/BCI2000\|BCI2000]]: a general-purpose brain-computer interface (BCI) system | 51:1034–1043 | <https://doi.org/10.1109/TBME.2004.827072> | Method and platform paper | Formal abstract and research-institution records; modular architecture |
 | (Wilson et al., 2010, IEEE TBME) | Wilson JA et al. A procedure for measuring latencies in brain-computer interfaces | 2010 Jul | <https://doi.org/10.1109/TBME.2010.2047259> | Engineering primary study | Formal abstract and public full-text excerpts; actual latency and output, tables not recalculated |

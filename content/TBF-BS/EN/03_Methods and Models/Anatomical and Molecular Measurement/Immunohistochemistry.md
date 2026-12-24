@@ -264,13 +264,13 @@ Chitsaz and colleagues developed batch-processable multiplex immunofluorescence 
 - **Common molecules and indicators**: NeuN / RBFOX3, GFAP, Iba1, TMEM119, c-Fos, TH, MBP, MAP2, PSD-95, synaptophysin, AMPA receptor.
 - **Measurement and evidence themes**: cell markers, protein abundance, spatial colocalization, epitope accessibility, autofluorescence, tissue processing artifacts, false positives and false negatives, reproducibility, [[TBF-BS/EN/04_Evidence and Reasoning/Types of Inference/Correlation and Causation|correlation and causation]].
 
-## References
+## 关键文献与资料
 
 **The main text uses the format `(Author et al., Year, Journal abbreviation)`.** Two-author citations retain both surnames with `&`; single authors do not add `et al.`; multiple citations are separated by semicolons. The reference table includes citation keys consistent with the main text, titles, journal information, DOI permanent links, nature of source, and main support and limitations.
 
 **Nature-of-source note:** includes original methods, antigen identity and tissue labeling experiments, technical specifications and reviews, cross-tissue applications, and recent software tools; expert proposals and commentaries do not count as independent replications. The 2025 tumor-tissue original method is not described as adult brain validation, and the 2026 brain spatial image retrieval tool is not described as a brain circuit causality study.
 
-| In-text citation | Authors, year, and paper title | Journal and volume/pages | DOI / permanent link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | `(Coons & Kaplan, 1950, J Exp Med)` | Coons AH, Kaplan MH (1950). Localization of antigen in tissue cells. II. Improvements in a method for the detection of antigen by means of fluorescent antibody. | J Exp Med 91(1):1–13 | [DOI](https://doi.org/10.1084/jem.91.1.1) | Original fluorescent antibody technique | Demonstrated that tissue antigens can be localized by fluorescent antibodies; does not validate the specificity of all modern primary antibodies. |
 | `(Nakane & Pierce, 1966, J Histochem Cytochem)` | Nakane PK, Pierce GB Jr (1966). Enzyme-labeled antibodies: preparation and application for the localization of antigens. | J Histochem Cytochem 14(12):929–931 | [DOI](https://doi.org/10.1177/14.12.929) | Original enzyme-labeled antibody method | Demonstrated enzyme-labeled tissue localization; reaction intensity is not absolute protein quantification. |

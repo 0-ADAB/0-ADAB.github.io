@@ -1,13 +1,15 @@
 ---
 publish: true
-aliases:
-  - MOABB
-  - Mother of All BCI Benchmarks
-  - MOABB benchmark evaluation
-  - Open BCI Benchmark Evaluation
+type: method
 title: MOABB Benchmark Evaluation
 description: Use the open Mother of All BCI Benchmarks framework to organize EEG datasets, paradigms, decoding pipelines, and evaluation protocols; conduct reproducible within-session, cross-session, and cross-subject algorithm comparisons; and correctly handle data leakage, statistical inference, and the boundary of generalization to deployment.
-created: 2026-12-18T18:31:34.770Z
+aliases:
+- MOABB
+- Mother of All BCI Benchmarks
+- MOABB benchmark evaluation
+- Open BCI Benchmark Evaluation
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # MOABB Benchmark Evaluation
@@ -284,9 +286,9 @@ To be supplemented: actual script execution in a fixed environment, verification
 
 Closed-loop online debugging; real-time processing and buffer scheduling; software version and model traceability; neural data encryption and access control; functional near-infrared spectroscopy (fNIRS); electrocorticography (ECoG) recording techniques. The last two are used for methodological boundary comparison and do not imply that MOABB covers all their data. Archiving and wikilinks remain to be verified.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Jayaram & Barachant, 2018, J Neural Eng)|Jayaram V, Barachant A. MOABB: trustworthy algorithm benchmarking for BCIs|15:066011|<https://doi.org/10.1088/1741-2552/aadea0>; <https://pubmed.ncbi.nlm.nih.gov/30177583/>|Original method paper|Abstract; 12 datasets, more than 250 people, not recomputed |
 | (Chevallier et al., 2024, arXiv)|Chevallier S, Carrara I, Aristimunha B et al. The largest EEG-based BCI reproducibility study for open science: the MOABB benchmark|arXiv:2404.15319, 2024-04-03|<https://arxiv.org/abs/2404.15319>|Public preprint|HTML body, abstract, and official results; 36 datasets, 30 pipelines, journal version not confirmed |

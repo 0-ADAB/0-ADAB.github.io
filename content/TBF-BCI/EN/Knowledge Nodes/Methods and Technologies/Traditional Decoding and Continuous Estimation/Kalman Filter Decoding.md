@@ -321,9 +321,9 @@ Reproduction basis: original Eqs. 1–12, §III-E, and Table II. The original an
 
 Basis: Wu et al. (2006, Neural Comput); Malik et al. (2011, IEEE TNSRE, §III–V); Gilja et al. (2012, Nat Neurosci). The matrix diagnostics, phase-wise analyses, and latency measurements in the table are engineering check recommendations. The studies included here support the technical feasibility of specific neural decoding and control tasks and are insufficient on their own to demonstrate long-term clinical functional benefit or general superiority over other algorithms.
 
-## References
+## 关键文献与资料
 
-| Cited in text | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Kalman, 1960, J Basic Eng) | Kalman RE. 1960. A New Approach to Linear Filtering and Prediction Problems | J Basic Eng, 82(1), 35–45 | [DOI](https://doi.org/10.1115/1.3662552) | Foundational theoretical paper | Verified publication information and abstract; supports the theoretical origin of linear optimal filtering; full text not verified page by page |
 | (Wu et al., 2006, Neural Comput) | Wu W, Gao Y, Bienenstock E, Donoghue JP, Black MJ. 2006. Bayesian Population Decoding of Motor Cortical Activity Using a Kalman Filter | Neural Comput, 18(1), 80–118 | [DOI](https://doi.org/10.1162/089976606774841585); [PubMed](https://pubmed.ncbi.nlm.nih.gov/16354382/); [Author institutional archive](https://www.dam.brown.edu/people/elie/papers/Wu%20et%20al%20Neural%20Comp%202006.pdf) | Original neural decoding study | Verified PubMed abstract and publication information; the institutional archive link was retrieved, but the full text was not verified page by page |

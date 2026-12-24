@@ -186,9 +186,9 @@ O'Sullivan et al. (2015, Cereb. Cortex) inferred the attended speaker in a multi
 
 [[TBF-BS/EN/02_Research Objects and Scales/Whole-Brain States and Physiological Processes/Arousal|Arousal]] and alertness: basic readiness and persistence; prediction error and error monitoring: conflict, feedback evaluation, and control adjustment; time-domain and frequency-domain representations: ERP and frequency tagging; phase and amplitude: neural response quantification. The formal independent nodes for P300, SSVEP, auditory attention decoding, and ANT await vault-wide verification.
 
-## References
+## 关键文献与资料
 
-| Citation in text | Authors/institution, year, and title | Journal/publication information | DOI/permanent link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Petersen & Posner, 2012, Annu. Rev. Neurosci. | Petersen SE, Posner MI. The Attention System of the Human Brain: 20 Years After | 35:73–89 | https://doi.org/10.1146/annurev-neuro-062111-150525 | Review; relevant sections of PMC full text verified | Alerting, orienting, executive control framework and network evolution; not fixed independent anatomical modules. |
 | Corbetta & Shulman, 2002, Nat. Rev. Neurosci. | Corbetta M, Shulman GL. Control of goal-directed and stimulus-driven attention in the brain | 3(3):201–215 | https://doi.org/10.1038/nrn755 | Review; abstract verified | Partially separate networks for goal-directed and stimulus-driven selection. |

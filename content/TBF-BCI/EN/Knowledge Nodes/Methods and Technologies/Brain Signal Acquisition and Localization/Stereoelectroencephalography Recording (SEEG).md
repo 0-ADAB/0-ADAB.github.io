@@ -253,9 +253,9 @@ To be supplemented: the statistical discrepancy between Jensen's official full t
 
 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Electrode Localization and Image Registration|Electrode Localization and Image Registration]] (anatomical localization of contacts); [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/EEG Source Localization|EEG Source Localization]] (source estimation differs from direct SEEG potential sampling, and the latter is still not the ground truth of whole-brain sources); [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Magnetoencephalography Recording (MEG)|Magnetoencephalography Recording (MEG)]] (another electromagnetic observation). Knowledge-base archive paths have not yet been verified, so plain text is used for now.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Alomar et al., 2016, Neurosurg Clin N Am)|Alomar S, Jones J, Maldonado A, Gonzalez-Martinez J. The Stereo-[[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography\|Electroencephalography]] Methodology|27:83–95|<https://doi.org/10.1016/j.nec.2015.08.003>|Clinical method review|PubMed abstract; three-dimensional epilepsy network methodology and boundaries |
 | (Mercier et al., 2022, Neuroimage)|Mercier MR et al. Advances in human intracranial electroencephalography research, guidelines and good practices|2022:119438|<https://doi.org/10.1016/j.neuroimage.2022.119438>|Research method review and recommendations|Body text §§1.3, 2.1, 3 accessible; acquisition, spatial sampling, re-referencing, and pathological quality control |

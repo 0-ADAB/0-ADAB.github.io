@@ -1,12 +1,14 @@
 ---
 publish: true
+type: question
+title: "How Is Neural Stimulation Injury Risk Assessed?"
+description: "Reviews risk assessment methods for neural tissue and electrode–tissue interface injury in BCI and neural prostheses that inject charge into the nervous system, centered on Shannon's criterion, electrochemical charge-injection windows, and medical device risk management, with original parameter ranges, microelectrode extrapolation limits, and counterexamples."
 aliases:
-  - Assessment of Tissue Injury Risk from Neural Stimulation
-  - Evaluation of Electrical Stimulation Injury Thresholds
-  - Safety assessment of neural stimulation-induced damage
-title: How Is Neural Stimulation Injury Risk Assessed?
-description: Reviews risk assessment methods for neural tissue and electrode–tissue interface injury in BCI and neural prostheses that inject charge into the nervous system, centered on Shannon's criterion, electrochemical charge-injection windows, and medical device risk management, with original parameter ranges, microelectrode extrapolation limits, and counterexamples.
-created: 2026-12-19T06:26:15.773Z
+  - "Assessment of Tissue Injury Risk from Neural Stimulation"
+  - "Evaluation of Electrical Stimulation Injury Thresholds"
+  - "Safety assessment of neural stimulation-induced damage"
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # How Is Neural Stimulation Injury Risk Assessed?
@@ -103,9 +105,9 @@ The following are limitations raised by the cited literature and issues this nod
 - The physical mechanism of the Shannon boundary: how much is contributed by overexcitation/excitotoxicity versus toxicity of platinum dissolution products, requiring direct testing with histological endpoints (Kumsa et al., 2019, J Neural Eng).
 - Methods for extrapolating short-term animal data to long-term human implantation, and the limitation imposed by inconsistent stimulation parameter reporting on cross-study comparison (Cogan et al., 2016, J Neural Eng).
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/organization, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Shannon, 1992, IEEE TBME) | Shannon RV. A model of safe levels for electrical stimulation | IEEE Transactions on Biomedical Engineering, 39(4):424–426 | [10.1109/10.126616](https://doi.org/10.1109/10.126616) | Original model study (abstract verified; equation cross-checked against Cogan 2016 Eq. 1) | Proposes $\log D=k-\log Q$ and near/mid/far-field distinctions; $k$ based on limited cat cortex data, applicability scope cross-checked against Cogan 2016 review |
 | (McCreery et al., 1990, IEEE TBME) | McCreery DB, Agnew WF, Yuen TGH, Bullara LA. Charge density and charge per phase as cofactors in neural injury induced by electrical stimulation | IEEE Transactions on Biomedical Engineering, 37(10):996–1001 | [10.1109/10.102812](https://doi.org/10.1109/10.102812) | Original animal experiment (abstract verified) | Charge density and charge per phase jointly determine injury threshold; limited to cat cortex, 7 h, 50 Hz, 0.4 ms/phase |

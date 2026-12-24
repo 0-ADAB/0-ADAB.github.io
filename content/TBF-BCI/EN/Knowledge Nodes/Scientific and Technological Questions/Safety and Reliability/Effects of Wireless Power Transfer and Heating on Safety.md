@@ -196,9 +196,9 @@ The following are questions that the materials of this round cannot yet adequate
 - What is the actual local thermal behavior of multi-component systems under different coupling states and abnormal charging stages, and is functional risk after protection triggering controlled?
 - Which device-specific temperature–time evidence can support charging restrictions and long-term use conditions for specific populations?
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/organization, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Singer & Robinson, 2021, Adv Healthc Mater) | Singer A, Robinson JT. Wireless Power Delivery Techniques for Miniature Implantable Bioelectronics | Advanced Healthcare Materials 10(17), e2100664 | https://doi.org/10.1002/adhm.202100664 | Review | PubMed abstract and searchable excerpts from publisher Section 3; power delivery techniques and safety constraints |
 | (Ibrahim et al., 2007, Ann Biomed Eng) | Ibrahim TS, Abraham D, Rennaker RL. Electromagnetic power absorption and temperature changes due to brain machine interface operation | Annals of Biomedical Engineering 35(5), 825–834 | https://doi.org/10.1007/s10439-007-9264-3 | Original computational study | PubMed abstract; temperature rise from direct radiofrequency absorption and chip dissipation, not human measurement |

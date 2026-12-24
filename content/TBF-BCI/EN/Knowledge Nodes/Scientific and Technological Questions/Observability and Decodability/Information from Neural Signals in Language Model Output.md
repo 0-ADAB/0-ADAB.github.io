@@ -1,8 +1,11 @@
 ---
 publish: true
-title: How Much Information in Language Model Output Comes from Neural Signals?
-description: Taking neural language decoding as its subject, this note distinguishes the contributions of neural input, language priors, and external context to text generation, organizes evidence from language-model ablation, neural-input permutation, and noise-control studies, and explains the applicable boundaries of error metrics and conditional mutual information.
-created: 2026-12-19T06:26:15.750Z
+type: question
+title: "How Much Information in Language Model Output Comes from Neural Signals?"
+description: "Taking neural language decoding as its subject, this note distinguishes the contributions of neural input, language priors, and external context to text generation, organizes evidence from language-model ablation, neural-input permutation, and noise-control studies, and explains the applicable boundaries of error metrics and conditional mutual information."
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # How Much Information in Language Model Output Comes from Neural Signals?
@@ -378,11 +381,11 @@ The evidence included in this node cannot yet adequately answer the following sp
 
 These are the answer boundaries of the included evidence, not a statement that the field lacks research. Different languages, end-to-end models, direct speech-synthesis systems, and the latest preprints were not specifically systematically verified.
 
-## References
+## 关键文献与资料
 
 Verification date: 2026-12-07. The table below distinguishes formal abstracts, figure captions, searchable publisher or PMC full-text excerpts, and textbook definitions. Some full-text pages had restricted access; retrieved abstracts and text fragments are not called full-text verification.
 
-| In-text citation | Author/body, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Moses et al., 2021, N Engl J Med) | Moses DA et al. (2021). Neuroprosthesis for Decoding Speech in a Paralyzed Person with Anarthria. | New England Journal of Medicine, 385(3), 217–227. | [DOI](https://doi.org/10.1056/NEJMoa2027540); [PubMed](https://pubmed.ncbi.nlm.nih.gov/34260835/); [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8972947/) | Original human implanted study | Formal abstract and publisher/PMC excerpts of Figure 2A-related results verified: language-model comparison, isolated-word classification; single-participant limited-vocabulary study, full-text revisit restricted. |
 | (Willett et al., 2023, Nature) | Willett FR et al. (2023). A high-performance speech neuroprosthesis. | Nature, 620, 1031–1036. | [DOI](https://doi.org/10.1038/s41586-023-06377-x); [PubMed](https://pubmed.ncbi.nlm.nih.gov/37612500/); [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10468393/) | Original human implanted study | Formal abstract, Table 1, and text excerpts on language model and RNN verified: PER, WER, post hoc language-model improvement; information proportions of the two components cannot be computed. |

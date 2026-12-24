@@ -369,9 +369,9 @@ Bastos and Schoffelen's tutorial provides simulations of coherence, phase synchr
 - PAC can arise from nonsinusoidal waves, harmonics, or common transients; significance does not prove physiological coupling between two independent oscillations.
 - Current evidence comes mainly from abstracts of methods papers, public full text, and software interfaces; complete scores of original online phase-synchronization studies and specific protocols of recent connectivity-decoding experiments remain to be rechecked. Algorithms were not independently reproduced nor systematically reviewed, and no general performance ranking is made.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, title | Journal/release info | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Lachaux et al., 1999, Hum Brain Mapp | Lachaux JP, Rodriguez E, Martinerie J, Varela FJ (1999). Measuring phase synchrony in brain signals. | 8:194–208 | https://pubmed.ncbi.nlm.nih.gov/10619414/ | Original method | Abstract and PMC full-text entry; frequency-specific phase synchronization |
 | Nolte et al., 2004, Clin Neurophysiol | Nolte G et al. (2004). Identifying true brain interaction from EEG data using the imaginary part of coherency. | 115:2292–2307 | https://doi.org/10.1016/j.clinph.2004.04.029 | Original method and human study | Abstract; real mixing, ~20 Hz finger-movement result |

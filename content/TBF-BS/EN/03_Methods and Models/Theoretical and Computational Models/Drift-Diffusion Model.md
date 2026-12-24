@@ -238,11 +238,11 @@ When (v=0), the continuous limit is (P(\text{upper boundary})=1/2), (\mathbb E\[
 - **Topic candidates with drafts already written in earlier sessions:** reinforcement learning model, Bayesian perceptual model, Hebbian learning, divisive normalization model, central executive network.
 - **Priority verification and possible split topics:** sequential sampling models, random walk, evidence accumulation, signal detection theory, linear ballistic accumulator, decision threshold, speed–accuracy tradeoff, reaction-time distribution, Bayesian parameter estimation, parameter identifiability, neural evidence accumulation, LIP, urgency, time-varying decision boundaries, reinforcement learning–DDM.
 
-## References
+## 关键文献与资料
 
 > **Citation format:** The main text consistently uses `(author et al., year, journal abbreviation)`; for two authors, both surnames are retained, and for a single author the single surname is retained. The reference table is sorted by year and includes the formal title, volume/pages, DOI/permanent link, evidence type, and applicable boundary for every source. **This is a representative compilation, not a systematic literature search or meta-analysis.** DOIs and volume/pages follow the formally published version; papers published online in 2026 whose volume/pages are not yet confirmed are left without speculative numbers.
 
-| In-text citation | Authors, year, and full title | Journal / volume/pages | DOI/permanent link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Stone, 1960, Psychometrika) | M. Stone (1960). _Models for choice-reaction time_ | Psychometrika 25:251–260 | [10.1007/BF02289729](https://doi.org/10.1007/BF02289729) | Early mathematical theory | One of the earliest mathematical formulations of sequential choice reaction time; not contemporary neural circuit validation. |
 | (Ratcliff, 1978, Psychol Rev) | R. Ratcliff (1978). _A theory of memory retrieval_ | Psychol Rev 85(2):59–108 | [10.1037/0033-295X.85.2.59](https://doi.org/10.1037/0033-295X.85.2.59) | Classic theory + experimental application | Applied a continuous random walk to memory retrieval and RT distributions; the original question is not the same as all modern perceptual decision tasks. |

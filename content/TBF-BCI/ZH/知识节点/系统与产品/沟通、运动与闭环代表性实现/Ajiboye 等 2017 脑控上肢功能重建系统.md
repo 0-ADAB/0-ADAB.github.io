@@ -1,10 +1,11 @@
 ---
 publish: true
-aliases:
-  - FES+iBCI system
-title: Ajiboye 等 2017 脑控上肢功能重建系统
-description: 结合皮层内脑机接口、功能性电刺激及电动上肢支撑装置，在一名慢性高位颈髓损伤受试者中验证自主伸手与抓握的研究系统。
-created: 2026-12-18T14:40:57.290Z
+type: system
+title: "Ajiboye 等 2017 脑控上肢功能重建系统"
+description: "结合皮层内脑机接口、功能性电刺激及电动上肢支撑装置，在一名慢性高位颈髓损伤受试者中验证自主伸手与抓握的研究系统。"
+aliases: ["FES+iBCI system"]
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Ajiboye 等 2017 脑控上肢功能重建系统
@@ -90,8 +91,8 @@ created: 2026-12-18T14:40:57.290Z
 
 - [原始研究全文及补充资料入口（PMC5516547）](https://pmc.ncbi.nlm.nih.gov/articles/PMC5516547/)
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Ajiboye et al., 2017, Lancet) | Ajiboye, A. B., Willett, F. R., Young, D. R., et al. (2017). Restoration of reaching and grasping movements through brain-controlled muscle stimulation in a person with tetraplegia: a proof-of-concept demonstration. | The Lancet, 389(10081), 1821–1830. PMID: 28363483；PMC: PMC5516547。 | [DOI: 10.1016/S0140-6736(17)30601-3](https://doi.org/10.1016/S0140-6736\(17\)30601-3)；[PMC 作者稿全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5516547/) | 人体原始研究；单受试者概念验证 | 已核验公开作者稿正文 Methods、Results、Discussion 及图注；出版商题名与 PMC 作者稿题名略有差异，以正式发表题名著录。支持该版本架构、任务结果及观察到的限制，不支持群体临床有效性结论。 |

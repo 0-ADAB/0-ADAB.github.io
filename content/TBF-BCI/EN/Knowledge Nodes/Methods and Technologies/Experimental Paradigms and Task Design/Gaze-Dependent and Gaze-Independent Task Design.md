@@ -1,12 +1,14 @@
 ---
 publish: true
-aliases:
-  - Gaze-dependent and gaze-independent BCI task design
-  - Gaze-dependent and gaze-independent paradigms
-  - Overt and covert visual attention task design
+type: method
 title: Visual Gaze-Dependent and Gaze-Independent Task Design
 description: By distinguishing gaze position, visual attention targets, and neural decoding inputs, construct and validate visual brain-computer interface tasks that are either gaze-dependent or require no target fixation.
-created: 2026-12-19T06:26:14.942Z
+aliases:
+- Gaze-dependent and gaze-independent BCI task design
+- Gaze-dependent and gaze-independent paradigms
+- Overt and covert visual attention task design
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Visual Gaze-Dependent and Gaze-Independent Task Design
@@ -15,7 +17,7 @@ created: 2026-12-19T06:26:14.942Z
 
 ## Quick Understanding
 
-In a visual brain-computer interface (Brain–Computer Interface, BCI), the user can look directly at a flickering symbol, or can keep the eyes oriented toward the center while allocating attention to peripheral targets. In the two cases, the retinal positions of the stimuli and the attention-modulated neural activity may differ. Even when both systems use electroencephalography (Electroencephalography, EEG), they may depend differently on the capacity to move the eyes.
+In a visual brain-computer interface (Brain–Computer Interface, BCI), the user can look directly at a flickering symbol, or can keep the eyes oriented toward the center while allocating attention to peripheral targets. In the two cases, the retinal positions of the stimuli and the attention-modulated neural activity may differ. Even when both systems use electroencephalography ([[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography|Electroencephalography]], EEG), they may depend differently on the capacity to move the eyes.
 
 Although the conventional P300 matrix speller uses event-related potentials as its main identification signal, early visual evoked components may likewise provide discriminative information. After the gaze is fixed at the center of the matrix, its identification performance may decline. When designing tasks for users who do not fixate the target, one can use sparse layouts suited to peripheral vision, feature attention at a common location, or overlapping stimuli, so that the candidate targets need not be distinguished by an obvious shift of gaze (Brunner et al., 2010, J Neural Eng; Treder & Blankertz, 2010, Behav Brain Funct; Treder et al., 2011, J Neural Eng).
 
@@ -382,9 +384,9 @@ Five ALS patients and six healthy participants tested a visual Hex-o-Spell and a
 
 These boundaries are assembled from visual attention controls, patient validation, and eye-tracking reporting guidelines (Brunner et al., 2010, J Neural Eng; Treder & Blankertz, 2010, Behav Brain Funct; Severens et al., 2014, Clin Neurophysiol; Dunn et al., 2024, Behav Res Methods). This node did not obtain sufficient evidence to determine gaze-permission thresholds, clinical inclusion criteria, or optimal layouts that generalize across diseases, stimulus interfaces, and eye trackers; these parameters should be determined by the specific task and user validation.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Brunner et al., 2010, J Neural Eng) | Peter Brunner et al. Does the 'P300' speller depend on eye gaze? | J Neural Eng 7:056013 | [DOI](https://doi.org/10.1088/1741-2560/7/5/056013); [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC2992970/) | Original research | §2.6, §3.1–3.4 and Fig. 4–8: eye-position verification, performance, and ERP differences; offline evaluation in healthy people. |
 | (Treder & Blankertz, 2010, Behav Brain Funct) | Matthias S. Treder & Benjamin Blankertz. (C)overt attention and visual speller design in an ERP-based brain-computer interface | Behav Brain Funct 6:28 | [DOI](https://doi.org/10.1186/1744-9081-6-28); [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC2904265/) | Original research | Methods, Results, Classification: attention mode, layout, stimulus timing, and classification design; not clinical validation. |

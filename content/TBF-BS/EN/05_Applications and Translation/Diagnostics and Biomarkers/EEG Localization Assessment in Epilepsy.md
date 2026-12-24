@@ -145,7 +145,7 @@ The following is a **knowledge description of the specialist clinical evaluation
 - **Evidence and reasoning:** Diagnostic accuracy, selection/verification bias, operational definitions, surrogate endpoints for surgical outcomes, reproducibility, prospective cohorts, randomized non-inferiority trials.
 - **Applications and translation:** Closed-loop neuromodulation, responsive neurostimulation (RNS), focal resection/ablation, and other epilepsy surgeries.
 
-## References
+## 关键文献与资料
 
 **In-text citation format:** `(Author et al., Year, Journal abbreviation)`. For two authors, both surnames are retained; for a single author, the surname alone is listed. The following sources are **sorted by publication year**; for studies with formally published corrections, the correction DOI is appended. The "evidence nature" and "support and limitations" columns in the source table are used to prevent conflating operational standards, predictive associations, postoperative outcomes, and randomized intervention effects as equivalent conclusions.
 

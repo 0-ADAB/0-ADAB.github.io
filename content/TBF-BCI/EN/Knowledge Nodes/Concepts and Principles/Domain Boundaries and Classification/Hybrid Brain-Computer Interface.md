@@ -80,9 +80,9 @@ Pfurtscheller et al. proposed the definition and four criteria of hBCI and set o
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Clinical and Rehabilitation Foundations/C-085 Major Clinical Populations and Functional Impairments for BCI|C-085 Major Clinical Populations and Functional Impairments for BCI]]: residual function determines the feasibility of hybrid schemes.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/Calibration Time and Training Burden|Calibration Time and Training Burden]]: the main cost items of hybrid architectures.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Pfurtscheller et al., 2010, Front Neurosci) | Pfurtscheller G. et al., 2010, The hybrid BCI | Frontiers in Neuroscience, 2010, 4:30 | https://doi.org/10.3389/fnpro.2010.00003 | Original research and methodological paper | Full-text level verification (PMC2891647); provides the hBCI definition, four criteria, simultaneous vs sequential classification, and comparative data from 14 participants; single-center small sample, and differences in the hybrid condition did not reach statistical significance |
 | (Allison et al., 2012, J Neural Eng) | Allison B. Z. et al., 2012, Toward smarter BCIs: extending BCIs through hybridization and intelligent control | Journal of Neural Engineering, 2012, 9(1):013001 | https://doi.org/10.1088/1741-2560/9/1/013001 | Viewpoint and review article | Abstract-level verification; provides the broad definition and a critical stance on the practical value of improvements; full text not obtained, specific case details not cited |

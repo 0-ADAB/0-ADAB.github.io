@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Feature Extraction and Representation
-description: Organizing knowledge around time-domain, frequency-domain, spatial, and statistical features of neural signals, as well as feature-extraction methods such as firing rate, low-dimensional representations, and functional connectivity.
-created: 2026-12-19T06:26:15.041Z
+type: group_overview
+title: "Feature Extraction and Representation"
+description: "Organizing knowledge around time-domain, frequency-domain, spatial, and statistical features of neural signals, as well as feature-extraction methods such as firing rate, low-dimensional representations, and functional connectivity."
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Feature Extraction and Representation
@@ -20,7 +23,7 @@ This group focuses on feature extraction and representation in brain–computer 
 - **Event-related potential amplitude and latency features:** Understanding feature-construction methods from the two aspects of event-related potential amplitude and latency.
 - **Spatial filtering and template features (CSP/FBCSP/CCA/FBCCA/TRCA/xDAWN):** Understanding spatial filtering and template-related feature methods around CSP, FBCSP, CCA, FBCCA, TRCA, and xDAWN.
 - **Covariance features and Riemannian geometry:** Understanding related feature methods from the perspectives of covariance representation and Riemannian Geometry.
-- **Principal component analysis (PCA):** Understanding data representation and dimensionality-reduction methods around Principal Component Analysis (PCA).
+- **Principal component analysis (PCA):** Understanding data representation and dimensionality-reduction methods around [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Feature Extraction and Representation/Principal Component Analysis (PCA)|Principal Component Analysis (PCA)]].
 - **Feature selection and normalization:** Understanding feature organization methods from the two aspects of feature screening and scale processing.
 - **Neural firing rate and temporal binning:** Understanding feature-construction methods around temporal binning of neural spike events and firing-rate representation.
 - **Low-dimensional latent representations of populations:** Understanding representation methods from the perspective of low-dimensional latent spaces of neural population activity.

@@ -210,9 +210,9 @@ Players should be able to know whether brain signals are collected, whether they
 
 For competitive games, it is necessary to clarify what capabilities the brain interface, other inputs, and game-autonomous assistance respectively provide, avoiding treating classification errors as player skill or imposing penalties through opaque neural-state inference. The above are application-governance and design requirements, not factual reports of privacy violations or unfair incidents in specific products.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Lalor et al., 2005, EURASIP J Adv Signal Process) | Lalor EC, et al. (2005). Steady-State VEP-Based Brain-Computer Interface Control in an Immersive 3D Gaming Environment. | EURASIP Journal on Advances in Signal Processing, 2005, 706906. | [10.1155/ASP.2005.3156](https://doi.org/10.1155/ASP.2005.3156) | Online human game experiment | Journal abstract and bibliography verified; distinguishes successful game rounds from real-time accuracy. |
 | (Zander & Kothe, 2011, J Neural Eng) | Zander TO & Kothe C (2011). Towards passive brain–computer interfaces: applying brain–computer interface technology to human–machine systems in general. | Journal of Neural Engineering, 8(2), 025005. | [10.1088/1741-2560/8/2/025005](https://doi.org/10.1088/1741-2560/8/2/025005) | Conceptual and methodological review | Journal and PubMed abstracts verified; supports the passive-BCI concept, not game-experience evidence. |

@@ -135,9 +135,9 @@ OPM research provides experimental evidence for reducing sensor arrays and impro
 
 (Hämäläinen et al., 1993, Rev Mod Phys; Baillet, 2017, Nat Neurosci; Gross et al., 2013, NeuroImage; Fedosov et al., 2025, J Neural Eng)
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Hämäläinen et al., 1993, Rev Mod Phys | Hämäläinen, Hari, Ilmoniemi, Knuutila, Lounasmaa (1993). [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Magnetoencephalography\|Magnetoencephalography]]—theory, instrumentation, and applications to noninvasive studies of the working human brain. | Rev Mod Phys 65:413–497 | https://doi.org/10.1103/RevModPhys.65.413 | Theory and review | Electromagnetic foundations of MEG forward and inverse problems; journal abstract and theoretical-content entry. |
 | Baillet, 2017, Nat Neurosci | Baillet (2017). [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Magnetoencephalography\|Magnetoencephalography]] for brain electrophysiology and imaging. | Nat Neurosci 20:327–339 | https://doi.org/10.1038/nn.4504 | Review | Millisecond-scale source imaging, signal extraction, and interpretive limitations; abstract and relevant journal content. |

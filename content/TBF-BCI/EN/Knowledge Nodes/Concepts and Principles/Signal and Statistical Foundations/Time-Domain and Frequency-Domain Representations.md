@@ -191,9 +191,9 @@ Basis: (SciPy, accessed 2026, Signal Processing; Donoghue et al., 2020, Nat. Neu
 
 Related nodes in this batch: autocorrelation and cross-correlation (correspondence of second-order statistics between the two domains); coherence (normalized cross-spectrum); phase and amplitude (complex coefficients and instantaneous quantities). After the files are imported into the knowledge base, bidirectional links can be created using the actual formal file names.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institutions, year, and title | Journal/publication information | DOI/stable link | Nature of the source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | NumPy, accessed 2026, DFT | NumPy. Discrete Fourier Transform | NumPy v2.5 Manual (version of the page at the time of access) | https://numpy.org/doc/stable/reference/routines.fft.html | Official technical documentation | DFT, inverse transform, frequency ordering, and normalization; not neurophysiological evidence. |
 | SciPy, accessed 2026, Signal Processing | SciPy. Signal Processing (scipy.signal) | SciPy v1.18.0 Manual (version of the page at the time of access) | https://docs.scipy.org/doc/scipy/tutorial/signal.html | Official technical tutorial | Correlation, Spectral Analysis, and STFT sections; mathematical definitions, windows, spectral scaling, and estimation conditions. |

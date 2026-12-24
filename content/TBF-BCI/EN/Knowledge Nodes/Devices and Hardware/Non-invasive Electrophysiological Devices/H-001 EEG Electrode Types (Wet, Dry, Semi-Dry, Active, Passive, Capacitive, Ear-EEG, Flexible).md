@@ -194,7 +194,7 @@ Impedance magnitude is bound to the contact mechanism: in the same comparison, w
 - [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Preprocessing and Artifact Handling/M-037 Filtering, Referencing and Baseline Processing (Anti-Aliasing, Bandpass Notch, Re-Referencing, Surface Laplacian, Detrending)|M-037 Filtering, Referencing and Baseline Processing (Anti-Aliasing, Bandpass Notch, Re-Referencing, Surface Laplacian, Detrending)]]: electrode impedance mismatch and reference choice together determine the effect of re-referencing and spatial filtering.
 - To be built: electrode–skin interface electrochemistry (not yet a separate node in this library; this page treats it via the equivalent-circuit explanation); clinical and regulatory approval of BCI electrodes (not yet established in this library).
 
-## References
+## 关键文献与资料
 
 | Section | In-text citation | Author/organization, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

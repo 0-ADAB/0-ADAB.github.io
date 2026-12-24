@@ -117,9 +117,9 @@ Sensory neural prostheses must cross three gates: **sense real environmental inf
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Speed-Accuracy Trade-off in Human-Machine Interaction|Speed-Accuracy Trade-off in Human-Machine Interaction]]: Feedback improvements mostly appear as time savings, and evaluation must report success rate alongside.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Informed Consent and Decision-Making Capacity|Informed Consent and Decision-Making Capacity]]: Perceptual outcomes of restorative devices are difficult to predict preoperatively, and disclosure must cover uncertainty.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors / institution, year, and title | Journal / publication information | DOI / stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Bach-y-Rita et al., 1969, Nature) | Bach-y-Rita, P., Collins, C. C., Saunders, F. A., White, B. & Scadden, L., 1969, Vision Substitution by Tactile Image Projection | Nature, 221(5184): 963–964 | https://doi.org/10.1038/221963a0 | Journal article (original experiment) | Supports that tactile arrays project visual information and produce spatial perception; PubMed holds only a bibliographic record with no abstract, participant count unverified, verification limited to citation and metadata |
 | (Bach-y-Rita & Kercel, 2003, Trends Cogn Sci) | Bach-y-Rita, P. & Kercel, S. W., 2003, Sensory substitution and the human–machine interface | Trends Cogn Sci, 7(12): 541–546 | https://doi.org/10.1016/j.tics.2003.10.013 | Review (theory) | Supports "artificial sensors deliver information to the CNS through a human-machine interface, and the CNS can use it as the missing sense"; gives no quantitative conclusions on bandwidth or learning |

@@ -1,15 +1,17 @@
 ---
 publish: true
-aliases:
-  - Michigan probe
-  - Michigan-style silicon probe
-  - Michigan-style microelectrode
-  - Planar silicon neural probe
-  - 密歇根型硅微电极
-  - Michigan 型硅探针
+type: hardware
 title: Michigan 硅探针
 description: 源自密歇根大学硅微加工技术谱系的平面多位点穿透式神经电极，涵盖探针杆、薄膜互连、电极界面、机械尺度、型号规格及慢性记录证据。
-created: 2026-12-18T14:40:56.637Z
+aliases:
+- Michigan probe
+- Michigan-style silicon probe
+- Michigan-style microelectrode
+- Planar silicon neural probe
+- 密歇根型硅微电极
+- Michigan 型硅探针
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Michigan 硅探针
@@ -233,7 +235,7 @@ Michigan型硅探针主要承担侵入式脑机接口（brain–computer interfa
 
 ### 平面多位点记录的早期研究
 
-Drake 等（1988）发表平面多位点微探针在细胞外皮层内单单位活动记录中的性能研究。这是Michigan型探针从微加工结构向实际神经记录验证的重要文献。当前可核验的PubMed记录包括题名、作者、期刊及DOI，但未取得支持具体样本数量、信噪比或空间选择性的摘要及全文。因此本节点只将其作为历史研究入口，不给出未经核验的定量实验结果（Drake et al., 1988, IEEE Trans. Biomed. Eng.）。
+Drake 等（1988）发表平面多位点微探针在细胞外皮层内单单位活动记录中的性能研究。这是Michigan型探针从微加工结构向实际神经记录验证的重要文献。当前可核验的PubMed记录包括题名、作者、期刊及DOI，但未取得支持具体样本数量、信噪比或空间选择性的摘要及全文。因此本节点只将其作为历史研究入口，不给出未经核验的定量实验结果(Drake et al., 1988, IEEE Trans. Biomed. Eng.)。
 
 ### 2003年慢性四杆阵列研究
 
@@ -292,9 +294,9 @@ Vetter 等（2004）在10只啮齿动物中评价14支硅衬底微加工探针�
 
 传统平面硅探针的长期记录受到材料、几何、封装、连接、组织及神经信号多重因素影响。本文未取得所列商业器件完整人体生物相容性、灭菌、长期机械及监管报告，不宣称其获准临床使用，也不提供植入、取出、器件改造或人体电刺激方案。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Wise et al., 1970, IEEE Trans. Biomed. Eng.) | K. D. Wise, J. B. Angell, A. Starr. An integrated-circuit approach to extracellular microelectrodes | IEEE Transactions on Biomedical Engineering 17(3), 238–247 | [DOI](https://doi.org/10.1109/TBME.1970.4502738) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/5431636/) | 奠基研究；书目记录 | 硅微加工电极研究历史入口；未据此提取具体参数。 |
 | (Wise & Angell, 1975, IEEE Trans. Biomed. Eng.) | K. D. Wise, J. B. Angell. A low-capacitance multielectrode probe for use in extracellular neurophysiology | IEEE Transactions on Biomedical Engineering 22(3), 212–219 | [DOI](https://doi.org/10.1109/TBME.1975.324562) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/1116854/) | 原始硬件研究；书目记录 | 低电容多电极探针技术历史；未核验全文参数。 |

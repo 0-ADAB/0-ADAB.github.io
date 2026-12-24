@@ -1,14 +1,16 @@
 ---
 publish: true
-aliases:
-  - Functional electrical stimulation command mapping
-  - FES command mapping
-  - BCI-FES
-  - Brain-controlled FES
-  - Functional electrical stimulation control mapping
+type: method
 title: Functional Electrical Stimulation (FES) Command Mapping
 description: Explains semantic conversion from BCI decoding outputs to functional electrical stimulation action requests, discrete and continuous control, muscle recruitment and dynamics, feedback control, stimulation artifacts, independent safety authorization, and human-study evidence.
-created: 2026-12-19T06:26:15.150Z
+aliases:
+- Functional electrical stimulation command mapping
+- FES command mapping
+- BCI-FES
+- Brain-controlled FES
+- Functional electrical stimulation control mapping
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Functional Electrical Stimulation (FES) Command Mapping
@@ -285,16 +287,16 @@ Downey et al.'s isometric stimulation-induced fatigue experiment found that elec
 - Functional improvement while the device is on and rehabilitation improvement after it is switched off must not be conflated; single-person validation cannot be extrapolated directly to all patients.
 - This document contains no human stimulation doses, wiring, output configurations, or executable hardware code and does not constitute a clinical prescription or safety certification. No device or human reproduction was conducted in this round; applicability, risks, and safety strategies must be independently confirmed by authorized professional teams.
 
-## References
+## 关键文献与资料
 
-| In-text Citation | Authors/Institutions, Year, and Title | Journal/Publication Information | DOI/Stable Link | Source Nature | Main Support and Limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Peckham & Knutson, 2005, Annu Rev Biomed Eng | Peckham PH, Knutson JS. Functional electrical stimulation for neuromuscular applications. | 7:327–360 | https://doi.org/10.1146/annurev.bioeng.6.040803.140103 | Basic review | FES definition and functional applications; abstract and publication information |
 | Bouton et al., 2016, Nature | Bouton CE et al. Restoring cortical control of functional movement in a human with quadriplegia. | 533:247–250 | https://doi.org/10.1038/nature17435 | Human proof of concept | Abstract and figure captions; six movements |
 | Ajiboye et al., 2017, Lancet | Ajiboye AB et al. Restoration of reaching and grasping movements through brain-controlled muscle stimulation in a person with tetraplegia: a proof-of-concept demonstration. | 389:1821–1830 | https://doi.org/10.1016/S0140-6736(17)30601-3 | Human proof of concept | Abstract Methods/Findings; support assistance, single-person task performance |
 | Biasiucci et al., 2018, Nat Commun | Biasiucci A et al. Brain-actuated functional electrical stimulation elicits lasting arm motor recovery after stroke. | 9:2421 | https://doi.org/10.1038/s41467-018-04673-z | Human controlled study | Public main text, Fig. 1, Methods; rehabilitation rather than online decoding accuracy |
 | Downey et al., 2017, IEEE TNSRE | Downey RJ, Merad M, Gonzalez EJ, Dixon WE. The Time-Varying Nature of Electromechanical Delay and Muscle Control Effectiveness in Response to Stimulation-Induced Fatigue. | 25:1397–1408 | https://doi.org/10.1109/TNSRE.2016.2626471 | Original physiological control study | Abstract; isometric conditions in healthy participants, not extrapolated to patients |
-| Chaikho et al., 2022, Sensors | Chaikho L, Clark E, Raison M. Transcutaneous Functional Electrical Stimulation Controlled by a System of Sensors for the Lower Limbs: A Systematic Review. | 22:9812 | https://doi.org/10.3390/s22249812 | Systematic review | Abstract; 135 articles, time-varying nonlinearity, and validation gaps |
+| Chaikho et al., 2022, Sensors | Chaikho L, Clark E, Raison M. Transcutaneous Functional Electrical Stimulation Controlled by a System of Sensors for the Lower Limbs: A [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Systematic Review\|Systematic Review]]. | 22:9812 | https://doi.org/10.3390/s22249812 | Systematic review | Abstract; 135 articles, time-varying nonlinearity, and validation gaps |
 | Young et al., 2018, J Neural Eng | Young D et al. Signal processing methods for reducing artifacts in microelectrode brain recordings caused by functional electrical stimulation. | 15:026014 | https://doi.org/10.1088/1741-2552/aa9ee8 | Original research | Public literature record and main-text access; FES artifacts |
 | FDA, 1999, Powered Muscle Stimulator Guidance | FDA. Guidance Document for Powered Muscle Stimulator 510(k)s. | 1999 guidance document; retrieved 2026-12-08 | https://www.fda.gov/regulatory-information/search-fda-guidance-documents/guidance-document-powered-muscle-stimulator-510ks-guidance-industry-fda-reviewersstaff-and | Regulatory guidance | Labeling, warnings, and medical supervision for specific categories; not a complete FES compliance list |
 | FDA, Electronic Muscle Stimulators | FDA. Electronic Muscle Stimulators. | Official web page; retrieved 2026-12-08 | https://www.fda.gov/medical-devices/consumer-products/electronic-muscle-stimulators | Regulatory consumer information | Risks and device limitations; not a clinical prescription |

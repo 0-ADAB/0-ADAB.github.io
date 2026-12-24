@@ -1,14 +1,16 @@
 ---
 publish: true
-aliases:
-  - Cortical surface electrical stimulation
-  - Direct cortical stimulation
-  - DCS
-  - ECoG stimulation
-  - 皮层表面直接电刺激
+type: method
 title: Cortical Surface Electrical Stimulation
 description: Applying constrained electrical stimulation through electrodes on or near the brain cortical surface to alter local and distributed neural network activity, for functional mapping, artificial sensory feedback, and bidirectional brain-computer interface research.
-created: 2026-12-19T06:26:15.090Z
+aliases:
+- Cortical surface electrical stimulation
+- Direct cortical stimulation
+- DCS
+- ECoG stimulation
+- 皮层表面直接电刺激
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Cortical Surface Electrical Stimulation
@@ -234,9 +236,9 @@ To be supplemented: item-by-item checking of the ACNS 2025 formal full text; ind
 
 Electrocorticography (ECoG); intracortical microstimulation (ICMS); stimulation parameter encoding and sensory calibration; stimulation–recording timing coordination; electrode localization and image registration; electromagnetic compatibility and electrical safety testing. Actual archive and double-link targets are unconfirmed; plain-text associations are retained.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitation |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Borchers et al., 2012, Nat Rev Neurosci) | Borchers S et al. Direct electrical stimulation of human cortex — the gold standard for mapping brain functions? | 13:63–70 | <https://doi.org/10.1038/nrn3140> | Methods review | Abstract and publisher-accessible content; complex fields and causal interpretation |
 | (ACNS, 2025, J Clin Neurophysiol) | American Clinical Neurophysiology Society. Technical Standards for Electrical Stimulation With Intracranial Electrodes for Functional Brain Mapping and Seizure Induction | 42(3):190–200 | <https://doi.org/10.1097/WNP.0000000000001149> | Formal professional technical standard | Association catalog and formal abstract; full text not obtained, draft clauses not used |

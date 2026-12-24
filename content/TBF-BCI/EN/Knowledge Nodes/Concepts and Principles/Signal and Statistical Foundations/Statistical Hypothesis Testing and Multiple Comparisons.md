@@ -69,9 +69,9 @@ The problem arises from the scale of the research: a single BCI experiment typic
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Overfitting and Regularization|Overfitting and Regularization]]
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Correlation and Causation|Correlation and Causation]]
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution/year/title | Journal or publication information | DOI or stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Elements of hypothesis testing, definition of p-value, and necessity of permutation testing (Maris & Oostenveld, 2007) | Maris E., Oostenveld R. (2007) “Nonparametric statistical testing of EEG- and MEG-data” | Journal of Neuroscience Methods, 164(1), 177–190 | https://doi.org/10.1016/j.jneumeth.2007.03.024 | Methods paper | Support: feasibility of nonparametric permutation testing for EEG/MEG data and cluster-test procedure; limitation: method performance depends on data smoothness and cluster definition, and example data are not from an online BCI setting |
 | Definitions of FWER and Bonferroni; systematization of the multiple-comparisons problem (Nichols & Holmes, 2002) | Nichols T. E., Holmes A. P. (2002) “Nonparametric permutation tests for functional neuroimaging: A primer with examples” | Human Brain Mapping, 15(1), 1–25 | https://doi.org/10.1002/hbm.1058 | Review/methods paper | Support: systematic framework for multiple comparisons, permutation, and cluster-level inference; limitation: focused mainly on functional imaging data, whereas EEG has different spatiotemporal structure |

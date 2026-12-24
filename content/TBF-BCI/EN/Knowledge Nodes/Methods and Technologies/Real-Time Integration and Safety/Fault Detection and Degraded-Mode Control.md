@@ -289,9 +289,9 @@ To be supplemented: the risk matrix for the actual target devices, independent f
 
 Closed-loop online debugging; electrical stimulation safety testing; electromagnetic compatibility and electrical safety testing; stimulation and recording timing coordination; software version and model traceability; latency measurement and clock synchronization verification. The archive paths and bidirectional link targets have not been checked.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Isermann, 2005, Annu Rev Control) | Isermann R. Model-based fault-detection and diagnosis – status and applications | 29, 2005 | <https://www.sciencedirect.com/science/article/pii/S1367578805000052> | Control engineering review | Abstract and retrieved full text; model-based diagnosis and residual concepts, not BCI clinical evidence |
 | (Zhang & Jiang, 2008, Annu Rev Control) | Zhang Y, Jiang J. Bibliographical review on reconfigurable fault-tolerant control systems | 32:229–252 | <https://doi.org/10.1016/j.arcontrol.2008.03.008> | Control engineering review | Publisher-retrieved abstract; active reconfiguration and fault tolerance |

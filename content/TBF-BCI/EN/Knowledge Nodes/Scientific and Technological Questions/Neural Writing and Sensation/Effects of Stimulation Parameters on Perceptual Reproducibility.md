@@ -1,8 +1,11 @@
 ---
 publish: true
+type: question
 title: How do stimulation parameters affect perceptual reproducibility?
 description: Synthesizes how the amplitude, frequency, pulse width, train duration, interstimulus interval, and electrode combinations of neural electrical stimulation affect perception detection, discrimination, localization, adaptation, and long-term stability, distinguishing psychophysical evidence from safety limits.
-created: 2026-12-19T06:26:15.823Z
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # How do stimulation parameters affect perceptual reproducibility?
@@ -209,9 +212,9 @@ Sources: Hughes et al., 2021, eLife; Hughes et al., 2022, Brain Stimul; Graczyk 
 - How do long-term usable channels and perceptual discrimination ability predict daily functional performance?
 - Which psychophysical regularities are reproducible across different neural stimulation sites, and which must be validated separately?
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Flesher et al., 2016, Sci Transl Med) | Flesher SN, Collinger JL, Foldes ST, et al. Intracortical microstimulation of human somatosensory cortex | Science Translational Medicine 8(361), 361ra141 | https://doi.org/10.1126/scitranslmed.aaf8083 | Early human study | PubMed abstract; body-surface localization, intensity, and multi-month stability |
 | (Hughes et al., 2021, eLife) | Hughes CL, Flesher SN, Weiss JM, et al. Perception of microstimulation frequency in human somatosensory cortex | eLife 10, e65128 | https://doi.org/10.7554/eLife.65128 | Human psychophysics experiment | Publisher and PubMed abstracts; amplitude, frequency, and train duration |

@@ -212,11 +212,11 @@ Perform simultaneous **simple spike / complex spike recording, granule cell acti
 - **Methods and Models Axis:** VOR adaptation; eyeblink conditioning; visuomotor rotation; prism adaptation; force-field adaptation; sensory prediction error; internal models; feedforward control; optogenetics; two-photon calcium imaging; comparison of animal and human lesions.
 - **Evidence and Reasoning Axis:** causal necessity and sufficiency; confounding of learning and execution; behavioral generalization and mechanistic identifiability; compensation after genetic mutation and reproducibility.
 
-## References
+## 关键文献与资料
 
 **Editorial convention:** In-text citations use `(author et al., year, journal abbreviation)`, with both surnames retained for two-author papers; the following lists verifiable **original experiments, theoretical models, and reviews** in approximate order of thematic history and evidence development. Main conclusions come from published papers or abstracts; papers for which full text was not obtained are not used to infer unpublished data. This list is not a PRISMA systematic search result.
 
-| In-text citation | Authors, year, and paper title | Journal, volume, and pages | DOI / permalink | Type of source | Main support and limitation |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Marr, 1969, J Physiol) | Marr, D. (1969). A theory of cerebellar cortex. | J Physiol 202:437–470 | [DOI](https://doi.org/10.1113/jphysiol.1969.sp008820) | Theoretical model | Early framework for associative learning in cerebellar cortex; its direction of synaptic change should not be conflated with Albus's theory. |
 | (Albus, 1971, Math Biosci) | Albus, J. S. (1971). A theory of cerebellar function. | Math Biosci 10:25–61 | [DOI](https://doi.org/10.1016/0025-5564\(71\)90051-4) | Computational theory | Proposed expanded granule-cell coding and climbing-fiber-guided synaptic weakening; not an original in vivo experiment. |

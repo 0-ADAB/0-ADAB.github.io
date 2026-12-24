@@ -375,9 +375,9 @@ To be supplemented: the clock topology of the target BCI's actual devices, calib
 
 Closed-loop online debugging; stimulation and recording timing coordination; fault detection and degraded-mode control; software version and model traceability; functional ultrasound imaging (fUS); brain-triggered spinal cord stimulation. The actual archive paths and bidirectional link targets have not been verified, so plain-text associations are retained for now.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Wilson et al., 2010, IEEE TBME) | Wilson JA, Mellinger J, Schalk G, Williams JC. A procedure for measuring latencies in brain-computer interfaces | 57(7):1785–1797 | <https://doi.org/10.1109/TBME.2010.2047259> | Original BCI engineering study | Formal abstract and PMC-retrieved full text; ADC, processing, actual feedback, and specific Bluetooth observations; not recomputed |
 | (Kothe et al., 2025, Imaging Neurosci) | Kothe C et al. The lab streaming layer for synchronized multimodal recording | 3:IMAG.a.136 | <https://doi.org/10.1162/IMAG.a.136> | Method and software study | Formal abstract and figure captions retrieved from PMC <https://pmc.ncbi.nlm.nih.gov/articles/PMC12434378/>; device offset and synchronization examples |

@@ -1,14 +1,16 @@
 ---
 publish: true
-aliases:
-  - Functional electrical stimulation command mapping
-  - FES command mapping
-  - BCI-FES
-  - Brain-controlled FES
-  - 功能性电刺激控制映射
+type: method
 title: 功能性电刺激（FES）命令映射
 description: 解释脑机接口解码输出到功能性电刺激动作请求的语义转换、离散及连续控制、肌肉募集与动力学、反馈控制、刺激伪迹、独立安全授权和人体研究证据。
-created: 2026-12-18T14:40:56.210Z
+aliases:
+- Functional electrical stimulation command mapping
+- FES command mapping
+- BCI-FES
+- Brain-controlled FES
+- 功能性电刺激控制映射
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # 功能性电刺激（FES）命令映射
@@ -285,9 +287,9 @@ Downey 等的等长刺激诱发疲劳实验发现电机械延迟和募集效能�
 - 设备开启时的功能改善与停用后的康复改善不可混同；单人验证不能直接外推至所有患者。
 - 本文没有人体刺激剂量、接线、输出配置或可执行硬件代码；不构成临床处方或安全认证。本轮未开展设备或人体复现，适用性、风险和安全策略需由授权专业团队独立确认。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Peckham & Knutson, 2005, Annu Rev Biomed Eng | Peckham PH, Knutson JS. Functional electrical stimulation for neuromuscular applications. | 7:327–360 | https://doi.org/10.1146/annurev.bioeng.6.040803.140103 | 基础综述 | FES 定义、功能应用；摘要及出版信息 |
 | Bouton et al., 2016, Nature | Bouton CE et al. Restoring cortical control of functional movement in a human with quadriplegia. | 533:247–250 | https://doi.org/10.1038/nature17435 | 人体概念验证 | 摘要及图注；六种动作 |

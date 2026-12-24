@@ -1,14 +1,16 @@
 ---
 publish: true
-aliases:
-  - Digital isolator
-  - Galvanic isolation module
-  - Isolated DC/DC converter
-  - Power isolation module
-  - 电气隔离模块
+type: hardware
 title: Digital Isolation and Power Isolation Modules
 description: Electrical isolation hardware in neural recording and stimulation devices, covering digital signals across isolation barriers, isolated power supplies, insulation ratings, common-mode transients, medical electrical safety, and system verification.
-created: 2026-12-19T06:26:15.225Z
+aliases:
+- Digital isolator
+- Galvanic isolation module
+- Isolated DC/DC converter
+- Power isolation module
+- 电气隔离模块
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Digital Isolation and Power Isolation Modules
@@ -258,9 +260,9 @@ IEC 60601-1 Edition 3.2 (2020 consolidated version) was included by the U.S. FDA
 
 This article verifies only the public scope of the standards and the vendor webpages above. Full standard text, complete type-test reports, or specific system certification were not obtained; it provides no isolation circuit ready for direct human connection, safety-dimension calculation, leakage-limit configuration, or wiring scheme.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (TI, accessed 2026, ISOW7841) | Texas Instruments. ISOW7841: Quad-Channel Digital Isolator with Integrated Power | Official product page, lists datasheet Rev. G, accessed 2026-12-08 | [Website](https://www.ti.com.cn/product/zh-cn/ISOW7841) | Manufacturer material | Digital and power isolation functions, model specs, withstand voltage, and operating conditions. |
 | (TI, accessed 2026, ISOW7841EVM) | Texas Instruments. ISOW7841EVM Evaluation Module | Official evaluation-board webpage, accessed 2026-12-08 | [Website](https://www.ti.com/tool/ISOW7841EVM) | Manufacturer material | Evaluation-board feature summary; propagation delay differs from device page. |

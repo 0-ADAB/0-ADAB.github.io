@@ -221,11 +221,11 @@ Organized by research question and evidence level, to avoid adding **reviews, co
 - **Axis 03 · Experimental Methods:** Patch clamp, paired synaptic recording, two-photon calcium imaging, optogenetic intervention, paired associative stimulation (PAS), spike sorting, synaptic weight fitting and model comparison.
 - **Axis 04 · Evidence and Reasoning:** Causal inference, parameter identifiability, reproducibility, distinction between model evidence and experimental causal evidence.
 
-## References
+## 关键文献与资料
 
 The following sources are a stratified selection of **representative original experiments, computational methods, critical reviews, and indirect human validation**, not a systematic search or meta-analysis. The text consistently uses `(Author et al., Year, Journal Abbreviation)`, with `&` for two authors and semicolons between multiple entries. **The support and limitation columns of the reference table are the node author's summaries of the boundaries of the original conclusions and should not be read as verbatim assertions by the original authors.**
 
-| In-text Citation | Authors, Year, and Paper Title | Journal and Volume/Pages | DOI/Permanent Link | Source Type | Main Support and Limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | `(Dudek & Bear, 1992, PNAS)` | Dudek, S. M. & Bear, M. F. (1992). Homosynaptic long-term depression in area [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/CA1\|CA1]] of hippocampus and effects of N-methyl-D-aspartate receptor blockade. | PNAS 89(10):4363–4367 | [DOI](https://doi.org/10.1073/pnas.89.10.4363) | Original slice/non-STDP control | Low-frequency induction of LTD is a different induction paradigm from classic paired-pulse STDP. |
 | `(Magee & Johnston, 1997, Science)` | Magee, J. C. & Johnston, D. (1997). A synaptically controlled, associative signal for Hebbian plasticity in hippocampal neurons. | Science 275(5297):209–213 | [DOI](https://doi.org/10.1126/science.275.5297.209) | Original cell physiology | Supports interaction of back-propagating dendritic signals with synaptic input; not proof of a mechanism shared by all synapses. |

@@ -159,9 +159,9 @@ The following are shortcomings of this round's evidence and do not represent con
 - After participants lose existing communication or motor function, which transition measures have direct empirical support?
 - When institutions and manufacturers stop operating, how can it be verified that service responsibility and technical capability are effectively transferred?
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/body, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (WMA, 2024, Declaration of Helsinki) | World Medical Association. Declaration of Helsinki: Ethical Principles for Medical Research Involving Human Participants | JAMA, 2024 revised text | https://doi.org/10.1001/jama.2024.21972 | International ethical principle | Paragraph 34; post-trial provision and exceptions, not universal statutory lifetime service |
 | (van Stuijvenberg et al., 2026, Neuromodulation) | van Stuijvenberg OC, Bassil KC, de Vos CC, et al. Ethical Guidance for Investigational Implantable Neural Device Studies: Recommendations for Researchers and Research Ethics Committees | Neuromodulation 29(3), 409–419 | https://doi.org/10.1016/j.neurom.2025.12.011 | Ethical recommendations | Abstract and searchable chapter text; consent, explantation, continued access, and financial contingency |

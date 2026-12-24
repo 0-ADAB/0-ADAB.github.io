@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Metzger 等 2023 言语与数字化身接口
-description: 基于高密度皮层脑电记录及深度学习序列解码，实现文本、合成语音和数字面部化身输出的植入式言语神经假体研究系统。
-created: 2026-12-18T14:40:57.367Z
+type: system
+title: "Metzger 等 2023 言语与数字化身接口"
+description: "基于高密度皮层脑电记录及深度学习序列解码，实现文本、合成语音和数字面部化身输出的植入式言语神经假体研究系统。"
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Metzger 等 2023 言语与数字化身接口
@@ -167,9 +170,9 @@ $$
 
 本轮取得原研究摘要、出版商及 PMC 检索返回的正文片段、图注和作者勘误正文。出版商及 PMC 全文直接打开受限；未逐项取得补充方法、勘误补充说明、源代码和原始数据，未实际复现实验。复现工作需特别核对通道排列修正及数据版本，不能仅依赖早期作者稿中的解剖映射。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Metzger et al., 2023, Nature) | Metzger, S. L., Littlejohn, K. T., Silva, A. B., et al. (2023). A high-performance neuroprosthesis for speech decoding and avatar control. | Nature, 620(7976), 1037–1046；2023-08-23 在线发表；PMID 37612505 | [DOI](https://doi.org/10.1038/s41586-023-06443-4)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/37612505/)；[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10826467/) | 人体原始研究，单受试者多模态通信验证 | 核验文献身份、摘要、检索返回的正文及图注，包括文本性能、语音合成部分指标和数字化身功能；未取得完整方法及补充材料，解剖分析须结合 2024 年勘误 |
 | (Metzger et al., 2024, Nature) | Metzger, S. L., Littlejohn, K. T., Silva, A. B., et al. (2024). Author Correction: A high-performance neuroprosthesis for speech decoding and avatar control. | Nature, 631, E13；2024-07-04；PMID 38965438 | [DOI](https://doi.org/10.1038/s41586-024-07735-z)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/38965438/) | 正式作者勘误 | 核验出版商返回的勘误正文；支持通道顺序错误及影响范围，不提供新增独立人体功能验证；勘误补充 PDF 未核验 |

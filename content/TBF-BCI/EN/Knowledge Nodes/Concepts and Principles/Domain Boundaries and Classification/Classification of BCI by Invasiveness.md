@@ -1,12 +1,14 @@
 ---
 publish: true
+type: concept
+title: "Classification of BCI by Invasiveness"
+description: "Divides the brain-computer interface spectrum by the spatial relationship between electrodes and neural tissue: the criteria, signal characteristics, performance trade-offs, and evidence boundaries of the non-invasive, semi-invasive, and invasive tiers."
 aliases:
   - Invasive and non-invasive brain-computer interfaces
   - BCI invasiveness classification
   - Invasive versus non-invasive BCI
-title: Classification of BCI by Invasiveness
-description: "Divides the brain-computer interface spectrum by the spatial relationship between electrodes and neural tissue: the criteria, signal characteristics, performance trade-offs, and evidence boundaries of the non-invasive, semi-invasive, and invasive tiers."
-created: 2026-12-18T18:01:01.679Z
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Classification of BCI by Invasiveness
@@ -85,9 +87,9 @@ The classification of semi-invasive approaches itself is not yet unified; epidur
 - [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/M-147 Clinical Trial Design and Clinical Outcome Assessment (RCT, Single-Case, Scales, FM, GRASSP-SCIM)|M-147 Clinical Trial Design and Clinical Outcome Assessment (RCT, Single-Case, Scales, FM, GRASSP-SCIM)]]: Clinical evidence pathways for invasive devices.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/Levels of Research Evidence and Bias|Levels of Research Evidence and Bias]]: Differences in evidential weight between single-case studies and cohort studies.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/Institution, Year, and Title | Journal/Publication Information | DOI/Permanent Link | Source Type | Main Support and Limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Wolpaw et al., 2002, Clin Neurophysiol) | Wolpaw JR, Birbaumer N, McFarland DJ, Pfurtscheller G, Vaughan TM. Brain–computer interfaces for communication and control | Clin Neurophysiol, 2002, 113(6): 767–791 | https://doi.org/10.1016/S1388-2457(02)00057-3 | Review / position paper | Supports the BCI definition and classification dimensions; metadata verified via Crossref, and content verification was limited to the abstract |
 | (Lebedev & Nicolelis, 2017, Physiol Rev) | Lebedev MA, Nicolelis MAL. Brain-Machine Interfaces: From Basic Science to Neuroprostheses and Neurorehabilitation | Physiol Rev, 2017, 97(2): 767–837 | https://doi.org/10.1152/physrev.00027.2016 | Peer-reviewed review | Supports the tiered framework organized by recording technology; content verification covered the abstract and table-of-contents structure |

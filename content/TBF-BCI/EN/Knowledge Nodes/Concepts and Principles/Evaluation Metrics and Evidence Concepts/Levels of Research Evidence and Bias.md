@@ -187,9 +187,9 @@ In the BCI evaluation chain, metrics answer "how much was measured," while level
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/C-108 Clinical and User Outcome Metrics (MCID, ADL, Quality of Life)|C-108 Clinical and User Outcome Metrics (MCID, ADL, Quality of Life)]]: that page addresses "whether performance improvement translates into perceptible benefit," while this page addresses "how strong the evidence supporting that benefit judgment is"; together the two pages form the chain from metrics to decisions.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Clinical and Rehabilitation Foundations/C-085 Major Clinical Populations and Functional Impairments for BCI|C-085 Major Clinical Populations and Functional Impairments for BCI]]: the sections of that page organize known evidence patterns by population; this page provides the grading and bias concepts used to assess that evidence.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Sackett, 1979, J Chronic Dis) | Sackett, D. L., 1979, Bias in analytic research | J Chronic Dis 32(1-2): 51-63 | 10.1016/0021-9681(79)90012-2 | Methodological essay | Proposes the definition and classification framework of bias; a conceptual article without quantitative estimates; bibliographic information verified, but the definition is quoted from standard citations and the full text was not checked verbatim |
 | (Guyatt et al., 2008, BMJ) | Guyatt G H, Oxman A D, Vist G E, et al., 2008, GRADE: an emerging consensus on rating quality of evidence and strength of recommendations | BMJ 336(7650): 924-926 | 10.1136/bmj.39489.470347.AD | Methodological consensus article | Supports GRADE as a unified framework for grading evidence and recommendations; brief, without operational detail on each rating-down domain |

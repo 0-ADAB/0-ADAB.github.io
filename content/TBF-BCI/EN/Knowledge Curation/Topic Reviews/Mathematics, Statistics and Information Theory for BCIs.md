@@ -107,6 +107,6 @@ The following are candidate knowledge dependencies in the Blueprint; actual file
 
 Directions for further reading: R-10 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/S3 Systematic Review of Neural Signal Preprocessing and Feature Engineering|S3 Systematic Review of Neural Signal Preprocessing and Feature Engineering]]; R-11 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/S4 Systematic Review of Neural Decoding and Models|S4 Systematic Review of Neural Decoding and Models]]; R-14 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/S7 Systematic Review of BCI Evaluation and Clinical Translation|S7 Systematic Review of BCI Evaluation and Clinical Translation]]; D-10 Comparison of EEG Time–Frequency, Spatial, and Covariance Features. Formal bidirectional links will be established after verification.
 
-## References
+## 关键文献与资料
 
 Editorial basis: BCI Knowledge Base Content Development Master Blueprint v1.0, R-05; Three-Stage Knowledge Organization Principles v1.0; Topic Review Template v0.1; and Knowledge Curation Agent Prompt v1.0. The above documents are not primary evidence for mathematical theorems, method definitions, or scientific conclusions. The corresponding sources have not yet been obtained; no fabricated citations or reference list are generated.

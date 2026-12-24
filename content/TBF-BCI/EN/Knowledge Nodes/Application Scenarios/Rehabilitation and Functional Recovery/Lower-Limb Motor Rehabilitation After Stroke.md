@@ -224,9 +224,9 @@ Informed consent, the right to withdraw and pause training, access permissions f
 
 This node does not provide individual training prescriptions, electrical stimulation parameters, or unsupervised gait operating procedures.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Chung et al., 2020, Medicine) | Eunjung Chung, Byoung-Hee Lee, Sujin Hwang (2020). Therapeutic effects of brain-computer interface-controlled functional electrical stimulation training on balance and gait performance for stroke: A pilot randomized controlled trial. | Medicine 99(51), e22612 | [DOI](https://doi.org/10.1097/MD.0000000000022612)；[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7748200/) | Human randomized exploratory trial | Original abstract and publisher table excerpts; 25 analyzed, short-term gait results; long-term follow-up, safety, and assistance state at testing pending verification. |
 | (Biswas et al., 2024, BMC Neurol) | Piyashi Biswas et al. (2024). A single-center, assessor-blinded, randomized controlled clinical trial to test the safety and efficacy of a novel brain-computer interface controlled functional electrical stimulation (BCI-FES) intervention for gait rehabilitation in the chronic stroke population. | BMC Neurology 24, 200 | [DOI](https://doi.org/10.1186/s12883-024-03710-3)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/38872109/) | Clinical trial protocol | Verified original abstract and follow-up figure caption; 66 planned and primary outcome, not efficacy results. |

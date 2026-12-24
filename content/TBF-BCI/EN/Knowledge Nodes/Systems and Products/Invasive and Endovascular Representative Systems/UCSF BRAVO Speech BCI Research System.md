@@ -1,12 +1,14 @@
 ---
 publish: true
+type: system
+title: "UCSF BRAVO Speech BCI Research System"
+description: "The high-density subdural ECoG speech neuroprosthesis in the UCSF BRAVO clinical study, covering word-level decoding, spelling, bilingual communication, multimodal avatar, streaming speech synthesis, and simultaneous speech-and-gesture decoding."
 aliases:
-  - UCSF BRAVO
-  - BRAVO speech neuroprosthesis
-  - BCI Restoration of Arm and Voice
-title: UCSF BRAVO Speech BCI Research System
-description: The high-density subdural ECoG speech neuroprosthesis in the UCSF BRAVO clinical study, covering word-level decoding, spelling, bilingual communication, multimodal avatar, streaming speech synthesis, and simultaneous speech-and-gesture decoding.
-created: 2026-12-19T06:26:15.374Z
+  - "UCSF BRAVO"
+  - "BRAVO speech neuroprosthesis"
+  - "BCI Restoration of Arm and Voice"
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # UCSF BRAVO Speech BCI Research System
@@ -327,9 +329,9 @@ Public reproduction entry points (listed in the code or data availability statem
 
 These entry points come from public statements in the papers and were not downloaded or run individually; raw human neural recordings are restricted by clinical protocols, and public code and figure data do not mean all raw data can be downloaded unconditionally. Experiments were not actually reproduced, code environments verified, or complete system design files obtained.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Chang Lab, n.d., Speech Neuroprosthesis) | UCSF Chang Lab. Speech Neuroprosthesis. | lab website; verified 2026-12-07 | [website](https://changlab.ucsf.edu/speech-neuroprosthesis) | research-institution formal description | BRAVO program identity and goals, not complete trial results |
 | (UC Health, n.d., BRAVO registry) | University of California Health. ECoG BMI for Motor and Speech Control. | NCT03698149 | [institutional study page](https://clinicaltrials.ucbraid.org/trial/NCT03698149); [original registry](https://clinicaltrials.gov/study/NCT03698149) | research-institution registry page; search abstract | study purpose; latest complete original record not reviewed |

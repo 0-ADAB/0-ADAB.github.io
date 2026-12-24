@@ -286,9 +286,9 @@ MOABB 支持以统一协议筛选 EEG 解码算法、检验跨受试者/跨会�
 
 [[TBF-BCI/ZH/知识节点/方法与技术/实时集成与安全/闭环在线调试|闭环在线调试]]；[[TBF-BCI/ZH/知识节点/方法与技术/实时集成与安全/实时处理与缓冲调度|实时处理与缓冲调度]]；[[TBF-BCI/ZH/知识节点/方法与技术/实时集成与安全/软件版本与模型可追溯|软件版本与模型可追溯]]；[[TBF-BCI/ZH/知识节点/方法与技术/实时集成与安全/神经数据加密与访问控制|神经数据加密与访问控制]]；[[TBF-BCI/ZH/知识节点/方法与技术/脑信号采集与定位/功能近红外光谱（fNIRS）|功能近红外光谱（fNIRS）]]；[[TBF-BCI/ZH/知识节点/方法与技术/脑信号采集与定位/皮层脑电记录技术（ECoG）|皮层脑电记录技术（ECoG）]]。后两者用于方法边界对照，不代表 MOABB 已覆盖其全部数据。归档及双链待核。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Jayaram & Barachant, 2018, J Neural Eng)|Jayaram V, Barachant A. MOABB: trustworthy algorithm benchmarking for BCIs|15:066011|<https://doi.org/10.1088/1741-2552/aadea0>；<https://pubmed.ncbi.nlm.nih.gov/30177583/>|原始方法论文|摘要；12数据集、超过250人，未复算 |
 | (Chevallier et al., 2024, arXiv)|Chevallier S, Carrara I, Aristimunha B et al. The largest EEG-based BCI reproducibility study for open science: the MOABB benchmark|arXiv:2404.15319，2024-04-03|<https://arxiv.org/abs/2404.15319>|公开预印本|HTML正文、摘要及官方结果；36数据集、30流水线，未确认期刊版本 |

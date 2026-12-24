@@ -243,9 +243,9 @@ The following specialized nodes have already been delivered in this conversation
 | Brain-controlled handwriting input, brain-controlled letter spelling, and text input | Alternative communication driven by non-speech movements or character selection |
 | [[TBF-BCI/EN/Knowledge Nodes/Application Scenarios/Communication and Expression/Handwriting and Typing Brain-Computer Interfaces\|Handwriting and typing brain–computer interfaces]] | Related comprehensive application node |
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Chartier et al., 2018, Neuron) | Chartier J et al. Encoding of Articulatory Kinematic Trajectories in Human Speech Sensorimotor Cortex. | Neuron 98:1042–1054.e4 (2018) | [Original/permanent entry](https://doi.org/10.1016/j.neuron.2018.04.031) | Human basic neurophysiology study | This round verified the PubMed abstract and publisher search excerpts; supports articulator-trajectory encoding, not extrapolated to patient efficacy. |
 | (Moses et al., 2021, N Engl J Med) | Moses DA et al. Neuroprosthesis for Decoding Speech in a Paralyzed Person with Anarthria. | N Engl J Med 385:217–227 (2021) | [Original/permanent entry](https://doi.org/10.1056/NEJMoa2027540) | Human single-case original study | This round verified the PubMed abstract and NEJM and PMC text search excerpts, supporting 15.2 WPM, the language-model comparison, and task background; not all trials were re-verified. |

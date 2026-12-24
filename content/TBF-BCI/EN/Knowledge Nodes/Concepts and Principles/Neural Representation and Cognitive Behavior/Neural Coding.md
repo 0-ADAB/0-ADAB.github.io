@@ -93,9 +93,9 @@ Shannon information theory treats neural responses as random variables and measu
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/Levels of Research Evidence and Bias|Levels of Research Evidence and Bias]]: the basis for evidence stratification on this page.
 - To be built: point-process neural decoding, encoding models and receptive-field estimation (method nodes); noise correlations and information capacity (concept nodes).
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Adrian, 1926, J Physiol) | Adrian E. D., 1926, The impulses produced by sensory nerve endings | Journal of Physiology, 61(1): 49–72 | https://doi.org/10.1113/jphysiol.1926.sp002273 | Original experiment (peripheral nerve, single-fiber recording) | Supports the first exemplar of "stimulus intensity modulates impulse frequency" and is the historical starting point of rate coding; bibliographic-level verification (Crossref metadata), abstract and full text not obtained, so specific frequency values are not cited |
 | (Mountcastle, 1957, J Neurophysiol) | Mountcastle V. B., 1957, Modality and topographic properties of single neurons of cat's somatic sensory cortex | Journal of Neurophysiology, 20(4): 408–434 | https://doi.org/10.1152/jn.1957.20.4.408 | Original experiment (cat somatosensory cortex, single-cell recording) | Supports dual modality and topographic selectivity of cortical single neurons, i.e. establishment of the tuning-curve paradigm; bibliographic-level verification, abstract and full text not obtained |

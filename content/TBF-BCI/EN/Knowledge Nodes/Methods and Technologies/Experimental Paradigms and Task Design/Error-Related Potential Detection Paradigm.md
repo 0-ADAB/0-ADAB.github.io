@@ -1,12 +1,14 @@
 ---
 publish: true
-aliases:
-  - Error-related potential detection paradigm
-  - ErrP detection paradigm
-  - Error-related EEG detection paradigm
-title: Error-Related Potential Detection Paradigm
+type: method
+title: "Error-Related Potential Detection Paradigm"
 description: Establishes event-locked and asynchronous error-related EEG detection experiments by manipulating or recording perceivable error events, and validates neural detection and closed-loop error-correction effects.
-created: 2026-12-19T06:26:14.960Z
+aliases:
+- Error-related potential detection paradigm
+- ErrP detection paradigm
+- Error-related EEG detection paradigm
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Error-Related Potential Detection Paradigm
@@ -15,7 +17,7 @@ created: 2026-12-19T06:26:14.960Z
 
 ## Quick Understanding
 
-A user wants the cursor to move right, but the device moves it left. The researcher can record the electroencephalogram (Electroencephalography, EEG) after the erroneous action is presented and test whether it contains an identifiable component different from feedback on a correct action. If a classifier can identify this difference after a single feedback, the system can use it to query the user, cancel the command, or adjust subsequent control parameters.
+A user wants the cursor to move right, but the device moves it left. The researcher can record the electroencephalogram ([[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography|Electroencephalography]], EEG) after the erroneous action is presented and test whether it contains an identifiable component different from feedback on a correct action. If a classifier can identify this difference after a single feedback, the system can use it to query the user, cancel the command, or adjust subsequent control parameters.
 
 Errors in the experiment must have a clear meaning: the user makes a mistake, the interface misinterprets the user's intention, the observed external device behavior deviates from the goal, or feedback tells the user that a previous choice failed. These situations differ in reference time, perceptual conditions, and cognitive processes. Error-related potentials (Error-related potentials, ErrPs) are not a single waveform with a fixed time, fixed polarity, and presence only on errors; errors elicited in experiments are also not necessarily all perceived by participants (Chavarriaga et al., 2014, Front Neurosci; Nieuwenhuis et al., 2001, Psychophysiology).
 
@@ -427,7 +429,7 @@ Five healthy participants performed simulated human–computer interaction, stud
 
 The study recorded EEG error-related responses while observing the performance of an external autonomous agent, and discussed their potential use in brain–computer interaction and learning. This paradigm differs from interaction errors where the user controls the agent and the interface subsequently misinterprets commands. The published abstract supports this task and research purpose; this article does not treat mixed performance fields displayed in the database as results of the original paper.
 
-Reproducibility entry points:
+[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] entry points:
 
 - [Original paper](https://doi.org/10.1109/TNSRE.2010.2053387)
 - [MOABB BNCI2015\_013 data interface description](https://moabb.neurotechx.com/docs/generated/moabb.datasets.BNCI2015_013.html)
@@ -471,9 +473,9 @@ The original study examined the online asynchronous detection of ErrP in partici
 
 The above is organized from original interaction and asynchronous detection studies and the limitations in reviews (Chavarriaga et al., 2014, Front Neurosci; Lopes-Dias et al., 2019, Sci Rep). The mathematical examples, log structure, and cost-sensitive rules in this article are checkable design recommendations, not a uniform ErrP standard or a validated configuration of any clinical system.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Gehring et al., 1993, Psychol Sci) | William J. Gehring, Brian Goss, Michael G. H. Coles, David E. Meyer & Emanuel Donchin. A Neural System for Error Detection and Compensation | Psychological Science 4:385–390 | [DOI](https://doi.org/10.1111/j.1467-9280.1993.tb00586.x) | Original human study | Published abstract: error monitoring, speed–accuracy demands, and compensation; not BCI. |
 | (Nieuwenhuis et al., 2001, Psychophysiology) | Sander Nieuwenhuis et al. Error-related brain potentials are differentially related to awareness of response errors: Evidence from an antisaccade task | Psychophysiology 38:752–760 | [DOI](https://doi.org/10.1111/1469-8986.3850752); [Abstract](https://pubmed.ncbi.nlm.nih.gov/11577898/) | Original human study | Abstract: antisaccade, awareness, and Ne/Pe differences; not generalized to all interaction errors. |

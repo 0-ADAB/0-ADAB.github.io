@@ -231,9 +231,9 @@ The following are gaps in this round's evidence and do not represent confirmed r
 - Which independent audits and continuous-consent measures can reduce unintended reuse while avoiding unnecessary operational burden?
 - How do different data types and inference capabilities affect legal classification and the strength of actual protection?
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/body, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Naufel & Klein, 2020, J Neural Eng) | Naufel S, Klein E. Brain-computer interface (BCI) researcher perspectives on neural data ownership and privacy | Journal of Neural Engineering 17(1), 016039 | https://doi.org/10.1088/1741-2552/ab5b7f | Researcher survey | PubMed abstract and bibliography; 122 people, not user-rights implementation statistics |
 | (Genser et al., 2024, [[TBF-BS/EN/05_Applications and Translation/Law and Policy/Neurorights\|Neurorights]] Foundation) | Genser J, Damianos S, Yuste R. Safeguarding Brain Data: Assessing the Privacy Practices of Consumer Neurotechnology Companies | [[TBF-BS/EN/05_Applications and Translation/Law and Policy/Neurorights\|Neurorights]] Foundation, 2024-04-01 | https://www.neurorightsfoundation.org/research/reports | Nonprofit policy-review report | Release page and executive-summary index; 30-company policy review, not backend technical audit |

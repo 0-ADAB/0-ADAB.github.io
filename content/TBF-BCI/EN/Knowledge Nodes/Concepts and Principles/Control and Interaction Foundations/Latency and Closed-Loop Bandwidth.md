@@ -1,10 +1,11 @@
 ---
 publish: true
-aliases:
-  - End-to-End Latency and Closed-Loop Bandwidth
-title: Latency and Closed-Loop Bandwidth
-description: The segment-by-segment composition of end-to-end latency, the distinction between sampling rate and effective update rate, the quantitative effect of delay on stability margins, and the empirical range of latencies tolerable to humans together with the evidence gaps.
-created: 2026-12-18T17:37:39.969Z
+type: concept
+title: "Latency and Closed-Loop Bandwidth"
+description: "The segment-by-segment composition of end-to-end latency, the distinction between sampling rate and effective update rate, the quantitative effect of delay on stability margins, and the empirical range of latencies tolerable to humans together with the evidence gaps."
+aliases: ["End-to-End Latency and Closed-Loop Bandwidth"]
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Latency and Closed-Loop Bandwidth
@@ -53,9 +54,9 @@ First, latency values cannot be transferred across systems: the difference betwe
 
 The concept of latency and bandwidth is used as a basis for classification in [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Discrete and Continuous Control|Discrete and Continuous Control]], and receives formal expression in [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Feedback Control and Stability|Feedback Control and Stability]] and [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/State-Space Model|State-Space Model]]; mitigation measures are directly related to [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Shared Control|Shared Control]] and [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Human-Machine Co-adaptation|Human-Machine Co-adaptation]], experiential consequences are treated in [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Sense of Agency and Body Ownership|Sense of Agency and Body Ownership]], and the window-length trade-off is an instance of [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Speed-Accuracy Trade-off in Human-Machine Interaction|Speed-Accuracy Trade-off in Human-Machine Interaction]]. If the loop includes feedback stimulation to the brain, the latency budget must also count the pathways of [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Bidirectional Brain-Computer Interface|Bidirectional Brain-Computer Interface]] and [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Sensory Substitution and Sensory Restoration|Sensory Substitution and Sensory Restoration]]; for update-rate issues under asynchronous self-paced paradigms, see Asynchronous Brain-Computer Interface (to be created), and for throughput calculation methods, see Information Transfer Rate (to be created).
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors / institution, year, and title | Journal / publication information | DOI / stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Shannon, 1949, Proc IRE) | Shannon, C. E., 1949, Communication in the Presence of Noise | Proc IRE, 37(1): 10–21 | 10.1109/JRPROC.1949.232969 | Journal article (original theory) | Supports the sampling theorem and the conditions for signal reconstruction; does not address biological signals or latency |
 | (Sheridan & Ferrell, 1963, IEEE Trans Hum Factors Electron) | Sheridan, T. B. & Ferrell, W. R., 1963, Remote Manipulative Control with Transmission Delay | IEEE Trans Hum Factors Electron, HFE-4(1): 25–29 | 10.1109/THFE.1963.231283 | Journal article (human experiment) | Supports that delay alters strategy and that completion time can be predicted from delay-free indices; verification was limited to the abstract, which gives no specific threshold in seconds |

@@ -1,12 +1,14 @@
 ---
 publish: true
-aliases:
-  - SSVEP
-  - Steady-state visual evoked potential
-  - 稳态视觉诱发反应
+type: signal
 title: 稳态视觉诱发电位（SSVEP）
 description: 描述周期视觉刺激形成的频率及相位锁定响应、谐波及定量模型、视觉刺激条件与脑机接口证据。
-created: 2026-12-18T14:40:54.644Z
+aliases:
+- SSVEP
+- Steady-state visual evoked potential
+- 稳态视觉诱发反应
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # 稳态视觉诱发电位（SSVEP）
@@ -166,9 +168,9 @@ Chen 等的研究将 40 个字符用频率－相位联合方式标记，使用 0
 
 (Norcia et al., 2015, J Vis; Chen et al., 2015, PNAS; Epilepsy Foundation Working Group, 2026, Epilepsia)
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Norcia et al., 2015, J Vis | Norcia、Appelbaum、Ales、Cottereau、Rossion（2015）. The steady-state visual evoked potential in vision research: A review. | J Vis 15(6):4 | https://doi.org/10.1167/15.6.4 | 综述 | 期刊图示文字、摘要及正文索引摘录；频域、相位、谐波和周期刺激；PMC 打开时遇验证限制。 |
 | Polich, 2007, Clin Neurophysiol | Polich（2007）. Updating P300: an integrative theory of P3a and P3b. | Clin Neurophysiol 118:2128–2148 | https://pmc.ncbi.nlm.nih.gov/articles/PMC2715154/ | 综述与理论模型 | 实际访问正文；§2、§3、图5及来源研究讨论；认知解释为模型而非唯一机制。 |

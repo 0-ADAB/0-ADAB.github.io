@@ -192,11 +192,11 @@ A sound evidence path is: **（a）structural connectivity at an explicitly obse
 - **Suggested methods for later association:** volume electron microscopy, serial-section electron microscopy, neuronal morphological reconstruction, dMRI tractography, fMRI functional connectivity, structural connectivity, functional connectivity, effective connectivity, correlated light and electron microscopy, single-cell barcoded tracing, graph theory and network analysis.
 - **Suggested research topics for later association:** synaptic connections, projection neurons, brain-network hubs, cortical parcellation, causal inference in neural circuits, developmental connectomics, neuronal cell types, neural-network reproducibility, cross-species comparison, circuit dynamics.
 
-## References
+## 关键文献与资料
 
 **Compilation note:** the main text uses `(Author et al., Year, Journal abbreviation)`; two-author citations list both surnames, single authors keep one surname, and group authors use the group name. The table below is ordered by publication year and retains the paper's formal publication year, title, journal volume/pages/article number, and DOI; "nature of evidence" and "main support and limitations" describe only their use in this article. 2026 studies have been checked against formal publication sources; 2026 preprints are not counted as formal independent replication studies.
 
-| In-text citation | Authors, year, and paper title | Journal, volume/pages/article number | DOI / permanent link | Nature of evidence | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (White et al., 1986, Philos Trans R Soc Lond B) | White JG, Southgate E, Thomson JN & Brenner S (1986). _The structure of the nervous system of the nematode Caenorhabditis elegans._ | Philos Trans R Soc Lond B Biol Sci 314:1–340 | [DOI](https://doi.org/10.1098/rstb.1986.0056) | Foundational original anatomical study | Classic serial-section reconstruction of the nematode nervous system; a single specimen and the data conditions of the time do not equal invariant connectivity across the whole species. |
 | (Sporns et al., 2005, PLoS Comput Biol) | Sporns O, Tononi G & Kötter R (2005). _The Human Connectome: A Structural Description of the Human Brain._ | PLoS Comput Biol 1:e42 | [DOI](https://doi.org/10.1371/journal.pcbi.0010042) | Research program / review | Proposed the importance of describing the human connectome and sharing data; not a measured cell-level human connectome. |

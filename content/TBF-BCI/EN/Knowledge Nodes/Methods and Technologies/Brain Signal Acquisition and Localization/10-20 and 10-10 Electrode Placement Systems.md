@@ -217,9 +217,9 @@ To be verified: all extended positions and counting details in the original stan
 
 Electrode localization and image registration (actual coordinates and individual anatomy); EEG source localization (head model and lead field); neural recording reference and grounding strategies (measurement channels and reference). Actual archive names and wikilink targets have not been verified, so plain text is retained for now.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Seeck et al., 2017, Clin Neurophysiol) | Seeck M et al. The standardized EEG electrode array of the IFCN | 128:2070–2077 | <https://doi.org/10.1016/j.clinph.2017.06.254> | Professional guideline | Abstract and searchable full text; 25 electrodes, inferior temporal positions, and placement; figures not verified one by one |
 | (ACNS, 2016, Guideline 2) | American Clinical Neurophysiology Society. Guideline 2: Guidelines for Standard Electrode Position Nomenclature | 2016 | <https://doi.org/10.1097/WNP.0000000000000316> | Professional guideline | Searchable full text; combinatorial naming and inferior temporal positions |

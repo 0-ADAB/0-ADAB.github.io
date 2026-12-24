@@ -229,6 +229,6 @@ Feedback control mechanisms, actual effects of different feedback methods, indep
 
 The above are candidate dependencies; actual files, text, and review status are unconfirmed. Further reading directions: R-04, R-11, R-12, R-14, R-15, R-19, R-27; D-14, D-15, D-16; P-05. Candidate navigation entries N/S6 and N/T04 are to be connected after formal review.
 
-## References
+## 关键文献与资料
 
 Editorial basis: R-13, N/S6, and corresponding candidate nodes of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; _BCI Knowledge Curation Construction Agent Prompt v1.0_. The above files define scope and norms and do not constitute scientific or medical safety evidence. Reviewed Foundation text and original materials have not yet been obtained, so no scientific citations or reference table are established.

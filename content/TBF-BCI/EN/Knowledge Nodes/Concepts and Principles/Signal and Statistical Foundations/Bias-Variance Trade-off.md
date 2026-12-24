@@ -243,9 +243,9 @@ Basis: (University of Toronto, accessed 2026, CSC311; Belkin et al., 2019, PNAS;
 
 Covariate shift and concept drift: distributional conditions of training and target risk; observability and identifiability: whether unknown quantities can be structurally recovered; information entropy and mutual information: statistical information and other losses. Formal node paths for regularization, cross-validation, model complexity, and spatial filtering remain to be verified.
 
-## References
+## 关键文献与资料
 
-| In-text Citation | Author/Institution, Year, and Title | Journal/Publication Information | DOI/Stable Link | Source Type | Main Support and Limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | University of Toronto, accessed 2026, CSC311 | University of Toronto. Bias-Variance Decomposition | CSC311 Introduction to Machine Learning, online lecture notes | https://www.teach.cs.toronto.edu/~csc311notes/bias\_variance\_decomposition/bv.html | University course; text verified | Squared loss, training-sample expectation, Bayes error, and decomposition. |
 | Belkin et al., 2019, PNAS | Belkin M, Hsu D, Ma S, Mandal S. Reconciling modern machine-learning practice and the classical bias–variance trade-off | 116(32):15849–15854 | https://doi.org/10.1073/pnas.1903070116 | Original methods research; text and Figure 2 caption verified | Double descent, interpolation threshold, and random-feature MNIST experiment; not a universal law for BCI. |

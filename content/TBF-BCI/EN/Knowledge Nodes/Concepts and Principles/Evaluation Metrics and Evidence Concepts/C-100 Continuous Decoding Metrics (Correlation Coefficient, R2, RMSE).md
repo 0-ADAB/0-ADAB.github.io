@@ -99,7 +99,7 @@ A reproducible report should at least include: units and dimensions; how outputs
 
 It should also explain whether the error distribution is heavy-tailed, the effective sample size, and whether evaluation is online closed-loop or offline open-loop; in closed loop, errors alter the distribution of subsequent inputs, so the two are not directly comparable. Continuous trajectory decoding is also often converted into downstream discrete metrics—for example, handwriting decoding uses character error rate as its primary metric (Willett et al., 2021, Nature). Within the scope of this search, no unified reporting standard for continuous decoding metrics in the BCI field was found, and direct cross-study comparison of absolute RMSE values generally does not hold.
 
-## References
+## 关键文献与资料
 
 | Section | In-text citation | Authors/institutions, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

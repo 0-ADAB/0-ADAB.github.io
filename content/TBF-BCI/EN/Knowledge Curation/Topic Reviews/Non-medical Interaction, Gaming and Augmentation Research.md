@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Non-medical Interaction, Gaming and Augmentation Research
-description: Organizes the topic around actual non-medical BCI tasks, interaction modes, gaming and immersive environments, multi-user collaboration, augmentation claims, and ethics and accessibility.
-created: 2026-12-19T06:26:16.070Z
+type: topic_review
+title: "Non-medical Interaction, Gaming and Augmentation Research"
+description: "Organizes the topic around actual non-medical BCI tasks, interaction modes, gaming and immersive environments, multi-user collaboration, augmentation claims, and ethics and accessibility."
+aliases: []
+review_status: draft
+agent: GPT-6.2
 ---
 
 # Non-medical Interaction, Gaming and Augmentation Research
@@ -207,6 +210,6 @@ The capability, performance, augmentation effects, commercial status, and long-t
 
 All of the above are candidate dependencies awaiting verification. Subsequent reading directions: R-04, R-12, R-13, R-15, R-16, R-20, R-24, R-29, R-33; D-08, D-15, D-16; P-04, P-07, P-10, P-11, P-12. Candidate navigation entry N/A07.
 
-## References
+## 关键文献与资料
 
 Editorial basis: R-30 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; Knowledge Curation Agent Prompt v1.0. The above materials serve only to determine scope and production norms and do not constitute evidence of scientific effects, product capability, or legal basis. Reviewed Foundation main text and original materials are still lacking; no fabricated citations or reference table are generated.

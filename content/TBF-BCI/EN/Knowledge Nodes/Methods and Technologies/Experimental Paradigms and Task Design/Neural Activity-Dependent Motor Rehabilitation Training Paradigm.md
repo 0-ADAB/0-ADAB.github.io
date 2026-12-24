@@ -605,9 +605,9 @@ Verification scope: Cochrane official abstract and PubMed formal abstract; the r
 
 The above limitations are summarized from original studies of contingent stimulation and BCI motor rehabilitation, control designs, and the 2026 Cochrane review. Current evidence supports neural activity-dependent feedback as a BCI rehabilitation experimental paradigm with years of human practice; however, it cannot yet determine a unified optimal neural target, feedback latency, dose, or treatment plan with established specific efficacy for all patients.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Fugl-Meyer et al., 1975, Scand J Rehabil Med) | A. R. Fugl-Meyer, L. Jääskö, I. Leyman, S. Olsson & S. Steglind. The post-stroke hemiplegic patient. 1. A method for evaluation of physical performance | Scand J Rehabil Med 7:13–31 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/1135616/) | Foundational clinical measurement method | Bibliographic record and formal abstract: hemiplegic motor function evaluation; complete original scoring manual not obtained. |
 | (Mrachacz-Kersting et al., 2012, J Physiol) | Natalie Mrachacz-Kersting, Signe Rom Kristensen, Imran Khan Niazi & Dario Farina. Precise temporal association between cortical potentials evoked by motor imagination and afference induces cortical plasticity | J Physiol 590:1669–1682 | [DOI](https://doi.org/10.1113/jphysiol.2011.222851) | Original human neurophysiological study | Abstract: motor imagery and afference timing, MEP changes; not long-term clinical efficacy. |

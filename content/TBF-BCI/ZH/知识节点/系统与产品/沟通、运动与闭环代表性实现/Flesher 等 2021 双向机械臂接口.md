@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Flesher 等 2021 双向机械臂接口
-description: 通过运动皮层神经记录控制机械臂，并将机械手接触信息转换为躯体感觉皮层微刺激，在单名四肢瘫痪受试者中验证人工触觉反馈的功能价值。
-created: 2026-12-18T14:40:57.342Z
+type: system
+title: "Flesher 等 2021 双向机械臂接口"
+description: "通过运动皮层神经记录控制机械臂，并将机械手接触信息转换为躯体感觉皮层微刺激，在单名四肢瘫痪受试者中验证人工触觉反馈的功能价值。"
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Flesher 等 2021 双向机械臂接口
@@ -136,8 +139,8 @@ $$
 
 原文数据可用性声明指向正文和补充材料。本轮补充方法 PDF 访问遇到验证码，未实际取得其内容；未逐项观看补充视频，也未核验可执行源代码、原始神经记录及完整机械设计文件的可用性，不能声称已具备完整复现条件。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Flesher et al., 2021, Science) | Flesher, S. N., Downey, J. E., Weiss, J. M., Hughes, C. L., Herrera, A. J., Tyler-Kabara, E. C., Boninger, M. L., Collinger, J. L., & Gaunt, R. A. (2021). A brain-computer interface that evokes tactile sensations improves robotic arm control. | Science, 372(6544), 831–836；2021-05-21；PMID 34016775 | [DOI: 10.1126/science.abd0380](https://doi.org/10.1126/science.abd0380)；[PMC8715714](https://pmc.ncbi.nlm.nih.gov/articles/PMC8715714/)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/34016775/) | 人体原始研究，单受试者条件比较 | 已核验公开作者稿正文、Table 1、Figs. 1–3 图注及Discussion；补充方法访问受限；支持特定实验中的功能改善，不支持群体疗效或完整安全性结论 |

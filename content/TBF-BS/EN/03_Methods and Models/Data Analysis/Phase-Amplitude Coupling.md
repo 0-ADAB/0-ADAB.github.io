@@ -181,11 +181,11 @@ It is recommended to provide at least: raw time-series segments, slow-frequency 
 - **Candidates worth creating as separate nodes:** cross-frequency coupling (CFC), neural oscillations, theta rhythm, gamma oscillations, sleep spindles, slow-wave sleep, local field potential (LFP), intracranial EEG, EEG/MEG, waveform non-sinusoidality, bispectral analysis, instantaneous phase, phase synchronization, spectral parameterization, surrogate data testing, false positives and multiple comparisons, closed-loop neural stimulation.
 - **Related scientific questions:** temporal coding in working memory; sleep memory consolidation; hippocampus–cortex information exchange; how to distinguish "statistical coupling" from "mechanistic coupling."
 
-## References
+## 关键文献与资料
 
 **Formatting note:** The main text uses `(Author et al., Year, Journal)`; two authors are joined with `&`, and a single author keeps only the surname. The table below is in ascending order of publication year, with same-year entries ordered by first-author surname. The DOI is the permanent verification entry for the corresponding paper; "Main support and limitations" describes what the evidence can show and what generalization it cannot support. Verification is based mainly on public journal pages, PubMed, PMC, and paper abstracts/available full texts, and **does not equal recalculating the original data paper by paper**. The literature is updated to October 2026; the most recent included material that adequately corresponds to the key conclusions was published in 2025.
 
-| In-text Citation | Authors, Year, and Paper Title | Journal/Volume–Pages | DOI/Permanent Entry | Nature of Evidence | Main Support and Limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Vanhatalo et al., 2004, PNAS) | Vanhatalo S; Palva JM; Holmes MD; Miller JW; Voipio J; Kaila K. Infraslow oscillations modulate excitability and interictal epileptic activity in the human cortex during sleep (2004) | PNAS 101(14):5053–5057 | [DOI](https://doi.org/10.1073/pnas.0305375101) | Original human EEG/cortical electrophysiology study | Shows phase association between infraslow activity and excitability/pathological events; a precursor phenomenon, not a modern standard PAC metric |
 | (Canolty et al., 2006, Science) | Canolty RT; Edwards E; Dalal SS; et al. High gamma power is phase-locked to theta oscillations in human neocortex (2006) | Science 313(5793):1626–1628 | [DOI](https://doi.org/10.1126/science.1128115) | Original human ECoG experiment | Classic cortical theta–high gamma PAC phenomenon; does not prove causal communication between independent neural sources |

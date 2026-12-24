@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Bouton et al. 2016 Brain-Controlled Functional Electrical Stimulation System
-description: A research system that combines intracortical neural recording, nonlinear movement decoding, and surface electrical stimulation of the forearm to verify finger and wrist movements and functional grasping in a participant with chronic cervical spinal cord injury.
-created: 2026-12-19T06:26:15.404Z
+type: system
+title: "Bouton et al. 2016 Brain-Controlled Functional Electrical Stimulation System"
+description: "A research system that combines intracortical neural recording, nonlinear movement decoding, and surface electrical stimulation of the forearm to verify finger and wrist movements and functional grasping in a participant with chronic cervical spinal cord injury."
+aliases: []
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Bouton et al. 2016 Brain-Controlled Functional Electrical Stimulation System
@@ -119,8 +122,8 @@ The author's publicly uploaded full text includes Methods and extended data desc
 - [Author's publicly uploaded full text](https://www.researchgate.net/publication/301247939_Restoring_cortical_control_of_functional_movement_in_a_human_with_quadriplegia)
 - [Original study registration entry](https://clinicaltrials.gov/study/NCT01997125) (registration number checked against the paper's Methods; current registration details not fully obtained)
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Bouton et al., 2016, Nature) | Bouton, C. E., Shaikhouni, A., Annetta, N. V., et al. (2016). Restoring cortical control of functional movement in a human with quadriplegia. | Nature, 533(7602), 247–250; published online 2016-04-13; PMID 27074513 | [DOI: 10.1038/nature17435](https://doi.org/10.1038/nature17435); [PubMed](https://pubmed.ncbi.nlm.nih.gov/27074513/); [Author's public full text](https://www.researchgate.net/publication/301247939_Restoring_cortical_control_of_functional_movement_in_a_human_with_quadriplegia) | Original human study, single-participant functional validation | Literature identity checked against publisher search records and PubMed; full text verified via the HTML text of the author-uploaded ResearchGate version, direct publisher full-text access failed; mainly supports Figs. 1–4, Methods, and extended data figure descriptions, does not support population efficacy or complete long-term safety conclusions. |

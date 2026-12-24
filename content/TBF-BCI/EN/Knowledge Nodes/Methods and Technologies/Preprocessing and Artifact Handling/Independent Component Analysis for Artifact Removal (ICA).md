@@ -1,12 +1,14 @@
 ---
 publish: true
-aliases:
-  - ICA artifact removal
-  - ICA-based artifact removal
-  - Independent component analysis-based artifact correction
+type: method
 title: Independent Component Analysis for Artifact Removal (ICA)
 description: The mixture model of EEG independent component analysis, identifiability assumptions, decomposition and component classification, selective reconstruction, stability, and verification of neural-signal fidelity.
-created: 2026-12-19T06:26:15.195Z
+aliases:
+- ICA artifact removal
+- ICA-based artifact removal
+- Independent component analysis-based artifact correction
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Independent Component Analysis for Artifact Removal (ICA)
@@ -242,9 +244,9 @@ Winkler et al. (2011)'s MARA provided training data and an implementation for au
 
 This round verified classical-study abstracts, several controlled validations, relevant sections of open papers, and formal software documentation; full texts of some classical papers and complete test figures of automatic classifiers have not been verified item by item, and no software-run reproduction was performed.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Hyvärinen & Oja, 2000, Neural Networks) | Hyvärinen A, Oja E. 2000. Independent component analysis: algorithms and applications | 13(4–5):411–430 | [PMID 10946390](https://pubmed.ncbi.nlm.nih.gov/10946390/)；[Author method entry](https://www.cs.helsinki.fi/u/ahyvarin/papers/fastica.shtml) | methods review | publisher full-text excerpts, author bibliography; ICA identifiability, whitening, FastICA standard model |
 | (Lee et al., 1999, Neural Comput) | Lee TW, Girolami M, Sejnowski TJ. 1999. Independent component analysis using an extended infomax algorithm for mixed subgaussian and supergaussian sources | Neural Computation | [PMID 9950738](https://pubmed.ncbi.nlm.nih.gov/9950738/) | original method | abstract; Extended Infomax handling of source distributions |
@@ -258,7 +260,7 @@ This round verified classical-study abstracts, several controlled validations, r
 | (Pion-Tonachini et al., 2019, NeuroImage) | Pion-Tonachini L, Kreutz-Delgado K, Makeig S. 2019. ICLabel: An automated electroencephalographic independent component classifier, dataset, and website | NeuroImage | [10.1016/j.neuroimage.2019.05.026](https://doi.org/10.1016/j.neuroimage.2019.05.026)；[open repository](https://escholarship.org/uc/item/3zq17537) | original method | abstract, available excerpts from Section 3.2 and Appendix A; classification classes, data scale, expert testing |
 | (Chaumon et al., 2015, J Neurosci Methods) | Chaumon M et al. 2015. A practical guide to the selection of independent components of the electroencephalogram for artifact correction | Journal of Neuroscience Methods | [PMID 25791012](https://pubmed.ncbi.nlm.nih.gov/25791012/) | method and validation | abstract; SASICA-assisted component selection and supervision limits |
 | (Groppe et al., 2009, NeuroImage) | Groppe DM, Makeig S, Kutas M. 2009. Identifying reliable independent components via split-half comparisons | 45(4):1199–1211 | [10.1016/j.neuroimage.2008.12.038](https://doi.org/10.1016/j.neuroimage.2008.12.038) | original validation method | abstract and body index; split-half stability |
-| (Hsu et al., 2016, IEEE Trans Neural Syst Rehabil Eng) | Hsu SH et al. 2016. Real-Time Adaptive EEG Source Separation Using Online Recursive Independent Component Analysis | 24(3) | [10.1109/TNSRE.2015.2508759](https://doi.org/10.1109/TNSRE.2015.2508759) | original method | abstract and open repository; recursive whitening and incremental decomposition |
-| (EEGLAB, online documentation, ICA Background) | EEGLAB. Independent Component Analysis: background and theory | online documentation, verified 2026-12-08 | [ICA Background](https://eeglab.org/tutorials/ConceptsGuide/ICA_background.html) | official documentation | sample-size rule of thumb, source mixing and algorithm practice; version not locked |
-| (EEGLAB, online documentation, RunICA) | EEGLAB. Independent Component Analysis | online documentation, verified 2026-12-08 | [RunICA](https://eeglab.org/tutorials/06_RejectArtifacts/RunICA.html) | official documentation | preprocessing, rank, and fitting; version not locked |
+| (Hsu et al., 2016, IEEE Trans Neural Syst Rehabil Eng) | Hsu SH et al. 2016. Real-Time Adaptive EEG Source Separation Using Online Recursive [[TBF-BS/EN/03_Methods and Models/Data Analysis/Independent Component Analysis\|Independent Component Analysis]] | 24(3) | [10.1109/TNSRE.2015.2508759](https://doi.org/10.1109/TNSRE.2015.2508759) | original method | abstract and open repository; recursive whitening and incremental decomposition |
+| (EEGLAB, online documentation, ICA Background) | EEGLAB. [[TBF-BS/EN/03_Methods and Models/Data Analysis/Independent Component Analysis\|Independent Component Analysis]]: background and theory | online documentation, verified 2026-12-08 | [ICA Background](https://eeglab.org/tutorials/ConceptsGuide/ICA_background.html) | official documentation | sample-size rule of thumb, source mixing and algorithm practice; version not locked |
+| (EEGLAB, online documentation, RunICA) | EEGLAB. [[TBF-BS/EN/03_Methods and Models/Data Analysis/Independent Component Analysis\|Independent Component Analysis]] | online documentation, verified 2026-12-08 | [RunICA](https://eeglab.org/tutorials/06_RejectArtifacts/RunICA.html) | official documentation | preprocessing, rank, and fitting; version not locked |
 | (MNE-Python, 1.8, ICA Tutorial) | MNE-Python. Repairing artifacts with ICA | 1.8.0 documentation | [ICA Tutorial](https://mne.tools/1.8/auto_tutorials/preprocessing/40_artifact_correction_ica.html) | versioned official documentation | fitting, whitening, selective reconstruction, PCA residuals; not run |

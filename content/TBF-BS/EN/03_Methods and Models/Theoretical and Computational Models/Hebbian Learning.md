@@ -240,11 +240,11 @@ A 2025 in vivo study of hippocampal place-field drift and model comparisons foun
 - **Suggested to check/create next:** synaptic plasticity, long-term potentiation (LTP), long-term depression (LTD), STDP, BCM model, Oja rule, behavioral time-scale synaptic plasticity (BTSP), synaptic homeostasis, synaptic scaling, three-factor learning rules, eligibility traces, inhibitory plasticity, cell assemblies, synaptic credit assignment.
 - **Splitting suggestion:** Hebbian learning is best treated as an upper-level learning-principle and model-family node; if the knowledge base allows sufficient research depth, STDP, BCM, Oja, BTSP, and eligibility traces are best given separate dedicated nodes, to avoid folding their respective scopes into a single formula.
 
-## References
+## 关键文献与资料
 
 > **Citation convention:** The main text uniformly uses `(author, year, journal abbreviation)`, with `et al.` for three or more authors and both surnames retained for two authors; the 1949 original theoretical monograph uses the publisher in place of a journal abbreviation. What follows collects original experiments, model papers, and synthetic/critical reviews; **it is a thematic representative bibliography, not a systematic review or an evidence sample for quantifiable consensus**. The table is sorted by year; "Support and limitations" distinguishes theory, observation, and mechanistic causal evidence.
 
-| In-text citation | Authors, year, and full paper title | Journal/publisher and volume/pages | DOI/permanent link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Hebb, 1949, Wiley) | D. O. Hebb (1949). _The Organization of Behavior: A Neuropsychological Theory._ | Wiley Wiley, New York (book, 1949) | [Permanent link](https://books.google.com/books?id=Jr5JAAAAMAAJ) | Original theoretical monograph | Proposed experience-dependent connection strengthening and the cell assembly idea; a historical theory rather than direct synaptic experimental evidence. |
 | (Stent, 1973, PNAS) | G. S. Stent (1973). _A physiological mechanism for Hebb's postulate of learning._ | PNAS 70(4):997–1001 | [10.1073/pnas.70.4.997](https://doi.org/10.1073/pnas.70.4.997) | Historical mechanistic hypothesis | An early attempt to give a physiological explanation for Hebbian-type changes; the proposal cannot serve as a current universal mechanism. |

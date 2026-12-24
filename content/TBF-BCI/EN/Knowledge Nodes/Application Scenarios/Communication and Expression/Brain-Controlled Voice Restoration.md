@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Brain-Controlled Voice Restoration
-description: An assistive communication application that synthesizes audible speech by decoding speech-related brain activity, covering acoustic reconstruction, streaming synthesis, voice personalization, prosody control, human evidence, and translation limits.
-created: 2026-12-19T06:26:15.589Z
+type: application
+title: "Brain-Controlled Voice Restoration"
+description: "An assistive communication application that synthesizes audible speech by decoding speech-related brain activity, covering acoustic reconstruction, streaming synthesis, voice personalization, prosody control, human evidence, and translation limits."
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Brain-Controlled Voice Restoration
@@ -221,9 +224,9 @@ It is recommended to evaluate intelligibility in noisy environments, ability to 
 
 This round has not sufficiently verified outcomes such as population-level long-term clinical effects, cost-effectiveness, support after device withdrawal, and sustained improvement of natural vocalization. The above recommendations are application-review requirements, not observed risk-occurrence rates or ethical incidents.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Anumanchipalli et al., 2019, Nature) | Anumanchipalli GK, Chartier J, Chang EF. 2019. Speech synthesis from neural decoding of spoken sentences. | Nature, 568, 493–498 | [DOI](https://doi.org/10.1038/s41586-019-1119-1) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/31019317/) | Human proof-of-principle study | Full PubMed abstract and related figure captions for Figures 1–3 and Extended Data were read; supports articulatory intermediate representations, limited-word-pool listener evaluation, and silent mimed articulation. Full text and supplementary materials were not fully re-verified. |
 | (Metzger et al., 2023, Nature) | Metzger SL et al. 2023. A high-performance neuroprosthesis for speech decoding and avatar control. | Nature, 620, 1037–1046 | [DOI](https://doi.org/10.1038/s41586-023-06443-4) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/37612505/) · [2024 author correction](https://doi.org/10.1038/s41586-024-07735-z) | Human single-case original study | Verification scope: search excerpts of the original abstract, publisher bibliography, and correction record. Supports speech synthesis and voice personalization; the correction's detailed update file was not re-verified, so specific intelligibility values are not cited. |

@@ -1,12 +1,14 @@
 ---
 publish: true
+type: system
+title: "Clinatec WIMAGINE BCI System"
+description: "A fully implanted wireless epidural ECoG recording platform developed by CEA-Clinatec, together with its exoskeleton and virtual-avatar control implementations, covering wireless power delivery, online adaptive decoding, long-term human recording, failure events, and subsequent brain–spinal interface translation."
 aliases:
-  - WIMAGINE
-  - WIMAGINE BCI
-  - Clinatec BCI platform
-title: Clinatec WIMAGINE BCI System
-description: A fully implanted wireless epidural ECoG recording platform developed by CEA-Clinatec, together with its exoskeleton and virtual-avatar control implementations, covering wireless power delivery, online adaptive decoding, long-term human recording, failure events, and subsequent brain–spinal interface translation.
-created: 2026-12-19T06:26:15.345Z
+  - "WIMAGINE"
+  - "WIMAGINE BCI"
+  - "Clinatec BCI platform"
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Clinatec WIMAGINE BCI System
@@ -344,9 +346,9 @@ Verifiable resources:
 
 This round did not download or run data or code, did not obtain complete clinical-device design, production firmware, original exoskeleton control software, or all human data, and did not actually reproduce results. Public data and algorithms do not constitute a medical-device implementation directly applicable to patients.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Mestais et al., 2015, IEEE TNSRE) | Mestais CS et al. WIMAGINE: Wireless 64-Channel ECoG Recording Implant for Long Term Clinical Applications. | IEEE Trans Neural Syst Rehabil Eng, online 2014, 2015 issue | [10.1109/TNSRE.2014.2333541](https://doi.org/10.1109/TNSRE.2014.2333541); [PubMed](https://pubmed.ncbi.nlm.nih.gov/25014960/) | Original engineering study; abstract | Recorder design, noise, biocompatibility; full text not fully re-checked |
 | (Costecalde et al., 2014, EMBC) | Costecalde T et al. CLINATEC BCI platform based on the ECoG-recording implant WIMAGINE and the innovative signal-processing: preclinical results. | IEEE EMBC 2014 | [10.1109/EMBC.2014.6943817](https://doi.org/10.1109/EMBC.2014.6943817) | Engineering conference paper; abstract | Platform and exoskeleton architecture; not human results |

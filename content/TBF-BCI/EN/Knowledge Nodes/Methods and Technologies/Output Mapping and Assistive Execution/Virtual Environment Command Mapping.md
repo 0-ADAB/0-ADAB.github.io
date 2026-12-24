@@ -1,16 +1,18 @@
 ---
 publish: true
-aliases:
-  - Virtual environment command mapping
-  - BCI virtual reality control
-  - Virtual reality BCI
-  - Avatar control
-  - VR command mapping
-  - Virtual reality brain control
-  - Virtual avatar control
+type: method
 title: Virtual Environment Command Mapping
 description: Explains the semantic and spatial transformation from BCI decoding outputs to virtual scenes, avatars, navigation, and interaction actions, covering discrete/continuous control, multiple coordinate systems, events and simulation time, shared assistance, embodied feedback, and virtual-to-real transfer validation.
-created: 2026-12-19T06:26:15.173Z
+aliases:
+- Virtual environment command mapping
+- BCI virtual reality control
+- Virtual reality BCI
+- Avatar control
+- VR command mapping
+- Virtual reality brain control
+- Virtual avatar control
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Virtual Environment Command Mapping
@@ -264,9 +266,9 @@ The OpenXR reference space definitions and Unity's input and time documentation 
 - Correctness in virtual simulation does not prove the safety, mechanical stability, or clinical efficacy of real actuators.
 - This round did not reproduce any real engine, device, or user study; the example provides only mathematical verification, and the experimental literature was verified only up to the abstracts.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/Institution, Year, and Title | Journal/Publication Information | DOI/Stable Link | Source Type | Main Support and Limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Leeb et al., 2007, Comput Intell Neurosci | Leeb R et al. Self-paced (asynchronous) BCI control of a wheelchair in virtual environments: a case study with a tetraplegic. | 2007:79642 | https://doi.org/10.1155/2007/79642 | Single-case human study | PubMed abstract; specified virtual navigation task |
 | Scherer et al., 2008, IEEE TBME | Scherer R et al. Toward self-paced brain-computer communication: navigation through virtual worlds. | 55:675–682 | https://doi.org/10.1109/TBME.2007.903709 | Original research | Formal bibliographic identity and abstract excerpt; full-text access restricted |

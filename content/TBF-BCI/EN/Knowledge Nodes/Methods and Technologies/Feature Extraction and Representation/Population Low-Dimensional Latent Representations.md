@@ -292,9 +292,9 @@ Current evidence gap: complete GPFA/LFADS implementation versions and hyperparam
 
 Related topics (to be confirmed across the vault): neural firing rate and temporal binning, cross-session feature alignment, few-shot and zero-shot neural decoding adaptation, co-adaptation training.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, title | Journal/release info | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Cunningham & Yu, 2014, Nat Neurosci | Cunningham JP; Yu BM (2014). Dimensionality reduction for large-scale neural recordings | Nat Neurosci 17:1500–1509 | https://doi.org/10.1038/nn.3776 | Methods review | Publisher abstract; method selection, interpretation boundaries |
 | Gallego et al., 2017, Neuron | Gallego JA; Perich MG; Miller LE; Solla SA (2017). Neural Manifolds for the Control of Movement | Neuron | https://doi.org/10.1016/j.neuron.2017.05.025 | Review | PubMed abstract and PMC full-text index; motor population manifold |

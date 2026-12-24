@@ -115,9 +115,9 @@ Verification levels and discarded leads: in the table above, (Plonsey & Heppner,
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Classification of BCI by Signal Modality|Classification of BCI by Signal Modality]] and [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Classification of BCI by Invasiveness|Classification of BCI by Invasiveness]]: the spatial-resolution differences caused by volume conduction are one of the physical bases for the non-invasive/invasive tiering.
 - Nodes to be built (currently only skeletons in this library, not yet linked): EEG source localization, phase and functional connectivity features, electrocorticography (ECoG), stereoelectroencephalography (SEEG), neural recording reference and grounding strategies.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Plonsey & Heppner, 1967, Bull Math Biophys) | Plonsey R, Heppner DB. Considerations of quasi-stationarity in electrophysiological systems | Bulletin of Mathematical Biophysics, 1967, 29: 657-664 | https://doi.org/10.1007/BF02476917 | Original theoretical paper (journal) | Title and publication information only (volume/issue, pages, and DOI verified via Crossref record); main text not read. Supports the provenance statement that "quasi-stationarity is the established treatment framework for electrophysiological systems" and cannot support the original wording of any specific derivation or approximation criterion. |
 | (Geselowitz, 1967, Biophys J) | Geselowitz DB. On Bioelectric Potentials in an Inhomogeneous Volume Conductor | Biophysical Journal, 1967, 7: 1-11 | https://doi.org/10.1016/S0006-3495(67)86571-8 | Original theoretical paper (journal) | Title and publication information only (Crossref record verified). Supports the classic provenance of the "potential equation in an inhomogeneous volume conductor"; main text not read, so cannot support details of specific boundary-condition formulations of the generalized Poisson equation. |

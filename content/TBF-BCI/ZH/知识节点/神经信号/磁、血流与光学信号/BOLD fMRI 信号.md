@@ -1,13 +1,15 @@
 ---
 publish: true
-aliases:
-  - BOLD 信号
-  - 血氧水平依赖信号
-  - Blood oxygenation level-dependent signal
-  - BOLD fMRI
+type: signal
 title: BOLD fMRI 信号
 description: 解释脱氧血红蛋白相关磁共振信号的形成、时空特征、神经血管耦合证据及实时脑机接口解释边界。
-created: 2026-12-18T14:40:54.674Z
+aliases:
+- BOLD 信号
+- 血氧水平依赖信号
+- Blood oxygenation level-dependent signal
+- BOLD fMRI
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # BOLD fMRI 信号
@@ -22,7 +24,7 @@ created: 2026-12-18T14:40:54.674Z
 
 ### 神经血管耦合
 
-神经血管耦合（neurovascular coupling）涉及神经活动、代谢需求以及局部血管调节之间的关系。脑血流量（cerebral blood flow，CBF）、脑血容量（cerebral blood volume，CBV）与脑氧代谢率（cerebral metabolic rate of oxygen，CMRO₂）共同决定组织及血管内的氧合状态。神经元、星形胶质细胞、周细胞、血管内皮及血管平滑肌参与相关过程；不同机制的相对贡献取决于实验条件和血管区段，不宜归结为单一细胞的作用。(Hillman, 2014, Annu Rev Neurosci; Kim & Ogawa, 2012, J Cereb Blood Flow Metab)
+[[TBF-BCI/ZH/知识节点/概念与原理/神经细胞与电生理/神经血管耦合|神经血管耦合]]（neurovascular coupling）涉及神经活动、代谢需求以及局部血管调节之间的关系。脑血流量（cerebral blood flow，CBF）、脑血容量（cerebral blood volume，CBV）与脑氧代谢率（cerebral metabolic rate of oxygen，CMRO₂）共同决定组织及血管内的氧合状态。神经元、[[TBF-BS/ZH/02_研究对象与尺度轴/细胞类型/星形胶质细胞|星形胶质细胞]]、周细胞、血管内皮及血管平滑肌参与相关过程；不同机制的相对贡献取决于实验条件和血管区段，不宜归结为单一细胞的作用。(Hillman, 2014, Annu Rev Neurosci; Kim & Ogawa, 2012, J Cereb Blood Flow Metab)
 
 ### 磁敏感性与磁共振读数
 
@@ -38,7 +40,7 @@ $$
 
 ### 与神经电活动的关系
 
-同步电生理研究显示，局部场电位（local field potential，LFP）与 BOLD 之间具有重要联系；但 LFP 自身也包含多种跨膜电流的贡献，并非纯粹的突触输入量。能量消耗的分配与血管响应的驱动机制是不同问题，不能用某类活动的能耗占比直接计算其 BOLD 权重。(Logothetis et al., 2001, Nature; Attwell & Laughlin, 2001, J Cereb Blood Flow Metab; Howarth et al., 2012, J Cereb Blood Flow Metab)
+同步电生理研究显示，[[TBF-BS/ZH/03_方法与模型轴/神经活动测量/局部场电位|局部场电位]]（local field potential，LFP）与 BOLD 之间具有重要联系；但 LFP 自身也包含多种跨膜电流的贡献，并非纯粹的突触输入量。能量消耗的分配与血管响应的驱动机制是不同问题，不能用某类活动的能耗占比直接计算其 BOLD 权重。(Logothetis et al., 2001, Nature; Attwell & Laughlin, 2001, J Cereb Blood Flow Metab; Howarth et al., 2012, J Cereb Blood Flow Metab)
 
 ## 信号特征与表征
 
@@ -128,13 +130,13 @@ Attwell 与 Laughlin 的 2001 年灰质能量预算估算依赖啮齿动物解�
 
 (Kim & Ogawa, 2012, J Cereb Blood Flow Metab; Hillman, 2014, Annu Rev Neurosci; Murphy et al., 2013, NeuroImage; Ros et al., 2020, Brain)
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Ogawa et al., 1990, PNAS | Ogawa 等（1990）. Brain magnetic resonance imaging with contrast dependent on blood oxygenation. | PNAS 87:9868–9872 | https://doi.org/10.1073/pnas.87.24.9868 | 原始研究 | 氧合依赖对比；摘要及公开正文入口。 |
 | Kim & Ogawa, 2012, J Cereb Blood Flow Metab | Kim & Ogawa（2012）. Biophysical and physiological origins of blood oxygenation level-dependent fMRI signals. | J Cereb Blood Flow Metab 32:1188–1206 | https://doi.org/10.1038/jcbfm.2012.23 | 综述 | BOLD 生物物理、血管贡献、时空特征；公开正文相关段落与摘要。 |
-| Hillman, 2014, Annu Rev Neurosci | Hillman（2014）. Coupling mechanism and significance of the BOLD signal: a status report. | Annu Rev Neurosci 37:161–181 | https://doi.org/10.1146/annurev-neuro-071013-014111 | 综述 | 神经血管耦合、正负 BOLD；公开正文相关内容。 |
+| Hillman, 2014, Annu Rev Neurosci | Hillman（2014）. Coupling mechanism and significance of the BOLD signal: a status report. | Annu Rev Neurosci 37:161–181 | https://doi.org/10.1146/annurev-neuro-071013-014111 | 综述 | [[TBF-BCI/ZH/知识节点/概念与原理/神经细胞与电生理/神经血管耦合\|神经血管耦合]]、正负 BOLD；公开正文相关内容。 |
 | Murphy et al., 2013, NeuroImage | Murphy、Birn、Bandettini（2013）. Resting-state fMRI confounds and cleanup. | NeuroImage 80:349–359 | https://pmc.ncbi.nlm.nih.gov/articles/PMC3720818/ | 综述 | Origin of the BOLD signal、混杂因素；正文相关章节。 |
 | Attwell & Laughlin, 2001, J Cereb Blood Flow Metab | Attwell & Laughlin（2001）. An energy budget for signaling in the grey matter of the brain. | J Cereb Blood Flow Metab 21:1133–1145 | https://doi.org/10.1097/00004647-200110000-00001 | 模型研究 | 能耗预算，非 BOLD 实测；公开正文相关内容。 |
 | Howarth et al., 2012, J Cereb Blood Flow Metab | Howarth、Gleeson、Attwell（2012）. Updated energy budgets for neural computation in the neocortex and cerebellum. | J Cereb Blood Flow Metab 32:1222–1232 | https://doi.org/10.1038/jcbfm.2012.35 | 模型研究 | 更新动作电位能耗假设；公开正文相关内容。 |

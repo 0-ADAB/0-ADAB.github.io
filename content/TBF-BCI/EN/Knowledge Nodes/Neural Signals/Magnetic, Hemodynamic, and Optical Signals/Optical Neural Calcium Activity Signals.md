@@ -140,9 +140,9 @@ The direct closed-loop evidence obtained for this node comes mainly from mouse s
 
 (Grienberger & Konnerth, 2012, Neuron; Theis et al., 2016, Neuron; Clancy et al., 2014, Nat Neurosci)
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Grienberger & Konnerth, 2012, Neuron | Grienberger & Konnerth (2012). Imaging Calcium in Neurons. | Neuron 73:862–885 | https://doi.org/10.1016/j.neuron.2012.02.011 | Review | Calcium physiology, probes, and imaging fundamentals; published abstract and open-access main-text entry; the equations are simplified models. |
 | Chen et al., 2013, Nature | Chen et al. (2013). Ultrasensitive fluorescent proteins for imaging neuronal activity. | Nature 499:295–300 | https://doi.org/10.1038/nature12354 | Original research | GCaMP6, somata/dendritic spines, and simultaneous cell-attached recordings; abstract and relevant paragraphs of the PMC main text. |

@@ -207,9 +207,9 @@ The following are questions this round could not fully answer and do not represe
 - How do jurisdictions recognize the person's consent and documentation form expressed through assisted communication or brain control?
 - Can supported-consent frameworks reduce misjudgment, involuntary participation, and unnecessary exclusion in real BCI research?
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/body, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Appelbaum & Grisso, 1988, N Engl J Med) | Appelbaum PS, Grisso T. Assessing Patients' Capacities to Consent to Treatment | N Engl J Med 319, 1635–1638 | https://doi.org/10.1056/NEJM198812223192504 | Clinical concept and assessment framework | Abstract; four decision capacities, not a BCI-specific test |
 | (Monti et al., 2010, N Engl J Med) | Monti MM, Vanhaudenhuyse A, Coleman MR, et al. Willful Modulation of Brain Activity in Disorders of Consciousness | N Engl J Med 362, 579–589 | https://doi.org/10.1056/NEJMoa0905370 | Original human study | Abstract and results discussion; 54 people, 5 positive, 1 basic communication |

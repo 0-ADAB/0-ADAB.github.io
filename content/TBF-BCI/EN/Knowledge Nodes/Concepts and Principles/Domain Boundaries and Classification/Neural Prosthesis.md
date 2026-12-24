@@ -1,11 +1,11 @@
 ---
 publish: true
-aliases:
-  - Neural Prosthesis
-  - Neuroprosthesis
-title: Neural Prosthesis
-description: Umbrella term for devices that replace or assist damaged neural function, defining their boundaries with brain-computer interfaces and neuromodulation and their evidence gradients.
-created: 2026-12-18T18:02:18.718Z
+type: concept
+title: "Neural Prosthesis"
+description: "Umbrella term for devices that replace or assist damaged neural function, defining their boundaries with brain-computer interfaces and neuromodulation and their evidence gradients."
+aliases: ["Neural Prosthesis", "Neuroprosthesis"]
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Neural Prosthesis
@@ -93,9 +93,9 @@ Long-term human evidence for closed-loop sensory feedback remains insufficient; 
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Open-Loop and Closed-Loop Brain-Computer Interface|Open-Loop and Closed-Loop Brain-Computer Interface]]: closed-loop sensory feedback is the main gap of motor neural prostheses; mechanisms and evaluation are developed there.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Clinical and Rehabilitation Foundations/C-085 Major Clinical Populations and Functional Impairments for BCI|C-085 Major Clinical Populations and Functional Impairments for BCI]]: target populations for neural prostheses overlap with the population definitions on that page.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Peckham & Knutson, 2005, Annu Rev Biomed Eng) | Peckham P H, Knutson J S. Functional electrical stimulation for neuromuscular applications | Annu Rev Biomed Eng, 2005, 7: 327–360 | https://doi.org/10.1146/annurev.bioeng.6.040803.140103 | Review | Supports the stimulation principles of FES, the four categories of systems, and commercialization status; verification limited to abstract |
 | (Wolpaw et al., 2002, Clin Neurophysiol) | Wolpaw J R, Birbaumer N, McFarland D J, Pfurtscheller G, Vaughan T M. Brain–computer interfaces for communication and control | Clin Neurophysiol, 2002, 113: 767–791 | https://doi.org/10.1016/S1388-2457(02)00057-3 | Position and definition paper | Supports the definition of a BCI as using central signals as the control channel; verification limited to abstract |

@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Brain Signal Acquisition and Localization
-description: Organizes knowledge around neural signal recording technologies, EEG source localization, electrode localization, image registration, and recording reference and electrode placement methods.
-created: 2026-12-19T06:26:15.103Z
+type: group_overview
+title: "Brain Signal Acquisition and Localization"
+description: "Organizes knowledge around neural signal recording technologies, EEG source localization, electrode localization, image registration, and recording reference and electrode placement methods."
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Brain Signal Acquisition and Localization
@@ -20,7 +23,7 @@ This group covers brain-signal acquisition and localization methods for brain–
 - **Intracortical extracellular electrical recording**: Understand related recording methods from the perspective of acquiring intracortical extracellular electrical activity.
 - **Stereoelectroencephalography (SEEG)**: Understand related recording methods through stereoelectroencephalography (SEEG).
 - **Endovascular neural electrical recording**: Understand recording methods that acquire neural electrical signals through endovascular routes.
-- **Magnetoencephalography (MEG)**: Understand MEG signal recording technologies through magnetoencephalography (MEG).
+- **[[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Magnetoencephalography|Magnetoencephalography]] (MEG)**: Understand MEG signal recording technologies through magnetoencephalography (MEG).
 - **Functional near-infrared spectroscopy (fNIRS)**: Understand brain-activity measurement methods related to functional near-infrared spectroscopy (fNIRS).
 - **Functional magnetic resonance imaging (fMRI)**: Understand related brain-function measurement technologies through functional magnetic resonance imaging (fMRI).
 - **Functional ultrasound imaging (fUS)**: Understand methods related to measuring cerebral blood flow through functional ultrasound imaging (fUS).

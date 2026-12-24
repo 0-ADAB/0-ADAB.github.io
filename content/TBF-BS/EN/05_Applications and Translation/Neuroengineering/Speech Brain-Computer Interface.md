@@ -195,7 +195,7 @@ In communicating research results, blanket statements such as “restored normal
 - **Methods and Models:** Brain–computer interface, electrocorticography (ECoG), intracortical microelectrode arrays, neural decoding, transfer learning, speech synthesis, language models, word error rate.
 - **Ethics and Evidence:** Neural data privacy, informed consent, clinical trials, patient-reported outcomes, reproducibility and cross-individual validation.
 
-## References
+## 关键文献与资料
 
 Note: The following is arranged by research development trajectory and type of material. **“Material nature and evidence boundaries” are evaluative annotations of this node, not statements from the original papers.** In-text citations use the unified format `(Author et al., Year, Journal abbreviation)`; regulatory/institutional materials use the institution name in place of the author. Permanent entry links prefer DOIs, registries, and institutional websites. Literature search cutoff: **2026-10-17**.
 

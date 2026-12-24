@@ -111,6 +111,6 @@ The following are candidate dependencies designated by the Blueprint; the actual
 
 Directions for further reading: R-02 Generation of neural electrical activity and multi-scale recording; R-03 Foundations of neural representations of movement, speech, and sensation; R-09 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/S2 Systematic Review of BCI Acquisition and Hardware Systems|S2 Systematic Review of BCI Acquisition and Hardware Systems]]; D-02 Comparison of electrical, magnetic, optical, hemodynamic, and ultrasound acquisition technologies; D-05 Comparison of SUA, MUA, LFP, ECoG, and EEG signals; P-01 Observability of neural information and signal-source attribution. The candidate navigation entry is N/S1, to be connected after formal review.
 
-## References
+## 关键文献与资料
 
 Editorial basis: BCI Knowledge Base Content Development Master Blueprint v1.0, R-08 and N/S1; Three-Stage Knowledge Organization Principles v1.0; Topic Review Template v0.1; Knowledge Curation Agent Prompt v1.0. No verifiable scientific materials have been obtained; no fabricated citations or formal knowledge links are established.

@@ -1,12 +1,14 @@
 ---
 publish: true
-aliases:
-  - Speech decoding task and corpus design
-  - Speech BCI experimental paradigm
-  - Neural speech decoding task design
+type: method
 title: Speech Decoding Task and Corpus Design
 description: Constructing interpretable speech tasks, training and evaluation corpora, and hierarchical supervision labels for speech brain–computer interfaces, covering phonological coverage, natural communication, acoustic timing, data splitting, and reproducible evaluation.
-created: 2026-12-19T06:26:14.949Z
+aliases:
+- Speech decoding task and corpus design
+- Speech BCI experimental paradigm
+- Neural speech decoding task design
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Speech Decoding Task and Corpus Design
@@ -623,9 +625,9 @@ Verification location: Experimental paradigm and Decoding paralinguistic voice f
 
 The above boundaries are summarized from the original speech paradigm, corpus, and protocol studies (Silva et al., 2024, Nat Rev Neurosci; Makin et al., 2020, Nat Neurosci; Willett et al., 2023, Nature; Metzger et al., 2023, Nature; Zhang et al., 2025, STAR Protoc; Wairagkar et al., 2025, Nature). The coverage formulas, time budgets, data fields, and checking rules in the text are explicitly labeled engineering definitions and design examples, not universal corpus-sufficiency standards or clinical training prescriptions.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Silva et al., 2024, Nat Rev Neurosci) | Alexander B. Silva, Kaylo T. Littlejohn, Jessie R. Liu, David A. Moses & Edward F. Chang. The speech neuroprosthesis | Nat Rev Neurosci 25:473–492 | [DOI](https://doi.org/10.1038/s41583-024-00819-9) | Professional review | Abstract and glossary: task distinctions, clinical and evaluation frameworks; does not provide unified training parameters. |
 | (Makin et al., 2020, Nat Neurosci) | Joseph G. Makin, David A. Moses & Edward F. Chang. Machine translation of cortical activity to text with an encoder–decoder framework | Nat Neurosci 23:575–582 | [DOI](https://doi.org/10.1038/s41593-020-0608-8); [full-text entry](https://pmc.ncbi.nlm.nih.gov/articles/PMC10560395/) | Original human study | Formal abstract: 30–50 repeated sentences, held-out repeated trials, and results; not an open-sentence evaluation. |

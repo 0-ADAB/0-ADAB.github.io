@@ -1,12 +1,14 @@
 ---
 publish: true
+type: system
+title: "UCSF BRAVO 言语脑机接口研究系统"
+description: "UCSF BRAVO 临床研究中的高密度硬膜下 ECoG 言语神经假体，涵盖词级解码、拼写、双语通信、多模态数字化身、流式语音合成及语音与手势同步解码。"
 aliases:
-  - UCSF BRAVO
-  - BRAVO speech neuroprosthesis
-  - BCI Restoration of Arm and Voice
-title: UCSF BRAVO 言语脑机接口研究系统
-description: UCSF BRAVO 临床研究中的高密度硬膜下 ECoG 言语神经假体，涵盖词级解码、拼写、双语通信、多模态数字化身、流式语音合成及语音与手势同步解码。
-created: 2026-12-18T14:40:57.214Z
+  - "UCSF BRAVO"
+  - "BRAVO speech neuroprosthesis"
+  - "BCI Restoration of Arm and Voice"
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # UCSF BRAVO 言语脑机接口研究系统
@@ -327,9 +329,9 @@ UC Health 研究登记页面确认其目标包含 ECoG 运动及言语控制；�
 
 这些入口来自论文公开声明，未逐个下载运行；原始人体神经记录受临床协议限制，公开代码和图表数据不代表所有原始数据均可无条件下载。未实际复现实验、验证代码环境或取得完整系统设计文件。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Chang Lab, 无日期, Speech Neuroprosthesis) | UCSF Chang Lab. Speech Neuroprosthesis. | 实验室官网；核验 2026-12-07 | [官网](https://changlab.ucsf.edu/speech-neuroprosthesis) | 研究机构正式说明 | BRAVO 项目身份及目标，非完整试验结果 |
 | (UC Health, 无日期, BRAVO 登记) | University of California Health. ECoG BMI for Motor and Speech Control. | NCT03698149 | [机构研究页](https://clinicaltrials.ucbraid.org/trial/NCT03698149)；[原始登记](https://clinicaltrials.gov/study/NCT03698149) | 研究机构登记页；检索摘要 | 研究目的；原始登记最新完整记录未复核 |

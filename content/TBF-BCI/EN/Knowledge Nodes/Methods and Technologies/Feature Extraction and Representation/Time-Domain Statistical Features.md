@@ -1,13 +1,15 @@
 ---
 publish: true
-aliases:
-  - Time-domain statistical features
-  - Time-domain parameters
-  - Hjorth parameters
-  - Time-domain features
+type: method
 title: Time-Domain Statistical Features
 description: Computes amplitude, dispersion, distribution shape, rate of change, and temporal-dependence statistics from continuous neural signals within finite time windows, clarifying their units, sampling dependence, noise bias, and neural-decoding validation conditions.
-created: 2026-12-19T06:26:15.060Z
+aliases:
+- Time-domain statistical features
+- Time-domain parameters
+- Hjorth parameters
+- Time-domain features
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Time-Domain Statistical Features
@@ -280,9 +282,9 @@ Blankertz et al. organized low-SNR ERP decoding with linear spatiotemporal patte
 
 The above limits are based on statistical definitions, time-domain method studies, and independent-validation principles. The verification depth of current sources is publication abstracts, partial public full text, and software documentation; original study code was not independently run, and per-subject TDP results and dedicated cross-device validation remain to be added.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, title | Journal/release info | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Hjorth, 1970, Electroencephalogr Clin Neurophysiol | Hjorth B (1970). EEG analysis based on time domain properties. | 29:306–310 | https://doi.org/10.1016/0013-4694(70)90143-4 | Original method | Publication abstract; time-domain description and spectral moments |
 | Vidaurre et al., 2009, Neural Netw | Vidaurre C, Krämer N, Blankertz B, Schlögl A (2009). Time Domain Parameters as a feature for EEG-based Brain-Computer Interfaces. | 22:1313–1319 | https://doi.org/10.1016/j.neunet.2009.07.020 | Original BCI study | Abstract, Data and Hjorth-parameter excerpts; full error table not checked |

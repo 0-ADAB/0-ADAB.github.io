@@ -266,6 +266,6 @@ Engineering verification results, residual risks, long-term safety, or complianc
 
 The above are candidate mappings pending verification. Further reading directions: R-06, R-09, R-13, R-14, R-15, R-17, R-19, R-32, R-33, R-35, R-36, R-37; P-03, P-05, P-08, P-11. Candidate navigation entries: N/E03, N/Q07.
 
-## References
+## 关键文献与资料
 
 Editorial basis: R-34 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; _BCI Knowledge Curation Construction Agent Prompt v1.0_. The above materials serve only to determine scope and organizational conventions and do not constitute engineering verification, device safety, or regulatory evidence. Reviewed Foundation main text, original applicable standards, actual test reports, and clinical materials have not been obtained, so no scientific citations or reference table are generated for now.

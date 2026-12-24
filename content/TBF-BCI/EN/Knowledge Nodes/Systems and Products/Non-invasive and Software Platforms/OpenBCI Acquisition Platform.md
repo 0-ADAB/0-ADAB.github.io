@@ -228,11 +228,11 @@ For reproduction, it is recommended to save the board model and revision, firmwa
 
 This round did not download hardware design projects or raw experimental data, run firmware, or independently reproduce experiments. Public design-file entry points do not mean all circuitry of actual production batches was reviewed.
 
-## References
+## 关键文献与资料
 
 Verification date: 2026-12-07. The verification year of official documents indicates the access year, not the first publication year. Manufacturer materials support product structure and public interfaces; papers support specific experimental results; they do not substitute for one another.
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (OpenBCI, verified 2026, Hardware & Software) | OpenBCI. Hardware & Software | official FAQ, dynamic page | [official documentation](https://docs.openbci.com/FAQ/HardFAQ/) | developer technical note | channels, wireless sampling rates, external-device compatibility of the three boards; not independent measurement |
 | (OpenBCI, verified 2026, Cyton Specs) | OpenBCI. Cyton Specs | official hardware documentation, includes V3 design notes | [official documentation](https://docs.openbci.com/Cyton/CytonSpecs/) | developer hardware specifications | Cyton Board, USB Dongle, Daisy Module; all hardware revisions not confirmed consistent |

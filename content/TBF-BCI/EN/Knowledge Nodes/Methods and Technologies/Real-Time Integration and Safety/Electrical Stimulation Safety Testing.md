@@ -239,9 +239,9 @@ To be supplemented: formal standard clauses and acceptance requirements for spec
 
 Cortical surface electrical stimulation; intracortical microstimulation (ICMS); closed-loop deep brain stimulation (aDBS); stimulation parameter encoding and sensory calibration; timing coordination between stimulation and recording; electromagnetic compatibility and electrical safety testing; fault detection and degraded control. Filing paths and wikilinks were not verified, so plain text is used for now.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/organization, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Cogan, 2008, Annu Rev Biomed Eng) | Cogan SF. Neural stimulation and recording electrodes | 10:275–309 | <https://pubmed.ncbi.nlm.nih.gov/18429704/> | Electrochemistry review | Official abstract; limitations of interface and reversible-injection criteria |
 | (McCreery et al., 1990, IEEE TBME) | McCreery DB et al. Charge density and charge per phase as cofactors in neural injury induced by electrical stimulation | 37(10):996–1001 | <https://pubmed.ncbi.nlm.nih.gov/2249872/> | Primary nonclinical study | Abstract and IEEE record; joint effect of phase charge and density, complete histological data not checked |

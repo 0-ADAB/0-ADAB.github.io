@@ -227,6 +227,6 @@ Specific resource identities, access entrances, versions, licenses, sample and t
 
 The above are candidate dependencies; actual main text and review records are not yet available. Further reading directions: R-05, R-10, R-11, R-14, R-16, R-20, R-32, R-33; D-09, D-10, D-11, D-14; P-04, P-11. Candidate navigation entries N/E01 and N/T07.
 
-## References
+## 关键文献与资料
 
 Editorial basis: R-21 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_ and corresponding candidate nodes; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; _BCI Knowledge Curation Construction Agent Prompt v1.0_. Original dataset papers, official data descriptions, license texts, software documentation, and reviewed Foundation main text have not been obtained, so no fabricated scientific citations, resource links, or reference table are generated.

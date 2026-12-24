@@ -448,9 +448,9 @@ The following topics all have reference node texts provided in this round; becau
 - Kalman filter decoding: explicit state-dynamics models and recursive linear estimation.
 - Point-process neural decoding: event likelihood and probabilistic state estimation.
 
-## References
+## 关键文献与资料
 
-| Cited in text | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Oppenheim & Verghese, 2010, MIT 6.011 Notes) | Oppenheim AV, Verghese GC. 2010. Signals, Systems, and Inference | MIT 6.011, Spring 2010, chs. 8, 11 | [MIT OCW course notes](https://ocw.mit.edu/courses/6-011-introduction-to-communication-control-and-signal-processing-spring-2010/a6bddaee5966f6e73450e6fe79ab0566_MIT6_011S10_notes.pdf) | University course notes | Verified table of contents, main text on ch. 11 orthogonality principle, FIR normal equations, and frequency-domain expressions; checked the nonzero-mean chapter pages, did not verify every chapter page by page; provides no neural experimental evidence |
 | (Carmena et al., 2003, PLoS Biol) | Carmena JM, Lebedev MA, Crist RE, O'Doherty JE, Santucci DM, Dimitrov DF, Patil PG, Henriquez CS, Nicolelis MAL. 2003. Learning to Control a Brain–Machine Interface for Reaching and Grasping by Primates | PLoS Biol, 1(2), e42 | [DOI](https://doi.org/10.1371/journal.pbio.0000042); [PubMed](https://pubmed.ncbi.nlm.nih.gov/14624244/) | Original experimental study | Verified abstract, Results, method-related main text, and figure captions; supports multi-window regression and animal closed-loop application; experiments not reproduced |

@@ -163,7 +163,7 @@ The following describes workflows of clinical research and regulated medical dev
 | Biomarker validation, randomized controlled clinical trials | Evidence types, inference scope, and reproducibility | Existing node to be verified |
 | Neuroethics, medical device regulation, neural data privacy | Translational governance and social impact | Existing node to be verified |
 
-## References
+## 关键文献与资料
 
 ### Key Literature and Materials
 

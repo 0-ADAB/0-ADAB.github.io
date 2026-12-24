@@ -249,9 +249,9 @@ This round is insufficient to propose unified safe current, charge density, stim
 - With cumulative exposure matched, how large is the independent effect of different stimulation timings on chronic tissue and neural function?
 - How can uncertainty about rare adverse events and long-term risk be further constrained through larger human follow-up and appropriate animal evidence?
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (McCreery et al., 1990, IEEE TBME) | McCreery DB, Agnew WF, Yuen TG, Bullara L. Charge density and charge per phase as cofactors in neural injury induced by electrical stimulation | IEEE Transactions on Biomedical Engineering 37(10), 996–1001 | https://doi.org/10.1109/10.102812 | Original animal study | IEEE and PubMed abstracts; interaction of surface-electrode charge and density |
 | (Shannon, 1992, IEEE TBME) | Shannon RV. A model of safe levels for electrical stimulation | IEEE Transactions on Biomedical Engineering 39(4), 424–426 | https://doi.org/10.1109/10.126616 | Empirical model | PubMed abstract; formula and conditions separately verified in the Cogan review |

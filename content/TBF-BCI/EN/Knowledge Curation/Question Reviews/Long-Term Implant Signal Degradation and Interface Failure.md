@@ -109,7 +109,7 @@ Candidate foundation dependencies designated by P-03 of the Master Blueprint:
 
 Related curation candidates include [[TBF-BCI/EN/Knowledge Curation/Question Reviews/Cross-Individual, Cross-Day and Cross-Task Generalization|Cross-Individual, Cross-Day and Cross-Task Generalization]], and [[TBF-BCI/EN/Knowledge Curation/Question Reviews/BCI Biocompatibility, Surgery and Long-Term Safety|BCI Biocompatibility, Surgery and Long-Term Safety]]. Formal files and review status have not been confirmed in this round, so no wikilinks are generated.
 
-## References
+## 关键文献与资料
 
 No original sources capable of supporting failure mechanisms, long-term signal changes, or research conclusions have been obtained in this round, so no scientific reference table is listed for now.
 

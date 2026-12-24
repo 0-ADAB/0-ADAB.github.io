@@ -1,16 +1,11 @@
 ---
 publish: true
-aliases:
-  - premotor cortex
-  - supplementary motor area
-  - PMd
-  - PMv
-  - SMA
-  - pre-SMA
-  - F5
-title: Premotor Cortex and Supplementary Motor Area
-description: Defines the anatomical boundaries and functional differentiation of the dorsal premotor area (PMd), ventral premotor area (PMv), and supplementary motor area (SMA), explains their roles in motor preparation, grasp encoding, and sequence organization, and reviews the evidence for their role as signal sources for motor imagery decoding and as intracranial BCI recording sites.
-created: 2026-12-18T17:53:59.515Z
+type: concept
+title: "Premotor Cortex and Supplementary Motor Area"
+description: "Defines the anatomical boundaries and functional differentiation of the dorsal premotor area (PMd), ventral premotor area (PMv), and supplementary motor area (SMA), explains their roles in motor preparation, grasp encoding, and sequence organization, and reviews the evidence for their role as signal sources for motor imagery decoding and as intracranial BCI recording sites."
+aliases: ["premotor cortex", "supplementary motor area", "PMd", "PMv", "SMA", "pre-SMA", "F5"]
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Premotor Cortex and Supplementary Motor Area
@@ -116,7 +111,7 @@ created: 2026-12-18T17:53:59.515Z
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Imagery|Motor Imagery]]: the preparatory activity of SMA/PMd is the physiological basis of motor imagery decoding.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Physiological Basis of Sensorimotor Rhythms and Movement-Related Modulation|Physiological Basis of Sensorimotor Rhythms and Movement-Related Modulation]]: see that node for a mechanistic comparison of beta ERD and BP/MRCP.
 
-## References
+## 关键文献与资料
 
 | Section referred to | Citation in text | Authors/institutions, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

@@ -1,15 +1,17 @@
 ---
 publish: true
-aliases:
-  - Training label acquisition and alignment
-  - Neural decoding labels
-  - Intention estimation
-  - Label alignment
-  - Supervision acquisition
-  - Training supervised labels
+type: method
 title: Training Label Acquisition and Alignment
 description: For neural decoding training, define the evidence hierarchy of task instructions, behavioral measurements, latent intentions, feedback, and pseudo-labels, and explain clock mapping, prediction lag, weak labels and sequence alignment, closed-loop intention estimation, and leakage-prevention validation.
-created: 2026-12-19T06:26:14.988Z
+aliases:
+- Training label acquisition and alignment
+- Neural decoding labels
+- Intention estimation
+- Label alignment
+- Supervision acquisition
+- Training supervised labels
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Training Label Acquisition and Alignment
@@ -274,9 +276,9 @@ Biasiucci et al. (2018) used EEG to distinguish hand extension attempts from res
 - Data-driven label screening may reduce coverage of difficult conditions; unknown, excluded, and failed cases must be reported.
 - In this round, no real neural data, independent label review, or algorithm reproduction was run; no general label noise rate or fixed optimal lag is provided.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Gilja et al., 2012, Nat Neurosci | Gilja V et al. A high-performance neural prosthesis enabled by control algorithm design. | 15:1752–1757 | https://doi.org/10.1038/nn.3265 | Original animal closed-loop study | Abstract, training illustration; goal-directed proxy labels and complete algorithm |
 | Brandman et al., 2018, J Neural Eng | Brandman DM et al. Rapid calibration of an intracortical brain-computer interface for people with tetraplegia. | 15:026007 | https://doi.org/10.1088/1741-2552/aa9ee7 | Human closed-loop study | Abstract; short calibration in three participants |

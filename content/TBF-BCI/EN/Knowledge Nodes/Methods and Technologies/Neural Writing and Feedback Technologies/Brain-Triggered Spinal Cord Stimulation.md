@@ -1,14 +1,16 @@
 ---
 publish: true
-aliases:
-  - Brain-triggered spinal cord stimulation
-  - Brain-controlled spinal cord stimulation
-  - Brain–spine interface
-  - Brain–spinal interface
-  - BSI
+type: method
 title: Brain-Triggered Spinal Cord Stimulation
 description: Decoding motor intent from brain activity to trigger or continuously modulate spinal cord electrical stimulation, establishing a functional brain–spinal interface across the site of spinal cord injury to support motor assistance and neurorehabilitation research.
-created: 2026-12-19T06:26:15.094Z
+aliases:
+- Brain-triggered spinal cord stimulation
+- Brain-controlled spinal cord stimulation
+- Brain–spine interface
+- Brain–spinal interface
+- BSI
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Brain-Triggered Spinal Cord Stimulation
@@ -346,9 +348,9 @@ To be supplemented: independent long-term clinical results of multicenter and la
 
 Electrocorticography (ECoG); intracortical extracellular recording; stimulation parameter encoding and sensory calibration; stimulation–recording timing coordination; closed-loop deep brain stimulation (aDBS). Neuromodulation, motor decoding, and actual rehabilitation applications correspond to different node responsibilities. Formal archive and double-link targets await verification.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitation |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Capogrosso et al., 2016, Nature) | Capogrosso M et al. A brain–spine interface alleviating gait deficits after spinal cord injury in primates | 539:284–288 | <https://doi.org/10.1038/nature20118> | Non-human-primate primary study | Abstract, public manuscript, and figure-caption excerpts; brain-controlled EES and post-injury weight-bearing walking |
 | (Bonizzato et al., 2018, Nat Commun) | Bonizzato M et al. Brain-controlled modulation of spinal circuits improves recovery from spinal cord injury | 9:3015 | <https://doi.org/10.1038/s41467-018-05282-6> | Animal rehabilitation primary study | Abstract and searchable text; brain-controlled vs continuous stimulation; not recomputed |

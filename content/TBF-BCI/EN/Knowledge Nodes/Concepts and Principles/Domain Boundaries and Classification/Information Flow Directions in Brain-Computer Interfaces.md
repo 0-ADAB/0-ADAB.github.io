@@ -71,9 +71,9 @@ At the engineering level, the core obstacle is stimulation artifact. When readou
 - [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Neural Writing and Feedback Technologies/M-116 Non-invasive Neuromodulation (TMS, tDCS, tACS)|M-116 Non-invasive Neuromodulation (TMS, tDCS, tACS)]]
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/C-099 Interaction Efficiency and System Performance Metrics (ITR, Target Acquisition, Latency, Available Time)|C-099 Interaction Efficiency and System Performance Metrics (ITR, Target Acquisition, Latency, Available Time)]]
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/Institution, Year, and Title | Journal/Publication Information | DOI/Permanent Link | Source Type | Main Support and Limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Lebedev & Nicolelis, 2017, Physiol Rev) | Lebedev MA, Nicolelis MAL. 2017. Brain-Machine Interfaces: From Basic Science to Neuroprostheses and Neurorehabilitation | Physiological Reviews 97:767-837 | 10.1152/physrev.00027.2016 | Review | Supports the framework definitions of readout/write-in/bidirectional; verification limited to the bibliographic record |
 | (Boyden et al., 2005, Nat Neurosci) | Boyden ES, Zhang F, Bamberg E, Nagel G, Deisseroth K. 2005. Millisecond-timescale, genetically targeted optical control of neural activity | Nature Neuroscience 8:1263-1268 | 10.1038/nn1525 | Original research (animal) | Supports millisecond-scale temporal resolution of optogenetic write-in; verification limited to the bibliographic record |

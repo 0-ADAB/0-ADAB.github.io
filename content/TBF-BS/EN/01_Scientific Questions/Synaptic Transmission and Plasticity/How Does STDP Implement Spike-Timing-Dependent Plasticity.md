@@ -194,11 +194,11 @@ This experimental scheme is a **testable design proposal based on existing liter
 
 **Candidate methods and models nodes:** paired whole-cell patch clamp, two-photon Ca²⁺ imaging, STDP learning window, triplet STDP model, voltage-dependent plasticity model, calcium-threshold model, closed-loop optogenetics.
 
-## References
+## 关键文献与资料
 
 The main text uses **(author et al., year, journal abbreviation)** or the two-author surname format; multiple citations in the same parentheses are separated by semicolons. The reference table lists full titles, volume/pages, DOI, material type, and inference boundaries. Verification follows formal publication records; **reviews, models, original mechanistic experiments, and in vivo studies cannot be directly equated in evidence strength**.
 
-| Citation in text | Author, year, and full paper title | Journal volume/pages | DOI / permalink | Material type | Main support and limitation |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Debanne et al., 1994, PNAS) | Debanne D.; Gähwiler B. H.; Thompson S. M. (1994). _Asynchronous pre- and postsynaptic activity induces associative long-term depression in area [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/CA1\|CA1]] of the rat hippocampus in vitro_ | PNAS 91(3):1148–1152 | [DOI](https://doi.org/10.1073/pnas.91.3.1148) | Original experiment / historical pioneer | Timing offset can induce [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/CA1\|CA1]] LTD; uses postsynaptic depolarization, not equivalent to later standard dual-spike STDP |
 | (Bell et al., 1997, Nature) | Bell C. C.; Han V. Z.; Sugawara Y.; Grant K. (1997). _Synaptic plasticity in a cerebellum-like structure depends on temporal order_ | Nature 387:278–281 | [DOI](https://doi.org/10.1038/387278a0) | Original experiment / comparative neurobiology | Electric fish cerebellum-like structures show order dependence; not a typical mammalian cortical dual-spike protocol |

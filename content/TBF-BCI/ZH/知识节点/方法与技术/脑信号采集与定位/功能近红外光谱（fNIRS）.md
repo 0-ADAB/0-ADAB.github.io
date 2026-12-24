@@ -214,9 +214,9 @@ EEG-fNIRS 混合 BCI 可在特征级或决策级融合两类观测，但需处�
 
 [[TBF-BCI/ZH/知识节点/方法与技术/脑信号采集与定位/电极定位与影像配准|电极定位与影像配准]]（空间登记思想相关，但光学探头与电极几何不同）；[[TBF-BCI/ZH/知识节点/方法与技术/脑信号采集与定位/脑电源定位|脑电源定位]]（光学与电生理融合需各自的观测模型）。归档名称未确认，不生成双链。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Scholkmann et al., 2014, Neuroimage)|Scholkmann F et al. A review on continuous wave functional near-infrared spectroscopy and imaging instrumentation and methodology|85 Pt 1:6–27|<https://pubmed.ncbi.nlm.nih.gov/23684868/>|方法综述|摘要及出版商可获取内容；仪器与 CW 测量框架，未逐公式核验全文 |
 | (Yücel et al., 2021, Neurophotonics)|Yücel MA et al. Best practices for fNIRS publications|8:012101|<https://doi.org/10.1117/1.NPh.8.1.012101>|学会报告建议|正文 §§3.3–3.5、BCI 分析建议；非强制标准，勘误未逐项核对 |

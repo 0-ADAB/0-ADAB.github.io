@@ -211,9 +211,9 @@ Source: (Luan et al., 2017, Sci. Adv.; Chung et al., 2019, Neuron; Jorfi et al.,
 - 高密度微皮层脑电阵列（μECoG）: Adjacent cortical-surface thin-film arrays.
 - Microelectrode materials and surface coatings: functional-site electrochemistry; microwire electrode arrays: independent filamentary conductor configurations.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Luan et al., 2017, Sci. Adv. | Luan L et al. Ultraflexible nanoelectronic probes form reliable, glial scar–free neural integration. | Sci. Adv. 3 (2017), e1601966 | https://pubmed.ncbi.nlm.nih.gov/28246640/ | Original animal study | Abstract and main-text search excerpts; NET and tissue interface, not extrapolated to humans |
 | Chung et al., 2019, Neuron | Chung JE et al. High-Density, Long-Lasting, and Multi-region Electrophysiological Recordings Using Polymer Electrode Arrays. | Neuron 101, 21–31.e5 | https://doi.org/10.1016/j.neuron.2018.11.002 | Original animal study | Abstract and main-text search excerpts; channels, duration, and failed modules |

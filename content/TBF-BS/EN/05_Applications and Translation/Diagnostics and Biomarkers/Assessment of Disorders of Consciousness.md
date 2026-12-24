@@ -195,7 +195,7 @@ All of these issues can cause "good-looking detection rates" to diverge from the
 
 Special note: the **FDG-PET (cerebral glucose metabolism)** mentioned in this node and the already-compiled **amyloid PET (β-amyloid pathology)** are completely different in tracer and clinical question; a "synonymous" or "interchangeable" relationship should not be established merely because both are PET (Stender et al., 2014, Lancet; Kondziella et al., 2020, Eur J Neurol).
 
-## References
+## 关键文献与资料
 
 **Compilation rules:** The main text uniformly uses `(Author et al., Year, journal abbreviation)`, with both surnames retained for two-author papers; the table below provides paper titles, volume/pages, permanent links, the nature of the source, and conclusions that the source supports/does not support. Entries are ordered historically; the same original patient cohort, subsequent reanalyses, and reviews must not be counted repeatedly as independent clinical samples.
 

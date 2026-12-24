@@ -1,16 +1,18 @@
 ---
 publish: true
-aliases:
-  - Robot arm inverse kinematics
-  - BCI robot arm command mapping
-  - Inverse kinematics
-  - IK
-  - Jacobian inverse kinematics
-  - 机械臂运动学
-  - 脑控机械臂命令映射
+type: method
 title: 机械臂逆运动学与 BCI 命令映射
 description: 解释 BCI 连续与离散命令到机器人任务空间和关节空间的映射、坐标变换、解析与数值逆运动学、奇异性、冗余、约束求解及人体闭环证据。
-created: 2026-12-18T14:40:56.240Z
+aliases:
+- Robot arm inverse kinematics
+- BCI robot arm command mapping
+- Inverse kinematics
+- IK
+- Jacobian inverse kinematics
+- 机械臂运动学
+- 脑控机械臂命令映射
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # 机械臂逆运动学与 BCI 命令映射
@@ -375,9 +377,9 @@ Forenzo 等（2025）正式研究将独立点击加入二维 MI 控制，在健�
 - 机器辅助提升任务表现不等于用户独立神经控制维数或准确度增加。
 - 本文仅提供数学仿真及研究证据；未运行真实机械臂、人体实验或安全验证，不作为真实执行器部署方案。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Lynch & Park, 2017, Modern Robotics | Lynch KM, Park FC. Modern Robotics: Mechanics, Planning, and Control. Chapter 6: Inverse Kinematics. | Cambridge University Press；2017 | https://modernrobotics.northwestern.edu/chapters/chapter6/ | 教材及官方补充资源 | 解析/数值 IK、Newton 方法及位姿表示 |
 | Wampler, 1986, IEEE TSMC | Wampler CW. Manipulator inverse kinematic solutions based on vector formulations and damped least-squares methods. | 16:93–101 | https://doi.org/10.1109/TSMC.1986.289285 | 经典原始方法 | 出版信息及摘要；DLS 目标 |

@@ -212,9 +212,9 @@ The current evidence is insufficient to support a unified naturalness metric acr
 - For users lacking residual natural sensation, how can reliable and accessible naturalness/similarity references be obtained?
 - Can complex tactile information improve daily activities without imposing too much stimulation burden?
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Flesher et al., 2016, Sci Transl Med) | Flesher SN, Collinger JL, Foldes ST, et al. Intracortical microstimulation of human somatosensory cortex | Science Translational Medicine 8(361), 361ra141 | https://doi.org/10.1126/scitranslmed.aaf8083 | Early human study | PubMed abstract; body-surface localization, intensity, and multi-month stability |
 | (Tan et al., 2014, Sci Transl Med) | Tan DW, Schiefer MA, Keith MW, et al. A neural interface provides long-term stable natural touch perception | Science Translational Medicine 6(257), 257ra138 | https://doi.org/10.1126/scitranslmed.3008669 | Human peripheral nerve prosthesis study | Abstract and discussion excerpts; tactile reports and stability in 2 amputees |

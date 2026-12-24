@@ -303,9 +303,9 @@ Verifiable research materials:
 
 Code entries and research archives were checked via public page searches; they were not downloaded and executed, videos were not reviewed frame by frame, and independent reproduction was not completed. Research code is not the production software of the registered product and cannot be used to infer the product's full functionality or medical safety. Complete hardware design files, production firmware, and raw clinical data were not obtained.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (NMPA, 2026, NEO marketing announcement) | National Medical Products Administration. First invasive brain-computer interface medical device approved for marketing. | 2026-03-13 | [Original](https://www.nmpa.gov.cn/zhuanti/cxylqx/cxylqxlm/20260313134742156.html); [Shanghai MPA official repost](https://yjj.sh.gov.cn/zjyw/20260313/04985a5fbe284e9c806ff5f370cb00b2.html) | Formal regulatory announcement; official full-text repost | Product composition, indication scope, registration decision; not a complete technical review report |
 | (Pudong New Area, 2026, innovative drug-device catalog) | Pudong New Area government departments. Innovative drug and device recommended catalog attachment. | 2026 government public document | [Government document page 3 search entry](https://www.pudong.gov.cn/zwgk/wjw_zdgz_tjxm/2026/133/355097/5f9c2ad7d2864d09933ed50e250b99bc.pdf#page=3) | Government public document; search excerpt | Certificate number and registrant; complete PDF or original certificate not obtained |

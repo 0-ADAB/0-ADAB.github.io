@@ -276,9 +276,9 @@ This round verified the paper's main text, Methods, figure captions, code, and d
 
 Spinal epidural electrical stimulation, REW-MSLM, sensorimotor neuroplasticity: related topics; corresponding knowledge-base nodes have not been confirmed, so no unverified bidirectional links are generated.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Lorach et al., 2023, Nature) | Lorach H, Galvez A, Spagnolo V et al. Walking naturally after spinal cord injury using a brain–spine interface. | Nature 618, 126–133 (2023) | [10.1038/s41586-023-06094-5](https://doi.org/10.1038/s41586-023-06094-5); [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10232367/) | original human study; open main text, Methods, figure captions | core system evidence, Fig. 1–4, Extended Data Fig. 1, 3, 6, 7, Adverse events; single case, not independently reproduced |
 | (Human Research Switzerland, n.d., STIMO-BSI) | Human Research Switzerland. Brain-controlled spinal cord stimulation in patients with spinal cord injury. | Swiss official research portal | [Research portal](https://www.humanforschung-schweiz.ch/en/trial-search/study-detail/55288/translate/en/?cHash=512b0cc0d502502270dabe2d1103a88f); [NCT04632290](https://clinicaltrials.gov/study/NCT04632290) | official registry portal; search abstract | trial registration identity; latest complete original record not rechecked |

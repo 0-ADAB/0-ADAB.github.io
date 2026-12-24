@@ -263,11 +263,11 @@ The following is organized as **original physiological experiments → models an
 - **Applications and adjacent nodes:** Event camera, speech temporal classification, on-chip learning, edge computing, embodied agents, neural computing energy efficiency, reproducibility.
 - **Cross-axis suggestion:** treat the SNN body as a computational modeling method of Axis 03; assign specific electrophysiological cellular mechanisms to Axis 02; if "low power consumption" is claimed as a cross-system proposition, organize independent evidence and reasoning on Axis 04 so that engineering promotion is not written into the definition of a methods node.
 
-## References
+## 关键文献与资料
 
 > **Literature selection note:** the table below is a stratified selection of representative original electrophysiology, theoretical models, algorithmic studies, software tools, chip reports, and reviews/evaluation methods, **not a systematic review or exhaustive search**. Each in-text citation uses the format `(Author, Year, Journal Abbreviation)`, with multiple entries separated by semicolons. Paper titles, publication information, and DOIs are given with links to the original entry; tutorials and perspectives cannot be counted as independent original experiments. Publicly available web search results still do not replace manual full-text review.
 
-| In-text Citation | Authors, Year, and Paper Title | Journal/Publication Information | DOI/Permanent Link | Source Type | Main Support and Limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | `(Mainen & Sejnowski, 1995, Science)` | Mainen, Z. F. & Sejnowski, T. J. (1995). [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability\|Reliability]] of spike timing in neocortical neurons. | Science 268(5216):1503–1506 | [DOI](https://doi.org/10.1126/science.7770778) | Original cellular electrophysiology | Spike timing can be highly reliable under repeated input; cannot be generalized to precise coding in all behavioral contexts. |
 | `(Victor & Purpura, 1996, J Neurophysiol)` | Victor, J. D. & Purpura, K. P. (1996). Nature and precision of temporal coding in visual cortex: a metric-space analysis. | J Neurophysiol 76(2):1310–1326 | [DOI](https://doi.org/10.1152/jn.1996.76.2.1310) | Original neural recording/analysis method | Provides a distance analysis of spike-timing structure; the metric depends on timescale and stimulus design. |

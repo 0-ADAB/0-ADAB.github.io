@@ -155,9 +155,9 @@ The following are questions that the evidence in this round cannot adequately an
 - For systems used for both assistance and rehabilitation, how can appropriate no-assistance evaluation time points be determined and residual effects controlled safely?
 - How does the relative contribution of behavioral restitution and behavioral compensation affect patients' long-term daily function and quality of life?
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Levin et al., 2009, Neurorehabil Neural Repair) | Levin MF, Kleim JA, Wolf SL. What do motor "recovery" and "compensation" mean in patients following stroke? | Neurorehabilitation and Neural Repair 23(4), 313–319 | https://doi.org/10.1177/1545968308328727 | Perspective and terminology paper | Abstract; distinction among neural, motor performance, and functional levels |
 | (Bernhardt et al., 2017, Int J Stroke) | Bernhardt J, et al. Agreed definitions and a shared vision for new standards in stroke recovery research: The Stroke Recovery and Rehabilitation Roundtable taskforce | International Journal of Stroke, 2017 | https://doi.org/10.1177/1747493017711816 | Expert consensus | Publisher sections on Recovery, Behavioral restitution, Compensation |

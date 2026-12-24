@@ -680,9 +680,9 @@ For the following topics, related node texts have been provided, but the formal 
 - Linear regression and Wiener filtering: direct continuous prediction with a finite history window.
 - Template matching and minimum-distance classification: discrete class discrimination.
 
-## References
+## 关键文献与资料
 
-| Cited in text | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Paninski, 2007, Columbia HMM Notes) | Paninski L. 2007. Statistical analysis of neural data: Hidden Markov models and applications to multi-state neural models | Columbia University, May 21, 2007, §§1–1.5, 2 | [Course notes](https://sites.stat.columbia.edu/liam/teaching/neurostat-spr07/hmm-notes.pdf) | University course notes | Verified the model definitions, conditional dependencies, Poisson model, and algorithm sections in the extractable PDF text; screenshot access failed, so page-by-page visual verification was not completed |
 | (Fraser, 2008, SIAM, ch. 2) | Fraser AM. 2008. Hidden Markov Models and Dynamical Systems, Chapter 2: Basic Algorithms | SIAM, pp. 19–46 | [Chapter DOI](https://doi.org/10.1137/1.9780898717747.ch2) | Specialized academic book | Verified the chapter abstract, which supports the three classic problems and the forward, Viterbi, and Baum–Welch algorithms; detailed formulas are mainly based on the lecture notes and standard algebraic derivations |

@@ -1,14 +1,16 @@
 ---
 publish: true
-aliases:
-  - Neural firing rate
-  - Spike count
-  - Time binning
-  - Spike-rate estimation
-  - PSTH
+type: method
 title: Neural Firing Rate and Temporal Binning
 description: Constructs counts, average firing rates, and continuous intensity estimates from discrete neural spike timestamps, explaining the assumptions of temporal binning, kernel smoothing, and point-process models and the accuracy-latency tradeoff in real-time neural decoding.
-created: 2026-12-19T06:26:15.071Z
+aliases:
+- Neural firing rate
+- Spike count
+- Time binning
+- Spike-rate estimation
+- PSTH
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Neural Firing Rate and Temporal Binning
@@ -417,9 +419,9 @@ Still to be verified: complete original-study parameters for specific bin widths
 
 Related topics (to be confirmed across the vault): population low-dimensional latent representations, individualized decoder calibration, online decoder updating.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, title | Journal/release info | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Shimazaki & Shinomoto, 2007, Neural Comput | Shimazaki H; Shinomoto S (2007). A Method for Selecting the Bin Size of a Time Histogram | Neural Comput 19:1503–1527 | https://www.neuralengine.org/res/sshist/neco\_html/index.html；https://pubmed.ncbi.nlm.nih.gov/17444758/ | Original method | Open author full text; PSTH bin width, cost function, insufficient-data limits |
 | Shimazaki & Shinomoto, 2010, J Comput Neurosci | Shimazaki H; Shinomoto S (2010). Kernel bandwidth optimization in spike rate estimation | J Comput Neurosci | https://doi.org/10.1007/s10827-009-0180-4 | Original method | Paper and abstract; fixed and variable bandwidth |

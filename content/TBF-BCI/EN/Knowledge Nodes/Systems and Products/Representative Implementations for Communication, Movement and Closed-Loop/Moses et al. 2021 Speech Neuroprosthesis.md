@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Moses et al. 2021 Speech Neuroprosthesis
-description: A research system using 128-channel subdural high-density electrocorticography recording, speech-event detection, word classification, and a language model to achieve real-time text sentence communication in a participant with anarthria after brainstem stroke.
-created: 2026-12-19T06:26:15.425Z
+type: system
+title: "Moses et al. 2021 Speech Neuroprosthesis"
+description: "A research system using 128-channel subdural high-density electrocorticography recording, speech-event detection, word classification, and a language model to achieve real-time text sentence communication in a participant with anarthria after brainstem stroke."
+aliases: []
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Moses et al. 2021 Speech Neuroprosthesis
@@ -164,8 +167,8 @@ The core implementation of this system is word-level classification combined wit
 
 The [PMC full text and supplementary materials entry](https://pmc.ncbi.nlm.nih.gov/articles/PMC8972947/) provides public author manuscript and supplementary-file entrances. This round verified the main text and figure captions, did not obtain supplementary PDFs and videos item by item, nor verify the public scope of executable code and raw data, and does not claim the experiment was reproduced.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Moses et al., 2021, NEJM) | Moses, D. A., Metzger, S. L., Liu, J. R., et al. (2021). Neuroprosthesis for Decoding Speech in a Paralyzed Person with Anarthria. | New England Journal of Medicine, 385(3), 217–227; 2021-07-15; PMID 34260835 | [DOI: 10.1056/NEJMoa2027540](https://doi.org/10.1056/NEJMoa2027540); [PubMed](https://pubmed.ncbi.nlm.nih.gov/34260835/); [PMC8972947](https://pmc.ncbi.nlm.nih.gov/articles/PMC8972947/) | Original human study, single-participant clinical study | Verified public author manuscript full text Methods, Results, Discussion, and Fig. 1–4 captions, and document identity via PubMed; supplementary materials not verified item by item. Supports communication feasibility and long-term recording performance of this configuration, not open vocabulary, independent home deployment, or population clinical efficacy conclusions. |

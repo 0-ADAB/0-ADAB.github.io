@@ -289,11 +289,11 @@ The 2022 EANM guidelines for brain FDG-PET standardized patient preparation, tec
 - **Research objects:** glucose metabolism, neuron–astrocyte metabolic coupling, β-amyloid, Tau protein, dopamine D2 receptor, SV2A, TSPO, synaptic density.
 - **Applications and reasoning:** Alzheimer's disease, biomarkers, presurgical evaluation of epilepsy, drug target occupancy, neuroinflammation, reproducibility, clinical diagnostic evidence, and causal inference.
 
-## References
+## 关键文献与资料
 
 **Formatting rules:** In-text citations use `(Author et al., Year, Journal abbreviation)`; for two authors both surnames are retained, and for a single author only one. The reference table is sorted by official publication year; each entry contains the full English title, volume/issue/pages, DOI or permanent source, evidence type, and core support / inferential limitation. Some studies have different online-first and official volume years; this note uses the **official volume year** as the in-text citation year. The 2013 Aβ PET appropriateness criteria are retained as historical material and explicitly noted as superseded by the 2025 version; the 2022 EANM FDG guidelines also have an erratum (DOI: 10.1007/s00259-022-05755-3).
 
-| In-text Citation | Authors, Year, and Paper/Source Title | Journal, Volume/Issue, and Pages | DOI/Permanent Link | Source Type | Main Support and Limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Sokoloff et al., 1977, J Neurochem) | Sokoloff L, Reivich M, Kennedy C, et al. (1977). The \[14C]deoxyglucose method for the measurement of local cerebral glucose utilization: theory, procedure, and normal values in the conscious and anesthetized albino rat. | J Neurochem 28(5):897–916 | [DOI/Original entry](https://doi.org/10.1111/j.1471-4159.1977.tb10649.x) | Original animal metabolism method | Established the quantitative model of deoxyglucose metabolism; used \[14C] autoradiography, not direct human PET. |
 | (Hoffman et al., 1979, J Comput Assist Tomogr) | Hoffman EJ, Huang SC, Phelps ME. (1979). Quantitation in positron emission computed tomography: 1. Effect of object size. | J Comput Assist Tomogr 3(3):299–308 | [DOI/Original entry](https://doi.org/10.1097/00004728-197906000-00001) | Original phantom / measurement validation | Measured the effect of finite resolution on quantification of small objects; specific recovery coefficients vary with device, size, and reconstruction. |

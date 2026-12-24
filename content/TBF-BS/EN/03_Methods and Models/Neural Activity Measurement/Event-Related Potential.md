@@ -256,13 +256,13 @@ DeLong and colleagues found that noun and article predictability in English sent
 | [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility\|Reproducibility]] / statistical power / multiple comparisons | Cross-study evidence quality and inference rules | Do not copy each criterion into contradictory versions |
 | Brain–computer interface / clinical neuroelectrophysiology | Application and translation of event-related features | Assess whether it belongs under the Applications and Translation Axis |
 
-## References
+## 关键文献与资料
 
 The main text uses `(Author et al., Year, Journal abbreviation)`; for two-author papers both surnames are retained. For **two papers published by the same author group in the same year**, `2015a/2015b` and `2011a/2011b` are used to distinguish them. References are grouped in the order "biophysics, measurement, and standards → processing, statistics, and replication → original cognitive/mechanistic studies." The DOIs in the table are all permanent entries; the source-type label indicates what evidence a source can provide, and reviews or recommendations cannot replace original experimental findings.
 
 ### A. Biophysics, ERP Definitions, Research Standards, and Recent Methods
 
-| In-text citation | Authors, year, full paper title | Journal, volume/pages | DOI / permanent link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Buzsáki et al., 2012, Nat Rev Neurosci) | Buzsáki G, Anastassiou CA, Koch C (2012). The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes. | Nat Rev Neurosci 13:407–420 | [DOI](https://doi.org/10.1038/nrn3241) | Biophysical review | Explains field potentials, transmembrane currents, and geometry/synchrony; does not allow unique inference of cell type from a single scalp peak. |
 | (Cohen, 2017, Trends Neurosci) | Cohen MX (2017). Where Does EEG Come From and What Does It Mean? | Trends Neurosci 40:208–218 | [DOI](https://doi.org/10.1016/j.tins.2017.02.004) | Explanatory/perspective review | Emphasizes the inferential gap between EEG waveforms and specific microcircuit mechanisms; not a unified generation theory for all components. |

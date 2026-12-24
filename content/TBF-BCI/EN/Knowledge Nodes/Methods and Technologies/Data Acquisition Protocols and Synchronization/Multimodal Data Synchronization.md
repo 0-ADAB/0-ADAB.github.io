@@ -1,15 +1,17 @@
 ---
 publish: true
-aliases:
-  - Multimodal data synchronization
-  - Multimodal time alignment
-  - Clock synchronization
-  - Time stamping
-  - LSL
-  - Multimodal temporal alignment
+type: method
 title: Multimodal Data Synchronization
 description: Establish mappings from different neural, behavioral, and device clocks to a unified time base, describing error budgets and validation for hardware triggers, clock correction, timestamps, resampling, latency measurement, and online fusion.
-created: 2026-12-19T06:26:14.979Z
+aliases:
+- Multimodal data synchronization
+- Multimodal time alignment
+- Clock synchronization
+- Time stamping
+- LSL
+- Multimodal temporal alignment
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Multimodal Data Synchronization
@@ -298,9 +300,9 @@ RFC 5905 describes network clock offset, round-trip delay, and statistics; IEEE 
 - Full-recording offline fitting uses future timing information and cannot directly claim real-time performance; online operation requires evaluating availability time and control consequences.
 - The evidence in this round includes public results of the formal paper, public protocol texts, and official documentation; user devices were not measured, and no general synchronization accuracy guarantee is provided. Specific experiments still require an independent physical reference and a complete error budget.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Kothe et al., 2025, Imaging Neurosci | Kothe C, Shirazi SY, Stenner T, Medine D, Boulay C, Grivich MI, Artoni F, Mullen T, Delorme A, Makeig S. The lab streaming layer for synchronized multimodal recording. | 3; formally published 2025-09-12 | https://doi.org/10.1162/IMAG.a.136 | Original research and platform description | Public main text around Figs. 5–6; different results for regular and irregular streams |
 | LSL, 1.13, Time Synchronization | Lab Streaming Layer. Time Synchronization. | 1.13 documentation; checked 2026-12-08 | https://labstreaminglayer.readthedocs.io/info/time\_synchronization.html | Official technical documentation | Raw timestamps, XDF import, online correction, and non-LSL clocks |

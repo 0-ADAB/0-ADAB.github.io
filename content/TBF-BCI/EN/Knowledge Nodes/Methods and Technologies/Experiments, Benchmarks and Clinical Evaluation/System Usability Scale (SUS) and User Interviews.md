@@ -262,9 +262,9 @@ To be supplemented: the full text of the target Chinese version and psychometric
 
 Medical device usability engineering and human-factors validation; multicenter clinical trial design; adverse event and risk–benefit assessment; closed-loop online debugging; long-term implant reliability testing. Wikilink targets and vault-wide archiving to be verified.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Brooke, 1996, SUS)|Brooke J. SUS: A quick and dirty usability scale|1996, Usability Evaluation in Industry|<https://germanupa.de/sites/default/files/2021-12/brooke1996sus.pdf>|Original scale chapter|PDF pages 4–5 image-verified; ten items and scoring, administration time point |
 | (ISO, 9241-11:2018)|ISO. Ergonomics of human-system interaction — Part 11: Usability: Definitions and concepts|2018|<https://www.iso.org/standard/63500.html>|International standard|Official scope and public terminology citation; full clauses not obtained |

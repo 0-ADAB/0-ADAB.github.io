@@ -1,14 +1,16 @@
 ---
 publish: true
-aliases:
-  - Event trigger hardware
-  - Hardware synchronization
-  - TTL trigger interface
-  - Event marker device
-  - 同步触发模块
+type: hardware
 title: Event Triggering and Synchronization Hardware
 description: Event pulses, digital I/O, hardware clocks, cross-device synchronization, measurement of real physical events, and timing-error verification in neural recording and closed-loop brain–computer interfaces.
-created: 2026-12-19T06:26:15.223Z
+aliases:
+- Event trigger hardware
+- Hardware synchronization
+- TTL trigger interface
+- Event marker device
+- 同步触发模块
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Event Triggering and Synchronization Hardware
@@ -257,9 +259,9 @@ Source: (Appelhoff & Stenner, 2021, Behav. Res. Methods; Artoni et al., 2017, Fr
 
 The FDA 2021 guidance on implanted BCIs addresses non-clinical testing and clinical study design for devices intended for patients with paralysis or amputation; timing tests of a single synchronization device cannot replace risk assessment of the whole system. This node has not obtained all electrical-safety reports and complete cross-device compatibility verification for the listed devices, and does not provide human stimulation-trigger configurations, rewiring, or fault-bypass schemes.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Appelhoff & Stenner, 2021, Behav. Res. Methods) | Stefan Appelhoff, Tristan Stenner. In COM we trust: Feasibility of USB-based event marking | Behavior Research Methods 53(6), 2450–2455 | [DOI](https://doi.org/10.3758/s13428-021-01571-z) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/33852129/) | Independent bench study; abstract and publisher methods and discussion | Four MCUs, LabJack, latency, outliers, and operating-system limitations. |
 | (Artoni et al., 2017, Front. Hum. Neurosci.) | Fiorenzo Artoni et al. Effective Synchronization of EEG and EMG for Mobile Brain/Body Imaging in Clinical Settings | Frontiers in Human Neuroscience 11, 652; published online 2018-01-11 | [DOI](https://doi.org/10.3389/fnhum.2017.00652) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/29379427/) | Original study on synchronization technique; formal abstract | Cross-device common events, drift, and 10 min error; cited by volume and year. |
@@ -268,4 +270,4 @@ The FDA 2021 guidance on implanted BCIs addresses non-clinical testing and clini
 | (Intan Technologies, accessed 2026, RHD Controller) | Intan Technologies. RHD Recording Controller | Official product page, accessed 2026-12-08 | [Website](https://www.intantech.com/recording_controller.html) | Manufacturer material | Base and expanded I/O, synchronous recording features. |
 | (Intan Technologies, accessed 2026, RHS Controller) | Intan Technologies. RHS Stim/Recording Controller | Official product page, accessed 2026-12-08 | [Website](https://www.intantech.com/stim_record_controller.html) | Manufacturer material | Synchronous recording and stimulation-trigger features; not a whole-system latency test. |
 | (LSL, accessed 2026, Time Synchronization) | Lab Streaming Layer. Time Synchronization | LSL 1.13 online documentation, accessed 2026-12-08 | [Documentation](https://labstreaminglayer.readthedocs.io/info/time_synchronization.html) | Project's official technical documentation | Clock mapping, offset, and hardware common events; not independent hardware-performance evidence. |
-| (FDA, 2021, Implanted BCI Guidance) | U.S. FDA. Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations | Final guidance, May 2021 | [Official guidance](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing) | Public description of regulatory guidance | Scope and verification background; unverified complete clauses are not cited. |
+| (FDA, 2021, Implanted BCI Guidance) | U.S. FDA. Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations | Final guidance, May 2021 | [Official guidance](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing) | Public description of regulatory guidance | Scope and verification background; unverified complete clauses are not cited. |

@@ -1,14 +1,19 @@
 ---
 publish: true
+type: question
+title: "The Relationship Between Self-Referential Processing and the Default Network"
+axis: "Scientific Question"
+category: "Higher Cognition and Social Behavior"
+core: false
+description: "Self-related judgments often recruit the default mode network, especially medial prefrontal and posterior medial cortex, but this network also supports memory, inference about others, and internal modeling; whether its function is self-specific or an integration of multiple processes still requires cross-method causal testing."
 aliases:
   - Self-Referential Processing and the Default Mode Network
   - Self-referential processing and default mode network
-title: The Relationship Between Self-Referential Processing and the Default Network
-description: Self-related judgments often recruit the default mode network, especially medial prefrontal and posterior medial cortex, but this network also supports memory, inference about others, and internal modeling; whether its function is self-specific or an integration of multiple processes still requires cross-method causal testing.
-created: 2026-11-28T19:31:19.240Z
 tags:
   - Type/Scientific Question
   - Layer/World
+review_status: needs_review
+agent: "GPT-6"
 ---
 
 # The Relationship Between Self-Referential Processing and the Default Network
@@ -197,11 +202,11 @@ The above questions are oriented toward experiments that can distinguish competi
 - **Candidate method and evidence nodes:** resting-state functional connectivity, functional magnetic resonance imaging, multivariate pattern analysis, individualized brain-network localization, task deactivation, focal lesions, transcranial electrical stimulation, intracranial EEG, reverse inference, reproducibility.
 - **Adjacent draft already discussed:** "central executive network" previously had an independently generated Markdown draft; this **does not mean** it is confirmed to exist and be published in this Vault, so it is still listed here as plain text.
 
-## References
+## 关键文献与资料
 
 **Note:** arranged roughly by research lineage from classic behavioral effects, default-network discovery, functional models, to individual networks and recent evidence. The main text uses author–year–journal abbreviation; multiple papers within one set of parentheses are separated by semicolons. The "main support and limitations" column only summarizes the inferential strength each paper can bear, not a verbatim full-text copy. All DOIs are backed by web-search sources; corrected versions are explicitly flagged in the main text, and before formal publication it is still advisable to manually verify full texts, revisions, and supplementary materials.
 
-| In-text citation | Authors, year, and paper title | Journal / volume / issue / pages | DOI / permalink | Type of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Rogers et al., 1977, J Pers Soc Psychol) | Rogers TB, Kuiper NA, Kirker WS (1977). Self-reference and the encoding of personal information. | J Pers Soc Psychol 35(9):677–688 | [DOI](https://doi.org/10.1037/0022-3514.35.9.677) | Original behavioral experiment | Established the classic memory advantage of self-referential encoding; does not involve brain-network localization. |
 | (Symons & Johnson, 1997, Psychol Bull) | Symons CS, Johnson BT (1997). The self-reference effect in memory: a meta-analysis. | Psychol Bull 121(3):371–394 | [DOI](https://doi.org/10.1037/0033-2909.121.3.371) | Behavioral meta-analysis | Confirmed the self-reference memory advantage and showed that control tasks affect effect size; not DMN causal evidence. |

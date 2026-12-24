@@ -1,12 +1,14 @@
 ---
 publish: true
+type: application
+title: "Brain-Controlled Wheelchairs and Mobility Assistance"
+description: "Using brain–computer interfaces to recognize movement intentions and control powered wheelchairs, providing an alternative mobility route for people with severe motor impairment; introducing navigation paradigms, shared control, human studies, real mobility evaluation, and conditions for safe translation."
 aliases:
-  - Brain-controlled wheelchair
-  - Brain-actuated wheelchair
-  - BCI-controlled wheelchair
-title: Brain-Controlled Wheelchairs and Mobility Assistance
-description: Using brain–computer interfaces to recognize movement intentions and control powered wheelchairs, providing an alternative mobility route for people with severe motor impairment; introducing navigation paradigms, shared control, human studies, real mobility evaluation, and conditions for safe translation.
-created: 2026-12-19T06:26:15.659Z
+  - "Brain-controlled wheelchair"
+  - "Brain-actuated wheelchair"
+  - "BCI-controlled wheelchair"
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Brain-Controlled Wheelchairs and Mobility Assistance
@@ -267,9 +269,9 @@ The following are implementation-level risk-management recommendations, not a cl
 
 The OECD Recommendation on Responsible Innovation in Neurotechnology provides governance bases such as safety assessment, personal brain-data protection, and inclusiveness; it is not a wheelchair-technology performance standard or a safety certification for a specific medical device. (OECD, 2019, OECD/LEGAL/0457)
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/body, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Rebsamen et al., 2010, IEEE Trans Neural Syst Rehabil Eng) | Rebsamen B, Guan C, Zhang H, et al. (2010). A brain controlled wheelchair to navigate in familiar environments. | IEEE Transactions on Neural Systems and Rehabilitation Engineering, 18(6), 590–598. | [DOI](https://doi.org/10.1109/TNSRE.2010.2049862) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/20460212/) | Original human study; abstract | P300 destination selection, guided path and stop input; healthy participants, full text not fully verified. |
 | (Wang et al., 2014, Cogn Neurodyn) | Wang H, Li Y, Long J, Yu T, Gu Z. (2014). An asynchronous wheelchair control by hybrid EEG–EOG brain–computer interface. | Cognitive Neurodynamics, 2014. | [DOI](https://doi.org/10.1007/s11571-014-9296-y) · [PMC full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC4155067/) | Original human study; relevant full-text sections | Control paradigm, 4 healthy participants, seven actions, Table 4 stop reaction time and false triggers; not long-term driving validation in patients. |

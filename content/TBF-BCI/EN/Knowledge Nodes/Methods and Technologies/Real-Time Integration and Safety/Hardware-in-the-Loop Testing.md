@@ -1,14 +1,16 @@
 ---
 publish: true
-aliases:
-  - Hardware-in-the-loop testing
-  - HIL
-  - HIL simulation
-  - Hardware-in-the-loop simulation
-  - Semi-physical simulation
+type: method
 title: Hardware-in-the-Loop Testing
 description: Couple real brain–computer interface hardware with real-time virtual objects, phantoms, and independent measurement systems to verify closed-loop behavior, physical interfaces, real-time performance, and risk control, and to assess model credibility and the scope of applicability of test evidence.
-created: 2026-12-18T18:07:53.590Z
+aliases:
+- Hardware-in-the-loop testing
+- HIL
+- HIL simulation
+- Hardware-in-the-loop simulation
+- Semi-physical simulation
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Hardware-in-the-Loop Testing
@@ -243,9 +245,9 @@ To be supplemented: the actual device risk and requirements matrix, independent 
 
 Closed-loop online debugging; fault detection and graceful degradation control; latency measurement and clock synchronization verification; electrical stimulation safety testing; software versioning and model traceability; stimulation and recording timing coordination. Actual archive locations and wikilink targets were not verified, so plain text is retained.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Stanslaski et al., 2022, J Med Device)|Stanslaski S, Farooqi H, Sanabria DE, Netoff TI. Fully Closed Loop Test Environment for Adaptive Implantable Neural Stimulators Using Computational Models|16(3):034501|<https://doi.org/10.1115/1.4054083>|Original research on HIL for neural stimulation|<https://pubmed.ncbi.nlm.nih.gov/35646224/> Abstract and figure captions; direct PMC access restricted; not reproduced |
 | (Fluid Resuscitation HIL Study, 2019, PMID 31071014)|Evaluation of Fluid Resuscitation Control Algorithms via a Hardware-in-the-Loop Test Bed|2019 PubMed record|<https://pubmed.ncbi.nlm.nih.gov/31071014/>|Original research on non-BCI physiological closed-loop control|Abstract; physical device and computational plant; authors and volume/issue to be confirmed |

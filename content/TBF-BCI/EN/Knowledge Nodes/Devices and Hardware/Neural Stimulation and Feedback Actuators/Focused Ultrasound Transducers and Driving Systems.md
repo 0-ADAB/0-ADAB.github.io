@@ -234,9 +234,9 @@ The ITRUSST 2025 formal biophysical safety consensus discusses the mechanical in
 
 At present, this article has not obtained complete calibration, fault testing, or regulatory labeling for specific models; it cannot be concluded on this basis that the above research devices have obtained a particular therapeutic indication or can be used on humans without supervision.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Martin et al., 2024, Brain Stimul.) | Eleanor Martin et al. ITRUSST consensus on standardised reporting for transcranial ultrasound stimulation | Brain Stimulation 17(3), 607–615 | [DOI](https://doi.org/10.1016/j.brs.2024.04.013) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12436198/) | Expert reporting consensus; main text | Systems, free field, intracranial exposure estimation, and metric definitions; not a safety-threshold guide. |
 | (Murphy et al., 2025, Clin. Neurophysiol.) | Keith R. Murphy et al. A practical guide to transcranial ultrasonic stimulation from the IFCN-endorsed ITRUSST consortium | Clinical Neurophysiology 171, 192–226 | [DOI](https://doi.org/10.1016/j.clinph.2025.01.004) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/39933226/) | Expert practical guide; abstract and Section 2 text excerpts | Acoustics, transducers, drive chain, and combined recording; not certification of specific models. |

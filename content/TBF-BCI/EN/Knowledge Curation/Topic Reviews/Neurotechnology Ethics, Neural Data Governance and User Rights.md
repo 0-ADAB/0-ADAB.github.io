@@ -266,6 +266,6 @@ Current legal rights, research ethics requirements, effects of technical safegua
 
 The above are candidate dependencies pending verification; actual node existence and review status have not been confirmed. Further reading directions: R-13, R-19, R-20, R-22, R-23, R-24, R-28, R-29, R-30, R-34, R-35, R-36, R-38; P-02, P-07, P-08, P-10, P-11, P-12. Candidate navigation entries: N/H1, N/Q09.
 
-## References
+## 关键文献与资料
 
 Editorial basis: R-37 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; _BCI Knowledge Curation Construction Agent Prompt v1.0_. The above materials serve only to define topic scope and production conventions and do not constitute specific ethical, legal, or safety grounds. Reviewed Foundation main text, original research, and formal governance documents have not been obtained, so no scientific citations or reference table are generated for now.

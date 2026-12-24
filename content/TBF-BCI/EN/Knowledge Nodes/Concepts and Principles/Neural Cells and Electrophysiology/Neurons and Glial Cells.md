@@ -83,7 +83,7 @@ For BCI, the morphology and arrangement of cells determine the signal modality: 
 - [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Magnetic, Hemodynamic, and Optical Signals/BOLD fMRI Signal|BOLD fMRI Signal]] — an output signal of neurovascular coupling, influenced by astrocyte activity and other factors.
 - [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Magnetic, Hemodynamic, and Optical Signals/Optical Neural Calcium Activity Signals|Optical Neural Calcium Activity Signals]] — calcium signals detected by optical methods, which can be used to observe calcium activity in neurons and glial cells.
 
-## References
+## 关键文献与资料
 
 | Section of attribution | In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

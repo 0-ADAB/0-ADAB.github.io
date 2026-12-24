@@ -1,13 +1,15 @@
 ---
 publish: true
-aliases:
-  - Feature selection
-  - Feature normalization
-  - Feature scaling
-  - Standardization
+type: method
 title: Feature Selection and Normalization
 description: Selects features with generalization value in neural decoding and establishes reusable scale transformations, covering filter, wrapper, and embedded selection, standardization, and nested validation while controlling data leakage, negative transfer, and interpretation bias.
-created: 2026-12-19T06:26:15.062Z
+aliases:
+- Feature selection
+- Feature normalization
+- Feature scaling
+- Standardization
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Feature Selection and Normalization
@@ -321,9 +323,9 @@ The scikit-learn official Common pitfalls document shows placing preprocessing, 
 - Feature weights, selection frequencies, and causal neural localization are not the same concept.
 - Representative sources were verified to public full text, abstracts, and official documentation; FBCSP, SWLDA, and nested evaluation programs were not independently reproduced, and no single universally optimal selection and normalization scheme exists across all tasks.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, title | Journal/release info | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Guyon & Elisseeff, 2003, JMLR | Guyon I, Elisseeff A (2003). An Introduction to Variable and Feature Selection. | 3:1157–1182 | https://jmlr.org/papers/v3/guyon03a.html | Methods review | Variable-selection goals, filter/wrapper/embedded methods; general theory |
 | Ang et al., 2012, Front Neurosci | Ang KK, Chin ZY, Wang C, Guan C, Zhang H (2012). Filter Bank Common Spatial Pattern Algorithm on BCI Competition IV Datasets 2a and 2b. | 6:39 | https://doi.org/10.3389/fnins.2012.00039 | Original BCI study | Abstract, results and Table 2; specific competition protocol |

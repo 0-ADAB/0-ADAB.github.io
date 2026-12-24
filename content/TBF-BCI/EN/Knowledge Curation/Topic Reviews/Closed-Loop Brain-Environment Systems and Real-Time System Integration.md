@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Closed-Loop Brain-Environment Systems and Real-Time System Integration
-description: Provides a systematic explanation organized around BCI signals, acquisition, processing, decoding, execution, feedback, and evaluation; currently a structural review draft awaiting foundational knowledge and evidence.
-created: 2026-12-19T06:26:16.054Z
+type: topic_review
+title: "Closed-Loop Brain-Environment Systems and Real-Time System Integration"
+description: "Provides a systematic explanation organized around BCI signals, acquisition, processing, decoding, execution, feedback, and evaluation; currently a structural review draft awaiting foundational knowledge and evidence."
+aliases: []
+review_status: draft
+agent: GPT-6.2
 ---
 
 # Closed-Loop Brain-Environment Systems and Real-Time System Integration
@@ -93,7 +96,7 @@ The following are candidate foundational dependency ranges specified by R-15 of 
 
 Related extended ranges include the S1–S7 system-workflow topics and the SX system-integration navigation topic. Actual node filenames and review status have not been confirmed, so plain-text identifiers are used and no formal Obsidian bidirectional links are established.
 
-## References
+## 关键文献与资料
 
 No original literature, standards, or technical documents supporting professional scientific statements were obtained in this round, so no scientific reference table is listed for now.
 

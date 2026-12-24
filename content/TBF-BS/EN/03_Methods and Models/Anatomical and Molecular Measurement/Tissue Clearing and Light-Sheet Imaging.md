@@ -238,13 +238,13 @@ mesoSPIM provides an open middlescale light-sheet hardware solution; BigStitcher
 - **Biological objects and inference:** axonal projections, neural circuits, immediate early genes, c-Fos, cell types, neurovascular system, synaptic connections, anatomical connections, activity-related labels.
 - **Evidence quality and statistics:** reproducibility, measurement validity, false negatives, sampling bias, image artifacts, pseudoreplication, [[TBF-BS/EN/04_Evidence and Reasoning/Types of Inference/Correlation and Causation|correlation and causation]].
 
-## References
+## 关键文献与资料
 
 The main text follows **`(Author et al., Year, Journal abbreviation)`**; two-author citations retain both surnames, and combined citations are separated by semicolons. The table below provides the in-text citation key, authors and title, volume/pages or publication status, DOI, nature of source, and "what it can support and what cannot be extrapolated". References are ordered by main content group, and field reviews are not treated as original experiments.
 
 **Year note:** Cai et al. was published online in December 2018 but belongs to the **2019** journal volume; Park et al. was online in December 2018 but belongs to the **2019** volume; the Ertürk et al. spinal cord study was online in December 2011 but belongs to the **2012** volume. For consistency, the main text uses the **journal volume year**. Aakhte (2025) and Gong (2026) are labeled by verifiable online publication dates; no unverified formal volume or page numbers are invented.
 
-| In-text citation | Authors, year, and paper title | Journal, volume/pages or publication status | DOI / permanent link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | `(Huisken et al., 2004, Science)` | Huisken J, Swoger J, Del Bene F, Wittbrodt J, Stelzer EHK (2004). Optical sectioning deep inside live embryos by selective plane illumination microscopy. | Science 305:1007–1009 | [DOI](https://doi.org/10.1126/science.1100035) | Original optical method | SPIM's orthogonal illumination–detection and living-embryo application; not a performance validation on cleared fixed brain tissue. |
 | `(Dodt et al., 2007, Nat Methods)` | Dodt H-U, Leischner U, Schierloh A, et al. (2007). Ultramicroscopy: three-dimensional visualization of neuronal networks in the whole mouse brain. | Nat Methods 4:331–336 | [DOI](https://doi.org/10.1038/nmeth1036) | Original study of 3D imaging of cleared tissue | Feasibility of light-sheet imaging of cleared whole brain; clear fiber images do not mean all synaptic connections have been verified. |

@@ -20,31 +20,31 @@ agent: "GPT-6"
 
 # PV中间神经元
 
-> **一句话定义：** PV中间神经元（parvalbumin-expressing interneurons，PV⁺ interneurons）通常指表达钙结合蛋白 parvalbumin（PVALB/PV）的抑制性神经元群体；在大脑皮层和海马中，它们常具有快放电、精确的 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 能突触传递及显著的回路调时作用，但在形态、投射范围、分子亚型和功能上并不均一。(Rudy et al., 2011, Dev Neurobiol) (Hu et al., 2014, Science)
+> **一句话定义：** PV中间神经元（parvalbumin-expressing interneurons，PV⁺ interneurons）通常指表达钙结合蛋白 parvalbumin（PVALB/PV）的抑制性神经元群体；在大脑皮层和海马中，它们常具有快放电、精确的 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 能突触传递及显著的回路调时作用，但在形态、投射范围、分子亚型和功能上并不均一。(Rudy et al., 2011, Dev Neurobiol; Hu et al., 2014, Science)
 
 ## 快速理解
 
-如果把兴奋性神经元看作不断向外发送信息的“信号发送者”，部分 PV 神经元更像控制这些信号**何时、以多大幅度、在多窄时间窗内出现**的高速时间协调器。典型快放电 PV 篮状细胞可快速抑制周围多个锥体神经元的胞体附近区域，从而影响它们是否发放、何时发放、以及能否同步活动。(Kawaguchi & Kubota, 1997, Cereb Cortex) (Hu et al., 2014, Science)
+如果把兴奋性神经元看作不断向外发送信息的“信号发送者”，部分 PV 神经元更像控制这些信号**何时、以多大幅度、在多窄时间窗内出现**的高速时间协调器。典型快放电 PV 篮状细胞可快速抑制周围多个锥体神经元的胞体附近区域，从而影响它们是否发放、何时发放、以及能否同步活动。(Kawaguchi & Kubota, 1997, Cereb Cortex; Hu et al., 2014, Science)
 
 可先记住四个相互关联、却不可互相替代的事实：
 
-1. **它是一组“分子标记相关细胞”，不是一种仅凭 PV 染色就能完全定义的单一神经元。** 同一 PV 大类还可划分为不同形态、转录组和连接类型。(Tremblay et al., 2016, Neuron) (Gouwens et al., 2020, Cell)
-2. **它经常是强有力的局部抑制器，但不同亚型的突触靶点不同。** 篮状细胞主要作用于胞体/近端树突；[[TBF-BS/ZH/02_研究对象与尺度轴/细胞类型/吊灯细胞|吊灯细胞]]（轴-轴细胞）主要靶向轴突初段。(Kawaguchi & Kubota, 1997, Cereb Cortex) (Woodruff et al., 2010, Front Neurosci)
-3. **它能影响 γ 频段节律、感觉增益和可塑性，却不是所有这些功能的唯一来源。** 光遗传学发现了直接因果贡献，SST 中间神经元研究则给出重要竞争机制。(Cardin et al., 2009, Nature) (Sohal et al., 2009, Nature) (Veit et al., 2017, Nat Neurosci)
-4. **PV 表达强弱会随着发育、活动和疾病状态改变。** 因而 PV 染色阳性细胞“变少”，可能是标记表达降低，也可能是真正的细胞损失，必须使用其他手段判别。(Filice et al., 2016, Mol Brain) (Moissidis et al., 2025, Cell)
+1. **它是一组“分子标记相关细胞”，不是一种仅凭 PV 染色就能完全定义的单一神经元。** 同一 PV 大类还可划分为不同形态、转录组和连接类型。(Tremblay et al., 2016, Neuron; Gouwens et al., 2020, Cell)
+2. **它经常是强有力的局部抑制器，但不同亚型的突触靶点不同。** 篮状细胞主要作用于胞体/近端树突；[[TBF-BS/ZH/02_研究对象与尺度轴/细胞类型/吊灯细胞|吊灯细胞]]（轴-轴细胞）主要靶向轴突初段。(Kawaguchi & Kubota, 1997, Cereb Cortex; Woodruff et al., 2010, Front Neurosci)
+3. **它能影响 γ 频段节律、感觉增益和可塑性，却不是所有这些功能的唯一来源。** 光遗传学发现了直接因果贡献，SST 中间神经元研究则给出重要竞争机制。(Cardin et al., 2009, Nature; Sohal et al., 2009, Nature) (Veit et al., 2017, Nat Neurosci)
+4. **PV 表达强弱会随着发育、活动和疾病状态改变。** 因而 PV 染色阳性细胞“变少”，可能是标记表达降低，也可能是真正的细胞损失，必须使用其他手段判别。(Filice et al., 2016, Mol Brain; Moissidis et al., 2025, Cell)
 
 ## 概念界定与边界
 
 ### 1. PV、PV⁺、快放电和 GABA 能并非严格同义
 
-**PV（parvalbumin）** 是钙结合蛋白；在哺乳动物新皮层研究中，“PV中间神经元”常用于指一大类表达 PV 的 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 能局部细胞。PV 是识别线索，并不直接描述突触连接、放电模式或全部谱系身份。“快放电”（fast-spiking, FS）是电生理表型：动作电位通常较窄、高频连续放电、频率适应相对较弱；它与许多 PV 细胞高度相关，但不能机械地互相替代。(Kawaguchi & Kubota, 1997, Cereb Cortex) (Rudy et al., 2011, Dev Neurobiol)
+**PV（parvalbumin）** 是钙结合蛋白；在哺乳动物新皮层研究中，“PV中间神经元”常用于指一大类表达 PV 的 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 能局部细胞。PV 是识别线索，并不直接描述突触连接、放电模式或全部谱系身份。“快放电”（fast-spiking, FS）是电生理表型：动作电位通常较窄、高频连续放电、频率适应相对较弱；它与许多 PV 细胞高度相关，但不能机械地互相替代。(Kawaguchi & Kubota, 1997, Cereb Cortex; Rudy et al., 2011, Dev Neurobiol)
 
 研究语境必须写明：
 
 - **分子层：** PVALB 转录本、PV 蛋白阳性、遗传驱动系标记三者检测的是不同层面。
 - **生理层：** FS 来自电流注入、胞外波形或模型分类；细胞内与胞外“窄波形”不能自动互证同一身份。
 - **连接层：** 局部篮状细胞、吊灯细胞与部分长程投射性 PV 神经元不能一概称作同一局部神经元类型。
-- **分类层：** 传统 PV/SST/5HT3aR（其中包括大量 VIP 类）粗分法便于入门，但后续单细胞图谱下各大类均可细分；转录簇边界亦随采样与方法而变化。(Rudy et al., 2011, Dev Neurobiol) (Tasic et al., 2016, Nat Neurosci) (Tasic et al., 2018, Nature)
+- **分类层：** 传统 PV/SST/5HT3aR（其中包括大量 VIP 类）粗分法便于入门，但后续单细胞图谱下各大类均可细分；转录簇边界亦随采样与方法而变化。(Rudy et al., 2011, Dev Neurobiol; Tasic et al., 2016, Nat Neurosci) (Tasic et al., 2018, Nature)
 
 ### 2. 形态与突触靶点：篮状细胞不等于吊灯细胞
 
@@ -54,13 +54,13 @@ agent: "GPT-6"
 | **PV [[TBF-BS/ZH/02_研究对象与尺度轴/细胞类型/吊灯细胞\|吊灯细胞]]（chandelier / axo-axonic cells）** | 轴突末梢形成沿锥体细胞轴突初段分布的“烛台样”排列 | [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA\|GABA]] 电流究竟造成分流抑制、超极化还是去极化/促放电，依 Cl⁻ 梯度、细胞状态和测量条件而定 |
 | **其他 PV 相关亚群** | 可呈不同放电模式、局部回路连接或远程投射 | “PV阳性＝皮层局部篮状细胞”是不成立的归纳 |
 
-形态证据来源于配对电生理、细胞重建和组织学分类；吊灯细胞的突触效应还牵涉轴突初段的氯离子稳态及“去极化是否等于兴奋”的区分。(Kawaguchi & Kubota, 1997, Cereb Cortex) (Szabadics et al., 2006, Science) (Woodruff et al., 2010, Front Neurosci)
+形态证据来源于配对电生理、细胞重建和组织学分类；吊灯细胞的突触效应还牵涉轴突初段的氯离子稳态及“去极化是否等于兴奋”的区分。(Kawaguchi & Kubota, 1997, Cereb Cortex; Szabadics et al., 2006, Science) (Woodruff et al., 2010, Front Neurosci)
 
 ### 3. 物种、脑区与群体名称
 
-PV 中间神经元可出现在皮层、海马、基底前脑及其他区域，但不同区域的 PV 回路不是一个放之四海皆准的电路模板。2023 年小鼠研究发现一类跨半球的前额叶 PV 抑制投射，2024 年基底前脑工作则发现参与负性结果关联学习的投射性 PV [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 神经元，直接提醒研究者：**“中间神经元”在具体文献中的局部性需要检查，而非见到 PV 标签就默认只做短距离投射。**(Cho et al., 2023, Nature) (Hegedüs et al., 2024, Nat Commun)
+PV 中间神经元可出现在皮层、海马、基底前脑及其他区域，但不同区域的 PV 回路不是一个放之四海皆准的电路模板。2023 年小鼠研究发现一类跨半球的前额叶 PV 抑制投射，2024 年基底前脑工作则发现参与负性结果关联学习的投射性 PV [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 神经元，直接提醒研究者：**“中间神经元”在具体文献中的局部性需要检查，而非见到 PV 标签就默认只做短距离投射。**(Cho et al., 2023, Nature; Hegedüs et al., 2024, Nat Commun)
 
-人鼠细胞类型虽然有部分可对齐的分子谱系，但不同皮层的层次分布和基因表达仍存在差异。2025 年狨猴前额叶研究进一步显示灵长类 PV 表达和高频放电相关分子的成熟可延续到较晚的发育阶段；不能把小鼠出生后某一时间窗逐日对应成人脑发育。(Hodge et al., 2019, Nature) (Hosseini Fin et al., 2025, Development)
+人鼠细胞类型虽然有部分可对齐的分子谱系，但不同皮层的层次分布和基因表达仍存在差异。2025 年狨猴前额叶研究进一步显示灵长类 PV 表达和高频放电相关分子的成熟可延续到较晚的发育阶段；不能把小鼠出生后某一时间窗逐日对应成人脑发育。(Hodge et al., 2019, Nature; Hosseini Fin et al., 2025, Development)
 
 ## 结构与机制（适用时）
 
@@ -68,13 +68,13 @@ PV 中间神经元可出现在皮层、海马、基底前脑及其他区域，�
 
 典型 FS–PV 细胞的窄动作电位、迅速复极、高速突触释放和较强代谢需求由多种电压门控 Na⁺/K⁺ 通道、局部轴突与突触结构以及能量供应共同塑造。**PV 蛋白本身主要与胞内 Ca²⁺ 缓冲有关，并不是“只因表达 PV 就能快放电”的单独因果解释。**(Hu et al., 2014, Science)
 
-这些特点适合将快速 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_A 受体介导的抑制施加到突触后细胞。配对记录显示海马篮状细胞网络具有快速互抑，适合支持同步性振荡；这一发现不能推出所有神经回路都采用相同突触衰减时程或细胞配对概率。(Bartos et al., 2002, Proc Natl Acad Sci USA) (Bartos et al., 2007, Nat Rev Neurosci)
+这些特点适合将快速 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_A 受体介导的抑制施加到突触后细胞。配对记录显示海马篮状细胞网络具有快速互抑，适合支持同步性振荡；这一发现不能推出所有神经回路都采用相同突触衰减时程或细胞配对概率。(Bartos et al., 2002, Proc Natl Acad Sci USA; Bartos et al., 2007, Nat Rev Neurosci)
 
 ### B. 周胞体抑制、轴突初段与输出控制
 
 篮状细胞抑制靠近胞体和轴突触发区的膜区段，可强烈改变锥体细胞的放电概率及时间窗。小鼠视觉皮层的回路映射显示 PV 对附近锥体细胞连接普遍而密集；然而，某个脑区局部“稠密且缺少特定连接偏好”的发现**不能排除**其他脑区或亚群的结构与经验依赖性选择。(Packer & Yuste, 2011, J Neurosci)
 
-吊灯细胞则将 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 释放到锥体细胞轴突初段；由于动作电位起始区的局部氯离子电位、膜电导和膜电位影响，[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 引起的去极化并不自动等于增加最终发放概率，必须区分**电位变化、阈值附近分流、实际突触后脉冲输出**。(Szabadics et al., 2006, Science) (Woodruff et al., 2010, Front Neurosci)
+吊灯细胞则将 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 释放到锥体细胞轴突初段；由于动作电位起始区的局部氯离子电位、膜电导和膜电位影响，[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 引起的去极化并不自动等于增加最终发放概率，必须区分**电位变化、阈值附近分流、实际突触后脉冲输出**。(Szabadics et al., 2006, Science; Woodruff et al., 2010, Front Neurosci)
 
 ### C. PV—PV、PV—SST—VIP 网络与抑制的抑制
 
@@ -84,9 +84,9 @@ PV 细胞不只作用于兴奋性神经元，还在抑制性亚群之间形成�
 
 ### D. γ 振荡：重要因果贡献与非唯一性
 
-γ 频段振荡可以在多种感觉、认知和生理状态出现，并不是一个固定、单一的脑电“功能开关”。快速抑制性中间神经元网络以及兴奋—抑制反馈均可在模型和脑片中产生 γ 相关的同步机制。(Bartos et al., 2002, Proc Natl Acad Sci USA) (Bartos et al., 2007, Nat Rev Neurosci)
+γ 频段振荡可以在多种感觉、认知和生理状态出现，并不是一个固定、单一的脑电“功能开关”。快速抑制性中间神经元网络以及兴奋—抑制反馈均可在模型和脑片中产生 γ 相关的同步机制。(Bartos et al., 2002, Proc Natl Acad Sci USA; Bartos et al., 2007, Nat Rev Neurosci)
 
-**支持性原始因果证据：** Cardin 等通过快放电细胞的光遗传节律驱动诱发 γ 节律并改变感觉反应；Sohal 等通过抑制与激活 PV 群体改变皮层 γ 节律和回路信噪比。它们证明在相应小鼠实验和激发/抑制方案中，PV 回路具有足够的因果控制力。(Cardin et al., 2009, Nature) (Sohal et al., 2009, Nature)
+**支持性原始因果证据：** Cardin 等通过快放电细胞的光遗传节律驱动诱发 γ 节律并改变感觉反应；Sohal 等通过抑制与激活 PV 群体改变皮层 γ 节律和回路信噪比。它们证明在相应小鼠实验和激发/抑制方案中，PV 回路具有足够的因果控制力。(Cardin et al., 2009, Nature; Sohal et al., 2009, Nature)
 
 **竞争解释：** Veit 等发现特定刺激驱动的视觉皮层 γ 同步可以依赖 SST 中间神经元。故不能把任意 LFP/EEG γ 功率变化视为 PV 活动的“特异性读数”，也不能因人为驱动 PV 引发 γ 就推断自然 γ 只能由 PV 生成。(Veit et al., 2017, Nat Neurosci)
 
@@ -97,17 +97,17 @@ PV 神经元对皮层感觉反应增益有显著影响，但实验测量、刺�
 - Atallah 等双向改变小鼠视觉皮层 PV 细胞活动，发现锥体细胞反应可由含基线、增益和阈值的近似线性变换描述，方向选择等调谐相对较少改变。
 - Wilson 等的实验配置中，PV 激活更多表现为类似“除法增益控制”，而 SST 激活更多表现为“减法”，且其结果依赖实验设计与刺激区间。
 
-因此，“PV 只负责除法，SST 只负责减法”应被视作**特定计算表征的近似**，而非跨实验、跨脑区的生理定律。(Atallah et al., 2012, Neuron) (Wilson et al., 2012, Nature)
+因此，“PV 只负责除法，SST 只负责减法”应被视作**特定计算表征的近似**，而非跨实验、跨脑区的生理定律。(Atallah et al., 2012, Neuron; Wilson et al., 2012, Nature)
 
 ### F. 发育、关键期、PNN 与可塑性
 
-大量皮层 PV 亚型来源于胚胎\*\*内侧神经节隆起（MGE）\*\*相关谱系，但胚胎生成时间、迁移轨迹与成熟状态共同决定最终亚类。PV 蛋白常在出生后逐渐上调，不宜以发育早期 PV 阴性就判断相关细胞尚未产生。(Butt et al., 2005, Neuron) (Moissidis et al., 2025, Cell)
+大量皮层 PV 亚型来源于胚胎\*\*内侧神经节隆起（MGE）\*\*相关谱系，但胚胎生成时间、迁移轨迹与成熟状态共同决定最终亚类。PV 蛋白常在出生后逐渐上调，不宜以发育早期 PV 阴性就判断相关细胞尚未产生。(Butt et al., 2005, Neuron; Moissidis et al., 2025, Cell)
 
-视觉关键期研究显示局部 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 能传递、特定 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_A 受体回路、周胞体抑制输入的经验依赖成熟和 PV 去抑制都可影响眼优势可塑性。但注意**Hensch 1998 年的 GAD65 操作不具有 PV 细胞类型专一性**；Fagiolini 2004 年研究主要从 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_A 受体亚型切入；Kuhlman 2013 年则提供较直接的 PV 微回路因果数据，三者应分别描述。(Hensch et al., 1998, Science) (Fagiolini et al., 2004, Science) (Chattopadhyaya et al., 2004, J Neurosci) (Kuhlman et al., 2013, Nature)
+视觉关键期研究显示局部 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 能传递、特定 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_A 受体回路、周胞体抑制输入的经验依赖成熟和 PV 去抑制都可影响眼优势可塑性。但注意**Hensch 1998 年的 GAD65 操作不具有 PV 细胞类型专一性**；Fagiolini 2004 年研究主要从 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_A 受体亚型切入；Kuhlman 2013 年则提供较直接的 PV 微回路因果数据，三者应分别描述。(Hensch et al., 1998, Science; Fagiolini et al., 2004, Science) (Chattopadhyaya et al., 2004, J Neurosci; Kuhlman et al., 2013, Nature)
 
 围绕许多成熟 PV 细胞的\*\*神经元周围网（perineuronal nets, PNN）\*\*含细胞外基质组分，可能参与稳定局部连接并限制某些可塑性。成年视觉皮层经软骨素酶处理后可部分重新显现眼优势可塑性，但该酶并不只作用于 PV 神经元或所有 PNN 类型，因此“PNN = PV 细胞的唯一制动器”不成立。(Pizzorusso et al., 2002, Science)
 
-在小鼠成人学习研究中，PV 篮状网络的细胞状态与经验依赖结构可塑性有关。近年的 BMP2–SMAD1、VGF 与 PGC-1α 研究分别展示成年稳态补偿与发育成熟的不同分子机制，不能把它们合并为一个对全部 PV 细胞适用的单一调节轴。(Donato et al., 2013, Nature) (Okur et al., 2024, Nature) (Selten et al., 2025, Nature) (Moissidis et al., 2025, Cell)
+在小鼠成人学习研究中，PV 篮状网络的细胞状态与经验依赖结构可塑性有关。近年的 BMP2–SMAD1、VGF 与 PGC-1α 研究分别展示成年稳态补偿与发育成熟的不同分子机制，不能把它们合并为一个对全部 PV 细胞适用的单一调节轴。(Donato et al., 2013, Nature; Okur et al., 2024, Nature) (Selten et al., 2025, Nature; Moissidis et al., 2025, Cell)
 
 ### G. 特定行为任务、长程回路与海马记忆
 
@@ -119,7 +119,7 @@ PV 神经元对皮层感觉反应增益有显著影响，但实验测量、刺�
 
 ### H. 疾病关联与 E/I 稳态
 
-前额叶 PV 相关抑制性通路与精神分裂症认知功能、γ 同步的联系既有尸检转录本证据，也有遗传和动物回路研究支持。然而**尸检表达差异**、**模型中操控 PV 导致行为变化**及**人类疾病的治疗靶点有效性**是不同证据层级，不能连写成单一因果链。(Hashimoto et al., 2003, J Neurosci) (Lewis et al., 2012, Trends Neurosci) (Fazzari et al., 2010, Nature)
+前额叶 PV 相关抑制性通路与精神分裂症认知功能、γ 同步的联系既有尸检转录本证据，也有遗传和动物回路研究支持。然而**尸检表达差异**、**模型中操控 PV 导致行为变化**及**人类疾病的治疗靶点有效性**是不同证据层级，不能连写成单一因果链。(Hashimoto et al., 2003, J Neurosci; Lewis et al., 2012, Trends Neurosci) (Fazzari et al., 2010, Nature)
 
 例如，特定自闭症相关基因突变小鼠中的 PV 免疫反应数量下降，可由 PV 表达变弱而不是神经元消失解释；诊断或神经病理推断必须结合更稳定的谱系标记和细胞计数。(Filice et al., 2016, Mol Brain)
 
@@ -131,51 +131,51 @@ PV 神经元对皮层感觉反应增益有显著影响，但实验测量、刺�
 
 ### 证据链 1：细胞辨认与分类的一致性
 
-早期通过形态重建、免疫组化和细胞内记录，识别快放电篮状/[[TBF-BS/ZH/02_研究对象与尺度轴/细胞类型/吊灯细胞|吊灯细胞]]。后续谱系追踪、转录组、跨区域单细胞研究与 Patch-seq 从不同测量层面重复支持“PV 是一个异质类别”，但**它们检验的是相近分类问题，不是同一套实验的直接重复**。(Kawaguchi & Kubota, 1997, Cereb Cortex) (Butt et al., 2005, Neuron) (Tasic et al., 2016, Nat Neurosci) (Tasic et al., 2018, Nature) (Gouwens et al., 2020, Cell)
+早期通过形态重建、免疫组化和细胞内记录，识别快放电篮状/[[TBF-BS/ZH/02_研究对象与尺度轴/细胞类型/吊灯细胞|吊灯细胞]]。后续谱系追踪、转录组、跨区域单细胞研究与 Patch-seq 从不同测量层面重复支持“PV 是一个异质类别”，但**它们检验的是相近分类问题，不是同一套实验的直接重复**。(Kawaguchi & Kubota, 1997, Cereb Cortex; Butt et al., 2005, Neuron) (Tasic et al., 2016, Nat Neurosci; Tasic et al., 2018, Nature) (Gouwens et al., 2020, Cell)
 
-跨物种研究提供人鼠及狨猴的形态/转录/发育比较，但还不能消除成人活体人类 PV 亚型的识别和长期记录限制。(Hodge et al., 2019, Nature) (Hosseini Fin et al., 2025, Development)
+跨物种研究提供人鼠及狨猴的形态/转录/发育比较，但还不能消除成人活体人类 PV 亚型的识别和长期记录限制。(Hodge et al., 2019, Nature; Hosseini Fin et al., 2025, Development)
 
 ### 证据链 2：γ 振荡的“支持—限制”配对
 
-海马脑片配对记录支持快速抑制突触是产生 γ 同步的可行机制；2009 年彼此独立的光遗传因果研究在活体层面表明 PV 回路可控制 γ 相关节律。后续 SST 研究则给出依赖刺激条件的其他发生机制。因此综合证据支持 **“PV 可参与/调控 γ”**，而不支持 **“任何 γ 都需要 PV 单独驱动”**。(Bartos et al., 2002, Proc Natl Acad Sci USA) (Cardin et al., 2009, Nature) (Sohal et al., 2009, Nature) (Veit et al., 2017, Nat Neurosci)
+海马脑片配对记录支持快速抑制突触是产生 γ 同步的可行机制；2009 年彼此独立的光遗传因果研究在活体层面表明 PV 回路可控制 γ 相关节律。后续 SST 研究则给出依赖刺激条件的其他发生机制。因此综合证据支持 **“PV 可参与/调控 γ”**，而不支持 **“任何 γ 都需要 PV 单独驱动”**。(Bartos et al., 2002, Proc Natl Acad Sci USA; Cardin et al., 2009, Nature) (Sohal et al., 2009, Nature; Veit et al., 2017, Nat Neurosci)
 
 ### 证据链 3：增益运算与靶细胞依赖
 
-V1 光遗传实验的一致点是 PV 操作能够改变感觉响应；对具体拟合结果——减法、除法、阈值或混合变换——则需要保留刺激集、统计模型与操作幅度，不能把模型标签当作细胞固有性质。(Atallah et al., 2012, Neuron) (Wilson et al., 2012, Nature)
+V1 光遗传实验的一致点是 PV 操作能够改变感觉响应；对具体拟合结果——减法、除法、阈值或混合变换——则需要保留刺激集、统计模型与操作幅度，不能把模型标签当作细胞固有性质。(Atallah et al., 2012, Neuron; Wilson et al., 2012, Nature)
 
 ### 证据链 4：发育可塑性的多种因果层级
 
-[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 代谢酶突变、[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_A 亚型操作、周胞体抑制解剖观察、PV 特异抑制操控和成年 PNN 酶处理都支持抑制微回路与可塑性有关；它们的“对象专一性”并不相同。新近的 PGC-1α 发育机制以及 VGF、BMP–SMAD1 成年状态机制为不同时间尺度补上分子层面，但目前缺乏统一的跨物种完全同协议复核。(Hensch et al., 1998, Science) (Fagiolini et al., 2004, Science) (Kuhlman et al., 2013, Nature) (Pizzorusso et al., 2002, Science) (Moissidis et al., 2025, Cell) (Selten et al., 2025, Nature) (Okur et al., 2024, Nature)
+[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 代谢酶突变、[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]]\_A 亚型操作、周胞体抑制解剖观察、PV 特异抑制操控和成年 PNN 酶处理都支持抑制微回路与可塑性有关；它们的“对象专一性”并不相同。新近的 PGC-1α 发育机制以及 VGF、BMP–SMAD1 成年状态机制为不同时间尺度补上分子层面，但目前缺乏统一的跨物种完全同协议复核。(Hensch et al., 1998, Science; Fagiolini et al., 2004, Science) (Kuhlman et al., 2013, Nature; Pizzorusso et al., 2002, Science) (Moissidis et al., 2025, Cell; Selten et al., 2025, Nature) (Okur et al., 2024, Nature)
 
 ### 证据链 5：疾病与细胞数量的相反解释
 
-人类尸检研究发现 PV/[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 合成相关表达变化，但无法从转录信号降低直接推断细胞丢失。特定 ASD 小鼠模型证明了“标记降低但细胞未减少”这一重要替代解释。两者可以同时成立而不相互否定，因为疾病、物种和测量指标不同。(Hashimoto et al., 2003, J Neurosci) (Filice et al., 2016, Mol Brain) (Lewis et al., 2012, Trends Neurosci)
+人类尸检研究发现 PV/[[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 合成相关表达变化，但无法从转录信号降低直接推断细胞丢失。特定 ASD 小鼠模型证明了“标记降低但细胞未减少”这一重要替代解释。两者可以同时成立而不相互否定，因为疾病、物种和测量指标不同。(Hashimoto et al., 2003, J Neurosci; Filice et al., 2016, Mol Brain) (Lewis et al., 2012, Trends Neurosci)
 
 ### 证据链 6：PV 神经元不止一种投射与脑区状态
 
-胼胝体 PV 长程抑制、基底前脑 PV 投射和 CA1 记忆任务电压成像在不同脑区和方法下扩展了 PV 类群的功能边界；2025 年阿片敏感性的人类/灵长类/啮齿类比较说明脑区特异性可以跨物种保留。这些均非对经典局部篮状细胞工作的否定，也不是同协议重复。(Cho et al., 2023, Nature) (Hegedüs et al., 2024, Nat Commun) (Taxidis et al., 2025, Nat Neurosci) (Caccavano et al., 2025, Neuron)
+胼胝体 PV 长程抑制、基底前脑 PV 投射和 CA1 记忆任务电压成像在不同脑区和方法下扩展了 PV 类群的功能边界；2025 年阿片敏感性的人类/灵长类/啮齿类比较说明脑区特异性可以跨物种保留。这些均非对经典局部篮状细胞工作的否定，也不是同协议重复。(Cho et al., 2023, Nature; Hegedüs et al., 2024, Nat Commun) (Taxidis et al., 2025, Nat Neurosci; Caccavano et al., 2025, Neuron)
 
 **可重复性审查结论：** 以上是原始研究、多方法交叉证据、反例和领域综述的证据矩阵；**不是**对全部研究的系统评价、预注册复现或效应量荟萃分析。没有核算实验层面的复现成功率，也不宣称逐一审计了所有数据及分析代码。
 
 ## 当前较稳定的认识
 
-1. **新皮层/海马有一类常见的 PV⁺ [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 能神经元，典型亚型具快放电和较快抑制性突触特性。** 其亚型身份须结合分子、形态、膜电性和连接，而不能只凭某一种标记。(Kawaguchi & Kubota, 1997, Cereb Cortex) (Hu et al., 2014, Science) (Gouwens et al., 2020, Cell)
-2. **典型篮状与吊灯细胞具有不同的轴突靶区，PV 群体也包含显著区域和投射异质性。** 不能将其视作一种统一的周胞体抑制器。(Tremblay et al., 2016, Neuron) (Cho et al., 2023, Nature) (Hegedüs et al., 2024, Nat Commun)
-3. **PV 回路可在特定条件下因果性调节 γ 节律与感觉编码增益。** 但不同振荡机制共存、计算运算形式与任务和刺激有关。(Cardin et al., 2009, Nature) (Sohal et al., 2009, Nature) (Veit et al., 2017, Nat Neurosci) (Atallah et al., 2012, Neuron)
-4. **PV 微回路与发育关键期、经验依赖及成年稳态可塑性有关。** 研究支持多条不相同的分子/回路路径，而非一把适用于所有年龄与脑区的开关。(Kuhlman et al., 2013, Nature) (Moissidis et al., 2025, Cell) (Selten et al., 2025, Nature)
-5. **PV 表达下降、PV 阳性细胞数量下降与细胞死亡并不是同一命题。** 疾病研究必须将标记表达、细胞谱系和存活数量分别测量。(Hashimoto et al., 2003, J Neurosci) (Filice et al., 2016, Mol Brain)
+1. **新皮层/海马有一类常见的 PV⁺ [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 能神经元，典型亚型具快放电和较快抑制性突触特性。** 其亚型身份须结合分子、形态、膜电性和连接，而不能只凭某一种标记。(Kawaguchi & Kubota, 1997, Cereb Cortex; Hu et al., 2014, Science) (Gouwens et al., 2020, Cell)
+2. **典型篮状与吊灯细胞具有不同的轴突靶区，PV 群体也包含显著区域和投射异质性。** 不能将其视作一种统一的周胞体抑制器。(Tremblay et al., 2016, Neuron; Cho et al., 2023, Nature) (Hegedüs et al., 2024, Nat Commun)
+3. **PV 回路可在特定条件下因果性调节 γ 节律与感觉编码增益。** 但不同振荡机制共存、计算运算形式与任务和刺激有关。(Cardin et al., 2009, Nature; Sohal et al., 2009, Nature) (Veit et al., 2017, Nat Neurosci; Atallah et al., 2012, Neuron)
+4. **PV 微回路与发育关键期、经验依赖及成年稳态可塑性有关。** 研究支持多条不相同的分子/回路路径，而非一把适用于所有年龄与脑区的开关。(Kuhlman et al., 2013, Nature; Moissidis et al., 2025, Cell) (Selten et al., 2025, Nature)
+5. **PV 表达下降、PV 阳性细胞数量下降与细胞死亡并不是同一命题。** 疾病研究必须将标记表达、细胞谱系和存活数量分别测量。(Hashimoto et al., 2003, J Neurosci; Filice et al., 2016, Mol Brain)
 
 ## 争议与推断边界
 
-- **身份判定：** PV 免疫染色、Pvalb-Cre 可及性、PVALB mRNA 表达和快放电表型不是四个可交换的标准；Cre 报告基因可保留历史表达信息。不同发育阶段、脑区与疾病条件下均需核对目标特异性。(Tasic et al., 2016, Nat Neurosci) (Moissidis et al., 2025, Cell) (Filice et al., 2016, Mol Brain)
-- **吊灯细胞作用：** 局部 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 去极化不自动证明网络上促兴奋；应看实际脉冲输出、记录液 Cl⁻、发育状态与轴突初段转运体条件。(Szabadics et al., 2006, Science) (Woodruff et al., 2010, Front Neurosci)
-- **γ 的反推问题：** 光遗传驱动产生 γ 支持“足够性”或操控下因果调节，不证明所有自发/感觉诱发 γ 对 PV 具有统一的必要性；SST 网络有竞争性路径。(Cardin et al., 2009, Nature) (Sohal et al., 2009, Nature) (Veit et al., 2017, Nat Neurosci)
-- **感觉响应模型的普适性：** “PV 产生除法归一化”并非恒等式；对刺激强度、神经元层级、局部网络和拟合区间敏感。(Atallah et al., 2012, Neuron) (Wilson et al., 2012, Nature)
-- **关键期和 PNN：** 增加或减少 PV 抑制可能在不同发育时间窗和经验背景下产生相反的可塑性结果；PNN 降解不是 PV 细胞特异操作。(Hensch et al., 1998, Science) (Kuhlman et al., 2013, Nature) (Pizzorusso et al., 2002, Science)
-- **E/I 比率：** “兴奋—抑制平衡”并非一个可在各实验中随意比较的单一数值：应注明测量的是突触电流、活动统计、放电率、连接数还是行为，避免凭 PV 标记下调宣称整个脑网络失衡。(Okur et al., 2024, Nature) (Lewis et al., 2012, Trends Neurosci)
-- **精神疾病因果：** 精神分裂症尸检 PV/GAD67 异常、ASD 小鼠 PV 表达降低、ErbB4 与小鼠抑制回路发育之间证据方向不等；没有证据表明“普遍提高 PV 神经元放电即可治愈特定疾病”。(Hashimoto et al., 2003, J Neurosci) (Filice et al., 2016, Mol Brain) (Fazzari et al., 2010, Nature)
-- **跨脑区/跨物种：** 狨猴前额叶发育、人鼠分子同源与跨物种药理敏感性比较显示“相关但不等同”；脑片/人类术中切除组织无法独立证明活体人类认知因果。(Hodge et al., 2019, Nature) (Hosseini Fin et al., 2025, Development) (Caccavano et al., 2025, Neuron)
-- **2025 年研究新近性：** PGC-1α、VGF、CA1 电压成像等近期原始结果提供新机制，并不代表已经经过多年跨实验室、跨物种广泛重复。(Moissidis et al., 2025, Cell) (Selten et al., 2025, Nature) (Taxidis et al., 2025, Nat Neurosci)
+- **身份判定：** PV 免疫染色、Pvalb-Cre 可及性、PVALB mRNA 表达和快放电表型不是四个可交换的标准；Cre 报告基因可保留历史表达信息。不同发育阶段、脑区与疾病条件下均需核对目标特异性。(Tasic et al., 2016, Nat Neurosci; Moissidis et al., 2025, Cell) (Filice et al., 2016, Mol Brain)
+- **吊灯细胞作用：** 局部 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA|GABA]] 去极化不自动证明网络上促兴奋；应看实际脉冲输出、记录液 Cl⁻、发育状态与轴突初段转运体条件。(Szabadics et al., 2006, Science; Woodruff et al., 2010, Front Neurosci)
+- **γ 的反推问题：** 光遗传驱动产生 γ 支持“足够性”或操控下因果调节，不证明所有自发/感觉诱发 γ 对 PV 具有统一的必要性；SST 网络有竞争性路径。(Cardin et al., 2009, Nature; Sohal et al., 2009, Nature) (Veit et al., 2017, Nat Neurosci)
+- **感觉响应模型的普适性：** “PV 产生除法归一化”并非恒等式；对刺激强度、神经元层级、局部网络和拟合区间敏感。(Atallah et al., 2012, Neuron; Wilson et al., 2012, Nature)
+- **关键期和 PNN：** 增加或减少 PV 抑制可能在不同发育时间窗和经验背景下产生相反的可塑性结果；PNN 降解不是 PV 细胞特异操作。(Hensch et al., 1998, Science; Kuhlman et al., 2013, Nature) (Pizzorusso et al., 2002, Science)
+- **E/I 比率：** “兴奋—抑制平衡”并非一个可在各实验中随意比较的单一数值：应注明测量的是突触电流、活动统计、放电率、连接数还是行为，避免凭 PV 标记下调宣称整个脑网络失衡。(Okur et al., 2024, Nature; Lewis et al., 2012, Trends Neurosci)
+- **精神疾病因果：** 精神分裂症尸检 PV/GAD67 异常、ASD 小鼠 PV 表达降低、ErbB4 与小鼠抑制回路发育之间证据方向不等；没有证据表明“普遍提高 PV 神经元放电即可治愈特定疾病”。(Hashimoto et al., 2003, J Neurosci; Filice et al., 2016, Mol Brain) (Fazzari et al., 2010, Nature)
+- **跨脑区/跨物种：** 狨猴前额叶发育、人鼠分子同源与跨物种药理敏感性比较显示“相关但不等同”；脑片/人类术中切除组织无法独立证明活体人类认知因果。(Hodge et al., 2019, Nature; Hosseini Fin et al., 2025, Development) (Caccavano et al., 2025, Neuron)
+- **2025 年研究新近性：** PGC-1α、VGF、CA1 电压成像等近期原始结果提供新机制，并不代表已经经过多年跨实验室、跨物种广泛重复。(Moissidis et al., 2025, Cell; Selten et al., 2025, Nature) (Taxidis et al., 2025, Nat Neurosci)
 
 ## 相关节点
 
@@ -189,7 +189,7 @@ V1 光遗传实验的一致点是 PV 操作能够改变感觉响应；对具体�
 
 > 正文采用 `(作者 et al., 年份, 期刊简称)` 格式；下表“主要支持与限制”用于研究者快速判断**这篇研究究竟证明了什么、没有证明什么**。综述、原始研究和模型/跨方法证据严格分开。
 
-| 正文引用 | 作者、年份与论文题名 | 期刊卷页/文章号 | DOI／永久链接 | 资料性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Kawaguchi & Kubota, 1997, Cereb Cortex) | Kawaguchi, Y. & Kubota, Y. (1997) — _GABAergic cell subtypes and their synaptic connections in rat frontal cortex_ | Cereb Cortex 7: 476–486 | [10.1093/cercor/7.6.476](https://doi.org/10.1093/cercor/7.6.476) | 原始研究｜形态、放电与免疫组化 | 大鼠额叶脑片识别 PV 快放电篮状/[[TBF-BS/ZH/02_研究对象与尺度轴/细胞类型/吊灯细胞\|吊灯细胞]]；不覆盖全部物种与脑区。 |
 | (Rudy et al., 2011, Dev Neurobiol) | Rudy, B. et al. (2011) — _Three groups of interneurons account for nearly 100% of neocortical GABAergic neurons_ | Dev Neurobiol 71: 45–61 | [10.1002/dneu.20853](https://doi.org/10.1002/dneu.20853) | 分类综述｜研究性整合 | PV、SST、5HT3aR 三大皮层 [[TBF-BS/ZH/02_研究对象与尺度轴/分子与递质/GABA\|GABA]] 类群的分类框架；主要基于特定啮齿动物皮层。 |

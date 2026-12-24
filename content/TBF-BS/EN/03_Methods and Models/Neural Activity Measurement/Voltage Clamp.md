@@ -237,11 +237,11 @@ Circuit modeling and experiments on oocyte TEVC showed that large currents and f
 - **Related research objects:** AMPA receptor, NMDA receptor, [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA|GABA]]\_A receptor, voltage-gated sodium channel, voltage-gated potassium channel, M current, synaptic plasticity.
 - **Cross-scale methods:** functional MRI, calcium imaging, voltage imaging, morphological reconstruction, computational neuron models.
 
-## References
+## 关键文献与资料
 
 **Formatting note:** The main text uses the author–year–journal-abbreviation format; different papers by the same author group in the same year and journal are disambiguated with `a / b / c` or `a / b` after the year. Books use the publisher's name. The table's "Source Type" distinguishes original research, method validation, computational simulation, methodological reviews/guidelines, and historical bibliography; "Main Support and Limitations" specifically flags conclusions that cannot be extrapolated.
 
-| In-text Citation | Authors, Year, and Paper/Book Title | Journal Information | DOI/Permanent Link | Source Type | Main Support and Limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Cole, 1949, Arch Sci Physiol) | Cole KS. (1949). Dynamic electrical characteristics of the squid axon membrane. | Arch Sci Physiol 3:253–258 | [Original/Entry](https://history.archives.mbl.edu/node/70122) | Library bibliographic verification of a historical original paper | Confirms early voltage-clamp results and bibliographic information; the link is a bibliographic note from an institutional archive, the full text was not read directly, and no DOI was fabricated. |
 | (Marmont, 1949, J Cell Comp Physiol) | Marmont G. (1949). Studies on the axon membrane; a new method. | J Cell Comp Physiol 34(3):351–382 | [Original/Entry](https://doi.org/10.1002/jcp.1030340303) | Classic original methods paper | Technical starting point for early axon potential control; should not be taken as sufficient guarantee of space clamping in modern complex neurons. |

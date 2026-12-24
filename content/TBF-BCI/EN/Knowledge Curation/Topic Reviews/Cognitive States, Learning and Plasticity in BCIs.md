@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Cognitive States, Learning and Plasticity in BCIs
-description: A scientific-foundations topic in BCIs organized around cognitive states, neuroplasticity, practice and feedback, and human–machine co-adaptation.
-created: 2026-12-19T06:26:15.933Z
+type: topic_review
+title: "Cognitive States, Learning and Plasticity in BCIs"
+description: "A scientific-foundations topic in BCIs organized around cognitive states, neuroplasticity, practice and feedback, and human–machine co-adaptation."
+aliases: []
+review_status: draft
+agent: GPT-6.2
 ---
 
 # Cognitive States, Learning and Plasticity in BCIs
@@ -97,6 +100,6 @@ The following dependencies come from the Master Blueprint and belong to candidat
 
 Further reading directions: R-03 neural representational foundations of movement, speech, and sensation; R-13 S6 review of closed-loop feedback, learning, and adaptation; R-29 passive BCI, cognitive-state monitoring, and consciousness assessment; D-14 comparison of individual calibration, transfer learning, and online adaptation. Formal wikilinks will be established after the review status of the nodes and curation notes has been verified.
 
-## References
+## 关键文献与资料
 
 Editorial basis: R-04 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_, the _Three-Stage Knowledge Organization Principles v1.0_, the _Topic Review Template v0.1_, and the _Knowledge Curation Agent Prompt v1.0_. The documents above are used to determine scope and production specifications, not as scientific evidence. At present no verifiable original scientific sources have been obtained, so scientific citations and a reference list are not generated for now.

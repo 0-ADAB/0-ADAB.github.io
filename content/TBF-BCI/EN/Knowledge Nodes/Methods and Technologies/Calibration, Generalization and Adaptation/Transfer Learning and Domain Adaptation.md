@@ -376,9 +376,9 @@ The study constructs examples where invariant features and low source error unde
 
 The theoretical formulas in this node are standard statements of the corresponding literature or explicitly marked generic models, not line-by-line reproductions of specific algorithms. Current evidence is mainly EEG studies and machine-learning theory, with no systematic ranking of new deep models; some papers had only abstracts or text excerpts verified, and no data/code reproduction or comprehensive collection of all negative results was performed; the review status remains `draft`.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitation |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Wu et al., 2022, IEEE Trans Cogn Dev Syst | Wu D, Xu Y, Lu BL. Transfer Learning for EEG-Based Brain–Computer Interfaces: A Review of Progress Made Since 2016. | 14(1):4–19 | https://doi.org/10.1109/TCDS.2020.3007453 ; https://arxiv.org/abs/2004.06286 | Review | Formal record and preprint abstract: multi-paradigm, cross-subject/device/task taxonomy. |
 | Zhao et al., 2019, ICML | Zhao H, Tachet des Combes R, Zhang K, Gordon G. On Learning Invariant Representations for Domain Adaptation. | PMLR 97:7523–7532 | https://proceedings.mlr.press/v97/zhao19a.html | Theory and experiments | Conference abstract: conditional-shift counterexample and invariance tradeoff; not BCI validation. |

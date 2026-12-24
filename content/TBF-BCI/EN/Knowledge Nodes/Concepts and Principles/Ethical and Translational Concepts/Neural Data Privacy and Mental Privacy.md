@@ -1,5 +1,8 @@
 ---
 publish: true
+type: concept
+title: "Neural Data Privacy and Mental Privacy"
+description: "Neural data privacy governs the rules for the collection, inference, storage, and sharing of neural signals; mental privacy concerns the protection of thoughts, emotions, and intentions from unauthorized reading or inference by others. The two lie at the data layer and the psychological layer, respectively, yet are often conflated. China's Ethical Guidelines for Brain–Computer Interface Research require full-process protection of neural data and compliance with the Personal Information Protection Law and the Data Security Law; internationally, UNESCO adopted the first global ethical framework for neurotechnology in 2025, Chile amended its constitution in 2021 to protect 'brain activity and its information' and issued its first ruling on neural data in 2023, and Colorado and California in the United States successively brought neural data under privacy law."
 aliases:
   - Neural Data Privacy
   - Mental Privacy
@@ -8,9 +11,8 @@ aliases:
   - mental privacy
   - neurodata
   - neurorights
-title: Neural Data Privacy and Mental Privacy
-description: Neural data privacy governs the rules for the collection, inference, storage, and sharing of neural signals; mental privacy concerns the protection of thoughts, emotions, and intentions from unauthorized reading or inference by others. The two lie at the data layer and the psychological layer, respectively, yet are often conflated. China's Ethical Guidelines for Brain–Computer Interface Research require full-process protection of neural data and compliance with the Personal Information Protection Law and the Data Security Law; internationally, UNESCO adopted the first global ethical framework for neurotechnology in 2025, Chile amended its constitution in 2021 to protect 'brain activity and its information' and issued its first ruling on neural data in 2023, and Colorado and California in the United States successively brought neural data under privacy law.
-created: 2026-12-18T17:41:13.304Z
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Neural Data Privacy and Mental Privacy
@@ -137,9 +139,9 @@ On 11 November 2025, at its 43rd General Conference, UNESCO adopted the Recommen
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Basic Concepts of Clinical Trials and Post-Market Surveillance|Basic Concepts of Clinical Trials and Post-Market Surveillance]] — the boundary between research data and real-world post-market data
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Total Lifecycle Cost and Payment Accessibility|Total Lifecycle Cost and Payment Accessibility]] — how privacy compliance costs enter total lifecycle costs
 
-## References
+## 关键文献与资料
 
-| Citation in body | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 |---|---|---|---|---|---|
 | \[S1] | AI Ethics Subcommittee of the National Science and Technology Ethics Committee, 2023, _Ethical Guidelines for Brain–Computer Interface Research_ | Published on the MOST official website 2024-02-02 (full text also available via Shanghai Jiao Tong University IRB reprint) | https://most.gov.cn/kjbgz/202402/t20240202\_189582.html | National ethics guidance (advisory) | Supports full-process protection of neural data and ethics review requirements; not binding regulation |
 | \[S2] | UNESCO, 2025, _Recommendation on the Ethics of Neurotechnology_ | Adopted at the 43rd General Conference, 2025-11-11 | https://www.unesco.org/en/legal-affairs/recommendation-ethics-neurotechnology | International soft law | Supports the definition of neural data and full-lifecycle governance; not binding |

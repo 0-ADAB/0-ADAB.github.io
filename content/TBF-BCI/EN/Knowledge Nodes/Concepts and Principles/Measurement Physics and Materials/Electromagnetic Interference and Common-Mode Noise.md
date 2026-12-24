@@ -133,9 +133,9 @@ At the EMC-standards level, this library has verified only the bibliographic rec
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Electrode Impedance|Electrode Impedance]]: interface-side parameters by which imbalance in the two interface impedances converts common mode into differential mode, and the conventions and controversies surrounding their specification.
 - Nodes to be built (currently only skeletons in this library, so links are not yet created): EMC and electrical safety testing; neural-recording reference and grounding strategies.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author(s)/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Huhta & Webster, 1973, IEEE Trans Biomed Eng) | Huhta JC, Webster JG. 60-Hz Interference in Electrocardiography | IEEE Transactions on Biomedical Engineering, 1973, BME-20(2): 91-101 | https://doi.org/10.1109/TBME.1973.324169 | Primary methodological research (journal) | Title and publication information only (Crossref record verified volume, issue, pages, and DOI); full text not read. Supports the provenance statement that the coupling pathways of power-line interference and grounding and isolation countermeasures are classic topics in biopotential recording; this page cites no numerical values or circuit parameters from it. |
 | (Metting van Rijn et al., 1990, Med Biol Eng Comput) | Metting van Rijn AC, Peper A, Grimbergen CA. High-quality recording of bioelectric events. Part 1. Interference reduction, theory and practice | Medical & Biological Engineering & Computing, 1990, 28(5): 389-397 | https://doi.org/10.1007/BF02441961 | Methodological review (journal) | Abstract-level verification (PubMed abstract read): supports "failure to consider the measurement context as a whole can severely degrade even a high-quality amplifier's performance" and "guarding and driven-right-leg are among the most important interference-suppression techniques." The abstract contains no specific suppression factors; the derivations and parameters in the full text were not verified for this page. |

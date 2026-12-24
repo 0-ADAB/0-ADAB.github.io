@@ -1,5 +1,8 @@
 ---
 publish: true
+type: concept
+title: "Total Lifecycle Cost and Payment Accessibility"
+description: "Total lifecycle cost (life cycle costing) converts all costs of a device—from acquisition and implantation through operation and maintenance to replacement and disposal—into comparable amounts over time; payment accessibility refers to whether these costs can actually be borne by health insurance, commercial insurance, or patients' families. China has established price items for invasive implantation/removal and non-invasive adaptation of brain–computer interfaces and has formed provincial guidance prices, but price items do not equal reimbursement coverage. The world's first invasive brain–computer interface device was approved for marketing in March 2026; its retail price and payment arrangements remain to be seen."
 aliases:
   - Total Lifecycle Cost
   - Whole-Life Cost
@@ -8,9 +11,8 @@ aliases:
   - life cycle costing
   - LCC
   - affordability
-title: Total Lifecycle Cost and Payment Accessibility
-description: Total lifecycle cost (life cycle costing) converts all costs of a device—from acquisition and implantation through operation and maintenance to replacement and disposal—into comparable amounts over time; payment accessibility refers to whether these costs can actually be borne by health insurance, commercial insurance, or patients' families. China has established price items for invasive implantation/removal and non-invasive adaptation of brain–computer interfaces and has formed provincial guidance prices, but price items do not equal reimbursement coverage. The world's first invasive brain–computer interface device was approved for marketing in March 2026; its retail price and payment arrangements remain to be seen.
-created: 2026-12-18T17:28:03.914Z
+review_status: needs_review
+agent: DeepSeek-V4.1-Flash
 ---
 
 # Total Lifecycle Cost and Payment Accessibility
@@ -145,9 +147,9 @@ Supplementary note: This search combined "brain-computer interface" with cost/ec
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Equity and Accessibility in Neurotechnology|Equity and Accessibility in Neurotechnology]] — how payment thresholds translate into inequities across populations
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Informed Consent and Decision-Making Capacity|Informed Consent and Decision-Making Capacity]] — consent issues after patients know full lifecycle costs and payment uncertainties
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/permanent link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 |---|---|---|---|---|---|
 | \[S1] | IEC, 2017, "Dependability management — Part 3-3: Application guide — Life cycle costing" | International Electrotechnical Commission standard IEC 60300-3-3:2017 (3rd edition) | https://webstore.iec.ch/en/publication/31206 | International standard | Supports the LCC definition and cost classification framework; general methodology, without addressing healthcare payment |
 | \[S2] | National Healthcare Security Administration, 2025, release information on the "Guideline for Establishing Medical Service Price Items for Nervous System Services (Trial)" | National Healthcare Security Administration website, 2025-03-12 | https://www.nhsa.gov.cn/art/2025/3/12/art\_14\_15948.html | Government document / policy interpretation | Supports the three BCI price items; does not constitute a basis for health insurance reimbursement |

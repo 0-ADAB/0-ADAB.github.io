@@ -1,11 +1,13 @@
 ---
 publish: true
-aliases:
-  - Language model-assisted neural speech decoding
-  - Language Model-Assisted Speech Decoding
+type: method
 title: Language Model-Assisted Neural Speech Decoding
 description: Using language sequence priors and search constraints to assist the recognition, ranking, and text output of neural speech candidates.
-created: 2026-12-19T06:26:15.037Z
+aliases:
+- Language model-assisted neural speech decoding
+- Language Model-Assisted Speech Decoding
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Language Model-Assisted Neural Speech Decoding
@@ -244,9 +246,9 @@ Moses et al.'s word-level classification scheme and this phoneme-sequence scheme
 
 The first two items follow from joint scoring and lexicon constraints; the last three are quality-control recommendations arising from the task conditions of clinical studies (Hannun, 2017, Distill; Willett et al., 2023, Nature; Card et al., 2024, N Engl J Med). The existing representative single cases cannot establish general effectiveness across different diseases, languages, or user groups.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors / institution, year and title | Journal / publication information | DOI / stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Moses et al., 2021, N Engl J Med) | David A. Moses et al. Neuroprosthesis for Decoding Speech in a Paralyzed Person with Anarthria | N Engl J Med 385:217–227 | [DOI](https://doi.org/10.1056/NEJMoa2027540) | Original human study | Modeling, Sentence Decoding, Fig. 2; with/without-LM comparison, 50-word single case. |
 | (Hannun, 2017, Distill) | Awni Hannun. Sequence Modeling With CTC | Distill, 2017 | [DOI](https://doi.org/10.23915/distill.00008) | Technical tutorial | Prefix search, LM weight, length reward; not evidence of BCI efficacy. |

@@ -1,16 +1,18 @@
 ---
 publish: true
-aliases:
-  - Intravascular neural electrical signal
-  - Endovascular neural electrical signal
-  - Endovascular EEG
-  - eEEG
-  - evEEG
-  - Vascular electrocorticography
-  - vECoG
+type: signal
 title: Endovascular Neural Electrical Recordings
 description: Explains volume conduction, effective bandwidth, vascular interfaces, and ECG contamination of neural potentials inside blood vessels, together with the boundaries of long-term validation for movement-related digital selection in humans.
-created: 2026-12-18T18:05:55.402Z
+aliases:
+- Intravascular neural electrical signal
+- Endovascular neural electrical signal
+- Endovascular EEG
+- eEEG
+- evEEG
+- Vascular electrocorticography
+- vECoG
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Endovascular Neural Electrical Recordings
@@ -219,9 +221,9 @@ Endovascular electrodes can also be used to study evoked responses and task-rela
 
 (Buzsáki et al., 2012, Nat Rev Neurosci; Opie et al., 2018, Sci Rep; Mitchell et al., 2023, JAMA Neurol; Li et al., 2023, J Neurosurg; Feldman et al., 2026, Adv Sci)
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/Institutions, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Buzsáki et al., 2012, Nat Rev Neurosci | Buzsáki, Anastassiou, Koch (2012). The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes. | Nat Rev Neurosci 13:407–420 | https://doi.org/10.1038/nrn3241 | Review | Publisher abstract and indexed main-text excerpts (current sources, recording forms, and locality); full text not reviewed page by page. |
 | Thielen et al., 2023, J Neural Eng | Thielen et al. (2023). Making a case for endovascular approaches for neural recording and stimulation. | J Neural Eng 20:011001 | https://doi.org/10.1088/1741-2552/acb086 | Review | PubMed abstract, indexed PMC main text, and institutional publication record; history of endovascular recording, interfaces, and translation conditions. |

@@ -1,12 +1,14 @@
 ---
 publish: true
-aliases:
-  - Functional near-infrared spectroscopy
-  - fNIRS
-  - Functional NIRS
+type: method
 title: Functional Near-Infrared Spectroscopy (fNIRS)
 description: Estimates brain-function-related hemodynamic changes from near-infrared light propagation in tissue and differential hemoglobin absorption, supporting non-invasive brain-function measurement and decoding.
-created: 2026-12-19T06:26:15.111Z
+aliases:
+- Functional near-infrared spectroscopy
+- fNIRS
+- Functional NIRS
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Functional Near-Infrared Spectroscopy (fNIRS)
@@ -212,9 +214,9 @@ To be supplemented: independent validation of age- and wavelength-related empiri
 
 Electrode localization and image registration (conceptually related to spatial registration, but optical probes and electrodes have different geometries); EEG source localization (fusion of optical and electrophysiological data requires separate observation models for each). Archive names are unconfirmed, so no wikilinks are generated.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Scholkmann et al., 2014, Neuroimage) | Scholkmann F et al. A review on continuous wave functional near-infrared spectroscopy and imaging instrumentation and methodology | 85 Pt 1:6–27 | <https://pubmed.ncbi.nlm.nih.gov/23684868/> | Methodological review | Abstract and publisher-accessible content; instrumentation and CW measurement framework; full text not verified formula by formula |
 | (Yücel et al., 2021, Neurophotonics) | Yücel MA et al. Best practices for fNIRS publications | 8:012101 | <https://doi.org/10.1117/1.NPh.8.1.012101> | Society reporting recommendations | Full text §§3.3–3.5, BCI analysis recommendations; not a mandatory standard, errata not checked item by item |

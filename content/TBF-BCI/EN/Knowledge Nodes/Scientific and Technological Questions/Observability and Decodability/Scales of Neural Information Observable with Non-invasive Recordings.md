@@ -323,11 +323,11 @@ The following matters directly related to this question are not yet sufficiently
 
 The above is not a claim that the field lacks research on these topics. The specific performance of novel magnetic sensors, high-density optical tomography, functional ultrasound, and experimental direct neural current imaging has not been systematically verified in this node, so no judgment is made that they cannot obtain finer-scale information.
 
-## References
+## 关键文献与资料
 
 Verification date: 2026-12-07. The table distinguishes accessed full-text-relevant sections, official abstracts, and searchable body excerpts. Literature for which full text was not obtained is used only for statements supported by the content actually retrieved.
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Buzsáki et al., 2012, Nat Rev Neurosci) | Buzsáki G, Anastassiou CA, Koch C. (2012). The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes. | Nature Reviews Neuroscience, 13, 407–420. | [DOI](https://doi.org/10.1038/nrn3241)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/22595786/)；[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4907333/) | Biophysics review | Official abstract and searchable publisher/PMC excerpts: transmembrane current sources of extracellular fields and multiple contributions; full-text page revisit restricted. |
 | (He et al., 2018, Annu Rev Biomed Eng) | He B, Sohrabpour A, Brown E, Liu Z. (2018). Electrophysiological Source Imaging: A Noninvasive Window to Brain Dynamics. | Annual Review of Biomedical Engineering, 20, 171–196. | [DOI](https://doi.org/10.1146/annurev-bioeng-062117-120853)；[PMC Full Text](https://pmc.ncbi.nlm.nih.gov/articles/PMC7941524/) | Methodology and neurophysiology review | Verified PMC author manuscript abstract, Introduction, Source Imaging Concepts, and related content: population electrical activity, spatiotemporal scales, forward/inverse problems, and source imaging; does not provide uniform device resolution. |

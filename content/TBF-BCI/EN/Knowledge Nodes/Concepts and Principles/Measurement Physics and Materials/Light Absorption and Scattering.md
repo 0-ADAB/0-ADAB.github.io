@@ -122,9 +122,9 @@ Continuous-wave near-infrared measurements that provide only intensity informati
 - [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Magnetic, Hemodynamic, and Optical Signals/Optical Neural Calcium Activity Signals|Optical Neural Calcium Activity Signals]], [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Magnetic, Hemodynamic, and Optical Signals/Optical Neural Voltage Signals|Optical Neural Voltage Signals]]: signal types limited by tissue penetration depth.
 - [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Functional Magnetic Resonance Imaging (fMRI)|Functional Magnetic Resonance Imaging (fMRI)]]: a contrast modality with the same blood-oxygen target but a different physical mechanism (magnetic rather than optical).
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Jacques, 2013, Phys Med Biol) | Jacques S. L., 2013, Optical properties of biological tissues: a review | Physics in Medicine and Biology, 58(11): R37–R61 (erratum 58(14): 5007–5008) | https://doi.org/10.1088/0031-9155/58/11/R37 (PMID 23666068) | Review | Supports the chromophore list (blood, water, melanin, fat, yellow pigment) and "the ratio of small/large-scale scatterers determines the scattering spectrum"; verified at abstract level only, full text not obtained, not used for any specific numerical value |
 | (Cheong et al., 1990, IEEE J Quantum Electron) | Cheong W. F., Prahl S. A. & Welch A. J., 1990, A review of the optical properties of biological tissues | IEEE Journal of Quantum Electronics, 26(12): 2166–2185 | https://doi.org/10.1109/3.64354 | Review (paywalled full text) | Title and publication information verified only; used only to illustrate the tradition of tissue optical parameter reviews, supports no declarative detail of this node |

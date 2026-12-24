@@ -1,15 +1,11 @@
 ---
 publish: true
-aliases:
-  - Blood Oxygen Level-Dependent effect
-  - BOLD effect
-  - BOLD
-  - BOLD contrast
-  - oxygenation-sensitive contrast
-  - deoxyhemoglobin susceptibility contrast
-title: Blood Oxygen Level-Dependent Effect (BOLD)
-description: The blood oxygen level-dependent effect refers to the phenomenon in which the paramagnetism of deoxyhemoglobin alters the homogeneity of the magnetic field around blood vessels and thereby changes the magnetic resonance signal; its magnitude and temporal shape are jointly determined by blood flow, blood volume, and oxygen metabolism.
-created: 2026-12-18T17:52:47.230Z
+type: concept
+title: "Blood Oxygen Level-Dependent Effect (BOLD)"
+description: "The blood oxygen level-dependent effect refers to the phenomenon in which the paramagnetism of deoxyhemoglobin alters the homogeneity of the magnetic field around blood vessels and thereby changes the magnetic resonance signal; its magnitude and temporal shape are jointly determined by blood flow, blood volume, and oxygen metabolism."
+aliases: ["Blood Oxygen Level-Dependent effect", "BOLD effect", "BOLD", "BOLD contrast", "oxygenation-sensitive contrast", "deoxyhemoglobin susceptibility contrast"]
+review_status: needs_review
+agent: Qwen3.8-Flash
 ---
 
 # Blood Oxygen Level-Dependent Effect (BOLD)
@@ -118,9 +114,9 @@ Correspondence with neural activity: the largest amplitude change is in the loca
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Classification of BCI by Signal Modality|Classification of BCI by Signal Modality]], [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)|Brain-Computer Interface (BCI)]]: the place of the modality in the BCI system.
 - [[TBF-BS/EN/04_Evidence and Reasoning/Types of Inference/Correlation and Causation|Correlation and Causation]], [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/C-100 Continuous Decoding Metrics (Correlation Coefficient, R2, RMSE)|C-100 Continuous Decoding Metrics (Correlation Coefficient, R2, RMSE)]]: discipline for interpreting the BOLD–neural relationship and for later quantification.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 |---|---|---|---|---|---|
 | (Ogawa et al., 1990, Magn Reson Med) | Ogawa S., Lee T.-M., Nayak A.S. & Glynn P., 1990, Oxygenation-sensitive contrast in magnetic resonance image of rodent brain at high magnetic fields | Magn Reson Med 14(1):68–78 | https://doi.org/10.1002/mrm.1910140108 (PMID 2161986) | Abstract-level verification (PubMed abstract) | Supports paramagnetic deoxyhemoglobin, susceptibility-induced local fields, intravoxel dephasing, gradient-echo vs. spin-echo differences, hypoxia and carbon-monoxide-hemoglobin controls; limited to 7 and 8.4 T rat brain at the specified resolution, gives no human amplitudes |
 | (Fox & Raichle, 1986, PNAS) | Fox P.T., Raichle M.E., 1986, Focal physiological uncoupling of cerebral blood flow and oxidative metabolism during somatosensory stimulation in human subjects | PNAS 83(4):1140–1144 | https://doi.org/10.1073/pnas.83.4.1140 (PMID 3485282) | Abstract-level verification (PubMed abstract) | Supports resting CBF–CMRO₂ correlation r＝0.87, 29% vs. 5% decoupling during stimulation, no effect of stimulus duration; the causal mechanism is a hypothesis in the original and cannot be treated as proven |

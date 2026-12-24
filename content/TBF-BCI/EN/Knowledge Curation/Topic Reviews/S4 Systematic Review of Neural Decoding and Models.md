@@ -200,6 +200,6 @@ Formal curation should explain models starting from task definitions, retaining 
 
 All of the above are Blueprint candidates, not verified formal bidirectional links. Directions for further reading: R-05, R-10, R-12, R-13, R-21, R-23; D-08, D-11, D-12, D-13, D-14; P-02, P-04. Candidate navigation entries N/S4 and N/T07.
 
-## References
+## 关键文献与资料
 
 Editorial basis: BCI Knowledge Base Content Development Master Blueprint v1.0, R-11, N/S4, and corresponding candidate foundational nodes; Three-Stage Knowledge Organization Principles v1.0; Topic Review Template v0.1; Knowledge Curation Agent Prompt v1.0. The above are only for scope and structural organization. Actual model studies and reviewed foundational node texts have not been obtained; no scientific citations or reference list are established for now.

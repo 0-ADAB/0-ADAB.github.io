@@ -239,9 +239,9 @@ To be supplemented: actual per-dataset downloads and raw-file verification, full
 
 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/MOABB Benchmark Evaluation|MOABB Benchmark Evaluation]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/Multicenter Clinical Trial Design|Multicenter Clinical Trial Design]]; Software Version and Model Traceability; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Real-Time Processing and Buffer Scheduling|Real-Time Processing and Buffer Scheduling]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Neural Data Encryption and Access Control|Neural Data Encryption and Access Control]]. Wikilink targets to be verified.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Jayaram & Barachant, 2018, J Neural Eng)|Jayaram V, Barachant A. MOABB: trustworthy algorithm benchmarking for BCIs|2018, 15:066011|<https://pubmed.ncbi.nlm.nih.gov/30177583/>|Original methodological study|Indexed abstract; unified benchmark, not recomputed |
 | (PhysioNet, EEGMMIDB v1.0.0)|EEG Motor Movement/Imagery Dataset|2009, v1.0.0|<https://doi.org/10.13026/C28G6P>; <https://physionet.org/content/eegmmidb/1.0.0/>|Official data|Full HTML description and directory; not downloaded |

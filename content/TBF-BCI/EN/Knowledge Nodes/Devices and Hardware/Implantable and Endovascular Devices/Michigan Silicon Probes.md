@@ -1,15 +1,17 @@
 ---
 publish: true
-aliases:
-  - Michigan probe
-  - Michigan-style silicon probe
-  - Michigan-style microelectrode
-  - Planar silicon neural probe
-  - 密歇根型硅微电极
-  - Michigan 型硅探针
+type: hardware
 title: Michigan Silicon Probes
 description: Planar multit-site penetrating neural electrodes from the silicon micromachining technology lineage of the University of Michigan, covering probe shanks, thin-film interconnects, electrode interfaces, mechanical scale, model specifications, and chronic recording evidence.
-created: 2026-12-19T06:26:15.243Z
+aliases:
+- Michigan probe
+- Michigan-style silicon probe
+- Michigan-style microelectrode
+- Planar silicon neural probe
+- 密歇根型硅微电极
+- Michigan 型硅探针
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Michigan Silicon Probes
@@ -292,9 +294,9 @@ Source: (Jorfi et al., 2015, J. Neural Eng.; Najafi et al., 1990, IEEE Trans. Bi
 
 Long-term recording with traditional planar silicon probes is affected by multiple factors: materials, geometry, packaging, connections, tissue, and neural signals. This note did not obtain complete human biocompatibility, sterilization, long-term mechanical, and regulatory reports for the listed commercial devices, does not claim they are approved for clinical use, and does not provide implantation, explantation, device modification, or human electrical stimulation protocols.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Wise et al., 1970, IEEE Trans. Biomed. Eng.) | K. D. Wise, J. B. Angell, A. Starr. An integrated-circuit approach to extracellular microelectrodes | IEEE Transactions on Biomedical Engineering 17(3), 238–247 | [DOI](https://doi.org/10.1109/TBME.1970.4502738) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/5431636/) | Foundational research; bibliographic record | Historical entry for silicon micromachined electrodes; no specific parameters extracted from it. |
 | (Wise & Angell, 1975, IEEE Trans. Biomed. Eng.) | K. D. Wise, J. B. Angell. A low-capacitance multielectrode probe for use in extracellular neurophysiology | IEEE Transactions on Biomedical Engineering 22(3), 212–219 | [DOI](https://doi.org/10.1109/TBME.1975.324562) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/1116854/) | Original hardware research; bibliographic record | History of low-capacitance multielectrode probes; full-text parameters not verified. |

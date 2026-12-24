@@ -237,11 +237,11 @@ A transdiagnostic systematic review found that prediction-related behavioral or 
 - **Neuroscience concepts:** prediction error, precision weighting, attentional mechanisms, sensory adaptation, MMN (mismatch negativity), cortical feedback, thalamocortical circuits, prefrontal–sensory cortex connections.
 - **Candidates for the Questions and Evidence axes:** the relationship between perception and priors, perceptual learning, identifiability of neural mechanisms, competing-model comparison, reproducibility, causal inference.
 
-## References
+## 关键文献与资料
 
 The table below uses the same **in-text author–year–journal-abbreviation** string as the citation key; article titles and DOIs are registered according to verifiable journal/PubMed and other publication records. The "support and limitations" column describes the applicable scope of each individual piece of evidence and cannot be regarded as consensus reached in the field. **Arranged by developmental thread and evidence type, not the inclusion/exclusion result of a systematic review.**
 
-| In-text citation | Authors (year) and full paper title | Journal information | DOI/permanent link | Material type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Rao & Ballard, 1999, Nat Neurosci) | Rao, R. P. N.; Ballard, D. H. (1999). _Predictive coding in the visual cortex: a functional interpretation of some extra-classical receptive-field effects_ | Nat Neurosci **2:79–87** | [10.1038/4580](https://doi.org/10.1038/4580) | Theory and simulation | Established a hierarchical feedback prediction/feedforward residual model; agreement of simulations does not mean the cortex has adopted the algorithm |
 | (Friston, 2005, Philos Trans R Soc B) | Friston, K. (2005). _A theory of cortical responses_ | Philos Trans R Soc B **360:815–836** | [10.1098/rstb.2005.1622](https://doi.org/10.1098/rstb.2005.1622) | Theoretical derivation | Provided a hierarchical generative model and precision-weighting framework; depends on model assumptions |

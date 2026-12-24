@@ -193,9 +193,9 @@ When using neurofeedback, the purpose of training, limits of evidence, uses of c
 
 When attention-related feedback is used in schools or workplaces, single brain-signal scores must be prevented from being used directly for ability ranking, punishment, recruitment screening, or medical diagnosis; collection, storage, sharing, and secondary use of neural data require clear authorization. The above are application-governance requirements proposed in this node, not factual statements that existing products have committed infringements or incidents.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Sitaram et al., 2017, Nat Rev Neurosci) | Sitaram R, et al. (2017). Closed-loop brain training: the science of neurofeedback. | Nature Reviews Neuroscience, 18, 86–100. | [10.1038/nrn.2016.164](https://doi.org/10.1038/nrn.2016.164) | Academic review | Verified PubMed abstract and journal Key Points and glossary; a 2019 [author correction](https://doi.org/10.1038/s41583-019-0161-1) concerned author affiliations and funding and does not change the core content cited here. |
 | (Ros et al., 2020, Brain) | Ros T, et al. (2020). Consensus on the reporting and experimental design of clinical and cognitive-behavioural neurofeedback studies (CRED-nf checklist). | Brain, 143(6), 1674–1685. | [10.1093/brain/awaa009](https://doi.org/10.1093/brain/awaa009) | Expert consensus on study design and reporting | Verified items on controls, blinding, artifacts, feedback configuration, and learning assessment in the journal body; not efficacy evidence or a mandatory regulatory standard. |

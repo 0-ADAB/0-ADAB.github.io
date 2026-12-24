@@ -1,11 +1,13 @@
 ---
 publish: true
+type: method
+title: "Motor Execution and Observation Paradigm"
+description: "Establish distinguishable experimental conditions through actual voluntary movement and action observation, study movement-related neural representations, and support research on signal calibration, decoding validation, and feedback training for brain–computer interfaces."
 aliases:
-  - Motor execution and action observation paradigm
-  - Motor execution and action observation paradigms
-title: Motor Execution and Observation Paradigm
-description: Establish distinguishable experimental conditions through actual voluntary movement and action observation, study movement-related neural representations, and support research on signal calibration, decoding validation, and feedback training for brain–computer interfaces.
-created: 2026-12-19T06:26:14.955Z
+- "Motor execution and action observation paradigm"
+- "Motor execution and action observation paradigms"
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Motor Execution and Observation Paradigm
@@ -199,13 +201,13 @@ The existing citations support the use of the two task types for studying relate
 
 Related topics (existing knowledge-base file names and wikilinks to be verified): motor attempt paradigm, motor imagery paradigm, event-related desynchronization, sensorimotor rhythm, visual α rhythm, independent component analysis.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Pfurtscheller & Lopes da Silva, 1999, Clin Neurophysiol) | G. Pfurtscheller; F. H. Lopes da Silva. 1999. Event-related EEG/MEG synchronization and desynchronization: basic principles | Clinical Neurophysiology, 110(11), 1842–1857 | [DOI](https://doi.org/10.1016/S1388-2457\(99\)00141-8) | Review; abstract verified | Distinguishing oscillatory power changes from ERP |
 | (Duann & Chiou, 2016, PLoS One) | J.-R. Duann; J.-C. Chiou. 2016. A Comparison of Independent Event-Related Desynchronization Responses in Motor-Related Brain Areas to Movement Execution, Movement Imagery, and Movement Observation | PLOS ONE, 11(9), e0162546 | [DOI](https://doi.org/10.1371/journal.pone.0162546) | Original study; full text verified | Methods, Results, Discussion; three conditions, common ICA component, ERD features |
-| (Xu et al., 2019, Front Hum Neurosci) | K. Xu; Y.-Y. Huang; J.-R. Duann. 2019. The Sensitivity of Single-Trial Mu-Suppression Detection for Motor Imagery Performance as Compared to Motor Execution and Motor Observation Performance | Frontiers in Human Neuroscience, 13, 302 | [DOI](https://doi.org/10.3389/fnhum.2019.00302) · [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC6728805/) | Original study; full text verified | Figure 1, Materials and Methods, Results; detection proportion is not online accuracy |
+| (Xu et al., 2019, Front Hum Neurosci) | K. Xu; Y.-Y. Huang; J.-R. Duann. 2019. The Sensitivity of Single-Trial Mu-Suppression Detection for [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Imagery\|Motor Imagery]] Performance as Compared to [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Execution\|Motor Execution]] and Motor Observation Performance | Frontiers in Human Neuroscience, 13, 302 | [DOI](https://doi.org/10.3389/fnhum.2019.00302) · [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC6728805/) | Original study; full text verified | Figure 1, Materials and Methods, Results; detection proportion is not online accuracy |
 | (Hobson & Bishop, 2016, Cortex) | H. M. Hobson; D. V. M. Bishop. 2016. Mu suppression – A good measure of the human mirror neuron system? | Cortex, 82, 290–310 | [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC4981432/) | Original study/registered report; full text verified | Baseline and non-biological dynamic controls; Table 6, Results 3.7–3.8, Discussion and Section 5.1 |
 | (Foldes et al., 2017, J Neurophysiol) | S. T. Foldes; D. J. Weber; J. L. Collinger. 2017. Altered modulation of sensorimotor rhythms with chronic paralysis | Journal of Neurophysiology, 118(4), 2412–2420 | [DOI](https://doi.org/10.1152/jn.00878.2016) | Original study; relevant full-text passages verified | Effects of spinal cord injury and residual function; not an AO study |
 | (Schalk, 2009, PhysioNet) | G. Schalk. 2009. EEG Motor Movement/Imagery Dataset | PhysioNet, v1.0.0 | [DOI](https://doi.org/10.13026/C28G6P) | Official dataset documentation; description page verified | ME and MI data, sampling and event rules; no pure AO condition |

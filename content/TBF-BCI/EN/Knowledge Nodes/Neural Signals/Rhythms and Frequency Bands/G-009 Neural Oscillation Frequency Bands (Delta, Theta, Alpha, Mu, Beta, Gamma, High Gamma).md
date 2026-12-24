@@ -270,7 +270,7 @@ High-gamma power is extremely sensitive to electrode contact quality: rising imp
 
 High-gamma recordings from ECoG and Utah arrays differ markedly in signal-to-noise ratio, with electrode size, implantation depth, and location as the main factors; the "high-gamma amplitudes" of the two hardware types are not directly comparable.
 
-## References
+## 关键文献与资料
 
 | Section | In-text citation | Authors/institution, year, and title | Journal/publisher information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

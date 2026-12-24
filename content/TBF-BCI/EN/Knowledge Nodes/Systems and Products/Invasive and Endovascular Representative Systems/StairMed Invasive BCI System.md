@@ -359,9 +359,9 @@ Verifiable technical materials include the [uFINE paper](https://doi.org/10.1038
 
 Only known delivered node titles are listed; no unverified actual storage paths or double links are generated.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (StairMed, n.d., official website) | Shanghai StairMed Technology Co., Ltd. | Official website technical introduction; verified 2026-12-08 | [Official website](https://www.stairmed.com/en/) | Developer's public technical description; retrieved text | HNE electrode thickness, cross-section, and recording design; not complete clinical specifications |
 | (Chinese Academy of Sciences, 2025, first clinical case) | Chinese Academy of Sciences Center for Excellence in Brain Science and Intelligence Technology. China's invasive BCI enters clinical trial stage. | 2025-06-14 | [CAS full text](https://www.cas.cn/syky/202506/t20250614_5073157.shtml) | Formal research-institution announcement; full text | First human case, animal replacement, dimensions, and early functional safety observation; not a complete clinical report |

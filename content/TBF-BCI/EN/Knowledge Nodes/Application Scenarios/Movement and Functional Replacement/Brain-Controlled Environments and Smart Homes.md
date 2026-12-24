@@ -1,11 +1,13 @@
 ---
 publish: true
+type: application
+title: "Brain-Controlled Environments and Smart Homes"
+description: "Using brain–computer interfaces to convert neural activity into control commands for environmental devices, providing assistive interaction for people with motor impairment; introducing implementation paradigms, real-device validation, use evaluation, and translational limitations."
 aliases:
-  - Brain-controlled home automation
-  - BCI-based environmental control
-title: Brain-Controlled Environments and Smart Homes
-description: Using brain–computer interfaces to convert neural activity into control commands for environmental devices, providing assistive interaction for people with motor impairment; introducing implementation paradigms, real-device validation, use evaluation, and translational limitations.
-created: 2026-12-19T06:26:15.651Z
+  - "Brain-controlled home automation"
+  - "BCI-based environmental control"
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Brain-Controlled Environments and Smart Homes
@@ -192,9 +194,9 @@ The following are implementation-level recommendations and cannot replace regula
 
 For governance basis on safety assessment, inclusiveness, protection of personal brain data, and prevention of technology misuse, see the OECD Recommendation on Responsible Innovation in Neurotechnology. That document is a governance recommendation, not a specific performance standard or safety certification for brain-controlled home products. (OECD, 2019, OECD/LEGAL/0457)
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/body, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Cincotti et al., 2008, Brain Res Bull) | Cincotti F, Mattia D, Aloise F, et al. (2008). Non-invasive brain–computer interface system: Towards its application as assistive technology. | Brain Research Bulletin, 75(6), 796–803. | [DOI](https://doi.org/10.1016/j.brainresbull.2008.01.007) · [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC2896271/) | Original research; relevant sections of author-manuscript full text | Abstract and prototype-implementation parts of Methods and Results; multi-input assistive system, SMR control, and training. Not a long-term home study. |
 | (Aloise et al., 2011, Clin EEG Neurosci) | Aloise F, Schettini F, Aricò P, et al. (2011). Asynchronous P300-based brain-computer interface to control a virtual environment: initial tests on end users. | Clinical EEG and Neuroscience, 42(4), 219–224. | [DOI](https://doi.org/10.1177/155005941104200406) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/22208118/) | Original research; abstract | Potential users, asynchronous P300, and virtual home control; full-text parameters not verified. |

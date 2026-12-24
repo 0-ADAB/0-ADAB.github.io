@@ -1,13 +1,15 @@
 ---
 publish: true
-aliases:
-  - Neural recording cable
-  - Electrophysiology recording cable
-  - Shielded electrode lead
-  - Neural recording interconnect and shielding
+type: hardware
 title: Neural Recording Cables and Shielding Assemblies
 description: Analog and digital cables, shielding, interconnects, and strain-relief components in neural electrophysiological recording chains, covering electromagnetic coupling, common-mode conversion, motion artifacts, signal integrity, model specifications, and combined-recording safety.
-created: 2026-12-19T06:26:15.239Z
+aliases:
+- Neural recording cable
+- Electrophysiology recording cable
+- Shielded electrode lead
+- Neural recording interconnect and shielding
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Neural Recording Cables and Shielding Assemblies
@@ -304,13 +306,13 @@ IEC 80601-2-26:2019 with its 2024 amendment consolidated edition addresses basic
 
 The shielding capability of a neural recording cable cannot replace medical electrical isolation, equipment compatibility, or dedicated MRI/TMS safety evaluation. The intended use, product version, professional requirements, and corresponding test results of the actual system should govern.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Giangrande et al., 2024, Sensors) | Alessandra Giangrande, Alberto Botter, Harri Piitulainen, Giacinto Luigi Cerone. Motion Artifacts in Dynamic EEG Recordings: Experimental Observations, Electrical Modelling, and Design Considerations | Sensors 24(19), 6363 | [DOI](https://doi.org/10.3390/s24196363) | Original experiment and model study; main text | Cable triboelectricity, parasitic parameters, motion artifacts, and electrode interface. |
 | (Hyoung & Koo, 2026, IEEE Trans. Biomed. Circuits Syst.) | Seung-Gi Hyoung, Nahmil Koo. Common-Mode Interference in Biopotential Amplifiers: Modeling, Analysis, and Design Strategies for Various Recording Setups | IEEE Transactions on Biomedical Circuits and Systems 20(1), 3–14; online 2025, 2026 volume | [DOI](https://doi.org/10.1109/TBCAS.2025.3624394) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/41129458/) | Review; abstract | Common-mode interference, contact mismatch, total CMRR, and large-signal distortion. |
-| (Symeonidou et al., 2018, Sensors) | Evangelia-Regkina Symeonidou et al. Effects of Cable Sway, Electrode Surface Area, and Electrode Mass on Electroencephalography Signal Quality during Motion | Sensors 18(4), 1073 | [DOI](https://doi.org/10.3390/s18041073) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5948545/) | Independent phantom study; abstract and body text excerpts | Known signal, 0–2 Hz motion, sway, and electrode factors. |
+| (Symeonidou et al., 2018, Sensors) | Evangelia-Regkina Symeonidou et al. Effects of Cable Sway, Electrode Surface Area, and Electrode Mass on [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography\|Electroencephalography]] Signal Quality during Motion | Sensors 18(4), 1073 | [DOI](https://doi.org/10.3390/s18041073) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5948545/) | Independent phantom study; abstract and body text excerpts | Known signal, 0–2 Hz motion, sway, and electrode factors. |
 | (Misra et al., 2014, J. Neural Eng.) | A. Misra et al. Methods for implantation of micro-wire bundles and optimization of single/multi-unit recordings from human mesial temporal lobe | Journal of Neural Engineering 11(2), 026013 | [DOI](https://doi.org/10.1088/1741-2560/11/2/026013) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4019382/) | Human recording technique study; body text excerpts | Connector motion, shielding, and recording interference, specific clinical scenario. |
 | (Jiang et al., 2018, Appl. Sci.) | Yanbing Jiang et al. Effective Biopotential Signal Acquisition: Comparison of Different Shielded Drive Technologies | Applied Sciences 8(2), 276 | [DOI](https://doi.org/10.3390/app8020276) | Original controlled study; main text | Active shielding, power-line frequency, and lead jitter; validation object is not EEG. |
 | (Kim et al., 2021, IEEE Trans. Biomed. Circuits Syst.) | Jinyong Kim, Hyunkyu Ouh, Matthew L. Johnston. Multi-Channel Biopotential Acquisition System Using Frequency-Division Multiplexing With Cable Motion Artifact Suppression | IEEE Transactions on Biomedical Circuits and Systems 15(6), 1419–1429; 2021 volume, online 2022 | [DOI](https://doi.org/10.1109/TBCAS.2021.3131642) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8942403/) | Original circuit study; abstract and conclusion | Three-wire four-channel, noise attenuation, and limitation of not meeting low-noise EEG/ECoG requirements. |

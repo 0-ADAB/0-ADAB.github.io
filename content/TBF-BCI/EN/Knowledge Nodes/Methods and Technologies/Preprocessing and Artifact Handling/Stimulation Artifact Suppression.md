@@ -1,13 +1,15 @@
 ---
 publish: true
-aliases:
-  - Stimulation artifact suppression
-  - Stimulation artefact removal
-  - Stimulus artifact removal
-  - Stimulation artifact removal
+type: method
 title: Stimulation Artifact Suppression
 description: The formation of stimulation artifacts in concurrent stimulation and neural electrical recording, front-end acquisition protection, software removal, signal fidelity verification, and the boundaries of closed-loop application.
-created: 2026-12-19T06:26:15.189Z
+aliases:
+- Stimulation artifact suppression
+- Stimulation artefact removal
+- Stimulus artifact removal
+- Stimulation artifact removal
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Stimulation Artifact Suppression
@@ -245,9 +247,9 @@ Fourteen software algorithms were compared, including signal modification, decom
 
 The available evidence is sufficient to support the above method family and the main validation framework; the complete implementation, exact hardware specifications, and independent cross-system replication of each study have not all been verified. This article provides no stimulation safety limits or clinical operating recommendations.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Zhou et al., 2018, Curr Opin Neurobiol) | Zhou A, Johnson BC, Muller R. 2018. Toward true closed-loop neuromodulation: artifact-free recording during stimulation | 50:119–127 | [10.1016/j.conb.2018.01.012](https://doi.org/10.1016/j.conb.2018.01.012) | Review | PubMed abstract; joint design of system configuration, artifact-resistant front end, and back end |
 | (O'Shea & Shenoy, 2018, J Neural Eng) | O'Shea DJ, Shenoy KV. 2018. ERAASR: an algorithm for removing electrical stimulation artifacts from multielectrode array recordings | 15(2):026020 | [10.1088/1741-2552/aaa365](https://doi.org/10.1088/1741-2552/aaa365); [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5833982/) | Primary research | Abstract and indexed original text of Sections 3 and 4; non-saturation, three-stage regression, macaque recording conditions |

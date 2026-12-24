@@ -1,8 +1,11 @@
 ---
 publish: true
-title: Hochberg et al. 2012 Brain-Controlled Robotic Arm Research Implementation
-description: The DLR and DEKA robotic-arm control systems implemented by Hochberg et al. in the 2012 BrainGate2 human study, including intracortical neural signal acquisition, continuous endpoint-velocity and discrete-grasp decoding, and the configuration, performance, and limitations of the three-dimensional target task and assisted-drinking experiment.
-created: 2026-12-19T06:26:15.352Z
+type: system
+title: "Hochberg et al. 2012 Brain-Controlled Robotic Arm Research Implementation"
+description: "The DLR and DEKA robotic-arm control systems implemented by Hochberg et al. in the 2012 BrainGate2 human study, including intracortical neural signal acquisition, continuous endpoint-velocity and discrete-grasp decoding, and the configuration, performance, and limitations of the three-dimensional target task and assisted-drinking experiment."
+aliases: []
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Hochberg et al. 2012 Brain-Controlled Robotic Arm Research Implementation
@@ -238,9 +241,9 @@ This study is a parallel experimental configuration integrating two actuators, n
 
 This round verified the video text descriptions and public entries, did not review videos frame by frame, and did not obtain complete raw neural data, device control source code, or mechanical-system integration protocols; it does not claim to have reproduced the study results.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Hochberg et al., 2012, Nature) | Hochberg LR, Bacher D, Jarosiewicz B, Masse NY, Simeral JD, Vogel J, Haddadin S, Liu J, Cash SS, van der Smagt P, Donoghue JP. 2012. Reach and grasp by people with tetraplegia using a neurally controlled robotic arm. | Nature 485(7398), 372–375; published online 2012-05-16; PMID 22596161 | [DOI: 10.1038/nature11076](https://doi.org/10.1038/nature11076); [PubMed](https://pubmed.ncbi.nlm.nih.gov/22596161/); [TUM full-text PDF](https://archive.air.cit.tum.de/Main/Publications/Hochberg2012.pdf); [DLR archive](https://elib.dlr.de/79895/) | Original human feasibility study; body text and Methods full text | Fig. 1–3, Table 1, Methods, and Author Contributions; supports system configuration, decoding, trial results, and limitations. Two participants, non-randomized; supplementary PDF not fully verified. |
 | (BrainGate, undated, Publication Videos) | BrainGate. Publication Videos — 2012: Reach and grasp by people with tetraplegia using a neurally controlled robotic arm. | Research-team official website, verified 2026-12-07 | [Publication Videos](https://www.braingate.org/publication-videos/) | Original research-team videos and accompanying text descriptions | Configuration, dates, automatic control, and abort situations of four original study demonstrations; text descriptions verified, videos not reviewed frame by frame, not used to estimate overall success rate. |

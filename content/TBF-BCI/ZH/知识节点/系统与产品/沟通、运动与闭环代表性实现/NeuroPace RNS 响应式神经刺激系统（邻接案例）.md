@@ -215,9 +215,9 @@ $$
 
 未取得专有固件、完整检测器代码、原始患者数据或制造文档，不声称可以完整复现商业系统。
 
-## 参考资料
+## 关键文献与资料
 
-| 正文引用 | 作者／机构、年份与题名 | 期刊／发布信息 | DOI／稳定链接 | 来源性质 | 主要支持与限制 |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (FDA, 2013, P100026) | U.S. Food and Drug Administration. NeuroPace RNS System: Premarket Approval P100026. | 2013-11-14，美国FDA | [PMA记录](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P100026)；[批准函](https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100026A.pdf)；[安全性与有效性摘要](https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100026B.pdf) | 监管文件 | 核验官方检索记录及批准文件索引中的适应证；原始数据库页面直接访问失败，未逐项核对全部补充审批 |
 | (NeuroPace, 2024, RNS-320 Physician Manual) | NeuroPace, Inc. RNS System Physician Manual for the RNS Neurostimulator Model RNS-320. | DN 1019727 Rev. 3，2024-11；固件7.101 | [官方PDF](https://neuropace.com/wp-content/uploads/2021/02/neuropace-rns-system-manual-320.pdf) | 制造商正式技术说明 | 已核验相关章节PDF文本及Fig. 3页面图像、Tables 1、4、5、7；支持指定版本配置、规格及警告，不是独立疗效证据 |

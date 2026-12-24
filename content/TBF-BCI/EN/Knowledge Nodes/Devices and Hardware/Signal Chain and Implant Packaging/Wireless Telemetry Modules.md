@@ -1,14 +1,16 @@
 ---
 publish: true
-aliases:
-  - Wireless telemetry module
-  - Neural telemetry
-  - Implant telemetry
-  - Wireless neural data link
-  - 神经信号无线传输模块
+type: hardware
 title: Wireless Telemetry Modules
 description: Wireless hardware that transmits recorded data, device status, and control information across space or tissue in neural interfaces, covering RF transceivers, modulation and coding, backscatter, throughput, timing, coexistence, and human studies.
-created: 2026-12-19T06:26:15.227Z
+aliases:
+- Wireless telemetry module
+- Neural telemetry
+- Implant telemetry
+- Wireless neural data link
+- 神经信号无线传输模块
+review_status: needs_review
+agent: GPT-6.2
 ---
 
 # Wireless Telemetry Modules
@@ -253,14 +255,14 @@ The FDA 2013 wireless-technology guidance explicitly raises considerations of wi
 
 Complete RF exposure, coexistence, cybersecurity, and long-term reliability reports for the devices above were not obtained; this article provides no procedures for manufacturing implanted transmitters, configuring power for human wireless trials, or bypassing safety controls.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | (Yin et al., 2013, IEEE Trans. Biomed. Circuits Syst.) | Ming Yin et al. A 100-Channel Hermetically Sealed Implantable Device for Chronic Wireless Neurosensing Applications | IEEE Transactions on Biomedical Circuits and Systems 7(2), 115–128 | [DOI](https://doi.org/10.1109/TBCAS.2013.2255874) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/23853294/) | Research prototype; abstract and body excerpts | Broadband channels, FSK, coded data rate, receiver sensitivity, and chronic animal validation. |
 | (Simeral et al., 2021, IEEE Trans. Biomed. Eng.) | John D. Simeral et al. Home Use of a Percutaneous Wireless Intracortical Brain-Computer Interface by Individuals With Tetraplegia | IEEE Transactions on Biomedical Engineering 68(7), 2313–2325 | [DOI](https://doi.org/10.1109/TBME.2021.3069119) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8218873/) | Human feasibility study; abstract and configuration body | BWD and wired configuration, data conversion, 2-person task, and 24 h case. |
 | (Seo et al., 2016, Neuron) | Dongjin Seo et al. Wireless Recording in the Peripheral Nervous System with Ultrasonic Neural Dust | Neuron 91(3), 529–539 | [DOI](https://doi.org/10.1016/j.neuron.2016.06.034) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/27497221/) | Original animal study; abstract | Battery-free ultrasonic power and backscatter, anesthetized rat ENG/EMG. |
 | (Nordic Semiconductor, accessed 2026, nRF52840 Product Specification) | Nordic Semiconductor. nRF52840 Product Specification: Key features; RADIO | Official online specification, accessed 2026-12-08 | [Features](https://docs.nordicsemi.com/r/bundle/ps_nrf52840/page/keyfeatures_html5.html) · [Radio specs](https://docs.nordicsemi.com/r/bundle/ps_nrf52840/page/radio.html) | General chip manufacturer material | Data rate, sensitivity, transmission, and cryptographic hardware; not implant module validation. |
 | (FDA, 2013, RF Wireless Guidance) | U.S. FDA. Radio Frequency Wireless Technology in Medical Devices | Final guidance, August 2013 | [Official guidance](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/radio-frequency-wireless-technology-medical-devices-guidance-industry-and-fda-staff) | Public description of regulatory guidance | Evaluation dimensions: quality of service, coexistence, security, and EMC. |
-| (FDA, 2021, Implanted BCI Guidance) | U.S. FDA. Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations | Final guidance, May 2021 | [Official guidance](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing) | Public scope of regulatory guidance | Background on non-clinical and clinical studies of implanted BCI. |
+| (FDA, 2021, Implanted BCI Guidance) | U.S. FDA. Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations | Final guidance, May 2021 | [Official guidance](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing) | Public scope of regulatory guidance | Background on non-clinical and clinical studies of implanted BCI. |
 | (FCC, 2024, 47 CFR 95.2563) | United States. 47 CFR §95.2563, MedRadio frequency bands | 2024 CFR edition, Part 95 | [GovInfo](https://www.govinfo.gov/content/pkg/CFR-2024-title47-vol5/xhtml/CFR-2024-title47-vol5-part95.html) | Historical official regulation | Band and device-class conditions; not all current provisions verified. |

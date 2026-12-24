@@ -200,9 +200,9 @@ Sources: (Bastos & Schoffelen, 2016, Front. Syst. Neurosci.; SciPy, accessed 202
 
 Related notes in this batch: [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Autocorrelation and Cross-Correlation|Autocorrelation and Cross-Correlation]] (cross-covariance); [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Time-Domain and Frequency-Domain Representations|Time-Domain and Frequency-Domain Representations]] (autospectra and cross-spectra); [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Phase and Amplitude|Phase and Amplitude]] (phase difference and amplitude weighting). The formal maintenance sources for independent topics such as functional connectivity, directed measures, and phase synchronization remain to be confirmed.
 
-## References
+## 关键文献与资料
 
-| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
+| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
 | --- | --- | --- | --- | --- | --- |
 | Bastos & Schoffelen, 2016, Front. Syst. Neurosci. | Bastos AM, Schoffelen JM (2016). A Tutorial Review of [[TBF-BS/EN/03_Methods and Models/Data Analysis/Functional Connectivity Analysis\|Functional Connectivity Analysis]] Methods and Their Interpretational Pitfalls | 9:175; published 2016-01-08 | https://doi.org/10.3389/fnsys.2015.00175 | Methods review and simulations | Coherence, phase synchronization, and interpretational pitfalls; does not support inferring causality directly from functional connectivity. |
 | SciPy, accessed 2026, coherence | SciPy. scipy.signal.coherence | SciPy v1.18.0 Manual (page version at time of access) | https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.coherence.html | Official technical documentation | Definition of magnitude-squared coherence and Welch estimation. |

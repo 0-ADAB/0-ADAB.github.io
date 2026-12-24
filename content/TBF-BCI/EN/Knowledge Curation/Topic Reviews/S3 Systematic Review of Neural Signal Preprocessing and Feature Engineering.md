@@ -193,6 +193,6 @@ The following are candidate mappings in the Master Blueprint, not yet formal kno
 
 Directions for further reading: R-05 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Mathematics, Statistics and Information Theory for BCIs|Mathematics, Statistics and Information Theory for BCIs]]; R-09 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/S2 Systematic Review of BCI Acquisition and Hardware Systems|S2 Systematic Review of BCI Acquisition and Hardware Systems]]; R-11 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/S4 Systematic Review of Neural Decoding and Models|S4 Systematic Review of Neural Decoding and Models]]; D-09 Comparison of Neural Signal Preprocessing and Artifact Suppression Methods; D-10 Comparison of EEG Time–Frequency, Spatial, and Covariance Features; P-01 Observability of Neural Information and Signal-Source Attribution. Candidate navigation entries are N/S3 and N/T07.
 
-## References
+## 关键文献与资料
 
 Editorial basis: BCI Knowledge Base Content Development Master Blueprint v1.0, R-10, N/S3, and the corresponding candidate foundational nodes; Three-Stage Knowledge Organization Principles v1.0; Topic Review Template v0.1; Knowledge Curation Agent Prompt v1.0. The above documents provide scope and standards, not scientific evidence. Reviewed Foundation main texts and primary sources have not been obtained; no scientific citations or reference list are established for now.
