@@ -16,7 +16,7 @@ tags:
 
 ---
 
-![[assets/Pasted image 20261225001242.png]]
+![[TBF-BS/ZH/assets/Pasted image 20261225001242.png]]
 
 ## 第一次来，从哪里开始？
 

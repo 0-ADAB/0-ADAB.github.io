@@ -16,7 +16,7 @@ tags:
 
 ---
 
-![[assets/Pasted image 20261225003925.png]]
+![[TBF-BS/EN/assets/Pasted image 20261225003925.png]]
 
 ---
 

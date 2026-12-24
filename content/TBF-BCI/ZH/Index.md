@@ -21,7 +21,7 @@ _从神经活动到智能交互，从科学发现到真实应用。_
 
 ---
 
-![[assets/Pasted image 20261225004358.png]]
+![[TBF-BCI/ZH/assets/Pasted image 20261225004358.png]]
 
 ## 探索知识世界
 
