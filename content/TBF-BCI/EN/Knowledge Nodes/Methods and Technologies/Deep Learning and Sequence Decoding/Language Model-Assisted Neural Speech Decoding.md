@@ -12,6 +12,8 @@ created: 2026-12-19T06:26:15.037Z
 
 > **One-sentence introduction:** Language model-assisted neural speech decoding improves the inference of words and sentences by combining neural decoding candidates with their language sequence scores (Moses et al., 2021, N Engl J Med; Card et al., 2024, N Engl J Med).
 
+> **Reading chain:** Continue with [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Representative Implementations for Communication, Movement and Closed-Loop/Metzger et al. 2023 Speech and Digital Avatar Interface|Metzger et al.'s Speech and Digital Avatar Interface]] and [[TBF-BCI/EN/Knowledge Nodes/Application Scenarios/Communication and Expression/Speech Brain-Computer Interfaces|Speech Brain-Computer Interfaces]]; the four-step path is summarized in [[TBF-BCI/EN/Knowledge Navigation/Application Scenarios/Index#How Can What You Want to Say Become Text or Speech?|How Can What You Want to Say Become Text or Speech?]].
+
 ## Quick Understanding
 
 A neural decoder can estimate the phonemes or words a user is attempting to produce from cortical activity, but its output contains substitution, omission, and insertion errors. A language model (LM) judges the plausibility of different candidate sequences according to statistical regularities of language, and combines this with neural evidence to determine the text. The resulting sentence is not the product of a pure neural-signal readout; accuracy depends simultaneously on neural decoding, the lexicon, search, and the language model (Moses et al., 2021, N Engl J Med; Card et al., 2024, N Engl J Med).

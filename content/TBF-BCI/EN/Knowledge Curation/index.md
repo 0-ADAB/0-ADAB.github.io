@@ -11,9 +11,9 @@ created: 2026-12-19T06:26:16.122Z
 
 ## Curation Storage Locations
 
-- [[TBF-BCI/EN/Knowledge Curation/Technology Comparisons/index|Technology Comparisons]]
-- [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/index|Topic Reviews]]
-- [[TBF-BCI/EN/Knowledge Curation/Question Reviews/index|Problem Reviews]]
+- [[TBF-BCI/EN/Knowledge Curation/Technology Comparisons/Index|Technology Comparisons]]
+- [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Index|Topic Reviews]]
+- [[TBF-BCI/EN/Knowledge Curation/Question Reviews/Index|Problem Reviews]]
 
 Systematic explanations and application-oriented reviews are provisionally grouped under topic reviews, without creating a duplicate hierarchy. Technology comparisons may span technological routes, modalities, methods, and tasks. The basis for technology selection in the existing literature may be paraphrased; no autonomous decision-making knowledge catalog is established.
 

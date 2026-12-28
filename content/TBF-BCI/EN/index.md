@@ -23,7 +23,7 @@ You do not need to read in a fixed order. You can start from a scientific questi
 
 ## Overview
 
-![[TBF-BCI/EN/assets/Pasted image 20261225012434.png]]
+![[TBF-BCI/EN/assets/Pasted image 20261225012155.png]]
 
 ## Explore the Knowledge World
 
