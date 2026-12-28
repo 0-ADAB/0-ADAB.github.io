@@ -11,8 +11,8 @@ agent: GPT-6.2
 # Hybrid BCIs and Multimodal Information Fusion
 
 > **Topic introduction:** Organized along information sources and system responsibilities, this topic covers multiple brain signals, auxiliary physiological recordings, environmental information, model fusion, and shared control in hybrid brain–computer interfaces (BCIs). The reading focus is to understand exactly what information a joint system uses, how each input participates in a task, and how a study demonstrates the contribution of brain signals within it.
->
-> **Evidence boundary:** This is a deepened structural review draft. Candidate knowledge objects and topic boundaries have been determined according to the master blueprint, but reviewed Foundation main text and original scientific evidence have not yet been obtained. The groupings, interfaces, and review questions below are editorial arrangements, not verified fusion mechanisms, algorithmic advantages, or experimental conclusions.
+
+Candidate knowledge objects and topic boundaries have been determined according to the master blueprint, but reviewed Foundation main text and original scientific evidence have not yet been obtained. The groupings, interfaces, and review questions below are editorial arrangements, not verified fusion mechanisms, algorithmic advantages, or experimental conclusions.
 
 ## Topic Scope and Reading Objectives
 
@@ -22,7 +22,7 @@ R-16 to R-18 explain signals and hardware by recording route, R-10 and R-11 expl
 
 ## Foundational Knowledge Needed for Understanding
 
-Core candidate dependencies are F/C01 Domain Boundaries and Classification, F/G05 Auxiliary Physiological and Artifact Signals, F/M03 Data Acquisition Protocols and Synchronization, and F/M07 Deep Learning and Sequence Decoding. C-005 Hybrid BCI and M-091 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Deep Learning and Sequence Decoding/Multimodal Feature Fusion|Multimodal Feature Fusion]] serve as the concept and method entry points respectively.
+Core candidate dependencies are F/C01 Domain Boundaries and Classification, F/G05 Auxiliary Physiological and Artifact Signals, F/M03 Data Acquisition Protocols and Synchronization, and F/M07 Deep Learning and Sequence Decoding. C-005 Hybrid BCI and M-091 Multimodal Feature Fusion serve as the concept and method entry points respectively.
 
 Supplemental verification covers brain signals involved in actual studies within F/G01 to F/G04, signal and statistical fundamentals in F/C06, processing and representation methods in F/M04 and F/M05, and data splitting, confounder checks, and ablation evaluation in F/M12.
 
@@ -83,7 +83,7 @@ Q-003 "How can the contributions of brain activity, EMG, and eye movement to dec
 
 ### 4. Sources of Tasks, Labels, and Auxiliary Information
 
-This section builds on M-036 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Data Acquisition Protocols and Synchronization/Training Label Acquisition and Alignment|Training Label Acquisition and Alignment]] and supplements verification of actual task design in F/M02. Each modality should record its acquisition target, data period, label-generation method, and scope of participation in training or inference separately.
+This section builds on M-036 Training Label Acquisition and Alignment and supplements verification of actual task design in F/M02. Each modality should record its acquisition target, data period, label-generation method, and scope of participation in training or inference separately.
 
 Verify whether the target variable comes from task cues, actual behavior, user reports, device state, or other independent measurements. For motor tasks, if a motion sensor both generates labels and enters the model, explain its dual role according to the actual evaluation protocol; for selection tasks, distinguish eye-movement-assisted operation from eye recordings used only to exclude confounders.
 
@@ -95,13 +95,13 @@ The seven candidate methods of F/M03 form the main line for data organization.
 
 | Candidate node | Verification focus in multimodal scenarios |
 | --- | --- |
-| M-030 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Data Acquisition Protocols and Synchronization/Event Triggering and Timestamp Synchronization\|Event Triggering and Timestamp Synchronization]] | Clocks, event sources, and actual alignment basis |
-| M-031 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Data Acquisition Protocols and Synchronization/Multimodal Data Synchronization\|Multimodal Data Synchronization]] | Temporal relations among streams, offsets, and change records |
+| M-030 Event Triggering and Timestamp Synchronization | Clocks, event sources, and actual alignment basis |
+| M-031 Multimodal Data Synchronization | Temporal relations among streams, offsets, and change records |
 | M-032 Trial Segmentation and Event Annotation | Task phases and observation windows for each modality |
 | M-033 Signal Quality Check and Bad-Channel Detection | Quality flags, anomalies, and missing data for each stream |
 | M-034 BIDS Neural Data Organization Standard and Application | Modality metadata, extension specifications, and versions |
 | M-035 Real-Time Data Stream Interface (LSL) | Actual interfaces, timestamps, and synchronization verification conditions |
-| M-036 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Data Acquisition Protocols and Synchronization/Training Label Acquisition and Alignment\|Training Label Acquisition and Alignment]] | Label sources, corresponding periods, availability, and verification |
+| M-036 Training Label Acquisition and Alignment | Label sources, corresponding periods, availability, and verification |
 
 Formal main text needs to distinguish device recording time, physical event time, time of arrival at the processing program, and time of availability to the model. Timestamp alignment must not be described directly as synchronous occurrence of different physiological processes; specific physiological response relations still require original evidence.
 
@@ -117,7 +117,7 @@ For normalization, spatial transformations, dimensionality reduction, and learne
 
 ### 7. Where Fusion Occurs and Its Actual Responsibilities
 
-With M-091 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Deep Learning and Sequence Decoding/Multimodal Feature Fusion|Multimodal Feature Fusion]] as the core, candidate reading entry points are organized by the point of combination in the data flow.
+With M-091 Multimodal Feature Fusion as the core, candidate reading entry points are organized by the point of combination in the data flow.
 
 | Editorial reading entry | Actual implementation to be verified |
 | --- | --- |
@@ -168,7 +168,7 @@ For long-term use, separately record preparation, repeated wearing, calibration,
 
 ### 11. Multi-Source Information in Shared Control and Actual Interaction
 
-Necessary background is drawn from C-078 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Shared Control|Shared Control]], M-104 Shared Autonomy Control Algorithms and Assistance Strategies, and R-12 to organize the responsibilities of multiple information sources in command formation and device execution.
+Necessary background is drawn from C-078 Shared Control, M-104 Shared Autonomy Control Algorithms and Assistance Strategies, and R-12 to organize the responsibilities of multiple information sources in command formation and device execution.
 
 For example, formal instances should separately explain whether brain signals determine the target, whether other sensors provide environmental state, whether autonomous device functions handle action planning, and whether the user can confirm or cancel operations. These are system questions pending verification, not specific robot-control schemes.
 
@@ -200,8 +200,8 @@ The mechanisms of specific fusion methods, independent contributions of each mod
 | F/M04, F/M05, F/M08, F/M12 (supplementary candidates) | Modality processing, features, adaptation, baselines, and evaluation |
 | F/C07, F/M09, F/Q01 (supplementary candidates) | Shared control and attribution of signal sources |
 
-The above are candidate dependencies; formal node main text and review records have not been obtained. Further reading directions: R-10, R-11, R-12, R-15, R-16, R-18, R-21; D-09, D-14, D-15; P-01, P-04, P-07. Candidate navigation entries N/T03 and N/T06.
+The above are candidate dependencies; formal node main text and review records have not been obtained. Further reading directions: R-10, R-11, R-12, R-15, R-16, R-18, R-21; D-09, D-14, D-15; P-01, P-04, P-07. Candidate navigation entries N/T03 and N/T06 are to be connected after review.
 
-## 关键文献与资料
+## References
 
 Editorial basis: R-20 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_ and related candidate nodes; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; _BCI Knowledge Curation Construction Agent Prompt v1.0_. The above serve only scope and organizational conventions and are not scientific evidence. Reviewed Foundation main text and original studies have not been obtained, so no fabricated citations or scientific reference table are generated.

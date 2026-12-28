@@ -1,21 +1,16 @@
 ---
 publish: true
-type: method
-title: "Hodgkin-Huxley Model"
-axis: Methods and Models
-category: "Theoretical and Computational Models"
-core: false
-description: "A testable biophysical model composed of membrane capacitance, ionic conductances, and voltage-dependent gating kinetics, used to explain and predict the generation, propagation, and excitability changes of action potentials under specified conditions."
 aliases:
   - HH model
   - Hodgkin–Huxley model
   - Hodgkin-Huxley model
   - Hodgkin–Huxley Model
+title: Hodgkin-Huxley Model
+description: A testable biophysical model composed of membrane capacitance, ionic conductances, and voltage-dependent gating kinetics, used to explain and predict the generation, propagation, and excitability changes of action potentials under specified conditions.
+created: 2026-11-29T03:36:08.958Z
 tags:
   - Type/Method
   - Layer/Observation
-review_status: needs_review
-agent: "GPT-6"
 ---
 
 # Hodgkin-Huxley Model
@@ -225,11 +220,11 @@ NEURON provides a simulation environment for multicompartment membrane current m
 - **Molecules, cells, and mechanisms**: action potential, voltage-gated sodium channel, voltage-gated potassium channel, Nav1.2/Nav1.6, axon initial segment, dendritic backpropagation, membrane potential, reversal potential, gating current, ion channel stochasticity.
 - **Cross-topic connections**: excitability and threshold, neural coding, reproducibility, model identifiability, evidence and causal inference.
 
-## 关键文献与资料
+## References
 
 > **Citation convention:** The main text uniformly uses `(Author, Year, Journal abbreviation)`; the four 1952 _J Physiol_ studies by the same author combination are labeled `1952a–1952d` in the order of the table in this article, to avoid confusing the four. The literature table marks "nature of the material" and "main support/limitations"; material type is not a ranking of evidence strength. This table is not a systematic review or an exhaustive search of all years.
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| Main-text citation | Authors, year, and full title | Journal, volume, and pages | DOI / permanent link | Nature of material | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | `(Hodgkin & Huxley, 1939, Nature)` | A. L. Hodgkin; A. F. Huxley (1939). _Action Potentials Recorded from Inside a Nerve Fibre_ | Nature 144: 710–711 | [doi:10.1038/144710a0](https://doi.org/10.1038/144710a0) | Original electrophysiological experiment | Demonstrated that action potentials can be recorded from inside the giant axon; did not give the later conductance gating equations. |
 | `(Hodgkin & Katz, 1949, J Physiol)` | A. L. Hodgkin; B. Katz (1949). _The effect of sodium ions on the electrical activity of the giant axon of the squid_ | J Physiol 108(1): 37–77 | [doi:10.1113/jphysiol.1949.sp004310](https://doi.org/10.1113/jphysiol.1949.sp004310) | Original ion-manipulation experiment | Supports the dependence of the action potential on extracellular Na⁺; does not directly measure the molecular structure of each channel. |
@@ -246,7 +241,7 @@ NEURON provides a simulation environment for multicompartment membrane current m
 | `(Noda et al., 1984, Nature)` | M. Noda; S. Shimizu; T. Tanabe; et al. (1984). _Primary structure of Electrophorus electricus sodium channel deduced from cDNA sequence_ | Nature 312: 121–127 | [doi:10.1038/312121a0](https://doi.org/10.1038/312121a0) | Original molecular cloning study | Establishes molecular sequence evidence for the voltage-gated Na⁺ channel; different from directly measuring protein amount by fitting effective conductance. |
 | `(Spruston et al., 1993, J Neurophysiol)` | N. Spruston; D. B. Jaffe; S. H. Williams; D. Johnston (1993). _Voltage- and space-clamp errors associated with the measurement of electrotonically remote synaptic events_ | J Neurophysiol 70(2): 781–802 | [doi:10.1152/jn.1993.70.2.781](https://doi.org/10.1152/jn.1993.70.2.781) | Methodological analysis and model | Studies voltage- and space-clamp errors in measuring distal events; the object is dendritic synaptic events and cannot directly replace error calibration for every ion channel. |
 | `(Stuart & Sakmann, 1994, Nature)` | G. J. Stuart; B. Sakmann (1994). _Active propagation of somatic action potentials into neocortical pyramidal cell dendrites_ | Nature 367: 69–72 | [doi:10.1038/367069a0](https://doi.org/10.1038/367069a0) | Original dendritic electrophysiological experiment | Demonstrates the importance of active dendritic conduction; suggests the necessity of spatial structure and active channels for models. |
-| `(Mainen & Sejnowski, 1995, Science)` | Z. F. Mainen; T. J. Sejnowski (1995). _[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability\|Reliability]] of spike timing in neocortical neurons_ | Science 268(5216): 1503–1506 | [doi:10.1126/science.7770778](https://doi.org/10.1126/science.7770778) | Original electrophysiological experiment | Spike-time precision depends on input temporal structure; does not prove that a given model is accurate for all inputs. |
+| `(Mainen & Sejnowski, 1995, Science)` | Z. F. Mainen; T. J. Sejnowski (1995). _Reliability of spike timing in neocortical neurons_ | Science 268(5216): 1503–1506 | [doi:10.1126/science.7770778](https://doi.org/10.1126/science.7770778) | Original electrophysiological experiment | Spike-time precision depends on input temporal structure; does not prove that a given model is accurate for all inputs. |
 | `(Mainen & Sejnowski, 1996, Nature)` | Z. F. Mainen; T. J. Sejnowski (1996). _Influence of dendritic structure on firing pattern in model neocortical neurons_ | Nature 382: 363–366 | [doi:10.1038/382363a0](https://doi.org/10.1038/382363a0) | Multicompartment computational study | Different dendritic geometries can affect firing patterns; computational conclusions must be judged together with physiological data. |
 | `(Fox, 1997, Biophys J)` | R. F. Fox (1997). _Stochastic versions of the Hodgkin-Huxley equations_ | Biophys J 72(5): 2068–2074 | [doi:10.1016/S0006-3495(97)78850-7](https://doi.org/10.1016/S0006-3495\(97\)78850-7) | Stochastic simulation methods paper | Proposes HH-type noise approximations; error depends on the true channel stochastic dynamics model. |
 | `(Hines & Carnevale, 1997, Neural Comput)` | M. L. Hines; N. T. Carnevale (1997). _The NEURON simulation environment_ | Neural Comput 9(6): 1179–1209 | [doi:10.1162/neco.1997.9.6.1179](https://doi.org/10.1162/neco.1997.9.6.1179) | Simulation software and numerical methods | Provides a compartmental and numerical solving environment; software running does not mean any model has passed biological validation. |
@@ -255,7 +250,7 @@ NEURON provides a simulation environment for multicompartment membrane current m
 | `(Izhikevich, 2003, IEEE Trans Neural Netw)` | E. M. Izhikevich (2003). _Simple model of spiking neurons_ | IEEE Trans Neural Netw 14(6): 1569–1572 | [doi:10.1109/TNN.2003.820440](https://doi.org/10.1109/TNN.2003.820440) | Simplified spiking model method | Low computational cost and able to simulate multiple firing classes; lacks the same ionic kinetic explanation as HH. |
 | `(Prinz et al., 2004, Nat Neurosci)` | A. A. Prinz; D. Bucher; E. Marder (2004). _Similar network activity from disparate circuit parameters_ | Nat Neurosci 7(12): 1345–1352 | [doi:10.1038/nn1352](https://doi.org/10.1038/nn1352) | Large-scale computational model study | Multiple parameter combinations produce similar network activity; proves parameter degeneracy in a specific model, not that identification is impossible in all cases. |
 | `(Clay, 2005, Prog Biophys Mol Biol)` | J. R. Clay (2005). _Axonal excitability revisited_ | Prog Biophys Mol Biol 88(1): 59–90 | [doi:10.1016/j.pbiomolbio.2003.12.004](https://doi.org/10.1016/j.pbiomolbio.2003.12.004) | Critical review of mechanism/model | Summarizes the applicability of classical HH to the squid giant axon and revisions of gating mechanisms; not a single new experiment. |
-| `(Brette & Gerstner, 2005, J Neurophysiol)` | R. Brette; W. Gerstner (2005). _Adaptive Exponential [[TBF-BS/EN/03_Methods and Models/Theoretical and Computational Models/Integrate-and-Fire Model\|Integrate-and-Fire Model]] as an Effective Description of Neuronal Activity_ | J Neurophysiol 94(5): 3637–3642 | [doi:10.1152/jn.00686.2005](https://doi.org/10.1152/jn.00686.2005) | Simplified model and fitting study | Provides an alternative route for spike-timing models and parameter estimation; not equivalent to a true gating biophysical model. |
+| `(Brette & Gerstner, 2005, J Neurophysiol)` | R. Brette; W. Gerstner (2005). _Adaptive Exponential Integrate-and-Fire Model as an Effective Description of Neuronal Activity_ | J Neurophysiol 94(5): 3637–3642 | [doi:10.1152/jn.00686.2005](https://doi.org/10.1152/jn.00686.2005) | Simplified model and fitting study | Provides an alternative route for spike-timing models and parameter estimation; not equivalent to a true gating biophysical model. |
 | `(Achard & De Schutter, 2006, PLoS Comput Biol)` | P. Achard; E. De Schutter (2006). _Complex Parameter Landscape for a Complex Neuron Model_ | PLoS Comput Biol 2(7): e94 | [doi:10.1371/journal.pcbi.0020094](https://doi.org/10.1371/journal.pcbi.0020094) | Complex parameter-space computational study | Shows multiple feasible parameter regions and model identifiability issues; results depend on the model and the evaluation function. |
 | `(Naundorf et al., 2006, Nature)` | B. Naundorf; F. Wolf; M. Volgushev (2006). _Unique features of action potential initiation in cortical neurons_ | Nature 440: 1060–1063 | [doi:10.1038/nature04610](https://doi.org/10.1038/nature04610) | Experimental and modeling study | Proposes the peculiarity of cortical action potential initiation dynamics and its explanation; competing explanations such as compartmental models exist subsequently. |
 | `(Marder & Goaillard, 2006, Nat Rev Neurosci)` | E. Marder; J.-M. Goaillard (2006). _Variability, compensation and homeostasis in neuron and network function_ | Nat Rev Neurosci 7: 563–574 | [doi:10.1038/nrn1949](https://doi.org/10.1038/nrn1949) | Review and convergence of evidence | Summarizes neuronal parameter variability, compensation, and functional homeostasis; does not mean that arbitrary parameter changes have no effect on function. |

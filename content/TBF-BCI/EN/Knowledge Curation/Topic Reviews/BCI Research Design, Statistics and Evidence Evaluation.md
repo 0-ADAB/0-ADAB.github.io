@@ -11,8 +11,8 @@ agent: GPT-6.2
 # BCI Research Design, Statistics and Evidence Evaluation
 
 > **Topic introduction:** Organized along the relation between research claims and evidence, this topic covers design and statistical evaluation of brain–computer interface (BCI) research from algorithm validation to clinical studies. The reading focus is to identify what question a study answered, what comparisons it made, what information entered the analysis, and to what scope its conclusions can be generalized.
->
-> **Evidence boundary:** This is a deepened structural review draft organized according to the master blueprint, topic review template, and curation norms. Reviewed Foundation main text, original studies, and specific evidence-admission rules have not yet been obtained. No unverified statistical conclusions, clinical effect sizes, sample-size calculations, or uniform evidence grades are provided.
+
+Reviewed Foundation main text, original studies, and specific evidence-admission rules have not yet been obtained. No unverified statistical conclusions, clinical effect sizes, sample-size calculations, or uniform evidence grades are provided.
 
 ## Topic Scope and Reading Objectives
 
@@ -24,7 +24,7 @@ R-05 covers mathematical and statistical foundations, R-21 covers datasets and r
 
 Core dependencies are F/C06 Signal and Statistical Foundations, F/C09 Evaluation Metrics and Evidence Concepts, F/M12 Experiments, Benchmarks and Clinical Evaluation, and F/Q06 Clinical and Real-World.
 
-Priority verification targets are C-065 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Statistical Hypothesis Testing and Multiple Comparisons|Statistical Hypothesis Testing and Multiple Comparisons]], C-066 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Effect Size and Confidence Interval|Effect Size and Confidence Intervals]], C-067 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Correlation and Causation|Correlation and Causation]], C-068 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Probability Distributions and Bayesian Inference|Probability Distributions and Bayesian Inference]], modeling and generalization concepts in C-069 to C-072, and clinical outcome, clinical importance, and bias concepts in C-108, C-109, and C-111.
+Priority verification targets are C-065 Statistical Hypothesis Testing and Multiple Comparisons, C-066 Effect Size and Confidence Intervals, C-067 Correlation and Causation, C-068 Probability Distributions and Bayesian Inference, modeling and generalization concepts in C-069 to C-072, and clinical outcome, clinical importance, and bias concepts in C-108, C-109, and C-111.
 
 Formal main text must distinguish research object, observation unit, analysis unit, independent evaluation object, and inference scope. Specific definitions, calculation methods, and validity conditions must be inherited from reviewed nodes and original sources.
 
@@ -236,6 +236,6 @@ Statistical results, evidence grades, effect sizes, or clinical importance of an
 
 The above are candidate dependencies; actual nodes have not been verified. Further reading directions: R-05, R-14, R-21, R-26, R-31, R-33, R-34, R-35; P-01, P-02, P-04, P-09. Candidate navigation entry: N/E01.
 
-## 关键文献与资料
+## References
 
 Editorial basis: R-32 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; _BCI Knowledge Curation Construction Agent Prompt v1.0_. The above files support only editorial scope and conventions and are not scientific or statistical result evidence. Reviewed Foundation main text, original studies, and evidence-admission rules have not been obtained, so no scientific citations or reference table are generated for now.

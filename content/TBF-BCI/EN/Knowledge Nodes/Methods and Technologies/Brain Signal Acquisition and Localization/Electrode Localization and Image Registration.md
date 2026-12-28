@@ -1,15 +1,13 @@
 ---
 publish: true
-type: method
+aliases:
+  - Electrode localization
+  - Electrode localization and image coregistration
+  - Electrode digitization
+  - Electrode coregistration
 title: Electrode Localization and Image Registration
 description: Measure or identify electrode positions from images, align them with anatomical images through explicit coordinate transformations, and evaluate the uncertainty of localization, registration, brain-shift correction, and regional labeling.
-aliases:
-- Electrode localization
-- Electrode localization and image coregistration
-- Electrode digitization
-- Electrode coregistration
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-19T06:26:15.118Z
 ---
 
 # Electrode Localization and Image Registration
@@ -291,9 +289,9 @@ To be supplemented: independent ground-truth studies of different digitization d
 
 10–20 and 10–10 electrode placement systems (standard labels); EEG source localization (forward and inverse models); cortical EEG recording techniques (ECoG); stereotactic EEG recording (SEEG). The actual filing and backlinks in the knowledge base were not checked, so for now the association is by topic text only.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Clausner et al., 2017, Front Neurosci)|Clausner T et al. Photogrammetry-Based Head Digitization for Rapid and Accurate Localization of EEG Electrodes and MEG Fiducial Markers Using a Single Digital SLR Camera|11:264|<https://doi.org/10.3389/fnins.2017.00264>|Original methodological study|Methods, Results, and Fig. 6 accessible; static phantom and multiple error definitions |
 | (Fitzpatrick et al., 1998, IEEE TMI)|Fitzpatrick JM, West JB, Maurer CR Jr. Predicting error in rigid-body point-based registration|17:694–702|<https://pubmed.ncbi.nlm.nih.gov/9874293/>|Original methodological study|Abstract; the distinction between FRE and TRE, complete analytical error formulas not verified |
@@ -302,4 +300,4 @@ To be supplemented: independent ground-truth studies of different digitization d
 | (Groppe et al., 2017, J Neurosci Methods)|Groppe DM et al. iELVis: An open source MATLAB toolbox for localizing and visualizing human intracranial electrode data|2017|<https://pubmed.ncbi.nlm.nih.gov/28192130/>|Method and software study|Abstract; tool pipeline, brain shift, and atlas mapping |
 | (MNE-Python, Source Alignment)|MNE-Python contributors. Source alignment and coordinate frames|Online official tutorial, verified on 2026-12-08|<https://mne.tools/stable/auto_tutorials/forward/20_source_alignment.html>|Official technical documentation|Coordinates and alignment visualization, version updated with stable, code not executed |
 | (MNE-Python, v1.2.2, Intracranial Contacts)|MNE-Python contributors. Locating intracranial electrode contacts|v1.2.2|<https://mne.tools/1.2/auto_tutorials/clinical/10_ieeg_localize.html>|Official tutorial|CT/MRI registration and contact identification; not run |
-| (BIDS, v1.6.0, iEEG Specification)|Brain Imaging Data Structure contributors. Intracranial [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography\|Electroencephalography]]|v1.6.0|<https://bids-specification.readthedocs.io/en/v1.6.0/04-modality-specific-files/04-intracranial-electroencephalography.html>|Official data specification|Coordinates, units, processing metadata |
+| (BIDS, v1.6.0, iEEG Specification)|Brain Imaging Data Structure contributors. Intracranial Electroencephalography|v1.6.0|<https://bids-specification.readthedocs.io/en/v1.6.0/04-modality-specific-files/04-intracranial-electroencephalography.html>|Official data specification|Coordinates, units, processing metadata |

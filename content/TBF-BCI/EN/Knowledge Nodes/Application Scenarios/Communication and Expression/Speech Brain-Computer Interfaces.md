@@ -1,16 +1,13 @@
 ---
 publish: true
-type: application
-title: "Speech Brain-Computer Interfaces"
-description: "A comprehensive speech BCI application for people with severe speech motor impairment, covering the shared scientific foundations, clinical evidence, cross-individual adaptation, and practical translation conditions of text, synthesized speech, and multimodal expression."
 aliases:
-- 语音脑机接口
-- 言语神经假体
-- speech brain-computer interface
-- speech neuroprosthesis
-review_status: needs_review
-agent: GPT-6.2
-source: 复制自脑科学森林：forAccess/05_应用与转化轴/神经工程/言语脑机接口.md（2026-12-07 复制新增）
+  - 语音脑机接口
+  - 言语神经假体
+  - speech brain-computer interface
+  - speech neuroprosthesis
+title: Speech Brain-Computer Interfaces
+description: A comprehensive speech BCI application for people with severe speech motor impairment, covering the shared scientific foundations, clinical evidence, cross-individual adaptation, and practical translation conditions of text, synthesized speech, and multimodal expression.
+created: 2026-12-19T06:26:15.591Z
 ---
 
 # Speech Brain-Computer Interfaces
@@ -241,11 +238,11 @@ The following specialized nodes have already been delivered in this conversation
 | Brain-controlled digital avatars and facial expression | Facial animation, volitional expressions and gestures, multimodal control |
 | Brain-controlled binary choice and yes/no communication | Binary answers and reliability verification when no effective output exists |
 | Brain-controlled handwriting input, brain-controlled letter spelling, and text input | Alternative communication driven by non-speech movements or character selection |
-| [[TBF-BCI/EN/Knowledge Nodes/Application Scenarios/Communication and Expression/Handwriting and Typing Brain-Computer Interfaces\|Handwriting and typing brain–computer interfaces]] | Related comprehensive application node |
+| Handwriting and typing brain–computer interfaces | Related comprehensive application node |
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Chartier et al., 2018, Neuron) | Chartier J et al. Encoding of Articulatory Kinematic Trajectories in Human Speech Sensorimotor Cortex. | Neuron 98:1042–1054.e4 (2018) | [Original/permanent entry](https://doi.org/10.1016/j.neuron.2018.04.031) | Human basic neurophysiology study | This round verified the PubMed abstract and publisher search excerpts; supports articulator-trajectory encoding, not extrapolated to patient efficacy. |
 | (Moses et al., 2021, N Engl J Med) | Moses DA et al. Neuroprosthesis for Decoding Speech in a Paralyzed Person with Anarthria. | N Engl J Med 385:217–227 (2021) | [Original/permanent entry](https://doi.org/10.1056/NEJMoa2027540) | Human single-case original study | This round verified the PubMed abstract and NEJM and PMC text search excerpts, supporting 15.2 WPM, the language-model comparison, and task background; not all trials were re-verified. |
@@ -269,5 +266,5 @@ The following specialized nodes have already been delivered in this conversation
 | (Zhao et al., 2026, Nat Neurosci) | Zhao et al. A neural architecture for imagined and overt speech motor dynamics. | Nature Neuroscience, 29, 3116–3129 (2026) | [Original/permanent entry](https://doi.org/10.1038/s41593-026-02456-0) | Human neural-mechanism study | This round verified the publisher bibliography and text search excerpts; supports imagined and overt speech neural dynamics, not patient efficacy. |
 | (Li et al., 2026, Nat Rev Bioeng) | Li, Singh & Tandon. Transitioning from speech to language brain–computer interfaces. | Nat Rev Bioeng 4:702–704 (2026) | [Original/permanent entry](https://doi.org/10.1038/s44222-026-00460-4) | Forward-looking perspective article | This round verified the publisher bibliography and text search excerpts; supports the language-level interface research direction, not aphasia clinical efficacy. |
 | (Fogg et al., 2026, bioRxiv) | Fogg ZM et al. A generalizable speech neuroprosthesis. | bioRxiv, preprint (2026-07-27) | [Original/permanent entry](https://doi.org/10.64898/2026.07.23.739430) | Preprint; multi-user model study | The full PubMed abstract and preprint marker were opened, verifying six-person joint training, relative WER improvement, and few-shot fine-tuning; full-text item-by-item statistics and the formal publication await verification. |
-| (FDA, 2021, Guidance) | U.S. Food and Drug Administration. Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation—Non-clinical Testing and Clinical Considerations. | FDA guidance for industry and FDA staff (2021) | [Original/permanent entry](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing) | Official regulatory guidance document | This round verified FDA official web page search excerpts; supports IDE research and non-clinical testing guidance scope, not specific market approval. |
+| (FDA, 2021, Guidance) | U.S. Food and Drug Administration. Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation—Non-clinical Testing and Clinical Considerations. | FDA guidance for industry and FDA staff (2021) | [Original/permanent entry](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing) | Official regulatory guidance document | This round verified FDA official web page search excerpts; supports IDE research and non-clinical testing guidance scope, not specific market approval. |
 | (Fudan University, 2026, Chinese Speech BCI Research Announcement) | Fudan University. 2026. Fudan-led team helps ALS patient "speak" again. | Institutional announcement, 2026-11-27 | [Official announcement](https://www.fudan.edu.cn/en/2026/1127/c1092a151275/page.htm) | Institutional research disclosure, not a peer-reviewed paper | This round verified the official announcement search excerpt; supports disclosure of dual-target Chinese speech research. The complete original paper and independent verification were not obtained, so specific performance is not cited. |

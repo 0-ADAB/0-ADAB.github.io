@@ -1,12 +1,10 @@
 ---
 publish: true
-type: method
-title: "Point-Process Neural Decoding"
-description: "Methods that use the conditional intensity of neural spike events as an observation model and estimate behavioral or latent states through probabilistic inference, covering point-process filtering, marked point processes, and their application in invasive brain–computer interfaces."
 aliases:
   - Point process neural decoding
-review_status: needs_review
-agent: GPT-6.2
+title: Point-Process Neural Decoding
+description: Methods that use the conditional intensity of neural spike events as an observation model and estimate behavioral or latent states through probabilistic inference, covering point-process filtering, marked point processes, and their application in invasive brain–computer interfaces.
+created: 2026-12-18T18:07:04.501Z
 ---
 
 # Point-Process Neural Decoding
@@ -184,7 +182,7 @@ Three levels need to be distinguished: events in neural recordings are observati
 
 ### Deng et al. (2015, Neural Comput): Position Decoding Without Spike Sorting
 
-- Subjects and data: Rat locomotion on a linear track; 5 tetrodes in dorsal hippocampal [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/CA1|CA1]] and CA2, recording 840 s.
+- Subjects and data: Rat locomotion on a linear track; 5 tetrodes in dorsal hippocampal CA1 and CA2, recording 840 s.
 - Method: Four-channel peak amplitudes served as event marks; a kernel-estimated joint intensity model and Bayesian filtering were used; the event threshold was 40 μV.
 - Evaluation: Five-fold cross-validation; compared with a scheme that first performed manual spike sorting and then decoded.
 
@@ -218,9 +216,9 @@ Source locations: Introduction, Materials and Methods, Results, Figs. 4–6, S1 
 
 Basis: Truccolo et al. (2005, J Neurophysiol); Deng et al. (2015, Neural Comput, §§1–4, Appendix); Shanechi et al. (2016, PLoS Comput Biol, Discussion). This node establishes no evidence of long-term clinical efficacy in humans and does not infer from this that no related research exists in the field.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| Cited in text | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Truccolo et al., 2005, J Neurophysiol) | Truccolo W, Eden UT, Fellows MR, Donoghue JP, Brown EN. 2005. A point process framework for relating neural spiking activity to spiking history, neural ensemble, and extrinsic covariate effects | J Neurophysiol, 93(2), 1074–1089 | [DOI](https://doi.org/10.1152/jn.00697.2004); [PubMed](https://pubmed.ncbi.nlm.nih.gov/15356183/) | Original method study | Verified publication information, abstract, and publisher-retrievable text passages; access to the complete text was restricted |
 | (Brown et al., 2002, Neural Comput) | Brown EN, Barbieri R, Ventura V, Kass RE, Frank LM. 2002. The time-rescaling theorem and its application to neural spike train data analysis | Neural Comput, 14(2), 325–346 | [DOI](https://doi.org/10.1162/08997660252741149); [PubMed](https://pubmed.ncbi.nlm.nih.gov/11802915/) | Original method study | Verified PubMed abstract; supports the time-rescaling theorem and its use in goodness-of-fit testing; full-text derivations not verified |

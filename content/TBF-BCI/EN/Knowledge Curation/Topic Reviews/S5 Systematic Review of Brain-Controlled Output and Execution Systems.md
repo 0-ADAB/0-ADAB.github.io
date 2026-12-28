@@ -12,7 +12,7 @@ agent: GPT-6.2
 
 > **Topic Guide:** This topic starts from the decoding results delivered by S4 and organizes knowledge on how to form effective commands, perform device control, and carry out actual execution, helping readers distinguish model predictions, control commands, device actions, user goals, and task outcomes, and establishing a connection to the closed-loop feedback and adaptation of S6.
 
-> **Evidence Boundary:** This document is an in-depth structural review draft. Candidate knowledge comes from the Master Blueprint; reviewed Foundation main texts and scientific sources have not yet been obtained. It does not provide actual stimulation parameters, medical device control configurations, safety limits, device performance, or unverified clinical effects.
+Candidate knowledge comes from the Master Blueprint; reviewed Foundation main texts and scientific sources have not yet been obtained. It does not provide actual stimulation parameters, medical device control configurations, safety limits, device performance, or unverified clinical effects.
 
 ## Scope of the Topic and Reading Objectives
 
@@ -194,8 +194,8 @@ There is not yet reviewed node or original evidence support for specific control
 | F/M11 real-time integration and safety (supplementary candidate) | M-128, M-129, M-133 and verification required by actual systems |
 | F/C09 evaluation metrics and evidence concepts (supplementary candidate) | Concepts related to task performance, errors, latency, user and functional evaluation |
 
-The above are candidate mappings; file existence and review status have not yet been verified. Directions for further reading: R-11 neural decoding and models; R-13 closed-loop feedback, learning, and adaptation; R-15 closed-loop brain-environment interaction and real-time system integration; R-23 handwriting, speech and voice neuroprostheses; R-24 brain-controlled computers, robotic arms, and mobility assistance; R-25 brain-controlled electrical stimulation, exoskeletons, and walking restoration; D-12, D-13, D-15; P-05 low latency, reliability, and natural continuous control. Candidate navigation entries N/S5 and N/A02.
+The above are candidate mappings; file existence and review status have not yet been verified. Directions for further reading: R-11 neural decoding and models; R-13 closed-loop feedback, learning, and adaptation; R-15 closed-loop brain-environment interaction and real-time system integration; R-23 handwriting, speech and voice neuroprostheses; R-24 brain-controlled computers, robotic arms, and mobility assistance; R-25 brain-controlled electrical stimulation, exoskeletons, and walking restoration; D-12, D-13, D-15; P-05 low latency, reliability, and natural continuous control. Candidate navigation entries N/S5, N/A02 to be connected after review.
 
-## 关键文献与资料
+## References
 
 Editorial basis: BCI Knowledge Base Content Development Master Blueprint v1.0, R-12, N/S5, and corresponding candidate foundation nodes; Three-Stage Knowledge Organization Principles v1.0; Topic Review Template v0.1; Knowledge Curation Agent Prompt v1.0. The above materials are used to determine scope and structure, and do not serve as scientific or device safety evidence. Reviewed foundation nodes and related original materials have not yet been obtained; no scientific citations or reference list are established for now.

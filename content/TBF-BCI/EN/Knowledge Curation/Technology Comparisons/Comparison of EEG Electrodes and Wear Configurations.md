@@ -2,7 +2,7 @@
 publish: true
 type: technical_comparison
 title: "Comparison of EEG Electrodes and Wear Configurations"
-description: "Organizes a conditional technical comparison of scalp EEG electrodes by contact method, wear preparation, motion artifacts, repeated placement, and usage burden; currently a structural review draft awaiting foundational knowledge and evidence."
+description: "Organizes a conditional technical comparison of scalp EEG electrodes by contact method, wear preparation, motion artifacts, repeated placement, and usage burden"
 aliases: []
 review_status: draft
 agent: GPT-6.2
@@ -12,12 +12,11 @@ agent: GPT-6.2
 
 > **Comparison objective:** With the scalp electroencephalography (EEG) recording task, electrode configuration, and wearing conditions specified, understand the signal acquisition requirements, usage burden, and repeated-recording conditions of different electrodes and wear configurations.
 >
-> [!warning] Draft status
 > This draft is organized according to D-03 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_ and the technical comparison template. Foundation node text, human review records, and original scientific evidence have not yet been obtained, so no specific impedance, preparation time, artifact level, or decoding performance conclusions are entered.
 
 ## Comparison Scope and Objects
 
-This topic is limited to the electrodes and wear configurations involved in scalp electroencephalography ([[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography|Electroencephalography]], EEG) acquisition, focusing on contact, preparation, motion artifacts, and repeated-placement conditions.
+This topic is limited to the electrodes and wear configurations involved in scalp electroencephalography (Electroencephalography, EEG) acquisition, focusing on contact, preparation, motion artifacts, and repeated-placement conditions.
 
 The master blueprint lists non-invasive electrophysiological devices, brain signal acquisition and localization, measurement physics and materials, and long-term stability and generalization as candidate material scopes. This note treats the electrode itself and the complete wear configuration as two distinct comparison levels.
 
@@ -107,11 +106,11 @@ Candidate foundational dependencies designated by master blueprint D-03:
 - F/M01: Brain signal acquisition and localization.
 - F/Q02: Long-term stability and generalization.
 
-Related navigation topics are N/S2, N/T08, and N/E04; related curation candidates include R-09, [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/S2 Systematic Review of BCI Acquisition and Hardware Systems|S2 Systematic Review of BCI Acquisition and Hardware Systems]], and R-16, [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/EEG Brain-Computer Interface Systems and Typical Paradigms|EEG Brain-Computer Interface Systems and Typical Paradigms]].
+Related navigation topics are N/S2, N/T08, and N/E04; related curation candidates include R-09, S2 Systematic Review of BCI Acquisition and Hardware Systems, and R-16, EEG Brain-Computer Interface Systems and Typical Paradigms.
 
 The actual node files, review status, and corresponding sources have not been verified; the above are only candidate dependencies and reading scopes, and no formal Obsidian wikilinks are created.
 
-## 关键文献与资料
+## References
 
 No scientific materials actually supporting electrode performance, wearing differences, or usage conditions were obtained in this round, so no scientific reference table is listed.
 

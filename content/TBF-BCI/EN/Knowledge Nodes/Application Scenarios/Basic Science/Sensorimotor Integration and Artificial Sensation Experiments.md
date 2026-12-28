@@ -1,11 +1,8 @@
 ---
 publish: true
-type: application
-title: "Sensorimotor Integration and Artificial Sensation Experiments"
-description: "Taking closed-loop sensory feedback in brain-computer interfaces as the research setting, this entry introduces the induction and discrimination of artificial touch and proprioception and their use in motor tasks, and organizes functional evidence, maturity, and safety boundaries from animal and human experiments."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: Sensorimotor Integration and Artificial Sensation Experiments
+description: Taking closed-loop sensory feedback in brain-computer interfaces as the research setting, this entry introduces the induction and discrimination of artificial touch and proprioception and their use in motor tasks, and organizes functional evidence, maturity, and safety boundaries from animal and human experiments.
+created: 2026-12-19T06:26:15.520Z
 ---
 
 # Sensorimotor Integration and Artificial Sensation Experiments
@@ -16,7 +13,7 @@ agent: GPT-6.2
 
 Motor control depends not only on motor commands but also on sensing limb position, object contact, and applied force. In tasks such as brain-controlled robotic arms, vision can provide partial state information but cannot adequately substitute for touch and proprioception. Artificial-sensation experiments study how to supplement this information and test whether feedback genuinely helps task execution (Tabot et al., 2015, Neurobiol Dis).
 
-Artificial Sensation, as used in this entry, mainly refers to sensory experiences induced or conveyed through artificially controlled stimulation. [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Sensorimotor Integration|Sensorimotor Integration]] here refers to the use of sensory information in motor planning, execution, and adjustment, not simply the simultaneous occurrence of stimulation and neural recording.
+Artificial Sensation, as used in this entry, mainly refers to sensory experiences induced or conveyed through artificially controlled stimulation. Sensorimotor Integration here refers to the use of sensory information in motor planning, execution, and adjustment, not simply the simultaneous occurrence of stimulation and neural recording.
 
 Human studies have confirmed that specific intracortical stimulation can induce tactile sensations localized to the hand; in a bidirectional BCI experiment, adding tactile feedback shortened the time for one tetraplegic participant to complete robotic-arm object manipulation. This demonstrates functional benefit under specific systems and task conditions, and does not mean comprehensive restoration of natural sensation or generally established clinical efficacy (Flesher et al., 2016, Sci Transl Med; Flesher et al., 2021, Science).
 
@@ -45,11 +42,11 @@ The above classification is the application-scope division of this entry. Human 
 
 Touch provides information about contact location, pressure, object surface properties, and slip; Proprioception provides information about the position and movement state of body parts. Both participate in reaching, grasping, and object manipulation. Individuals lacking somatic sensation may have limited fine manipulation even if some motor ability remains (Tabot et al., 2015, Neurobiol Dis).
 
-The [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Primary Somatosensory Cortex|Primary Somatosensory Cortex]] (S1) contains multiple functional areas with somatotopic organization. Different areas respond differently to skin stimulation and limb movement information. This provides a physiological basis for selecting stimulation sites for artificial feedback, but a user's subjective sensation cannot be determined from anatomical location alone and still requires actual measurement (Tabot et al., 2015, Neurobiol Dis; Flesher et al., 2016, Sci Transl Med).
+The Primary Somatosensory Cortex (S1) contains multiple functional areas with somatotopic organization. Different areas respond differently to skin stimulation and limb movement information. This provides a physiological basis for selecting stimulation sites for artificial feedback, but a user's subjective sensation cannot be determined from anatomical location alone and still requires actual measurement (Tabot et al., 2015, Neurobiol Dis; Flesher et al., 2016, Sci Transl Med).
 
 ### Induction and Encoding of Artificial Sensation
 
-[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Neural Writing and Feedback Technologies/Intracortical Microstimulation (ICMS)|Intracortical Microstimulation (ICMS)]] applies electrical stimulation through electrodes implanted in the cortex and can induce some somatosensory experiences. Human studies found that stimulating different electrodes produces sensations at different locations and that changing stimulation amplitude modulates sensation intensity; a single-case study also reported two modalities, proprioception and cutaneous sensation (Flesher et al., 2016, Sci Transl Med; Armenta Salas et al., 2018, eLife).
+Intracortical Microstimulation (ICMS) applies electrical stimulation through electrodes implanted in the cortex and can induce some somatosensory experiences. Human studies found that stimulating different electrodes produces sensations at different locations and that changing stimulation amplitude modulates sensation intensity; a single-case study also reported two modalities, proprioception and cutaneous sensation (Flesher et al., 2016, Sci Transl Med; Armenta Salas et al., 2018, eLife).
 
 Artificial Sensory Encoding converts states measured by external devices into usable sensory information. For example, a stimulation channel is selected based on the contact location of a robotic hand, and stimulation intensity is adjusted according to finger force. This approach has been used in human robotic-arm control research (Flesher et al., 2021, Science).
 
@@ -67,7 +64,7 @@ These dimensions are an evaluation framework recommended by this entry, not a un
 
 ### Bidirectional BCI and the Sensorimotor Loop
 
-A [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Bidirectional Brain-Computer Interface|Bidirectional BCI]] here refers to a system that both acquires brain activity for control and conveys sensory information to the user through direct brain stimulation. A representative implementation records [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Primary Motor Cortex|Primary Motor Cortex]] (M1) neural activity to control an actuator and stimulates S1 based on the actuator's state (O'Doherty et al., 2011, Nature; Flesher et al., 2021, Science).
+A Bidirectional BCI here refers to a system that both acquires brain activity for control and conveys sensory information to the user through direct brain stimulation. A representative implementation records Primary Motor Cortex (M1) neural activity to control an actuator and stimulates S1 based on the actuator's state (O'Doherty et al., 2011, Nature; Flesher et al., 2021, Science).
 
 The following flow is a textual summary of the common structure of the two studies above and does not represent the complete hardware and software configuration of any one system:
 
@@ -217,9 +214,9 @@ For research involving human neural recording and stimulation, it is recommended
 
 These are risk-management concerns raised by this entry and do not mean any study has completed them item by item, nor are they a regulatory-compliance conclusion for a specific jurisdiction. Specific human experiments and clinical applications must follow approved research protocols and applicable norms.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (O'Doherty et al., 2011, Nature) | Joseph E. O'Doherty et al. (2011). Active tactile exploration using a brain-machine-brain interface. | Nature, 479(7372), 228–231 | [DOI](https://doi.org/10.1038/nature10489); [PubMed](https://pubmed.ncbi.nlm.nih.gov/21976021/) | Original animal study | Abstract and captions of Figs. 1–4: two monkeys, virtual-object discrimination, recording-stimulation time multiplexing; does not support human efficacy or subjective sensory properties. |
 | (Tabot et al., 2015, Neurobiol Dis) | Gregg A. Tabot et al. (2015). Restoring tactile and proprioceptive sensation through a brain interface. | Neurobiology of Disease, November 2015 issue; published online 2014 | [DOI](https://doi.org/10.1016/j.nbd.2014.08.029); [PMC full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC4362964/) | Academic review | Read relevant main-text sections and descriptions of Figs. 1–2: somatosensory function, S1 somatotopy, sensory encoding, and translation issues; not standalone clinical efficacy evidence. |

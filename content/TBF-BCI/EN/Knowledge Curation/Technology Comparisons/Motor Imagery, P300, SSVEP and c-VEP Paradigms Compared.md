@@ -2,7 +2,7 @@
 publish: true
 type: technical_comparison
 title: "Motor Imagery, P300, SSVEP and c-VEP Paradigms Compared"
-description: "Organizes a technical comparison of motor imagery, P300, steady-state visual evoked potential, and code-modulated visual evoked potential paradigms around task design, stimulus dependence, training conditions, and evaluation criteria; currently a structural review draft awaiting supporting foundation knowledge and evidence."
+description: "Organizes a technical comparison of motor imagery, P300, steady-state visual evoked potential, and code-modulated visual evoked potential paradigms around task design, stimulus dependence, training conditions, and evaluation criteria"
 aliases: []
 review_status: draft
 agent: GPT-6.2
@@ -12,16 +12,15 @@ agent: GPT-6.2
 
 > **Comparison objective:** On the premise that the interaction task, experimental paradigm, and evaluation protocol are clearly specified, to understand the neural information, stimuli and user tasks, calibration and training, and control performance involved in different brain–computer interface paradigms, as well as the conditions under which the corresponding comparisons apply.
 >
-> [!warning] Draft status
 > This draft is organized according to D-06 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_ and the technical comparison template. Foundation node text, human review records, and original scientific evidence have not yet been obtained; therefore, specific accuracy, information transfer rate, training duration, or paradigm superiority conclusions are not provided.
 
 ## Comparison Scope and Objects
 
-This topic addresses four candidate experimental paradigms of electroencephalography-based brain–computer interfaces ([[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography|Electroencephalography]]-based Brain–Computer Interface, EEG-BCI):
+This topic addresses four candidate experimental paradigms of electroencephalography-based brain–computer interfaces (Electroencephalography-based Brain–Computer Interface, EEG-BCI):
 
 | Candidate paradigm | Terminology and scope notes |
 | --- | --- |
-| Motor imagery ([[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Imagery\|Motor Imagery]], MI) | Actual task, instructions, and neural-signal basis of the motor imagery paradigm to be verified |
+| Motor imagery (Motor Imagery, MI) | Actual task, instructions, and neural-signal basis of the motor imagery paradigm to be verified |
 | P300 paradigm | Specific stimulus design, task requirements, and definition of the event-related potential to be verified |
 | Steady-state visual evoked potential (Steady-State Visual Evoked Potential, SSVEP) paradigm | Actual stimuli, task, and definitions of the related signals to be verified |
 | Code-modulated visual evoked potential (Code-modulated Visual Evoked Potential, c-VEP) paradigm | Stimulus encoding, experimental protocol, and definitions of the related signals to be verified |
@@ -126,11 +125,11 @@ Candidate foundation dependencies designated by Master Blueprint D-06:
 - F/M02: Experimental paradigms and task design.
 - F/M05: Feature extraction and representation.
 
-Related navigation topics are N/T05 and N/S4; related curation candidates include D-07 [[TBF-BCI/EN/Knowledge Curation/Technology Comparisons/Visual, Auditory and Tactile Selection Paradigms Compared|Visual, Auditory and Tactile Selection Paradigms Compared]], D-08 [[TBF-BCI/EN/Knowledge Curation/Technology Comparisons/Synchronous vs Asynchronous Brain-Computer Interfaces|Synchronous vs Asynchronous Brain-Computer Interfaces]] Compared, and R-16 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/EEG Brain-Computer Interface Systems and Typical Paradigms|EEG Brain-Computer Interface Systems and Typical Paradigms]].
+Related navigation topics are N/T05 and N/S4; related curation candidates include D-07 Visual, Auditory and Tactile Selection Paradigms Compared, D-08 Synchronous vs Asynchronous Brain-Computer Interfaces Compared, and R-16 EEG Brain-Computer Interface Systems and Typical Paradigms.
 
 Actual foundation node files and review status have not been confirmed in this round, and no formal Obsidian wikilinks are established.
 
-## 关键文献与资料
+## References
 
 This round has not obtained original scientific materials supporting the specific mechanisms, task performance, or usage conditions of the four paradigms, so no table of scientific references is listed for now.
 

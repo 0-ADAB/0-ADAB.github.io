@@ -1,11 +1,8 @@
 ---
 publish: true
-type: question
-title: "How Can Repeatability Be Maintained Across Repeated Donning of Non-invasive Devices?"
-description: "Organizes electrode localization, contact quality, reference and acquisition configuration, task state, and cross-session decoding consistency for repeated donning of non-invasive brain–computer interfaces, clarifying validation methods based on positioning studies, multi-center wet/dry electrode comparisons, and longitudinal data."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: How Can Repeatability Be Maintained Across Repeated Donning of Non-invasive Devices?
+description: Organizes electrode localization, contact quality, reference and acquisition configuration, task state, and cross-session decoding consistency for repeated donning of non-invasive brain–computer interfaces, clarifying validation methods based on positioning studies, multi-center wet/dry electrode comparisons, and longitudinal data.
+created: 2026-12-19T06:26:15.861Z
 ---
 
 # How Can Repeatability Be Maintained Across Repeated Donning of Non-invasive Devices?
@@ -14,7 +11,7 @@ agent: GPT-6.2
 
 ## Why It Matters
 
-Non-invasive electroencephalography ([[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography|Electroencephalography]], EEG) devices usually must be removed and reinstalled repeatedly. Even with the same electrode cap and channel names, actual scalp locations, contact pressure, impedance, and reference potential can change. Human positioning studies have measured across-donning position variation of electrode caps without scalp-distance measurement; multi-day motor imagery data show that cross-session classification performance for the same person can be substantially lower than within-session performance (Atcherson et al., 2007, Brain Topogr; Ma et al., 2022, Sci Data).
+Non-invasive electroencephalography (Electroencephalography, EEG) devices usually must be removed and reinstalled repeatedly. Even with the same electrode cap and channel names, actual scalp locations, contact pressure, impedance, and reference potential can change. Human positioning studies have measured across-donning position variation of electrode caps without scalp-distance measurement; multi-day motor imagery data show that cross-session classification performance for the same person can be substantially lower than within-session performance (Atcherson et al., 2007, Brain Topogr; Ma et al., 2022, Sci Data).
 
 On the other hand, a multi-center dry-electrode study reported higher mean contact impedance and shorter preparation time, while detecting no significant difference from gel electrodes in the measured signal metrics (Ng et al., 2022, Sensors). Therefore, low impedance, fast donning, or cap size alone cannot determine whether an entire system is repeatable.
 
@@ -31,7 +28,7 @@ This node focuses on scalp-EEG non-invasive BCIs, covering repeated donning of g
 | Montage (montage) | Electrode positions, naming, reference, and channel composition; context of use must be specified |
 | Within-session repeatability (within-session repeatability) | Consistency of repeated measurements under the same installation and specified conditions |
 | Cross-session repeatability (cross-session repeatability) | Consistency across different measurement sessions, including reinstallation and state changes |
-| [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility\|Reproducibility]] (reproducibility) | Consistency of results when operator, institution, or equipment conditions are explicitly changed |
+| Reproducibility (reproducibility) | Consistency of results when operator, institution, or equipment conditions are explicitly changed |
 | Calibration (calibration) | Adjusting individual- or session-specific signal-processing and decoding parameters according to specified tasks and data |
 | Channel availability (channel availability) | Proportion or duration of channels usable under predefined quality rules |
 
@@ -90,8 +87,8 @@ The EEG extension of the Brain Imaging Data Structure (EEG Brain Imaging Data St
 
 | BCI paradigm | Features to be examined | Interaction of donning with other factors |
 | --- | --- | --- |
-| [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Imagery\|Motor Imagery]] ([[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Imagery\|Motor Imagery]], MI) | Sensorimotor rhythm and spatial covariance | Electrode position, imagery strategy, fatigue, and practice |
-| [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Event-Related Potential\|Event-Related Potential]] ([[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Event-Related Potential\|Event-Related Potential]], ERP) | Time-locked waveform, amplitude, latency | Reference, event synchronization, attention, and stimulus conditions |
+| Motor Imagery (Motor Imagery, MI) | Sensorimotor rhythm and spatial covariance | Electrode position, imagery strategy, fatigue, and practice |
+| Event-Related Potential (Event-Related Potential, ERP) | Time-locked waveform, amplitude, latency | Reference, event synchronization, attention, and stimulus conditions |
 | Steady-State Visual Evoked Potential (Steady-State Visual Evoked Potential, SSVEP) | Target frequency and harmonic components, phase, and SNR | Occipital contact, visual stimulation, and fixation conditions |
 
 The table is a paradigm-measurement synthesis based on Seeck et al., 2017, Clin Neurophysiol; Ma et al., 2022, Sci Data; He & Wu, 2020, IEEE TBME. Direct cross-day quantitative evidence in this round comes mainly from MI; unverified unified positioning or recalibration thresholds are not established for ERP or SSVEP.
@@ -254,9 +251,9 @@ Based on Atcherson et al., 2007, Brain Topogr; Ng et al., 2022, Sensors; Peltola
 - How do fixed and adaptive models compare in long-term performance, failure rate, and calibration burden?
 - Under conditions of independent patient donning versus caregiver donning, can device-specific repeatability standards tied to actual function be established?
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Atcherson et al., 2007, Brain Topogr) | Atcherson SR, Gould HJ, Pousson MA, Prout TM. Variability of electrode positions using electrode caps | Brain Topography 20(2), 105–111 | https://doi.org/10.1007/s10548-007-0036-z | Human positioning study | PubMed-indexed abstract; 10 people, 3 measurements, and position variation |
 | (Seeck et al., 2017, Clin Neurophysiol) | Seeck M, Koessler L, Bast T, et al. The standardized EEG electrode array of the IFCN | Clinical Neurophysiology 128(10), 2070–2077 | https://doi.org/10.1016/j.clinph.2017.06.254 | Professional positioning guideline | Publisher and PubMed abstract; proportional placement and clinical array |

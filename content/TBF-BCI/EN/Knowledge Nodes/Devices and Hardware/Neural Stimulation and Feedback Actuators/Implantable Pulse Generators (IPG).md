@@ -1,15 +1,13 @@
 ---
 publish: true
-type: hardware
+aliases:
+  - Implantable pulse generator
+  - IPG
+  - 植入式脉冲发生器
+  - 植入式神经刺激脉冲发生器
 title: Implantable Pulse Generators (IPG)
 description: Pulse generation, power supply, output control, sealed connections, telemetry, and optional neural sensing hardware in implantable neurostimulation systems, covering device specs, closed-loop validation, and long-term reliability.
-aliases:
-- Implantable pulse generator
-- IPG
-- 植入式脉冲发生器
-- 植入式神经刺激脉冲发生器
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-19T06:26:15.292Z
 ---
 
 # Implantable Pulse Generators (IPG)
@@ -188,7 +186,7 @@ Oehrn et al. (2024) conducted a blinded randomized crossover feasibility study i
 | --- | --- | --- | --- | --- |
 | Participants | 4 males | Parkinson's disease, motor fluctuations, crossover feasibility trial | Research sample | (Oehrn et al., 2024, Nat. Med.) |
 | Control | adaptive vs clinically optimized continuous stimulation | within-subject randomized crossover comparison | Research design | Ibid. |
-| [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback\|Neurofeedback]] metric | stimulation-associated gamma oscillations | subthalamic nucleus or motor cortex, individually selected | Research result | Ibid. |
+| Neurofeedback metric | stimulation-associated gamma oscillations | subthalamic nucleus or motor cortex, individually selected | Research result | Ibid. |
 
 The study supports the feasibility of individualized feedback control, but the sample is very small and cannot establish a universal effect for all Parkinson's patients, nor can the results of the research device be attributed to the two Percept commercial models above. This is organized from the formal abstract; effect sizes and per-patient hardware configurations were not fully verified.
 
@@ -213,9 +211,9 @@ Source: (ISO, 2017, ISO 14708-3; Dalrymple et al., 2025, Bioelectron. Med.; Then
 
 ISO 14708-3:2017 addresses active implantable medical devices for electrical stimulation of the central or peripheral nervous system; the tests described are type tests. The ISO catalog shows this edition was confirmed on review in 2026. This article verified the standard's public scope and some term definitions, and did not obtain complete test clauses or compliance test reports for the products above. It cannot be claimed from this that a specific product passed all tests or is suitable for a given individual. Regulatory labeling and actual application must be checked separately by country or region, product version, and complete implant combination.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (ISO, 2017, ISO 14708-3) | ISO 14708-3:2017 Implants for surgery — Active implantable medical devices — Part 3: Implantable neurostimulators | 2nd edition; confirmed on review 2026 | [standard catalog](https://www.iso.org/standard/60539.html) · [terminology preview](https://www.iso.org/obp/ui/#iso:std:iso:14708:-3:ed-2:v1:en) | Standard public summary and terminology preview | IPG/INS definitions, scope, and type tests; full text not obtained. |
 | (Dalrymple et al., 2025, Bioelectron. Med.) | Ashley N. Dalrymple et al. Overcoming failure: improving acceptance and success of implanted neural interfaces | Bioelectronic Medicine 11, 6 | [DOI](https://doi.org/10.1186/s42234-025-00168-7) | Review; body-text snippets and abstract | Implanted neural interface composition, encapsulation, connections, and failure. |

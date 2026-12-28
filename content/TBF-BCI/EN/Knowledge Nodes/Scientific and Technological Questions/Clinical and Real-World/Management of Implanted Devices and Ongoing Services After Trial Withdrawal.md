@@ -1,11 +1,8 @@
 ---
 publish: true
-type: question
-title: "How Should Implanted Devices and Ongoing Services Be Handled After Trial Withdrawal?"
-description: "Organizing device retention, discontinuation, explantation, continued access, and responsibility for medical and technical support after withdrawal or conclusion of implantable brain–computer interface trials, distinguishing ethical recommendations, regulatory requirements, clinical evidence, and implementation limits."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: How Should Implanted Devices and Ongoing Services Be Handled After Trial Withdrawal?
+description: Organizing device retention, discontinuation, explantation, continued access, and responsibility for medical and technical support after withdrawal or conclusion of implantable brain–computer interface trials, distinguishing ethical recommendations, regulatory requirements, clinical evidence, and implementation limits.
+created: 2026-12-19T06:26:15.691Z
 ---
 
 # How Should Implanted Devices and Ongoing Services Be Handled After Trial Withdrawal?
@@ -159,14 +156,14 @@ The following are shortcomings of this round's evidence and do not represent con
 - After participants lose existing communication or motor function, which transition measures have direct empirical support?
 - When institutions and manufacturers stop operating, how can it be verified that service responsibility and technical capability are effectively transferred?
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/body, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (WMA, 2024, Declaration of Helsinki) | World Medical Association. Declaration of Helsinki: Ethical Principles for Medical Research Involving Human Participants | JAMA, 2024 revised text | https://doi.org/10.1001/jama.2024.21972 | International ethical principle | Paragraph 34; post-trial provision and exceptions, not universal statutory lifetime service |
 | (van Stuijvenberg et al., 2026, Neuromodulation) | van Stuijvenberg OC, Bassil KC, de Vos CC, et al. Ethical Guidance for Investigational Implantable Neural Device Studies: Recommendations for Researchers and Research Ethics Committees | Neuromodulation 29(3), 409–419 | https://doi.org/10.1016/j.neurom.2025.12.011 | Ethical recommendations | Abstract and searchable chapter text; consent, explantation, continued access, and financial contingency |
 | (Higgins et al., 2026, BMC Med Ethics) | Higgins N, Blakely B, Everingham R, et al. Recommendations on post-trial responsibility in implantable neural device research: a multidisciplinary consensus study | BMC Medical Ethics 27, 153 | https://doi.org/10.1186/s12910-026-01475-7 | Delphi consensus | Abstract and recommendation 6; Australian context, not an implementation-outcome trial |
 | (Rubin et al., 2023, Neurology) | Rubin DB, et al. Interim Safety Profile From the Feasibility Study of the BrainGate Neural Interface System | Neurology, 2023, PMID 36639237 | https://pubmed.ncbi.nlm.nih.gov/36639237/ | Human feasibility study | Abstract; safety events and explantation endpoint, not post-trial service evaluation |
 | (FDA, 2008, Data Retention Guidance) | FDA. Data Retention When Subjects Withdraw from FDA-Regulated Clinical Trials | Final guidance, October 2008 | https://www.fda.gov/regulatory-information/search-fda-guidance-documents/data-retention-when-subjects-withdraw-fda-regulated-clinical-trials | Regulatory guidance | Official release page; retention of pre-withdrawal data and confidentiality |
-| (FDA, 2021, Implanted BCI Guidance) | FDA. Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation - Non-clinical Testing and Clinical Considerations | Final guidance, May 2021 | https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing | Regulatory guidance | Release page; scope, PDF-specific withdrawal clauses not verified |
+| (FDA, 2021, Implanted BCI Guidance) | FDA. Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation - Non-clinical Testing and Clinical Considerations | Final guidance, May 2021 | https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing | Regulatory guidance | Release page; scope, PDF-specific withdrawal clauses not verified |
 | (FDA, EFS Program) | FDA. Early Feasibility Studies (EFS) Program | Official webpage, verified 2026-12-08 | https://www.fda.gov/medical-devices/investigational-device-exemption-ide/early-feasibility-studies-efs-program | Regulatory note | Purpose of initial safety and functional studies |

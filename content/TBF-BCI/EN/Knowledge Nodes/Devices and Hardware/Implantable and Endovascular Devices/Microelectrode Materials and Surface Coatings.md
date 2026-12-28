@@ -254,9 +254,9 @@ For clinical translation, the basis should be applicable testing of the finished
 - Flexible polymer intracortical electrodes, microwire electrode arrays: site materials in other substrates and structures.
 - Constant-current neural stimulators: the systematic relation between output current and interface polarization.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Nature of source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | Cogan, 2008, Annu. Rev. Biomed. Eng. | Cogan SF. Neural Stimulation and Recording Electrodes. | Annu. Rev. Biomed. Eng. 10, 275–309 | https://doi.org/10.1146/annurev.bioeng.10.061807.160518 | Professional review | Abstract and search excerpts; materials, interfaces, and charge mechanisms |
 | Jorfi et al., 2015, J. Neural Eng. | Jorfi M et al. Progress towards biocompatible intracortical microelectrodes for neural interfacing applications. | J. Neural Eng. (2015) | https://pubmed.ncbi.nlm.nih.gov/25460808/ | Professional review | Abstract and main-text search excerpts; materials and chronic failure |
@@ -268,4 +268,4 @@ For clinical translation, the basis should be applicable testing of the finished
 | Cogan et al., 2004, J. Neurosci. Methods | Cogan SF et al. Over-pulsing degrades activated iridium oxide films used for intracortical neural stimulation. | J. Neurosci. Methods (2004) | https://pubmed.ncbi.nlm.nih.gov/15262054/ | Original failure study | Abstract; over-polarization-related degradation |
 | Prasad et al., 2012, J. Neural Eng. | Prasad A et al. Comprehensive characterization and failure modes of tungsten microwire arrays in chronic neural implants. | J. Neural Eng. 9, 056015 | https://doi.org/10.1088/1741-2560/9/5/056015 | Chronic animal study | Abstract; tungsten wire interface failure |
 | Cogan et al., 2016, J. Neural Eng. | Cogan SF, Ludwig KA, Welle CG, Takmakov P. Tissue damage thresholds during therapeutic electrical stimulation. | J. Neural Eng. 13, 021001 | https://doi.org/10.1088/1741-2560/13/2/021001 | Professional review | Abstract and main-text excerpts; tissue damage cannot be replaced by electrochemical thresholds |
-| FDA, 2021, Implanted BCI Guidance | FDA. Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations. | May 2021, final guidance | https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing | Regulatory guidance | Official scope statement; not a material or device approval |
+| FDA, 2021, Implanted BCI Guidance | FDA. Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations. | May 2021, final guidance | https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing | Regulatory guidance | Official scope statement; not a material or device approval |

@@ -11,8 +11,8 @@ agent: GPT-6.2
 # Brain-Controlled Spelling and Assistive Communication Systems
 
 > **Topic introduction:** Starting from users' communication needs, this topic organizes the system process of binary selection, character spelling, multi-target selection, text entry, and confirmation and error correction, helping readers understand how neural signals participate in communication within specific tasks and which outcomes must be distinguished when evaluating an assistive communication system.
->
-> **Evidence boundary:** This is a deepened structural review draft. Candidate clinical concepts, signals, experimental paradigms, system cases, and applications are organized according to the master blueprint; reviewed Foundation main text and original scientific evidence have not yet been obtained. The following is a reading framework pending verification and does not constitute conclusions on clinical applicability, communication ability, product performance, or therapeutic effect.
+
+Candidate clinical concepts, signals, experimental paradigms, system cases, and applications are organized according to the master blueprint; reviewed Foundation main text and original scientific evidence have not yet been obtained. The following is a reading framework pending verification and does not constitute conclusions on clinical applicability, communication ability, product performance, or therapeutic effect.
 
 ## Topic Scope and Reading Objectives
 
@@ -26,7 +26,7 @@ This draft provides no individual patient selection, device recommendation, comm
 
 Core candidate dependencies are F/C08 Clinical and Rehabilitation Foundations, F/G03 Event-Related and Evoked Signals, F/M02 Experimental Paradigms and Task Design, F/M09 Output Mapping and Assistive Execution, F/Y02 Non-Invasive and Software Platforms, F/Y03 Representative Implementations of Communication, Motor and Closed-Loop Systems, and F/A01 Communication and Expression.
 
-A-001 Brain-Controlled Binary Selection and Yes/[[TBF-BCI/EN/Knowledge Nodes/Application Scenarios/Communication and Expression/Brain-Controlled Binary Choice and Yes/No Communication|No Communication]] and A-002 Brain-Controlled Letter Spelling and Text Entry are the application main line, with C-092 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Clinical and Rehabilitation Foundations/Augmentative and Alternative Communication (AAC)|Augmentative and Alternative Communication (AAC)]]. Supplemental verification covers communication metrics in F/C09, interaction foundations in F/C07, and actual data and model conditions in F/M03 to F/M08.
+A-001 Brain-Controlled Binary Selection and Yes/No Communication and A-002 Brain-Controlled Letter Spelling and Text Entry are the application main line, with C-092 Augmentative and Alternative Communication (AAC). Supplemental verification covers communication metrics in F/C09, interaction foundations in F/C07, and actual data and model conditions in F/M03 to F/M08.
 
 Formal main text needs to distinguish what the user wishes to express, the experimental cue target, decoded output, confirmed selection, final text, and actual communication outcome. These objects cannot be treated as the same level merely because of their output form.
 
@@ -61,10 +61,10 @@ Scope boundaries are planned around the six candidate applications of F/A01.
 
 | Candidate application | Organizational role in this topic |
 | --- | --- |
-| A-001 Brain-Controlled Binary Selection and Yes/[[TBF-BCI/EN/Knowledge Nodes/Application Scenarios/Communication and Expression/Brain-Controlled Binary Choice and Yes/No Communication\|No Communication]] | Core content: selection definition, confirmation, and reliability |
+| A-001 Brain-Controlled Binary Selection and Yes/No Communication | Core content: selection definition, confirmation, and reliability |
 | A-002 Brain-Controlled Letter Spelling and Text Entry | Core content: character selection, editing, and effective output |
-| A-003 [[TBF-BCI/EN/Knowledge Nodes/Application Scenarios/Communication and Expression/Brain-Controlled Handwriting Input\|Brain-Controlled Handwriting Input]] | Adjacent route: specific neural representation and decoding left to R-23 |
-| A-004 [[TBF-BCI/EN/Knowledge Nodes/Application Scenarios/Communication and Expression/Brain-Controlled Speech-to-Text Output\|Brain-Controlled Speech-to-Text Output]] | Adjacent route: sequence decoding and text-output boundaries |
+| A-003 Brain-Controlled Handwriting Input | Adjacent route: specific neural representation and decoding left to R-23 |
+| A-004 Brain-Controlled Speech-to-Text Output | Adjacent route: sequence decoding and text-output boundaries |
 | A-005 Brain-Controlled Speech Restoration | Adjacent route: speech neural prosthesis and presentation |
 | A-006 Brain-Controlled Digital Avatar and Expression | Adjacent route: multiple expressive outputs and evaluation |
 
@@ -72,7 +72,7 @@ This topic must distinguish in particular the set of selectable targets, what th
 
 ### 3. Binary Selection and Yes/No Communication
 
-A-001 and M-101 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Output Mapping and Assistive Execution/Selection Confirmation and Dwell-Time Control|Selection Confirmation and Dwell-Time Control]] are the core. Formal main text must clarify the semantics of the two choices, experimental cues, user tasks, and judgment basis, and explain how the actual system handles unconfirmed, rejected, timed-out, or erroneous selections.
+A-001 and M-101 Selection Confirmation and Dwell-Time Control are the core. Formal main text must clarify the semantics of the two choices, experimental cues, user tasks, and judgment basis, and explain how the actual system handles unconfirmed, rejected, timed-out, or erroneous selections.
 
 For yes/no communication studies, distinguish verification tasks where the researcher knows the answer from tasks where the user expresses autonomously, retaining the actual label source, evaluation conditions, and independent confirmation method. A model producing one of two categories does not by itself establish that it represents the user's true will.
 
@@ -88,7 +88,7 @@ M-101 and M-107 Text Correction and Word Completion are candidate execution depe
 
 ### 5. P300 and Event-Related Spelling
 
-G-017 Event-Related Potentials, G-018 [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Event-Related and Evoked Signals/P300 Potential|P300 Potential]], G-019 N200 Potential, and M-018 P300 Stimulus-Selection Paradigm are the core, with Y-016 Farwell–Donchin P300 Speller as a candidate entry for a named historical study.
+G-017 Event-Related Potentials, G-018 P300 Potential, G-019 N200 Potential, and M-018 P300 Stimulus-Selection Paradigm are the core, with Y-016 Farwell–Donchin P300 Speller as a candidate entry for a named historical study.
 
 Formal main text should verify actual task and stimulus organization, definitions of target and non-target events, EEG recording, event timing, model inputs, candidate-target decision, and character output. Determine whether the single-event prediction and final spelling result reported by a study belong to the same evaluation object.
 
@@ -107,13 +107,13 @@ G-020 SSVEP, G-041 c-VEP Signal, M-019 SSVEP Frequency-and-Phase Coding Paradigm
 | Gaze-dependent visual | Actual gaze requirements, task conditions, and user abilities |
 | Gaze-independent visual | Research tasks, behavioral constraints, and scope supported by evidence |
 
-M-156 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experimental Paradigms and Task Design/Gaze-Dependent and Gaze-Independent Task Design|Gaze-Dependent and Gaze-Independent Task Design]] is a supplementary focus. Verify from actual studies whether candidate methods such as M-059 CCA, M-060 FBCCA, M-061 TRCA, and M-079 Template Matching suit the corresponding implementation.
+M-156 Gaze-Dependent and Gaze-Independent Task Design is a supplementary focus. Verify from actual studies whether candidate methods such as M-059 CCA, M-060 FBCCA, M-061 TRCA, and M-079 Template Matching suit the corresponding implementation.
 
 Do not infer from the name of a visual paradigm that a user must or need not have specific eye-movement ability. Visual-stimulus comfort and safety conditions require professional sources; no stimulation parameters or usage recommendations are given here.
 
 ### 7. Auditory, Tactile, and Other Selection Routes
 
-M-021 Auditory Stimulus-Selection Paradigm, M-022 Tactile Stimulus-Selection Paradigm, M-015 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experimental Paradigms and Task Design/Motor Imagery Paradigm|Motor Imagery Paradigm]], and M-023 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experimental Paradigms and Task Design/Slow Cortical Potential Self-Regulation Paradigm|Slow Cortical Potential Self-Regulation Paradigm]] are candidate entries; determine separately whether actual communication studies within this topic's scope exist.
+M-021 Auditory Stimulus-Selection Paradigm, M-022 Tactile Stimulus-Selection Paradigm, M-015 Motor Imagery Paradigm, and M-023 Slow Cortical Potential Self-Regulation Paradigm are candidate entries; determine separately whether actual communication studies within this topic's scope exist.
 
 | Candidate direction | Reading object to be verified |
 | --- | --- |
@@ -132,7 +132,7 @@ M-029 Self-Paced Control and No-Control State Paradigm, M-157 Experimental Tasks
 
 Formal main text needs to explain when the system accepts a selection, how the user enters or exits interaction, how the no-control state is labeled, how unconfirmed outputs are handled, and how false triggers and rejections are evaluated.
 
-For communication systems operating over long periods, verify whether results during selection tasks and performance during no-operation periods are recorded separately. [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability|Reliability]] of sustained autonomous communication cannot be inferred from accuracy on cued trials alone.
+For communication systems operating over long periods, verify whether results during selection tasks and performance during no-operation periods are recorded separately. Reliability of sustained autonomous communication cannot be inferred from accuracy on cued trials alone.
 
 Specific thresholds and interaction rules follow the original implementation; the review questions in this section are not a general clinical communication configuration. Detailed technical comparison of synchronous and asynchronous modes is handled by D-08.
 
@@ -169,7 +169,7 @@ P-02 handles in-depth synthesis of decodability of neural intent and language-mo
 
 ### 11. Feedback, Calibration, and Interaction Burden
 
-Necessary background is drawn from C-083 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Sense of Agency and Body Ownership|Sense of Agency and Body Ownership]], C-084 Speed–Accuracy Tradeoff, feedback methods M-111 to M-113, and calibration and adaptation methods M-092 to M-097.
+Necessary background is drawn from C-083 Sense of Agency and Body Ownership, C-084 Speed–Accuracy Tradeoff, feedback methods M-111 to M-113, and calibration and adaptation methods M-092 to M-097.
 
 Formal instances need to record whether the user can perceive the current selection, recognize errors, complete corrections, and whether feedback participates in training or model updates. Separately retain the time and assistance conditions involved in initial device setup, model calibration, task practice, daily operation, and error recovery.
 
@@ -198,7 +198,7 @@ Organize evidence separately for copy spelling versus free expression, researche
 | Candidate node | Reading responsibility it is intended to cover |
 | --- | --- |
 | Y-016 Farwell–Donchin P300 Speller | Verify stimulus selection, spelling, and evaluation in the original study |
-| Y-009 [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Non-invasive and Software Platforms/Wadsworth BCI Research System\|Wadsworth BCI Research System]] | Verify actual research implementations related to communication |
+| Y-009 Wadsworth BCI Research System | Verify actual research implementations related to communication |
 | Y-013 g.tec intendiX Speller | Verify specific system version, interaction tasks, and conditions of use |
 | Y-025 Nuyujukian et al. 2018 Brain-Controlled Tablet Implementation | Verify digital-device operation, input, and related communication tasks |
 | Y-017 to Y-020 Handwriting and Speech Studies | Serve as adjacent case entries for R-23, avoiding duplicate expansion |
@@ -236,8 +236,8 @@ Reviewed foundational nodes, original studies, and system materials are currentl
 | F/A01 Communication and Expression | A-001, A-002 as core; A-003 to A-006 as adjacent entries |
 | F/C07, F/C09, F/C10, F/M03 to F/M08 (supplementary candidates) | Interaction evaluation, ethics, data, models, and adaptation background |
 
-The above are candidate mappings; actual files and review records have not been obtained. Further reading directions: R-07, R-11, R-12, R-13, R-14, R-16, R-21, R-23, R-33; D-06, D-07, D-08, D-19, D-20; P-02, P-09, P-10. Candidate navigation entry N/A01.
+The above are candidate mappings; actual files and review records have not been obtained. Further reading directions: R-07, R-11, R-12, R-13, R-14, R-16, R-21, R-23, R-33; D-06, D-07, D-08, D-19, D-20; P-02, P-09, P-10. Candidate navigation entry N/A01 is to be connected after review.
 
-## 关键文献与资料
+## References
 
 Editorial basis: R-22 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_ and related candidate nodes; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; _BCI Knowledge Curation Construction Agent Prompt v1.0_. The above serve only scope and production conventions and are not scientific or clinical evidence. Reviewed Foundation main text and original system studies have not been obtained, so no scientific citations or reference table are generated for now.

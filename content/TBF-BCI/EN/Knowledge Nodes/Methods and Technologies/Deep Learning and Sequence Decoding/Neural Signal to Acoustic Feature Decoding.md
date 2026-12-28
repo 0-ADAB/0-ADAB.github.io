@@ -1,14 +1,12 @@
 ---
 publish: true
-type: method
+aliases:
+  - Neural-to-acoustic feature decoding
+  - Neural speech acoustic decoding
+  - Neural acoustic decoding
 title: Neural Signal to Acoustic Feature Decoding
 description: Estimating continuous acoustic parameters or discrete acoustic units from neural activity for speech synthesis, distinguishing real observations from surrogate supervision.
-aliases:
-- Neural-to-acoustic feature decoding
-- Neural speech acoustic decoding
-- Neural acoustic decoding
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-19T06:26:15.029Z
 ---
 
 # Neural Signal to Acoustic Feature Decoding
@@ -84,7 +82,7 @@ $\widehat K$ is the model-inferred articulatory-motion sequence, not a directly 
 
 ### Sequence Prediction of Discrete Acoustic Units
 
-Reference audio is passed through a pretrained speech-representation network and clustered to obtain a unit sequence $u=(u_1,\ldots,u_M)$. When the timing of real attempted speech is hard to annotate, [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Deep Learning and Sequence Decoding/Connectionist Temporal Classification (CTC)|Connectionist Temporal Classification (CTC)]] can marginalize over valid time-alignment paths, after which a vocoder generates the waveform. The objective here is to predict an ordered sequence of codes, not frame-by-frame regression of a spectrogram. Metzger et al. applied this method in a participant unable to vocalize (Metzger et al., 2023, Nature, Methods: Training and inference procedure).
+Reference audio is passed through a pretrained speech-representation network and clustered to obtain a unit sequence $u=(u_1,\ldots,u_M)$. When the timing of real attempted speech is hard to annotate, Connectionist Temporal Classification (CTC) can marginalize over valid time-alignment paths, after which a vocoder generates the waveform. The objective here is to predict an ordered sequence of codes, not frame-by-frame regression of a spectrogram. Metzger et al. applied this method in a participant unable to vocalize (Metzger et al., 2023, Nature, Methods: Training and inference procedure).
 
 ### From Features to Waveform
 
@@ -309,9 +307,9 @@ The second stage of the 2019 study was trained directly on stage-one estimates t
 
 (Anumanchipalli et al., 2019, Nature; Metzger et al., 2023, Nature; Wairagkar et al., 2025, Nature)
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors / institution, year and title | Journal / publication information | DOI / stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Anumanchipalli et al., 2019, Nature) | Gopala K. Anumanchipalli, Josh Chartier & Edward F. Chang. Speech synthesis from neural decoding of spoken sentences | Nature 568:493–498 | [DOI](https://doi.org/10.1038/s41586-019-1119-1); [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC9714519/) | Original human study | Abstract, Fig. 2, extended figures, data/code statement; voiced task and restricted listening results. |
 | (Metzger et al., 2023, Nature) | Sean L. Metzger et al. A high-performance neuroprosthesis for speech decoding and avatar control | Nature, 2023 | [DOI](https://doi.org/10.1038/s41586-023-06443-4); [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC10826467/) | Original human study | Speech-synthesis training/inference and listening evaluation; external or synthetic reference audio, single case. |

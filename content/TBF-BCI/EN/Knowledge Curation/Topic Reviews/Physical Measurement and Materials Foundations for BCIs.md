@@ -11,8 +11,8 @@ agent: GPT-6.2
 # Physical Measurement and Materials Foundations for BCIs
 
 > **Topic introduction:** Starting from measurement of physical quantities related to brain activity, this topic organizes knowledge on sensors, measurement interfaces, materials, and packaging, helping readers build a foundational framework for understanding BCI acquisition devices and their engineering conditions.
->
-> **Evidence boundary:** This is a structural review draft. Candidate knowledge is organized only according to the master blueprint and curation norms; reviewed Foundation main text and original evidence have not yet been obtained. The measurement relations, material conditions, and device properties below still require verification.
+
+Candidate knowledge is organized only according to the master blueprint and curation norms; reviewed Foundation main text and original evidence have not yet been obtained. The measurement relations, material conditions, and device properties below still require verification.
 
 ## Topic Scope and Reading Objectives
 
@@ -41,10 +41,10 @@ Starting from electrical, magnetic, optical, blood-flow, and ultrasound measurem
 | Candidate measurement direction | Foundational concepts to be verified | Corresponding candidate devices |
 | --- | --- | --- |
 | Electrophysiology | C-045 Volume Conduction in Biological Tissue, C-046 Electrode–Electrolyte Interface | EEG electrodes and implanted recording electrodes |
-| Brain magnetism | C-052 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Biomagnetic Fields\|Biomagnetic Fields]] | H-022 SQUID, H-023 OPM |
+| Brain magnetism | C-052 Biomagnetic Fields | H-022 SQUID, H-023 OPM |
 | Near-infrared optics | C-049 Optical Absorption and Scattering, C-050 Modified Beer–Lambert Law | H-024 fNIRS light sources and photodetectors |
 | Magnetic resonance | C-051 Blood-Oxygen-Level-Dependent (BOLD) Effect | H-025 MRI magnet and radio-frequency coils |
-| Functional ultrasound | C-053 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Ultrasound Doppler Effect\|Ultrasound Doppler Effect]] | H-026 Functional ultrasound transducer |
+| Functional ultrasound | C-053 Ultrasound Doppler Effect | H-026 Functional ultrasound transducer |
 
 This table is a candidate editorial mapping of principles and devices listed in the blueprint, not a scientific classification or performance comparison of measurement techniques. Formal main text must verify specific physical mechanisms, measurement conditions, and signal sources. Cross-modality comparison is left to D-02, and specific systems to R-18.
 
@@ -70,7 +70,7 @@ This section is planned to organize materials, geometric structures, and tissue-
 
 Candidate content includes the Utah microelectrode array, Michigan silicon probe, Neuropixels neural probe, flexible polymer electrodes, micro-wire arrays, ECoG grids, endovascular stent electrodes, and microelectrode materials and surface coatings.
 
-Formal main text needs to distinguish device form, anatomical location, material composition, interfacial reactions, and actual recording evidence. C-055 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Biocompatibility|Biocompatibility]] and C-056 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Foreign Body Response and Glial Scar|Foreign Body Response and Glial Scar]] should serve as necessary biomaterials background, with explanations retaining study objects, implantation conditions, observation duration, and measurement methods.
+Formal main text needs to distinguish device form, anatomical location, material composition, interfacial reactions, and actual recording evidence. C-055 Biocompatibility and C-056 Foreign Body Response and Glial Scar should serve as necessary biomaterials background, with explanations retaining study objects, implantation conditions, observation duration, and measurement methods.
 
 Long-term safety and reliability must not be inferred directly from flexibility, size, material, or invasiveness. Detailed device comparison is handled by D-04, and long-term signal degradation and failure by P-03.
 
@@ -100,8 +100,8 @@ The following groups are candidate dependencies designated by the master bluepri
 | F/H03 Non-Electrophysiological Sensors | H-022 to H-027: magnetic, optical, MRI, and ultrasound sensors |
 | F/H04 Signal Chain and Implant Packaging (supplementary candidate) | H-037 to H-039: hermetic packaging, thermal management, and connections |
 
-Further reading directions: R-02 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Generation of Neural Electrical Activity and Multi-Scale Recording|Generation of Neural Electrical Activity and Multi-Scale Recording]]; R-09 S2 Review of BCI Acquisition and Hardware Systems; R-17 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Implanted and Endovascular BCI Technology Systems|Implanted and Endovascular BCI Technology Systems]]; R-18 MEG, fNIRS, fMRI and fUS BCIs; D-02 Comparison of Electrical, Magnetic, Optical, Blood-Flow and Ultrasound Acquisition Technologies. Formal bidirectional links will be built after node existence and review status are confirmed.
+Further reading directions: R-02 Generation of Neural Electrical Activity and Multi-Scale Recording; R-09 S2 Review of BCI Acquisition and Hardware Systems; R-17 Implanted and Endovascular BCI Technology Systems; R-18 MEG, fNIRS, fMRI and fUS BCIs; D-02 Comparison of Electrical, Magnetic, Optical, Blood-Flow and Ultrasound Acquisition Technologies. Formal bidirectional links will be built after node existence and review status are confirmed.
 
-## 关键文献与资料
+## References
 
 Editorial basis: R-06 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; _BCI Knowledge Curation Construction Agent Prompt v1.0_. The above files serve only to determine scope and structure. Original sources for physical mechanisms, material properties, or device verification have not been obtained, so no scientific citations or literature table are generated for now.

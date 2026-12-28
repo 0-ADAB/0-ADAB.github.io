@@ -1,11 +1,8 @@
 ---
 publish: true
-type: question
-title: "How Can Users Maintain Control Over Neural Data Collection and Use?"
-description: "Organizing user control over the collection, processing, sharing, reuse, and withdrawal of brain-computer interface neural data, drawing on empirical surveys, privacy-protection experiments, Chinese and EU law, and neurotechnology ethics recommendations, distinguishing legal rights, authorization choices, and technical enforcement capability."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: How Can Users Maintain Control Over Neural Data Collection and Use?
+description: Organizing user control over the collection, processing, sharing, reuse, and withdrawal of brain-computer interface neural data, drawing on empirical surveys, privacy-protection experiments, Chinese and EU law, and neurotechnology ethics recommendations, distinguishing legal rights, authorization choices, and technical enforcement capability.
+created: 2026-12-19T06:26:15.711Z
 ---
 
 # How Can Users Maintain Control Over Neural Data Collection and Use?
@@ -16,7 +13,7 @@ agent: GPT-6.2
 
 A BCI can continuously collect neural activity and generate task-related features, decoded outputs, and individualized models. A user's consent to use a device does not necessarily mean they consent to all data storage, product development, third-party sharing, or commercial uses. A 2026 review of data protection for implantable BCIs listed limited data control, mixed consent items, and insufficient restrictions on secondary use among the issues needing attention (Sandbrink & Young, 2026, Commun Med).
 
-Actual privacy policies may also fail to adequately provide control options. A 2024 consumer neurotechnology report reviewed policy documents from 30 companies and found that the terms and communications of 29 of them showed no substantial limits on their access to user neural data (Genser et al., 2024, [[TBF-BS/EN/05_Applications and Translation/Law and Policy/Neurorights|Neurorights]] Foundation).
+Actual privacy policies may also fail to adequately provide control options. A 2024 consumer neurotechnology report reviewed policy documents from 30 companies and found that the terms and communications of 29 of them showed no substantial limits on their access to user neural data (Genser et al., 2024, Neurorights Foundation).
 
 Therefore, user control cannot be judged merely by whether a privacy policy was signed, whether data files exist, or whether encryption is used. It is necessary to clarify the object of control, the uses that can be changed, the actual enforcement effect, and the applicable legal limits.
 
@@ -45,7 +42,7 @@ Basis: EU, 2016, GDPR; Standing Committee of the National People's Congress, 202
 
 | Data layer | Examples | Questions to clarify |
 | --- | --- | --- |
-| Raw recordings | [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography\|Electroencephalography]] (EEG), intracortical electrical activity | Whether stored, when collection starts, who can access |
+| Raw recordings | Electroencephalography (EEG), intracortical electrical activity | Whether stored, when collection starts, who can access |
 | Preprocessing and features | Filtered data, spectra, neural activity features | Whether identifiable, whether used beyond the original purpose |
 | Decoded outputs | Target actions, text, task-related classifications | Whether consistent with original intent, whether communication content is retained |
 | Individualized models | User-specific calibration parameters or models | Whether they contain individually attributable information and can be removed separately |
@@ -103,11 +100,11 @@ This survey shows that different forms of data control may be evaluated differen
 
 ### 2. Consumer neurotechnology policy review
 
-The [[TBF-BS/EN/05_Applications and Translation/Law and Policy/Neurorights|Neurorights]] Foundation's 2024 report analyzed privacy policies and user agreements of 30 consumer neurotechnology companies offering products online, using several data-protection frameworks as reference.
+The Neurorights Foundation's 2024 report analyzed privacy policies and user agreements of 30 consumer neurotechnology companies offering products online, using several data-protection frameworks as reference.
 
 The report's executive summary states that, based on policy review and communications with companies, 29/30 (about 96.7%) companies appeared to be able to access consumers' neural data without substantial restrictions.
 
-(Genser et al., 2024, [[TBF-BS/EN/05_Applications and Translation/Law and Policy/Neurorights|Neurorights]] Foundation)
+(Genser et al., 2024, Neurorights Foundation)
 
 This round verified the institution's release page and indexed excerpts of the executive summary; it did not re-audit each company's data flows, nor verify all changes to these terms as of 2026. The report is a policy-document analysis by a nonprofit, not network-traffic measurement, an enforcement finding, or a representative sample of all BCI vendors. 29/30 cannot be interpreted as the proportion of cases in which unauthorized disclosure actually occurred.
 
@@ -231,12 +228,12 @@ The following are gaps in this round's evidence and do not represent confirmed r
 - Which independent audits and continuous-consent measures can reduce unintended reuse while avoiding unnecessary operational burden?
 - How do different data types and inference capabilities affect legal classification and the strength of actual protection?
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/body, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Naufel & Klein, 2020, J Neural Eng) | Naufel S, Klein E. Brain-computer interface (BCI) researcher perspectives on neural data ownership and privacy | Journal of Neural Engineering 17(1), 016039 | https://doi.org/10.1088/1741-2552/ab5b7f | Researcher survey | PubMed abstract and bibliography; 122 people, not user-rights implementation statistics |
-| (Genser et al., 2024, [[TBF-BS/EN/05_Applications and Translation/Law and Policy/Neurorights\|Neurorights]] Foundation) | Genser J, Damianos S, Yuste R. Safeguarding Brain Data: Assessing the Privacy Practices of Consumer Neurotechnology Companies | [[TBF-BS/EN/05_Applications and Translation/Law and Policy/Neurorights\|Neurorights]] Foundation, 2024-04-01 | https://www.neurorightsfoundation.org/research/reports | Nonprofit policy-review report | Release page and executive-summary index; 30-company policy review, not backend technical audit |
+| (Genser et al., 2024, Neurorights Foundation) | Genser J, Damianos S, Yuste R. Safeguarding Brain Data: Assessing the Privacy Practices of Consumer Neurotechnology Companies | Neurorights Foundation, 2024-04-01 | https://www.neurorightsfoundation.org/research/reports | Nonprofit policy-review report | Release page and executive-summary index; 30-company policy review, not backend technical audit |
 | (Meng et al., 2023, IEEE TNSRE) | Meng L, Jiang X, Huang J, et al. User Identity Protection in EEG-Based Brain-Computer Interfaces | IEEE Transactions on Neural Systems and Rehabilitation Engineering 31, 3576–3586 | https://doi.org/10.1109/TNSRE.2023.3310883 | Original technical study | PubMed abstract; identity recognition and privacy protection, not general anonymization validation |
 | (Sandbrink & Young, 2026, Commun Med) | Sandbrink JD, Young MJ. Advancing data protections for implantable brain-computer interfaces | Communications Medicine 6, 413, 2026-07-27 | https://doi.org/10.1038/s43856-026-01797-y | Review and governance analysis | Publisher abstract, introduction, and retrieved consent text; prospective recommendations |
 | (Standing Committee of the National People's Congress, 2021, Personal Information Protection Law) | Standing Committee of the National People's Congress: Personal Information Protection Law of the People's Republic of China | Adopted 2021-08-20, effective 2021-11-01 | https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art\_f374e8245320413181742e6d1baf4366.html | Chinese law | Government public text; personal-information processing, rights, and limits |

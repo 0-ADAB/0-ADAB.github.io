@@ -258,7 +258,7 @@ Table 1 reports a mean connection rate of 71±2.9% (SEM) across 32 microwire-to-
 
 Basis: (Prasad et al., 2012; Jorfi et al., 2015; Obaid et al., 2020; Sahasrabuddhe et al., 2021; FDA, 2021).
 
-[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability|Reliability]] evaluation should include initial function, changes during use, final failure modes, and complete sample counts, avoiding presentation only of the few channels that still show good signals long-term while ignoring failed devices. Continued recording of the array as a whole, stability of a single unit, continuity of a single microwire, and tissue safety are distinct endpoints.
+Reliability evaluation should include initial function, changes during use, final failure modes, and complete sample counts, avoiding presentation only of the few channels that still show good signals long-term while ignoring failed devices. Continued recording of the array as a whole, stability of a single unit, continuity of a single microwire, and tissue safety are distinct endpoints.
 
 The FDA 2021 implanted BCI guidance provides recommendations for nonclinical validation and clinical study design for specific target patient populations. This article has not obtained long-term human safety reports, complete test documentation, or corresponding regulatory approvals for any specific commercial microwire array, and makes no commitment regarding clinical use, safe service life, or therapeutic efficacy.
 
@@ -271,9 +271,9 @@ The FDA 2021 implanted BCI guidance provides recommendations for nonclinical val
 - Deep EEG and stimulation electrodes: macro contacts combined with microwires in deep interfaces.
 - Neural recording cables and shielding components, Neuropixels neural probes: signal interconnects and other high-channel-count technologies.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Nature of source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | A microwire technique, 1978 | A microwire technique for recording single neurons in unrestrained animals. | 1978, PMID 361174 | https://pubmed.ncbi.nlm.nih.gov/361174/ | Early method study | Abstract; recording technique in freely moving animals |
 | Nicolelis et al., 2003, PNAS | Nicolelis MAL et al. Chronic, multisite, multielectrode recordings in macaque monkeys. | PNAS 100, 11041–11046 | https://doi.org/10.1073/pnas.1934665100 | Chronic animal study | Abstract; per-animal wire counts, recording results, and observation periods |
@@ -284,4 +284,4 @@ The FDA 2021 implanted BCI guidance provides recommendations for nonclinical val
 | Obaid et al., 2020, Sci. Adv. | Obaid A et al. Massively parallel microwire arrays integrated with CMOS chips for neural recording. | Sci. Adv. 6, eaay2789 | https://doi.org/10.1126/sciadv.aay2789 | Original hardware study | Abstract and main-text search excerpts; microwire-to-chip interface |
 | Sahasrabuddhe et al., 2021, J. Neural Eng. | Sahasrabuddhe K et al. The Argo: a high channel count recording system for neural recording in vivo. | J. Neural Eng. 18, 015002 | https://doi.org/10.1088/1741-2552/abd0ce | Original hardware and animal study | Main text and Table 1; system capability, connection rate, in vivo instances |
 | Jorfi et al., 2015, J. Neural Eng. | Jorfi M et al. Progress towards biocompatible intracortical microelectrodes for neural interfacing applications. | J. Neural Eng. (2015) | https://pubmed.ncbi.nlm.nih.gov/25460808/ | Professional review | Abstract and main-text excerpts; materials and chronic failure |
-| FDA, 2021, Implanted BCI Guidance | FDA. Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations. | May 2021, final guidance | https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing | Regulatory guidance | Official scope statement; not a specific device approval |
+| FDA, 2021, Implanted BCI Guidance | FDA. Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations. | May 2021, final guidance | https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing | Regulatory guidance | Official scope statement; not a specific device approval |

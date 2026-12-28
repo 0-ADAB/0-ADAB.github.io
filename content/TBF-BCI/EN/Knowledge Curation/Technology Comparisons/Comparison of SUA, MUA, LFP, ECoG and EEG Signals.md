@@ -2,7 +2,7 @@
 publish: true
 type: technical_comparison
 title: "Comparison of SUA, MUA, LFP, ECoG and EEG Signals"
-description: "Establishes a technical comparison around recording scales of neural electrical activity, signal characterization, recording conditions, and evaluation criteria; currently a structural review draft awaiting foundational knowledge and evidence."
+description: "Establishes a technical comparison around recording scales of neural electrical activity, signal characterization, recording conditions, and evaluation criteria"
 aliases: []
 review_status: draft
 agent: GPT-6.2
@@ -12,12 +12,11 @@ agent: GPT-6.2
 
 > **Comparison objective:** With the recorded object, recording location, signal definitions, and application tasks specified, understand the differences among observed objects of neural electrical activity and what conditional comparisons those differences can support.
 >
-> [!warning] Draft status
 > This draft is organized according to D-05 of the _Construction Master Blueprint_ and the technical comparison template. Foundation node text, human review records, and original scientific evidence have not yet been obtained, so no specific signal properties, performance values, or technical superiority conclusions are entered.
 
 ## Comparison Scope and Objects
 
-The objects compared in this topic are single-unit activity (Single-unit Activity, SUA), multi-unit activity (Multi-unit Activity, MUA), local field potential ([[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Local Field Potential|Local Field Potential]], LFP), electrocorticography (Electrocorticography, ECoG), and scalp electroencephalography ([[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography|Electroencephalography]], EEG).
+The objects compared in this topic are single-unit activity (Single-unit Activity, SUA), multi-unit activity (Multi-unit Activity, MUA), local field potential (Local Field Potential, LFP), electrocorticography (Electrocorticography, ECoG), and scalp electroencephalography (Electroencephalography, EEG).
 
 The above names are candidate knowledge objects and common acronym expansions in the project; their strict definitions, recording methods, and scopes of applicability must still be determined on the basis of reviewed nodes and original sources.
 
@@ -99,9 +98,9 @@ Candidate dependencies listed under D-05 of the master blueprint:
 - F/M01: Brain signal acquisition and localization.
 - F/Q01: Observability and decodability.
 
-Candidate further-reading topics are [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Generation of Neural Electrical Activity and Multi-Scale Recording|Generation of Neural Electrical Activity and Multi-Scale Recording]], and [[TBF-BCI/EN/Knowledge Curation/Question Reviews/Observability of Neural Information and Attribution of Signal Sources|Observability of Neural Information and Attribution of Signal Sources]]. The actual files and review status have not been verified, so no formal wikilinks are generated.
+Candidate further-reading topics are Generation of Neural Electrical Activity and Multi-Scale Recording, and Observability of Neural Information and Attribution of Signal Sources. The actual files and review status have not been verified, so no formal wikilinks are generated.
 
-## 关键文献与资料
+## References
 
 No scientific sources actually supporting comparison conclusions were obtained in this round, so no scientific reference table is listed.
 

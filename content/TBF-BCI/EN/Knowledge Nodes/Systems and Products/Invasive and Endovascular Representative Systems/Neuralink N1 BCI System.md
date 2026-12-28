@@ -1,15 +1,13 @@
 ---
 publish: true
-type: system
-title: "Neuralink N1 BCI System"
-description: "The publicly disclosed system architecture, neural decoding, human study performance, electrode-thread retraction, and clinical translation status of the Neuralink N1 fully implanted wireless intracortical brain–computer interface, distinguishing manufacturer disclosures, research-institution records, and formal scientific evidence."
 aliases:
-  - "Neuralink N1"
-  - "N1 Implant"
-  - "N1 System"
-  - "Link (Neuralink N1 Implant)"
-review_status: needs_review
-agent: GPT-6.2
+  - Neuralink N1
+  - N1 Implant
+  - N1 System
+  - Link (Neuralink N1 Implant)
+title: Neuralink N1 BCI System
+description: The publicly disclosed system architecture, neural decoding, human study performance, electrode-thread retraction, and clinical translation status of the Neuralink N1 fully implanted wireless intracortical brain–computer interface, distinguishing manufacturer disclosures, research-institution records, and formal scientific evidence.
+created: 2026-12-19T06:26:15.362Z
 ---
 
 # Neuralink N1 BCI System
@@ -149,7 +147,7 @@ Cumulative counts from different dates cannot be added together, nor can peak BP
 
 ### 2026: Speech Neuroprosthesis Research
 
-Neuralink's VOICE study investigates N1 for text and synthesized speech output in people with severe speech impairment. The official research index listed on 2026-10-23 a study titled _Real-Time Communication Restoration in ALS with a Fully Implanted [[TBF-BS/EN/05_Applications and Translation/Neuroengineering/Speech Brain-Computer Interface|Speech Brain-Computer Interface]]_; the NEALS annual meeting program confirmed a same-titled report as poster 220, and the journal _Muscle & Nerve_ has proceedings for that meeting. (Neuralink, n.d., Speech; Neuralink, 2026, Research update index; NEALS, 2026, Poster catalog; Muscle & Nerve, 2026, NEALS meeting proceedings)
+Neuralink's VOICE study investigates N1 for text and synthesized speech output in people with severe speech impairment. The official research index listed on 2026-10-23 a study titled _Real-Time Communication Restoration in ALS with a Fully Implanted Speech Brain-Computer Interface_; the NEALS annual meeting program confirmed a same-titled report as poster 220, and the journal _Muscle & Nerve_ has proceedings for that meeting. (Neuralink, n.d., Speech; Neuralink, 2026, Research update index; NEALS, 2026, Poster catalog; Muscle & Nerve, 2026, NEALS meeting proceedings)
 
 This round did not obtain the single abstract body or the complete research report, so its speed, error rate, sample, and evaluation conditions cannot be verified; specific speech rates from secondary reports are not adopted. The existence of a conference presentation cannot replace a complete peer-reviewed human study, nor prove that real-time speech function has been widely deployed.
 
@@ -241,9 +239,9 @@ A January 2026 announcement described a future development direction of increasi
 
 This round did not obtain the current complete N1 device design files, raw clinical neural recordings, complete decoding software, and training data, and did not actually reproduce experiments. The 2019 paper and manufacturer demonstration materials are insufficient to independently reconstruct the human N1. Subsequent hardware serial numbers and software revisions were not fully verified, so a unified version table is not constructed here.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Musk & Neuralink, 2019, J Med Internet Res) | Musk E, Neuralink. An Integrated Brain-Machine Interface Platform With Thousands of Channels. | J Med Internet Res 2019;21(10):e16194 | [10.2196/16194](https://doi.org/10.2196/16194) | early original technical paper; relevant sections of the main text | Table 2, Electrophysiology: development system and animal experiments; not clinical N1 specifications. Note e16321 is a commentary record, not this paper's DOI |
 | (Neuralink, 2024, PRIME progress) | Neuralink. PRIME Study Progress Update. | official clinical progress | [original](https://neuralink.com/updates/prime-study-progress-update/) | formal manufacturer disclosure; main text | 1,024 electrodes, 64 threads, N1/R1/charger/software, human research launch and first implant; not a complete clinical report |
@@ -260,7 +258,7 @@ This round did not obtain the current complete N1 device design files, raw clini
 | (UCLH, 2026, GB-PRIME progress) | NIHR UCLH Biomedical Research Centre. Seven patients now participating in Neuralink trial. | 2026-01-29 | [original](https://www.uclhospitals.brc.nihr.ac.uk/news/seven-patients-now-participating-neuralink-trial) | participating clinical institution; main text | UK research participant count, research purpose, research permission; not marketing authorization or complete results |
 | (Neuralink, n.d., Speech) | Neuralink. Speech. | official recruitment page; verified 2026-12-07 | [original](https://neuralink.com/trials/speech-restoration/) | manufacturer clinical recruitment description; main text | VOICE goals, registry number, research status, charging and investigational-device description |
 | (Neuralink, 2026, Engineering update index) | Neuralink. Engineering Updates — Pretraining on 50,000 Hours of Unlabeled Brain Data. | entry dated 2026-10-01 | [index](https://neuralink.com/updates/engineering/); [article entry](https://neuralink.com/updates/pretraining-on-50000-hours/) | manufacturer engineering index; article body not obtained | only confirms the 11.32 BPS disclosure; complete research conditions not verified |
-| (Neuralink, 2026, Research update index) | Neuralink. Research Updates — Real-Time Communication Restoration in ALS with a Fully Implanted [[TBF-BS/EN/05_Applications and Translation/Neuroengineering/Speech Brain-Computer Interface\|Speech Brain-Computer Interface]]. | entry dated 2026-10-23 | [index](https://neuralink.com/updates/research/) | manufacturer research index | conference research entry; does not support specific performance data |
+| (Neuralink, 2026, Research update index) | Neuralink. Research Updates — Real-Time Communication Restoration in ALS with a Fully Implanted Speech Brain-Computer Interface. | entry dated 2026-10-23 | [index](https://neuralink.com/updates/research/) | manufacturer research index | conference research entry; does not support specific performance data |
 | (NEALS, 2026, Poster catalog) | Northeast ALS Consortium. 2026 Annual Meeting Poster Abstracts, poster 220. | annual meeting poster catalog | [meeting catalog](https://meeting.neals.org/2026-poster-abstracts-2) | official conference-organizer catalog | confirms a same-titled speech research report was listed in the meeting; poster body not obtained |
 | (Muscle & Nerve, 2026, NEALS meeting proceedings) | Proceedings of the 25th Annual Meeting of the Northeast ALS Consortium. | Muscle & Nerve, 2026 | [10.1002/mus.70436](https://doi.org/10.1002/mus.70436) | conference proceedings; publication record | confirms the proceedings entry; corresponding single abstract body not obtained |
 | (Neuralink, 2026, Company update index) | Neuralink. Company Updates — Our First Transdural Procedure. | entry dated 2026-06-30 | [index](https://neuralink.com/updates/company/) | manufacturer company index | disclosure of the first transdural procedure; not a complete safety study |

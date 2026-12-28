@@ -11,8 +11,8 @@ agent: GPT-6.2
 # Implanted and Endovascular BCI Technology Systems
 
 > **Topic introduction:** Starting from where a neural interface is actually located, this topic provides a reading framework linking recorded objects, electrode structures, material interfaces, implanted signal chains, data transmission, decoding interaction, and long-term use. The focus is on understanding the distinctions among interface location, devices, and complete systems, and on the conditions under which results from different studies should be interpreted.
->
-> **Evidence boundary:** This is a deepened structural review draft. Candidate knowledge is organized according to the master blueprint; reviewed Foundation main text and original scientific evidence have not yet been obtained. The technical routes, device mappings, and review questions in this note constitute an editorial framework pending verification and do not represent validated conclusions on performance, safety, or clinical applicability.
+
+Candidate knowledge is organized according to the master blueprint; reviewed Foundation main text and original scientific evidence have not yet been obtained. The technical routes, device mappings, and review questions in this note constitute an editorial framework pending verification and do not represent validated conclusions on performance, safety, or clinical applicability.
 
 ## Topic Scope and Reading Objectives
 
@@ -44,10 +44,10 @@ C-002 "Classification of BCI Invasiveness" and actual anatomical location are pl
 
 | Candidate recording path | Corresponding method node | Description to be verified |
 | --- | --- | --- |
-| Intracortical recording | M-003 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Intracortical Extracellular Electrical Recording\|Intracortical Extracellular Electrical Recording]] | Tissue in which electrodes reside, recording sites, channels, and tissue-contact conditions |
+| Intracortical recording | M-003 Intracortical Extracellular Electrical Recording | Tissue in which electrodes reside, recording sites, channels, and tissue-contact conditions |
 | Cortical-surface recording | M-002 ECoG Recording | Actual positional relation of interface to cortex and meninges, and coverage area |
 | Deep recording | M-004 SEEG | Recording location, research objective, purpose of implantation, and actual signals |
-| Endovascular recording | M-005 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Endovascular Neural Electrical Recording\|Endovascular Neural Electrical Recording]] | Endovascular device position, relation to target brain region, and recording conditions |
+| Endovascular recording | M-005 Endovascular Neural Electrical Recording | Endovascular device position, relation to target brain region, and recording conditions |
 
 Naming and anatomical classification of specific paths should follow Foundation nodes and actual system materials. Do not classify endovascular routes directly as non-invasive, nor judge surgical risk, recording quality, or long-term safety from a broad invasiveness label. Conditional comparison of different invasion paths is handled by D-01.
 
@@ -57,9 +57,9 @@ Reading an implanted interface cannot stop at electrode location; the actual dat
 
 | Candidate signal | Content to be verified |
 | --- | --- |
-| G-001 [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Recording Scales of Neural Electrical Activity/Single-Unit Activity (SUA)\|Single-Unit Activity (SUA)]] | Basis for unit identification, recording configuration, sorting, and quality criteria |
-| G-002 [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Recording Scales of Neural Electrical Activity/Multi-Unit Activity (MUA)\|Multi-Unit Activity (MUA)]] | Activity definition, channels, and statistical basis |
-| G-003 [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Local Field Potential\|Local Field Potential]] (LFP) | Recording conditions, frequency and reference configuration, and source interpretation |
+| G-001 Single-Unit Activity (SUA) | Basis for unit identification, recording configuration, sorting, and quality criteria |
+| G-002 Multi-Unit Activity (MUA) | Activity definition, channels, and statistical basis |
+| G-003 Local Field Potential (LFP) | Recording conditions, frequency and reference configuration, and source interpretation |
 | G-004 Electrocorticography (ECoG) | Actual electrode location, signal, and representation definition |
 | G-006 Deep EEG and SEEG signals | Recording location, target activity, and study conditions |
 | G-007 Endovascularly recorded neural electrical signals | Sensing location, reference, and actual signal evaluation |
@@ -82,7 +82,7 @@ H-010 to H-014 are planned to organize five candidate device classes, describing
 
 The formal article needs to specify whether a device was used for basic neuroscience research, animal experiments, human studies, or a specific functional interaction task. A device's recording capability does not automatically prove that it completed task validation in a human BCI.
 
-M-049 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Preprocessing and Artifact Handling/Spike Detection and Spike Sorting|Spike Detection and Spike Sorting]], M-050 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Preprocessing and Artifact Handling/Threshold-Crossing Counting|Threshold-Crossing Counting]], and M-066 Neural Firing Rate and Time Binning are planned to be combined to determine what representation an actual study selected. Specific methods and parameters are left to R-10; this note does not establish a unified processing protocol.
+M-049 Spike Detection and Spike Sorting, M-050 Threshold-Crossing Counting, and M-066 Neural Firing Rate and Time Binning are planned to be combined to determine what representation an actual study selected. Specific methods and parameters are left to R-10; this note does not establish a unified processing protocol.
 
 ### 4. Cortical-Surface and Deep Devices
 
@@ -96,7 +96,7 @@ This section connects with the technical boundaries of R-19 and the sensory-feed
 
 ### 5. Endovascular Interfaces and Stent-Based Devices
 
-H-018 Endovascular Stent Electrode (Stentrode Device), M-005, and G-007 are planned as the core, combined with Y-003 [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Invasive and Endovascular Representative Systems/Synchron Stentrode BCI System|Synchron Stentrode BCI System]] for reading.
+H-018 Endovascular Stent Electrode (Stentrode Device), M-005, and G-007 are planned as the core, combined with Y-003 Synchron Stentrode BCI System for reading.
 
 Formal main text needs to specify the device's positional relation to blood vessels and the target brain region, actual observed quantities, connections and data links, and the tasks and evaluation methods used by the study. For engineering and clinical issues specific to endovascular implantation, verify the observed objects, follow-up conditions, related events, and researchers' interpretations from real studies.
 
@@ -106,7 +106,7 @@ For vascular-related risks, long-term stability, and corresponding clinical mana
 
 ### 6. Electrode Materials, Tissue Interface, and Long-Term Changes
 
-H-019 [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Implantable and Endovascular Devices/Microelectrode Materials and Surface Coatings|Microelectrode Materials and Surface Coatings]], H-020 Implanted Leads and Connectors, and H-021 [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Implantable and Endovascular Devices/Stretchable and Soft-Tissue-Matched Neural Electrodes|Stretchable and Soft-Tissue-Matched Neural Electrodes]] (extended) are planned for full inclusion, supplemented by verification of interface and material knowledge such as C-046, C-047, C-055, and C-056.
+H-019 Microelectrode Materials and Surface Coatings, H-020 Implanted Leads and Connectors, and H-021 Stretchable and Soft-Tissue-Matched Neural Electrodes (extended) are planned for full inclusion, supplemented by verification of interface and material knowledge such as C-046, C-047, C-055, and C-056.
 
 | Reading level | Conditions to be verified |
 | --- | --- |
@@ -129,7 +129,7 @@ Building on R-09, the fifteen candidate components of F/H04 are planned to organ
 | Analog signal conditioning | H-028 Low-Noise Amplifier; H-029 Instrumentation Amplifier; H-030 AFE |
 | Digital acquisition and channel organization | H-031 ADC; H-032 Multichannel Acquisition and Multiplexing; H-033 Neural Recording ASIC |
 | Embedded processing | H-034 FPGA and Embedded Processors |
-| Data transmission and timing | H-035 Wireless Telemetry; H-040 [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Signal Chain and Implant Packaging/Event Triggering and Synchronization Hardware\|Event Triggering and Synchronization Hardware]] |
+| Data transmission and timing | H-035 Wireless Telemetry; H-040 Event Triggering and Synchronization Hardware |
 | Power and packaging | H-036 Power Supply and Charging; H-037 Hermetic Packaging; H-038 Thermal Management |
 | Connection and isolation | H-039 Percutaneous and Fully Implanted Connections; H-052 Isolation; H-053 Cables and Shielding |
 
@@ -175,7 +175,7 @@ Longitudinal reading is planned around recording continuity, device operation, m
 
 Formal main text must distinguish observed signal changes from their possible causes, record the definition of usable channels, evaluation time points, device configuration, processing and model versions, and whether an independent failure analysis exists. A performance drop in one session, recalibration, or an amplitude change alone does not prove that a particular device has failed.
 
-M-132 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Implantable Device Packaging and Hermeticity Testing|Implantable Device Packaging and Hermeticity Testing]], M-135 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Biocompatibility Evaluation Methods|Biocompatibility Evaluation Methods]], and M-136 Long-Term Implantation [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability|Reliability]] Testing in F/M11, plus M-153 and M-154 in F/M12, are planned as supplements.
+M-132 Implantable Device Packaging and Hermeticity Testing, M-135 Biocompatibility Evaluation Methods, and M-136 Long-Term Implantation Reliability Testing in F/M11, plus M-153 and M-154 in F/M12, are planned as supplements.
 
 Clinical risk–benefit, device handling after trial withdrawal, and ongoing services are organized by R-14, R-35, and the corresponding questions of F/Q06. This note draws no conclusions on long-term safety or applicable clinical populations for any specific system.
 
@@ -221,8 +221,8 @@ Reviewed Foundation main text and original studies are currently lacking, so spe
 | F/C01, F/C05 (supplementary candidates) | Invasiveness classification, interface, materials, and measurement scales |
 | F/M04, F/M05, F/M11, F/M12 (supplementary candidates) | Implanted recording processing, long-term reliability, and clinical evaluation |
 
-The above are not verified formal knowledge dependencies. Further reading directions: R-02, R-06, R-09, R-14, R-15, R-19, R-23, R-24, R-25, R-27, R-35; D-01, D-04, D-05, D-17; P-03. Candidate navigation entries N/T01, N/T02, and N/T08.
+The above are not verified formal knowledge dependencies. Further reading directions: R-02, R-06, R-09, R-14, R-15, R-19, R-23, R-24, R-25, R-27, R-35; D-01, D-04, D-05, D-17; P-03. Candidate navigation entries N/T01, N/T02, and N/T08 are to be connected after review.
 
-## 关键文献与资料
+## References
 
 Editorial basis: R-17 and related candidate nodes of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; _BCI Knowledge Curation Construction Agent Prompt v1.0_. The above documents serve only to determine scope and conventions. Actual Foundation main text, review records, and original studies have not been obtained, so no scientific citations or reference table are generated for now.

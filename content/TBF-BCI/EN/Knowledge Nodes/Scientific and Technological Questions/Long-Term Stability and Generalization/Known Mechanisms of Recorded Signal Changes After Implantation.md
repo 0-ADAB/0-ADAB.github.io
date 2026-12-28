@@ -1,11 +1,8 @@
 ---
 publish: true
-type: question
-title: "What Are the Known Mechanisms of Recorded Signal Changes After Implantation?"
-description: "Reviews mechanisms of recording change in implantable brain–computer interfaces from initial surgery through years of use, distinguishing physiological, tissue, mechanical, material, electrical, and algorithmic factors based on animal histology, human electrophysiology, explanted electrodes, and long-term clinical cohorts."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: What Are the Known Mechanisms of Recorded Signal Changes After Implantation?
+description: Reviews mechanisms of recording change in implantable brain–computer interfaces from initial surgery through years of use, distinguishing physiological, tissue, mechanical, material, electrical, and algorithmic factors based on animal histology, human electrophysiology, explanted electrodes, and long-term clinical cohorts.
+created: 2026-12-19T06:26:15.844Z
 ---
 
 # What Are the Known Mechanisms of Recorded Signal Changes After Implantation?
@@ -32,10 +29,10 @@ This node concerns the mechanisms, time courses, and attribution evidence of act
 | Spike | A fast electrical signal associated with a neuronal action potential; actual detection results depend on threshold and noise |
 | Threshold crossing (TC) | A detection event whose waveform meets a specified threshold; not necessarily equivalent to accurately sorted single-neuron firing |
 | Spike-band power (SBP) | Power within a specified high-frequency signal band; may include neural activity that does not form clear spikes |
-| [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Local Field Potential\|Local Field Potential]] (LFP) | Relatively low-frequency potential recording associated with population cellular activity |
+| Local Field Potential (LFP) | Relatively low-frequency potential recording associated with population cellular activity |
 | Array yield | Number or proportion of electrodes that can record a specified neural signal according to an explicit detection rule |
 | Electrode impedance | Impedance of the electrode interface and associated pathway measured at a specified frequency, excitation, and reference condition |
-| [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Signal-to-Noise Ratio (SNR)\|Signal-to-Noise Ratio (SNR)]] | Relative amplitude or power index under specified signal and noise definitions |
+| Signal-to-Noise Ratio (SNR) | Relative amplitude or power index under specified signal and noise definitions |
 | Decoding information performance | The degree to which neural recordings can be used to estimate task variables under a specified model and evaluation condition |
 | Acute disruption | A sudden change in recording or function over a short time, not necessarily occurring early after implantation |
 | Chronic change | A change that develops gradually or persists over a longer time scale |
@@ -209,7 +206,7 @@ This observation shows that early and chronic signal changes do not necessarily 
 
 ### 5. Human Explanted Electrodes: No Simple Monotonic Relationship Between Physical Damage and Recording Capability
 
-Bjånes et al. (2025) analyzed 10 long-term implanted arrays (956–2130 days) from three participants with tetraplegia plus one unimplanted control array, evaluating 980 microelectrodes with Scanning [[TBF-BS/EN/03_Methods and Models/Anatomical and Molecular Measurement/Electron Microscopy|Electron Microscopy]] (SEM) and relating findings to in-vivo functional indicators.
+Bjånes et al. (2025) analyzed 10 long-term implanted arrays (956–2130 days) from three participants with tetraplegia plus one unimplanted control array, evaluating 980 microelectrodes with Scanning Electron Microscopy (SEM) and relating findings to in-vivo functional indicators.
 
 | Observation | Significance for mechanistic interpretation |
 | --- | --- |
@@ -350,9 +347,9 @@ There is currently insufficient evidence to give a uniform signal-decline rate a
 - Can a long-term standardized evaluation be established that reflects population neural information, actual control function, and device reliability?
 - How can adaptive decoding be ensured to compensate for recording changes without delaying evaluation of genuine device abnormalities, tissue risks, and disease progression?
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/organization, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Gilletti & Muthuswamy, 2006, J Neural Eng) | Gilletti A, Muthuswamy J. Brain micromotion around implants in the rodent somatosensory cortex | Journal of Neural Engineering 3(3), 189–195 | https://doi.org/10.1088/1741-2560/3/3/001 | Animal mechanistic study | PubMed record and abstract study purpose; relative micromotion, without using unverified quantitative results |
 | (Biran et al., 2007, J Biomed Mater Res A) | Biran R, Martin DC, Tresco PA. The brain tissue response to implanted silicon microelectrode arrays is increased when the device is tethered to the skull | Journal of Biomedical Materials Research Part A 82A(1), 169–178 | https://doi.org/10.1002/jbm.a.31138 | Animal histological comparison | Wiley and PubMed abstracts; skull tethering, 1–4 week tissue response |

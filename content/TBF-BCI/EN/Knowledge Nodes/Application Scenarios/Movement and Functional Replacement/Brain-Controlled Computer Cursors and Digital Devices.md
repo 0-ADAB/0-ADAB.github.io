@@ -1,13 +1,11 @@
 ---
 publish: true
-type: application
-title: "Brain-Controlled Computer Cursors and Digital Devices"
-description: "Using brain–computer interfaces to achieve cursor movement, target selection, and general digital-device operation, providing alternative digital access for people with severe motor impairment; introducing control methods, human studies, home-use evidence, and translational limitations."
 aliases:
-  - "Brain-computer interface cursor control"
-  - "BCI-based computer access"
-review_status: needs_review
-agent: GPT-6.2
+  - Brain-computer interface cursor control
+  - BCI-based computer access
+title: Brain-Controlled Computer Cursors and Digital Devices
+description: Using brain–computer interfaces to achieve cursor movement, target selection, and general digital-device operation, providing alternative digital access for people with severe motor impairment; introducing control methods, human studies, home-use evidence, and translational limitations.
+created: 2026-12-19T06:26:15.656Z
 ---
 
 # Brain-Controlled Computer Cursors and Digital Devices
@@ -237,9 +235,9 @@ The following requirements are for system design and use evaluation and do not i
 
 The OECD Recommendation on Responsible Innovation in Neurotechnology supports governance principles such as safety assessment, inclusiveness, and protection of personal brain data. It provides no uniform acceptance thresholds for cursor accuracy or throughput, nor is it a safety certification for specific products. (OECD, 2019, OECD/LEGAL/0457)
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/body, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Wolpaw & McFarland, 2004, PNAS) | Wolpaw JR, McFarland DJ. (2004). Control of a two-dimensional movement signal by a noninvasive brain-computer interface in humans. | Proceedings of the National Academy of Sciences, 101(51), 17849–17854. | [DOI](https://doi.org/10.1073/pnas.0403504101) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC535103/) | Original human study; abstract and accessible full-text passages | EEG two-dimensional control, participants with SCI, and closed-loop tasks; not real long-term digital-access validation. |
 | (Hochberg et al., 2006, Nature) | Hochberg LR, et al. (2006). Neuronal ensemble control of prosthetic devices by a human with tetraplegia. | Nature, 442, 164–171. | [DOI](https://doi.org/10.1038/nature04970) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/16838014/) | Original human study; abstract | Neural cursor, simulated email, and external-device control; not all experimental parameters fully verified. |
@@ -253,5 +251,5 @@ The OECD Recommendation on Responsible Innovation in Neurotechnology supports go
 | (Mitchell et al., 2023, JAMA Neurol) | Mitchell P, et al. (2023). Assessment of Safety of a Fully Implanted Endovascular Brain-Computer Interface for Severe Paralysis in 4 Patients: The Stentrode With Thought-Controlled Digital Switch (SWITCH) Study. | JAMA Neurology, 80(3), 270–278. | [DOI](https://doi.org/10.1001/jamaneurol.2022.4847) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9857731/) | Prospective early feasibility study; abstract and relevant publisher full-text passages | Safety endpoints, home training, division of eye-movement and automatic scanning, actual digital tasks; small sample. |
 | (Rubin et al., 2023, Neurology) | Rubin DB, et al. (2023). Interim Safety Profile From the Feasibility Study of the BrainGate Neural Interface System. | Neurology, 100, e1177–e1192. | [DOI](https://doi.org/10.1212/WNL.0000000000201707) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10074470/) | Prospective feasibility-study interim safety report; abstract and accessible full-text passages | Safety follow-up and adverse events in 14 people; not extrapolatable to all implanted routes. |
 | (Card et al., 2026, Nat Med) | Card NS, Singer-Clark T, Peracha H, et al. (2026). Long-term independent use of an intracortical brain–computer interface for speech and cursor control. | Nature Medicine, 32, 2504–2510; published online 2026-06-15. | [DOI](https://doi.org/10.1038/s41591-026-04414-6) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42297978/) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13375540/) | Original human longitudinal study; abstract, relevant Figure 1 and Figure 3 text passages accessible via publisher and PMC; identity verified via Crossmark | Long-term multimodal-system use, cursor throughput, calibration and care-partner assistance conditions; not all supplementary material fully verified, single-participant sample. |
-| (FDA, 2021, Implanted BCI Guidance) | FDA. (2021). Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations. | FDA final guidance, May 2021. | [Official guidance page](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing) | Official regulatory guidance; official webpage description | U.S. non-clinical testing and clinical-trial design guidance; not marketing approval for a specific device. |
+| (FDA, 2021, Implanted BCI Guidance) | FDA. (2021). Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations. | FDA final guidance, May 2021. | [Official guidance page](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing) | Official regulatory guidance; official webpage description | U.S. non-clinical testing and clinical-trial design guidance; not marketing approval for a specific device. |
 | (OECD, 2019, OECD/LEGAL/0457) | OECD. (2019). Recommendation of the Council on Responsible Innovation in Neurotechnology. | OECD/LEGAL/0457. | [Official document](https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0457) | Formal governance recommendation; official webpage content | Safety, inclusiveness, and personal brain-data protection; not a digital-device performance standard. |

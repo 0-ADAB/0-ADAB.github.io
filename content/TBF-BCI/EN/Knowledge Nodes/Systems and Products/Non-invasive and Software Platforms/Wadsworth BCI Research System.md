@@ -1,22 +1,20 @@
 ---
 publish: true
-type: system
-title: "Wadsworth BCI Research System"
-description: "A noninvasive brain-computer interface research system developed by the Wadsworth Center team in the United States, including two-dimensional cursor control based on sensorimotor rhythms and an event-related-potential-based home assistive communication implementation."
 aliases:
   - Wadsworth BCI
   - Wadsworth BCI home system
-review_status: needs_review
-agent: GPT-6.2
+title: Wadsworth BCI Research System
+description: A noninvasive brain-computer interface research system developed by the Wadsworth Center team in the United States, including two-dimensional cursor control based on sensorimotor rhythms and an event-related-potential-based home assistive communication implementation.
+created: 2026-12-19T06:26:15.506Z
 ---
 
 # Wadsworth BCI Research System
 
-> **One-line introduction:** The Wadsworth BCI is a series of noninvasive brain-computer interface (Brain–Computer Interface, BCI) research systems developed by the team at the Wadsworth Center of the New York State Department of Health. It uses scalp electroencephalography ([[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography|Electroencephalography]], EEG) to achieve continuous motor control or discrete character selection, and explores assistive communication and independent home use for people with severe motor disabilities. (Wolpaw & McFarland, 2004, PNAS; Wolpaw et al., 2018, Neurology)
+> **One-line introduction:** The Wadsworth BCI is a series of noninvasive brain-computer interface (Brain–Computer Interface, BCI) research systems developed by the team at the Wadsworth Center of the New York State Department of Health. It uses scalp electroencephalography (Electroencephalography, EEG) to achieve continuous motor control or discrete character selection, and explores assistive communication and independent home use for people with severe motor disabilities. (Wolpaw & McFarland, 2004, PNAS; Wolpaw et al., 2018, Neurology)
 
 ## Quick Understanding
 
-This research system comprises two implementations that need to be understood separately. The Sensorimotor Rhythm (SMR) system lets a user continuously move an on-screen cursor by actively modulating brain electrical rhythms; the visual [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Event-Related Potential|Event-Related Potential]] (ERP) communication system selects characters or functions from a limited set of candidates based on the brain electrical response evoked by the user's attention to a target character. (Wolpaw & McFarland, 2004, PNAS; Wolpaw et al., 2018, Neurology)
+This research system comprises two implementations that need to be understood separately. The Sensorimotor Rhythm (SMR) system lets a user continuously move an on-screen cursor by actively modulating brain electrical rhythms; the visual Event-Related Potential (ERP) communication system selects characters or functions from a limited set of candidates based on the brain electrical response evoked by the user's attention to a target character. (Wolpaw & McFarland, 2004, PNAS; Wolpaw et al., 2018, Neurology)
 
 The former mainly validates continuous control capability, while the latter further investigates whether assistive technology can be used in patients' everyday living environments. The two differ in signal characteristics, training procedures, output modes, and performance metrics, and cannot be merged into a single fixed configuration.
 
@@ -29,7 +27,7 @@ The former mainly validates continuous control capability, while the latter furt
 
 (Wolpaw & McFarland, 1994, Electroencephalogr Clin Neurophysiol; Wolpaw & McFarland, 2004, PNAS; Sellers et al., 2010, Amyotroph Lateral Scler; Wolpaw et al., 2018, Neurology)
 
-The 2018 home system explicitly used the [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Non-invasive and Software Platforms/BCI2000|BCI2000]] software. [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Non-invasive and Software Platforms/BCI2000|BCI2000]] is a general-purpose software platform, whereas the Wadsworth home system is a specific implementation comprising acquisition hardware, a communication application, and support procedures. This node does not repeat the general module architecture of [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Non-invasive and Software Platforms/BCI2000|BCI2000]]. (Wolpaw et al., 2018, Neurology, Methods)
+The 2018 home system explicitly used the BCI2000 software. BCI2000 is a general-purpose software platform, whereas the Wadsworth home system is a specific implementation comprising acquisition hardware, a communication application, and support procedures. This node does not repeat the general module architecture of BCI2000. (Wolpaw et al., 2018, Neurology, Methods)
 
 **Version boundary:** The source verification date is 2026-12-07. This article identifies research configurations by publication year, not by software release number. Complete bills of materials, firmware, and precise software revision numbers for the implementations have not been obtained, nor has it been verified whether a currently maintained product of the same name exists.
 
@@ -54,7 +52,7 @@ Location: original text Methods, Control of Cursor Movement, The Adaptive Algori
 | --- | --- | --- | --- |
 | Neural interface | Tin electrode cap; Fz, Cz, Pz, P3, P4, PO7, PO8, Oz | 2018 home implementation | (Wolpaw et al., 2018, Neurology) |
 | Acquisition | 8-channel EEG amplification and digitization | Same as above; specific sampling rate and amplifier model not verified in this article | (Wolpaw et al., 2018, Neurology) |
-| Computing | Laptop computer, [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Non-invasive and Software Platforms/BCI2000\|BCI2000]] software | Same as above; exact software version not verified | (Wolpaw et al., 2018, Neurology) |
+| Computing | Laptop computer, BCI2000 software | Same as above; exact software version not verified | (Wolpaw et al., 2018, Neurology) |
 | Display and interaction | 50 cm monitor; email application with a 72-item selection matrix | Same as above; not the 36-item matrix used in enrollment testing | (Wolpaw et al., 2018, Neurology) |
 | Auxiliary equipment | Power-conditioning device, connecting cables, external speakers, webcam | Same as above | (Wolpaw et al., 2018, Neurology) |
 | Applications and support | Copy calibration, text communication, email, word prediction, news reading, and audiovisual content; remote data collection and technical support | Same as above | (Wolpaw et al., 2018, Neurology) |
@@ -194,13 +192,13 @@ The main changes across the historical studies were the progression from early t
 
 For reproduction, it is advisable to record the actual electrode configuration, sampling rate, software version, processing window, training parameters, feedback task, success criteria, caregiver operations, and technical support conditions separately. In this round the system was not run, raw data were not obtained, no experiment was reproduced, and no complete historical software snapshot was obtained.
 
-## 关键文献与资料
+## References
 
 Verification date: 2026-12-07. The following distinguishes the scope of abstract versus full-text verification.
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
-| (Wolpaw & McFarland, 1994, Electroencephalogr Clin Neurophysiol) | Wolpaw JR, McFarland DJ. Multichannel EEG-based brain-computer communication | [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography\|Electroencephalography]] and Clinical Neurophysiology, 90(6), 444–449 | [DOI](https://doi.org/10.1016/0013-4694\(94\)90135-X); [PubMed](https://pubmed.ncbi.nlm.nih.gov/7515787/) | Original study; abstract | Early two-channel μ rhythm control; full-text configuration not verified |
+| (Wolpaw & McFarland, 1994, Electroencephalogr Clin Neurophysiol) | Wolpaw JR, McFarland DJ. Multichannel EEG-based brain-computer communication | Electroencephalography and Clinical Neurophysiology, 90(6), 444–449 | [DOI](https://doi.org/10.1016/0013-4694\(94\)90135-X); [PubMed](https://pubmed.ncbi.nlm.nih.gov/7515787/) | Original study; abstract | Early two-channel μ rhythm control; full-text configuration not verified |
 | (Wolpaw & McFarland, 2004, PNAS) | Wolpaw JR, McFarland DJ. Control of a two-dimensional movement signal by a noninvasive brain-computer interface in humans | PNAS, 101(51), 17849–17854 | [DOI](https://doi.org/10.1073/pnas.0403504101); [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC535103/) | Original human study; relevant full-text sections | Methods, Results, Table 1, Fig. 1, 3, 4; four-person continuous control, not a robotic arm or clinical efficacy trial |
 | (Sellers et al., 2010, Amyotroph Lateral Scler) | Sellers EW, Vaughan TM, Wolpaw JR. A brain-computer interface for long-term independent home use | Amyotrophic Lateral Sclerosis, 11(5), 449–455 | [DOI](https://doi.org/10.3109/17482961003777470); [PubMed](https://pubmed.ncbi.nlm.nih.gov/20583947/) | Original case study; abstract | Long-term home use, remote calibration, and accuracy; not group evidence |
 | (Wolpaw et al., 2018, Neurology) | Wolpaw JR, Bedlack RS, Reda DJ, et al. Independent home use of a brain-computer interface by people with amyotrophic lateral sclerosis | Neurology, 91(3), e258–e267 | [DOI](https://doi.org/10.1212/WNL.0000000000005812); [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC6059033/) | Original multicenter home study; relevant full-text sections | Methods, Fig. 1–3, Results, Discussion; configuration, screening, actual use, and failures, with selection and attrition limitations |

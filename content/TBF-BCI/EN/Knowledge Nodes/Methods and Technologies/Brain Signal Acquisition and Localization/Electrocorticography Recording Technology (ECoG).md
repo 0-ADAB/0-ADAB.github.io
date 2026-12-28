@@ -1,15 +1,13 @@
 ---
 publish: true
-type: method
+aliases:
+  - Electrocorticography
+  - ECoG
+  - Cortical electroencephalogram
+  - Electrocorticogram
 title: Electrocorticography Recording Technology (ECoG)
 description: Uses electrode arrays placed close to the cortical surface to acquire extracellular field potentials and extract the spatiotemporal features of cortical population activity, for clinical assessment, functional research, and brain-computer interfaces.
-aliases:
-- Electrocorticography
-- ECoG
-- Cortical electroencephalogram
-- Electrocorticogram
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-19T06:26:15.125Z
 ---
 
 # Electrocorticography Recording Technology (ECoG)
@@ -126,7 +124,7 @@ Definitions of the research band for high gamma are not fully consistent; the up
 
 ### 5. Reference and Electrode Interface
 
-ECoG is a differential potential recording. A common reference can introduce brain activity or artifacts at the reference end into multiple channels; common average and local differential referencing can suppress some shared components while changing the spatial representation. A two-dimensional local Laplacian can be used to emphasize local changes, but its edges, missing neighbors, and irregular geometry require separate handling. The complete reference model and safety grounding principles are maintained by the "[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Neural Recording Reference and Grounding Strategies|Neural Recording Reference and Grounding Strategies]]" node.
+ECoG is a differential potential recording. A common reference can introduce brain activity or artifacts at the reference end into multiple channels; common average and local differential referencing can suppress some shared components while changing the spatial representation. A two-dimensional local Laplacian can be used to emphasize local changes, but its edges, missing neighbors, and irregular geometry require separate handling. The complete reference model and safety grounding principles are maintained by the "Neural Recording Reference and Grounding Strategies" node.
 
 The electrode-electrolyte interface produces frequency-dependent impedance, polarization, and noise; the amplifier input impedance and effective input range affect the recording. Reporting contact impedance must include the test frequency and method, and the uniform kΩ threshold used for scalp EEG cannot be carried over. Information removed by saturation or by hardware high-pass filtering cannot be recovered by offline re-referencing (Mercier et al., 2022, Neuroimage, §1.3).
 
@@ -140,7 +138,7 @@ The electrode-electrolyte interface produces frequency-dependent impedance, pola
 4. Determine the amplifier range, reference, ground, analog bandwidth, anti-aliasing, and sampling rate; preserve the raw data.
 5. Synchronize behavioral, stimulus, audio, movement, and feedback events; quantify synchronization error. The clocks of clinical recording and research systems are not necessarily consistent and require independent verification.
 
-For image localization and clinical constraints, see (Mercier et al., 2022, Neuroimage, §§1-2); for detailed spatial registration, see also "[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Electrode Localization and Image Registration|Electrode Localization and Image Registration]]".
+For image localization and clinical constraints, see (Mercier et al., 2022, Neuroimage, §§1-2); for detailed spatial registration, see also "Electrode Localization and Image Registration".
 
 ### Processing and Decoding
 
@@ -238,11 +236,11 @@ To be supplemented: complete quantitative human comparisons of different subdura
 
 ## Related Nodes
 
-[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Electrode Localization and Image Registration|Electrode Localization and Image Registration]] (array spatial registration); Stereotactic [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography|Electroencephalography]] (SEEG) (sampling with different geometry); [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Intracortical Extracellular Electrical Recording|Intracortical Extracellular Electrical Recording]] (microelectrode field potentials and action potentials); [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Neural Recording Reference and Grounding Strategies|Neural Recording Reference and Grounding Strategies]] (differential recording and spatial filtering); Intravascular Neural Electrical Recording (intravascular potential sampling). The actual knowledge-base archive path has not been confirmed, so no bidirectional links are generated for now.
+Electrode Localization and Image Registration (array spatial registration); Stereotactic Electroencephalography (SEEG) (sampling with different geometry); Intracortical Extracellular Electrical Recording (microelectrode field potentials and action potentials); Neural Recording Reference and Grounding Strategies (differential recording and spatial filtering); Intravascular Neural Electrical Recording (intravascular potential sampling). The actual knowledge-base archive path has not been confirmed, so no bidirectional links are generated for now.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institution, year and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Mercier et al., 2022, Neuroimage)|Mercier MR et al. Advances in human intracranial electroencephalography research, guidelines and good practices|2022:119438|<https://doi.org/10.1016/j.neuroimage.2022.119438>|Methodological review and recommendations|Accessible body text §§1.3, 2, 3; acquisition, localization, reference, and artifacts |
 | (Buzsáki et al., 2012, Nat Rev Neurosci)|Buzsáki G, Anastassiou CA, Koch C. The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes|13:407–420|<https://doi.org/10.1038/nrn3241>|Biophysical review|Abstract and retrievable body text; origins of extracellular fields and different scales |
@@ -251,5 +249,5 @@ To be supplemented: complete quantitative human comparisons of different subdura
 | (Miller et al., 2009, PLoS Comput Biol)|Miller KJ, Sorensen LB, Ojemann JG, den Nijs M. Power-Law Scaling in the Brain Surface Electric Potential|5:e1000609|<https://doi.org/10.1371/journal.pcbi.1000609>|Original research|Abstract and publisher-accessible content; broadband spectrum and 10 kHz research configuration |
 | (Vansteensel et al., 2016, N Engl J Med)|Vansteensel MJ et al. Fully Implanted Brain–Computer Interface in a Locked-In Patient with ALS|2016|<https://doi.org/10.1056/NEJMoa1608085>|Original human study|Abstract and publisher page; fully implanted communication, 28 weeks, and about 2 letters/minute |
 | (Metzger et al., 2023, Nature)|Metzger SL et al. A high-performance neuroprosthesis for speech decoding and avatar control|620:1037–1046|<https://doi.org/10.1038/s41586-023-06443-4>|Original human study|Abstract and retrievable array methods; median speed, WER; full-text review restricted |
-| (BIDS, v1.4.0, iEEG Specification)|Brain Imaging Data Structure contributors. Intracranial [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography\|Electroencephalography]]|v1.4.0|<https://bids-specification.readthedocs.io/en/v1.4.0/04-modality-specific-files/04-intracranial-electroencephalography.html>|Official data specification|Versioned electrode, channel, coordinate, and reference metadata |
+| (BIDS, v1.4.0, iEEG Specification)|Brain Imaging Data Structure contributors. Intracranial Electroencephalography|v1.4.0|<https://bids-specification.readthedocs.io/en/v1.4.0/04-modality-specific-files/04-intracranial-electroencephalography.html>|Official data specification|Versioned electrode, channel, coordinate, and reference metadata |
 | (BCI Competition, 2008, IV Dataset 4)|BCI Competition IV. Data set 4: finger movements in ECoG|Official competition catalog|<https://www.bbci.de/competition/iv/>|Public data description|Catalog configuration and task; not downloaded, re-run, or item-by-item verified for the scoring protocol |

@@ -1,8 +1,8 @@
 ---
 publish: true
-title: BCI Scientific Foundations
-description: "Thematic reading-entry skeleton for BCI scientific foundations, listing six categories of topic entries: neuroscience, neuroelectrophysiology, cognition and behavior, mathematics and statistics, physics and materials, and medicine and rehabilitation. Professional curation has not yet been completed, and this is not a verified scientific review."
-created: 2026-12-19T06:26:16.125Z
+title: BCI Systems and Workflows
+description: Thematic reading-entry skeleton for BCI systems and workflows, listing topic entries by signal, acquisition, preprocessing, decoding, output, feedback, evaluation, and system integration. Professional curation has not yet been completed, and this is not a verified scientific review.
+created: 2026-12-27T04:11:53.741Z
 ---
 
 # BCI Scientific Foundations
@@ -22,7 +22,7 @@ Why are brain–computer interfaces scientifically possible?
 
 ## Reviewed Topics and Knowledge Nodes
 
-No formal knowledge content from this package has been connected yet. Reviewed content will be introduced later from [[TBF-BCI/EN/Knowledge Curation/index|BCI Knowledge Curation Overview]] and [[TBF-BCI/EN/Knowledge Nodes/index|BCI Knowledge Nodes Overview]].
+No formal knowledge content from this package has been connected yet. Reviewed content will be introduced later from [[TBF-BCI/EN/Knowledge Curation/Index|BCI Knowledge Curation Overview]] and [[TBF-BCI/EN/Knowledge Nodes/Index|BCI Knowledge Nodes Overview]].
 
 ## Reading Path
 

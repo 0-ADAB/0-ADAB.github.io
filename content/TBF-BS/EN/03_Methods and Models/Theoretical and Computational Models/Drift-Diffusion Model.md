@@ -1,22 +1,17 @@
 ---
 publish: true
-type: method
-title: "Drift-Diffusion Model"
-axis: Methods and Models
-category: "Theoretical and Computational Models"
-core: false
-description: "Explains choice, accuracy, and reaction-time distributions in two-alternative tasks through noisy sequential evidence accumulation and decision boundaries, and distinguishes candidate cognitive processes via drift rate, boundary, starting point, and non-decision time; correspondence between parameters and neural mechanisms requires independent testing."
 aliases:
-  - "Drift-diffusion model"
-  - "Drift diffusion model"
-  - "DDM"
-  - "Diffusion decision model"
-  - "Drift–diffusion model"
+  - Drift-diffusion model
+  - Drift diffusion model
+  - DDM
+  - Diffusion decision model
+  - Drift–diffusion model
+title: Drift-Diffusion Model
+description: Explains choice, accuracy, and reaction-time distributions in two-alternative tasks through noisy sequential evidence accumulation and decision boundaries, and distinguishes candidate cognitive processes via drift rate, boundary, starting point, and non-decision time; correspondence between parameters and neural mechanisms requires independent testing.
+created: 2026-11-29T03:49:59.729Z
 tags:
   - Type/Method
   - Layer/Observation
-review_status: needs_review
-agent: "GPT-6"
 ---
 
 # Drift-Diffusion Model
@@ -235,14 +230,13 @@ When (v=0), the continuous limit is (P(\text{upper boundary})=1/2), (\mathbb E\[
 
 ## Related Nodes
 
-- **Topic candidates with drafts already written in earlier sessions:** reinforcement learning model, Bayesian perceptual model, Hebbian learning, divisive normalization model, central executive network.
 - **Priority verification and possible split topics:** sequential sampling models, random walk, evidence accumulation, signal detection theory, linear ballistic accumulator, decision threshold, speed–accuracy tradeoff, reaction-time distribution, Bayesian parameter estimation, parameter identifiability, neural evidence accumulation, LIP, urgency, time-varying decision boundaries, reinforcement learning–DDM.
 
-## 关键文献与资料
+## References
 
 > **Citation format:** The main text consistently uses `(author et al., year, journal abbreviation)`; for two authors, both surnames are retained, and for a single author the single surname is retained. The reference table is sorted by year and includes the formal title, volume/pages, DOI/permanent link, evidence type, and applicable boundary for every source. **This is a representative compilation, not a systematic literature search or meta-analysis.** DOIs and volume/pages follow the formally published version; papers published online in 2026 whose volume/pages are not yet confirmed are left without speculative numbers.
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors, year, and full title | Journal / volume/pages | DOI/permanent link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Stone, 1960, Psychometrika) | M. Stone (1960). _Models for choice-reaction time_ | Psychometrika 25:251–260 | [10.1007/BF02289729](https://doi.org/10.1007/BF02289729) | Early mathematical theory | One of the earliest mathematical formulations of sequential choice reaction time; not contemporary neural circuit validation. |
 | (Ratcliff, 1978, Psychol Rev) | R. Ratcliff (1978). _A theory of memory retrieval_ | Psychol Rev 85(2):59–108 | [10.1037/0033-295X.85.2.59](https://doi.org/10.1037/0033-295X.85.2.59) | Classic theory + experimental application | Applied a continuous random walk to memory retrieval and RT distributions; the original question is not the same as all modern perceptual decision tasks. |
@@ -255,7 +249,7 @@ When (v=0), the continuous limit is (P(\text{upper boundary})=1/2), (\mathbb E\[
 | (Wagenmakers et al., 2007, Psychon Bull Rev) | E.-J. Wagenmakers; H. L. J. van der Maas; R. P. P. P. Grasman (2007). _An EZ-diffusion model for response time and accuracy_ | Psychon Bull Rev 14(1):3–22 | [10.3758/BF03194023](https://doi.org/10.3758/BF03194023) | Simplified parameter estimation | Estimated three parameters from accuracy and moments of correct RT; strong assumptions, not robust in zero-error cases. |
 | (Gold & Shadlen, 2007, Annu Rev Neurosci) | J. I. Gold; M. N. Shadlen (2007). _The neural basis of decision making_ | Annu Rev Neurosci 30:535–574 | [10.1146/annurev.neuro.29.051605.113038](https://doi.org/10.1146/annurev.neuro.29.051605.113038) | Neural review | Summarized cross-method clues to accumulation and decision commitment; not direct causal proof for every brain region. |
 | (Churchland et al., 2008, Nat Neurosci) | A. K. Churchland; R. Kiani; M. N. Shadlen (2008). _Decision-making with multiple alternatives_ | Nat Neurosci 11(6):693–702 | [10.1038/nn.2123](https://doi.org/10.1038/nn.2123) | Multi-alternative neural experiment | Accumulation-related neural mechanisms also exist in multi-choice tasks; cannot be derived directly from the two-boundary DDM. |
-| (Forstmann et al., 2008, PNAS) | B. U. Forstmann; G. Dutilh; S. Brown; J. Neumann; D. Y. von Cramon; K. R. Ridderinkhof; E.-J. Wagenmakers (2008). _[[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Striatum\|Striatum]] and pre-SMA facilitate decision-making under time pressure_ | PNAS 105(45):17538–17542 | [10.1073/pnas.0805903105](https://doi.org/10.1073/pnas.0805903105) | fMRI + DDM | Speed cues correlated with lower behavioral boundaries and striatal/pre-SMA activity; imaging correlation is not circuit necessity. |
+| (Forstmann et al., 2008, PNAS) | B. U. Forstmann; G. Dutilh; S. Brown; J. Neumann; D. Y. von Cramon; K. R. Ridderinkhof; E.-J. Wagenmakers (2008). _Striatum and pre-SMA facilitate decision-making under time pressure_ | PNAS 105(45):17538–17542 | [10.1073/pnas.0805903105](https://doi.org/10.1073/pnas.0805903105) | fMRI + DDM | Speed cues correlated with lower behavioral boundaries and striatal/pre-SMA activity; imaging correlation is not circuit necessity. |
 | (Kiani et al., 2008, J Neurosci) | R. Kiani; T. D. Hanks; M. N. Shadlen (2008). _Bounded integration in parietal cortex underlies decisions even when viewing duration is dictated by the environment_ | J Neurosci 28(12):3017–3029 | [10.1523/JNEUROSCI.4761-07.2008](https://doi.org/10.1523/JNEUROSCI.4761-07.2008) | Macaque LIP time-course recording | Bounded-integration clues also appear in fixed-viewing-time tasks; must be distinguished from self-paced RT designs. |
 | (Ratcliff & McKoon, 2008, Neural Comput) | R. Ratcliff; G. McKoon (2008). _The diffusion decision model: Theory and data for two-choice decision tasks_ | Neural Comput 20(4):873–922 | [10.1162/neco.2008.12-06-420](https://doi.org/10.1162/neco.2008.12-06-420) | Classic review + experiments | Explained relations of drift rate, boundaries, starting point, and non-decision time to behavioral conditions; condition-dependent. |
 | (Brown & Heathcote, 2008, Cogn Psychol) | S. D. Brown; A. Heathcote (2008). _The simplest complete model of choice response time: Linear ballistic accumulation_ | Cogn Psychol 57(3):153–178 | [10.1016/j.cogpsych.2007.12.002](https://doi.org/10.1016/j.cogpsych.2007.12.002) | Competing model | LBA with independent racing accumulators can fit choice and RT; an important alternative to DDM. |

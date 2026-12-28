@@ -1,11 +1,8 @@
 ---
 publish: true
-type: application
-title: "Brain Signal Communication and Assessment in Disorders of Consciousness"
-description: "Assistive assessment and alternative-communication research for patients with disorders of consciousness after acquired brain injury, covering covert command following, cognitive motor dissociation, active and passive neural detection, binary communication, and online brain-interface control, with their clinical translation and ethical boundaries."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: Brain Signal Communication and Assessment in Disorders of Consciousness
+description: Assistive assessment and alternative-communication research for patients with disorders of consciousness after acquired brain injury, covering covert command following, cognitive motor dissociation, active and passive neural detection, binary communication, and online brain-interface control, with their clinical translation and ethical boundaries.
+created: 2026-12-19T06:26:15.618Z
 ---
 
 # Brain Signal Communication and Assessment in Disorders of Consciousness
@@ -231,9 +228,9 @@ Different modalities require different equipment, analysts, and clinical resourc
 
 This round did not obtain sufficient data on long-term communication retention, frequency of use in daily care, quality-of-life gain, or cost-effectiveness. Actual application must remain centered on patient benefit, clinical need, and reproducible evidence.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Owen et al., 2006, Science) | Owen AM, Coleman MR, Boly M, Davis MH, Laureys S & Pickard JD (2006). Detecting awareness in the vegetative state. | Science, 313(5792), 1402. | [10.1126/science.1130197](https://doi.org/10.1126/science.1130197) | fMRI case report | PubMed abstract and bibliography verified; supports mental-imagery-task-related activity, no communication established. |
 | (Schnakers et al., 2009, BMC Neurol) | Schnakers C, et al. (2009). Diagnostic accuracy of the vegetative and minimally conscious state: clinical consensus versus standardized neurobehavioral assessment. | BMC Neurology, 9, 35. | [PubMed PMID 19622138](https://pubmed.ncbi.nlm.nih.gov/19622138/); [PMC full-text entry](https://pmc.ncbi.nlm.nih.gov/articles/PMC2718857/) | Prospective behavioral-assessment comparison | PubMed abstract and visible PMC Background and Conclusion paragraphs verified; the 41% corresponds only to this study's clinical-consensus VS subgroup. |
@@ -247,5 +244,5 @@ This round did not obtain sufficient data on long-term communication retention, 
 | (Kondziella et al., 2020, Eur J Neurol) | Kondziella D, et al. (2020). European Academy of Neurology guideline on the diagnosis of coma and other disorders of consciousness. | European Journal of Neurology, 27(5), 741–756. | [10.1111/ene.14151](https://doi.org/10.1111/ene.14151) | EAN clinical diagnostic guideline | Journal abstract, behavioral-assessment recommendations, functional-imaging PICO 1–5, and Discussion verified; active-paradigm sensitivity limits and weak recommendation retained; version verified 2026-12-07. |
 | (Huang et al., 2021, J Neural Eng) | Huang J, et al. (2021). Hybrid asynchronous brain-computer interface for yes/no communication in patients with disorders of consciousness. | Journal of Neural Engineering, 18(5); published 2021-04-06. | [10.1088/1741-2552/abf00c](https://doi.org/10.1088/1741-2552/abf00c) | Hybrid asynchronous online binary-communication experiment | PubMed abstract and bibliography verified; the online results of 3 MCS patients are not the accuracy of all patients, and long-term daily use was not validated. |
 | (Bodien et al., 2024, N Engl J Med) | Bodien YG, et al. (2024). Cognitive Motor Dissociation in Disorders of Consciousness. | New England Journal of Medicine, 391(7), 598–608; issue published 2024-08-15. | [10.1056/NEJMoa2400645](https://doi.org/10.1056/NEJMoa2400645) | Six-center prospective convenience-sample cohort | Journal abstract, Results, Fig. 1, Table 1, and Discussion verified; denominator is the corresponding behavioral subgroup, not a representative prevalence survey or communication trial. |
-| (Laigaard et al., 2026, Eur J Neurol) | Laigaard PP, Abla FW, Hassani M, Eigenbrodt AK & Kondziella D (2026). Cognitive Motor Dissociation in Disorders of Consciousness: An Individual Participant Data [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Meta-Analysis\|Meta-Analysis]]. | European Journal of Neurology, 33(8), e70713; published online 2026-07-31. | [10.1111/ene.70713](https://doi.org/10.1111/ene.70713) | Individual-participant-data meta-analysis | PubMed abstract and visible journal Results verified; 56 studies, 1,248 people, and multivariable associations; not used to estimate communication success or prove modality equivalence. |
+| (Laigaard et al., 2026, Eur J Neurol) | Laigaard PP, Abla FW, Hassani M, Eigenbrodt AK & Kondziella D (2026). Cognitive Motor Dissociation in Disorders of Consciousness: An Individual Participant Data Meta-Analysis. | European Journal of Neurology, 33(8), e70713; published online 2026-07-31. | [10.1111/ene.70713](https://doi.org/10.1111/ene.70713) | Individual-participant-data meta-analysis | PubMed abstract and visible journal Results verified; 56 studies, 1,248 people, and multivariable associations; not used to estimate communication success or prove modality equivalence. |
 | (Shen et al., 2026, Brain) | Shen Q, et al. (2026). Clinically unresponsive patients with acute brain injury activate a brain-computer interface. | Brain, awag210; published online 2026-10-22, PubMed marked ahead of print. | [10.1093/brain/awag210](https://doi.org/10.1093/brain/awag210); [PubMed PMID 42911846](https://pubmed.ncbi.nlm.nih.gov/42911846/) | Single-center prospective real-time BCI-control cohort | Complete PubMed abstract and Oxford Academic abstract and publication date verified; full text restricted. Distinguishes one-way real-time control, CMD detection, and later bidirectional communication potential; prognostic data are not causal. |

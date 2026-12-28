@@ -1,11 +1,8 @@
 ---
 publish: true
-type: question
 title: How Do Long-Term Implant Materials and Packaging Fail?
 description: Synthesizes the long-term failure mechanisms of electrodes, insulation layers, packaging, and interconnects in implantable brain–computer interfaces, drawing on explanted-device studies in animals and humans, accelerated aging, and regulatory testing evidence to clarify the evidentiary boundaries among material damage, functional degradation, and safety risks.
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-19T06:26:15.784Z
 ---
 
 # How Do Long-Term Implant Materials and Packaging Fail?
@@ -208,14 +205,14 @@ The following are questions that the evidence in this round cannot yet adequatel
 - How can it be verified that failure mechanisms under accelerated aging conditions are consistent with the dominant mechanisms during long-term human use?
 - What quantitative relationships exist between material damage, particles, or degradation products observed in explanted devices and long-term tissue function and clinical safety outcomes?
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| Main-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Barrese et al., 2013, J Neural Eng) | Barrese JC, Rao N, Paroo K, et al. Failure mode analysis of silicon-based intracortical microelectrode arrays in non-human primates | Journal of Neural Engineering 10(6), 066014 | https://doi.org/10.1088/1741-2560/10/6/066014 | Original retrospective study | Publisher abstract and PMC full-text snippets; 78 arrays and failure classification, not representative of modern human system lifetimes |
 | (Barrese et al., 2016, J Neural Eng) | Barrese JC, Aceros J, Donoghue JP. Scanning electron microscopy of chronically implanted intracortical microelectrode arrays in non-human primates | Journal of Neural Engineering 13(2), 026003 | https://doi.org/10.1088/1741-2560/13/2/026003 | Original animal study | Publisher and PubMed abstracts; explanted electrode morphology, tissue reactions, and recording changes |
 | (Bjånes et al., 2025, Acta Biomater) | Bjånes DA, Kellis S, Nickl R, et al. Quantifying physical degradation alongside recording and stimulation performance of 980 intracortical microelectrodes chronically implanted in three humans for 956-2130 days | Acta Biomaterialia 198, 188–206 | https://doi.org/10.1016/j.actbio.2025.02.030 | Original human study | Formal-version abstract and Results/Discussion snippets; physical damage and recording and stimulation performance, not representative of general human lifetimes |
 | (Gong et al., 2020, Micromachines) | Gong Y, Liu W, Wang R, et al. Stability Performance Analysis of Various Packaging Materials and Coating Strategies for Chronic Neural Implants under Accelerated, Reactive Aging Tests | Micromachines 11(9), 810 | https://doi.org/10.3390/mi11090810 | Original in vitro study | PubMed and MIT institutional repository abstracts; coating defects and interfacial erosion, not a clinical trial of a complete system |
-| (Ahn et al., 2019, Micromachines) | Ahn SH, Jeong J, Kim SJ. Emerging Encapsulation Technologies for Long-Term [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability\|Reliability]] of Microfabricated Implantable Devices | Micromachines 10(8), 508 | https://doi.org/10.3390/mi10080508 | Review | Abstract and full-text search snippets; thin-film packaging and accelerated lifetime evaluation, not a uniform lifetime standard |
+| (Ahn et al., 2019, Micromachines) | Ahn SH, Jeong J, Kim SJ. Emerging Encapsulation Technologies for Long-Term Reliability of Microfabricated Implantable Devices | Micromachines 10(8), 508 | https://doi.org/10.3390/mi10080508 | Review | Abstract and full-text search snippets; thin-film packaging and accelerated lifetime evaluation, not a uniform lifetime standard |
 | (Lee et al., 2021, Biomed Eng Lett) | Lee DH, Kim CH, Youn J, Jeong J. Evaluation methods for long-term reliability of polymer-based implantable biomedical devices | Biomedical Engineering Letters 11(2), 97–105 | https://doi.org/10.1007/s13534-021-00188-7 | Review | Abstract and full-text snippet from Limitations of helium leak test; permeation pathways and applicability of leak testing |
-| (FDA, 2021, Implanted BCI Guidance) | FDA. Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations | Final guidance, 2021-05-20, FDA-2014-N-1130 | https://www.hhs.gov/guidance/sites/default/files/hhs-guidance-documents/FDA/Brain-Computer-Interface-Guidance.pdf | Regulatory guidance | III.B, III.L(2)(e–g), III.L(3)(a–b); checked page images for printed pages 19–20; not a product certification |
+| (FDA, 2021, Implanted BCI Guidance) | FDA. Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations | Final guidance, 2021-05-20, FDA-2014-N-1130 | https://www.hhs.gov/guidance/sites/default/files/hhs-guidance-documents/FDA/Brain-Computer-Interface-Guidance.pdf | Regulatory guidance | III.B, III.L(2)(e–g), III.L(3)(a–b); checked page images for printed pages 19–20; not a product certification |

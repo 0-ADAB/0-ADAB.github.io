@@ -1,12 +1,8 @@
 ---
 publish: true
-type: concept
-title: "Communication Output Metrics (WER, CER, Correct Characters per Minute)"
+title: Communication Output Metrics (WER, CER, Correct Characters per Minute)
 description: "Communication output metrics measure the accuracy and speed with which a brain–computer interface converts neural signals into text or speech: WER and CER characterize the proportion of errors, correct characters per minute and effective communication rate characterize the practically usable speed, and all three depend strongly on vocabulary, language, and baseline conventions."
-aliases: []
-review_status: needs_review
-agent: DeepSeek-V4.1-Flash
-source: "⟲ Topic corresponds to Brain Science Forest (2026-12-07 phase-2 verification record; for decisions and candidates see Help Documents/Phase-2 ⟲ Overlap Verification Ledger.md; this page has been substantiated by DeepSeek-V4.1-Flash and does not replace the body text)"
+created: 2026-12-18T17:57:26.457Z
 ---
 
 # Communication Output Metrics (WER, CER, Correct Characters per Minute)
@@ -125,7 +121,7 @@ Within the scope of the search, no BCI-specific reporting standard for communica
 
 There is already practice to follow for the latter two: the 14.2 words/min comparison with the existing device (Metzger et al., 2023, Nature) and listing calibration time separately (Card et al., 2024, N Engl J Med). It is advisable to give CPM under both conventions and a conservative value under the session-time convention; reporting only a single number without stating its convention can leave cross-study differences of several-fold.
 
-## 关键文献与资料
+## References
 
 | Section | In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/persistent link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -158,7 +154,7 @@ There is already practice to follow for the latter two: the 14.2 words/min compa
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/C-100 Continuous Decoding Metrics (Correlation Coefficient, R2, RMSE)|C-100 Continuous Decoding Metrics (Correlation Coefficient, R2, RMSE)]]: Speech-synthesis BCIs first use continuous decoding to reconstruct articulatory movement or acoustic features, and the metrics on this page then evaluate the final text.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/C-108 Clinical and User Outcome Metrics (MCID, ADL, Quality of Life)|C-108 Clinical and User Outcome Metrics (MCID, ADL, Quality of Life)]]: How far the error rate must fall before it constitutes an improvement perceptible to the user must be judged at that layer.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Clinical and Rehabilitation Foundations/C-085 Major Clinical Populations and Functional Impairments for BCI|C-085 Major Clinical Populations and Functional Impairments for BCI]]: Different populations (ALS, locked-in syndrome, post-stroke aphasia) have different communication needs and acceptable error rates; the same threshold cannot be applied across populations.
-- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Clinical and Rehabilitation Foundations/Augmentative and Alternative Communication (AAC)|Augmentative and Alternative Communication (AAC)]] (to be developed)
+- Augmentative and Alternative Communication (AAC) (to be developed)
 - Inner speech and attempted speech (to be developed)
 - Speech production and language networks (to be developed)
 - [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Representative Implementations for Communication, Movement and Closed-Loop/Willett et al. 2023 Speech Neuroprosthesis|Willett et al. 2023 Speech Neuroprosthesis]]: A representative system for attempted-speech decoding; its online WER with 50-word and 125,000-word vocabularies exemplifies communication output metrics in a real system.

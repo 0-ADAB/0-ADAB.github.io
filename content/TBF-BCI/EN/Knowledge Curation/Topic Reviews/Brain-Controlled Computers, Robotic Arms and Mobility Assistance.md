@@ -11,8 +11,8 @@ agent: GPT-6.2
 # Brain-Controlled Computers, Robotic Arms and Mobility Assistance
 
 > **Topic introduction:** Organized along users' operational needs for external devices, this topic covers computer cursors, digital devices, robotic arms, mobility assistance, and environmental interaction. The focus is on distinguishing neural decoding output, control commands, autonomous device execution, real actions, and final functional outcomes, helping readers understand the actual control responsibilities and evaluation conditions of brain-controlled device research.
->
-> **Evidence boundary:** This is a deepened structural review draft. Candidate knowledge and study names come from the master blueprint; reviewed Foundation main text and original scientific evidence have not yet been obtained. The following is an editorial reading framework and provides no unverified device performance, control-algorithm effects, safety conclusions, or clinical applicability.
+
+Candidate knowledge and study names come from the master blueprint; reviewed Foundation main text and original scientific evidence have not yet been obtained. The following is an editorial reading framework and provides no unverified device performance, control-algorithm effects, safety conclusions, or clinical applicability.
 
 ## Topic Scope and Reading Objectives
 
@@ -43,8 +43,8 @@ This framework is an editorial reading method and does not imply all devices sha
 | A-007 Brain-Controlled Computer Cursor and Digital Devices | Pointer movement, target selection, and interface operation |
 | A-008 Brain-Controlled Robotic Arm Reaching and Manipulation | Reaching, grasping, object manipulation, and assistive control |
 | A-009 Brain-Controlled Wheelchair and Mobility Assistance (extended) | Movement goals, environmental information, and control authority |
-| A-010 [[TBF-BCI/EN/Knowledge Nodes/Application Scenarios/Movement and Functional Replacement/Brain-Controlled Upper-Limb Functional Electrical Stimulation\|Brain-Controlled Upper-Limb Functional Electrical Stimulation]] | Adjacent application, see R-25 |
-| A-011 [[TBF-BCI/EN/Knowledge Nodes/Application Scenarios/Movement and Functional Replacement/Brain-Controlled Lower-Limb Standing and Walking\|Brain-Controlled Lower-Limb Standing and Walking]] | Adjacent application, see R-25 |
+| A-010 Brain-Controlled Upper-Limb Functional Electrical Stimulation | Adjacent application, see R-25 |
+| A-011 Brain-Controlled Lower-Limb Standing and Walking | Adjacent application, see R-25 |
 | A-012 Brain-Controlled Exoskeleton for Daily Assistance (extended) | Adjacent application, see R-25 |
 | A-013 Brain-Controlled Environment and Smart Home | Device selection, environmental commands, and operation results |
 
@@ -52,7 +52,7 @@ Formal curation must explain the relation between specific functional needs and 
 
 ### 2. Motor Representation and Task Design
 
-Background is planned from C-032 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Directional Tuning and Population Vector|Directional Tuning and Population Vector]], C-033 Neural Representation of Motor Plans and Motor Intent, and task concepts in C-034 to C-036. Combined with M-015, M-016, and M-026 continuous-movement target-tracking tasks, verify the behavioral goals and supervision information of actual studies.
+Background is planned from C-032 Directional Tuning and Population Vector, C-033 Neural Representation of Motor Plans and Motor Intent, and task concepts in C-034 to C-036. Combined with M-015, M-016, and M-026 continuous-movement target-tracking tasks, verify the behavioral goals and supervision information of actual studies.
 
 Formal main text should record whether the user actually needed to execute, attempt, imagine, or select a task, how the model's target variable was formed, and whether external movement or device-state measurements existed. For continuous-control tasks, clarify the correspondence among trajectory labels, coordinate systems, time, and device actions in the study.
 
@@ -60,7 +60,7 @@ A type of motor task alone does not establish that the model can recognize all n
 
 ### 3. Discrete Selection and Continuous Control
 
-C-074 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Discrete and Continuous Control|Discrete and Continuous Control]] is the core, combined with C-075 State-Space Models and C-076 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Feedback Control and Stability|Feedback Control and Stability]].
+C-074 Discrete and Continuous Control is the core, combined with C-075 State-Space Models and C-076 Feedback Control and Stability.
 
 | Reading direction | Actual object to be verified |
 | --- | --- |
@@ -84,15 +84,15 @@ All twelve classical decoding and continuous-estimation methods of F/M06 serve a
 | M-074 Linear Regression and Wiener Filter | Actual continuous variables and estimation conditions |
 | M-075 Kalman Filter | State, observation, and update definitions |
 | M-076 HMM | Task responsibility for state and sequence inference |
-| M-077 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Traditional Decoding and Continuous Estimation/Population Vector Decoding\|Population Vector Decoding]] | Unit or population representation and output construction |
-| M-078 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Traditional Decoding and Continuous Estimation/Point-Process Neural Decoding\|Point-Process Neural Decoding]] | Event definition and actual estimation object |
+| M-077 Population Vector Decoding | Unit or population representation and output construction |
+| M-078 Point-Process Neural Decoding | Event definition and actual estimation object |
 | M-079 Template Matching, M-080 Riemannian Minimum Distance Classification | Representation, classification, and decision conditions |
 
 Applicability of each model must be verified against actual studies; the groupings in the table are not a performance ranking. If an instance uses deep or other models, supplement from F/M07 according to the original source rather than expanding into a standalone algorithm textbook.
 
 ### 5. Brain-Controlled Cursor and Digital Devices
 
-A-007, M-101 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Output Mapping and Assistive Execution/Selection Confirmation and Dwell-Time Control|Selection Confirmation and Dwell-Time Control]], and M-102 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Output Mapping and Assistive Execution/Cursor Trajectory Mapping and Gain Adjustment|Cursor Trajectory Mapping and Gain Adjustment]] are the core for establishing a real computer-control task chain.
+A-007, M-101 Selection Confirmation and Dwell-Time Control, and M-102 Cursor Trajectory Mapping and Gain Adjustment are the core for establishing a real computer-control task chain.
 
 | Stage | Actual conditions to be verified |
 | --- | --- |
@@ -115,7 +115,7 @@ Only candidate names are currently available; participant numbers, operation spe
 
 ### 7. Task Decomposition of Robotic Arm Control
 
-Candidate background is drawn from A-008, M-103 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Output Mapping and Assistive Execution/Robotic Arm Inverse Kinematics and BCI Command Mapping|Robotic Arm Inverse Kinematics and BCI Command Mapping]], and H-049 Robotic Joint Actuator.
+Candidate background is drawn from A-008, M-103 Robotic Arm Inverse Kinematics and BCI Command Mapping, and H-049 Robotic Joint Actuator.
 
 | Task stage | Formal text to verify |
 | --- | --- |
@@ -138,7 +138,7 @@ For the bidirectional interface, determine in particular how device information 
 
 ### 9. Shared Control and Assistive Autonomy
 
-C-078 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Shared Control|Shared Control]] and M-104 Shared Autonomy Control Algorithms and Assistance Strategies are the core.
+C-078 Shared Control and M-104 Shared Autonomy Control Algorithms and Assistance Strategies are the core.
 
 | Control responsibility | Actual actor to be verified |
 | --- | --- |
@@ -163,7 +163,7 @@ This draft provides no wheelchair-driving control logic, operating parameters, o
 
 ### 11. Environmental Control, Smart Home, and Virtual Interaction
 
-A-013 and M-109 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Output Mapping and Assistive Execution/Virtual Environment Command Mapping|Virtual Environment Command Mapping]] are candidate knowledge entries organizing user goals, device state, command confirmation, and actual environmental outcomes.
+A-013 and M-109 Virtual Environment Command Mapping are candidate knowledge entries organizing user goals, device state, command confirmation, and actual environmental outcomes.
 
 Formal instances should determine the interaction objects and command set, how the system confirms a selection, whether external devices actually execute, and how the user knows the operation's result. If automation rules, device sensing, or other auxiliary inputs exist, retain their contributions.
 
@@ -171,7 +171,7 @@ Actual use conditions across different scenarios must be verified separately; a 
 
 ### 12. Feedback, Timing, and Human–Machine Co-Adaptation
 
-C-077 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Latency and Closed-Loop Bandwidth|Latency and Closed-Loop Bandwidth]], C-079 Human–Machine Co-Adaptation, C-080 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Sensory Substitution and Sensory Restoration|Sensory Substitution and Sensory Restoration]], C-083 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Sense of Agency and Body Ownership|Sense of Agency and Body Ownership]], and C-084 Speed–Accuracy Tradeoff are the focus.
+C-077 Latency and Closed-Loop Bandwidth, C-079 Human–Machine Co-Adaptation, C-080 Sensory Substitution and Sensory Restoration, C-083 Sense of Agency and Body Ownership, and C-084 Speed–Accuracy Tradeoff are the focus.
 
 Formal studies need to separately explain actual device state, feedback received by the user, feedback timing, model calibration and updates, and user practice. Verify actual feedback methods in M-111 to M-113 and related adaptation methods in M-092 to M-099.
 
@@ -179,7 +179,7 @@ For decoding errors, command errors, execution errors, and task failures, retain
 
 ### 13. Device Execution Boundaries, Anomalies, and Safety
 
-M-110 Safety Limiting and Emergency Stop for Brain-Controlled Commands is a candidate entry, supplemented by actual verification knowledge such as M-128 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Hardware-in-the-Loop Testing|Hardware-in-the-Loop Testing]] and M-129 Fault Detection and Degraded Control.
+M-110 Safety Limiting and Emergency Stop for Brain-Controlled Commands is a candidate entry, supplemented by actual verification knowledge such as M-128 Hardware-in-the-Loop Testing and M-129 Fault Detection and Degraded Control.
 
 Formal main text needs to verify how a study records invalid commands, rejections, timeouts, communication anomalies, device failures, user stop requests, and anomaly recovery, explaining actual device configurations and verification conditions separately.
 
@@ -219,8 +219,8 @@ Reviewed foundational nodes, real system materials, and original experimental st
 | F/C03, F/C04, F/M02, F/M08, F/H05 (supplementary candidates) | Motor representation, tasks, adaptation, and actuators |
 | F/C09, F/M11, F/M12, F/Q03 (supplementary candidates) | Task evaluation, system verification, real-time and human–machine collaboration |
 
-The above are candidate dependencies; actual main text and review records have not been obtained. Further reading directions: R-03, R-11, R-12, R-13, R-14, R-15, R-17, R-22, R-25, R-27, R-33; D-12, D-15, D-16, D-20; P-05, P-07, P-10. Candidate navigation entry N/A02.
+The above are candidate dependencies; actual main text and review records have not been obtained. Further reading directions: R-03, R-11, R-12, R-13, R-14, R-15, R-17, R-22, R-25, R-27, R-33; D-12, D-15, D-16, D-20; P-05, P-07, P-10. Candidate navigation entry N/A02 is to be connected after review.
 
-## 关键文献与资料
+## References
 
 Editorial basis: R-24 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_ and related candidate nodes; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; _BCI Knowledge Curation Construction Agent Prompt v1.0_. The above materials serve only scope and organizational conventions. Reviewed Foundation main text and original studies have not been obtained, so no fabricated scientific citations or reference table are established.

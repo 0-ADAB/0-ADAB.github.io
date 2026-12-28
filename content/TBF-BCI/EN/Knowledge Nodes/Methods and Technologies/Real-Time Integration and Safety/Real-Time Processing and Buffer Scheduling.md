@@ -1,16 +1,14 @@
 ---
 publish: true
-type: method
+aliases:
+  - Real-time processing
+  - Buffer scheduling
+  - Real-time task scheduling
+  - Streaming signal processing
+  - Real-time streaming processing
 title: Real-Time Processing and Buffer Scheduling
 description: Causal processing, buffer management, multi-rate tasks, and real-time scheduling for continuous neural data streams; verifies the relationship among computational throughput, deadlines, data freshness, and closed-loop execution.
-aliases:
-- Real-time processing
-- Buffer scheduling
-- Real-time task scheduling
-- Streaming signal processing
-- Real-time streaming processing
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-18T18:07:39.918Z
 ---
 
 # Real-Time Processing and Buffer Scheduling
@@ -21,7 +19,7 @@ agent: GPT-6.2
 
 Real-time behavior in a neural interface is not synonymous with how fast the computer runs. A model may process a large number of samples per second and still miss a control deadline because of batch accumulation, queuing, communication, display refresh, or contention for inference resources. Real-time tasks require both correct computation and completion at a time that is meaningful for the application. Soft real time tolerates some lateness but loses utility; hard real time requires completion within a specified deadline, where a violation has unacceptable consequences or breaches system requirements. Using a real-time operating system or achieving a high average processing speed alone does not justify claiming a hard real-time guarantee.
 
-**Physical sampling → driver/transport → buffering → causal preprocessing → feature window → decoding → control command → actual feedback**. This node mainly discusses the management of time resources from data entry into the system to task output; independent physical event measurement and cross-device clock mapping are maintained by "[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Latency Measurement and Clock Synchronization Verification|Latency Measurement and Clock Synchronization Verification]]".
+**Physical sampling → driver/transport → buffering → causal preprocessing → feature window → decoding → control command → actual feedback**. This node mainly discusses the management of time resources from data entry into the system to task output; independent physical event measurement and cross-device clock mapping are maintained by "Latency Measurement and Clock Synchronization Verification".
 
 ## Method objective and applicable conditions
 
@@ -221,7 +219,7 @@ Brain-controlled cursors, communication, robotic arms, and closed-loop stimulati
 
 ## Representative studies and reproducibility information
 
-(Wilson et al., 2010, IEEE TBME) measured acquisition, processing, and feedback latencies under several [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Non-invasive and Software Platforms/BCI2000|BCI2000]] configurations. A publicly searchable text excerpt gives, as an example, that with 16 channels at 512 Hz, the Matlab processing latency was 22.39 ms and that of [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Non-invasive and Software Platforms/BCI2000|BCI2000]] was 8.02 ms. These are processing latencies of specific implementations at the time, not complete end-to-end times, and do not represent the general performance of modern Matlab or [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Non-invasive and Software Platforms/BCI2000|BCI2000]]. The paper uses whether processing and feedback update of one data block can finish before the next block is ready as its relatively lenient real-time definition; this should not be interpreted as a formal hard real-time proof. Rechecking PubMed and PMC searchable text on 2026-12-09 confirmed the two processing latencies for 16 channels at 512 Hz; the tables were not recomputed item by item.
+(Wilson et al., 2010, IEEE TBME) measured acquisition, processing, and feedback latencies under several BCI2000 configurations. A publicly searchable text excerpt gives, as an example, that with 16 channels at 512 Hz, the Matlab processing latency was 22.39 ms and that of BCI2000 was 8.02 ms. These are processing latencies of specific implementations at the time, not complete end-to-end times, and do not represent the general performance of modern Matlab or BCI2000. The paper uses whether processing and feedback update of one data block can finish before the next block is ready as its relatively lenient real-time definition; this should not be interpreted as a formal hard real-time proof. Rechecking PubMed and PMC searchable text on 2026-12-09 confirmed the two processing latencies for 16 channels at 512 Hz; the tables were not recomputed item by item.
 
 (Liu & Layland, 1973, J ACM) is a classic theoretical study of single-processor hard real-time scheduling. The NASA literature record, DOI, and abstract were verified; the theoretical model and example calculations above are for teaching, and the original proofs were not verified page by page. The official Linux scheduling documentation provides the modern implementation and its applicable limitations; the specified kernel was not run.
 
@@ -241,9 +239,9 @@ To be completed: measured load on the target hardware, task WCET/blocking eviden
 
 Latency measurement and clock synchronization verification; closed-loop online debugging; fault detection and degraded-mode control; hardware-in-the-loop testing; software version and model traceability. Archiving and bidirectional links are pending verification.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| Cited in text | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Wilson et al., 2010, IEEE TBME)|Wilson JA, Mellinger J, Schalk G, Williams JC. A procedure for measuring latencies in brain-computer interfaces|57(7), 2010|<https://pubmed.ncbi.nlm.nih.gov/20403781/>; <https://pmc.ncbi.nlm.nih.gov/articles/PMC3161621/>|Original engineering study|Abstract and searchable HTML text; block-processing and latency examples, not recomputed |
 | (Liu & Layland, 1973, J ACM)|Liu CL, Layland JW. Scheduling Algorithms for Multiprogramming in a Hard-Real-Time Environment|20:46–61|<https://doi.org/10.1145/321738.321743>; <https://ntrs.nasa.gov/citations/19730036159>|Classical theoretical study|Literature record and abstract; ideal single-processor model, proofs not verified page by page |

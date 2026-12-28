@@ -12,7 +12,7 @@ agent: GPT-6.2
 
 > **Topic Guide:** This topic is the curation entry point for S1 signals and neural foundations in the BCI systems and pipeline. It is intended to organize knowledge around tasks, neural representations, and signals, helping readers understand the information objects of interest to the system and their observability, and establishing reading background for S2 acquisition and hardware.
 
-> **Evidence Boundary:** This is currently a structural review draft. The organizational scope of S1 comes from the Master Blueprint; reviewed Foundation main texts and primary evidence have not yet been obtained. The relationships below are a reading framework awaiting verification and are not established conclusions about neural mechanisms, signal attribution, or task decoding.
+The organizational scope of S1 comes from the Master Blueprint; reviewed Foundation main texts and primary evidence have not yet been obtained. The relationships below are a reading framework awaiting verification and are not established conclusions about neural mechanisms, signal attribution, or task decoding.
 
 ## Scope of the Topic and Reading Objectives
 
@@ -109,8 +109,8 @@ The following are candidate dependencies designated by the Blueprint; the actual
 | F/G03 event-related and evoked signals | G-017 through G-027, G-041: event- and stimulus-related signals |
 | F/G04 magnetic, hemodynamic, and optical signals | G-028 through G-033: other objects of observation and extended signals |
 
-Directions for further reading: R-02 Generation of neural electrical activity and multi-scale recording; R-03 Foundations of neural representations of movement, speech, and sensation; R-09 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/S2 Systematic Review of BCI Acquisition and Hardware Systems|S2 Systematic Review of BCI Acquisition and Hardware Systems]]; D-02 Comparison of electrical, magnetic, optical, hemodynamic, and ultrasound acquisition technologies; D-05 Comparison of SUA, MUA, LFP, ECoG, and EEG signals; P-01 Observability of neural information and signal-source attribution. The candidate navigation entry is N/S1, to be connected after formal review.
+Directions for further reading: R-02 Generation of neural electrical activity and multi-scale recording; R-03 Foundations of neural representations of movement, speech, and sensation; R-09 S2 Systematic Review of BCI Acquisition and Hardware Systems; D-02 Comparison of electrical, magnetic, optical, hemodynamic, and ultrasound acquisition technologies; D-05 Comparison of SUA, MUA, LFP, ECoG, and EEG signals; P-01 Observability of neural information and signal-source attribution. The candidate navigation entry is N/S1, to be connected after formal review.
 
-## 关键文献与资料
+## References
 
 Editorial basis: BCI Knowledge Base Content Development Master Blueprint v1.0, R-08 and N/S1; Three-Stage Knowledge Organization Principles v1.0; Topic Review Template v0.1; Knowledge Curation Agent Prompt v1.0. No verifiable scientific materials have been obtained; no fabricated citations or formal knowledge links are established.

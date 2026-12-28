@@ -132,7 +132,7 @@ The core of quality control is reproducibility: compare the amplitude and latenc
 
 There are four classes of failure conditions. First, the baseline window contains anticipatory activity; subtracting CNV and BP often leaves a compensatory positive drift after the stimulus that is easily misread as an enhanced component. Second, the window is too short: the standard error of the estimator increases with window length, and a short window writes noise into every trial as a baseline offset. Third, detrending weakens slow cortical potentials, whose power lies at 0.2–0.7 Hz (Garipelli et al., 2013, J Neural Eng); any operation that absorbs trends in this band weakens such potentials on a scale of seconds, including movement-related cortical potentials and readiness potentials. In motor imagery decoding for BCI, detrending and high-pass parameters should be derived backward from the target frequency band and must not simply inherit ERP defaults. Fourth, in single-trial analysis all time points share the same baseline estimator, so the series is no longer independent over time and pointwise tests underestimate the standard error; this point is a mechanistic inference, and no systematic quantitative study was found within the scope of the present search. The search scope was title-and-abstract searches in Crossref and OpenAlex, without full-text screening.
 
-## 关键文献与资料
+## References
 
 | Section | In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

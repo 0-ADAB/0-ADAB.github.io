@@ -1,12 +1,11 @@
 ---
 publish: true
-type: axis
-title: Evidence and Reasoning
-axis: Evidence and Reasoning
-description: Home page of the Evidence and Reasoning Axis in The Brain Forest, with a field overview and dynamic knowledge index.
 aliases:
   - Evidence and Reasoning Axis
   - Evidence Axis
+title: Evidence and Reasoning
+description: Home page of the Evidence and Reasoning Axis in The Brain Forest, with a field overview and dynamic knowledge index.
+created: 2026-12-19T13:03:23.058Z
 tags:
   - Type/Navigation
   - Layer/Navigation

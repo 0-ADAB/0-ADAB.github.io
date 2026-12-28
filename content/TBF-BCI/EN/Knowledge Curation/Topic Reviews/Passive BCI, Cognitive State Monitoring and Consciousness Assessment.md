@@ -11,8 +11,8 @@ agent: GPT-6.2
 # Passive BCI, Cognitive State Monitoring and Consciousness Assessment
 
 > **Topic introduction:** Starting from research questions in which brain signals are used for state sensing rather than direct command control, this topic organizes candidate knowledge on attention, workload, arousal, fatigue, and consciousness assessment. The focus is on understanding what studies measure, how states are defined, how systems use estimates, and what evidence can support different claims such as cognitive monitoring, clinical assessment, or active communication.
->
-> **Evidence boundary:** This is an in-depth structural review draft. Candidate knowledge is organized according to the master blueprint, topic review template, and curation norms; reviewed Foundation main text and original scientific research have not yet been obtained. The following is an editorial reading framework and provides no cognitive-state diagnosis, determination of level of consciousness, individual clinical advice, monitoring thresholds, or unverified performance conclusions.
+
+Candidate knowledge is organized according to the master blueprint, topic review template, and curation norms; reviewed Foundation main text and original scientific research have not yet been obtained. The following is an editorial reading framework and provides no cognitive-state diagnosis, determination of level of consciousness, individual clinical advice, monitoring thresholds, or unverified performance conclusions.
 
 ## Topic Scope and Reading Objectives
 
@@ -45,7 +45,7 @@ Actual interaction purpose, task participation, output form, and feedback relati
 | Active or reactive interaction | User task, selection or control target, and output |
 | Passive state monitoring | State estimated by the system and its intended use |
 | Adaptive interface | Whether state information participates in interface changes |
-| [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback\|Neurofeedback]] | Whether the user receives feedback and participates in training |
+| Neurofeedback | Whether the user receives feedback and participates in training |
 | Clinical assessment | Independent evaluation adopted by the study or clinic |
 
 The above are editorial questions and do not replace formal classification. Whether a state-monitoring system constitutes a passive BCI must be judged according to actual information interaction and blueprint definitions; EEG measurement by itself does not prove the existence of a complete BCI.
@@ -57,8 +57,8 @@ With C-038 to C-040 as the core, research definitions of attention, workload, an
 | Candidate construct | Definitions and evaluation conditions to be retained |
 | --- | --- |
 | Attention and selective attention | Actual task, targets, behavioral or other independent indices |
-| [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Workload\|Workload]] | Task demands, user state, evaluation tools, and timing |
-| [[TBF-BS/EN/02_Research Objects and Scales/Whole-Brain States and Physiological Processes/Arousal\|Arousal]] and alertness | Research state definition, observation, and behavioral measurement |
+| Workload | Task demands, user state, evaluation tools, and timing |
+| Arousal and alertness | Research state definition, observation, and behavioral measurement |
 | Fatigue | Fatigue definition, time window, and independent evaluation used by the study |
 | Error monitoring | Error events, subjective perception, and actual labels |
 
@@ -197,8 +197,8 @@ Reviewed foundational main text and original research have not been obtained, so
 | F/G05, F/M03 to F/M08, F/M12 (supplementary candidates) | Labels, quality, models, and validation |
 | F/C10, F/Q07 (supplementary candidates) | Privacy, informed consent, and autonomy |
 
-The above are candidate dependencies; formal node main text and review status have not been verified. Subsequent reading directions: R-04, R-07, R-10, R-11, R-14, R-16, R-22, R-28, R-30, R-33; P-01, P-02, P-04, P-07, P-11. Candidate navigation entries N/A06 and N/F03.
+The above are candidate dependencies; formal node main text and review status have not been verified. Subsequent reading directions: R-04, R-07, R-10, R-11, R-14, R-16, R-22, R-28, R-30, R-33; P-01, P-02, P-04, P-07, P-11. Candidate navigation entries N/A06 and N/F03, to be connected after review.
 
-## 关键文献与资料
+## References
 
 Editorial basis: _BCI Knowledge Base Content Construction Master Blueprint v1.0_ R-29; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; Knowledge Curation Agent Prompt v1.0. The above materials determine scope and norms and do not constitute evidence of cognitive mechanisms or clinical assessment. Reviewed Foundation main text, original research, and specific evidence-admission rules are still lacking; no scientific citations or reference table are generated.

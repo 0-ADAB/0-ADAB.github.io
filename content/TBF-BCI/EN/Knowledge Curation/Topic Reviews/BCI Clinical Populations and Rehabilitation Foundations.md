@@ -12,7 +12,7 @@ agent: GPT-6.2
 
 > **Topic guide:** Starting from the actual functional needs of clinical populations, this topic organizes a reading framework for brain–computer interfaces (Brain–Computer Interface, BCI) in communication, motor assistance, and rehabilitation, helping readers distinguish candidate user populations, interaction goals, and clinical evaluation.
 
-> **Evidence boundary:** This note is a structural review draft. The diseases and functional impairments listed in the Master Blueprint are candidate knowledge objects, not validated indications. Reviewed Foundation text and original scientific evidence have not yet been obtained, and no conclusions about clinical applicability, treatment effects, or individual selection are drawn from them.
+The diseases and functional impairments listed in the Master Blueprint are candidate knowledge objects, not validated indications. Reviewed Foundation text and original scientific evidence have not yet been obtained, and no conclusions about clinical applicability, treatment effects, or individual selection are drawn from them.
 
 ## Topic Scope and Reading Goals
 
@@ -106,6 +106,6 @@ The following are candidate dependencies specified in the Blueprint; the actual 
 
 Further reading directions: R-14 S7 review of brain–computer interface assessment and clinical translation; R-26 brain–computer interface rehabilitation for stroke and spinal cord injury; R-29 passive BCI, cognitive-state monitoring, and consciousness assessment; D-18 comparison of functional-substitution and rehabilitation-training BCIs; D-20 comparison of BCI technical performance metrics and clinical outcome metrics; P-09 the gap among BCI functional improvement, assistive substitution, and clinical evidence. These are only candidate reading entry points, and no unverified wikilinks are established.
 
-## 关键文献与资料
+## References
 
 Editorial basis: R-07 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_, the _Three-Stage Knowledge Organization Principles v1.0_, the _Topic Review Template v0.1_, and the _Knowledge Curation Agent Prompt v1.0_. The above is used to determine the topic scope and structure, and is not clinical scientific evidence. Reviewed nodes and original research materials have not yet been obtained, so scientific citations or a reference list are not generated for now.

@@ -1,11 +1,8 @@
 ---
 publish: true
-type: question
-title: "What Scales of Neural Information Can Be Observed with Non-invasive Recordings?"
-description: "Explains the physiological information, spatial scales, and temporal scales observable in non-invasive human brain recordings via EEG, MEG, fMRI, and fNIRS; distinguishes sensor measurements, neural source estimation, and functional inference; and delimits their capabilities using cross-scale validation studies."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: What Scales of Neural Information Can Be Observed with Non-invasive Recordings?
+description: Explains the physiological information, spatial scales, and temporal scales observable in non-invasive human brain recordings via EEG, MEG, fMRI, and fNIRS; distinguishes sensor measurements, neural source estimation, and functional inference; and delimits their capabilities using cross-scale validation studies.
+created: 2026-12-19T06:26:15.755Z
 ---
 
 # What Scales of Neural Information Can Be Observed with Non-invasive Recordings?
@@ -26,8 +23,8 @@ Therefore, judging whether a recording technique suits a particular BCI task req
 
 This node focuses on four classes of human functional recording techniques that require no intracranial implantation or craniotomy:
 
-- [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography|Electroencephalography]] (EEG): scalp EEG.
-- [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Magnetoencephalography|Magnetoencephalography]] (MEG): extra-cranial magnetic sensor recordings.
+- Electroencephalography (EEG): scalp EEG.
+- Magnetoencephalography (MEG): extra-cranial magnetic sensor recordings.
 - Functional magnetic resonance imaging (fMRI): primarily blood-oxygen-level-dependent (BOLD) imaging, with arterial spin labeling (ASL) perfusion imaging where relevant.
 - Functional near-infrared spectroscopy (fNIRS): primarily conventional continuous-wave (CW) optical recording over the human head.
 
@@ -323,15 +320,15 @@ The following matters directly related to this question are not yet sufficiently
 
 The above is not a claim that the field lacks research on these topics. The specific performance of novel magnetic sensors, high-density optical tomography, functional ultrasound, and experimental direct neural current imaging has not been systematically verified in this node, so no judgment is made that they cannot obtain finer-scale information.
 
-## 关键文献与资料
+## References
 
 Verification date: 2026-12-07. The table distinguishes accessed full-text-relevant sections, official abstracts, and searchable body excerpts. Literature for which full text was not obtained is used only for statements supported by the content actually retrieved.
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Buzsáki et al., 2012, Nat Rev Neurosci) | Buzsáki G, Anastassiou CA, Koch C. (2012). The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes. | Nature Reviews Neuroscience, 13, 407–420. | [DOI](https://doi.org/10.1038/nrn3241)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/22595786/)；[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4907333/) | Biophysics review | Official abstract and searchable publisher/PMC excerpts: transmembrane current sources of extracellular fields and multiple contributions; full-text page revisit restricted. |
 | (He et al., 2018, Annu Rev Biomed Eng) | He B, Sohrabpour A, Brown E, Liu Z. (2018). Electrophysiological Source Imaging: A Noninvasive Window to Brain Dynamics. | Annual Review of Biomedical Engineering, 20, 171–196. | [DOI](https://doi.org/10.1146/annurev-bioeng-062117-120853)；[PMC Full Text](https://pmc.ncbi.nlm.nih.gov/articles/PMC7941524/) | Methodology and neurophysiology review | Verified PMC author manuscript abstract, Introduction, Source Imaging Concepts, and related content: population electrical activity, spatiotemporal scales, forward/inverse problems, and source imaging; does not provide uniform device resolution. |
-| (Baillet, 2017, Nat Neurosci) | Baillet S. (2017). [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Magnetoencephalography\|Magnetoencephalography]] for brain electrophysiology and imaging. | Nature Neuroscience, 20, 327–339. | [DOI](https://doi.org/10.1038/nn.4504) | MEG methodology review | Verified official publisher abstract: millisecond-scale brain source imaging and interpretation limits of signal extraction; full text not fully verified. |
+| (Baillet, 2017, Nat Neurosci) | Baillet S. (2017). Magnetoencephalography for brain electrophysiology and imaging. | Nature Neuroscience, 20, 327–339. | [DOI](https://doi.org/10.1038/nn.4504) | MEG methodology review | Verified official publisher abstract: millisecond-scale brain source imaging and interpretation limits of signal extraction; full text not fully verified. |
 | (Tao et al., 2005, Epilepsia) | Tao JX, Ray A, Hawes-Ebersole S, Ebersole JS. (2005). Intracranial EEG Substrates of Scalp EEG Interictal Spikes. | Epilepsia, 46(5), 669–676. | [DOI/Publisher Abstract](https://doi.org/10.1111/j.1528-1167.2005.11404.x)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/15857432/) | Human simultaneous intracranial and scalp EEG primary study | Verified complete publisher abstract: 16 subjects, approximately 600 spikes, and area-dependent detection results; pathological activity extent cannot be equated with EEG spatial resolution. |
 | (Pizzo et al., 2019, Nat Commun) | Pizzo F et al. (2019). Deep brain activities can be detected with magnetoencephalography. | Nature Communications, 10, 971. | [DOI](https://doi.org/10.1038/s41467-019-08665-5)；[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6393515/) | Human simultaneous intracranial and MEG primary study | Verified official abstract and searchable body excerpts: ICA separation of hippocampal and amygdala activity contributions; patient-level data not fully verified, not general deep-source detection performance. |
 | (Logothetis et al., 2001, Nature) | Logothetis NK, Pauls J, Augath M, Trinath T, Oeltermann A. (2001). Neurophysiological investigation of the basis of the fMRI signal. | Nature, 412, 150–157. | [DOI](https://doi.org/10.1038/35084005)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/11449264/) | Animal simultaneous electrophysiology and fMRI primary study | Verified official Nature and PubMed abstracts: LFP prediction of BOLD in visual cortex and authors' interpretation; full text not fully verified, not extrapolated to all brain regions. |

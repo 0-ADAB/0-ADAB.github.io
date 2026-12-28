@@ -1,20 +1,15 @@
 ---
 publish: true
-type: application
-title: "Closed-Loop Neuromodulation"
-axis: Applications and Translation
-category: "Neuroengineering"
-core: false
-description: "A neuroengineering therapeutic framework that uses measurable neural or behavioral states as feedback to dynamically trigger or adjust stimulation within safety constraints; clinical evidence and regulatory status vary by indication and system."
 aliases:
   - Closed-loop neurostimulation
   - Closed-loop brain stimulation
   - closed-loop neuromodulation
+title: Closed-Loop Neuromodulation
+description: A neuroengineering therapeutic framework that uses measurable neural or behavioral states as feedback to dynamically trigger or adjust stimulation within safety constraints; clinical evidence and regulatory status vary by indication and system.
+created: 2026-11-29T04:48:37.589Z
 tags:
   - Type/Application
   - Layer/World
-review_status: needs_review
-agent: "GPT-6"
 ---
 
 # Closed-Loop Neuromodulation
@@ -157,13 +152,13 @@ The following describes workflows of clinical research and regulated medical dev
 | Responsive neurostimulation (RNS) | Focal epilepsy applications and device evidence | Existing node to be verified |
 | Local field potential (LFP) | Control signals and biomarkers | Existing node to be verified |
 | Brain-computer interface (BCI) | Neural decoding and output channels; not equal to all closed-loop modulation | Existing node to be verified |
-| [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback\|Neurofeedback]], feedback control | Engineering methods of sensing–state estimation–stimulation | Existing node to be verified |
+| Neurofeedback, feedback control | Engineering methods of sensing–state estimation–stimulation | Existing node to be verified |
 | Parkinson's disease, epilepsy, drug-resistant epilepsy | Clinical indications and patient outcomes | Existing node to be verified |
 | Brain–spine interface | Neurorehabilitation and functional restoration | Existing node to be verified |
 | Biomarker validation, randomized controlled clinical trials | Evidence types, inference scope, and reproducibility | Existing node to be verified |
 | Neuroethics, medical device regulation, neural data privacy | Translational governance and social impact | Existing node to be verified |
 
-## 关键文献与资料
+## References
 
 ### Key Literature and Materials
 

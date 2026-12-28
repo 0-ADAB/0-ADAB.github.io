@@ -1,12 +1,10 @@
 ---
 publish: true
-type: system
-title: "EEGLAB Neural Signal Analysis Platform"
-description: "A MATLAB-based open-source neurophysiological analysis toolbox supporting EEG preprocessing, independent component analysis, event-related analysis, and group studies through a unified data structure, graphical interface, scripts, and extension plugins."
 aliases:
   - EEGLAB
-review_status: needs_review
-agent: GPT-6.2
+title: EEGLAB Neural Signal Analysis Platform
+description: A MATLAB-based open-source neurophysiological analysis toolbox supporting EEG preprocessing, independent component analysis, event-related analysis, and group studies through a unified data structure, graphical interface, scripts, and extension plugins.
+created: 2026-12-19T06:26:15.463Z
 ---
 
 # EEGLAB Neural Signal Analysis Platform
@@ -167,17 +165,17 @@ Reproduction entry points:
 
 It is advisable to save software and plugin versions, MATLAB environment, original-data identifiers, reference mode, event coding, filtering and epoching parameters, ICA algorithm and random seed, component-removal rationale, and statistical design. Operation history aids reproduction but does not replace a complete environment record. This round did not actually install the software, download experimental data, or independently reproduce results.
 
-## 关键文献与资料
+## References
 
 Verification date: 2026-12-07. Online tutorials are dynamic pages; the verification year does not represent the publication year. The original paper, developer descriptions, and plugin studies support different claims respectively.
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Delorme & Makeig, 2004, J Neurosci Methods) | Delorme A, Makeig S. EEGLAB: an open source toolbox for analysis of single-trial EEG dynamics including independent component analysis | Journal of Neuroscience Methods, 134(1), 9–21 | [DOI](https://doi.org/10.1016/j.jneumeth.2003.10.009); [PubMed](https://pubmed.ncbi.nlm.nih.gov/15102499/) | Original software paper; formal abstract | Identity, architecture, historical license, and functions; full text not fully verified |
 | (EEGLAB, verified 2026, History) | EEGLAB. The first two decades of EEGLAB | Official historical review | [Document](https://eeglab.org/others/The_first_decade_of_EEGLAB.html) | Developer material | Early versions and operation history |
 | (EEGLAB, 2026.1.0, Revision History) | EEGLAB. EEGLAB revision history | Official version record | [Document](https://eeglab.org/others/EEGLAB_revision_history.html) | Developer release record | 2026 version dates and changes; not all source code verified |
 | (EEGLAB, verified 2026, Data Structures) | EEGLAB. EEGLAB Data Structures | Official online tutorial | [Document](https://eeglab.org/tutorials/ConceptsGuide/Data_Structures.html) | Technical documentation | Data objects, events, and command history |
-| (EEGLAB, verified 2026, Run ICA) | EEGLAB. [[TBF-BS/EN/03_Methods and Models/Data Analysis/Independent Component Analysis\|Independent Component Analysis]] for artifact removal | Official online tutorial | [Document](https://eeglab.org/tutorials/06_RejectArtifacts/RunICA.html) | Technical documentation | ICA operation, data rank, reference, and overlapping-trial limitations |
+| (EEGLAB, verified 2026, Run ICA) | EEGLAB. Independent Component Analysis for artifact removal | Official online tutorial | [Document](https://eeglab.org/tutorials/06_RejectArtifacts/RunICA.html) | Technical documentation | ICA operation, data rank, reference, and overlapping-trial limitations |
 | (EEGLAB, verified 2026, Quick Rejection) | EEGLAB. Quick rejection tutorial | Official online tutorial | [Document](https://eeglab.org/tutorials/misc/Quick_Tutorial_on_Rejection.html) | Technical documentation | Component labeling and removal operations |
 | (EEGLAB, verified 2026, Compiled Version) | EEGLAB. EEGLAB compiled version | Official online description | [Document](https://eeglab.org/others/Compiled_EEGLAB.html) | Technical documentation | Compiled-version limitations, core license, and research use |
 | (EEGLAB, verified 2026, Octave) | EEGLAB. Running EEGLAB on Octave | Official online description | [Document](https://eeglab.org/others/Running_EEGLAB_on_Octave) | Technical documentation | Octave runtime and stability limitations |

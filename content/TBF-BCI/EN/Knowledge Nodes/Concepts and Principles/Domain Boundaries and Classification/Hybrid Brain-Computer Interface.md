@@ -1,14 +1,12 @@
 ---
 publish: true
-type: concept
-title: "Hybrid Brain-Computer Interface"
-description: "Brain-computer interface systems that use two or more neural signals simultaneously, or combine neural signals with non-neural signals, together with their combination types, fusion levels, and evidence boundaries."
 aliases:
   - Hybrid brain-computer interface
   - hybrid BCI
   - hBCI
-review_status: needs_review
-agent: DeepSeek-V4.1-Flash
+title: Hybrid Brain-Computer Interface
+description: Brain-computer interface systems that use two or more neural signals simultaneously, or combine neural signals with non-neural signals, together with their combination types, fusion levels, and evidence boundaries.
+created: 2026-12-18T18:01:31.929Z
 ---
 
 # Hybrid Brain-Computer Interface
@@ -80,13 +78,13 @@ Pfurtscheller et al. proposed the definition and four criteria of hBCI and set o
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Clinical and Rehabilitation Foundations/C-085 Major Clinical Populations and Functional Impairments for BCI|C-085 Major Clinical Populations and Functional Impairments for BCI]]: residual function determines the feasibility of hybrid schemes.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/Calibration Time and Training Burden|Calibration Time and Training Burden]]: the main cost items of hybrid architectures.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Pfurtscheller et al., 2010, Front Neurosci) | Pfurtscheller G. et al., 2010, The hybrid BCI | Frontiers in Neuroscience, 2010, 4:30 | https://doi.org/10.3389/fnpro.2010.00003 | Original research and methodological paper | Full-text level verification (PMC2891647); provides the hBCI definition, four criteria, simultaneous vs sequential classification, and comparative data from 14 participants; single-center small sample, and differences in the hybrid condition did not reach statistical significance |
 | (Allison et al., 2012, J Neural Eng) | Allison B. Z. et al., 2012, Toward smarter BCIs: extending BCIs through hybridization and intelligent control | Journal of Neural Engineering, 2012, 9(1):013001 | https://doi.org/10.1088/1741-2560/9/1/013001 | Viewpoint and review article | Abstract-level verification; provides the broad definition and a critical stance on the practical value of improvements; full text not obtained, specific case details not cited |
 | (Hong & Khan, 2017, Front Neurorobot) | Hong K.-S., Khan M. J., 2017, Hybrid Brain–Computer Interface Techniques for Improved Classification Accuracy and Increased Number of Commands: A Review | Frontiers in Neurorobotics, 2017, 11:35 | https://doi.org/10.3389/fnbot.2017.00035 | Systematic review | Full-text level verification (PMC5522881); provides the three goals, a combination-type table, fusion levels, and exclusion criteria; covers 2009–2016, later advances not included |
 | (Leeb et al., 2011, J Neural Eng) | Leeb R. et al., 2011, A hybrid brain–computer interface based on the fusion of electroencephalographic and electromyographic activities | Journal of Neural Engineering, 2011, 8(2):025011 | https://doi.org/10.1088/1741-2560/8/2/025011 | Original research | Abstract-level verification; supports that EEG and EMG fusion outperforms single modalities and degrades gradually under fatigue; full text not obtained, sample size and statistical details not cited |
 | (Millán et al., 2010, Front Neurosci) | Millán J. del R. et al., 2010, Combining brain–computer interfaces and assistive technologies: state-of-the-art and challenges | Frontiers in Neuroscience, 2010, 4:161 | https://doi.org/10.3389/fnins.2010.00161 | Review and roadmap | Abstract-level verification; supports the judgment that hybrid architectures are one of the main directions of progress in assistive technology; written in 2010, later technological developments not covered |
-| (Zhang et al., 2025, IEEE Trans Neural Syst Rehabil Eng) | Zhang C., Li G., Wu X., Gao X., 2025, A Novel Hybrid Brain–Computer Interface Integrating [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Imagery\|Motor Imagery]] and Multiple Visual Stimuli | IEEE Transactions on Neural Systems and Rehabilitation Engineering, 2025, 33:2847–2857 | https://doi.org/10.1109/TNSRE.2025.3591616 | Original research | Bibliographic-level verification (Crossref metadata); used only to indicate recent progress in hybrid motor imagery and visual stimulation schemes; methods and results not verified, no values cited |
+| (Zhang et al., 2025, IEEE Trans Neural Syst Rehabil Eng) | Zhang C., Li G., Wu X., Gao X., 2025, A Novel Hybrid Brain–Computer Interface Integrating Motor Imagery and Multiple Visual Stimuli | IEEE Transactions on Neural Systems and Rehabilitation Engineering, 2025, 33:2847–2857 | https://doi.org/10.1109/TNSRE.2025.3591616 | Original research | Bibliographic-level verification (Crossref metadata); used only to indicate recent progress in hybrid motor imagery and visual stimulation schemes; methods and results not verified, no values cited |

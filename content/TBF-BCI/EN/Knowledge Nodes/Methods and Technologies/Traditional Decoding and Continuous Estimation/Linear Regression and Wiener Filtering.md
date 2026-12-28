@@ -1,13 +1,11 @@
 ---
 publish: true
-type: method
-title: "Linear Regression and Wiener Filtering"
-description: "Methods for estimating continuous behavioral variables from neural features through linear mappings or weighted combinations over a finite history window, covering least-squares fitting, linear minimum mean-square estimation, and brain–computer interface applications."
 aliases:
   - Linear regression and Wiener filtering
   - Wiener filter decoding
-review_status: needs_review
-agent: GPT-6.2
+title: Linear Regression and Wiener Filtering
+description: Methods for estimating continuous behavioral variables from neural features through linear mappings or weighted combinations over a finite history window, covering least-squares fitting, linear minimum mean-square estimation, and brain–computer interface applications.
+created: 2026-12-18T18:08:22.909Z
 ---
 
 # Linear Regression and Wiener Filtering
@@ -415,7 +413,7 @@ The Performance comparison section of Results reports the following $R^2$ values
 | --- | ---: | ---: |
 | Motor cortex | 0.78 | 0.88 |
 | Somatosensory cortex | 0.75 | 0.86 |
-| [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Hippocampus\|Hippocampus]] | 0.35 | 0.62 |
+| Hippocampus | 0.35 | 0.62 |
 
 These results apply only to the data, input construction, and training/evaluation protocol used in the study, and cannot be extended to conclude that LSTM outperforms linear filtering in all real-time closed-loop BCIs. This round did not further verify exact sample counts for each dataset or the full forward/backward history-window ranges of all models, so these results are not described as an online comparison with strictly matched causal constraints.
 
@@ -448,9 +446,9 @@ The following topics all have reference node texts provided in this round; becau
 - Kalman filter decoding: explicit state-dynamics models and recursive linear estimation.
 - Point-process neural decoding: event likelihood and probabilistic state estimation.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| Cited in text | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Oppenheim & Verghese, 2010, MIT 6.011 Notes) | Oppenheim AV, Verghese GC. 2010. Signals, Systems, and Inference | MIT 6.011, Spring 2010, chs. 8, 11 | [MIT OCW course notes](https://ocw.mit.edu/courses/6-011-introduction-to-communication-control-and-signal-processing-spring-2010/a6bddaee5966f6e73450e6fe79ab0566_MIT6_011S10_notes.pdf) | University course notes | Verified table of contents, main text on ch. 11 orthogonality principle, FIR normal equations, and frequency-domain expressions; checked the nonzero-mean chapter pages, did not verify every chapter page by page; provides no neural experimental evidence |
 | (Carmena et al., 2003, PLoS Biol) | Carmena JM, Lebedev MA, Crist RE, O'Doherty JE, Santucci DM, Dimitrov DF, Patil PG, Henriquez CS, Nicolelis MAL. 2003. Learning to Control a Brain–Machine Interface for Reaching and Grasping by Primates | PLoS Biol, 1(2), e42 | [DOI](https://doi.org/10.1371/journal.pbio.0000042); [PubMed](https://pubmed.ncbi.nlm.nih.gov/14624244/) | Original experimental study | Verified abstract, Results, method-related main text, and figure captions; supports multi-window regression and animal closed-loop application; experiments not reproduced |

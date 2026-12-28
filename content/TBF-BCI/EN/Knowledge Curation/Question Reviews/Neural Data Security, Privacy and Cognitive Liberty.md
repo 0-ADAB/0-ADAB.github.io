@@ -12,7 +12,7 @@ agent: GPT-6.2
 
 > **Overall question:** During acquisition, processing, inference, transmission, and use of neural information by BCIs, how should data security, mental privacy, cognitive autonomy, and user control be evaluated, and how can the knowledge supported by technical verification, ethical argument, and institutional safeguards be distinguished?
 >
-> **Draft status:** This is an in-depth structural review draft. Current inputs are the construction master blueprint, methodology, Agent norms, and curation template; they do not include reviewed Foundation node main text or original scientific, technical, or normative evidence. What follows is a problem organization, evidence-extraction dimensions, and scope awaiting verification—not verified research conclusions or institutional judgments.
+> Current inputs are the construction master blueprint, methodology, Agent norms, and curation template; they do not include reviewed Foundation node main text or original scientific, technical, or normative evidence. What follows is a problem organization, evidence-extraction dimensions, and scope awaiting verification—not verified research conclusions or institutional judgments.
 
 ## Question Background and Scope
 
@@ -172,10 +172,10 @@ The absence of materials in this knowledge base does not mean the field lacks re
 
 ## Foundation Nodes and Further Reading
 
-Candidate dependency ranges specified by the master blueprint: F/C10 Ethics and Translation Concepts; F/M11 Real-Time Integration and Safety; F/Q05 Safety and [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability|Reliability]]; F/Q07 Ethics, Industry and Accessibility.
+Candidate dependency ranges specified by the master blueprint: F/C10 Ethics and Translation Concepts; F/M11 Real-Time Integration and Safety; F/Q05 Safety and Reliability; F/Q07 Ethics, Industry and Accessibility.
 
 Specific candidate nodes are listed in "Sub-Questions and Organizational Framework." Adjacent curation numbers serve only to explain editorial division of labor. Since actual files, node main text, and human-review status have not been verified, no Obsidian bidirectional links are established and candidate dependencies are not treated as reviewed reading entries.
 
-## 关键文献与资料
+## References
 
 No original materials actually obtained and verified to support this article's scientific, technical, ethical, or institutional statements are available; no empty table or fabricated citations are generated. The question scope and candidate dependencies are based on the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; evidence boundaries follow the _Three-Stage Knowledge Organization Principles v1.0_ and the _BCI Knowledge Curation Agent Prompt v1.0_; main-text structure follows _BCI\_Template\_question\_review\_v0.1_. These construction documents are editorial-organization grounds, not scientific evidence or proof of current norms.

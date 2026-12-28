@@ -1,21 +1,16 @@
 ---
 publish: true
-type: method
-title: "Phase-Amplitude Coupling"
-axis: Methods and Models
-category: "Data Analysis"
-core: false
-description: "Phase-amplitude coupling (PAC) is used to quantify the statistical dependence between the instantaneous phase of a lower-frequency signal and the amplitude envelope of a higher-frequency signal; it can describe cross-frequency temporal organization, but on its own cannot prove interaction or causal communication between independent oscillatory sources."
 aliases:
   - PAC
   - Phase-Amplitude Coupling
   - Phase Amplitude Coupling
   - Cross-Frequency Phase-Amplitude Coupling
+title: Phase-Amplitude Coupling
+description: Phase-amplitude coupling (PAC) is used to quantify the statistical dependence between the instantaneous phase of a lower-frequency signal and the amplitude envelope of a higher-frequency signal; it can describe cross-frequency temporal organization, but on its own cannot prove interaction or causal communication between independent oscillatory sources.
+created: 2026-11-29T03:34:59.023Z
 tags:
   - Type/Method
   - Layer/Observation
-review_status: needs_review
-agent: "GPT-6"
 ---
 
 # Phase-Amplitude Coupling
@@ -117,7 +112,7 @@ It is recommended to provide at least: raw time-series segments, slow-frequency 
 | MEG | Rapidly changing cortical network PAC and task effects | Source reconstruction, leakage, head/muscle artifacts, and harmonic control are critical |
 | ECoG / sEEG | Local and cross-regional coupling in cortical or deep electrophysiology | Clinical sampling and electrode coverage bias; signal near an electrode is not equivalent to a single microcircuit |
 | Animal LFP + unit spiking | Distinguishing laminar inputs, spike correlations, and behavioral/manipulation effects | Species, behavioral state, recording location, and circuit assumptions constrain generalization |
-| [[TBF-BS/EN/03_Methods and Models/Causal Interventions/Optogenetics\|Optogenetics]]/closed-loop stimulation with recording | Testing causal neural or behavioral roles related to rhythm phase | Must independently measure whether PAC is genuinely and selectively manipulated, rather than simultaneously changing power/rhythm and other variables |
+| Optogenetics/closed-loop stimulation with recording | Testing causal neural or behavioral roles related to rhythm phase | Must independently measure whether PAC is genuinely and selectively manipulated, rather than simultaneously changing power/rhythm and other variables |
 
 (Colgin et al., 2009, Nature; Schomburg et al., 2014, Neuron; Siegle & Wilson, 2014, eLife; Giehl et al., 2021, NeuroImage; Staresina et al., 2015, Nat Neurosci)
 
@@ -144,7 +139,7 @@ It is recommended to provide at least: raw time-series segments, slow-frequency 
 
 **1. Classic human cortical finding (human ECoG; original observation).** Canolty et al. observed high gamma power locked to theta phase in invasive cortical recordings, establishing the landmark example of modern PAC research; subsequent human ECoG studies reported that in visual tasks the gamma amplitude in posterior cortex may be more related to alpha phase, and that the low-frequency rhythm preferred under different task conditions is not entirely the same. Both demonstrate measurable task/region differences, but are insufficient to directly establish causal communication between microcircuits. (Canolty et al., 2006, Science; Voytek et al., 2010, Front Hum Neurosci)
 
-**2. [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Hippocampus|Hippocampus]]–striatum decision task (rat LFP; behavioral association).** T-maze experiments found that theta–high-frequency amplitude dependence in the hippocampus and striatum changed with task phase and frequency sub-band; subsequent hippocampal work also found differences in slow/fast gamma with respect to different input systems and theta phase, which could be constrained by combining laminar recordings and spiking evidence. However, "information routing" remains a mechanistic interpretation of these neural activity patterns, not something measured directly by PAC itself. (Tort et al., 2008, PNAS; Colgin et al., 2009, Nature; Schomburg et al., 2014, Neuron)
+**2. Hippocampus–striatum decision task (rat LFP; behavioral association).** T-maze experiments found that theta–high-frequency amplitude dependence in the hippocampus and striatum changed with task phase and frequency sub-band; subsequent hippocampal work also found differences in slow/fast gamma with respect to different input systems and theta phase, which could be constrained by combining laminar recordings and spiking evidence. However, "information routing" remains a mechanistic interpretation of these neural activity patterns, not something measured directly by PAC itself. (Tort et al., 2008, PNAS; Colgin et al., 2009, Nature; Schomburg et al., 2014, Neuron)
 
 **3. Multi-item working memory (human hippocampal intracranial recordings; empirical association predicted by theory).** Axmacher et al. reported that during maintenance of multiple items a cross-frequency relationship exists in the hippocampus, and that the features of theta and beta/gamma modulation correlate with working memory performance, consistent with some predictions of serial encoding models. This clinical recording study is not a causal test of "a fixed number of items stored per theta cycle." (Axmacher et al., 2010, PNAS; Canolty & Knight, 2010, Trends Cogn Sci)
 
@@ -152,7 +147,7 @@ It is recommended to provide at least: raw time-series segments, slow-frequency 
 
 **5. A recent cross-modal short-term memory application (human sEEG; 2024 original study).** An auditory sequence short-term memory experiment reported that theta–gamma PAC in several frontotemporal/hippocampal regions correlated with maintenance, correct/incorrect trial classification, and behavioral performance; notably, some key effects came from a limited number of electrode contacts and participants, and the authors also discussed alternative explanations such as attention and differences in encoding stage. It is therefore appropriate to write "evidence supporting a correlation model was observed" rather than "cross-modal universal PAC memory encoding has been proven." (Borderie et al., 2024, PLoS Biol)
 
-**6. Evidence boundary of temporally targeted intervention (mouse closed-loop optogenetics; causal role ≠ PAC causation).** Applying [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/CA1|CA1]] inhibition at a specific hippocampal theta phase changed spatial task performance depending on task phase; this is an example of phase-specific neural activity having a causal influence on behavior. The experiment **did not selectively manipulate the PAC value alone**, and should not be cited as direct evidence that "PAC is necessary for memory." (Siegle & Wilson, 2014, eLife)
+**6. Evidence boundary of temporally targeted intervention (mouse closed-loop optogenetics; causal role ≠ PAC causation).** Applying CA1 inhibition at a specific hippocampal theta phase changed spatial task performance depending on task phase; this is an example of phase-specific neural activity having a causal influence on behavior. The experiment **did not selectively manipulate the PAC value alone**, and should not be cited as direct evidence that "PAC is necessary for memory." (Siegle & Wilson, 2014, eLife)
 
 **7. Methodological counterexamples and negative results (simulation + human MEG).** Sharp edges, non-sinusoidal waveforms, and phase-clustering bias can make conventional algorithms report apparently strong PAC; a systematic investigation of human resting-state MEG observed abundant harmonic-driven local PAC and found no evidence for non-harmonic local PAC under its settings. The counterexamples themselves reveal the non-uniqueness of the measurement, but do not negate specific task or regional coupling that holds up across methods under rigorous control. (Kramer et al., 2008, J Neurosci Methods; Gerber et al., 2016, PLoS One; van Driel et al., 2015, J Neurosci Methods; Giehl et al., 2021, NeuroImage)
 
@@ -181,11 +176,11 @@ It is recommended to provide at least: raw time-series segments, slow-frequency 
 - **Candidates worth creating as separate nodes:** cross-frequency coupling (CFC), neural oscillations, theta rhythm, gamma oscillations, sleep spindles, slow-wave sleep, local field potential (LFP), intracranial EEG, EEG/MEG, waveform non-sinusoidality, bispectral analysis, instantaneous phase, phase synchronization, spectral parameterization, surrogate data testing, false positives and multiple comparisons, closed-loop neural stimulation.
 - **Related scientific questions:** temporal coding in working memory; sleep memory consolidation; hippocampus–cortex information exchange; how to distinguish "statistical coupling" from "mechanistic coupling."
 
-## 关键文献与资料
+## References
 
 **Formatting note:** The main text uses `(Author et al., Year, Journal)`; two authors are joined with `&`, and a single author keeps only the surname. The table below is in ascending order of publication year, with same-year entries ordered by first-author surname. The DOI is the permanent verification entry for the corresponding paper; "Main support and limitations" describes what the evidence can show and what generalization it cannot support. Verification is based mainly on public journal pages, PubMed, PMC, and paper abstracts/available full texts, and **does not equal recalculating the original data paper by paper**. The literature is updated to October 2026; the most recent included material that adequately corresponds to the key conclusions was published in 2025.
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text Citation | Authors, Year, and Paper Title | Journal/Volume–Pages | DOI/Permanent Entry | Nature of Evidence | Main Support and Limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Vanhatalo et al., 2004, PNAS) | Vanhatalo S; Palva JM; Holmes MD; Miller JW; Voipio J; Kaila K. Infraslow oscillations modulate excitability and interictal epileptic activity in the human cortex during sleep (2004) | PNAS 101(14):5053–5057 | [DOI](https://doi.org/10.1073/pnas.0305375101) | Original human EEG/cortical electrophysiology study | Shows phase association between infraslow activity and excitability/pathological events; a precursor phenomenon, not a modern standard PAC metric |
 | (Canolty et al., 2006, Science) | Canolty RT; Edwards E; Dalal SS; et al. High gamma power is phase-locked to theta oscillations in human neocortex (2006) | Science 313(5793):1626–1628 | [DOI](https://doi.org/10.1126/science.1128115) | Original human ECoG experiment | Classic cortical theta–high gamma PAC phenomenon; does not prove causal communication between independent neural sources |

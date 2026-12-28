@@ -1,16 +1,14 @@
 ---
 publish: true
-type: method
+aliases:
+  - Medical device usability engineering
+  - Human factors engineering
+  - Human factors validation
+  - IEC 62366-1
+  - Medical device human factors engineering
 title: Medical Device Usability Engineering and Human Factors Validation
 description: Centering on use-related risk, evaluate the safe-use capability of brain-computer interface medical devices in the intended use environment through use specification, task analysis, user-interface design, formative evaluation, and summative validation with representative users.
-aliases:
-- Medical device usability engineering
-- Human factors engineering
-- Human factors validation
-- IEC 62366-1
-- Medical device human factors engineering
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-18T18:33:33.857Z
 ---
 
 # Medical Device Usability Engineering and Human Factors Validation
@@ -338,7 +336,7 @@ BCI interaction has significant uncertainty: signal quality varies across people
 
 Assistive-communication BCI needs attention to autonomous expression, error correction, privacy, and accessibility; motor-rehabilitation BCI needs attention to patient state, therapist workflow, and abnormal feedback; implanted and stimulation closed-loop BCI further needs to address long-term use, support responsibility, configuration changes, and risk-related state recognition. Different uses require independent use specifications and risk validation; a single cursor experiment or a general satisfaction survey cannot substitute for them.
 
-The division of labor between this node and "[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/System Usability Scale (SUS) and User Interviews|System Usability Scale (SUS) and User Interviews]]" is as follows: SUS and interviews mainly explain perceived experience and needs, whereas this node focuses on risk-related design and representative-use validation. The division of labor with "[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/Multicenter Clinical Trial Design|Multicenter Clinical Trial Design]]" is: human factors validation provides evidence of safe use of a specific interface, while clinical trials answer clinical questions such as patient safety, clinical performance, and effectiveness; the two support each other but cannot replace each other.
+The division of labor between this node and "System Usability Scale (SUS) and User Interviews" is as follows: SUS and interviews mainly explain perceived experience and needs, whereas this node focuses on risk-related design and representative-use validation. The division of labor with "Multicenter Clinical Trial Design" is: human factors validation provides evidence of safe use of a specific interface, while clinical trials answer clinical questions such as patient safety, clinical performance, and effectiveness; the two support each other but cannot replace each other.
 
 ## Representative Studies and Reproduction Information
 
@@ -375,11 +373,11 @@ To be supplemented: verification of authorized full-text clauses of IEC 62366-1 
 
 ## Related Nodes
 
-[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/System Usability Scale (SUS) and User Interviews|System Usability Scale (SUS) and User Interviews]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/Multicenter Clinical Trial Design|Multicenter Clinical Trial Design]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/Adverse Events and Risk-Benefit Assessment|Adverse Events and Risk-Benefit Assessment]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Hardware-in-the-Loop Testing|Hardware-in-the-Loop Testing]]; Fault Detection and Degraded Control; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Electrical Stimulation Safety Testing|Electrical Stimulation Safety Testing]]; Software Version and Model Traceability. Actual archiving and backlink targets await whole-vault verification.
+System Usability Scale (SUS) and User Interviews; Multicenter Clinical Trial Design; Adverse Events and Risk-Benefit Assessment; Hardware-in-the-Loop Testing; Fault Detection and Degraded Control; Electrical Stimulation Safety Testing; Software Version and Model Traceability. Actual archiving and backlink targets await whole-vault verification.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/body, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitation |
 | --- | --- | --- | --- | --- | --- |
 | (IEC, 62366-1:2015+A1:2020) | IEC. Medical devices — Part 1: Application of usability engineering to medical devices | Consolidated 2015 and 2020 amendment edition | <https://webstore.iec.ch/en/publication/67220> | International standard | Official catalog and scope; authorized full text not obtained |
 | (IEC, TR 62366-2:2016) | IEC. Medical devices — Part 2: Guidance on the application of usability engineering to medical devices | 2016 | <https://webstore.iec.ch/en/publication/24664> | Technical report | Official catalog; supporting guidance, not an independent normative requirement |

@@ -1,16 +1,13 @@
 ---
 publish: true
-type: signal
+aliases:
+  - SUA
+  - Single-unit activity
+  - single-unit activity
+  - single-unit discharge
 title: Single-Unit Activity (SUA)
 description: Describes the extracellular formation, sorting and quality metrics, event representations, and evidence boundaries of single-unit discharges in invasive brain–computer interfaces.
-aliases:
-- SUA
-- Single-unit activity
-- single-unit activity
-- single-unit activity
-- single-unit discharge
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-18T18:02:18.727Z
 ---
 
 # Single-Unit Activity (SUA)
@@ -177,14 +174,14 @@ Cross-day validation should separately evaluate recorded signals, unit identity,
 - **Unit identity:** A sorted cluster is a putative neural unit, not an unconditionally confirmed biological single neuron. A single electrode, channel number, or threshold-event count is not a count of units.
 - **Physiological meaning:** SUA reflects detectable discharges, not direct recording of subthreshold membrane potential or all synaptic inputs. Spike polarity or width alone cannot determine excitatory/inhibitory cell identity.
 - **Sampling bias:** Undetected spikes may result from low amplitude, masking, or sorting errors; recorded units do not represent all local neurons.
-- **[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Correlation and Causation|Correlation and causation]]:** Modulation of a behavioral variable by a unit, or its contribution to decoding, does not prove that the unit is a necessary cause of the behavior.
+- **Correlation and causation:** Modulation of a behavioral variable by a unit, or its contribution to decoding, does not prove that the unit is a necessary cause of the behavior.
 - **Stability and application:** Cross-day unit identity, long-term signal quality, and closed-loop performance should be verified separately. Animal or human proof of concept is not the same as long-term clinical effectiveness.
 
 (Buzsáki et al., 2012, Nat Rev Neurosci; Hill et al., 2011, J Neurosci; Magland et al., 2020, eLife; Carmena et al., 2003, PLoS Biol; Chestek et al., 2011, J Neural Eng)
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | Buzsáki et al., 2012, Nat Rev Neurosci | Buzsáki, Anastassiou, Koch (2012). The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes. | Nat Rev Neurosci 13:407–420 | https://doi.org/10.1038/nrn3241 | Review | Extracellular currents, potentials, and spike origins; relevant excerpts from open-access main text, point-source equation is a simplified model. |
 | Hill et al., 2011, J Neurosci | Hill, Mehta, Kleinfeld (2011). Quality metrics to accompany spike sorting of extracellular signals. | J Neurosci | https://pmc.ncbi.nlm.nih.gov/articles/PMC3123734/ | Methods research | Waveform checks, refractory period, and contamination estimation, Quality metrics section; open-access main text. |

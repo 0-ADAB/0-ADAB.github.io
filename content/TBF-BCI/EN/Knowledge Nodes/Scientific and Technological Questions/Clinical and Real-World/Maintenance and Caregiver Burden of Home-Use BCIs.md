@@ -1,11 +1,8 @@
 ---
 publish: true
-type: question
-title: "What are the maintenance and caregiver burden of home-use BCIs?"
-description: "Reviews daily setup, cleaning, calibration, device maintenance, troubleshooting support, and caregiver input for home-use BCIs, combining home-use studies and regulatory guidance to distinguish technical availability, actual use, autonomy, and incremental caregiver burden."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: What are the maintenance and caregiver burden of home-use BCIs?
+description: Reviews daily setup, cleaning, calibration, device maintenance, troubleshooting support, and caregiver input for home-use BCIs, combining home-use studies and regulatory guidance to distinguish technical availability, actual use, autonomy, and incremental caregiver burden.
+created: 2026-12-19T06:26:15.677Z
 ---
 
 # What are the maintenance and caregiver burden of home-use BCIs?
@@ -223,9 +220,9 @@ The following are questions that the material in this round cannot adequately an
 - Which device simplifications or support approaches can reduce caregiver burden while preserving function and safety, and can be independently validated?
 - How should home training, therapist guidance, and maintenance burden be evaluated for different home rehabilitation BCIs?
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Wolpaw et al., 2018, Neurology) | Wolpaw JR, Bedlack RS, Reda DJ, et al. Independent home use of a brain-computer interface by people with amyotrophic lateral sclerosis | Neurology 91(3), e258–e267 | [DOI](https://doi.org/10.1212/WNL.0000000000005812); [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6059033/) | Original longitudinal home study | Relevant main-text methods, use, and technical support results; maintenance hours, use opportunities, withdrawal, and subjective burden |
 | (Vansteensel et al., 2016, N Engl J Med) | Vansteensel MJ, et al. Fully Implanted Brain–Computer Interface in a Locked-In Patient with ALS | New England Journal of Medicine, 2016 | https://doi.org/10.1056/NEJMoa1608085 | Original case study | Publisher main-text home-use passages; external equipment assistance and actual communication |
@@ -233,5 +230,5 @@ The following are questions that the material in this round cannot adequately an
 | (Davis et al., 2022, J Neuroeng Rehabil) | Davis KC, Meschede-Krasa B, Cajigas I, et al. Design-development of an at-home modular brain-computer interface (BCI) platform in a case study of cervical spinal cord injury | Journal of NeuroEngineering and Rehabilitation 19, 53 | https://doi.org/10.1186/s12984-022-01026-2 | Original system case study | Abstract and main-text methods; setup time, calibration, and classification performance, single case |
 | (Vansteensel et al., 2024, N Engl J Med) | Vansteensel MJ, Leinders S, Branco MP, et al. Longevity of a Brain–Computer Interface for Amyotrophic Lateral Sclerosis | New England Journal of Medicine 391, 619–626 | https://doi.org/10.1056/NEJMoa2314598 | Long-term case report | Publisher abstract and relevant main-text passages; long-term communication and caregiving need changes in the same patient |
 | (Wohns et al., 2024, Front Hum Neurosci) | Wohns N, Dorfman N, Klein E. Caregivers in implantable brain-computer interface research: a scoping review | Frontiers in Human Neuroscience 18, 1490066 | https://doi.org/10.3389/fnhum.2024.1490066 | Scoping review | PubMed abstract and publisher discussion; caregiver roles and literature reporting proportions, not burden effect sizes |
-| (FDA, 2021, Implanted BCI Guidance) | FDA. Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations | Final guidance, 2021-05-20, FDA-2014-N-1130 | https://www.hhs.gov/guidance/sites/default/files/hhs-guidance-documents/FDA/Brain-Computer-Interface-Guidance.pdf | Regulatory guidance | III.O(2)(b), printed pages 30–31, page 31 original page figure checked; home evaluation and caregiver training recommendations |
+| (FDA, 2021, Implanted BCI Guidance) | FDA. Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations | Final guidance, 2021-05-20, FDA-2014-N-1130 | https://www.hhs.gov/guidance/sites/default/files/hhs-guidance-documents/FDA/Brain-Computer-Interface-Guidance.pdf | Regulatory guidance | III.O(2)(b), printed pages 30–31, page 31 original page figure checked; home evaluation and caregiver training recommendations |
 | (FDA, 2014, Home Use Guidance) | FDA. Design Considerations for Devices Intended for Home Use | Final guidance, November 2014, FDA-2012-D-1161 | https://www.fda.gov/regulatory-information/search-fda-guidance-documents/design-considerations-devices-intended-home-use | Regulatory guidance | Official release page; home device, environment, and non-professional user risks, PDF full text not verified |

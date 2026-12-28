@@ -1,13 +1,8 @@
 ---
-title: "BCI 知识策展总览"
 publish: true
-bci_scaffold_kind: storage_index
-bci_scaffold_status: planned
-type: index
-agent: GPT-6.2
-description: "BCI 知识策展的入口页，说明策展是对已有证据与知识节点的编辑组织，并列出技术对照、专题综述、问题综述三类策展文档的存放位置。"
-aliases: []
-review_status: draft
+title: BCI 知识策展总览
+description: BCI 知识策展的入口页，说明策展是对已有证据与知识节点的编辑组织，并列出技术对照、专题综述、问题综述三类策展文档的存放位置。
+created: 2026-12-18T14:40:58.906Z
 ---
 
 # BCI 知识策展总览

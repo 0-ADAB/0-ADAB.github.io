@@ -2,7 +2,7 @@
 publish: true
 type: technical_comparison
 title: "Neural Signal Preprocessing and Artifact Suppression Methods Compared"
-description: "Organizes a technical comparison of neural signal preprocessing and artifact suppression methods around interference sources, processing goals, method assumptions, processing pipelines, signal preservation, online constraints, and reproducible validation; currently a structural review draft."
+description: "Organizes a technical comparison of neural signal preprocessing and artifact suppression methods around interference sources, processing goals, method assumptions, processing pipelines, signal preservation, online constraints, and reproducible validation."
 aliases: []
 review_status: draft
 agent: GPT-6.2
@@ -11,9 +11,8 @@ agent: GPT-6.2
 # Neural Signal Preprocessing and Artifact Suppression Methods Compared
 
 > **Comparison objective:** On the same or clearly comparable recorded data, target neural information, and validation protocols, to understand the problems addressed by different preprocessing and artifact suppression methods, their applicability premises, signal-preservation requirements, and actual processing costs.
->
-> [!warning] Draft status
-> This note is an in-depth structural review draft built according to D-09 of the Master Blueprint. Actual Foundation text, review records, and original scientific evidence have not yet been obtained. The method names, validation dimensions, and candidate protocols below are editorial organization awaiting verification; they do not represent scientific confirmation of method mechanisms, effectiveness, or optimal parameters.
+
+Actual Foundation text, review records, and original scientific evidence have not yet been obtained. The method names, validation dimensions, and candidate protocols below are editorial organization awaiting verification; they do not represent scientific confirmation of method mechanisms, effectiveness, or optimal parameters.
 
 ## Comparison Scope and Objects
 
@@ -23,7 +22,7 @@ This note takes neural signal preprocessing in brain–computer interfaces (Brai
 
 Before comparison, the input signal type, recording mode, task goal, and actual data-quality problems should be specified. Processing methods for different neural electrophysiological recordings must not be regarded as identical implementations merely because they share the same name.
 
-The first edition proposes to take scalp electroencephalography ([[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography|Electroencephalography]], EEG) processing as the main comparison scope; the applicability to electrocorticography, local field potentials, and other neural signals must be verified separately, and EEG processing results must not be assumed to generalize to other recording scales.
+The first edition proposes to take scalp electroencephalography (Electroencephalography, EEG) processing as the main comparison scope; the applicability to electrocorticography, local field potentials, and other neural signals must be verified separately, and EEG processing results must not be assumed to generalize to other recording scales.
 
 ### Candidate Methods and Technical Levels
 
@@ -35,7 +34,7 @@ The following methods are candidate subjects for verification proposed in this d
 | Frequency filtering and notch filtering (Filtering / Notch Filtering) | Target frequency bands processed, filter configuration, and signal-preservation conditions |
 | Anti-aliasing and resampling (Anti-aliasing / Resampling) | Sampling-rate conversion, timing preservation, and actual processing protocol |
 | Bad channels and abnormal data processing | Rules and basis for identification, marking, interpolation, or exclusion |
-| Independent component analysis ([[TBF-BS/EN/03_Methods and Models/Data Analysis/Independent Component Analysis\|Independent Component Analysis]], ICA) | Decomposition method, component identification, and validation conditions for component handling |
+| Independent component analysis (Independent Component Analysis, ICA) | Decomposition method, component identification, and validation conditions for component handling |
 | Regression and adaptive filtering (Regression / Adaptive Filtering) | Reference inputs, model parameters, interference estimation, and online constraints |
 | Artifact subspace reconstruction (Artifact Subspace Reconstruction, ASR) | Calibration, thresholds, subspace processing, and target-signal preservation |
 | Epoch rejection (Epoch Rejection) | Data-rejection criteria, amount of valid data, and impact on evaluation |
@@ -96,7 +95,7 @@ The table below is a method-level technical verification matrix; the actual mech
 | Frequency filtering and notch filtering | Sampling rate, target frequency band, and definition of interference | Filtered signal and preserved frequency bands | Phase, edges, transients, and online implementation |
 | Anti-aliasing and resampling | Original sampling rate, target sampling rate, and event timestamps | Converted samples and their temporal correspondence | Timing error and target-signal preservation |
 | Bad-channel handling | Channel-quality criteria, layout, and detection rules | Data after marking, interpolation, or removal | Information loss, spatial representation, and channel consistency |
-| ICA | Data used for decomposition, channel configuration, and basis for component identification | Signal after keeping or removing components | [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability\|Reliability]] of identification, fitting scope, and reproducibility |
+| ICA | Data used for decomposition, channel configuration, and basis for component identification | Signal after keeping or removing components | Reliability of identification, fitting scope, and reproducibility |
 | Regression and adaptive filtering | Auxiliary signals, model, and actual update conditions | Interference estimate and processed signal | Reference-signal quality, parameters, and signal mixing |
 | ASR | Calibration data, threshold, and implementation version | Data segments actually processed and outputs | Representativeness of calibration, threshold, and information preservation |
 | Epoch rejection | Abnormality criteria and basis for labels | Retained data, excluded intervals, and number of valid samples | Sample reduction, selection bias, and online interruptions |
@@ -195,7 +194,7 @@ Further verification may cover G-034 electrooculography (EOG), M-030 event trigg
 
 Related navigation topics are N/S3 and N/T07; related curation notes include D-10, D-11, R-10, and R-32. The above is all a candidate sourcing scope; it does not mean that the actual nodes have been completed or reviewed, and no formal wikilinks are generated.
 
-## 关键文献与资料
+## References
 
 This round has not obtained original scientific materials or implementation documentation capable of supporting preprocessing mechanisms, parameters, suppression effects, or signal-preservation results, so no table of scientific references is listed for now.
 

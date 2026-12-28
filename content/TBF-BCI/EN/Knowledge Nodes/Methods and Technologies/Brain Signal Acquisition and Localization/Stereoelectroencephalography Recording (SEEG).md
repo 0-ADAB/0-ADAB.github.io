@@ -1,16 +1,14 @@
 ---
 publish: true
-type: method
-title: "Stereoelectroencephalography Recording (SEEG)"
-description: "A hypothesis-driven, three-dimensional sparse intracranial electrophysiological sampling method based on stereotactic deep multi-contact electrodes, used for epilepsy network assessment and brain–computer interface research."
 aliases:
-- Stereoelectroencephalography
-- Stereo-electroencephalography
-- SEEG
-- sEEG
-- Stereotactic Electroencephalography
-review_status: needs_review
-agent: GPT-6.2
+  - Stereoelectroencephalography
+  - Stereo-electroencephalography
+  - SEEG
+  - sEEG
+  - Stereotactic Electroencephalography
+title: Stereoelectroencephalography Recording (SEEG)
+description: A hypothesis-driven, three-dimensional sparse intracranial electrophysiological sampling method based on stereotactic deep multi-contact electrodes, used for epilepsy network assessment and brain–computer interface research.
+created: 2026-12-19T06:26:15.130Z
 ---
 
 # Stereoelectroencephalography Recording (SEEG)
@@ -137,7 +135,7 @@ The motor-control study by Jensen et al. used broadband power changes to select 
 4. Preserve raw potential recordings, device range, gain, sampling rate, online filtering, reference, and ground configuration.
 5. Synchronize event, behavioral, or movement recordings; continuous signals should use a unified clock or a verifiable time conversion.
 
-Based on (Mercier et al., 2022, Neuroimage, §§1.3, 2.1). For spatial registration techniques, see also the existing "[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Electrode Localization and Image Registration|Electrode Localization and Image Registration]]" node.
+Based on (Mercier et al., 2022, Neuroimage, §§1.3, 2.1). For spatial registration techniques, see also the existing "Electrode Localization and Image Registration" node.
 
 ### Preprocessing and Decoding
 
@@ -251,13 +249,13 @@ To be supplemented: the statistical discrepancy between Jensen's official full t
 
 ## Related Nodes
 
-[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Electrode Localization and Image Registration|Electrode Localization and Image Registration]] (anatomical localization of contacts); [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/EEG Source Localization|EEG Source Localization]] (source estimation differs from direct SEEG potential sampling, and the latter is still not the ground truth of whole-brain sources); [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Magnetoencephalography Recording (MEG)|Magnetoencephalography Recording (MEG)]] (another electromagnetic observation). Knowledge-base archive paths have not yet been verified, so plain text is used for now.
+Electrode Localization and Image Registration (anatomical localization of contacts); EEG Source Localization (source estimation differs from direct SEEG potential sampling, and the latter is still not the ground truth of whole-brain sources); Magnetoencephalography Recording (MEG) (another electromagnetic observation). Knowledge-base archive paths have not yet been verified, so plain text is used for now.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
-| (Alomar et al., 2016, Neurosurg Clin N Am)|Alomar S, Jones J, Maldonado A, Gonzalez-Martinez J. The Stereo-[[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography\|Electroencephalography]] Methodology|27:83–95|<https://doi.org/10.1016/j.nec.2015.08.003>|Clinical method review|PubMed abstract; three-dimensional epilepsy network methodology and boundaries |
+| (Alomar et al., 2016, Neurosurg Clin N Am)|Alomar S, Jones J, Maldonado A, Gonzalez-Martinez J. The Stereo-Electroencephalography Methodology|27:83–95|<https://doi.org/10.1016/j.nec.2015.08.003>|Clinical method review|PubMed abstract; three-dimensional epilepsy network methodology and boundaries |
 | (Mercier et al., 2022, Neuroimage)|Mercier MR et al. Advances in human intracranial electroencephalography research, guidelines and good practices|2022:119438|<https://doi.org/10.1016/j.neuroimage.2022.119438>|Research method review and recommendations|Body text §§1.3, 2.1, 3 accessible; acquisition, spatial sampling, re-referencing, and pathological quality control |
 | (McCarty et al., 2022, eNeuro)|McCarty MJ, Woolnough O, Mosher JC, Seymour J, Tandon N. The Listening Zone of Human Electrocorticographic Field Potential Recordings|9(2)|<https://doi.org/10.1523/ENEURO.0492-21.2022>|Original research|Abstract and accessible Results content; frequency, tissue, reference, and FWHM |
 | (Mullin et al., 2016, Epilepsia)|Mullin JP et al. Is SEEG safe? A systematic review and meta-analysis of stereo-electroencephalography-related complications|57:386–401|<https://doi.org/10.1111/epi.13298>|Systematic review and meta-analysis|Abstract; pooled estimates of historical clinical complications, not long-term BCI risk |

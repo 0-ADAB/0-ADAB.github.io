@@ -1,11 +1,8 @@
 ---
 publish: true
-type: question
-title: "How Does Disease Progression Affect BCI Suitability?"
-description: "Organizes how progressive neurological diseases, post-stroke recovery stages, and short-term clinical-state changes affect the need for, operability of, signal stability of, risk–benefit balance of, and continued use of brain–computer interfaces, clarifying the basis for reassessment through longitudinal human studies and rehabilitation evidence."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: How Does Disease Progression Affect BCI Suitability?
+description: Organizes how progressive neurological diseases, post-stroke recovery stages, and short-term clinical-state changes affect the need for, operability of, signal stability of, risk–benefit balance of, and continued use of brain–computer interfaces, clarifying the basis for reassessment through longitudinal human studies and rehabilitation evidence.
+created: 2026-12-19T06:26:15.853Z
 ---
 
 # How Does Disease Progression Affect BCI Suitability?
@@ -266,16 +263,16 @@ The evidence in this round is insufficient to determine unified BCI initiation t
 - How can the independent contributions of disease progression, chronic implanted state, model changes, and short-term fluctuations to performance decline be separated?
 - How can a verifiable dynamic feature-matching and adaptation process be established while reducing the risk that a patient loses necessary communication ability because of device adjustment or discontinuation?
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/organization, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Silvoni et al., 2013, ALS FTD) | Silvoni S, Cavinato M, Volpato C, et al. Amyotrophic lateral sclerosis progression and stability of brain-computer interface communication | Amyotrophic Lateral Sclerosis and Frontotemporal Degeneration 14(5–6), 390–396 | https://doi.org/10.3109/21678421.2013.770029 | Human longitudinal study | PubMed abstract; initially 24, 3 completers, skill stability and attrition limits |
 | (Wolpaw et al., 2018, Neurology) | Wolpaw JR, Bedlack RS, Reda DJ, et al. Independent home use of a brain-computer interface by people with amyotrophic lateral sclerosis | Neurology 91(3), e258–e267 | https://doi.org/10.1212/WNL.0000000000005812 | Human home longitudinal study | Abstract and PMC flow text; progression, home use, and attrition |
 | (Vansteensel et al., 2024, N Engl J Med) | Vansteensel MJ, Leinders S, Branco MP, et al. Longevity of a Brain–Computer Interface for Amyotrophic Lateral Sclerosis | New England Journal of Medicine 391, 619–626 | https://doi.org/10.1056/NEJMoa2314598 | Long-term single case | Formal abstract, Discussion, and PMC text; needs, neural signals, and long-term use changes |
 | (Card et al., 2024, N Engl J Med) | Card NS, Wairagkar M, Iacobacci C, et al. An Accurate and Rapidly Calibrating Speech Neuroprosthesis | New England Journal of Medicine 391, 609–618 | https://doi.org/10.1056/NEJMoa2314132 | Human single-case study | Formal PubMed abstract; speech communication feasibility, not a disease-stage comparison |
 | (Bernhardt et al., 2017, Int J Stroke) | Bernhardt J, Hayward KS, Kwakkel G, et al. Agreed definitions and a shared vision for new standards in stroke recovery research: The Stroke Recovery and Rehabilitation Roundtable taskforce | International Journal of Stroke 12(5), 444–450 | https://doi.org/10.1177/1747493017711816 | Expert consensus | Publisher text on recovery timeline; research staging, not BCI indications |
-| (Liang et al., 2026, Clin EEG Neurosci) | Liang F, Chen X, Li B, Yang B. Brain-Computer Interface Combined with Functional Electrical Stimulation for Post-Stroke Upper Limb Motor Recovery: A [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Systematic Review\|Systematic Review]] and [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Meta-Analysis\|Meta-Analysis]] | Clinical EEG and Neuroscience 57(6), 529–541; online 2026-04-15 | https://doi.org/10.1177/15500594261441055 | Systematic review and meta-analysis | Formal abstract; 12 RCTs, 619 participants, subacute subgroup, interaction tests not re-checked |
-| (Chen & Yun, 2026, J Med Internet Res) | Chen H, Yun G. Efficacy of Brain-Computer Interface Therapy for Upper Limb Rehabilitation in Chronic Stroke: [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Systematic Review\|Systematic Review]] and [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Meta-Analysis\|Meta-Analysis]] of Randomized Controlled Trials | Journal of Medical Internet Research 28, e79132 | https://doi.org/10.2196/79132 | Systematic review and meta-analysis | Formal abstract; chronic stroke, 21 RCTs, 650 participants, follow-up limits |
+| (Liang et al., 2026, Clin EEG Neurosci) | Liang F, Chen X, Li B, Yang B. Brain-Computer Interface Combined with Functional Electrical Stimulation for Post-Stroke Upper Limb Motor Recovery: A Systematic Review and Meta-Analysis | Clinical EEG and Neuroscience 57(6), 529–541; online 2026-04-15 | https://doi.org/10.1177/15500594261441055 | Systematic review and meta-analysis | Formal abstract; 12 RCTs, 619 participants, subacute subgroup, interaction tests not re-checked |
+| (Chen & Yun, 2026, J Med Internet Res) | Chen H, Yun G. Efficacy of Brain-Computer Interface Therapy for Upper Limb Rehabilitation in Chronic Stroke: Systematic Review and Meta-Analysis of Randomized Controlled Trials | Journal of Medical Internet Research 28, e79132 | https://doi.org/10.2196/79132 | Systematic review and meta-analysis | Formal abstract; chronic stroke, 21 RCTs, 650 participants, follow-up limits |
 | (Van Damme et al., 2024, Eur J Neurol) | Van Damme P, Al-Chalabi A, Andersen PM, et al. European Academy of Neurology (EAN) guideline on the management of amyotrophic lateral sclerosis in collaboration with European Reference Network for Neuromuscular Diseases (ERN EURO-NMD) | European Journal of Neurology 31(6), e16264 | https://doi.org/10.1111/ene.16264 | Clinical guideline | Publisher communication chapter and general notes; ongoing AAC reassessment, not BCI-specific indications |
 | (Pitt & Brumberg, 2018, Am J Speech Lang Pathol) | Pitt KM, Brumberg JS. Guidelines for Feature Matching Assessment of Brain–Computer Interfaces for Augmentative and Alternative Communication | American Journal of Speech-Language Pathology 27(3), 950–964 | https://doi.org/10.1044/2018\_AJSLP-17-0135 | Feature-matching framework | Abstract and PMC text; multidimensional ability matching, hypothetical cases rather than a predictive model |

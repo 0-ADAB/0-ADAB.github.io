@@ -2,7 +2,7 @@
 publish: true
 type: technical_comparison
 title: "Visual, Auditory, Tactile and Neural Stimulation Feedback Compared"
-description: "Organizes a comparison of visual, auditory, tactile, and neural stimulation feedback in brain–computer interfaces around feedback information, sensory channels, stimulation and perception conditions, feedback timing, closed-loop control effects, user experience, and long-term safety; currently a structural review draft."
+description: "Organizes a comparison of visual, auditory, tactile, and neural stimulation feedback in brain–computer interfaces around feedback information, sensory channels, stimulation and perception conditions, feedback timing, closed-loop control effects, user experience, and long-term safety."
 aliases: []
 review_status: draft
 agent: GPT-6.2
@@ -12,7 +12,6 @@ agent: GPT-6.2
 
 > **Comparison objective:** On the basis of a clear specification of feedback information, the actual presentation or stimulation method, user perception conditions, and the closed-loop task, to understand the technical responsibilities of different feedback implementations, the criteria for evaluating perception and function, and the boundaries of applicability of the relevant evidence.
 >
-> [!warning] Draft status
 > This draft is organized according to D-16 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_ and the technical comparison template. Foundation node text, review records, and original scientific evidence have not yet been obtained. The feedback directions, perceptual metrics, and validation framework listed below are only candidate editorial organization; they do not represent validated sensory mechanisms, stimulation protocols, safety conditions, or functional effects. This note does not provide operating parameters for human neural stimulation.
 
 ## Comparison Scope and Objects
@@ -222,7 +221,7 @@ Further verification may cover M-111 visual feedback design, C-023 primary somat
 
 Related navigation topics are N/S6, N/T04, and N/A04; related curation notes are D-07, D-12, D-15, R-13, R-19, R-27, P-06, and P-07. The above is only a candidate sourcing scope; actual files and review status have not been confirmed, and no formal wikilinks are established.
 
-## 关键文献与资料
+## References
 
 This round has not obtained scientific materials capable of supporting conclusions about feedback mechanisms, perceptual performance, stimulation implementation, safety, or closed-loop function, so no table of scientific references is listed for now.
 

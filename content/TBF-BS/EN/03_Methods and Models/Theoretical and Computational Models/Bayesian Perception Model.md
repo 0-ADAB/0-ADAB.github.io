@@ -1,22 +1,16 @@
 ---
 publish: true
-type: method
-title: "Bayesian Perception Model"
-axis: Methods and Models
-category: "Theoretical and Computational Models"
-core: false
-description: "A probabilistic model that combines the likelihood of sensory observations with priors about the environment to infer latent physical states and predict perceptual judgments; it can serve as a behavioral benchmark and a hypothesis about neural mechanisms, but model fitting is not proof of exact Bayesian computation in the brain."
 aliases:
-  - "Bayesian perception"
-  - "Bayesian perceptual inference"
-  - "Bayesian observer model"
-  - "Bayesian observer model"
-  - "Bayesian perception model"
+  - Bayesian perception
+  - Bayesian perceptual inference
+  - Bayesian observer model
+  - Bayesian perception model
+title: Bayesian Perception Model
+description: A probabilistic model that combines the likelihood of sensory observations with priors about the environment to infer latent physical states and predict perceptual judgments; it can serve as a behavioral benchmark and a hypothesis about neural mechanisms, but model fitting is not proof of exact Bayesian computation in the brain.
+created: 2026-11-29T03:50:31.976Z
 tags:
   - Type/Method
   - Layer/Observation
-review_status: needs_review
-agent: "GPT-6"
 ---
 
 # Bayesian Perception Model
@@ -200,7 +194,7 @@ One must then also specify which **estimation strategy** is used: model averagin
 | Depth cue fusion (1995–2003) | The "weak fusion" framework proposed reliability and cue-consistency tests; cue weights in stereo-texture slant judgments roughly matched precision-weighted predictions, but deviations were also reported (Landy et al., 1995, Vision Res; Knill & Saunders, 2003, Vision Res) | Methodological theory + psychophysics; only indicates closeness to a certain optimal observer within the specified stimulus range. |
 | Visual-haptic integration (2002) | By manipulating measured reliability of vision and touch, the weighting and thresholds of combined judgments were examined, with results approximating maximum-likelihood fusion (Ernst & Banks, 2002, Nature) | Classic original experiment; a common source is not automatically established for all sensory tasks. |
 | Speed priors in motion illusions (2002, 2006) | A low-speed-preferring prior was used to explain specific visual motion illusions, and prior shape and noise characteristics were jointly estimated from speed-discrimination responses (Weiss et al., 2002, Nat Neurosci; Stocker & Simoncelli, 2006, Nat Neurosci) | Model-generated predictions + behavioral data; the inferred prior depends on noise assumptions. |
-| Audiovisual space and causal structure (2004–2016) | [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability\|Reliability]] weighting in audiovisual localization and the "ventriloquist effect" experiments progressively added common-cause hypotheses; later work compared multiple integration hierarchies with psychophysics and brain imaging (Alais & Burr, 2004, Curr Biol; Körding et al., 2007, PLoS One; Shams & Beierholm, 2010, Trends Cogn Sci; Rohe & Noppeney, 2015, PLoS Biol; Rohe & Noppeney, 2016, Curr Biol) | Convergence across methods; functional imaging results must not be read as direct single-neuron proof of an algorithm. |
+| Audiovisual space and causal structure (2004–2016) | Reliability weighting in audiovisual localization and the "ventriloquist effect" experiments progressively added common-cause hypotheses; later work compared multiple integration hierarchies with psychophysics and brain imaging (Alais & Burr, 2004, Curr Biol; Körding et al., 2007, PLoS One; Shams & Beierholm, 2010, Trends Cogn Sci; Rohe & Noppeney, 2015, PLoS Biol; Rohe & Noppeney, 2016, Curr Biol) | Convergence across methods; functional imaging results must not be read as direct single-neuron proof of an algorithm. |
 | Learnable visual and motor priors (2004) | The light-from-above prior could be changed after training; in sensorimotor tasks external statistics and feedback uncertainty jointly shaped estimation behavior (Adams et al., 2004, Nat Neurosci; Körding & Wolpert, 2004, Nature) | Original intervention and behavioral experiments; time constants of prior learning need not be the same. |
 | Orientation, natural statistics, and perceptual bias (2011) | Systematic biases in visual orientation estimates correlate with the distribution of orientations in natural images (Girshick et al., 2011, Nat Neurosci) | Psychophysics + natural statistics; the latent coding model remains to be determined. |
 | Time interval priors (2010, 2026) | Human interval reproduction is affected by sampled interval statistics; a 2026 mouse cerebellar experiment found Purkinje cell activity linked to temporal-statistics priors (Jazayeri & Shadlen, 2010, Nat Neurosci; Koppen et al., 2026, Nat Neurosci) | Behavioral observations + circuit-specific evidence from a different species; not a direct replication in the same experiment or of the same computational representation. |
@@ -249,11 +243,11 @@ One must then also specify which **estimation strategy** is used: model averagin
 - **Topic candidates from existing sessions:** reinforcement learning model, Hebbian learning, divisive normalization model, central executive network, AMPA receptor. The first three are more suitable as adjacent entries for this node as a computational framework.
 - **Valuable follow-up nodes:** predictive coding, Bayesian causal inference, ideal observer model, multisensory integration, sensory reliability, neural noise, natural scene statistics, prior and likelihood, probabilistic population coding, neural sampling, efficient coding, model comparison, parameter identifiability, posterior predictive checking, visual illusion, signal detection theory.
 
-## 关键文献与资料
+## References
 
 > **Editorial rule:** the text uses `(Author, Year, Journal Abbreviation)`, with `et al.` for three or more authors and both surnames retained for two authors. References are ordered by publication year. Each entry lists a verification link, the nature of the source, and its scope of support. This list is a **representative collection of references, not a preregistered or systematic review**; conclusions of "near optimality" or "evidence for hierarchical inference" in the literature do not mean brain-wide mechanisms have been confirmed. Literature cutoff: October 2026.
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text Citation | Authors, Year, and Full Paper Title | Journal, Volume/Pages | DOI/Permanent Link | Source Type | Main Support and Limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Landy et al., 1995, Vision Res) | M. S. Landy; L. T. Maloney; E. B. Johnston; M. Young (1995). _Measurement and modeling of depth cue combination: in defense of weak fusion_ | Vision Res 35(3):389–412 | [10.1016/0042-6989(94)00176-M](https://doi.org/10.1016/0042-6989\(94\)00176-M) | Review of models and psychophysics | Proposes an experimental framework for weak fusion and cue weights; independent optimal fusion does not hold in every context. |
 | (Rao & Ballard, 1999, Nat Neurosci) | R. P. N. Rao; D. H. Ballard (1999). _Predictive coding in the visual cortex: a functional interpretation of some extra-classical receptive-field effects_ | Nat Neurosci 2:79–87 | [10.1038/4580](https://doi.org/10.1038/4580) | Computational model | Explains some extra-classical receptive-field effects through hierarchical feedback; not direct proof of prediction-error neurons. |

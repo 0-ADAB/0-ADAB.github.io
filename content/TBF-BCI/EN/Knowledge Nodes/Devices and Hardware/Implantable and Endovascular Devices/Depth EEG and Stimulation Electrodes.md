@@ -1,18 +1,16 @@
 ---
 publish: true
-type: hardware
+aliases:
+  - Depth electrode
+  - Intracerebral depth electrode
+  - SEEG electrode
+  - Deep brain stimulation lead
+  - DBS electrode
+  - Deep EEG electrode
+  - Deep brain stimulation electrode
 title: Deep EEG and Stimulation Electrodes
 description: Multi-contact electrodes and micro-macro composite electrodes used for recording deep intraparenchymal potentials, functional localization, or therapeutic stimulation, covering structural differences between SEEG and DBS, spatial sampling, directional stimulation, interfaces, and safety evidence.
-aliases:
-- Depth electrode
-- Intracerebral depth electrode
-- SEEG electrode
-- Deep brain stimulation lead
-- DBS electrode
-- Deep EEG electrode
-- Deep brain stimulation electrode
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-19T06:26:15.264Z
 ---
 
 # Deep EEG and Stimulation Electrodes
@@ -226,9 +224,9 @@ The FDA's 2023 K223269 is a regulatory record for specific Spencer Probe depth e
 - Microwire electrode arrays, microelectrode materials, and surface coatings: micro-macro composite structures and electrochemical interfaces.
 - Implantable pulse generators (IPGs) and constant-current neural stimulators: stimulation generation and control components.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text Citation | Authors/Institution, Year, and Title | Journal/Publication Details | DOI/Stable Link | Source Type | Main Support and Limitations |
 | --- | --- | --- | --- | --- | --- | --- |
 | FDA, 2023, K223269 | FDA. Spencer Probe Depth Electrodes, K223269. | 510(k), 2023-05-18 | https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K223269 | Regulatory Record | Official database and regulatory-document index excerpt; temporary use; PDF not reviewed in full. |
 | DIXI, 2026 accessed, MICRODEEP | DIXI medical. MICRODEEP Depth Electrodes. | Official product page, accessed 2026-12-08 | https://diximedical.com/en-us/solutions/microdeep | Manufacturer Specification | Webpage text; product-family ranges, not independent testing. |
@@ -241,6 +239,6 @@ The FDA's 2023 K223269 is a regulatory record for specific Spencer Probe depth e
 | Speech decoding from sEEG, 2024 | Speech decoding from stereo-electroencephalography (sEEG) signals using advanced deep learning methods. | 2024, PMID 38885688 | https://pubmed.ncbi.nlm.nih.gov/38885688/ | Decoding Study | Abstract; public-data study. |
 | Dembek et al., 2017, Mov. Disord. | Dembek TA et al. Directional DBS increases side-effect thresholds—A prospective, double-blind trial. | Mov. Disord. (2017) | https://doi.org/10.1002/mds.27093 | Human Clinical Study | Abstract; 10 participants, comparison of directions. |
 | Oehrn et al., 2024, Nat. Med. | Oehrn CR et al. Chronic adaptive deep brain stimulation versus conventional stimulation in Parkinson’s disease: a blinded randomized feasibility trial. | Nat. Med. 30, 3345–3356 | https://doi.org/10.1038/s41591-024-03196-z | Human Feasibility Study | Publication page and abstract; system-level closed loop. |
-| Mullin et al., 2016, Epilepsia | Mullin JP et al. Is SEEG safe? A systematic review and meta-analysis of stereo-electroencephalography-related complications. | Epilepsia (2016) | https://doi.org/10.1111/epi.13298 | [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Systematic Review\|Systematic Review]] and Meta-analysis | Abstract; pooled clinical complications. |
+| Mullin et al., 2016, Epilepsia | Mullin JP et al. Is SEEG safe? A systematic review and meta-analysis of stereo-electroencephalography-related complications. | Epilepsia (2016) | https://doi.org/10.1111/epi.13298 | Systematic Review and Meta-analysis | Abstract; pooled clinical complications. |
 | Cogan, 2008, Annu. Rev. Biomed. Eng. | Cogan SF. Neural Stimulation and Recording Electrodes. | Annu. Rev. Biomed. Eng. 10, 275–309 | https://doi.org/10.1146/annurev.bioeng.10.061807.160518 | Specialist Review | Abstract; electrochemical interfaces and reversible charge. |
-| FDA, 2021, Implanted BCI Guidance | FDA. Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations. | May 2021, final guidance | https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing | Regulatory Guidance | Official website scope description; does not replace approval of a specific device. |
+| FDA, 2021, Implanted BCI Guidance | FDA. Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations. | May 2021, final guidance | https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing | Regulatory Guidance | Official website scope description; does not replace approval of a specific device. |

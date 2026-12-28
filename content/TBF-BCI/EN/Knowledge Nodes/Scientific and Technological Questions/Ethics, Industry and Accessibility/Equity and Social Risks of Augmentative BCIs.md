@@ -1,11 +1,8 @@
 ---
 publish: true
-type: question
-title: "How Are Equity and Social Risks of Augmentative BCIs Discussed?"
-description: "Organizing the use boundaries, real enhancement evidence, distribution and competitive fairness, involuntary use, mental privacy, and social risks of augmentative BCIs, distinguishing empirical findings from forward-looking governance questions with experimental studies, public surveys, and Chinese and international ethical norms."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: How Are Equity and Social Risks of Augmentative BCIs Discussed?
+description: Organizing the use boundaries, real enhancement evidence, distribution and competitive fairness, involuntary use, mental privacy, and social risks of augmentative BCIs, distinguishing empirical findings from forward-looking governance questions with experimental studies, public surveys, and Chinese and international ethical norms.
+created: 2026-12-19T06:26:15.702Z
 ---
 
 # How Are Equity and Social Risks of Augmentative BCIs Discussed?
@@ -35,12 +32,12 @@ This node does not evaluate specific military deployment, nor provide enhancemen
 | Competitive fairness | Whether technology use changes competitive conditions and whether users and non-users can be treated fairly |
 | Procedural fairness | Fairness in rule-making, information disclosure, participation, and appeal processes |
 | Involuntary use and coercion | situations in which the decision to use is subject to improper pressure or lacks a genuine chance to refuse |
-| [[TBF-BS/EN/05_Applications and Translation/Ethics and Society/Neurodiversity\|Neurodiversity]] | Recognition and respect for neural and cognitive differences; not defining personal worth by a single performance metric |
+| Neurodiversity | Recognition and respect for neural and cognitive differences; not defining personal worth by a single performance metric |
 | Societal risk | Potential adverse effects of technology on group opportunity, rights, institutions, relationships, and public resources |
 
 Definitions of restorative and augmentative follow sections 2.5–2.6 of China's specialized guidelines; fairness and societal risk are analytical approaches organized from UNESCO's 2025 recommendation, the OECD 2019 recommendation, and ethics reviews (Subcommittee on AI Ethics of the National Science and Technology Ethics Committee, 2024, Ethical Guidelines for BCI Research; UNESCO, 2025, Neurotechnology Recommendation; OECD, 2019, Responsible Innovation; Ploesser et al., 2024, Stereotact Funct Neurosurg).
 
-The boundary between medical need and non-medical enhancement may need re-evaluation as personal goals, disease status, and application context change. Use cannot be judged solely by whether an implanted device is used; the English term Augmentative BCI here adopts the definition of China's specialized guidelines, and does not misclassify [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Clinical and Rehabilitation Foundations/Augmentative and Alternative Communication (AAC)|Augmentative and Alternative Communication (AAC)]] as enhancement in healthy people.
+The boundary between medical need and non-medical enhancement may need re-evaluation as personal goals, disease status, and application context change. Use cannot be judged solely by whether an implanted device is used; the English term Augmentative BCI here adopts the definition of China's specialized guidelines, and does not misclassify Augmentative and Alternative Communication (AAC) as enhancement in healthy people.
 
 ## Established Understanding and Main Interpretations
 
@@ -263,9 +260,9 @@ The following are questions this round's materials cannot fully answer and do no
 - How can reasonable accommodation be distinguished from competitive enhancement, and how can rules be verified not to unnecessarily restrict participation by people with disabilities?
 - Which governance, transparency, and appeal mechanisms can reduce misuse and unfairness while preserving valuable research and applications?
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/body, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Penaloza & Nishio, 2018, Sci Robot) | Penaloza CI, Nishio S. BMI control of a third arm for multitasking | Science Robotics 3(20), eaat1228 | https://doi.org/10.1126/scirobotics.aat1228 | Original human experiment | PubMed abstract; extra robotic-arm control in healthy people, not real social effects |
 | (Kimura et al., 2024, Imaging Neurosci) | Kimura I, Noyama H, Onagawa R, et al. Efficacy of neurofeedback training for improving attentional performance in healthy adults: A systematic review and meta-analysis | Imaging Neuroscience 2, 2024-01-05 | https://doi.org/10.1162/imag\_a\_00053 | Systematic review and meta-analysis | PubMed abstract; 41 qualitative, 15 meta-analysis, sham comparison, adjacent technology |

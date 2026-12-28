@@ -2,7 +2,7 @@
 publish: true
 type: technical_comparison
 title: "Synchronous vs Asynchronous Brain-Computer Interfaces"
-description: "Organizes the technical comparison between synchronous and asynchronous brain–computer interfaces around control timing, no-control states, instruction triggering and rejection, false triggers, response latency, online validation, and long-term use conditions; currently a structural review draft."
+description: "Organizes the technical comparison between synchronous and asynchronous brain–computer interfaces around control timing, no-control states, instruction triggering and rejection, false triggers, response latency, online validation, and long-term use conditions."
 aliases: []
 review_status: draft
 agent: GPT-6.2
@@ -11,9 +11,8 @@ agent: GPT-6.2
 # Synchronous vs Asynchronous Brain-Computer Interfaces
 
 > **Comparison objective:** To understand the differences in how synchronous and asynchronous brain–computer interfaces organize control, together with their evaluation conditions and boundaries of applicability, on the premise that the system's permitted timing for user instructions, its recognition of control intent, and its validation of interactive performance are clearly specified.
->
-> [!warning] Draft status
-> This note is an in-depth structural review draft built on the basis of D-08 of the Master Blueprint. Actual first-stage node text, review records, and original scientific evidence have not yet been obtained. The comparison dimensions, state model, and experimental protocols below are editorial designs proposed for verification, not validated scientific conclusions or unified technical standards.
+
+Actual first-stage node text, review records, and original scientific evidence have not yet been obtained. The comparison dimensions, state model, and experimental protocols below are editorial designs proposed for verification, not validated scientific conclusions or unified technical standards.
 
 ## Comparison Scope and Objects
 
@@ -129,7 +128,7 @@ For offline experiments that depend on known trial boundaries, it should be made
 | Evidence category | Research content to be extracted | Conclusions that cannot be directly substituted |
 | --- | --- | --- |
 | Control mode definitions and system descriptions | Actual task timing, control authority, and system logic | Actual control performance |
-| Studies on intent and no-control state detection | Data labels, decision methods, false triggers, and missed detections | [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability\|Reliability]] of long-term daily use |
+| Studies on intent and no-control state detection | Data labels, decision methods, false triggers, and missed detections | Reliability of long-term daily use |
 | Direct comparisons under identical conditions | Common tasks, participants, devices, evaluation, and statistical conditions | Overall superiority across different tasks |
 | Online interaction and sustained-use studies | Real output, task completion, error recovery, and observation time | Applicability to unverified populations |
 
@@ -175,7 +174,7 @@ Candidate nodes requiring further verification include C-006 synchronous and asy
 
 Related navigation topics are N/T05, N/S4, and N/Q05; related curation notes are D-06, D-07, D-12, D-14, D-15, and P-05. The above is a candidate scope for sourcing; actual files and review status have not been verified, and no formal wikilinks are generated.
 
-## 关键文献与资料
+## References
 
 No scientific materials supporting control mode definitions, detection mechanisms, false trigger results, or system performance were obtained in this round, so no table of scientific references is provided for now.
 

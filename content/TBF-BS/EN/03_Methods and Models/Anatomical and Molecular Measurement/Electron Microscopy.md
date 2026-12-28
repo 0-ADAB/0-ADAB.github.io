@@ -1,21 +1,15 @@
 ---
 publish: true
-type: method
-title: "Electron Microscopy"
-axis: Methods and Models
-category: "Anatomical and Molecular Measurement"
-core: false
-description: "A family of measurement techniques that use the interaction of an electron beam with a sample to generate nanoscale structural images, studying the ultrastructure of neural cells, synaptic morphology, and candidate structural connections obtained through three-dimensional reconstruction."
 aliases:
-  - "Electron microscopy"
-  - "Electron microscope"
-  - "Electron microscopy"
-  - "EM"
+  - Electron microscopy
+  - Electron microscope
+  - EM
+title: Electron Microscopy
+description: A family of measurement techniques that use the interaction of an electron beam with a sample to generate nanoscale structural images, studying the ultrastructure of neural cells, synaptic morphology, and candidate structural connections obtained through three-dimensional reconstruction.
+created: 2026-11-29T04:17:11.463Z
 tags:
   - Type/Method
   - Layer/Observation
-review_status: needs_review
-agent: "GPT-6"
 ---
 
 # Electron Microscopy
@@ -244,7 +238,7 @@ Januszewski et al. previously proposed flood-filling network segmentation; Buhma
 | **Neural tracing** | Dyes, AAV, or other tracers provide information on the origin, termination, and cell-type selectivity of long-range axons | Tracer positivity alone cannot determine each chemical synapse; a local EM synaptic map may not cover an entire long-range projection |
 | **AAV viral vector tracing** | Provides genetic conditional labeling and projection restriction, which can be correlated with pre-EM fluorescence localization | Conventional AAV is not a naturally transsynaptic tool for EM synapse determination |
 | **CLEM: correlative light and electron microscopy** | Links fluorescent identity and in vivo experimental records to ultrastructure in the same sample or a corresponding registrable area | Registration errors and identity mismatches from different preparations must be verified separately |
-| **[[TBF-BS/EN/03_Methods and Models/Causal Interventions/Optogenetics\|Optogenetics]] / patch-clamp electrophysiology** | Tests whether a structural circuit produces functional synaptic responses under defined stimulation and cell conditions | Current amplitude correlates with, but is not equivalent to, structural synapse number, and tissue-slice conditions can affect functional readouts |
+| **Optogenetics / patch-clamp electrophysiology** | Tests whether a structural circuit produces functional synaptic responses under defined stimulation and cell conditions | Current amplitude correlates with, but is not equivalent to, structural synapse number, and tissue-slice conditions can affect functional readouts |
 | **In vivo calcium imaging / functional imaging** | Labels cellular responses to stimuli and behavioral conditions, which can later be registered with part of an EM atlas | Calcium signals are proxies of activity; fixed EM itself contains no continuous functional time series |
 | **Single-cell RNA sequencing / spatial transcriptomics** | Provides clues to cell type, gene expression, and molecular identity, helping analyze connection types | RNA profiles do not directly describe genuine ultrastructural synapses between cells; EM appearance does not necessarily imply transmitter gene expression |
 | **Immuno-EM / array tomography** | Adds molecular localization of specific proteins within limited structural regions | Antibody specificity, epitope preservation, and localization error determine whether a density can be assigned to a particular molecule |
@@ -261,15 +255,15 @@ Januszewski et al. previously proposed flood-filling network segmentation; Buhma
 - **Previously related method nodes:** neural tracing, AAV viral vector tracing, tissue clearing and light-sheet imaging, single-cell RNA sequencing.
 - **Structure and scale:** synapse, presynaptic active zone, postsynaptic density, synaptic vesicle, dendritic spine, myelin, mitochondrion, structural connectome, neuronal morphological reconstruction.
 - **Data processing and evidence:** brain-region segmentation, three-dimensional image registration, deep-learning neuron segmentation, manual proofreading, synapse identification, data version management, false positives and false negatives, reproducibility, measurement validity.
-- **Cross-evidence associations:** AMPA receptor, functional connectivity, optogenetics, patch clamp, in vivo calcium imaging, [[TBF-BS/EN/04_Evidence and Reasoning/Types of Inference/Correlation and Causation|correlation and causation]].
+- **Cross-evidence associations:** AMPA receptor, functional connectivity, optogenetics, patch clamp, in vivo calcium imaging, correlation and causation.
 
-## 关键文献与资料
+## References
 
 The main text uniformly uses `(Author et al., Year, Journal abbreviation)`, with `&` for two authors and no `et al.` when there is a single first author; institutional collaborative papers use the institution name. Each row contains a **citation key exactly matching the main text**, the full title, journal information, DOI or accessible permanent entry, evidence type, and inferential boundaries.
 
 **Principles of literature vetting:** prioritize original technical papers, application studies across multiple experimental systems, direct comparisons of fixation methods, and data-reconstruction quality-control studies; reviews are labeled separately. The 2024 FlyWire companion papers and the 2025 MICrONS further analyses use data shared with the main resource and cannot be counted as additional independent biological replications. Gray (1959) uses a PubMed permanent entry, and no DOI is fabricated.
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors, year, and paper title | Journal and volume/pages | DOI / permanent link | Nature of source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | `(Gray, 1959, J Anat)` | Gray EG (1959). Axo-somatic and axo-dendritic synapses of the cerebral cortex: an electron microscope study. | J Anat 93:420–433 | [Original entry](https://pubmed.ncbi.nlm.nih.gov/13829103/) | Classic original ultrastructural study | Showed ultrastructural differences of cortical chemical synapses and the basis of morphological classification; morphological types cannot alone determine transmitter identity or physiological effects. |
 | `(White et al., 1986, Philos Trans R Soc Lond B Biol Sci)` | White JG, Southgate E, Thomson JN, Brenner S (1986). The structure of the nervous system of the nematode Caenorhabditis elegans. | Philos Trans R Soc Lond B Biol Sci 314:1–340 | [Original entry](https://doi.org/10.1098/rstb.1986.0056) | Classic serial-section connectome | Provided systematic morphology and connectivity reconstruction of the C. elegans nervous system; a single reconstructed individual cannot be treated as the constant network at all developmental stages. |

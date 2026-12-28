@@ -1,11 +1,8 @@
 ---
 publish: true
-type: question
-title: "How Do Electrode Micromotion and Tissue Response Affect Signals?"
-description: "Organizes the effects of relative micromotion, mechanical stress, blood–brain barrier disruption, and foreign-body response on recordings in implantable brain–computer interfaces, clarifying attribution and verification boundaries through animal mechanistic experiments, non-human primate, and human studies."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: How Do Electrode Micromotion and Tissue Response Affect Signals?
+description: Organizes the effects of relative micromotion, mechanical stress, blood–brain barrier disruption, and foreign-body response on recordings in implantable brain–computer interfaces, clarifying attribution and verification boundaries through animal mechanistic experiments, non-human primate, and human studies.
+created: 2026-12-19T06:26:15.849Z
 ---
 
 # How Do Electrode Micromotion and Tissue Response Affect Signals?
@@ -32,7 +29,7 @@ This node focuses on penetrating intracortical electrodes. Surface electrodes, e
 | Glial response | Reactions of microglia, astrocytes, and others to injury and the implant interface |
 | Single-unit activity | Activity attributed to a single neuron under specified detection and sorting conditions |
 | Multi-unit activity | Combined activity of multiple nearby neurons |
-| [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Local Field Potential\|Local Field Potential]] (LFP) | Relatively low-frequency potential recording associated with population electrical activity |
+| Local Field Potential (LFP) | Relatively low-frequency potential recording associated with population electrical activity |
 | Interface impedance | Electrode–tissue interface impedance measured at specified frequency, excitation, and reference conditions |
 | Nonstationarity | Change in signal-statistical characteristics over time or state |
 
@@ -79,7 +76,7 @@ Recording-geometry changes, non-neural motion artifacts, and genuine mechanicall
 | --- | --- | --- |
 | Implantation and vascular injury | Cell damage, altered tissue conductivity environment | Acute injury is not equal to permanent failure |
 | Persistent BBB abnormality | Entry of blood-borne components, inflammation, altered neuronal health | Correlation is not a sole cause |
-| [[TBF-BS/EN/02_Research Objects and Scales/Cell Types/Microglia\|Microglia]]/macrophage response | Immune activity, tissue remodeling | Immune markers are not directly equal to functional damage |
+| Microglia/macrophage response | Immune activity, tissue remodeling | Immune markers are not directly equal to functional damage |
 | Astrocyte response | Changes in local cellular and interface properties | GFAP cannot be converted directly into decoding error |
 | Neuronal loss or functional change | Altered recordable neural sources and task information | Local cell loss does not mean all population signals fail |
 | Meningeal encapsulation | Displacement or tissue exit of a specific array | Distinct from glial response at electrode tips |
@@ -90,7 +87,7 @@ Biological responses and material degradation can also influence each other: the
 
 ### 5. Impedance Is Not an Independent Pathological Diagnostic Indicator
 
-Interface impedance is jointly affected by electrode surface, tissue, electrochemical properties, reference path, measurement frequency, and insulation integrity. It may rise with tissue response and may also fall due to insulation degradation and parallel shunting. It should be interpreted together with spike amplitude, noise, usable channels, [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Signal-to-Noise Ratio (SNR)|Signal-to-Noise Ratio (SNR)]], task information, and whole-system function.
+Interface impedance is jointly affected by electrode surface, tissue, electrochemical properties, reference path, measurement frequency, and insulation integrity. It may rise with tissue response and may also fall due to insulation degradation and parallel shunting. It should be interpreted together with spike amplitude, noise, usable channels, Signal-to-Noise Ratio (SNR), task information, and whole-system function.
 
 Barrese et al.'s non-human primate data showed a weak association between impedance and spike-recording capability; Bjånes et al. observed a link between impedance and physical damage in specific materials. The materials, endpoints, and time conditions differ, so the two cannot be merged into a universal diagnostic threshold.
 
@@ -214,9 +211,9 @@ Based on Gilletti & Muthuswamy, 2006, J Neural Eng; Duncan et al., 2021, J Neura
 - Do flexible structures yield reproducible clinical net benefit after accounting for implantation, encapsulation, connections, and tissue response?
 - How can adaptive decoding be verified not to mask device abnormalities and tissue risks that require attention?
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/organization, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Gilletti & Muthuswamy, 2006, J Neural Eng) | Gilletti A, Muthuswamy J. Brain micromotion around implants in the rodent somatosensory cortex | Journal of Neural Engineering 3(3), 189–195 | https://doi.org/10.1088/1741-2560/3/3/001 | Direct animal measurement | PubMed abstract; 6 rats, surface micromotion |
 | (Biran et al., 2007, J Biomed Mater Res A) | Biran R, Martin DC, Tresco PA. The brain tissue response to implanted silicon microelectrode arrays is increased when the device is tethered to the skull | Journal of Biomedical Materials Research Part A 82A, 169–178 | https://doi.org/10.1002/jbm.a.31138 | Animal histological comparison | Wiley abstract; tethering condition, 1–4 weeks |

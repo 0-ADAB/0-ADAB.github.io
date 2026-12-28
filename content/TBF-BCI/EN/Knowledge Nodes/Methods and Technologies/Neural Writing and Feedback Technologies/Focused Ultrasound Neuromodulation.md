@@ -1,12 +1,8 @@
 ---
 publish: true
-type: method
-title: "Focused Ultrasound Neuromodulation"
-description: "Low-intensity focused ultrasound noninvasively modulates millimetre-scale brain regions (including deep nuclei) via mechanical action; auditory confounds and thermal effects must be controlled before it can serve as causal evidence."
-aliases: []
-review_status: needs_review
-agent: DeepSeek-V4.1-Flash
-source: "Copied from Brain Science Forest: forAccess/03_Methods and Model Axis/Causal Intervention/Focused Ultrasound Neuromodulation.md (2026-12-07, Phase 2 1:1 correspondence replacement, blueprint entry M-121)"
+title: Focused Ultrasound Neuromodulation
+description: Low-intensity focused ultrasound noninvasively modulates millimetre-scale brain regions (including deep nuclei) via mechanical action; auditory confounds and thermal effects must be controlled before it can serve as causal evidence.
+created: 2026-12-19T06:26:15.092Z
 ---
 
 # Focused Ultrasound Neuromodulation
@@ -163,7 +159,7 @@ In a BCI system, focused ultrasound sits at the actuation stage on the writing s
 - [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Preprocessing and Artifact Handling/Stimulation Artifact Suppression|Stimulation Artifact Suppression]] — a necessary processing step for simultaneous readout during closed-loop writing.
 - [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/M-142 Offline Evaluation, Online Closed-Loop Evaluation and Reproduction|M-142 Offline Evaluation, Online Closed-Loop Evaluation and Reproduction]] — the missing criteria for moving this page's evidence from offline proof of concept to closed-loop evaluation.
 - Methods and Models axis: this node belongs to the "causal intervention" category of that axis; focused ultrasound neuromodulation is one of the few means in it that can act non-invasively on deep nuclei and can be used directly in humans. Like optogenetics, chemogenetics, lesion experiments, cooling inactivation, microelectrical stimulation, transcranial magnetic stimulation, and transcranial direct current stimulation, it belongs to causal intervention, but these methods are complementary in invasiveness, depth accessibility, and mechanistic certainty.
-- [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]]: in the focused-ultrasound literature, dose-reporting conventions vary, individual skull differences are not uniformly corrected, indirect auditory activation often lacks controls, and mechanistic conclusions depend on a single experimental system, so comparability across laboratories is limited; these are precisely instances in this field of the issues discussed in the "[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]]" node (Darmani et al., 2022, Clin Neurophysiol; Guo et al., 2018, Neuron).
+- Reproducibility: in the focused-ultrasound literature, dose-reporting conventions vary, individual skull differences are not uniformly corrected, indirect auditory activation often lacks controls, and mechanistic conclusions depend on a single experimental system, so comparability across laboratories is limited; these are precisely instances in this field of the issues discussed in the "Reproducibility" node (Darmani et al., 2022, Clin Neurophysiol; Guo et al., 2018, Neuron).
 
 **Related concepts that do not yet have standardized nodes (plain text):** transcranial magnetic stimulation, transcranial direct current stimulation, deep brain stimulation, optogenetics, chemogenetics, lesion experiments, cooling inactivation, microelectrical stimulation, pharmacological intervention, gene knockout and knock-in, sonogenetics, mechanosensitive ion channels (Piezo1, TRPA1, two-pore potassium channels), intramembrane cavitation, blood–brain barrier, thermal ablation, thalamotomy, EEG, functional magnetic resonance imaging, motor evoked potentials, somatosensory evoked potentials, primary sensory cortex, primary motor cortex, thalamus, prefrontal cortex, hippocampus, auditory cortex, cochlea, essential tremor, Alzheimer's disease, epilepsy, disorders of consciousness.
 

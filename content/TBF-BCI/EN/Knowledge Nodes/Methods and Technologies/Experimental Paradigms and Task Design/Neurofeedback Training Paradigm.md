@@ -1,27 +1,25 @@
 ---
 publish: true
-type: method
+aliases:
+  - Neurofeedback training paradigm
+  - Neurofeedback training
+  - NFB
+  - NFT
+  - Neurobiofeedback training
 title: Neurofeedback Training Paradigm
 description: A closed-loop training approach that uses real-time feedback of neural activity to promote self-regulation, covering target variables, signal processing, reinforcement rules, feedback latency, control designs, learning and transfer, and the boundaries of clinical evidence.
-aliases:
-- Neurofeedback training paradigm
-- Neurofeedback training
-- NFB
-- NFT
-- Neurobiofeedback training
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-18T18:33:58.650Z
 ---
 
 # Neurofeedback Training Paradigm
 
-> **In one sentence:** [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback|Neurofeedback]] training (NFT) feeds a target variable computed from a participant's neural activity back to that participant in real time or by stage, enabling them to learn to regulate it; independent experiments then test whether regulation transfers to feedback-free settings and produces behavioral or clinical benefits (Sitaram et al., 2017, Nat Rev Neurosci; Ros et al., 2020, Brain).
+> **In one sentence:** Neurofeedback training (NFT) feeds a target variable computed from a participant's neural activity back to that participant in real time or by stage, enabling them to learn to regulate it; independent experiments then test whether regulation transfers to feedback-free settings and produces behavioral or clinical benefits (Sitaram et al., 2017, Nat Rev Neurosci; Ros et al., 2020, Brain).
 
 ## Quick understanding
 
 Researchers first define the neural variable they want the participant to regulate, for example the frequency-band power of the EEG in a specific brain region, or the blood-oxygen-level-dependent signal measured by functional magnetic resonance imaging in a designated brain region. The acquisition system continuously estimates this variable and maps it onto perceivable feedback. The participant tries to change it using prescribed mental strategies or through self-directed exploration, and receives feedback related to their current neural activity.
 
-A rising score on the training interface may arise from genuine neural regulation, but also from relaxed thresholds, natural state changes, signal artifacts, practice effects, or non-specific intervention factors. Therefore, whether training has succeeded cannot be judged from the number of interface rewards alone. At least three questions must be examined separately: does the target neural variable change; can regulation still be performed after feedback is removed; and do independent behavioral or clinical measures improve? Neural regulation and clinical efficacy do not necessarily occur together (Ros et al., 2020, Brain; [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback|Neurofeedback]] Collaborative Group, 2021, J Am Acad Child Adolesc Psychiatry).
+A rising score on the training interface may arise from genuine neural regulation, but also from relaxed thresholds, natural state changes, signal artifacts, practice effects, or non-specific intervention factors. Therefore, whether training has succeeded cannot be judged from the number of interface rewards alone. At least three questions must be examined separately: does the target neural variable change; can regulation still be performed after feedback is removed; and do independent behavioral or clinical measures improve? Neural regulation and clinical efficacy do not necessarily occur together (Ros et al., 2020, Brain; Neurofeedback Collaborative Group, 2021, J Am Acad Child Adolesc Psychiatry).
 
 ## Methodological goals and applicable conditions
 
@@ -29,14 +27,14 @@ A rising score on the training interface may arise from genuine neural regulatio
 
 | Method | Information and target in the loop | Relationship to neurofeedback training |
 | --- | --- | --- |
-| [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback\|Neurofeedback]] | Feeds a measured neural variable or a transformed value back to the participant to promote regulation | The core of this node |
+| Neurofeedback | Feeds a measured neural variable or a transformed value back to the participant to promote regulation | The core of this node |
 | Peripheral biofeedback | Feeds peripheral physiological variables such as electromyography, heart rate, and skin conductance back to the participant | Can serve as a control or a combined intervention; not all biofeedback is neurofeedback |
 | Active BCI | Maps neural activity to device commands to accomplish external operational tasks | Neural-control learning can overlap with neurofeedback, but the ultimate goal may be functional control |
 | Passive BCI | Estimates states from neural activity during natural tasks | Does not automatically constitute neurofeedback training if no regulation target and related feedback are provided to the user |
 | Closed-loop neuromodulation | Adjusts external stimulation according to detected signals | External stimulation can directly change neural activity; it is not equivalent to the participant learning self-regulation |
 | Conventional cognitive training | Provides feedback based on task accuracy or speed | If the feedback has no correspondence to the target neural variable, it is not target-specific neurofeedback |
 
-[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback|Neurofeedback]] can use different recording techniques and explicit or implicit learning strategies. Participants need not be able to describe directly how they regulate a neural variable, nor is the feedback interface required to display the raw EEG waveform; however, the experiment must specify how neural data contribute to feedback generation and what regulatory capability the training is intended to develop (Sitaram et al., 2017, Nat Rev Neurosci).
+Neurofeedback can use different recording techniques and explicit or implicit learning strategies. Participants need not be able to describe directly how they regulate a neural variable, nor is the feedback interface required to display the raw EEG waveform; however, the experiment must specify how neural data contribute to feedback generation and what regulatory capability the training is intended to develop (Sitaram et al., 2017, Nat Rev Neurosci).
 
 ### 2. Research objectives and their evidence hierarchy
 
@@ -91,7 +89,7 @@ If only the displayed score is saved, without the raw target value, baseline, an
 
 ### 2. Learning mechanisms and the boundaries of scientific explanation
 
-[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback|Neurofeedback]] studies often explain neural changes during training in terms of operant conditioning, reinforcement learning, attention and strategy control, and feedback-related plasticity. Sitaram et al.'s review notes that learning self-regulation can involve multiple neural mechanisms, and that the mechanisms are not identical across techniques, targets, and tasks (Sitaram et al., 2017, Nat Rev Neurosci).
+Neurofeedback studies often explain neural changes during training in terms of operant conditioning, reinforcement learning, attention and strategy control, and feedback-related plasticity. Sitaram et al.'s review notes that learning self-regulation can involve multiple neural mechanisms, and that the mechanisms are not identical across techniques, targets, and tasks (Sitaram et al., 2017, Nat Rev Neurosci).
 
 From an engineering perspective, if the target direction of regulation is $d\in\{+1,-1\}$, one can define a regulation error or reward:
 
@@ -140,7 +138,7 @@ R_t=\mathbf1[P_{\theta,t}\le a_t,\
 P_{\beta,t}\ge b_t,\ m_t=1].
 $$
 
-This differs from comparing TBR directly against a threshold; the actual program must be consulted to determine which quantity controls the reward. The [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback|Neurofeedback]] Collaborative Group's ADHD randomized trial used a configuration that decreased theta, increased beta, and monitored global and electromyographic activity, illustrating that replication must preserve multiple feedback conditions rather than record only a single label of "TBR training" ([[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback|Neurofeedback]] Collaborative Group, 2021, J Am Acad Child Adolesc Psychiatry).
+This differs from comparing TBR directly against a threshold; the actual program must be consulted to determine which quantity controls the reward. The Neurofeedback Collaborative Group's ADHD randomized trial used a configuration that decreased theta, increased beta, and monitored global and electromyographic activity, illustrating that replication must preserve multiple feedback conditions rather than record only a single label of "TBR training" (Neurofeedback Collaborative Group, 2021, J Am Acad Child Adolesc Psychiatry).
 
 #### 3.3 Sensorimotor rhythm regulation
 
@@ -176,7 +174,7 @@ Mean BOLD change in an ROI is not a direct measure of neuronal firing; it is inf
 
 #### 4.2 Functional near-infrared spectroscopy (fNIRS)
 
-fNIRS estimates changes in oxygenated and deoxygenated hemoglobin concentrations from changes in near-infrared light absorption. [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback|Neurofeedback]] can use the concentration change in a brain region or a combination of channels, or its value relative to baseline, task contrast, and model-based estimates. If $H_{c,t}$ denotes the change of the specified hemoglobin in channel $c$, weighted-channel feedback can be described by
+fNIRS estimates changes in oxygenated and deoxygenated hemoglobin concentrations from changes in near-infrared light absorption. Neurofeedback can use the concentration change in a brain region or a combination of channels, or its value relative to baseline, task contrast, and model-based estimates. If $H_{c,t}$ denotes the change of the specified hemoglobin in channel $c$, weighted-channel feedback can be described by
 
 $$
 z_t=\sum_{c=1}^Cw_c(H_{c,t}-\bar H_{c,\mathrm{base}})
@@ -233,7 +231,7 @@ For example, to have about 60% of samples in the previous block's distribution m
 
 ### 7. Feedback latency and temporal association
 
-[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback|Neurofeedback]] latency comprises signal acquisition, feature estimation, transmission, computation, smoothing, display, and physiological response. At least three quantities should be distinguished:
+Neurofeedback latency comprises signal acquisition, feature estimation, transmission, computation, smoothing, display, and physiological response. At least three quantities should be distinguished:
 
 1. Feedback update period: the time between adjacent outputs.
 2. Effective feature time: which segment of historical activity the current output mainly reflects.
@@ -486,7 +484,7 @@ For clinical endpoints, statistical significance must also be distinguished from
 
 ### 6. Distinguishing three levels of success with actual evidence
 
-The ADHD trial by the [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback|Neurofeedback]] Collaborative Group provides an instructive counterexample: the real TBR feedback group showed a larger training-period TBR decrease relative to controls, yet the primary attention-deficit symptom outcome did not demonstrate real feedback superior to sham feedback. Here the evidence for neural regulation and for clinical symptom improvement are inconsistent ([[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback|Neurofeedback]] Collaborative Group, 2021, J Am Acad Child Adolesc Psychiatry).
+The ADHD trial by the Neurofeedback Collaborative Group provides an instructive counterexample: the real TBR feedback group showed a larger training-period TBR decrease relative to controls, yet the primary attention-deficit symptom outcome did not demonstrate real feedback superior to sham feedback. Here the evidence for neural regulation and for clinical symptom improvement are inconsistent (Neurofeedback Collaborative Group, 2021, J Am Acad Child Adolesc Psychiatry).
 
 Therefore it is recommended to report fully according to the following matrix rather than summarize with a single "effective" label:
 
@@ -507,7 +505,7 @@ A mechanism for participants to pause or withdraw should be in place during trai
 
 ## Relationship to brain–computer interfaces
 
-[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback|Neurofeedback]] and BCI share real-time neural measurement, feature extraction, feedback mapping, and user-learning mechanisms. In active control systems, users can learn to produce more distinguishable neural patterns through device-movement feedback; in rehabilitation systems, feedback can link a specific motor imagery or movement attempt to a sensory outcome. The primary endpoint should be selected according to the purpose of the system.
+Neurofeedback and BCI share real-time neural measurement, feature extraction, feedback mapping, and user-learning mechanisms. In active control systems, users can learn to produce more distinguishable neural patterns through device-movement feedback; in rehabilitation systems, feedback can link a specific motor imagery or movement attempt to a sensory outcome. The primary endpoint should be selected according to the purpose of the system.
 
 | BCI use | Function served by neurofeedback | Additional outcomes requiring validation |
 | --- | --- | --- |
@@ -574,7 +572,7 @@ The PubMed abstract and the PMC research abstract were verified; not all analysi
 - Interpretation: this result does not support an added efficacy of TBR-specific training for the primary symptom endpoint under the trial's conditions. Regulation of the target neural variable and clinical benefit cannot substitute for each other; secondary outcomes are not used as surrogate evidence for the primary outcome.
 - Replication entry: [Trial registration NCT02251743](https://clinicaltrials.gov/study/NCT02251743); the paper's supplementary material includes training and technical descriptions. This node verified the abstract, training methods, and result excerpts; no data recomputation was performed.
 
-([[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback|Neurofeedback]] Collaborative Group, 2021, J Am Acad Child Adolesc Psychiatry)
+(Neurofeedback Collaborative Group, 2021, J Am Acad Child Adolesc Psychiatry)
 
 ### Westwood et al. (2025): Systematic review and meta-analysis of ADHD efficacy
 
@@ -596,22 +594,22 @@ The authors' overall conclusion does not support neurofeedback as a clearly mean
 - **Analytic selection bias:** defining learners after the fact, selecting significant bands, reporting only improvers, or failing to handle attrition can affect conclusions.
 - **Population and protocol differences:** different techniques, disorders, ages, target brain regions, and training schedules cannot be extrapolated to one another on the basis of a single study.
 
-These limitations come from neurofeedback reviews, the CRED-nf consensus, control-methodology research, and the listed primary trials (Sitaram et al., 2017, Nat Rev Neurosci; Ros et al., 2020, Brain; Sorger et al., 2019, NeuroImage; [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback|Neurofeedback]] Collaborative Group, 2021, J Am Acad Child Adolesc Psychiatry; Westwood et al., 2025, JAMA Psychiatry).
+These limitations come from neurofeedback reviews, the CRED-nf consensus, control-methodology research, and the listed primary trials (Sitaram et al., 2017, Nat Rev Neurosci; Ros et al., 2020, Brain; Sorger et al., 2019, NeuroImage; Neurofeedback Collaborative Group, 2021, J Am Acad Child Adolesc Psychiatry; Westwood et al., 2025, JAMA Psychiatry).
 
 This node does not prescribe universal training bands, fixed reward rates, uniform feedback latencies, or clinical courses of treatment. The formulas and workflow examples here are mathematical expressions of reproducible experimental variables and cannot replace actual device verification, formal research protocols, and disease-specific clinical evidence. CRED-nf is a consensus on experimental design and reporting; following the checklist does not mean that an intervention has been proven effective.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Sitaram et al., 2017, Nat Rev Neurosci) | Ranganatha Sitaram et al. Closed-loop brain training: the science of neurofeedback | Nat Rev Neurosci 18:86–100 | [DOI](https://doi.org/10.1038/nrn.2016.164); [2019 author correction](https://doi.org/10.1038/s41583-019-0161-1) | Professional review | Abstract and Key Points: definitions of neurofeedback, targets, and learning mechanisms; the review is not treated as uniform efficacy evidence. |
 | (Ros et al., 2020, Brain) | Tomas Ros et al. Consensus on the reporting and experimental design of clinical and cognitive-behavioural neurofeedback studies (CRED-nf checklist) | Brain 143:1674–1685 | [DOI](https://doi.org/10.1093/brain/awaa009); [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC7296848/) | Professional consensus | Excerpts related to Items 1–5 and discussion of behavioral endpoints were obtained: preregistration, controls, artifacts, feedback, and regulation evaluation; not a certification of clinical efficacy. |
 | (Sorger et al., 2019, NeuroImage) | Bettina Sorger, Frank Scharnowski, David E. J. Linden, Michelle Hampson & Kymberly D. Young. Control freaks: Towards optimal selection of control conditions for fMRI neurofeedback studies | NeuroImage 186:256–265 | [DOI](https://doi.org/10.1016/j.neuroimage.2018.11.004); [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC6338498/) | Methodology review | Abstract and publication information: rationale for control selection and the scope of different designs; no single best sham feedback is prescribed on this basis. |
 | (Sulzer et al., 2013, NeuroImage) | J. Sulzer et al. Real-time fMRI neurofeedback: progress and challenges | NeuroImage 76:386–399 | [DOI](https://doi.org/10.1016/j.neuroimage.2013.03.033); [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC4878436/) | Professional review | Excerpts from sections on feedback presentation, instructions, and hemodynamic delay were obtained; not proof of a specific clinical effect. |
-| (Zoefel et al., 2011, NeuroImage) | Benedikt Zoefel, René J. Huster & Christoph S. Herrmann. [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback\|Neurofeedback]] training of the upper alpha frequency band in EEG improves cognitive performance | NeuroImage 54:1427–1431 | [DOI](https://doi.org/10.1016/j.neuroimage.2010.08.078) | Original human study | Abstract: individualized upper alpha, five training sessions, mental rotation, and a no-feedback control; the complete protocol was not verified. |
+| (Zoefel et al., 2011, NeuroImage) | Benedikt Zoefel, René J. Huster & Christoph S. Herrmann. Neurofeedback training of the upper alpha frequency band in EEG improves cognitive performance | NeuroImage 54:1427–1431 | [DOI](https://doi.org/10.1016/j.neuroimage.2010.08.078) | Original human study | Abstract: individualized upper alpha, five training sessions, mental rotation, and a no-feedback control; the complete protocol was not verified. |
 | (Belinskaia et al., 2020, J Neural Eng) | Anastasiia Belinskaia, Nikolai Smetanin, Mikhail Lebedev & Alexei Ossadtchi. Short-delay neurofeedback facilitates training of the parietal alpha rhythm | J Neural Eng 17:066012 | [DOI](https://doi.org/10.1088/1741-2552/abc8d7) | Original human study | Abstract: additional-delay manipulation, training blocks, and alpha changes; no unified latency threshold is provided. |
 | (Pichiorri et al., 2015, Ann Neurol) | Floriana Pichiorri et al. Brain-computer interface boosts motor imagery practice during stroke recovery | Ann Neurol 77:851–865 | [DOI](https://doi.org/10.1002/ana.24390) | Randomized controlled pilot trial | Formal abstract: subacute stroke, motor imagery, FMA, and neural changes; a small-sample add-on rehabilitation protocol. |
 | (Mihara et al., 2013, Stroke) | Masahito Mihara et al. Near-infrared spectroscopy-mediated neurofeedback enhances efficacy of motor imagery-based training in poststroke victims: a pilot study | Stroke 44:1091–1098 | [DOI](https://doi.org/10.1161/STROKEAHA.111.674507) | Randomized controlled pilot trial | Abstract: real/sham feedback, six motor-imagery sessions, functional and hemodynamic outcomes; not extrapolated to all patients. |
-| (Young et al., 2017, Am J Psychiatry) | Kymberly D. Young et al. Randomized Clinical Trial of Real-Time fMRI [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Amygdala\|Amygdala]] [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback\|Neurofeedback]] for Major Depressive Disorder: Effects on Symptoms and Autobiographical Memory Recall | Am J Psychiatry 174:748–755 | [DOI](https://doi.org/10.1176/appi.ajp.2017.16060637); [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC5538952/) | Randomized controlled clinical study | Abstract: amygdala versus parietal feedback control, sample, and clinical outcomes; not all methods and long-term outcomes were confirmed. |
-| ([[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback\|Neurofeedback]] Collaborative Group, 2021, J Am Acad Child Adolesc Psychiatry) | [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback\|Neurofeedback]] Collaborative Group (L. Eugene Arnold et al.). Double-Blind Placebo-Controlled Randomized Clinical Trial of [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback\|Neurofeedback]] for Attention-Deficit/Hyperactivity Disorder With 13-Month Follow-up | J Am Acad Child Adolesc Psychiatry 60:841–855 | [DOI](https://doi.org/10.1016/j.jaac.2020.07.906); [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC7904968/) | Double-blind randomized clinical trial | Abstract, Treatment Strategy and Dose, and Results: separation of TBR change and primary symptom outcomes; limited to the population and protocol used. |
-| (Westwood et al., 2025, JAMA Psychiatry) | Samuel J. Westwood et al. [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback\|Neurofeedback]] for Attention-Deficit/Hyperactivity Disorder: A [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Systematic Review\|Systematic Review]] and [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Meta-Analysis\|Meta-Analysis]] | JAMA Psychiatry 82:118–129 | [DOI](https://doi.org/10.1001/jamapsychiatry.2024.3702); [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC11800020/) | Systematic review and meta-analysis | Abstract and main conclusions: probably blinded symptom assessment, standard protocols, and processing speed; specific to ADHD efficacy and does not reject other paradigms. |
+| (Young et al., 2017, Am J Psychiatry) | Kymberly D. Young et al. Randomized Clinical Trial of Real-Time fMRI Amygdala Neurofeedback for Major Depressive Disorder: Effects on Symptoms and Autobiographical Memory Recall | Am J Psychiatry 174:748–755 | [DOI](https://doi.org/10.1176/appi.ajp.2017.16060637); [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC5538952/) | Randomized controlled clinical study | Abstract: amygdala versus parietal feedback control, sample, and clinical outcomes; not all methods and long-term outcomes were confirmed. |
+| (Neurofeedback Collaborative Group, 2021, J Am Acad Child Adolesc Psychiatry) | Neurofeedback Collaborative Group (L. Eugene Arnold et al.). Double-Blind Placebo-Controlled Randomized Clinical Trial of Neurofeedback for Attention-Deficit/Hyperactivity Disorder With 13-Month Follow-up | J Am Acad Child Adolesc Psychiatry 60:841–855 | [DOI](https://doi.org/10.1016/j.jaac.2020.07.906); [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC7904968/) | Double-blind randomized clinical trial | Abstract, Treatment Strategy and Dose, and Results: separation of TBR change and primary symptom outcomes; limited to the population and protocol used. |
+| (Westwood et al., 2025, JAMA Psychiatry) | Samuel J. Westwood et al. Neurofeedback for Attention-Deficit/Hyperactivity Disorder: A Systematic Review and Meta-Analysis | JAMA Psychiatry 82:118–129 | [DOI](https://doi.org/10.1001/jamapsychiatry.2024.3702); [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC11800020/) | Systematic review and meta-analysis | Abstract and main conclusions: probably blinded symptom assessment, standard protocols, and processing speed; specific to ADHD efficacy and does not reject other paradigms. |

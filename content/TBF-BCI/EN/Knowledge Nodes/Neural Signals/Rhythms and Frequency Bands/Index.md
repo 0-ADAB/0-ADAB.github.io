@@ -13,11 +13,11 @@ This group is organized around neural rhythms and frequency-band-related signals
 
 ## Core Knowledge Content
 
-> This section's reading scope is drafted from the completed node list (F/G02, 2 items); the links point to nodes that actually exist and do not imply that the node bodies have been reviewed.
+> The reading scope of this section is drafted on the basis of the completed node list (F/G02, 2 items); the node bodies and actual file names have not yet been checked, and no wikilinks are created for the entries for now.
 
-- **[[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Rhythms and Frequency Bands/G-009 Neural Oscillation Frequency Bands (Delta, Theta, Alpha, Mu, Beta, Gamma, High Gamma)|Neural oscillation frequency bands (δ/θ/α/μ/β/γ/high γ)]]**: Introduces the neural oscillation frequency bands δ, θ, α, μ, β, γ, and high γ and related themes of signal representation.
-- **[[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Rhythms and Frequency Bands/Event-Related Desynchronization and Synchronization (ERD and ERS)|Event-related desynchronization and synchronization (ERD and ERS)]]**: Introduces event-related changes in rhythmic activity through event-related desynchronization (ERD) and event-related synchronization (ERS).
+- **Neural oscillation frequency bands (δ/θ/α/μ/β/γ/high γ)**: An introduction to neural oscillation frequency bands such as δ, θ, α, μ, β, γ, and high γ, together with themes of signal representation associated with them.
+- **Event-related desynchronization and synchronization (ERD and ERS)**: An introduction to event-related changes in rhythmic activity through event-related desynchronization (ERD) and event-related synchronization (ERS).
 
 ## Knowledge Connections
 
-The two nodes respectively organize knowledge of the frequency-band representation of neural oscillations and of event-related rhythmic changes. They can be read together to distinguish frequency bands as such from signal changes related to specific events.
+The two nodes respectively organize knowledge on the frequency-band representation of neural oscillations and on event-related rhythmic changes. They can be read together in order to distinguish frequency bands as such from signal changes related to specific events.

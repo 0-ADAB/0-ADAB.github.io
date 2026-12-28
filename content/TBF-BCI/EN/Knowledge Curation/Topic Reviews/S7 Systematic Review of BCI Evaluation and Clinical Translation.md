@@ -11,8 +11,8 @@ agent: GPT-6.2
 # S7 Systematic Review of BCI Evaluation and Clinical Translation
 
 > **Topic introduction:** As the evaluation entry point of the S1–S7 systematic layered reviews, this topic is intended to help readers move beyond the technical performance of neural signals, models, and devices to understand the distinctions among actual tasks, user experience, functional benefit, clinical studies, and translation evidence.
->
-> **Evidence boundary:** This is a deepened structural review draft. The master blueprint provides candidate metrics, research methods, and clinical questions; reviewed Foundation text, original studies, and applicable evidence-admission rules have not yet been obtained. This note provides no verified clinical efficacy, safety, regulatory approval status, or universal evaluation thresholds.
+
+The master blueprint provides candidate metrics, research methods, and clinical questions; reviewed Foundation text, original studies, and applicable evidence-admission rules have not yet been obtained. This note provides no verified clinical efficacy, safety, regulatory approval status, or universal evaluation thresholds.
 
 ## Topic Scope and Reading Objectives
 
@@ -82,7 +82,7 @@ The formal text should retain metrics for model output and actual task results s
 
 ### 4. Online Timing, Reliability, and Training Burden
 
-C-106 End-to-End Latency and Jitter, C-107 System Uptime and Failure Rate, and C-127 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/Calibration Time and Training Burden|Calibration Time and Training Burden]] are candidate cores.
+C-106 End-to-End Latency and Jitter, C-107 System Uptime and Failure Rate, and C-127 Calibration Time and Training Burden are candidate cores.
 
 Verify the start and end points of latency measurement, actual operating status, data or command update frequency, anomalies and interruptions, system uptime, and definition of failure. Distinguish actual operation time, device setup time, model calibration time, and user practice time.
 
@@ -108,12 +108,12 @@ Concepts in F/C06 such as hypothesis testing, effect size, confidence intervals,
 
 ### 6. Benchmark Data, Tools, and Reproducible Evaluation
 
-M-144 Selection and Evaluation Protocols for Public BCI Datasets, M-145 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/MOABB Benchmark Evaluation|MOABB Benchmark Evaluation]], and M-146 Neural Data and Code [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] Workflow are central, covering the five specific data-use protocols in the blueprint.
+M-144 Selection and Evaluation Protocols for Public BCI Datasets, M-145 MOABB Benchmark Evaluation, and M-146 Neural Data and Code Reproducibility Workflow are central, covering the five specific data-use protocols in the blueprint.
 
 | Candidate dataset or protocol | Content to be verified |
 | --- | --- |
 | M-158 BCI Competition IV | Specific dataset, tasks, splits, and evaluation protocol |
-| M-159 PhysioNet EEG Motor Movement and [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Imagery\|Motor Imagery]] | Subjects, tasks, recording configuration, and data-use method |
+| M-159 PhysioNet EEG Motor Movement and Motor Imagery | Subjects, tasks, recording configuration, and data-use method |
 | M-160 SSVEP Benchmark | Stimuli and labels, sessions, and evaluation conditions |
 | M-161 Public P300 spelling datasets | Dataset identity, tasks, and spelling evaluation criteria |
 | M-162 Public neural speech and motor decoding data | Study source, data modality, tasks, and access conditions |
@@ -124,7 +124,7 @@ Detailed introductions to specific platforms, datasets, and reproducibility tool
 
 ### 7. Actual Tasks and User Evaluation
 
-C-110 Usability and User Experience, M-152 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/System Usability Scale (SUS) and User Interviews|System Usability Scale (SUS) and User Interviews]], and M-155 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/Medical Device Usability Engineering and Human Factors Validation|Medical Device Usability Engineering and Human Factors Validation]] are planned as core.
+C-110 Usability and User Experience, M-152 System Usability Scale (SUS) and User Interviews, and M-155 Medical Device Usability Engineering and Human Factors Validation are planned as core.
 
 Formal instances should distinguish operations completed independently by the user, tasks completed with assistance from researchers or caregivers, portions handled by system automation, and failures or abandonment. Record the test environment, auxiliary conditions, operation time, error recovery, user experience, and corresponding evaluation methods.
 
@@ -134,7 +134,7 @@ For questionnaires and interviews, retain the instrument, applicable population,
 
 Building on R-07, organize clinical research background from the eleven candidate concepts of F/C08. Different diseases, functional states, and usage goals should be described separately; study populations listed in the blueprint must not be treated as confirmed indications.
 
-C-092 Assistive and Alternative Communication, C-093 Functional Substitution and Functional Restoration, C-094 Activity and Participation, and C-095 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Clinical and Rehabilitation Foundations/Neurorehabilitation and Task-Specific Training|Neurorehabilitation and Task-Specific Training]] are planned as cores, verifying separately function under system assistance, function after training ends, and real-life activity or participation.
+C-092 Assistive and Alternative Communication, C-093 Functional Substitution and Functional Restoration, C-094 Activity and Participation, and C-095 Neurorehabilitation and Task-Specific Training are planned as cores, verifying separately function under system assistance, function after training ends, and real-life activity or participation.
 
 Q-035, Q-036, Q-037, and Q-038 are clinical questions to be integrated in this section. The formal text must verify whether the study evaluated independent use, training transfer, functional change, individual needs, and other assistive options; task success in a study must not be equated with natural functional recovery.
 
@@ -154,7 +154,7 @@ The formal text does not presuppose that a scale applies to all populations, nor
 
 ### 10. Clinical Study Design and Evidence Levels
 
-M-147 Randomized Controlled Trials and Sham Stimulation Controls, M-148 Single-Case and Crossover Designs, M-163 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/Multicenter Clinical Trial Design|Multicenter Clinical Trial Design]], and C-111 Research Evidence Levels and Bias are planned as cores.
+M-147 Randomized Controlled Trials and Sham Stimulation Controls, M-148 Single-Case and Crossover Designs, M-163 Multicenter Clinical Trial Design, and C-111 Research Evidence Levels and Bias are planned as cores.
 
 For each study, retain research objective, population and inclusion conditions, sample size, intervention and control, allocation, measurement time points, co-interventions, withdrawal or missing information, and limitations actually reported.
 
@@ -164,7 +164,7 @@ Q-039 "How do sample size and study design limit evidence extrapolation?" should
 
 ### 11. Adverse Events, Risk–Benefit, and Translation Requirements
 
-M-153 Adverse Event and Risk–Benefit Assessment is central, supplemented by M-155 Human Factors Validation, M-164 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/Medical Device Cybersecurity Threat Modeling|Medical Device Cybersecurity Threat Modeling]], and F/C10 Ethics and Translation Concepts.
+M-153 Adverse Event and Risk–Benefit Assessment is central, supplemented by M-155 Human Factors Validation, M-164 Medical Device Cybersecurity Threat Modeling, and F/C10 Ethics and Translation Concepts.
 
 Distinguish adverse events recorded in studies, system failures, device-related risks, user burden, and clinical benefit. For each risk item, retain study population, event definition, observation scope, follow-up duration, and attribution and limitations provided by the source.
 
@@ -210,8 +210,8 @@ Specific metric definitions, formulas, original studies, clinical results, and l
 | F/C10 Ethics and Translation Concepts (supplementary candidate) | Verified against main Foundation scope listed in N/S7 |
 | F/C06, F/M11 (supplementary candidates) | Statistical inference, real-time testing, safety, and system traceability background |
 
-Formal text and review records for the above dependencies have not been obtained. Further reading directions: R-07, R-15, R-21, R-26, R-32, R-33, R-35; D-18, D-19, D-20; P-09. Candidate navigation entries N/S7, N/E01, N/E02, and N/E05.
+Formal text and review records for the above dependencies have not been obtained. Further reading directions: R-07, R-15, R-21, R-26, R-32, R-33, R-35; D-18, D-19, D-20; P-09. Candidate navigation entries N/S7, N/E01, N/E02, and N/E05 are to be connected after review.
 
-## 关键文献与资料
+## References
 
 Editorial basis: R-14, N/S7, and related candidate nodes of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; _BCI Knowledge Curation Construction Agent Prompt v1.0_. The above materials do not constitute scientific, clinical, or regulatory evidence. Reviewed Foundation text and original materials have not been obtained, so no scientific citations or reference table are established.

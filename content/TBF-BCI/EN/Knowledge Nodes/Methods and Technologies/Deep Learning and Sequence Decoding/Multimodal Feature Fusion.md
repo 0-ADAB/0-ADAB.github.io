@@ -1,14 +1,12 @@
 ---
 publish: true
-type: method
+aliases:
+  - Multimodal feature fusion
+  - Feature-level multimodal fusion
+  - Multimodal feature-level fusion
 title: Multimodal Feature Fusion
 description: Jointly modeling features or latent representations from different observation modalities to exploit complementary information and improve prediction in brain-computer interface tasks.
-aliases:
-- Multimodal feature fusion
-- Feature-level multimodal fusion
-- Multimodal feature-level fusion
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-19T06:26:15.028Z
 ---
 
 # Multimodal Feature Fusion
@@ -17,7 +15,7 @@ agent: GPT-6.2
 
 ## Quick Understanding
 
-[[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography|Electroencephalography]] (EEG) records scalp potential changes, while functional near-infrared spectroscopy (fNIRS) reflects optical measurements related to hemoglobin concentration changes. The two observations differ in temporal characteristics and error sources. A hybrid brain-computer interface can first extract features from both and then feed them into the same classifier to estimate the user's task state. For example, EEG and blood-oxygenation-related features from the same trial can be combined into a joint feature vector to distinguish left- from right-hand movement. Whether fusion outperforms single modalities must be verified under the same data splits, task, and time budget (Li et al., 2017, Front Hum Neurosci; Chiarelli et al., 2018, J Neural Eng).
+Electroencephalography (EEG) records scalp potential changes, while functional near-infrared spectroscopy (fNIRS) reflects optical measurements related to hemoglobin concentration changes. The two observations differ in temporal characteristics and error sources. A hybrid brain-computer interface can first extract features from both and then feed them into the same classifier to estimate the user's task state. For example, EEG and blood-oxygenation-related features from the same trial can be combined into a joint feature vector to distinguish left- from right-hand movement. Whether fusion outperforms single modalities must be verified under the same data splits, task, and time budget (Li et al., 2017, Front Hum Neurosci; Chiarelli et al., 2018, J Neural Eng).
 
 ## Method Objectives and Applicability Conditions
 
@@ -398,9 +396,9 @@ This study provides an instance of feature fusion different from EEG–fNIRS, bu
 
 (Baltrušaitis et al., 2019, IEEE TPAMI; Zhao et al., 2024, ACM Comput Surv; Fazli et al., 2012, NeuroImage; Shin et al., 2017, IEEE TNSRE)
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors / institution, year and title | Journal / publication information | DOI / stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Baltrušaitis et al., 2019, IEEE TPAMI) | Tadas Baltrušaitis, Chaitanya Ahuja & Louis-Philippe Morency. Multimodal Machine Learning: A Survey and Taxonomy | IEEE Trans Pattern Anal Mach Intell 41:423–443 | [DOI](https://doi.org/10.1109/TPAMI.2018.2798607); [author manuscript](https://arxiv.org/abs/1705.09406) | Academic survey | Abstract and taxonomy support fusion, alignment, complementarity and redundancy; not BCI clinical validation. |
 | (Zhao et al., 2024, ACM Comput Surv) | Fei Zhao, Chengcui Zhang & Baocheng Geng. Deep Multimodal Data Fusion | ACM Comput Surv 56(9):216 | [DOI](https://doi.org/10.1145/3649447) | Academic survey | Abstract and §§1–3 support fusion levels, interaction operators and cross-modal attention; not BCI-specific efficacy evidence. |

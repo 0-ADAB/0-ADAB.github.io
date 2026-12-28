@@ -12,7 +12,7 @@ agent: GPT-6.2
 
 > **Topic guide:** This topic proposes to start from users' cognitive states and organize knowledge related to practice, learning, neuroplasticity, and feedback, helping readers distinguish changes in the person, changes in the model, and changes in task performance during brain–computer interaction.
 
-> **Evidence boundary:** This note is a structural review draft. The Master Blueprint provides candidate knowledge objects and editorial boundaries; reviewed Foundation text and original scientific evidence have not yet been obtained. The content below is an explanatory framework proposed for construction, not a verified conclusion about mechanisms or effects.
+The Master Blueprint provides candidate knowledge objects and editorial boundaries; reviewed Foundation text and original scientific evidence have not yet been obtained. The content below is an explanatory framework proposed for construction, not a verified conclusion about mechanisms or effects.
 
 ## Topic Scope and Reading Goals
 
@@ -100,6 +100,6 @@ The following dependencies come from the Master Blueprint and belong to candidat
 
 Further reading directions: R-03 neural representational foundations of movement, speech, and sensation; R-13 S6 review of closed-loop feedback, learning, and adaptation; R-29 passive BCI, cognitive-state monitoring, and consciousness assessment; D-14 comparison of individual calibration, transfer learning, and online adaptation. Formal wikilinks will be established after the review status of the nodes and curation notes has been verified.
 
-## 关键文献与资料
+## References
 
 Editorial basis: R-04 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_, the _Three-Stage Knowledge Organization Principles v1.0_, the _Topic Review Template v0.1_, and the _Knowledge Curation Agent Prompt v1.0_. The documents above are used to determine scope and production specifications, not as scientific evidence. At present no verifiable original scientific sources have been obtained, so scientific citations and a reference list are not generated for now.

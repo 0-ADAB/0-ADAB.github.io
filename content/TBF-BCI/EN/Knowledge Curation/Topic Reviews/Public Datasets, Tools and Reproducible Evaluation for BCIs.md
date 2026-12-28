@@ -11,8 +11,8 @@ agent: GPT-6.2
 # Public Datasets, Tools and Reproducible Evaluation for BCIs
 
 > **Topic introduction:** Intended for readers who wish to read, verify, or conduct BCI data research, this topic starts from dataset identity and tasks and organizes the relations among data acquisition, licensing, data structure, processing tools, evaluation protocols, and research reproducibility. The focus is to make every model result traceable to an explicit data version, configuration, and evaluation condition.
->
-> **Evidence boundary:** This is a deepened structural review draft organized around named resources and candidate methods listed in the master blueprint. Reviewed Foundation main text, original dataset descriptions, software documentation, or license texts have not yet been obtained, so no claim is made that current download entrances, licenses, versions, sample sizes, or specific evaluation protocols of any resource have been verified.
+
+Reviewed Foundation main text, original dataset descriptions, software documentation, or license texts have not yet been obtained, so no claim is made that current download entrances, licenses, versions, sample sizes, or specific evaluation protocols of any resource have been verified.
 
 ## Topic Scope and Reading Objectives
 
@@ -38,7 +38,7 @@ This order is a research-reading framework, not a prescribed workflow of a speci
 
 ### 1. Selecting Data Resources from a Research Question
 
-Based on M-144 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/Public BCI Dataset Selection and Evaluation Protocols|Public BCI Dataset Selection and Evaluation Protocols]], first determine what the study aims to evaluate: discrete classification, continuous estimation, stimulus selection, asynchronous detection, neural sequence decoding, or another specific task.
+Based on M-144 Public BCI Dataset Selection and Evaluation Protocols, first determine what the study aims to evaluate: discrete classification, continuous estimation, stimulus selection, asynchronous detection, neural sequence decoding, or another specific task.
 
 Formal articles need to explain the recorded objects, participants, sessions, experimental tasks, labels, and evaluation uses actually provided by a resource. Training and testing conditions should match the stated claim; the presence of brain signals in a dataset does not establish suitability for all BCI research.
 
@@ -51,7 +51,7 @@ Five resource entries from F/M12 of the master blueprint are retained below. The
 | Candidate node and resource | Task scope to be organized | Version and license status |
 | --- | --- | --- |
 | M-158 BCI Competition IV Dataset Usage and Validation Protocols | Verify tasks and evaluation settings per actual sub-dataset | Original description not obtained |
-| M-159 PhysioNet EEG Motor and [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Imagery\|Motor Imagery]] Dataset Usage Protocols | Verify motor and motor-imagery tasks from original materials | Original description not obtained |
+| M-159 PhysioNet EEG Motor and Motor Imagery Dataset Usage Protocols | Verify motor and motor-imagery tasks from original materials | Original description not obtained |
 | M-160 SSVEP Benchmark Dataset Usage Protocols | Verify visual stimuli, targets, and evaluation protocols | Original description not obtained |
 | M-161 P300 Speller Public Dataset Usage Protocols | Verify spelling tasks, events, and output evaluation | Specific dataset identity not yet determined |
 | M-162 Public Data Usage Protocols for Neural Speech and Motor Decoding | Verify specific data source of the speech or motor study | Specific dataset identity not yet determined |
@@ -84,13 +84,13 @@ The seven methods of F/M03 are planned to form the basis of data traceability.
 
 | Candidate node | Role in reproducibility reading |
 | --- | --- |
-| M-030 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Data Acquisition Protocols and Synchronization/Event Triggering and Timestamp Synchronization\|Event Triggering and Timestamp Synchronization]] | Actual temporal relation between recorded events and data |
-| M-031 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Data Acquisition Protocols and Synchronization/Multimodal Data Synchronization\|Multimodal Data Synchronization]] | Multiple data streams and alignment conditions |
+| M-030 Event Triggering and Timestamp Synchronization | Actual temporal relation between recorded events and data |
+| M-031 Multimodal Data Synchronization | Multiple data streams and alignment conditions |
 | M-032 Trial Segmentation and Event Annotation | Definitions and handling of trials and events |
 | M-033 Signal Quality Check and Bad-Channel Detection | Quality criteria and anomaly records |
 | M-034 BIDS Neural Data Organization Standard and Application | Specific standard and data-organization method |
 | M-035 Real-Time Data Stream Interface (LSL) | Real-time interface, clocks, and recording workflow |
-| M-036 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Data Acquisition Protocols and Synchronization/Training Label Acquisition and Alignment\|Training Label Acquisition and Alignment]] | Label sources and training targets |
+| M-036 Training Label Acquisition and Alignment | Label sources and training targets |
 
 Explain separately the uses of BIDS and LSL in real studies; a file-organization standard and a real-time data-transmission interface are not the same class of tool. Verify actual standard or software versions, applicable modalities, and concrete data fields.
 
@@ -102,14 +102,14 @@ The following are eight candidate objects of F/Y02. They provide initial reading
 
 | Candidate object | Research responsibility to be verified |
 | --- | --- |
-| Y-008 [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Non-invasive and Software Platforms/Graz Motor Imagery BCI Research System\|Graz Motor Imagery BCI Research System]] | Specific tasks, research configuration, and related data sources |
-| Y-009 [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Non-invasive and Software Platforms/Wadsworth BCI Research System\|Wadsworth BCI Research System]] | Research paradigms, implementation, and validation materials |
-| Y-010 [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Non-invasive and Software Platforms/BCI2000\|BCI2000]] | Actual system framework, modules, and versions |
-| Y-011 [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Non-invasive and Software Platforms/OpenViBE\|OpenViBE]] | Actual system workflow and module configuration |
-| Y-012 [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Non-invasive and Software Platforms/OpenBCI Acquisition Platform\|OpenBCI Acquisition Platform]] | Specific hardware, recordings, and data interfaces |
+| Y-008 Graz Motor Imagery BCI Research System | Specific tasks, research configuration, and related data sources |
+| Y-009 Wadsworth BCI Research System | Research paradigms, implementation, and validation materials |
+| Y-010 BCI2000 | Actual system framework, modules, and versions |
+| Y-011 OpenViBE | Actual system workflow and module configuration |
+| Y-012 OpenBCI Acquisition Platform | Specific hardware, recordings, and data interfaces |
 | Y-013 g.tec intendiX Speller | Specific application system, tasks, and evaluation |
-| Y-014 [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Non-invasive and Software Platforms/BrainFlow Neural Data Interface\|BrainFlow Neural Data Interface]] | Device access, data interfaces, and software versions |
-| Y-015 [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Non-invasive and Software Platforms/MNE-Python Neural Signal Analysis Platform\|MNE-Python Neural Signal Analysis Platform]] | Data organization, analysis methods, and reproducible configuration |
+| Y-014 BrainFlow Neural Data Interface | Device access, data interfaces, and software versions |
+| Y-015 MNE-Python Neural Signal Analysis Platform | Data organization, analysis methods, and reproducible configuration |
 
 Formal articles should distinguish research systems, named application products, acquisition hardware platforms, system frameworks, and analysis tools; they are not software products at the same level and must not be compared directly as such.
 
@@ -117,7 +117,7 @@ In specific instances, determine which step the software performed, its inputs a
 
 ### 6. MOABB and Benchmark Evaluation
 
-With M-145 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/MOABB Benchmark Evaluation|MOABB Benchmark Evaluation]] as the core, organize the named evaluation framework and its conditions of use in actual studies.
+With M-145 MOABB Benchmark Evaluation as the core, organize the named evaluation framework and its conditions of use in actual studies.
 
 Formal main text needs to verify the specific framework version, actually supported datasets and tasks, preprocessing configuration, evaluation method, splitting strategy, model interfaces, and result statistics. Using the same evaluation framework alone does not establish that results from different studies are directly comparable.
 
@@ -178,9 +178,9 @@ What scientific claims offline results on public datasets can support must be ex
 
 ### 11. Reproducibility Materials and Software Environment
 
-M-146 Neural Data and Code [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] Workflow and M-131 Software Version and Model Traceability are the core for the following candidate record structure.
+M-146 Neural Data and Code Reproducibility Workflow and M-131 Software Version and Model Traceability are the core for the following candidate record structure.
 
-| [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility\|Reproducibility]] object | Actual information to be verified or preserved |
+| Reproducibility object | Actual information to be verified or preserved |
 | --- | --- |
 | Data | Identifier, version, actual sample list, and access restrictions |
 | Processing | Methods, order, parameters, fitting scope, and exclusion conditions |
@@ -196,7 +196,7 @@ Distinguish availability of data or code, ability to execute, obtaining identica
 
 ### 12. Data Governance, Privacy, and Reuse
 
-C-112 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Informed Consent and Decision-Making Capacity|Informed Consent and Decision-Making Capacity]], C-113 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Neural Data Privacy and Mental Privacy|Neural Data Privacy and Mental Privacy]], C-115 Equity and Accessibility in F/C10, and M-130 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Neural Data Encryption and Access Control|Neural Data Encryption and Access Control]] are supplemented.
+C-112 Informed Consent and Decision-Making Capacity, C-113 Neural Data Privacy and Mental Privacy, C-115 Equity and Accessibility in F/C10, and M-130 Neural Data Encryption and Access Control are supplemented.
 
 For clinical or human-subject research data, verify actual consent scope, open or restricted access conditions, data de-identification, and research-reuse requirements. Sharing of derived features, model weights, and results must also be explained according to actual licenses and governance materials.
 
@@ -225,8 +225,8 @@ Specific resource identities, access entrances, versions, licenses, sample and t
 | F/M02, F/M04 to F/M08 (supplementary candidates) | Specific tasks, processing, models, and adaptation |
 | F/C10, F/M11 (supplementary candidates) | Data governance, M-130, M-131, and traceability background |
 
-The above are candidate dependencies; actual main text and review records are not yet available. Further reading directions: R-05, R-10, R-11, R-14, R-16, R-20, R-32, R-33; D-09, D-10, D-11, D-14; P-04, P-11. Candidate navigation entries N/E01 and N/T07.
+The above are candidate dependencies; actual main text and review records are not yet available. Further reading directions: R-05, R-10, R-11, R-14, R-16, R-20, R-32, R-33; D-09, D-10, D-11, D-14; P-04, P-11. Candidate navigation entries N/E01, N/T07 are to be connected after review.
 
-## 关键文献与资料
+## References
 
 Editorial basis: R-21 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_ and corresponding candidate nodes; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; _BCI Knowledge Curation Construction Agent Prompt v1.0_. Original dataset papers, official data descriptions, license texts, software documentation, and reviewed Foundation main text have not been obtained, so no fabricated scientific citations, resource links, or reference table are generated.

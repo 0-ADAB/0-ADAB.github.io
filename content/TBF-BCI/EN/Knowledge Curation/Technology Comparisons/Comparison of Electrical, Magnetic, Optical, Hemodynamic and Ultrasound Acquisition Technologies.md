@@ -2,7 +2,7 @@
 publish: true
 type: technical_comparison
 title: "Comparison of Electrical, Magnetic, Optical, Hemodynamic and Ultrasound Acquisition Technologies"
-description: "Organizes a comparison of multiple brain-signal acquisition technologies around the measured physical quantity, neural activity representation, acquisition conditions, spatiotemporal scales, and task constraints; currently a structural review draft awaiting supporting foundation knowledge and evidence."
+description: "Organizes a comparison of multiple brain-signal acquisition technologies around the measured physical quantity, neural activity representation, acquisition conditions, spatiotemporal scales, and task constraints"
 aliases: []
 review_status: draft
 agent: GPT-6.2
@@ -12,7 +12,6 @@ agent: GPT-6.2
 
 > **Comparison objective:** On the basis of a clear specification of the physical quantities measured by each technology, the grounds linking them to neural activity, and actual task conditions, to understand the observational information that different acquisition technologies can provide and their limitations.
 >
-> [!warning] Draft status
 > This draft is organized according to D-02 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_ and the technical comparison template. Foundation node text, human review records, and original scientific evidence have not yet been obtained, so specific measurement principles, spatiotemporal resolution values, or technology performance conclusions are not provided for now.
 
 ## Comparison Scope and Objects
@@ -104,11 +103,11 @@ Candidate foundation dependencies designated by Master Blueprint D-02:
 - F/M01: Brain-signal acquisition and localization.
 - F/H03: Non-electrophysiological sensors.
 
-Related navigation topics are N/T02, N/T03, and N/S1; related curation candidates include D-05 [[TBF-BCI/EN/Knowledge Curation/Technology Comparisons/Comparison of SUA, MUA, LFP, ECoG and EEG Signals|Comparison of SUA, MUA, LFP, ECoG and EEG Signals]] and R-06 Physical Measurement and Material Foundations of Brain–Computer Interfaces.
+Related navigation topics are N/T02, N/T03, and N/S1; related curation candidates include D-05 Comparison of SUA, MUA, LFP, ECoG and EEG Signals and R-06 Physical Measurement and Material Foundations of Brain–Computer Interfaces.
 
 Actual file names and review status have not been verified; the above is only a candidate sourcing and reading scope, and no formal wikilinks are established.
 
-## 关键文献与资料
+## References
 
 This round has not yet obtained scientific sources supporting the measurement principles, performance, or task conclusions of the various technologies, so no table of scientific references is listed for now.
 

@@ -1,16 +1,17 @@
 ---
 publish: true
-type: concept
-title: "Thalamic and Basal Ganglia Motor Loops"
-description: "A subcortical loop formed by the striatum, globus pallidus, subthalamic nucleus, substantia nigra, and thalamic motor nuclei that gates thalamocortical output through the direct, indirect, and hyperdirect pathways; it is the neural basis of beta oscillations and adaptive stimulation in Parkinson's disease."
-aliases: ["basal ganglia-thalamo-cortical motor loop", "cortico-basal ganglia-thalamo-cortical circuit", "BG-thalamocortical loop"]
-review_status: needs_review
-agent: DeepSeek-V4.1-Flash
+aliases:
+  - basal ganglia-thalamo-cortical motor loop
+  - cortico-basal ganglia-thalamo-cortical circuit
+  - BG-thalamocortical loop
+title: Thalamic and Basal Ganglia Motor Loops
+description: A subcortical loop formed by the striatum, globus pallidus, subthalamic nucleus, substantia nigra, and thalamic motor nuclei that gates thalamocortical output through the direct, indirect, and hyperdirect pathways; it is the neural basis of beta oscillations and adaptive stimulation in Parkinson's disease.
+created: 2026-12-18T17:48:29.010Z
 ---
 
 # Thalamic and Basal Ganglia Motor Loops
 
-> **One-sentence definition:** The thalamic and basal ganglia motor loop (basal ganglia–thalamo–cortical motor loop) is a closed pathway in which cortical motor areas project via the striatum, globus pallidus, subthalamic nucleus, and substantia nigra to thalamic motor nuclei, which then project back to the cortex. Its role is to select and modulate the gain of motor programs that have already been generated; it does not itself directly generate motor commands (Albin et al., 1989, Trends Neurosci; Mink, 1996, Prog Neurobiol).
+> **One-sentence definition:** The thalamic and basal ganglia motor loop (basal ganglia–thalamo–cortical motor loop) is a closed pathway in which cortical motor areas project via the striatum, globus pallidus, subthalamic nucleus, and substantia nigra to thalamic motor nuclei, which then project back to the cortex. Its role is to select and modulate the gain of motor programs that have already been generated; it does not itself directly generate motor commands (Albin et al., 1989, Trends Neurosci) (Mink, 1996, Prog Neurobiol).
 
 ## Quick Understanding
 
@@ -30,11 +31,11 @@ Neighboring concepts must be demarcated: [[TBF-BCI/EN/Knowledge Nodes/Concepts a
 
 | Structure | Main inputs | Main outputs and transmitters | Position in the loop |
 | --- | --- | --- | --- |
-| [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Striatum\|Striatum]] (caudate nucleus, putamen) | Cortex, intralaminar thalamic nuclei | Globus pallidus, substantia nigra ([[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA\|GABA]]) | Sole entry |
-| GPe | Striatal iSPNs ([[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA\|GABA]]) | STN, GPi ([[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA\|GABA]]) | Relay in the indirect pathway |
+| Striatum (caudate nucleus, putamen) | Cortex, intralaminar thalamic nuclei | Globus pallidus, substantia nigra (GABA) | Sole entry |
+| GPe | Striatal iSPNs (GABA) | STN, GPi (GABA) | Relay in the indirect pathway |
 | STN | Cortex, GPe | GPi, SNr (glutamate) | Sole excitatory relay nucleus |
-| GPi and SNr | [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Striatum\|Striatum]], STN, GPe | Thalamic VA/VL, brainstem ([[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA\|GABA]]) | Output nuclei, tonic inhibition |
-| SNc | [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Striatum\|Striatum]], brainstem | [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Striatum\|Striatum]] (dopamine) | Gain modulation |
+| GPi and SNr | Striatum, STN, GPe | Thalamic VA/VL, brainstem (GABA) | Output nuclei, tonic inhibition |
+| SNc | Striatum, brainstem | Striatum (dopamine) | Gain modulation |
 | VA and VL | GPi/SNr, cerebellar dentate nucleus | Cortical motor areas (glutamate) | Gate returning to cortex |
 | VPL | Spinal and brainstem somatosensory pathways | Primary somatosensory cortex | Sensory relay and write-in port |
 
@@ -76,15 +77,15 @@ Boundary level: the basal ganglia are not suitable as the primary recording site
 
 ## Key Studies and Evidence
 
-Foundational work drew on animal experiments and postmortem anatomy to propose the hypothesis of altered output-nucleus activity, attributing increases and decreases in movement to different subpopulations of striatal projection neurons (Albin et al., 1989, Trends Neurosci). At the cellular level, optogenetic labeling and electrophysiological typing confirmed the dSPN/iSPN dichotomy (Gerfen & Surmeier, 2011, Annu Rev Neurosci). At the anatomical level, trans-synaptic transport in macaques confirmed that GPi output returns via the thalamus to M1, the SMA, and the ventral premotor area in channel-like organization (Hoover & Strick, 1993, Science). Causal evidence comes from MPTP-treated monkeys: injecting a [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA|GABA]] agonist into the STN to inactivate it reversed akinesia, tremor, and rigidity while inducing dyskinesia, with effects depending on the injection site (Wichmann et al., 1994, J Neurophysiol).
+Foundational work drew on animal experiments and postmortem anatomy to propose the hypothesis of altered output-nucleus activity, attributing increases and decreases in movement to different subpopulations of striatal projection neurons (Albin et al., 1989, Trends Neurosci). At the cellular level, optogenetic labeling and electrophysiological typing confirmed the dSPN/iSPN dichotomy (Gerfen & Surmeier, 2011, Annu Rev Neurosci). At the anatomical level, trans-synaptic transport in macaques confirmed that GPi output returns via the thalamus to M1, the SMA, and the ventral premotor area in channel-like organization (Hoover & Strick, 1993, Science). Causal evidence comes from MPTP-treated monkeys: injecting a GABA agonist into the STN to inactivate it reversed akinesia, tremor, and rigidity while inducing dyskinesia, with effects depending on the injection site (Wichmann et al., 1994, J Neurophysiol).
 
 ## Applicability Limits and Uncertainties
 
 The pathway dichotomy is being revised. Calabresi et al. noted that both pathways are activated simultaneously during movement, and that striatal interneurons and the structural–functional intertwining of the two pathways are equally critical; the same MSN can facilitate or suppress movement depending on its synaptic plasticity state, and it is precisely this coordination that dopamine-dependent plasticity changes disrupt in PD (Calabresi et al., 2014, Nat Neurosci). Equating the direct pathway with facilitation and the indirect pathway with inhibition holds only under specific conditions and at the level of net-effect inference.
 
-The debate between inhibition models and gain models has not converged: the two can offer different interpretations of the same GPi recordings, and current data are insufficient to determine which is more fundamental (Mink, 1996, Prog Neurobiol; Turner & Desmurget, 2010, Curr Opin Neurobiol).
+The debate between inhibition models and gain models has not converged: the two can offer different interpretations of the same GPi recordings, and current data are insufficient to determine which is more fundamental (Mink, 1996, Prog Neurobiol) (Turner & Desmurget, 2010, Curr Opin Neurobiol).
 
-Pathological mechanisms and therapeutic effects are not interchangeable: beta is also present in the motor cortex of healthy people, and stimulation-induced beta suppression is only one of its many effects (Kühn et al., 2008, J Neurosci; Tinkhauser et al., 2017, Brain). The sources and integration of thalamic inhibition differ markedly between rodents and primates, so cross-species extrapolation requires caution (Halassa & Acsády, 2016, Trends Neurosci; Bosch-Bouju et al., 2013, Front Comput Neurosci). Human evidence comes from relatively small samples: aDBS involved only 8 patients, and VPL microstimulation evidence comes from anesthetized macaques with unoptimized parameters (Little et al., 2013, Ann Neurol; Francis et al., 2022, Front Neurosci).
+Pathological mechanisms and therapeutic effects are not interchangeable: beta is also present in the motor cortex of healthy people, and stimulation-induced beta suppression is only one of its many effects (Kühn et al., 2008, J Neurosci) (Tinkhauser et al., 2017, Brain). The sources and integration of thalamic inhibition differ markedly between rodents and primates, so cross-species extrapolation requires caution (Halassa & Acsády, 2016, Trends Neurosci) (Bosch-Bouju et al., 2013, Front Comput Neurosci). Human evidence comes from relatively small samples: aDBS involved only 8 patients, and VPL microstimulation evidence comes from anesthetized macaques with unoptimized parameters (Little et al., 2013, Ann Neurol) (Francis et al., 2022, Front Neurosci).
 
 ## Loop Structure and Motor Control (excerpted from Brain Science Forest)
 
@@ -94,7 +95,7 @@ The following "facilitation/inhibition" refers to **inference of net effects on 
 
 | Route | Simplified node order (main synaptic classes) | Textbook inference of net effect | Why it is not an absolute law |
 | --- | --- | --- | --- |
-| **Direct** | Cortex (glutamate) → striatal dSPN ([[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA\|GABA]]) → GPi/SNr ([[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA\|GABA]]) → thalamus (glutamate) → cortex | dSPNs inhibit the GPi/SNr, which can **disinhibit** some thalamic targets held under inhibition by these output nuclei | Output nuclei do not simultaneously inhibit all targets; dSPNs may have collaterals, and real movements involve multiple coordinated groups of activity |
+| **Direct** | Cortex (glutamate) → striatal dSPN (GABA) → GPi/SNr (GABA) → thalamus (glutamate) → cortex | dSPNs inhibit the GPi/SNr, which can **disinhibit** some thalamic targets held under inhibition by these output nuclei | Output nuclei do not simultaneously inhibit all targets; dSPNs may have collaterals, and real movements involve multiple coordinated groups of activity |
 | **Indirect** | Cortex → striatal iSPN → GPe → STN → GPi/SNr → thalamus/cortex | Under given connectivity and sign assumptions, may increase the inhibitory influence of the output nuclei | The GPe–STN network has recurrence, parallel projections, and cellular heterogeneity; specific movements should not be inferred from a linear sign chain |
 | **Hyperdirect** | Cortex → STN (glutamate) → GPi/SNr → thalamus/other output targets | Cortical signals can bypass the striatum and raise the activity of some output nuclei relatively quickly | It is associated with rapid stopping but may also participate in selection, conflict, and temporal competition; it is not a global emergency stop button |
 
@@ -116,12 +117,12 @@ The following "facilitation/inhibition" refers to **inference of net effects on 
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Primary Somatosensory Cortex|Primary Somatosensory Cortex]] — The main cortical target of the thalamic VPL.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Corticospinal Tract|Corticospinal Tract]] — Carries onward the motor commands after gating.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Neural Oscillations|Neural Oscillations]] — Beta and high gamma are core readouts of loop state.
-- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Learning|Motor Learning]] — [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/Dopamine|Dopamine]]-dependent plasticity is the basis of loop remodeling.
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Learning|Motor Learning]] — Dopamine-dependent plasticity is the basis of loop remodeling.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Arousal and Vigilance|Arousal and Vigilance]] — Global inhibition by the TRN alters thalamic output.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Open-Loop and Closed-Loop Brain-Computer Interface|Open-Loop and Closed-Loop Brain-Computer Interface]] — aDBS is a clinical example of the closed-loop idea.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Boundary Between Neuromodulation and Brain-Computer Interfaces|Boundary Between Neuromodulation and Brain-Computer Interfaces]] — The divide between symptom-monitoring stimulation and movement-substitution BCI.
 
-## 关键文献与资料
+## References
 
 | Section | In-text citation | Authors/institutions, year, and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

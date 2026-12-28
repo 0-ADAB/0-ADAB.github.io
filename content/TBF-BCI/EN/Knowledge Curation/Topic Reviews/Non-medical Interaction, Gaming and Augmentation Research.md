@@ -11,8 +11,8 @@ agent: GPT-6.2
 # Non-medical Interaction, Gaming and Augmentation Research
 
 > **Topic introduction:** Centered on actual non-medical interaction tasks, this topic organizes brain-controlled games, immersive experiences, adaptive interfaces, multi-user collaboration, and augmentation research. The emphasis is not on listing novel concepts, but on judging what role brain signals actually play in a system and whether real studies support claims of interaction value, improved experience, or enhanced ability.
->
-> **Evidence boundary:** This is an in-depth structural review draft. Candidate applications, control methods, and governance issues are organized according to the master blueprint; reviewed Foundation main text and original scientific evidence have not yet been obtained. Verified enhancement effects, product performance, market conditions, or legal conclusions are not provided below.
+
+Candidate applications, control methods, and governance issues are organized according to the master blueprint; reviewed Foundation main text and original scientific evidence have not yet been obtained. Verified enhancement effects, product performance, market conditions, or legal conclusions are not provided below.
 
 ## Topic Scope and Reading Objectives
 
@@ -208,8 +208,8 @@ The capability, performance, augmentation effects, commercial status, and long-t
 | F/C04, F/C09, F/C10 (supplementary candidates) | Cognition, evaluation, and governance |
 | F/M07, F/M08, F/M10, F/M12 (supplementary candidates) | Fusion, adaptation, feedback, and validation |
 
-All of the above are candidate dependencies awaiting verification. Subsequent reading directions: R-04, R-12, R-13, R-15, R-16, R-20, R-24, R-29, R-33; D-08, D-15, D-16; P-04, P-07, P-10, P-11, P-12. Candidate navigation entry N/A07.
+All of the above are candidate dependencies awaiting verification. Subsequent reading directions: R-04, R-12, R-13, R-15, R-16, R-20, R-24, R-29, R-33; D-08, D-15, D-16; P-04, P-07, P-10, P-11, P-12. Candidate navigation entry N/A07, to be connected after review.
 
-## 关键文献与资料
+## References
 
 Editorial basis: R-30 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; Knowledge Curation Agent Prompt v1.0. The above materials serve only to determine scope and production norms and do not constitute evidence of scientific effects, product capability, or legal basis. Reviewed Foundation main text and original materials are still lacking; no fabricated citations or reference table are generated.

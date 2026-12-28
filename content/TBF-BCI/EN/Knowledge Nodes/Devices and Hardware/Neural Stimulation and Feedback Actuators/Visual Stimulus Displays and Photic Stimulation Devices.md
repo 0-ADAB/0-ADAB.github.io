@@ -1,16 +1,14 @@
 ---
 publish: true
-type: hardware
-title: "Visual Stimulus Displays and Photic Stimulation Devices"
-description: "Display and photic-stimulation hardware for visual evoked potentials and brain–computer interfaces, covering display physics, photometry, timing calibration, optoelectronic synchronization, stimulation-coding interfaces, and photosensitivity risks."
 aliases:
-- Visual stimulus display
-- Visual stimulator
-- Photic stimulation device
-- 视觉诱发电位刺激器
-- 视觉刺激呈现设备
-review_status: needs_review
-agent: GPT-6.2
+  - Visual stimulus display
+  - Visual stimulator
+  - Photic stimulation device
+  - 视觉诱发电位刺激器
+  - 视觉刺激呈现设备
+title: Visual Stimulus Displays and Photic Stimulation Devices
+description: Display and photic-stimulation hardware for visual evoked potentials and brain–computer interfaces, covering display physics, photometry, timing calibration, optoelectronic synchronization, stimulation-coding interfaces, and photosensitivity risks.
+created: 2026-12-19T06:26:15.303Z
 ---
 
 # Visual Stimulus Displays and Photic Stimulation Devices
@@ -299,13 +297,13 @@ Increasing display refresh rate, lowering one luminance metric, using diffused L
 
 Complete photobiological safety assessment reports for the research displays above were not obtained, and current certifications of specific head-mounted devices and LED stimulators were not verified. Therefore this node makes no definitive commitment about safety class, patient suitability, or long-term use for unverified devices.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/organization, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Šuštar Habjan et al., 2025, Doc. Ophthalmol.) | M. Šuštar Habjan et al. ISCEV standard for clinical visual evoked potentials (2025 update) | Documenta Ophthalmologica 151(2), 97–112 | [DOI](https://doi.org/10.1007/s10633-025-10042-1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12436483/) | Professional society standard; full text | Pattern and flash stimulus metrics, display time zero, optical and recording calibration; clinical transient VEP, not a BCI stimulation protocol. |
 | (Elze & Tanner, 2012, PLoS One) | Tobias Elze, Thomas G. Tanner. Temporal properties of liquid crystal displays: implications for vision science experiments | PLoS ONE 7(9), e44048 | [DOI](https://doi.org/10.1371/journal.pone.0044048) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/22984458/) | Independent display-measurement study; abstract and bibliographic information | LCD photometric and temporal properties, limits of manufacturer specifications; model-by-model measured curves not verified item by item. |
-| (Mu et al., 2020, IEEE EMBC) | Jing Mu, David B. Grayden, Ying Tan, Denny Oetomo. Comparison of [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Event-Related and Evoked Signals/Steady-State Visual Evoked Potential (SSVEP)\|Steady-State Visual Evoked Potential (SSVEP)]] with LCD vs. LED Stimulation | 2020 IEEE EMBC, 2946–2949 | [DOI](https://doi.org/10.1109/EMBC44109.2020.9175838) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/33018624/) | Comparative original study; abstract | SSVEP accuracy comparison of LCD, transparent and frosted LED; effect sizes and complete device configuration not verified. |
+| (Mu et al., 2020, IEEE EMBC) | Jing Mu, David B. Grayden, Ying Tan, Denny Oetomo. Comparison of Steady-State Visual Evoked Potential (SSVEP) with LCD vs. LED Stimulation | 2020 IEEE EMBC, 2946–2949 | [DOI](https://doi.org/10.1109/EMBC44109.2020.9175838) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/33018624/) | Comparative original study; abstract | SSVEP accuracy comparison of LCD, transparent and frosted LED; effect sizes and complete device configuration not verified. |
 | (Wang et al., 2017, IEEE Trans. Neural Syst. Rehabil. Eng.) | Yijun Wang, Xiaogang Chen, Xiaorong Gao, Shangkai Gao. A Benchmark Dataset for SSVEP-Based Brain-Computer Interfaces | IEEE Transactions on Neural Systems and Rehabilitation Engineering 25(10), 1746–1752 | [DOI](https://doi.org/10.1109/TNSRE.2016.2627556) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/27849543/) | Original dataset study; abstract | 35 people, 40 targets, 64 channels, and JFPM; not independent display validation. |
 | (VPixx, accessed 2026, VIEWPixx LCD Series) | VPixx Technologies. VIEWPixx LCD Series | Official hardware documentation, verified 2026-12-08 | [Official documentation](https://docs.vpixx.com/hardware/viewpixx-series) | Manufacturer manual | Research display structure and /EEG model functions; not independent measurement. |
 | (VPixx, accessed 2026, Side-by-side comparison) | VPixx Technologies. Side-by-side comparison | Official model-comparison table, verified 2026-12-08 | [Official documentation](https://docs.vpixx.com/vocal/side-by-side-comparison) | Manufacturer specifications | /EEG resolution, refresh rate, typical black-white response, and backlight; other models not mixed in. |

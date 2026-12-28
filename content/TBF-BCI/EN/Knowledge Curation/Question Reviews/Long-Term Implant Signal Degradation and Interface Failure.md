@@ -2,7 +2,7 @@
 publish: true
 type: question_review
 title: "Long-Term Implant Signal Degradation and Interface Failure"
-description: "Organizes research questions on physiological changes, tissue reactions, device reliability, decoding performance, and failure attribution for long-term implanted BCIs; currently a structural review draft awaiting foundational knowledge and evidence."
+description: "Organizes research questions on physiological changes, tissue reactions, device reliability, decoding performance, and failure attribution for long-term implanted BCIs"
 aliases: []
 review_status: draft
 agent: GPT-6.2
@@ -12,7 +12,6 @@ agent: GPT-6.2
 
 > **Overall question:** When the recorded signals and system functions of long-term implanted BCIs change, how have existing studies distinguished relevant physiological, tissue, device, and systemic factors, and determined their actual impact on long-term use?
 >
-> [!warning] Draft Status
 > This draft completes the editorial organization of the overall question and sub-questions within the scope of P-03 of the Master Blueprint. Because reviewed Foundation main text and original evidence are lacking, no scientific mechanisms, failure attributions, or long-term reliability conclusions have been formed.
 
 ## Background and Scope
@@ -105,11 +104,11 @@ Candidate foundation dependencies designated by P-03 of the Master Blueprint:
 - F/H04: Signal Chain and Implant Packaging.
 - F/M11: Real-Time Integration and Safety.
 - F/Q02: Long-Term Stability and Generalization.
-- F/Q05: Safety and [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability|Reliability]].
+- F/Q05: Safety and Reliability.
 
-Related curation candidates include [[TBF-BCI/EN/Knowledge Curation/Question Reviews/Cross-Individual, Cross-Day and Cross-Task Generalization|Cross-Individual, Cross-Day and Cross-Task Generalization]], and [[TBF-BCI/EN/Knowledge Curation/Question Reviews/BCI Biocompatibility, Surgery and Long-Term Safety|BCI Biocompatibility, Surgery and Long-Term Safety]]. Formal files and review status have not been confirmed in this round, so no wikilinks are generated.
+Related curation candidates include Cross-Individual, Cross-Day and Cross-Task Generalization, and BCI Biocompatibility, Surgery and Long-Term Safety. Formal files and review status have not been confirmed in this round, so no wikilinks are generated.
 
-## 关键文献与资料
+## References
 
 No original sources capable of supporting failure mechanisms, long-term signal changes, or research conclusions have been obtained in this round, so no scientific reference table is listed for now.
 

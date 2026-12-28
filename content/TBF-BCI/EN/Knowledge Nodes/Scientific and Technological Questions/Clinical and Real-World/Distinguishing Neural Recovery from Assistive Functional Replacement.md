@@ -1,11 +1,8 @@
 ---
 publish: true
-type: question
-title: "How can neural recovery be distinguished from assistive functional substitution?"
-description: "Reviews neural recovery, behavioral compensation, and assistive functional substitution in BCIs, drawing on controlled stroke rehabilitation studies, neuroprostheses, and human brain–spine interface studies to explain device dependence, movement quality, neurophysiological evidence, and boundaries of interpretation in long-term follow-up."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: How can neural recovery be distinguished from assistive functional substitution?
+description: Reviews neural recovery, behavioral compensation, and assistive functional substitution in BCIs, drawing on controlled stroke rehabilitation studies, neuroprostheses, and human brain–spine interface studies to explain device dependence, movement quality, neurophysiological evidence, and boundaries of interpretation in long-term follow-up.
+created: 2026-12-19T06:26:15.675Z
 ---
 
 # How can neural recovery be distinguished from assistive functional substitution?
@@ -28,7 +25,7 @@ This node focuses mainly on BCIs in adult stroke and spinal cord injury motor im
 | Behavioral restitution | Return of control of the impaired effector toward the premorbid behavioral pattern |
 | Behavioral compensation | Use of movements or strategies different from those used before injury to accomplish a goal |
 | Assistive functional substitution | Achievement of restricted activities by relying on an additional control pathway, output, or support provided by a device; an operational term of this node |
-| [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Neuroplasticity\|Neuroplasticity]] | Functional or structural change in the nervous system; its occurrence alone cannot distinguish recovery, compensation, and device-skill learning |
+| Neuroplasticity | Functional or structural change in the nervous system; its occurrence alone cannot distinguish recovery, compensation, and device-skill learning |
 | Immediate assistive effect | Functional difference between conditions with and without the corresponding device assistance, at similar times and under comparable conditions |
 | Post-training maintained effect | Functional change still observable after prescribed training ends, with device status and time interval specified |
 
@@ -132,7 +129,7 @@ Turning off the device for comparison is only a way of interpreting research evi
 1. **First specify at which level the improvement occurs.** Neural function, behavioral patterns, and activity completion are distinct objects of evaluation. Improved activity alone cannot adequately prove neural repair (Levin et al., 2009, Neurorehabil Neural Repair; Bernhardt et al., 2017, Int J Stroke).
 2. **Specify whether current device assistance is a necessary condition for achieving the function.** Real-time dependence on brain-controlled stimulation or an actuator to perform an activity supports the presence of a device-assistance effect; this does not negate the possibility that the patient is also undergoing neural functional changes (Ajiboye et al., 2017, Lancet; Lorach et al., 2023, Nature).
 3. **Improvement that persists after training under comparable no-assistance conditions is important evidence of therapeutic functional benefit, but is not sufficient proof of neural repair.** It should be combined with controls, movement quality, and neurophysiological data to distinguish behavioral compensation and other explanations (Biasiucci et al., 2018, Nat Commun; Kwakkel et al., 2017, Neurorehabil Neural Repair).
-4. **[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Neuroplasticity|Neuroplasticity]] indicators must be interpreted together with behavior and study design.** Changes in functional connectivity or neural activity cannot alone prove that original neural pathways have been repaired (Ramos-Murguialday et al., 2013, Ann Neurol; Biasiucci et al., 2018, Nat Commun).
+4. **Neuroplasticity indicators must be interpreted together with behavior and study design.** Changes in functional connectivity or neural activity cannot alone prove that original neural pathways have been repaired (Ramos-Murguialday et al., 2013, Ann Neurol; Biasiucci et al., 2018, Nat Commun).
 5. **The same system can have both assistive and rehabilitative roles.** The brain–spine interface case provides observational evidence that the two effects coexist, but does not establish their general incidence in populations or their independent causal effects (Lorach et al., 2023, Nature).
 
 In judging clinical value, assistive functional substitution should not be treated as an outcome inferior to neural recovery. The two serve different goals, and both can be evaluated through activities and life performance valued by the patient. This round did not obtain sufficient evidence to establish thresholds for judging neural recovery across diseases and devices.
@@ -155,9 +152,9 @@ The following are questions that the evidence in this round cannot adequately an
 - For systems used for both assistance and rehabilitation, how can appropriate no-assistance evaluation time points be determined and residual effects controlled safely?
 - How does the relative contribution of behavioral restitution and behavioral compensation affect patients' long-term daily function and quality of life?
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Levin et al., 2009, Neurorehabil Neural Repair) | Levin MF, Kleim JA, Wolf SL. What do motor "recovery" and "compensation" mean in patients following stroke? | Neurorehabilitation and Neural Repair 23(4), 313–319 | https://doi.org/10.1177/1545968308328727 | Perspective and terminology paper | Abstract; distinction among neural, motor performance, and functional levels |
 | (Bernhardt et al., 2017, Int J Stroke) | Bernhardt J, et al. Agreed definitions and a shared vision for new standards in stroke recovery research: The Stroke Recovery and Rehabilitation Roundtable taskforce | International Journal of Stroke, 2017 | https://doi.org/10.1177/1747493017711816 | Expert consensus | Publisher sections on Recovery, Behavioral restitution, Compensation |

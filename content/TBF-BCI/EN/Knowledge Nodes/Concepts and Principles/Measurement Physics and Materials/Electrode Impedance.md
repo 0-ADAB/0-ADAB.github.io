@@ -1,11 +1,12 @@
 ---
 publish: true
-type: concept
-title: "Electrode Impedance"
-description: "The complex impedance of an electrode system measured at a specified frequency and excitation amplitude; it is a quantity used to specify the recording chain, and its origins, measurement conventions, and acceptance limits are each governed by separate conventions."
-aliases: ["Electrode Impedance", "Electrode–Skin Impedance", "Electrode-Skin Impedance"]
-review_status: needs_review
-agent: Qwen3.8-Flash
+aliases:
+  - Electrode Impedance
+  - Electrode–Skin Impedance
+  - Electrode-Skin Impedance
+title: Electrode Impedance
+description: The complex impedance of an electrode system measured at a specified frequency and excitation amplitude; it is a quantity used to specify the recording chain, and its origins, measurement conventions, and acceptance limits are each governed by separate conventions.
+created: 2026-12-18T17:48:29.018Z
 ---
 
 # Electrode Impedance
@@ -99,11 +100,11 @@ Impedance is the electrode metric most routinely checked when accepting a BCI ac
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Foreign Body Response and Glial Scar|Foreign Body Response and Glial Scar]]—biological origins of post-implantation impedance increase and evidence on failure modes.
 - To be built: electrochemical impedance spectroscopy data analysis; neural recording reference and grounding strategies.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author(s)/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
-| (ACNS, 2006, J Clin Neurophysiol) | American Clinical Neurophysiology Society. Guideline One: Minimum Technical Requirements for Performing Clinical [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography\|Electroencephalography]] | Journal of Clinical Neurophysiology. 2006;23:86–91 (official PDF footer states © 2008 ACNS) | https://www.acns.org/pdf/guidelines/Guideline-1.pdf ; https://doi.org/10.1097/00004691-200604000-00002 | Professional-society clinical guideline / technical specification | Full-text-level verification (official PDF downloaded and §2.1, §2.4 original text extracted). Supports the 5000 Ω threshold, routine pre-recording checks and rechecking when artifacts appear, no significant attenuation over 0.5–70 Hz, electrodes should have no intrinsic noise and drift, and the high-input-impedance amplifier premise. Limitations: entries do not specify measurement frequency, excitation amplitude, or whether the real part or magnitude is meant; it is a minimum standard, not an optimal target. |
+| (ACNS, 2006, J Clin Neurophysiol) | American Clinical Neurophysiology Society. Guideline One: Minimum Technical Requirements for Performing Clinical Electroencephalography | Journal of Clinical Neurophysiology. 2006;23:86–91 (official PDF footer states © 2008 ACNS) | https://www.acns.org/pdf/guidelines/Guideline-1.pdf ; https://doi.org/10.1097/00004691-200604000-00002 | Professional-society clinical guideline / technical specification | Full-text-level verification (official PDF downloaded and §2.1, §2.4 original text extracted). Supports the 5000 Ω threshold, routine pre-recording checks and rechecking when artifacts appear, no significant attenuation over 0.5–70 Hz, electrodes should have no intrinsic noise and drift, and the high-input-impedance amplifier premise. Limitations: entries do not specify measurement frequency, excitation amplitude, or whether the real part or magnitude is meant; it is a minimum standard, not an optimal target. |
 | (Ferree et al., 2001, Clin Neurophysiol) | Ferree T.C., Luu P., Russell G.S., Tucker D.M. Scalp electrode impedance, infection risk, and EEG data quality | Clinical Neurophysiology. 2001;112(3):536–544 | https://doi.org/10.1016/s1388-2457(00)00533-2 | Primary research / methodology (includes review section) | Abstract-level verification (PMID 11222977): supports no significant difference in amplitude in any EEG band between <10 kΩ (abraded) and about 40 kΩ (intact skin), 60 Hz hardly changing with impedance mismatch, and the conclusion's dependence on a high-input-impedance differential amplifier and subject isolation. Cannot support same-scale conclusions for ERP components or implanted electrodes. |
 | (Franks et al., 2005, IEEE Trans Biomed Eng) | Franks W., Schenker I., Schmutz P., Hierlemann A. Impedance Characterization and Modeling of Electrodes for Biomedical Applications | IEEE Transactions on Biomedical Engineering. 2005;52(7):1295–1302 | https://doi.org/10.1109/TBME.2005.847523 | Primary research / impedance calibration method | Abstract-level verification: supports the EIS + equivalent-circuit fitting calibration workflow, the two sets of conditions Pt/Pt black/TiN and 1 cm²/900 µm², and coatings and incubation time altering interfacial impedance. The full text was not read; this node cites only its methods and qualitative conclusions, not element values. |
 | (Ragheb & Geddes, 1991, Ann Biomed Eng) | Ragheb T., Geddes L.A. The polarization impedance of common electrode metals operated at low current density | Annals of Biomedical Engineering. 1991;19(2):151–163 | https://doi.org/10.1007/BF02368466 | Primary research / interfacial impedance measurement | Full-abstract-level verification: supports the low current density (0.025 mA/cm²) measurement constraint, separate reporting of $R$ and $X_C$, and parameters depending on metal/electrolyte/area. Conditions are 0.9% saline and 0.005 cm² planar metal, not applicable to coated or in vivo electrodes. |

@@ -1,13 +1,8 @@
 ---
-title: "BCI 关键问题"
 publish: true
-bci_scaffold_kind: navigation
-bci_scaffold_status: planned
-type: index
-agent: GPT-6.2
-description: "BCI 关键问题的主题阅读入口骨架，按可观测性、可解码性、长期稳定性、个体差异、实时可靠、神经写入、安全生物相容、临床差距与成本伦理列出主题入口；尚未完成专业策展，不是经过核验的科学综述。"
-aliases: []
-review_status: draft
+title: BCI 关键问题
+description: BCI 关键问题的主题阅读入口骨架，按可观测性、可解码性、长期稳定性、个体差异、实时可靠、神经写入、安全生物相容、临床差距与成本伦理列出主题入口；尚未完成专业策展，不是经过核验的科学综述。
+created: 2026-12-18T14:40:59.767Z
 ---
 
 # BCI 关键问题

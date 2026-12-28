@@ -1,36 +1,92 @@
 ---
 publish: true
 title: Devices and Hardware
-description: Organizing non-invasive electrophysiological devices, implanted and endovascular neural interfaces, non-electrophysiological sensors, signal chains and implant packaging, and neurostimulation and feedback actuator hardware for brain–computer interfaces.
+description: This section covers electrodes, chips, amplifiers, wireless transmission, and implant packaging
 created: 2026-12-19T06:26:15.210Z
+tags:
+  - type/navigation
+  - layer/navigation
 ---
 
 # Devices and Hardware
 
-## Type overview
+This section covers electrodes, chips, amplifiers, wireless transmission, and implant packaging. 5 topic groups and 43 articles. For a first read, start with [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Non-invasive Electrophysiological Devices/H-001 EEG Electrode Types (Wet, Dry, Semi-Dry, Active, Passive, Capacitive, Ear-EEG, Flexible)|EEG Electrode Types (Wet, Dry, Semi-Dry, Active/Passive, Capacitive, Ear-EEG, Flexible)]].
 
-Devices and Hardware is one of the foundational node types in the brain–computer interface (BCI) knowledge-base Foundation, organized around physical devices and hardware components that implement functions such as neural signal recording, measurement, transmission, power supply, stimulation, and feedback. This type covers five groups—non-invasive electrophysiological devices, implanted and endovascular devices, non-electrophysiological sensors, signal chains and implant packaging, and neurostimulation and feedback actuators—comprising 43 foundation-node list entries in total.
+## Read by Topic
 
-This type mainly answers what physical components a BCI involves, what function each component performs, and what hardware conditions one needs to know when reading specific acquisition, stimulation, control, and system-integration methods. Its organizational scope includes both devices directly involved in signal measurement or stimulation output and supporting hardware for signal conditioning, digital acquisition, connectivity, communication, power supply, synchronization, and packaging. When reading, one should distinguish a device's physical structure, working principle, functional role, and its mode of use in a specific system, and not equate a device's standalone performance directly with the performance of a complete BCI system.
+Click any article title to start reading.
 
-## Core knowledge groups
+### Non-invasive Electrophysiological Devices
 
-> This page organizes content based on the Content list and the drafts of the five group overviews; the group introductions and knowledge associations are editorial summaries and have not yet verified the body text of individual foundation nodes or research evidence.
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Non-invasive Electrophysiological Devices/H-001 EEG Electrode Types (Wet, Dry, Semi-Dry, Active, Passive, Capacitive, Ear-EEG, Flexible)|EEG Electrode Types (Wet, Dry, Semi-Dry, Active/Passive, Capacitive, Ear-EEG, Flexible)]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Non-invasive Electrophysiological Devices/Portable EEG Amplifiers|Portable EEG Amplifiers]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Non-invasive Electrophysiological Devices/EEG Caps and Headset Fixation Devices|EEG Caps and Headset Fixation Devices]]
 
-- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Non-invasive Electrophysiological Devices/Index|Non-invasive Electrophysiological Devices]] (3 items): organized around wet, dry, semi-dry, active and passive, capacitive, ear-EEG, and flexible EEG electrode designs, as well as EEG caps, head-mounted fixtures, and portable EEG amplifiers. The reading focus is distinguishing the three hardware functions of electrode contact and signal acquisition, wearing and electrode-position fixation, and signal amplification, and recognizing that different electrode design dimensions may intersect.
-- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Implantable and Endovascular Devices/Index|Implanted and Endovascular Devices]] (12 items): covers Utah microelectrode arrays, Michigan silicon probes, Neuropixels neural probes, flexible polymer intracortical electrodes, microwire arrays, cortical EEG grids and strips, high-density micro-ECoG arrays, depth electrodes, and endovascular stent electrodes, and includes materials and surface coatings, implant leads and connectors, and soft-tissue matching design. The emphasis is on distinguishing device-design issues such as recording or stimulation location, electrode structure, material interfaces, and connection methods.
-- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Non-electrophysiological Sensors/Index|Non-electrophysiological Sensors]] (6 items): organizes hardware knowledge on superconducting quantum interference devices (SQUID), optically pumped magnetometers (OPM), light sources and photodetectors for functional near-infrared spectroscopy, MRI magnets and radiofrequency coils, functional ultrasound transducers, and optical neural-recording probes. The emphasis is distinguishing the physical components, actual measurement targets, and each component's function in the measurement process across modalities, not equating a sensor's name with the neural information obtained.
-- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Signal Chain and Implant Packaging/Index|Signal Chain and Implant Packaging]] (10 items): organized around amplifiers and analog front ends (AFE), acquisition chips and embedded hardware, wireless telemetry, implant power supply and wireless charging, hermetic packaging, thermal management, transcutaneous and fully implanted connectivity, event triggering and synchronization, digital and power isolation, and cable-shielding components. The emphasis is distinguishing functions such as signal conditioning versus digital acquisition, data transmission versus synchronization, energy supply, and connection and protection structures, while attending to the supporting conditions involved in device integration.
-- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Neural Stimulation and Feedback Actuators/Index|Neurostimulation and Feedback Actuators]] (12 items): covers implantable pulse generators, constant-current neurostimulators, transcranial magnetic stimulation coils, transcranial electrical stimulation electrodes, functional electrical stimulation electrodes and stimulators, spinal cord stimulation electrodes, vibrotactile and force-feedback devices, robotic joints and rehabilitation exoskeleton actuators, focused-ultrasound transducers anddrivers, and visual and optical stimulation devices. The emphasis is distinguishing hardware objects and functions involved in stimulation output, sensory-information presentation, feedback-information measurement, and external motor execution.
+### Implantable and Endovascular Devices
 
-## Knowledge associations
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Implantable and Endovascular Devices/Michigan Silicon Probes|Michigan Silicon Probes]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Implantable and Endovascular Devices/Neuropixels Neural Probes|Neuropixels Neural Probes]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Implantable and Endovascular Devices/Utah Microelectrode Arrays|Utah Microelectrode Arrays]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Implantable and Endovascular Devices/High-Density Micro-Electrocorticography Arrays (uECoG)|High-Density Micro-Electrocorticography Arrays (uECoG)]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Implantable and Endovascular Devices/Stretchable and Soft-Tissue-Matched Neural Electrodes|Stretchable and Soft-Tissue-Matched Neural Electrodes]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Implantable and Endovascular Devices/ECoG Grids and Strip Electrodes|ECoG Grids and Strip Electrodes]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Implantable and Endovascular Devices/Flexible Polymer Intracortical Electrodes|Flexible Polymer Intracortical Electrodes]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Implantable and Endovascular Devices/Depth EEG and Stimulation Electrodes|Deep EEG and Stimulation Electrodes]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Implantable and Endovascular Devices/Microelectrode Materials and Surface Coatings|Microelectrode Materials and Surface Coatings]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Implantable and Endovascular Devices/Microwire Electrode Arrays|Microwire Electrode Arrays]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Implantable and Endovascular Devices/Endovascular Stent Electrodes (Stentrode Devices)|Endovascular Stent Electrodes (Stentrode Devices)]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Implantable and Endovascular Devices/Implantable Leads and Connectors|Implantable Leads and Connectors]]
 
-**Neural interface structure and recording conditions.** [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Non-invasive Electrophysiological Devices/Index|Non-invasive Electrophysiological Devices]] and [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Implantable and Endovascular Devices/Index|Implanted and Endovascular Devices]] both involve hardware related to neural electrical activity recording, with the latter also covering stimulation electrodes and implant connection structures. The two groups organize knowledge from non-invasive wear, different implantation locations, and device-design conditions respectively. When reading together, it is advisable to specify electrode location, contact target, device structure, materials, and fixed connection method, and to distinguish the recording interface from its supporting hardware. A specific device's recording quality, long-term stability, or clinical applicability cannot be judged solely from its invasiveness.
+### Non-electrophysiological Sensors
 
-**Measurement modality and physical components.** [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Non-electrophysiological Sensors/Index|Non-electrophysiological Sensors]] can be read together with the two electrophysiological device groups to distinguish hardware objects across electrical, magnetic, blood-oxygen/flow, and optical measurements. It is advisable to identify the excitation, detection, or transduction function each device performs and the relation of these functions to the measured signal; the measured signal, physiological interpretation, and specific acquisition methods still belong to the corresponding signal, concept, and method knowledge. Device performance metrics across modalities also need to be understood in the context of the actual measurement task and should not be compared directly on a single parameter.
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Non-electrophysiological Sensors/fNIRS Light Sources and Photodetectors|fNIRS Light Sources and Photodetectors]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Non-electrophysiological Sensors/MRI Magnets and Radiofrequency Coils|MRI Magnets and Radiofrequency Coils]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Non-electrophysiological Sensors/SQUID Magnetometers|SQUID Magnetoencephalography Sensors]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Non-electrophysiological Sensors/Functional Ultrasound Transducers|Functional Ultrasound Transducers]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Non-electrophysiological Sensors/Optically Pumped Magnetometers (OPM)|Optically Pumped Magnetometers (OPM)]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Non-electrophysiological Sensors/Optical Neural Recording Probes|Optical Neural Recording Probes]]
 
-**Signal chain, energy supply, and system integration.** [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Signal Chain and Implant Packaging/Index|Signal Chain and Implant Packaging]] has functional associations with each recording-device group: front-end amplification and digital acquisition concern conditioning and acquisition of recorded signals; connection, telemetry, and synchronization hardware concern transfer of data and timing information; while power supply, isolation, shielding, thermal management, and packaging concern hardware operation and protection conditions. When reading, one should distinguish the problems solved by signal transmission, power supply, and physical protection, attending to interfaces and usage conditions between components; implant packaging and power solutions cannot be treated as common configurations for all non-invasive or implant systems. Whether a hardware combination suits the target task requires judgment in the context of a specific system and validation method.
+### Signal Chain and Implant Packaging
 
-**Stimulation output, feedback, and motor execution.** [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Neural Stimulation and Feedback Actuators/Index|Neurostimulation and Feedback Actuators]] complements recording and signal-chain hardware knowledge from the output side. It is advisable to understand separately the stimulation function borne by neurostimulators and their electrodes, coils, or transducers; the interaction function borne by sensory-presentation and force-feedback devices; and the motor-execution function borne by robotic and exoskeleton components. Tactile sensors also involve acquisition of feedback information and should not be equated with actuators merely because they belong to this group. Related topics such as deep-brain stimulation electrodes, functional ultrasound, and focused-ultrasound transducers can be read across groups, focusing on distinguishing recording, measurement, and stimulation uses; one cannot conclude from this that a specific component is necessarily interchangeable across uses.
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Signal Chain and Implant Packaging/H-028 Amplifiers and Analog Front Ends (Low-Noise, Instrumentation Amplifier, AFE)|Amplifiers and Analog Front Ends (Low-Noise, Instrumentation Amplifier, AFE)]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Signal Chain and Implant Packaging/H-031 Acquisition Chips and Embedded Systems (ADC, Multichannel Multiplexing, ASIC, FPGA)|Acquisition Chips and Embedded Systems (ADC / Multichannel Multiplexing / ASIC / FPGA)]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Signal Chain and Implant Packaging/Percutaneous Connectors and Fully Implanted Connection Modules|Percutaneous Connectors and Fully Implanted Connection Modules]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Signal Chain and Implant Packaging/Neural Recording Cables and Shielding Assemblies|Neural Recording Cables and Shielding Assemblies]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Signal Chain and Implant Packaging/Event Triggering and Synchronization Hardware|Event Triggering and Synchronization Hardware]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Signal Chain and Implant Packaging/Digital Isolation and Power Isolation Modules|Digital Isolation and Power Isolation Modules]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Signal Chain and Implant Packaging/Wireless Telemetry Modules|Wireless Telemetry Modules]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Signal Chain and Implant Packaging/Implantable Power Supply and Wireless Charging Modules|Implantable Power Supply and Wireless Charging Modules]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Signal Chain and Implant Packaging/Implantable Hermetic Packaging|Implantable Hermetic Packaging]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Signal Chain and Implant Packaging/Thermal Management Structures for Implantable Devices|Thermal Management Structures for Implantable Devices]]
 
-**Node-type boundaries.** Devices and Hardware (Hardware) focuses on physical components and their structure and function; Concepts and Principles (Concept) focuses on the physical, physiological, and material principles underlying device operation; Neural Signals (Signal) focuses on signal objects actually recorded or analyzed; Methods and Technologies (Method) focuses on implementation methods for acquisition, stimulation, integration, and validation; Systems and Products (System) focuses on system implementation of specific hardware, software, and interaction functions; Application Scenarios (Application) focuses on usage goals and task conditions; Science and Technology Questions (Question) focuses on device failure, safety, long-term stability, and other issues requiring evidence-based discussion. For example, the physical principles of an electrode interface, a specific electrode device, the method of recording with that device, and a system using that device should be organized from their respective knowledge objects. This page retains the original five groups and their membership and does not substitute for device specifications, specific operating procedures, performance tests, safety evidence, or medical-device compliance judgments.
+### Neural Stimulation and Feedback Actuators
+
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Neural Stimulation and Feedback Actuators/FES Stimulation Electrodes and Stimulators|FES Stimulation Electrodes and Stimulators]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Neural Stimulation and Feedback Actuators/tES Stimulation Electrodes|tES Stimulation Electrodes]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Neural Stimulation and Feedback Actuators/TMS Stimulation Coils|TMS Stimulation Coils]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Neural Stimulation and Feedback Actuators/Tactile Sensors and Force Feedback Devices|Tactile Sensors and Force-Feedback Devices]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Neural Stimulation and Feedback Actuators/Constant-Current Neurostimulators|Constant-Current Neurostimulators]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Neural Stimulation and Feedback Actuators/Robotic Joint Actuators|Robotic Joint Actuators]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Neural Stimulation and Feedback Actuators/Spinal Cord Stimulation Electrodes|Spinal Cord Stimulation Electrodes]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Neural Stimulation and Feedback Actuators/Focused Ultrasound Transducers and Driving Systems|Focused Ultrasound Transducers and Driving Systems]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Neural Stimulation and Feedback Actuators/Rehabilitation Exoskeleton Actuation Devices|Rehabilitation Exoskeleton Actuation Devices]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Neural Stimulation and Feedback Actuators/Visual Stimulus Displays and Photic Stimulation Devices|Visual Stimulus Displays and Photic Stimulation Devices]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Neural Stimulation and Feedback Actuators/Vibrotactile Actuators|Vibrotactile Actuators]]
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Neural Stimulation and Feedback Actuators/Implantable Pulse Generators (IPG)|Implantable Pulse Generators (IPG)]]
+
+## How to Read Devices and Hardware?
+
+Start with the interface modality and signal scale, then examine material, packaging, and power constraints.
+
+Compare hardware parameters with deployment conditions described on system pages to judge applicability.
+
+## Explore Other Types
+
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Index|Concepts and Principles]]：Foundational concepts and taxonomies
+- [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Index|Neural Signals]]：Signal sources and characteristics
+- [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Index|Methods and Technologies]]：Algorithms, paradigms, and evaluation
+- [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Index|Systems and Products]]：Research systems and translation cases
+- [[TBF-BCI/EN/Knowledge Nodes/Application Scenarios/Index|Applications]]：Restoration and assistance directions
+- [[TBF-BCI/EN/Knowledge Nodes/Scientific and Technological Questions/Index|Scientific and Technical Questions]]：Frontier questions and debates
+
+[[TBF-BCI/EN/Knowledge Nodes/Index|Back to Knowledge Nodes Overview]]

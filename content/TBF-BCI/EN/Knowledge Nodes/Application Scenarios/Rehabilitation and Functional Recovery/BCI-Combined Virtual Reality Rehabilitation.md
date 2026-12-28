@@ -1,11 +1,8 @@
 ---
 publish: true
-type: application
-title: "Brain–Computer Interface Combined With Virtual Reality Rehabilitation"
-description: "Introduces motor-rehabilitation applications combining brain–computer interface with virtual reality, organizing virtual-limb feedback, immersive training, multimodal combined interventions, and the clinical evidence and translation limits in stroke and spinal cord injury populations."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: Brain–Computer Interface Combined With Virtual Reality Rehabilitation
+description: Introduces motor-rehabilitation applications combining brain–computer interface with virtual reality, organizing virtual-limb feedback, immersive training, multimodal combined interventions, and the clinical evidence and translation limits in stroke and spinal cord injury populations.
+created: 2026-12-19T06:26:15.546Z
 ---
 
 # Brain–Computer Interface Combined With Virtual Reality Rehabilitation
@@ -238,11 +235,11 @@ The evidentiary uncertainty of research treatment, conventional rehabilitation o
 
 This node does not provide individual training prescriptions or device control parameters and does not recommend replacing clinical rehabilitation with unverified home virtual training.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
-| (Vourvopoulos et al., 2019, Front Hum Neurosci) | Athanasios Vourvopoulos et al. (2019). Effects of a Brain-Computer Interface With Virtual Reality (VR) [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback\|Neurofeedback]]: A Pilot Study in Chronic Stroke Patients. | Frontiers in Human Neuroscience 13, 210 | [DOI](https://doi.org/10.3389/fnhum.2019.00210); [Publisher full text](https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2019.00210/full) | Human single-group exploratory study | Verified Results, Discussion, and related content in full text; four patients, direct virtual arm feedback, no significant group clinical outcome. |
+| (Vourvopoulos et al., 2019, Front Hum Neurosci) | Athanasios Vourvopoulos et al. (2019). Effects of a Brain-Computer Interface With Virtual Reality (VR) Neurofeedback: A Pilot Study in Chronic Stroke Patients. | Frontiers in Human Neuroscience 13, 210 | [DOI](https://doi.org/10.3389/fnhum.2019.00210); [Publisher full text](https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2019.00210/full) | Human single-group exploratory study | Verified Results, Discussion, and related content in full text; four patients, direct virtual arm feedback, no significant group clinical outcome. |
 | (Nicolelis et al., 2022, Sci Rep) | Miguel A. L. Nicolelis et al. (2022). Training with noninvasive brain–machine interface, tactile feedback, and locomotion to enhance neurological recovery in individuals with complete paraplegia: a randomized pilot study. | Scientific Reports, 2022-11-29 | [DOI](https://doi.org/10.1038/s41598-022-24864-5); [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9709065/) | Human randomized exploratory trial | Verified intervention description and Fig. 2 classification results in public full text; multicomponent intervention, cannot separate VR's independent contribution. |
 | (Wan et al., 2025, PM R) | Chunli Wan et al. (2025). Impact of motor imagery-based brain-computer interface combined with virtual reality on enhancing attention, executive function, and lower-limb function in stroke: A pilot study. | PM\&R 17(7), 811–821; published online 2025-02-24 | [DOI](https://doi.org/10.1002/pmrj.13324); [PubMed](https://pubmed.ncbi.nlm.nih.gov/39992067/) | Human single-group feasibility study | Verified original abstract; 12 enrolled, 9 completed, four-week cycling training, no concurrent control. |
 | (He et al., 2025, J Neuroeng Rehabil) | Juan He et al. (2025). Multimodal assessment of a BCI system for stroke rehabilitation integrating motor imagery and motor attempts: a randomized controlled trial. | Journal of NeuroEngineering and Rehabilitation, 2025 | [DOI](https://doi.org/10.1186/s12984-025-01723-8); [Publisher full text](https://link.springer.com/article/10.1186/s12984-025-01723-8) | Human randomized double-blind controlled trial | Verified abstract and author information; 48 completed, two-week combined intervention, short-term between-group FMA-UE difference; long-term results pending verification. |

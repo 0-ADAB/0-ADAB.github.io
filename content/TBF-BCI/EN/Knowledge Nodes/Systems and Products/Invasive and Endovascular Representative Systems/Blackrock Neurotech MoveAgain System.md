@@ -1,13 +1,11 @@
 ---
 publish: true
-type: system
-title: "Blackrock Neurotech MoveAgain System"
-description: "An implanted brain–computer interface system centered on the Utah electrode array, developed by Blackrock Neurotech for people with paralysis; covers its disclosed design, the evidence boundaries of related human studies, and its U.S. regulatory status."
 aliases:
-  - "MoveAgain"
-  - "MoveAgain Brain Computer Interface (BCI) System"
-review_status: needs_review
-agent: GPT-6.2
+  - MoveAgain
+  - MoveAgain Brain Computer Interface (BCI) System
+title: Blackrock Neurotech MoveAgain System
+description: An implanted brain–computer interface system centered on the Utah electrode array, developed by Blackrock Neurotech for people with paralysis; covers its disclosed design, the evidence boundaries of related human studies, and its U.S. regulatory status.
+created: 2026-12-19T06:26:15.340Z
 ---
 
 # Blackrock Neurotech MoveAgain System
@@ -162,9 +160,9 @@ The study authors classified it as Class IV evidence (Class IV evidence). This i
 
 The above are product-level information still to be verified, not MoveAgain malfunctions or adverse events that have occurred. FDA's 2021 guidance document for implanted BCIs offers recommendations on non-clinical testing and clinical study design; that document is general regulatory guidance, not a test conclusion for MoveAgain. (FDA, 2021, Implanted BCI Guidance)
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Blackrock Neurotech, 2021, MoveAgain announcement) | Blackrock Neurotech. 2021. Blackrock Neurotech's MoveAgain Brain-Computer Interface System Receives Breakthrough Device Designation from the FDA. | Manufacturer website press release, 2021-11-16 | [official announcement](https://blackrockneurotech.com/insights/blackrock-neurotechs-moveagain-brain-computer-interface-system-receives-breakthrough-device-designation-from-the-fda/) | Developer formal announcement; full text | System name, intended use, functional-level architecture, and developer disclosure of Breakthrough Device designation; no complete product validation data. See announcement body and footnote 1. |
 | (Blackrock Neurotech, no date, Our Tech) | Blackrock Neurotech. Our Tech. | Manufacturer website technology page; verified 2026-12-07 | [Our Tech](https://blackrockneurotech.com/our-tech/) | Developer technical introduction; web body | Featured technology / The Utah Array section states core electrode and development positioning; other ecosystem products are not confirmed MoveAgain components. |
@@ -176,4 +174,4 @@ The above are product-level information still to be verified, not MoveAgain malf
 | (Rubin et al., 2023, Neurology) | Rubin DB et al. 2023. Interim Safety Profile From the Feasibility Study of the BrainGate Neural Interface System. | Neurology, 100(11), e1177–e1192 | [DOI: 10.1212/WNL.0000000000201707](https://doi.org/10.1212/WNL.0000000000201707); [PMC full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC10074470/) | Human feasibility study interim safety analysis; relevant full-text sections | Abstract, Results, Discussion: 14 participants and safety outcomes; authors rate Class IV evidence, does not support direct MoveAgain safety conclusions. |
 | (Blackrock Neurotech, 2022, Pitt home-research collaboration announcement) | Blackrock Neurotech. 2022. Blackrock Neurotech and University of Pittsburgh to Expand Reach of Brain-Computer Interface Trials with In-Home System. | Manufacturer website press release, 2022-06-21 | [collaboration announcement](https://blackrockneurotech.com/insights/blackrock-neurotech-and-university-of-pittsburgh-to-expand-reach-of-brain-computer-interface-trials-with-in-home-system/) | Developer collaboration announcement; web body | Home-research expansion plan and previous portable-study background; does not represent named product marketing or full implementation of the plan. |
 | (UC Davis, 2026, BrainGate2 recruitment record) | University of California, Davis. BrainGate2: Feasibility Study of an Intracortical Neural Interface System for Persons With Tetraplegia. | Research-institution trial recruitment page; NCT00912041, updated May 2026 | [UC Davis recruitment record](https://clinicaltrials.ucdavis.edu/trial/NCT00912041); [ClinicalTrials.gov registration entry](https://clinicaltrials.gov/study/NCT00912041) | Research-institution trial record; web body | Verify study purpose, number, and recruitment status; direct registry access limited by browser verification; not a MoveAgain-specific trial. |
-| (FDA, 2021, Implanted BCI Guidance) | U.S. Food and Drug Administration. 2021. Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations. | FDA/CDRH final guidance, May 2021; FDA-2014-N-1130 | [FDA guidance web page](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing) | Regulatory guidance; verified website description | Supports general regulatory background for non-clinical testing, clinical feasibility, and pivotal study design of implanted BCIs; not used to infer MoveAgain passed specific tests. |
+| (FDA, 2021, Implanted BCI Guidance) | U.S. Food and Drug Administration. 2021. Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations. | FDA/CDRH final guidance, May 2021; FDA-2014-N-1130 | [FDA guidance web page](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing) | Regulatory guidance; verified website description | Supports general regulatory background for non-clinical testing, clinical feasibility, and pivotal study design of implanted BCIs; not used to infer MoveAgain passed specific tests. |

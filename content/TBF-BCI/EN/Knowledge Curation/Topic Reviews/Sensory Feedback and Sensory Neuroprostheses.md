@@ -11,8 +11,8 @@ agent: GPT-6.2
 # Sensory Feedback and Sensory Neuroprostheses
 
 > **Topic introduction:** Starting from what sensory information a user needs to obtain, this topic organizes candidate technologies and research evidence for artificial touch, proprioception, sensory substitution, and sensory restoration. The focus is on distinguishing presentation of external feedback, sensations produced by neural stimulation, the user's interpretation of information, and whether feedback actually improves functional control.
->
-> **Evidence boundary:** This is a deepened structural review draft. Candidate neuroscience, feedback technologies, actuators, and applications are organized according to the master blueprint; reviewed Foundation main text and original scientific evidence have not yet been obtained. What follows is a reading framework pending verification, providing no stimulation parameters, device operating protocols, perceptual outcomes, safety limits, or clinical efficacy conclusions.
+
+Candidate neuroscience, feedback technologies, actuators, and applications are organized according to the master blueprint; reviewed Foundation main text and original scientific evidence have not yet been obtained. What follows is a reading framework pending verification, providing no stimulation parameters, device operating protocols, perceptual outcomes, safety limits, or clinical efficacy conclusions.
 
 ## Topic Scope and Reading Objectives
 
@@ -26,7 +26,7 @@ The reading objective is to identify what information a system actually measures
 
 Core candidate dependencies are F/C03 Brain Regions and Functional Organization, F/C07 Control and Interaction Foundations, F/M10 Neural Write-In and Feedback Technologies, F/H05 Neural Stimulation and Feedback Actuators, F/A04 Sensory Restoration, and F/Y03 Representative Implementations of Communication, Motor, and Closed-Loop Systems.
 
-Planned verification focuses on C-022 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Posterior Parietal Cortex|Posterior Parietal Cortex]], C-023 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Primary Somatosensory Cortex|Primary Somatosensory Cortex]], C-024 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Visual Cortex|Visual Cortex]], C-025 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Auditory Cortex|Auditory Cortex]], and C-027 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Sensorimotor Circuits|Sensorimotor Circuits]]; C-080 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Sensory Substitution and Sensory Restoration|Sensory Substitution and Sensory Restoration]]; and C-083 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Sense of Agency and Body Ownership|Sense of Agency and Body Ownership]]; supplemented by C-041 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Sensorimotor Integration|Sensorimotor Integration]] and the perception, interference, and function questions of F/Q04.
+Planned verification focuses on C-022 Posterior Parietal Cortex, C-023 Primary Somatosensory Cortex, C-024 Visual Cortex, C-025 Auditory Cortex, and C-027 Sensorimotor Circuits; C-080 Sensory Substitution and Sensory Restoration; and C-083 Sense of Agency and Body Ownership; supplemented by C-041 Sensorimotor Integration and the perception, interference, and function questions of F/Q04.
 
 Formal main text should distinguish sensory objects, physical stimuli, neural activity, subjective sensation, behavioral judgment, and control outcomes, without automatically treating these as the same evaluation level.
 
@@ -55,7 +55,7 @@ The existence of an artificial sensation must not be taken to imply restoration 
 
 ### 2. Sensory Functional Organization and Sensorimotor Integration
 
-Necessary background is planned from sensory-related brain regions and circuits in F/C03 and from C-041 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Sensorimotor Integration|Sensorimotor Integration]].
+Necessary background is planned from sensory-related brain regions and circuits in F/C03 and from C-041 Sensorimotor Integration.
 
 For tactile studies, verify the sensory object, neural interface location, actual perceptual reports, and corresponding evidence; for proprioception studies, explain the position, movement, or other body-state information defined by the study and its relation to the task.
 
@@ -77,7 +77,7 @@ This table does not define a formal scientific classification. Specific terminol
 
 ### 4. Sources and Measurement of Sensory Information
 
-H-048 [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Neural Stimulation and Feedback Actuators/Tactile Sensors and Force Feedback Devices|Tactile Sensors and Force Feedback Devices]] are planned as the core, supplemented by external device state, motion measurement, and other sensing information according to the actual study.
+H-048 Tactile Sensors and Force Feedback Devices are planned as the core, supplemented by external device state, motion measurement, and other sensing information according to the actual study.
 
 Formal main text should state whether information comes from physical sensors, device controllers, task models, or other sources, and retain the measured variables, timing, units, processing, and evaluation conditions.
 
@@ -100,7 +100,7 @@ Interface feedback may participate in a closed loop without automatically implyi
 
 ### 6. Neural Write-In and Direct Stimulation Feedback
 
-M-114 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Neural Writing and Feedback Technologies/Intracortical Microstimulation (ICMS)|Intracortical Microstimulation (ICMS)]], M-115 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Neural Writing and Feedback Technologies/Cortical Surface Electrical Stimulation|Cortical Surface Electrical Stimulation]], and M-123 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Neural Writing and Feedback Technologies/Stimulation Parameter Encoding and Sensory Calibration|Stimulation Parameter Encoding and Sensory Calibration]] are planned as the focus.
+M-114 Intracortical Microstimulation (ICMS), M-115 Cortical Surface Electrical Stimulation, and M-123 Stimulation Parameter Encoding and Sensory Calibration are planned as the focus.
 
 The formal article should specify the stimulation target, actual recording location, feedback information, perceptual evaluation, and research purpose of a real system. The name of a stimulation method alone does not establish that it produced tactile, proprioceptive, or any other specific experience.
 
@@ -162,7 +162,7 @@ Closed-loop timing and control models are handled by R-13 and R-15; this draft a
 
 ### 11. Evidence Conditions for Simultaneous Recording and Stimulation
 
-M-124 Timing Coordination of Stimulation and Recording, M-046 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Preprocessing and Artifact Handling/Stimulation Artifact Suppression|Stimulation Artifact Suppression]], G-040 Stimulation-Evoked Recording Artifacts, and Q-025 are planned as supplementary dependencies.
+M-124 Timing Coordination of Stimulation and Recording, M-046 Stimulation Artifact Suppression, G-040 Stimulation-Evoked Recording Artifacts, and Q-025 are planned as supplementary dependencies.
 
 Formal main text should record neural recording, stimulation events, actual data quality, processing methods, and decoding results separately, verifying the true temporal relation between stimulation and recording and the evaluation of mutual interference in the study.
 
@@ -185,7 +185,7 @@ The above is neither a presupposed causal chain nor a clinical validation hierar
 
 ### 13. Visual, Auditory, and Other Extended Sensory Neuroprostheses
 
-Extended application entries are retained based on A-023 and A-024. Background is planned from C-024 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Visual Cortex|Visual Cortex]], C-025 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Auditory Cortex|Auditory Cortex]], and C-008 Neuroprostheses.
+Extended application entries are retained based on A-023 and A-024. Background is planned from C-024 Visual Cortex, C-025 Auditory Cortex, and C-008 Neuroprostheses.
 
 The formal article should verify the actual neural interface location, perceptual object, study population, tasks, evaluation, and research limitations separately. In particular, distinguish general sensory neuroprostheses from information-interaction relations required by a strict BCI definition.
 
@@ -201,7 +201,7 @@ Currently only candidate names from the master blueprint are available; no speci
 
 ### 15. Sensory Safety, Long-Term Use, and User Autonomy
 
-Q-027 "How are the safety boundaries of long-term neural stimulation determined?", C-083, M-133 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Electrical Stimulation Safety Testing|Electrical Stimulation Safety Testing]], M-153 Adverse Event and Risk–Benefit Assessment, and M-154 Longitudinal Follow-Up in Real-World Environments are planned as supplementary candidates.
+Q-027 "How are the safety boundaries of long-term neural stimulation determined?", C-083, M-133 Electrical Stimulation Safety Testing, M-153 Adverse Event and Risk–Benefit Assessment, and M-154 Longitudinal Follow-Up in Real-World Environments are planned as supplementary candidates.
 
 Formal main text must distinguish immediate perceptual results, long-term sensory stability, device operation, and professional safety verification, retaining the observation scope and adverse events of actual studies.
 
@@ -226,8 +226,8 @@ Reviewed Foundation main text, original studies, and device verification materia
 | F/C01, F/C04, F/Q04 (supplementary candidates) | Neuroprosthesis boundaries, sensorimotor integration, and five questions |
 | F/M04, F/M11, F/M12, F/C09 (supplementary candidates) | Artifacts, system safety, function, and user evaluation |
 
-The above are candidate dependencies pending verification. Further reading directions: R-03, R-04, R-12, R-13, R-15, R-17, R-19, R-24, R-25, R-28; D-16, D-20; P-06, P-07, P-08. Candidate navigation entries N/A04 and N/T04.
+The above are candidate dependencies pending verification. Further reading directions: R-03, R-04, R-12, R-13, R-15, R-17, R-19, R-24, R-25, R-28; D-16, D-20; P-06, P-07, P-08. Candidate navigation entries N/A04 and N/T04 are to be connected after review.
 
-## 关键文献与资料
+## References
 
 Editorial basis: R-27 and related candidate nodes of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; _BCI Knowledge Curation Construction Agent Prompt v1.0_. The above materials support scope and editorial conventions only, and do not constitute evidence of sensory mechanisms, functional improvement, or stimulation safety. Reviewed Foundation main text and original studies have not been obtained, so no scientific citations or reference table are established for now.

@@ -1,17 +1,14 @@
 ---
 publish: true
-type: concept
-title: Phase and Amplitude
-description: "Characterizing the periodic position and strength of oscillatory signals, covering the phase angle and modulus of complex spectra, instantaneous phase and envelope of analytic signals, circular statistics, cross-frequency relationships, and limits of real-time phase estimation."
 aliases:
-- Phase and amplitude
-- Instantaneous phase
-- Instantaneous amplitude
-- Phase angle
-- Instantaneous phase
-- Amplitude envelope
-review_status: needs_review
-agent: GPT-6.2
+  - Phase and amplitude
+  - Instantaneous phase
+  - Instantaneous amplitude
+  - Phase angle
+  - Amplitude envelope
+title: Phase and Amplitude
+description: Characterizing the periodic position and strength of oscillatory signals, covering the phase angle and modulus of complex spectra, instantaneous phase and envelope of analytic signals, circular statistics, cross-frequency relationships, and limits of real-time phase estimation.
+created: 2026-12-18T17:43:03.942Z
 ---
 
 # Phase and Amplitude
@@ -129,7 +126,7 @@ $$
 \bar\phi=\arg\bar u,\quad R=|\bar u|.
 $$
 
-$R$ is the mean resultant vector length, between 0 and 1. If $R=0$, the mean direction is undefined. Circular variance is commonly expressed as $1-R$. For phase across trials at the same time–frequency point, $R$ can represent inter-trial phase consistency (ITPC); for the phase difference between two signals $\phi_{y,j}-\phi_{x,j}$, the corresponding quantity is PLV. For the latter, see the distinction from amplitude-weighted coherence under "[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Coherence|Coherence]]" in this batch (Bastos & Schoffelen, 2016, Front. Syst. Neurosci.).
+$R$ is the mean resultant vector length, between 0 and 1. If $R=0$, the mean direction is undefined. Circular variance is commonly expressed as $1-R$. For phase across trials at the same time–frequency point, $R$ can represent inter-trial phase consistency (ITPC); for the phase difference between two signals $\phi_{y,j}-\phi_{x,j}$, the corresponding quantity is PLV. For the latter, see the distinction from amplitude-weighted coherence under "Coherence" in this batch (Bastos & Schoffelen, 2016, Front. Syst. Neurosci.).
 
 These quantities describe only the degree of phase concentration and do not measure the absolute amplitude of neural activity. With small trial samples, nonzero concentration may still be sampling bias, and a uniform numerical threshold should not be used to infer phase locking.
 
@@ -194,16 +191,16 @@ Basis: (Zrenner et al., 2020, NeuroImage; Donoghue et al., 2020, Nat. Neurosci.;
 
 ## Related Nodes
 
-Related nodes in this batch: [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Time-Domain and Frequency-Domain Representations|Time-Domain and Frequency-Domain Representations]]; [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Autocorrelation and Cross-Correlation|Autocorrelation and Cross-Correlation]]; [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Coherence|Coherence]]. Formal independent nodes on topics such as phase synchronization, cross-frequency coupling, and neural oscillation waveform analysis await verification.
+Related nodes in this batch: Time-Domain and Frequency-Domain Representations; Autocorrelation and Cross-Correlation; Coherence. Formal independent nodes on topics such as phase synchronization, cross-frequency coupling, and neural oscillation waveform analysis await verification.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institutions, year, and title | Journal/publication information | DOI/stable link | Nature of the source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | NumPy, accessed 2026, DFT | NumPy. Discrete Fourier Transform | NumPy v2.5 Manual (version of the page at the time of access) | https://numpy.org/doc/stable/reference/routines.fft.html | Official technical documentation | DFT, inverse transform, frequency ordering, and normalization; not neurophysiological evidence. |
 | SciPy, accessed 2026, Signal Processing | SciPy. Signal Processing (scipy.signal) | SciPy v1.18.0 Manual (version of the page at the time of access) | https://docs.scipy.org/doc/scipy/tutorial/signal.html | Official technical tutorial | Correlation, Spectral Analysis, and STFT sections; mathematical definitions, windows, spectral scaling, and estimation conditions. |
 | SciPy, accessed 2026, hilbert | SciPy. scipy.signal.hilbert | SciPy v1.18.0 Manual (version of the page at the time of access) | https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.hilbert.html | Official technical documentation | Analytic signal, Hilbert transform, and instantaneous amplitude/phase/frequency. |
-| Bastos & Schoffelen, 2016, Front. Syst. Neurosci. | Bastos AM, Schoffelen JM (2016). A Tutorial Review of [[TBF-BS/EN/03_Methods and Models/Data Analysis/Functional Connectivity Analysis\|Functional Connectivity Analysis]] Methods and Their Interpretational Pitfalls | 9:175; published 2016-01-08 | https://doi.org/10.3389/fnsys.2015.00175 | Methods review and simulations | [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Coherence\|Coherence]], phase synchronization, and interpretive pitfalls; does not support direct causal inference from functional connectivity. |
+| Bastos & Schoffelen, 2016, Front. Syst. Neurosci. | Bastos AM, Schoffelen JM (2016). A Tutorial Review of Functional Connectivity Analysis Methods and Their Interpretational Pitfalls | 9:175; published 2016-01-08 | https://doi.org/10.3389/fnsys.2015.00175 | Methods review and simulations | Coherence, phase synchronization, and interpretive pitfalls; does not support direct causal inference from functional connectivity. |
 | Zrenner et al., 2020, NeuroImage | Zrenner C et al. (2020). The shaky ground truth of real-time phase estimation | 214:116761 | https://doi.org/10.1016/j.neuroimage.2020.116761 | Methods and human-data study (abstract and public full-text excerpts verified) | 140-participant data, phase uncertainty at low amplitude and low SNR, and boundaries of causal estimation. |
 | Cole & Voytek, 2017, Trends Cogn. Sci. | Cole SR, Voytek B (2017). Brain Oscillations and the Importance of Waveform Shape | 21(2):137–149 | https://doi.org/10.1016/j.tics.2016.12.008 | Review (bibliographic details and research topic verified) | Nonsinusoidal waveform shape as an independent research topic; no specific measured values that were not verified are cited. |
 | Tort et al., 2010, J. Neurophysiol. | Tort ABL et al. (2010). Measuring phase-amplitude coupling between neuronal oscillations of different frequencies | 104(2):1195–1210 | https://doi.org/10.1152/jn.00106.2010 | Original methods study (abstract verified; journal notes an erratum) | Definition and scope of PAC research; specific experimental values from the unverified erratum content are not used here. |

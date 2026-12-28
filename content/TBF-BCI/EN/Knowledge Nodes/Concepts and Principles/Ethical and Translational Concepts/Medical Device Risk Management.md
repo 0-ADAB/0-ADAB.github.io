@@ -1,8 +1,5 @@
 ---
 publish: true
-type: concept
-title: "Medical Device Risk Management"
-description: "Medical device risk management is a systematic process of identifying hazards, estimating and evaluating risks, implementing controls, and monitoring their effectiveness throughout the device lifecycle. ISO 14971:2019 specifies the terminology, principles, and process, explicitly applies them to all stages of the medical device lifecycle, but does not specify acceptable risk levels; China has adopted it as GB/T 42062-2022. The Regulation on the Supervision and Administration of Medical Devices lists 'risk management and whole-process control' as regulatory principles and requires product risk analysis materials in registration submissions. For brain–computer interfaces, risk resides at three levels: implantation surgery, system reliability, and neural data/decoding."
 aliases:
   - Risk Management
   - Medical Device Risk Management
@@ -10,8 +7,9 @@ aliases:
   - medical device risk management
   - ISO 14971
   - GB/T 42062
-review_status: needs_review
-agent: DeepSeek-V4.1-Flash
+title: Medical Device Risk Management
+description: "Medical device risk management is a systematic process of identifying hazards, estimating and evaluating risks, implementing controls, and monitoring their effectiveness throughout the device lifecycle. ISO 14971:2019 specifies the terminology, principles, and process, explicitly applies them to all stages of the medical device lifecycle, but does not specify acceptable risk levels; China has adopted it as GB/T 42062-2022. The Regulation on the Supervision and Administration of Medical Devices lists 'risk management and whole-process control' as regulatory principles and requires product risk analysis materials in registration submissions. For brain–computer interfaces, risk resides at three levels: implantation surgery, system reliability, and neural data/decoding."
+created: 2026-12-18T17:30:39.946Z
 ---
 
 # Medical Device Risk Management
@@ -62,7 +60,7 @@ Three core judgments:
 
 ## Relationship to Brain–Computer Interfaces
 
-1. **Risk is distributed across three levels.** Implantation and surgery level: brain injury, inflammatory response, skin erosion and abnormal bone growth, electromagnetic radiation, and attenuation or disappearance of brain signals and device failure during long-term use (S4, Guideline 5.2); system level: reliability, controllability, and safety, device identity authentication, information encryption, and system protection (S4, Guideline 4.5); data and algorithm level: neural data leakage and decoding errors (see the [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Neural Data Privacy and Mental Privacy|Neural Data Privacy and Mental Privacy]] node).
+1. **Risk is distributed across three levels.** Implantation and surgery level: brain injury, inflammatory response, skin erosion and abnormal bone growth, electromagnetic radiation, and attenuation or disappearance of brain signals and device failure during long-term use (S4, Guideline 5.2); system level: reliability, controllability, and safety, device identity authentication, information encryption, and system protection (S4, Guideline 4.5); data and algorithm level: neural data leakage and decoding errors (see the Neural Data Privacy and Mental Privacy node).
 2. **Ethical review turns risk management into process requirements.** Section 3.4 of the Ethical Guidelines for Brain–Computer Interface Research requires controlling research risks with high scientific standards and professional norms, conducting ethical and data security reviews, monitoring risk throughout the research process, and dynamically adjusting control and management measures (S4); section 4.5 requires establishing operating procedures, error-correction mechanisms, emergency plans, termination procedures, and remedial emergency guidance (S4).
 3. **The registration pathway makes risk materials mandatory.** Article 14 of the Regulation on the Supervision and Administration of Medical Devices lists "product risk analysis materials" among registration/filing materials; Article 20 requires registrants to formulate post-market study and risk control plans, conduct adverse event surveillance and re-evaluation, and establish traceability and recall systems (S3).
 4. **The preclinical evidence chain serves risk estimation.** Guideline 4.1 requires biocompatibility test reports, type test reports, and large-animal safety and efficacy reports; invasive research must have sufficient safety and efficacy evidence and minimize tissue damage and infection risk (S4).
@@ -93,9 +91,9 @@ Three core judgments:
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Informed Consent and Decision-Making Capacity|Informed Consent and Decision-Making Capacity]] — Risk disclosure and assessment of decision-making capacity (this page is still a skeleton)
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Total Lifecycle Cost and Payment Accessibility|Total Lifecycle Cost and Payment Accessibility]] — Costs of failure, recall, and reimplantation
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| No. | Source | Type/institution | Date | Core conclusions/use | Link |
 |---|---|---|---|---|---|
 | S1 | ISO 14971:2019 Medical devices — Application of risk management to medical devices | International standard / ISO | 2019-12-10 | Specifies risk management terminology, principles, and process; applies throughout the lifecycle; does not specify acceptable levels; may be incorporated into a QMS | https://www.ndls.org.cn/standard/detail/0d32278dd05ca810df07337c707b7ba6 |
 | S2 | GB/T 42062-2022 Medical devices — Application of risk management to medical devices | National standard / Standardization Administration | Published 2022-10-14, implemented 2023-11-01 | National adoption of ISO 14971:2019; currently effective | https://www.ndls.org.cn/standard/detail/01fef0a87427fdaa3686c695f52fd790 |

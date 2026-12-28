@@ -1,11 +1,8 @@
 ---
 publish: true
-type: application
-title: "Brain-Controlled Letter Spelling and Text Input"
-description: "An assistive communication application that uses brain activity to control character selection and text editing, covering evoked-potential spelling, neurofeedback, implanted keyboard control, language-model-assisted input, and home-use evidence."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: Brain-Controlled Letter Spelling and Text Input
+description: An assistive communication application that uses brain activity to control character selection and text editing, covering evoked-potential spelling, neurofeedback, implanted keyboard control, language-model-assisted input, and home-use evidence.
+created: 2026-12-19T06:26:15.576Z
 ---
 
 # Brain-Controlled Letter Spelling and Text Input
@@ -25,7 +22,7 @@ This application mainly recognizes selection commands, rather than directly deco
 | Amyotrophic lateral sclerosis (ALS) with severe motor and speech impairment | Express messages when keyboard and speech input are limited | Noninvasive P300 has patient experiments and home-use studies (Nijboer et al., 2008, Clin Neurophysiol; Wolpaw et al., 2018, Neurology) |
 | Tetraplegia due to spinal cord injury and other causes | Operate a virtual keyboard, input and edit text | Intracortical cursor control has human input tasks and tablet-use studies (Pandarinath et al., 2017, eLife; Nuyujukian et al., 2018, PLoS One) |
 | Locked-in syndrome (LIS) | Establish a communication channel independent of original hand movement | Implanted switches and spelling studies with different sensory modalities both have single-case evidence, but the latter also include failure results (Vansteensel et al., 2016, N Engl J Med; Kaufmann et al., 2013, Front Neurosci) |
-| Completely locked-in state (CLIS) | Attempt character selection in the absence of reliable voluntary muscle output | [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback\|Neurofeedback]] spelling reports exist in patients described by authors as CLIS; population effectiveness cannot be inferred (Chaudhary et al., 2022, Nat Commun) |
+| Completely locked-in state (CLIS) | Attempt character selection in the absence of reliable voluntary muscle output | Neurofeedback spelling reports exist in patients described by authors as CLIS; population effectiveness cannot be inferred (Chaudhary et al., 2022, Nat Commun) |
 
 This application is a functional substitute within augmentative and alternative communication (AAC). Actual use should be compared with available eye control, residual-muscle switches, and other assistive methods; BCI is not presupposed to be more suitable.
 
@@ -64,7 +61,7 @@ This node distinguishes four levels: raw neural recordings, decoded selections o
 | P300 row-column spelling | Attend to a character, repeat stimulation, classify to determine the target | Copying and autonomous message composition in ALS patients (Nijboer et al., 2008, Clin Neurophysiol) |
 | SSVEP spelling | Gaze at the encoded target, select based on the periodic EEG response | High-speed spelling experiments and target selection in ALS patients (Chen et al., 2015, Proc Natl Acad Sci USA; Wang et al., 2025, Quant Imaging Med Surg) |
 | Auditory or tactile selection | Attend to the corresponding sound or tactile event, then select a character | Single-case comparison in locked-in patients across modalities (Kaufmann et al., 2013, Front Neurosci) |
-| [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback\|Neurofeedback]] and scanning input | Modulate neural activity, accept the target character level by level | Early SCP implementations and implanted auditory neurofeedback reports (Birbaumer et al., 1999, Nature; Chaudhary et al., 2022, Nat Commun) |
+| Neurofeedback and scanning input | Modulate neural activity, accept the target character level by level | Early SCP implementations and implanted auditory neurofeedback reports (Birbaumer et al., 1999, Nature; Chaudhary et al., 2022, Nat Commun) |
 | Implanted cursor input | Decode motor-control signals to operate a virtual keyboard | Copying and commercial tablet operation in paralyzed participants (Pandarinath et al., 2017, eLife; Nuyujukian et al., 2018, PLoS One) |
 | Large-language-model-assisted spelling | Select characters, candidate words, and phrases, and edit | ChatBCI-Assist online input experiments (Hong et al., 2026, IEEE Trans Biomed Eng) |
 
@@ -188,11 +185,11 @@ Access and storage permissions for neural data, messages, language-model inputs,
 
 This round did not fully verify cross-language clinical comparisons, long-term cost-effectiveness, maintenance support, and population quality-of-life benefit. The above recommendations are application-review matters, not events that have occurred or unified clinical standards.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
-| (Farwell & Donchin, 1988, Electroencephalogr Clin Neurophysiol) | Farwell LA, Donchin E. 1988. Talking off the top of your head: toward a mental prosthesis utilizing event-related brain potentials. | [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography\|Electroencephalography]] and Clinical Neurophysiology, 70, 510–523 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/2461285/) · [Publisher](https://www.sciencedirect.com/science/article/pii/0013469488901496) | Foundational human study | Abstract search excerpts and paradigm descriptions from later original studies; direct page access restricted, unverified performance data not cited. |
+| (Farwell & Donchin, 1988, Electroencephalogr Clin Neurophysiol) | Farwell LA, Donchin E. 1988. Talking off the top of your head: toward a mental prosthesis utilizing event-related brain potentials. | Electroencephalography and Clinical Neurophysiology, 70, 510–523 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/2461285/) · [Publisher](https://www.sciencedirect.com/science/article/pii/0013469488901496) | Foundational human study | Abstract search excerpts and paradigm descriptions from later original studies; direct page access restricted, unverified performance data not cited. |
 | (Birbaumer et al., 1999, Nature) | Birbaumer N et al. 1999. A spelling device for the paralysed. | Nature, 398, 297–298 | [DOI](https://doi.org/10.1038/18581) | Early human study | Publisher and database search excerpts; supports the historical SCP spelling implementation, cases not fully reviewed. |
 | (Nijboer et al., 2008, Clin Neurophysiol) | Nijboer F et al. 2008. A P300-based brain-computer interface for people with amyotrophic lateral sclerosis. | Clinical Neurophysiology | [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2853977/) | Original patient study | Full-text webpage abstract, introduction, and part of methods consulted; supports two-phase online and offline data, trial-by-trial results not reviewed. |
 | (Brunner et al., 2010, J Neural Eng) | Brunner P, Joshi S, Briskin S, Wolpaw JR, Bischof H, Schalk G. 2010. Does the 'P300' speller depend on eye gaze? | Journal of Neural Engineering, 7(5), 056013 | [DOI](https://doi.org/10.1088/1741-2560/7/5/056013) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/20858924/) | Human controlled experiment | Complete PubMed abstract and figure captions; supports the 17-person gaze-condition comparison, not directly extrapolated to patients. |

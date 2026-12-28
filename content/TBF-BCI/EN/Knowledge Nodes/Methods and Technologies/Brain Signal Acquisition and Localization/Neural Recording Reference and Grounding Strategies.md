@@ -1,15 +1,13 @@
 ---
 publish: true
-type: method
+aliases:
+  - Neural recording referencing and grounding
+  - Reference electrode and ground
+  - EEG/iEEG re-referencing
+  - Neuroelectrophysiological referencing and grounding
 title: Neural Recording Reference and Grounding Strategies
 description: Distinguishes the reference electrode, common-mode control, and protective ground of neural potential-difference recording, establishes models of hardware differential measurement and digital re-referencing, and evaluates them by recording type and decoding target.
-aliases:
-- Neural recording referencing and grounding
-- Reference electrode and ground
-- EEG/iEEG re-referencing
-- Neuroelectrophysiological referencing and grounding
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-19T06:26:15.127Z
 ---
 
 # Neural Recording Reference and Grounding Strategies
@@ -348,21 +346,21 @@ To be supplemented: the clauses and versions of IEC electrical safety and EEG-sp
 
 10–20 and 10–10 electrode placement systems; electrocorticographic recording (ECoG); stereotactic EEG recording (SEEG); intracortical extracellular electrical recording; intravascular neural electrical recording; EEG source localization. All of the above are methods related to this node; formal archiving and wikilink targets have not yet been confirmed.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| Citation in text | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |
 | (Mercier et al., 2022, Neuroimage)|Mercier MR et al. Advances in human intracranial electroencephalography research, guidelines and good practices|2022:119438|<https://doi.org/10.1016/j.neuroimage.2022.119438>|Methodological review and recommendations|Main text §§1.3.2, 3.3, 4.2.3.8; online reference/ground and re-referencing explanations |
 | (Metting van Rijn et al., 1990, Med Biol Eng Comput)|Metting van Rijn AC, Peper A, Grimbergen CA. High-quality recording of bioelectric events. Part 1. Interference reduction, theory and practice|1990|<https://pubmed.ncbi.nlm.nih.gov/2277538/>|Bioelectric engineering methods paper|Abstract and the authors' public webpage <https://www.biosemi.com/publications/artikel3.htm>; interference and impedance-mismatch model |
 | (Winter & Webster, 1983, IEEE TBME)|Winter BB, Webster JG. Driven-right-leg circuit design|1983|<https://doi.org/10.1109/TBME.1983.325168>|Engineering methods paper|Literature identity and abstract entry verified; the specific circuit was not reviewed item by item |
 | (BioSemi, CMS/DRL FAQ)|BioSemi. CMS and DRL electrodes FAQ|Online vendor documentation, retrieved 2026-12-08|<https://www.biosemi.com/faq/cms%26drl.htm>|Official device technical description|Supports only the common-mode feedback architecture of this named system |
-| (ACNS, 2016, Guideline 1)|American Clinical Neurophysiology Society. Guideline 1: Minimum Technical Requirements for Performing Clinical [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography\|Electroencephalography]]|2016|<https://doi.org/10.1097/WNP.0000000000000308>|Clinical technical guideline|Formal content retrievable; impedance imbalance, common mode, technical safety |
+| (ACNS, 2016, Guideline 1)|American Clinical Neurophysiology Society. Guideline 1: Minimum Technical Requirements for Performing Clinical Electroencephalography|2016|<https://doi.org/10.1097/WNP.0000000000000308>|Clinical technical guideline|Formal content retrievable; impedance imbalance, common mode, technical safety |
 | (AES/ILAE, 2017, Animal EEG Standards)|AES/ILAE Translational Task Force. Standards for data acquisition and software-based analysis of in vivo electroencephalography recordings from animals: A TASK1-WG5 report|2017|<https://pmc.ncbi.nlm.nih.gov/articles/PMC5683416/>|Animal research methods report|Full text retrievable; recording common node, grounding, and isolation; not human wiring guidance |
 | (Peltola et al., 2023, Clin Neurophysiol)|Peltola ME et al. Routine and sleep EEG: Minimum recording standards of the International Federation of Clinical Neurophysiology and the International League Against Epilepsy|147:108–120|<https://doi.org/10.1016/j.clinph.2023.01.002>|Joint clinical guideline|§3.2.2 verified in the preceding node; this round re-checked the literature entry, conditional impedance recommendations |
 | (Yao et al., 2019, Brain Topogr)|Yao D et al. Which Reference Should We Use for EEG and ERP practice?|2019|<https://doi.org/10.1007/s10548-019-00707-x>|Methodological review|Abstract and retrievable full text; reference types, REST |
 | (Hu et al., 2019, Brain Topogr)|Hu S et al. The Statistics of EEG Unipolar References: Derivations and Properties|2019|<https://doi.org/10.1007/s10548-019-00706-y>|Mathematical methods paper|Abstract and retrievable full text; unified transformation, rank, and regularized REST |
 | (Kayser & Tenke, 2015, Int J Psychophysiol)|Kayser J, Tenke CE. Issues and considerations for using the scalp surface Laplacian in EEG/ERP research: A tutorial review|2015|<https://pubmed.ncbi.nlm.nih.gov/25920962/>|Tutorial review|Abstract and publisher webpage; spatial derivatives and reference dependence |
 | (Zaveri et al., 2000, Clin Neurophysiol)|Zaveri HP et al. The effect of a scalp reference signal on coherence measurements of intracranial electroencephalograms|2000|<https://pubmed.ncbi.nlm.nih.gov/10880805/>|Original methods study|Abstract; effect of a common reference on coherence |
-| (Liu et al., 2021, Front Neurosci)|Liu S et al. Investigating Data Cleaning Methods to Improve Performance of Brain–Computer Interfaces Based on Stereo-[[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography\|Electroencephalography]]|15:725384|<https://doi.org/10.3389/fnins.2021.725384>|Original BCI study|Publisher abstract and methods excerpts; gesture decoding, mean ± standard error |
+| (Liu et al., 2021, Front Neurosci)|Liu S et al. Investigating Data Cleaning Methods to Improve Performance of Brain–Computer Interfaces Based on Stereo-Electroencephalography|15:725384|<https://doi.org/10.3389/fnins.2021.725384>|Original BCI study|Publisher abstract and methods excerpts; gesture decoding, mean ± standard error |
 | (Chetty et al., 2026, J Neural Eng)|Chetty N et al. Measuring motor intent for BCI control–A comparative analysis of signal quality of simultaneously recorded vECoG and scalp EEG|23:056022|<https://doi.org/10.1088/1741-2552/ae9eef>|Original human study|Formal abstract, PMC Results excerpts; local/IRTU reference and ECG similarity |
-| (BIDS, v1.4.0, iEEG Specification)|Brain Imaging Data Structure contributors. Intracranial [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography\|Electroencephalography]]|v1.4.0|<https://bids-specification.readthedocs.io/en/v1.4.0/04-modality-specific-files/04-intracranial-electroencephalography.html>|Official specification|Metadata for reference, ground, channels, and electrodes |
+| (BIDS, v1.4.0, iEEG Specification)|Brain Imaging Data Structure contributors. Intracranial Electroencephalography|v1.4.0|<https://bids-specification.readthedocs.io/en/v1.4.0/04-modality-specific-files/04-intracranial-electroencephalography.html>|Official specification|Metadata for reference, ground, channels, and electrodes |

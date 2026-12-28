@@ -1,15 +1,13 @@
 ---
 publish: true
-type: method
+aliases:
+  - Intracortical microstimulation
+  - ICMS
+  - 皮层微电刺激
+  - 皮层内电微刺激
 title: Intracortical Microstimulation (ICMS)
 description: Delivering electrical stimulation through microelectrodes located in the cortical parenchyma to study electrical activation of cells and networks and artificial sensation, and to provide sensory information input in bidirectional brain-computer interfaces.
-aliases:
-- Intracortical microstimulation
-- ICMS
-- 皮层微电刺激
-- 皮层内电微刺激
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-19T06:26:15.088Z
 ---
 
 # Intracortical Microstimulation (ICMS)
@@ -282,16 +280,16 @@ To be supplemented: full data and code reproduction of the 2026 formal study, th
 
 Intracortical extracellular electrical recording; cortical surface electrical stimulation; stimulation parameter encoding and sensory calibration; stimulation–recording timing coordination; closed-loop online tuning; electromagnetic compatibility and electrical safety testing. Archive paths and double-link targets have not been verified; plain text is used for now.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitation |
 | --- | --- | --- | --- | --- | --- |
 | (Histed et al., 2009, Neuron) | Histed MH, Bonin V, Reid RC. Direct activation of sparse, distributed populations of cortical neurons by electrical microstimulation | 63:508–522 | <https://doi.org/10.1016/j.neuron.2009.07.016> | Animal-mechanism primary study | Formal abstract and public text excerpts; not a human activation radius |
 | (Flesher et al., 2016, Sci Transl Med) | Flesher SN et al. Intracortical microstimulation of human somatosensory cortex | 2016-10-19 | <https://doi.org/10.1126/scitranslmed.aaf8083> | Human primary study | Formal abstract; feasibility of sensory restoration |
 | (Cogan et al., 2016, J Neural Eng) | Cogan SF et al. Tissue damage thresholds during therapeutic electrical stimulation | 13:021001 | <https://pubmed.ncbi.nlm.nih.gov/26792176/> | Safety review | Abstract and public text excerpts; macro/microelectrode damage relations differ |
 | (Hughes et al., 2021, eLife) | Hughes CL et al. Perception of microstimulation frequency in human somatosensory cortex | 10:e65128 | <https://doi.org/10.7554/eLife.65128> | Human primary study | Formal paper webpage, figures, and data entry; two participants, non-monotonic frequency effect |
 | (Flesher et al., 2022, Brain Stimul) | Flesher SN et al. Effects of stimulus pulse rate on somatosensory adaptation in the human cortex | 2022 | <https://doi.org/10.1016/j.brs.2022.05.021> | Human primary study | Formal abstract; sensory adaptation, not all effect sizes checked |
-| (PMID 37949923) | [[TBF-BS/EN/03_Methods and Models/Causal Interventions/Microstimulation\|Microstimulation]] of human somatosensory cortex evokes task-dependent, spatially patterned responses in motor cortex | 2023 online record | <https://pubmed.ncbi.nlm.nih.gov/37949923/> | Human primary study | Abstract; three people, S1 stimulation and M1 responses; authors and volume/issue to be checked |
+| (PMID 37949923) | Microstimulation of human somatosensory cortex evokes task-dependent, spatially patterned responses in motor cortex | 2023 online record | <https://pubmed.ncbi.nlm.nih.gov/37949923/> | Human primary study | Abstract; three people, S1 stimulation and M1 responses; authors and volume/issue to be checked |
 | (Flesher et al., 2021, Science) | Flesher SN et al. A brain-computer interface that evokes tactile sensations improves robotic arm control | 2021 | <https://doi.org/10.1126/science.abd0380> | Human bidirectional BCI primary study | Abstract and public manuscript results; successful-trial time |
 | (Greenspon et al., 2026, Sci Transl Med) | Greenspon CM et al. Long-term safety and efficacy of intracortical microstimulation in humans | 18(858):eaec3728, 2026-07-15 | <https://doi.org/10.1126/scitranslmed.aec3728> | Human long-term early feasibility study | Formal abstract and PMC <https://pmc.ncbi.nlm.nih.gov/articles/PMC13633572/> excerpts; 27 years, effective electrodes and events; distinct from preprint |
 | (Hughes et al., 2026, Nat Biomed Eng) | Hughes C et al. Neural mechanisms underlying intracortical microstimulation for sensory restoration | 2026 | <https://doi.org/10.1038/s41551-025-01583-6> | Mechanism review | Publisher webpage and abstract; mechanism and interpretive boundaries |

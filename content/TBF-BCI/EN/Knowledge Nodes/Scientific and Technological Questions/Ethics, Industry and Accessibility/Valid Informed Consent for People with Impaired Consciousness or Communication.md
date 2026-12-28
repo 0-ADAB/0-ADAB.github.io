@@ -1,11 +1,8 @@
 ---
 publish: true
-type: question
-title: "How Can People with Impaired Consciousness or Communication Obtain Valid Informed Consent?"
-description: "Organizing decision-making capacity, supported communication, surrogate consent, assent, dissent, and ongoing consent for people with disorders of consciousness, locked-in state, or limited communication in BCI research, distinguishing evidence boundaries among consciousness detection, communication reliability, and valid consent."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: How Can People with Impaired Consciousness or Communication Obtain Valid Informed Consent?
+description: Organizing decision-making capacity, supported communication, surrogate consent, assent, dissent, and ongoing consent for people with disorders of consciousness, locked-in state, or limited communication in BCI research, distinguishing evidence boundaries among consciousness detection, communication reliability, and valid consent.
+created: 2026-12-19T06:26:15.707Z
 ---
 
 # How Can People with Impaired Consciousness or Communication Obtain Valid Informed Consent?
@@ -44,7 +41,7 @@ Basis: Appelbaum & Grisso, 1988, N Engl J Med; Bodien et al., 2024, N Engl J Med
 
 | Evaluation level | Question to answer | What it cannot independently prove |
 | --- | --- | --- |
-| [[TBF-BS/EN/02_Research Objects and Scales/Whole-Brain States and Physiological Processes/Arousal\|Arousal]] and consciousness | Whether detectable evidence of consciousness or cognitive activity exists | The patient understands all research information |
+| Arousal and consciousness | Whether detectable evidence of consciousness or cognitive activity exists | The patient understands all research information |
 | Command following | Whether reproducible behavior or brain activity can be produced on request | Ability to make complex risk decisions autonomously |
 | Communication channel | Whether options can be stably expressed and errors distinguished from non-response | The expressed choice is necessarily based on full understanding |
 | Decision-making capacity | Whether one can understand, appreciate consequences, deliberate, and express a choice | The choice is certainly free of outside pressure |
@@ -207,14 +204,14 @@ The following are questions this round could not fully answer and do not represe
 - How do jurisdictions recognize the person's consent and documentation form expressed through assisted communication or brain control?
 - Can supported-consent frameworks reduce misjudgment, involuntary participation, and unnecessary exclusion in real BCI research?
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/body, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Appelbaum & Grisso, 1988, N Engl J Med) | Appelbaum PS, Grisso T. Assessing Patients' Capacities to Consent to Treatment | N Engl J Med 319, 1635–1638 | https://doi.org/10.1056/NEJM198812223192504 | Clinical concept and assessment framework | Abstract; four decision capacities, not a BCI-specific test |
 | (Monti et al., 2010, N Engl J Med) | Monti MM, Vanhaudenhuyse A, Coleman MR, et al. Willful Modulation of Brain Activity in Disorders of Consciousness | N Engl J Med 362, 579–589 | https://doi.org/10.1056/NEJMoa0905370 | Original human study | Abstract and results discussion; 54 people, 5 positive, 1 basic communication |
 | (Bodien et al., 2024, N Engl J Med) | Bodien YG, Allanson J, Cardone P, et al. Cognitive Motor Dissociation in Disorders of Consciousness | N Engl J Med 391, 598–608 | https://doi.org/10.1056/NEJMoa2400645 | Multicenter prospective cohort | Abstract; 353 people, two behavioral groups, and neural-detection results |
-| (Laigaard et al., 2026, Eur J Neurol) | Laigaard PP, Abla FW, Hassani M, Eigenbrodt AK, Kondziella D. Cognitive Motor Dissociation in Disorders of Consciousness: An Individual Participant Data [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Meta-Analysis\|Meta-Analysis]] | European Journal of Neurology 33(8), e70713 | https://doi.org/10.1111/ene.70713 | Individual participant data meta-analysis | PubMed abstract; 56 studies, 1,248 people, and related factors |
+| (Laigaard et al., 2026, Eur J Neurol) | Laigaard PP, Abla FW, Hassani M, Eigenbrodt AK, Kondziella D. Cognitive Motor Dissociation in Disorders of Consciousness: An Individual Participant Data Meta-Analysis | European Journal of Neurology 33(8), e70713 | https://doi.org/10.1111/ene.70713 | Individual participant data meta-analysis | PubMed abstract; 56 studies, 1,248 people, and related factors |
 | (Giacino et al., 2018, Neurology) | Giacino JT, et al. Practice guideline update recommendations summary: Disorders of consciousness | Neurology, 2018 | https://doi.org/10.1212/WNL.0000000000005926 | Clinical guideline | Public text recommendations and rationale; repeated standardized assessment |
 | (Young et al., 2026, Device) | Young MJ, Sandbrink JD, Cabrera LY, et al. Unifying Consent Standards for Implantable Brain-Computer Interfaces | Device, online 2026-08-11, 101271 | https://doi.org/10.1016/j.device.2026.101271 | Ethics framework and checklist | PubMed abstract, PMC search snippets; direct full-text access limited, implementation effect not verified |
 | (National Health Commission et al., 2023, Ethical Review Measures) | National Health Commission, Ministry of Education, Ministry of Science and Technology, National Administration of Traditional Chinese Medicine: Measures for Ethical Review of Life Science and Medical Research Involving Humans | Guo Wei Ke Jiao Fa \[2023] No. 4, 2023 | https://big5.www.gov.cn/gate/big5/www.gov.cn/zhengce/zhengceku/2023-02/28/content\_5743658.htm | Chinese research ethics regulation | Articles 33–38, government public text |

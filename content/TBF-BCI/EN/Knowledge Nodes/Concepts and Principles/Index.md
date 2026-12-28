@@ -1,41 +1,175 @@
 ---
 publish: true
 title: Concepts and Principles
-description: Organizes the domain definitions and classification of brain–computer interfaces, principles of neuroscience and measurement, foundations of signal statistics and control, clinical goals, evaluation evidence, and concepts of ethics and translation.
+description: This section covers foundational concepts, definitions, theoretical frameworks, and taxonomies of brain-computer interfaces
 created: 2026-12-18T17:24:34.598Z
+tags:
+  - type/navigation
+  - layer/navigation
 ---
 
 # Concepts and Principles
 
-## Type Overview
+This section covers foundational concepts, definitions, theoretical frameworks, and taxonomies of brain-computer interfaces. 10 topic groups and 111 articles. For a first read, start with [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Hybrid Brain-Computer Interface|Hybrid Brain-Computer Interface]].
 
-Concepts and Principles is one of the foundational node types in the knowledge foundation (Foundation) of brain–computer interfaces (Brain–Computer Interface, BCI), organizing independent specialized concepts, scientific principles, and general theoretical knowledge. This type encompasses the field boundaries and classification of brain–computer interfaces, the physiological and anatomical foundations of neural activity, neural representation and cognitive behavior, measurement physics and materials, signal statistics and control interaction, as well as basic knowledge such as clinical rehabilitation, evaluation evidence, and ethical translation.
+## Read by Topic
 
-This type mainly answers what concepts are needed to understand brain–computer interfaces, how different concepts are distinguished, and what foundational knowledge is required when reading about specific signals, technologies, devices, systems, applications, and scientific questions. It involves not only neuroscience and engineering principles, but also the concepts needed to understand clinical goals, research evidence, and practical conditions of use. At present, it is divided into ten groups according to the original knowledge organization structure, covering 111 foundational node list entries.
+Click any article title to start reading.
 
-## Core Knowledge Groups
+### Domain Boundaries and Classification
 
-> This page is organized on the basis of the Content list and the overview drafts of the ten groups; the group introductions and knowledge associations are editorial overviews and have not yet been verified against the main texts of individual foundational nodes or the research evidence.
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Hybrid Brain-Computer Interface|Hybrid Brain-Computer Interface]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Open-Loop and Closed-Loop Brain-Computer Interface|Open-Loop and Closed-Loop Brain-Computer Interfaces]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)|Brain-Computer Interface (BCI)]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Classification of BCI by Invasiveness|Classification of BCI by Invasiveness]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Classification of BCI by Signal Modality|Classification of Brain-Computer Interfaces by Signal Modality]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Information Flow Directions in Brain-Computer Interfaces|Information Flow Directions in Brain-Computer Interfaces]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/History of Brain-Computer Interfaces and Evolution of Key Paradigms|History of Brain-Computer Interfaces and Evolution of Key Paradigms]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Boundary Between Neuromodulation and Brain-Computer Interfaces|Boundary Between Neuromodulation and Brain-Computer Interfaces]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Neural Prosthesis|Neural Prosthesis]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Synchronous and Asynchronous BCI Control Modes|Synchronous and Asynchronous BCI Control Modes]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Interaction Taxonomy of Active, Reactive, and Passive Brain-Computer Interfaces|Interaction Taxonomy of Active, Reactive, and Passive Brain-Computer Interfaces]]
 
-- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Index|Domain Boundaries and Classification]] (11 items): Clarifies the basic definition and domain scope of brain–computer interfaces, introduces classification dimensions such as invasiveness, direction of information exchange, interaction type, signal modality, and control mode, and distinguishes related concepts inside and outside the field through hybrid brain–computer interfaces, neuroprostheses, the boundaries of neuromodulation, and the history of development.
-- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Index|Neural Cells and Electrophysiology]] (10 items): Starts from cellular-level concepts such as neurons and glial cells, membrane potential, and synaptic transmission, extends to neural population activity, neural oscillations, synchronization, and phase coupling, and incorporates neural plasticity and neurovascular coupling, providing a foundation for understanding the physiological background of different neural signals.
-- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Index|Brain Regions and Functional Organization]] (11 items): Organizes knowledge on motor, somatosensory, visual, auditory, and speech-language related brain regions, functional networks, neural circuits, conduction pathways, and the anatomy of the meninges and cerebral blood vessels, focusing on the anatomical structures in which neural activity occurs and the related functional organization.
-- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Index|Neural Representation and Cognitive Behavior]] (16 items): Centers on concepts such as neural coding, population coding, motor planning and intention, different motor and speech tasks, attention and arousal, sensorimotor integration, and learning, organizing knowledge of neural representation related to tasks, behavioral variables, and cognitive states.
-- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Index|Measurement Physics and Materials]] (14 items): Approaches the physical foundations of measurement through concepts related to bioelectrical conduction, electrode interfaces, electrochemistry, optics, magnetism, ultrasound, and blood oxygenation, and incorporates knowledge needed to understand measurement conditions and neural interface materials, such as interference, spatiotemporal resolution, biocompatibility, and tissue response.
-- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Index|Signal and Statistical Foundations]] (17 items): Organizes concepts such as sampling, signal-to-noise ratio, time–frequency representation, stationarity, correlation and coherence, statistical inference, model generalization and drift, observability and identifiability, and information theory, providing a foundation for distinguishing signal description, statistical association, predictive capability, and model evaluation.
-- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Index|Control and Interaction Foundations]] (12 items): Centers on concepts such as state space, feedback control, stability, discrete and continuous control, closed-loop latency, sensory feedback, neurofeedback, shared control, and human–machine co-adaptation, organizing theoretical knowledge on dynamic system behavior, user engagement, and feedback interaction.
-- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Clinical and Rehabilitation Foundations/Index|Clinical and Rehabilitation Foundations]] (5 items): Against the background of clinical populations, functional impairments, and users' activity needs, distinguishes concepts such as augmentative and alternative communication, functional replacement versus functional restoration, activity and participation, neurorehabilitation, and task-specific training, clarifying the functional goals that require attention when reading about clinical applications.
-- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/Index|Evaluation Metrics and Evidence Concepts]] (7 items): Organizes knowledge of metrics according to evaluation objects such as classification detection, continuous decoding, system interaction, communication output, and clinical and user outcomes, and incorporates levels of evidence, research bias, calibration time, and training burden, helping to distinguish evaluation results and evidence issues at different levels.
-- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Index|Ethical and Translational Concepts]] (8 items): Organizes concepts such as informed consent, decision-making capacity, neural data and mental privacy, cognitive liberty, mental autonomy, fairness and accessibility, as well as medical device risk management, regulatory pathways, clinical trials and post-market surveillance, lifecycle costs, and reimbursement conditions.
+### Neural Cells and Electrophysiology
 
-## Knowledge Associations
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Action Potential|Action Potential]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Resting Membrane Potential|Resting Membrane Potential]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Neuroplasticity|Neuroplasticity]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Neural Population Activity|Neural Population Activity]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Neural Synchrony and Phase Coupling|Neural Synchrony and Phase Coupling]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Neurovascular Coupling|Neurovascular Coupling]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Neurons and Glial Cells|Neurons and Glial Cells]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Neural Oscillations|Neural Oscillations]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Synaptic Transmission|Synaptic Transmission]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Postsynaptic Potential|Postsynaptic Potential]]
 
-**Domain definitions and classification dimensions.** [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Index|Domain Boundaries and Classification]] mainly determines the objects of discussion and the scope of concepts. Invasiveness, direction of information exchange, signal modality, interaction type, and control mode should be understood separately; it is inadvisable to infer other attributes of a BCI system from only one of these dimensions. When reading other groups, one may return to the corresponding definitional or classificatory concepts according to the object of discussion.
+### Brain Regions and Functional Organization
 
-**Physiological, anatomical, and functional representation of neural activity.** [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Index|Neural Cells and Electrophysiology]], [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Index|Brain Regions and Functional Organization]], and [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Index|Neural Representation and Cognitive Behavior]] focus respectively on the physiological foundations of neural activity, the related anatomical and functional structures, and the representational and behavioral issues involved in neural activity. When reading them together, one should distinguish recording location, physiological activity, task conditions, and the functional variables to be explained, and should not treat brain-region localization, neural correlation, and functional-mechanism explanation as knowledge at the same level.
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Primary Somatosensory Cortex|Primary Somatosensory Cortex]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Primary Motor Cortex|Primary Motor Cortex]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Sensorimotor Circuits|Sensorimotor Circuits]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Posterior Parietal Cortex|Posterior Parietal Cortex]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Meningeal and Cerebrovascular Anatomy|Meningeal and Cerebrovascular Anatomy]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Corticospinal Tract|Corticospinal Tract]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Premotor Cortex and Supplementary Motor Area|Premotor Cortex and Supplementary Motor Area]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Thalamic and Basal Ganglia Motor Loops|Thalamic and Basal Ganglia Motor Loops]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Visual Cortex|Visual Cortex]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Auditory Cortex|Auditory Cortex]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Speech Production and Language Networks|Speech Production and Language Networks]]
 
-**Measurement, analysis, and control.** [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Index|Measurement Physics and Materials]] attends to principles related to measurement conditions and interface materials, [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Index|Signal and Statistical Foundations]] attends to concepts of signal description, statistical inference, and modeling, and [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Index|Control and Interaction Foundations]] attends to dynamic control, feedback, and user–system interaction. The three can be read in conjunction with specific BCI tasks to distinguish information obtained from measurement, analysis results, and actual interaction performance; the above relationships are a way of organizing the reading content, not a fixed pipeline of technical implementation.
+### Neural Representation and Cognitive Behavior
 
-**Clinical goals, evaluation, and translational conditions.** [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Clinical and Rehabilitation Foundations/Index|Clinical and Rehabilitation Foundations]] focuses on understanding user needs and functional goals, [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/Index|Evaluation Metrics and Evidence Concepts]] focuses on understanding evaluation objects and research evidence, and [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Index|Ethical and Translational Concepts]] supplements conditions such as rights, risks, regulation, and accessibility. When reading about related applications, one can combine these three groups to distinguish task performance, functional benefit, evidence quality, and practical conditions of use, and should not substitute a single technical metric for other evaluation dimensions.
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Attempted Movement|Attempted Movement]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Directional Tuning and Population Vector|Directional Tuning and Population Vector]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Physiological Basis of Sensorimotor Rhythms and Movement-Related Modulation|Physiological Basis of Sensorimotor Rhythms and Movement-Related Modulation]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Sensorimotor Integration|Sensorimotor Integration]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Workload|Workload]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Arousal and Vigilance|Arousal and Vigilance]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Inner Speech and Attempted Speech|Inner Speech and Attempted Speech]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Neural Coding|Neural Coding]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Neural Population Coding|Neural Population Coding]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Prediction Error and Error Monitoring|Prediction Error and Error Monitoring]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Action Observation|Action observation]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Neural Representation of Motor Planning and Motor Intention|Neural Representation of Motor Planning and Motor Intention]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Imagery|Motor Imagery]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Learning|Motor Learning]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Execution|Motor Execution]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Attention and Selective Attention|Attention and Selective Attention]]
 
-**Boundaries of node types.** This type focuses on concepts and principles (Concepts and Principles) that can be independently understood and reused; Neural Signals (Signal) focuses on specific signal objects, Methods and Technologies (Method) on implementation methods, Devices and Hardware (Hardware) on physical devices, Systems and Products (System) on specific systems or platforms, Application Scenarios (Application) on usage goals and task contexts, and Scientific and Technological Questions (Question) on questions that require evidence-based discussion. This page organizes the ten existing groups within the Concepts and Principles type; it does not reclassify node membership or replace the main texts of the groups and individual foundational nodes.
+### Measurement Physics and Materials
+
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Ultrasound Doppler Effect|Ultrasound Doppler Effect]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Electromagnetic Interference and Common-Mode Noise|Electromagnetic Interference and Common-Mode Noise]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Electrochemical Charge Injection|Electrochemical Charge Injection]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Electrode-Electrolyte Interface|Electrode–Electrolyte Interface]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Electrode Polarization and Charge Balance|Electrode Polarization and Charge Balance]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Electrode Impedance|Electrode Impedance]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Light Absorption and Scattering|Light Absorption and Scattering]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Spatial Resolution and Temporal Resolution|Spatial and Temporal Resolution]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Biomagnetic Fields|Biomagnetic Fields]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Bioelectric Volume Conduction|Bioelectric Volume Conduction]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Biocompatibility|Biocompatibility]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Modified Beer-Lambert Law|Modified Beer–Lambert Law]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Blood Oxygen Level-Dependent Effect (BOLD)|Blood Oxygen Level-Dependent Effect (BOLD)]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Foreign Body Response and Glial Scar|Foreign Body Response and Glial Scar]]
+
+### Signal and Statistical Foundations
+
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Sampling Theorem and Aliasing|Sampling Theorem and Aliasing]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Probability Distributions and Bayesian Inference|Probability Distributions and Bayesian Inference]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Power Spectral Density (PSD)|Power Spectral Density (PSD)]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Overfitting and Regularization|Overfitting and Regularization]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Observability and Identifiability|Observability and Identifiability]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Bias-Variance Trade-off|Bias-Variance Trade-off]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Time-Domain and Frequency-Domain Representations|Time-Domain and Frequency-Domain Representations]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Statistical Hypothesis Testing and Multiple Comparisons|Statistical Hypothesis Testing and Multiple Comparisons]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Coherence|Coherence]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Correlation and Causation|Correlation and Causation]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Phase and Amplitude|Phase and Amplitude]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Effect Size and Confidence Interval|Effect Size and Confidence Interval]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Covariate Shift and Concept Drift|Covariate Shift and Concept Drift]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Signal Stationarity and Nonstationarity|Signal Stationarity and Nonstationarity]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Information Entropy and Mutual Information|Information Entropy and Mutual Information]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Signal-to-Noise Ratio (SNR)|Signal-to-Noise Ratio (SNR)]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Autocorrelation and Cross-Correlation|Autocorrelation and Cross-Correlation]]
+
+### Control and Interaction Foundations
+
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Operant Conditioning|Operant Conditioning]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Feedback Control and Stability|Feedback Control and Stability]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Sensory Substitution and Sensory Restoration|Sensory Substitution and Sensory Restoration]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Shared Control|Shared Control]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Sense of Agency and Body Ownership|Sense of Agency and Body Ownership]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Discrete and Continuous Control|Discrete and Continuous Control]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Human-Machine Co-adaptation|Human–Machine Co-adaptation]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Speed-Accuracy Trade-off in Human-Machine Interaction|Speed–Accuracy Trade-off in Human–Machine Interaction]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback|Neurofeedback]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Bidirectional Brain-Computer Interface|Bidirectional Brain-Computer Interface]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Latency and Closed-Loop Bandwidth|Latency and Closed-Loop Bandwidth]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/State-Space Model|State-Space Model]]
+
+### Clinical and Rehabilitation Foundations
+
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Clinical and Rehabilitation Foundations/C-085 Major Clinical Populations and Functional Impairments for BCI|Major Clinical Populations and Functional Impairments for BCI]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Clinical and Rehabilitation Foundations/Augmentative and Alternative Communication (AAC)|Augmentative and Alternative Communication (AAC)]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Clinical and Rehabilitation Foundations/Functional Replacement and Functional Restoration|Functional Replacement and Functional Restoration]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Clinical and Rehabilitation Foundations/Activity and Participation (ICF)|Activity and Participation (ICF)]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Clinical and Rehabilitation Foundations/Neurorehabilitation and Task-Specific Training|Neurorehabilitation and Task-Specific Training]]
+
+### Evaluation Metrics and Evidence Concepts
+
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/C-096 Classification and Detection Metrics (Accuracy, Sensitivity, AUC)|Classification and Detection Metrics (Accuracy, Sensitivity, AUC)]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/C-099 Interaction Efficiency and System Performance Metrics (ITR, Target Acquisition, Latency, Available Time)|Interaction Efficiency and System Performance Metrics (ITR, Target Acquisition, Latency, Available Time)]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/C-100 Continuous Decoding Metrics (Correlation Coefficient, R2, RMSE)|Continuous Decoding Metrics (Correlation Coefficient, R², RMSE)]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/C-104 Communication Output Metrics (WER, CER, Correct Characters per Minute)|Communication Output Metrics (WER, CER, Correct Characters per Minute)]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/C-108 Clinical and User Outcome Metrics (MCID, ADL, Quality of Life)|Clinical and User Outcome Metrics (MCID, ADL, Quality of Life)]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/Calibration Time and Training Burden|Calibration Time and Training Burden]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/Levels of Research Evidence and Bias|Levels of Research Evidence and Bias]]
+
+### Ethical and Translational Concepts
+
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Basic Concepts of Clinical Trials and Post-Market Surveillance|Basic Concepts of Clinical Trials and Post-Market Surveillance]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Total Lifecycle Cost and Payment Accessibility|Total Lifecycle Cost and Payment Accessibility]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Cognitive Liberty and Mental Autonomy|Cognitive Liberty and Mental Autonomy]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Equity and Accessibility in Neurotechnology|Equity and Accessibility in Neurotechnology]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Neural Data Privacy and Mental Privacy|Neural Data Privacy and Mental Privacy]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Medical Device Risk Management|Medical Device Risk Management]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Medical Device Lifecycle and Regulatory Pathways|Medical Device Lifecycle and Regulatory Pathways]]
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Informed Consent and Decision-Making Capacity|Informed Consent and Decision-Making Capacity]]
+
+## How to Read Concepts and Principles?
+
+Start by checking the boundaries of each term, then see how the taxonomy divides the field.
+
+For overlapping concepts, cross-check the corresponding signal, method, or system pages for concrete implementations.
+
+## Explore Other Types
+
+- [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Index|Neural Signals]]：Signal sources and characteristics
+- [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Index|Methods and Technologies]]：Algorithms, paradigms, and evaluation
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Index|Devices and Hardware]]：Electrodes, chips, and packaging
+- [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Index|Systems and Products]]：Research systems and translation cases
+- [[TBF-BCI/EN/Knowledge Nodes/Application Scenarios/Index|Applications]]：Restoration and assistance directions
+- [[TBF-BCI/EN/Knowledge Nodes/Scientific and Technological Questions/Index|Scientific and Technical Questions]]：Frontier questions and debates
+
+[[TBF-BCI/EN/Knowledge Nodes/Index|Back to Knowledge Nodes Overview]]

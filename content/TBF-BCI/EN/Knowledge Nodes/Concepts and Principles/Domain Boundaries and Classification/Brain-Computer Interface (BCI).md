@@ -1,16 +1,14 @@
 ---
 publish: true
-type: concept
-title: "Brain-Computer Interface (BCI)"
-description: "The classic definition of brain-computer interfaces, the criteria distinguishing them from neuromodulation, neural prostheses, human-computer interfaces, and augmentative and alternative communication, and the principle chain of signal acquisition—decoding—output—feedback, together with key properties such as low bandwidth and the need for calibration."
 aliases:
- - BCI
- - Brain-Computer Interface
- - Brain–Computer Interface
- - Brain-to-Computer Interface
- - Brain-Computer Interaction
-review_status: needs_review
-agent: DeepSeek-V4.1-Flash
+  - BCI
+  - Brain-Computer Interface
+  - Brain–Computer Interface
+  - Brain-to-Computer Interface
+  - Brain-Computer Interaction
+title: Brain-Computer Interface (BCI)
+description: The classic definition of brain-computer interfaces, the criteria distinguishing them from neuromodulation, neural prostheses, human-computer interfaces, and augmentative and alternative communication, and the principle chain of signal acquisition—decoding—output—feedback, together with key properties such as low bandwidth and the need for calibration.
+created: 2026-12-18T18:03:45.489Z
 ---
 
 ## Quick Understanding
@@ -45,7 +43,7 @@ Decoding results must land on a concrete effector: a cursor or speller, a roboti
 
 ### 4. Key Properties
 
-**Low bandwidth** is the most fundamental: Wolpaw et al. gave a ceiling of about 10 to 25 bits per minute, far below natural speech (Wolpaw et al., 2002, Clin Neurophysiol); in recent years, intracortical handwriting and speech decoding have pushed equivalent rates close to the scale of natural communication, but the samples are extremely small and depend on large amounts of calibration data (Willett et al., 2021, Nature; Willett et al., 2023, Nature). The **need for calibration** stems from signal non-stationarity; zero-calibration across sessions remains an open problem (see [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/Calibration Time and Training Burden|Calibration Time and Training Burden]]). **Individual differences** are pronounced: a substantial proportion of users perform poorly with motor imagery paradigms, and this proportion varies greatly with paradigm and criteria; this page does not cite specific figures (to be verified). **[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability|Reliability]] constraints** determine system form: false triggers and missed detections carry asymmetric costs, so practical systems must provide rejection mechanisms, confidence outputs, and safe stopping paths.
+**Low bandwidth** is the most fundamental: Wolpaw et al. gave a ceiling of about 10 to 25 bits per minute, far below natural speech (Wolpaw et al., 2002, Clin Neurophysiol); in recent years, intracortical handwriting and speech decoding have pushed equivalent rates close to the scale of natural communication, but the samples are extremely small and depend on large amounts of calibration data (Willett et al., 2021, Nature; Willett et al., 2023, Nature). The **need for calibration** stems from signal non-stationarity; zero-calibration across sessions remains an open problem (see [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/Calibration Time and Training Burden|Calibration Time and Training Burden]]). **Individual differences** are pronounced: a substantial proportion of users perform poorly with motor imagery paradigms, and this proportion varies greatly with paradigm and criteria; this page does not cite specific figures (to be verified). **Reliability constraints** determine system form: false triggers and missed detections carry asymmetric costs, so practical systems must provide rejection mechanisms, confidence outputs, and safe stopping paths.
 
 ## Relationship to Brain-Computer Interfaces
 
@@ -90,9 +88,9 @@ Three further uncertainties remain: **comparability of performance figures**—p
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/Levels of Research Evidence and Bias|Levels of Research Evidence and Bias]]: general framework for grading evidence.
 - [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Non-invasive Electrophysiological Devices/H-001 EEG Electrode Types (Wet, Dry, Semi-Dry, Active, Passive, Capacitive, Ear-EEG, Flexible)|H-001 EEG Electrode Types (Wet, Dry, Semi-Dry, Active, Passive, Capacitive, Ear-EEG, Flexible)]]: device basis for non-invasive signal acquisition.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/Institution, Year, and Title | Journal/Publication Information | DOI/Permanent Link | Source Type | Main Support and Limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Vidal, 1973, Annu Rev Biophys Bioeng) | Vidal JJ, 1973, Toward direct brain-computer communication | Annu Rev Biophys Bioeng, 2: 157–180 | 10.1146/annurev.bb.02.060173.001105 | Journal review (historical primary document) | Supports the introduction of the BCI term and the problem domain of "direct brain-computer communication"; bibliographic-level verification only (PMID 4583653; no abstract in PubMed), full text not obtained, so specific system parameters are not cited |
 | (Wolpaw et al., 2002, Clin Neurophysiol) | Wolpaw JR, Birbaumer N, McFarland DJ, Pfurtscheller G, Vaughan TM, 2002, Brain–computer interfaces for communication and control | Clin Neurophysiol, 113(6): 767–791 | 10.1016/S1388-2457(02)00057-3 | Journal review (definitional paper) | Supports the classic definition, applicable populations, signal types, "user–system mutual adaptation," and the 10–25 bits/min ceiling; abstract-level verification only (PMID 12048038), full text not obtained |

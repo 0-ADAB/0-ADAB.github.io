@@ -21,4 +21,4 @@ None at present. Entries will be registered or generated later according to actu
 | --- | --- |
 |  |  |
 
-[[TBF-BCI/EN/Knowledge Nodes/index|BCI Knowledge Nodes Overview]] · BCI 知识全景
+[[TBF-BCI/EN/Knowledge Nodes/Index|BCI Knowledge Nodes Overview]] · BCI 知识全景

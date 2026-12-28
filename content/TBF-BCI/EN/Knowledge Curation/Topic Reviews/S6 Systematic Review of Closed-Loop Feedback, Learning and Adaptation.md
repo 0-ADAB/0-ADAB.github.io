@@ -11,8 +11,8 @@ agent: GPT-6.2
 # S6 Systematic Review of Closed-Loop Feedback, Learning and Adaptation
 
 > **Topic introduction:** This topic builds on the commands, actions, and task outcomes of S5 and shifts the reading focus to how feedback information returns to the user or system, and how the user and decoder change during interaction. By distinguishing feedback, learning, adaptation, and neural writing, it establishes a systematic framework for understanding sustained closed-loop interaction.
->
-> **Evidence boundary:** This is a deepened structural review draft. It organizes candidate knowledge objects and their reading relations according to the master blueprint; reviewed Foundation text and original scientific evidence have not yet been obtained. The classifications, information flows, and review questions listed here are editorial arrangements, not verified control mechanisms, stimulation effects, safety limits, or clinical conclusions.
+
+It organizes candidate knowledge objects and their reading relations according to the master blueprint; reviewed Foundation text and original scientific evidence have not yet been obtained. The classifications, information flows, and review questions listed here are editorial arrangements, not verified control mechanisms, stimulation effects, safety limits, or clinical conclusions.
 
 ## Topic Scope and Reading Objectives
 
@@ -82,7 +82,7 @@ M-111 Visual Feedback Design, M-112 Auditory Feedback Design, and M-113 Vibratio
 | Vibration and tactile | Stimulation location, encoded object, perceptual evaluation, and usage conditions |
 | Combined methods | Information content of each channel, temporal correspondence, and independent or joint contribution |
 
-Distinguish the physical output of the feedback carrier, the information actually obtained by the user, and the behavioral outcomes measured by the study. C-081 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Sense of Agency and Body Ownership|Sense of Agency and Body Ownership]] is planned as an entry point for subjective experience background, retaining scales, interviews, or other evaluation methods.
+Distinguish the physical output of the feedback carrier, the information actually obtained by the user, and the behavioral outcomes measured by the study. C-081 Sense of Agency and Body Ownership is planned as an entry point for subjective experience background, retaining scales, interviews, or other evaluation methods.
 
 Conditional comparison of visual, auditory, tactile, and neural stimulation feedback is handled by D-16. This topic does not infer information capacity, cognitive burden, or control advantages directly from the name of a feedback method.
 
@@ -100,7 +100,7 @@ Detailed clock synchronization, buffering, and real-time latency measurement are
 
 ### 5. User Learning and Cognitive State Changes
 
-Building on R-04, organize learning background around C-018 Neural Plasticity, C-042 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Learning|Motor Learning]], C-044 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Prediction Error and Error Monitoring|Prediction Error and Error Monitoring]], as well as C-081 and C-082.
+Building on R-04, organize learning background around C-018 Neural Plasticity, C-042 Motor Learning, C-044 Prediction Error and Error Monitoring, as well as C-081 and C-082.
 
 For actual training studies, verify separately:
 
@@ -156,14 +156,14 @@ F/M10 defines the candidate method scope, with reading arranged by actual feedba
 
 | Candidate method | Role to be verified in the formal text |
 | --- | --- |
-| M-114 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Neural Writing and Feedback Technologies/Intracortical Microstimulation (ICMS)\|Intracortical Microstimulation (ICMS)]] | Stimulation target, perceptual evaluation, encoding, and research conditions |
+| M-114 Intracortical Microstimulation (ICMS) | Stimulation target, perceptual evaluation, encoding, and research conditions |
 | M-115 Cortical surface electrical stimulation | Actual interface location, study goals, and evaluation objects |
-| M-116 [[TBF-BS/EN/03_Methods and Models/Causal Interventions/Transcranial Magnetic Stimulation\|Transcranial Magnetic Stimulation]] (TMS) | Stimulation target, experimental design, and whether it participates in a closed loop |
-| M-117 [[TBF-BS/EN/03_Methods and Models/Causal Interventions/Transcranial Direct Current Stimulation\|Transcranial Direct Current Stimulation]] (tDCS) | Research purpose, intervention conditions, and evidence boundary |
+| M-116 Transcranial Magnetic Stimulation (TMS) | Stimulation target, experimental design, and whether it participates in a closed loop |
+| M-117 Transcranial Direct Current Stimulation (tDCS) | Research purpose, intervention conditions, and evidence boundary |
 | M-118 Transcranial Alternating Current Stimulation (tACS) | Actual research goals, timing, and evaluation |
 | M-119 Adaptive Deep Brain Stimulation (aDBS) | Sensed variables, regulation targets, and validation conditions |
 | M-120 Brain-triggered spinal cord stimulation | Trigger information, system responsibilities, and functional evaluation |
-| M-121 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Neural Writing and Feedback Technologies/Focused Ultrasound Neuromodulation\|Focused ultrasound neuromodulation]] (extension) | Study objects, technical status, and applicability boundaries |
+| M-121 Focused ultrasound neuromodulation (extension) | Study objects, technical status, and applicability boundaries |
 | M-122 Optogenetic neural stimulation (extension) | Experimental subjects, research conditions, and limits on extrapolation |
 | M-123 Stimulation parameter encoding and sensory calibration | Information encoding, perceptual reports, and repeated evaluation |
 | M-124 Timing coordination of stimulation and recording | Timing configuration, interference records, and usable data range |
@@ -229,6 +229,6 @@ Feedback control mechanisms, actual effects of different feedback methods, indep
 
 The above are candidate dependencies; actual files, text, and review status are unconfirmed. Further reading directions: R-04, R-11, R-12, R-14, R-15, R-19, R-27; D-14, D-15, D-16; P-05. Candidate navigation entries N/S6 and N/T04 are to be connected after formal review.
 
-## 关键文献与资料
+## References
 
 Editorial basis: R-13, N/S6, and corresponding candidate nodes of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; _BCI Knowledge Curation Construction Agent Prompt v1.0_. The above files define scope and norms and do not constitute scientific or medical safety evidence. Reviewed Foundation text and original materials have not yet been obtained, so no scientific citations or reference table are established.

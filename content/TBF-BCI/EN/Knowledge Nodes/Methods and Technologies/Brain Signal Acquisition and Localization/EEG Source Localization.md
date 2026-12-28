@@ -1,16 +1,14 @@
 ---
 publish: true
-type: method
-title: "EEG Source Localization"
-description: "Builds a forward operator from scalp EEG and an individual or template head model, estimates intracranial current sources with explicit priors and regularization, and evaluates spatial resolution, model error, and the validity of source-space decoding."
 aliases:
-- EEG source localization
-- EEG source imaging
-- Electrical source imaging
-- ESI
-- EEG source imaging (Chinese alias: brain source imaging)
-review_status: needs_review
-agent: GPT-6.2
+  - EEG source localization
+  - EEG source imaging
+  - Electrical source imaging
+  - ESI
+  - EEG source imaging (Chinese alias: brain source imaging)
+title: EEG Source Localization
+description: Builds a forward operator from scalp EEG and an individual or template head model, estimates intracranial current sources with explicit priors and regularization, and evaluates spatial resolution, model error, and the validity of source-space decoding.
+created: 2026-12-19T06:26:15.134Z
 ---
 
 # EEG Source Localization
@@ -427,18 +425,18 @@ Evidence to be supplemented: systematic quantitative ranges of individual errors
 
 ## Related Nodes
 
-The 10–20 and 10–10 electrode placement systems (electrode layout); [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Electrode Localization and Image Registration|Electrode Localization and Image Registration]] (individual forward model); [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Stereoelectroencephalography Recording (SEEG)|Stereoelectroencephalography Recording (SEEG)]] (local intracranial potential validation and its coverage limits). The above names are based on the provided nodes or the nodes in this round; actual knowledge-base archive paths and bidirectional links remain to be verified.
+The 10–20 and 10–10 electrode placement systems (electrode layout); Electrode Localization and Image Registration (individual forward model); Stereoelectroencephalography Recording (SEEG) (local intracranial potential validation and its coverage limits). The above names are based on the provided nodes or the nodes in this round; actual knowledge-base archive paths and bidirectional links remain to be verified.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Hallez et al., 2007, J Neuroeng Rehabil)|Hallez H et al. Review on solving the forward problem in EEG source analysis|4:46|<https://doi.org/10.1186/1743-0003-4-46>|Methods review|Forward equations, boundary conditions, head models, and BEM/FEM/FDM; accessible body text |
 | (Michel & Brunet, 2019, Front Neurol)|Michel CM, Brunet D. EEG Source Imaging: A Practical Review of the Analysis Steps|10:325|<https://doi.org/10.3389/fneur.2019.00325>|Methods review|Individual MRI, electrode registration, forward and inverse modeling, validation boundaries; accessible body text |
 | (Grech et al., 2008, J Neuroeng Rehabil)|Grech R et al. Review on solving the inverse problem in EEG source analysis|5:25|<https://doi.org/10.1186/1743-0003-5-25>|Methods review|Inverse problem, dipoles, distributed estimation, and algorithm conditions; accessible body text; the review is not used as a contemporary unified performance ranking |
 | (Hauk et al., 2022, Neuroimage)|Hauk O, Stenroos M, Treder MS. Towards an objective evaluation of EEG/MEG source estimation methods - The linear approach|255:119177|<https://doi.org/10.1016/j.neuroimage.2022.119177>|Original methodological research|Resolution matrix, PSF/CTF, localization error and spatial spread; abstract and accessible methods content; not recomputed |
 | (Brodbeck et al., 2011, Brain)|Brodbeck V et al. Electroencephalographic source imaging: a prospective study of 152 operated epileptic patients|134:2887–2897|<https://doi.org/10.1093/brain/awr243>|Prospective clinical study|Abstract, accessible Methods and Results content; conditional metrics with 128–256 channels and individual MRI; not millimeter-level error |
-| (Xygonakis et al., 2018, Comput Intell Neurosci)|Xygonakis I et al. Decoding [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Imagery\|Motor Imagery]] through Common Spatial Pattern Filters at the EEG Source Space|2018:7957408|<https://doi.org/10.1155/2018/7957408>|Original BCI research|Methods, Table 1; repeated cross-validation results in nine subjects; not independently rerun |
+| (Xygonakis et al., 2018, Comput Intell Neurosci)|Xygonakis I et al. Decoding Motor Imagery through Common Spatial Pattern Filters at the EEG Source Space|2018:7957408|<https://doi.org/10.1155/2018/7957408>|Original BCI research|Methods, Table 1; repeated cross-validation results in nine subjects; not independently rerun |
 | (MNE-Python, v1.13.2, Implementation)|MNE-Python contributors. The MNE software implementation|Stable-version documentation, verified 2026-12-08|<https://mne.tools/stable/documentation/implementation.html>|Official technical documentation|Minimum-norm inverse, regularization, and noise standardization; the stable URL changes with versions |
 | (MNE-Python, v1.11, EEG-MRI Source Tutorial)|MNE-Python contributors. EEG source localization given electrode locations on an MRI|v1.11 series documentation|<https://mne.tools/1.11/auto_tutorials/inverse/70_eeg_mri_coords.html>|Official tutorial|Coordinate transformation, forward and inverse workflow; the example is not clinical accuracy validation and was not run |
 | (MNE-Python, v1.11, make\_lcmv)|MNE-Python contributors. mne.beamformer.make\_lcmv|v1.11 series API|<https://mne.tools/1.11/generated/mne.beamformer.make_lcmv.html>|Official technical documentation|LCMV data/noise covariance, orientation, rank, and regularization |

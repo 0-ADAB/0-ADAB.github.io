@@ -1,16 +1,14 @@
 ---
 publish: true
-type: method
+aliases:
+  - Chronic implant reliability testing
+  - Long-term implant reliability
+  - Neural interface longevity
+  - Chronic neural recording reliability
+  - Long-term implant lifespan assessment
 title: Long-Term Implant Reliability Testing
 description: Evaluate the functional continuity, failure risk, and uncertainty of lifespan prediction for implanted brain–computer interfaces under defined conditions of use, through device-level durability testing, long-term monitoring of neural interface performance, failure analysis, and clinical follow-up.
-aliases:
-- Chronic implant reliability testing
-- Long-term implant reliability
-- Neural interface longevity
-- Chronic neural recording reliability
-- Long-term implant lifespan assessment
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-18T18:23:12.258Z
 ---
 
 # Long-Term Implant Reliability Testing
@@ -21,7 +19,7 @@ agent: GPT-6.2
 
 Implanted BCIs must operate amid continuously changing tissue, materials, electronics, software, and user needs. The notion of "implant lifespan" may refer to the time the device remains in the body, the time it continues to output neural signals, the time it maintains adequate decoding performance, the time it operates without recalibration, or the time it safely achieves its intended clinical function. These endpoints are not equivalent.
 
-For example, an intracortical array may, after several years, have only some electrodes that record clear spikes, while broadband activity still supports certain control tasks. Conversely, good-looking recorded waveforms do not prove that the electrodes, packaging, and tissue have remained safe throughout. [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability|Reliability]] evaluation must therefore report **physical integrity, neural signal usability, task functionality, maintenance requirements, and safety** separately.
+For example, an intracortical array may, after several years, have only some electrodes that record clear spikes, while broadband activity still supports certain control tasks. Conversely, good-looking recorded waveforms do not prove that the electrodes, packaging, and tissue have remained safe throughout. Reliability evaluation must therefore report **physical integrity, neural signal usability, task functionality, maintenance requirements, and safety** separately.
 
 A test must not rely only on the best-performing individual cases, nor treat the time of the last successful recording as an observed failure time. The 2026 long-term BrainGate performance study provides important human multi-array, multi-session data, but the "20 years" in its title refers to the historical span covered by the research data, not to a single array operating continuously for 20 years (Hahn et al., 2026, Nat Med).
 
@@ -44,7 +42,7 @@ General safety requirements for active implantable devices can be found in ISO 1
 
 ### 1. Reliability, Durability, Availability, and Safety
 
-[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability|Reliability]] is usually expressed as the probability of meeting a defined function under specified conditions and over a specified time. If $T$ is a well-defined failure time, then
+Reliability is usually expressed as the probability of meeting a defined function under specified conditions and over a specified time. If $T$ is a well-defined failure time, then
 
 $$
 R(t)=P(T>t),\qquad F(t)=1-R(t).
@@ -312,11 +310,11 @@ To be supplemented: the actual configuration and risk-relevant endpoints of the 
 
 ## Related Nodes
 
-Implanted Device Packaging and Hermeticity Testing; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Biocompatibility Evaluation Methods|Biocompatibility Evaluation Methods]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Intracortical Extracellular Electrical Recording|Intracortical Extracellular Electrical Recording]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Neural Writing and Feedback Technologies/Intracortical Microstimulation (ICMS)|Intracortical Microstimulation (ICMS)]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Electrical Stimulation Safety Testing|Electrical Stimulation Safety Testing]]; Fault Detection and Degraded Control; Adverse Events and Risk–Benefit Assessment. Archives and backlinks have not been checked.
+Implanted Device Packaging and Hermeticity Testing; Biocompatibility Evaluation Methods; Intracortical Extracellular Electrical Recording; Intracortical Microstimulation (ICMS); Electrical Stimulation Safety Testing; Fault Detection and Degraded Control; Adverse Events and Risk–Benefit Assessment. Archives and backlinks have not been checked.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institution, year and title | Journal / release information | DOI / stable link | Nature of source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Sponheim et al., 2021, J Neural Eng) | Sponheim C et al. Longevity and reliability of chronic unit recordings using the Utah, intracortical multi-electrode arrays | 18 (2021):066044 | <https://doi.org/10.1088/1741-2552/ac3eaf>；<https://pubmed.ncbi.nlm.nih.gov/34847547/> | Longitudinal animal and human primary study | Abstract and PMC full-text search; 55 arrays, 19 subjects, 622 days; not recalculated |
 | (Bjånes et al., 2025, Acta Biomater) | Bjånes DA et al. Quantifying physical degradation alongside recording and stimulation performance of 980 intracortical microelectrodes chronically implanted in three humans for 956-2130 days | 198:188–206 | <https://doi.org/10.1016/j.actbio.2025.02.030>；<https://pmc.ncbi.nlm.nih.gov/articles/PMC12282554/> | Human materials and function primary study | Formal abstract and HTML full-text search; 2024 preprint not mixed in |
@@ -324,4 +322,4 @@ Implanted Device Packaging and Hermeticity Testing; [[TBF-BCI/EN/Knowledge Nodes
 | (Hahn et al., 2026, Dryad) | Hahn N et al. Data from: Performance of intracortical microelectrode arrays in people with implanted brain-computer interfaces over a 20-year period | 2026-09-09 | <https://doi.org/10.5061/dryad.x0k6djj1h> | Public preprocessed dataset | Official data description; not downloaded or executed |
 | (Rubin et al., 2023, Neurology) | Rubin DB et al. Interim Safety Profile From the Feasibility Study of the BrainGate Neural Interface System | 2023-03-14 | <https://doi.org/10.1212/WNL.0000000000201707>；<https://pmc.ncbi.nlm.nih.gov/articles/PMC10074470/> | Human prospective feasibility safety study | Abstract and HTML full-text search; not the same endpoint as the 2026 performance study |
 | (ISO, 14708-1:2014) | ISO. Implants for surgery — Active implantable medical devices — Part 1: General requirements for safety, marking and for information to be provided by the manufacturer | 2014 | <https://www.iso.org/standard/52804.html> | International standard | Official scope; full clauses not obtained |
-| (FDA, 2021, Implanted BCI) | FDA. Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation — Non-clinical Testing and Clinical Considerations | 2021-05 | <https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing> | Regulatory guidance | Official release page; applicable device and study scope; PDF not read page by page |
+| (FDA, 2021, Implanted BCI) | FDA. Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation — Non-clinical Testing and Clinical Considerations | 2021-05 | <https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing> | Regulatory guidance | Official release page; applicable device and study scope; PDF not read page by page |

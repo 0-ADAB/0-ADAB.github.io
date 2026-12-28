@@ -1,21 +1,16 @@
 ---
 publish: true
-type: method
-title: "Functional Connectivity Analysis"
-axis: Methods and Models
-category: "Data Analysis"
-core: false
-description: "Functional connectivity analysis characterizes functional networks and their individual, state, and condition differences by quantifying statistical dependence between different brain regions or neural signals; the resulting connectivity is not directly equivalent to anatomical projections, direction of information transfer, or causal influence."
 aliases:
   - Functional Connectivity
   - FC
   - Functional Connectivity Analysis
   - Resting-State Functional Connectivity Analysis
+title: Functional Connectivity Analysis
+description: Functional connectivity analysis characterizes functional networks and their individual, state, and condition differences by quantifying statistical dependence between different brain regions or neural signals; the resulting connectivity is not directly equivalent to anatomical projections, direction of information transfer, or causal influence.
+created: 2026-11-29T03:37:30.817Z
 tags:
   - Type/Method
   - Layer/Observation
-review_status: needs_review
-agent: "GPT-6"
 ---
 
 # Functional Connectivity Analysis
@@ -73,7 +68,7 @@ To facilitate cross-subject statistics, a Fisher transform (z\_{ij}=\operatornam
 | Covariance | Linear co-variation retaining amplitude scale | Fluctuation amplitude within the same units and comparable scales | Changes with signal units, gain, and variance |
 | Partial correlation/precision matrix | Conditional dependence remaining after controlling for other **observed** nodes | Exploring statistically more direct associations | Strongly affected by latent variables, omitted nodes, regularization, and high-dimensional estimation; **still not a causal edge** |
 | ICA/network components | Extracts coherent spatial/temporal patterns using independence assumptions | Exploring networks without predefined seeds | Number of components, random initialization, and algorithm choice change results |
-| [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Coherence\|Coherence]]/imaginary coherence | Frequency-domain linear relationship and its nonzero phase-lag component | Frequency-specific coupling in EEG/MEG/LFP | Volume conduction; imaginary-part methods may also miss true zero-lag coupling |
+| Coherence/imaginary coherence | Frequency-domain linear relationship and its nonzero phase-lag component | Frequency-specific coupling in EEG/MEG/LFP | Volume conduction; imaginary-part methods may also miss true zero-lag coupling |
 | PLI/wPLI, amplitude envelope correlation | Phase lead–lag asymmetry, or co-variation of band-limited amplitude | Phase or amplitude coupling in electrophysiological networks | Low SNR, sample bias, signal leakage; common drive cannot be fully excluded |
 | Sliding window/time-varying FC | Repeatedly estimates relationships within a selected time window | Exploring temporal variability and candidate network states | Window length, autocorrelation, and sampling error can manufacture "dynamics" |
 | Graph-theoretic metrics (modularity, efficiency, centrality) | Topological summary of an already constructed network | Comparing network integration, segregation, and hub distribution | Threshold, number of nodes, weight handling, and null-model choice affect interpretation |
@@ -139,7 +134,7 @@ The "high temporal resolution" of EEG/MEG does not mean that reliable FC can be 
 
 **Statistical significance of dynamic change does not equal direct observation of neural states.** Sliding-window methods must be compared with reasonable null models: static FC and temporal autocorrelation alone can produce window fluctuations; additionally, frame-wise high-amplitude co-fluctuation analysis shows that a small number of time points may contribute substantially to overall edge weights, but this is insufficient to automatically prove the existence of a fixed number of discrete, reproducible "brain states." (Hindriks et al., 2016, NeuroImage; Laumann et al., 2017, Cereb Cortex; Zamani Esfahlani et al., 2020, PNAS; Lurie et al., 2020, Netw Neurosci)
 
-**[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] must be evaluated in layers.** Group-average network patterns, individual full connectomes, test–retest reliability of single edges, and independent predictive accuracy of brain–behavior associations cannot substitute for one another. A systematic review shows substantial reliability difficulties in edge-level FC measures; increasing data volume and individualized quality assessment may improve results, but a 2026 cross-vendor "small-sample travelling cohort" also showed that cross-device reproducibility of a single edge can be far lower than the pattern similarity of the complete network. (Birn et al., 2013, NeuroImage; Noble et al., 2019, NeuroImage; Marek et al., 2022, Nature; Lynch et al., 2026, Neuron; Butry et al., 2026, Sci Rep)
+**Reproducibility must be evaluated in layers.** Group-average network patterns, individual full connectomes, test–retest reliability of single edges, and independent predictive accuracy of brain–behavior associations cannot substitute for one another. A systematic review shows substantial reliability difficulties in edge-level FC measures; increasing data volume and individualized quality assessment may improve results, but a 2026 cross-vendor "small-sample travelling cohort" also showed that cross-device reproducibility of a single edge can be far lower than the pattern similarity of the complete network. (Birn et al., 2013, NeuroImage; Noble et al., 2019, NeuroImage; Marek et al., 2022, Nature; Lynch et al., 2026, Neuron; Butry et al., 2026, Sci Rep)
 
 **The processing pipeline itself must be recorded as an analysis variable.** A 2024 study compared multiple preprocessing pipelines and many connectome schemes, finding that protocol agreement and network evaluation criteria for the same data can change markedly across pipelines; a 2025 study further showed that changing the pairwise dependence statistic alone can change multiple macroscopic network features. The final connectivity graph must not be presented while omitting the atlas, statistic, denoising, threshold, and software configuration. (Li et al., 2024, Nat Hum Behav; Luppi et al., 2024, Nat Commun; Liu et al., 2025, Nat Methods)
 
@@ -196,11 +191,11 @@ Main methodological evidence is given in (Friston et al., 2003, NeuroImage; Hone
 - **Research Objects and Scales / Neural Pathways and Networks:** central executive network, default mode network, salience network, frontoparietal control network, sensorimotor network.
 - **Evidence and Reasoning / Evidence Quality:** reproducibility, causal inference, statistical power, measurement reliability, study confounding.
 
-## 关键文献与资料
+## References
 
 **Editorial conventions:** In-text citations use `(first author et al., year, journal abbreviation)`; a single author is given by surname only, two authors are joined with `&`, and three or more authors use `et al.`. Multiple citations are separated by semicolons. The bibliography is ordered by **formal publication year in ascending order, then by first-author surname within the same year**; for occasional studies published online in advance but with a formal volume/issue belonging to the following year, the final volume/issue year is used. In-text citations correspond exactly to the "In-text citation" column. Bibliographic information and abstracts visible from the publisher, PubMed, or PMC were checked first; reviews, methodological benchmarks, primary experiments, and small-sample tests are not counted as mutually independent replications.
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors, year, and article title | Journal/volume/pages | DOI/permanent entry | Nature of evidence | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Friston et al., 1993, J Cereb Blood Flow Metab) | Friston KJ; Frith CD; Liddle PF; Frackowiak RSJ (1993). Functional connectivity: the principal-component analysis of large (PET) data sets | J Cereb Blood Flow Metab 13(1):5–14 | [DOI](https://doi.org/10.1038/jcbfm.1993.4) | Original PET network methods study | Gives a functional connectivity definition in the sense of temporal correlation and a PCA paradigm; does not support direct causal inference from correlation |
 | (Biswal et al., 1995, Magn Reson Med) | Biswal B; Yetkin FZ; Haughton VM; Hyde JS (1995). Functional connectivity in the motor cortex of resting human brain using echo-planar MRI | Magn Reson Med 34(4):537–541 | [DOI](https://doi.org/10.1002/mrm.1910340409) | Classic primary resting-state fMRI experiment | Demonstrates resting low-frequency BOLD correlation in the motor system; sample and instrumentation conditions differ from today's large studies |

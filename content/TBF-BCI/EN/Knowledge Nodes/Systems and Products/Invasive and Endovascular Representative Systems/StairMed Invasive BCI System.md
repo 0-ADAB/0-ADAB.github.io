@@ -1,14 +1,12 @@
 ---
 publish: true
-type: system
-title: "StairMed Invasive BCI System"
-description: "StairMed's WRS series fully-implanted wireless intracortical BCI, covering ultraflexible neural electrodes, 64- and 256-channel configurations, real-time motor control, multi-center registration clinical studies, and a dual-target Mandarin speech neuroprosthesis study."
 aliases:
-  - "StairMed WRS"
-  - "WRS"
-  - "阶梯医疗植入式无线脑机接口系统"
-review_status: needs_review
-agent: GPT-6.2
+  - StairMed WRS
+  - WRS
+  - 阶梯医疗植入式无线脑机接口系统
+title: StairMed Invasive BCI System
+description: StairMed's WRS series fully-implanted wireless intracortical BCI, covering ultraflexible neural electrodes, 64- and 256-channel configurations, real-time motor control, multi-center registration clinical studies, and a dual-target Mandarin speech neuroprosthesis study.
+created: 2026-12-19T06:26:15.393Z
 ---
 
 # StairMed Invasive BCI System
@@ -355,13 +353,13 @@ Verifiable technical materials include the [uFINE paper](https://doi.org/10.1038
 - Neuralink N1 Brain-Computer Interface System: a comparison object for the flexible penetrating fully-implanted route, with hardware and performance verified separately.
 - Paradromics Connexus Brain-Computer Interface System: another engineering implementation of intracortical wireless communication and speech assistance.
 - Beinao-1 Brain-Computer Interface System: an epidural recording route with a different signal type.
-- [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Invasive and Endovascular Representative Systems/UCSF BRAVO Speech BCI Research System|UCSF BRAVO Speech BCI Research System]]: a comparison object for Mandarin and English speech-decoding tasks, error rates, and language-model boundaries.
+- UCSF BRAVO Speech BCI Research System: a comparison object for Mandarin and English speech-decoding tasks, error rates, and language-model boundaries.
 
 Only known delivered node titles are listed; no unverified actual storage paths or double links are generated.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (StairMed, n.d., official website) | Shanghai StairMed Technology Co., Ltd. | Official website technical introduction; verified 2026-12-08 | [Official website](https://www.stairmed.com/en/) | Developer's public technical description; retrieved text | HNE electrode thickness, cross-section, and recording design; not complete clinical specifications |
 | (Chinese Academy of Sciences, 2025, first clinical case) | Chinese Academy of Sciences Center for Excellence in Brain Science and Intelligence Technology. China's invasive BCI enters clinical trial stage. | 2025-06-14 | [CAS full text](https://www.cas.cn/syky/202506/t20250614_5073157.shtml) | Formal research-institution announcement; full text | First human case, animal replacement, dimensions, and early functional safety observation; not a complete clinical report |

@@ -1,11 +1,8 @@
 ---
 publish: true
-type: question
-title: "How Do Clinical Services, Payment and Geographic Disparities Affect Accessibility?"
-description: "Organizing clinical BCI service availability, payment eligibility, patient burden, and geographic equity, distinguishing market authorization, coding, actual coverage, and ongoing services, and clarifying evidence boundaries with real policies and home-use studies."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: How Do Clinical Services, Payment and Geographic Disparities Affect Accessibility?
+description: Organizing clinical BCI service availability, payment eligibility, patient burden, and geographic equity, distinguishing market authorization, coding, actual coverage, and ongoing services, and clarifying evidence boundaries with real policies and home-use studies.
+created: 2026-12-19T06:26:15.699Z
 ---
 
 # How Do Clinical Services, Payment and Geographic Disparities Affect Accessibility?
@@ -166,9 +163,9 @@ Basis: FDA, 2021, DEN200046; CMS, 2024, HCPCS B1; CMS, 2026, IDE Coverage; Highm
 - How large is the independent impact of long-term repair, cross-region referral, and insufficient family support on real use?
 - Under different institutions, how can the sustainability of research access and routine clinical services be compared?
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/body, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (WHO & UNICEF, 2022, Global Report) | WHO and UNICEF. Global report on assistive technology | May 2022 | https://www.unicef.org/reports/global-report-assistive-technology | International organization report | Official summary; assistive-technology needs and barriers, not BCI-specific |
 | (WHO, Assistive Technology) | WHO. Assistive technology | Official fact sheet, verified 2026-12-08 | https://www.who.int/news-room/fact-sheets/detail/assistive-technology | Official material | Regional differences and barriers in general assistive technology |

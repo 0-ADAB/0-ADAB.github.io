@@ -1,11 +1,8 @@
 ---
 publish: true
-type: concept
-title: "Neurovascular Coupling"
-description: "The process by which local neural activity triggers dilation of nearby microvessels, increases in cerebral blood flow and blood volume, and a relative decrease in oxygen extraction; it is the common physiological basis of BOLD fMRI and fNIRS, and its second-scale delay and spatial blur determine the upper limit of temporal resolution and the need for individualized calibration in these BCI modalities."
-aliases: []
-review_status: needs_review
-agent: DeepSeek-V4.1-Flash
+title: Neurovascular Coupling
+description: The process by which local neural activity triggers dilation of nearby microvessels, increases in cerebral blood flow and blood volume, and a relative decrease in oxygen extraction; it is the common physiological basis of BOLD fMRI and fNIRS, and its second-scale delay and spatial blur determine the upper limit of temporal resolution and the need for individualized calibration in these BCI modalities.
+created: 2026-12-18T17:46:42.993Z
 ---
 
 # Neurovascular Coupling
@@ -126,7 +123,7 @@ Coupling is the **physical prerequisite for an entire class of noninvasive BCIs*
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Meningeal and Cerebrovascular Anatomy|Meningeal and Cerebrovascular Anatomy]], [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Neurons and Glial Cells|Neurons and Glial Cells]] — anatomical basis of blood vessels and structural background of astrocytes and vascular endfeet.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Action Potential|Action Potential]], [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Synaptic Transmission|Synaptic Transmission]], [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Neural Population Activity|Neural Population Activity]] — millisecond-scale neural quantities, belonging to a different level from second-scale blood-flow signals.
 
-## 关键文献与资料
+## References
 
 | Section | In-text citation | Authors/Institutions, Year, and Title | Journal/Publication Information | DOI/Stable Link | Source Type | Main Support and Limitations |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -141,4 +138,4 @@ Coupling is the **physical prerequisite for an entire class of noninvasive BCIs*
 | Physical basis of BOLD | (Ogawa et al., 1990, PNAS) | Ogawa S, Lee TM, Kay AR & Tank DW, 1990, Brain magnetic resonance imaging with contrast dependent on blood oxygenation | PNAS 87(24):9868–9872; PMID 2124706 | https://doi.org/10.1073/pnas.87.24.9868 | Primary study (foundational BOLD mechanism) | Supports the original discovery that BOLD contrast depends on blood oxygenation state; this round verified the bibliographic record, full text not obtained |
 | Linearity and nonlinearity; signal levels | (Logothetis et al., 2001, Nature) | Logothetis NK, Pauls J, Augath M, Trinath T & Oeltermann A, 2001, Neurophysiological investigation of the basis of the fMRI signal | Nature 412:150–157; PMID 11449264 | https://doi.org/10.1038/35084005 | Primary study (simultaneous electrophysiology + fMRI) | Supports the need for site-specific HRFs in linear modeling, fitting deviations for long stimuli, and LFP predicting BOLD better than MUA; this round verified the bibliographic record and Hillman 2014's citation, full text not obtained |
 | BCI relationship (rtfMRI) | (Sulzer et al., 2013, NeuroImage) | Sulzer J, Haller S, Scharnowski F, Weiskopf N, Birbaumer N, et al., 2013, Real-time fMRI neurofeedback: progress and challenges | Neuroimage, 2013; PMID 23541800 | https://pubmed.ncbi.nlm.nih.gov/23541800/ | Review | Supports the technical direction of real-time fMRI neurofeedback and its main challenges; this round verified the PubMed record, volume/issue/pages and DOI were not independently verified, full text not obtained |
-| Mechanistic Hypothesis 2 (interneurons and VIP) | Cited via Hillman 2014 (Cauli et al., 2004, J Neurosci) | Cauli B, Tong XK, Rancillac A, Serluca N, Lambolez B, Rossier J & Hamel E, 2004, Cortical [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA\|GABA]] Interneurons in Neurovascular Coupling: Relays for Subcortical Vasoactive Pathways | J Neurosci 24(41):8940–8949; PMID 15483113 | https://doi.org/10.1523/jneurosci.3065-04.2004 | Primary study (in vitro/anatomical) | Supports that GABAergic interneurons release VIP and NO (vasodilation) and NPY and SOM (vasoconstriction); this round verified the bibliographic record, the conclusions are cited via Hillman 2014, full text not obtained |
+| Mechanistic Hypothesis 2 (interneurons and VIP) | Cited via Hillman 2014 (Cauli et al., 2004, J Neurosci) | Cauli B, Tong XK, Rancillac A, Serluca N, Lambolez B, Rossier J & Hamel E, 2004, Cortical GABA Interneurons in Neurovascular Coupling: Relays for Subcortical Vasoactive Pathways | J Neurosci 24(41):8940–8949; PMID 15483113 | https://doi.org/10.1523/jneurosci.3065-04.2004 | Primary study (in vitro/anatomical) | Supports that GABAergic interneurons release VIP and NO (vasodilation) and NPY and SOM (vasoconstriction); this round verified the bibliographic record, the conclusions are cited via Hillman 2014, full text not obtained |

@@ -11,8 +11,8 @@ agent: GPT-6.2
 # Handwriting, Speech and Voice Neuroprostheses
 
 > **Topic introduction:** Centered on handwriting, speech, and voice neuroprostheses, this topic starts from the user's expressive goals and organizes reading relations among neural representations, tasks and corpora, sequence models, and text and sound presentation. The focus is on understanding what a neural model actually estimates, what responsibilities language assistance and output systems respectively bear, and what scientific and functional claims the final expressive result can support.
->
-> **Evidence boundary:** This is a deepened structural review draft. Candidate knowledge and representative studies are organized according to the master blueprint; reviewed Foundation main text and original scientific evidence have not yet been obtained. What follows is a professional reading framework pending verification, reporting no unverified study results, decoding performance, clinical effects, or product status.
+
+Candidate knowledge and representative studies are organized according to the master blueprint; reviewed Foundation main text and original scientific evidence have not yet been obtained. What follows is a professional reading framework pending verification, reporting no unverified study results, decoding performance, clinical effects, or product status.
 
 ## Topic Scope and Reading Objectives
 
@@ -26,7 +26,7 @@ This draft provides no diagnosis of a patient's communicative capacity, no indiv
 
 Core dependencies are F/C03 Brain Regions and Functional Organization, F/C04 Neural Representations and Cognitive Behavior, F/M07 Deep Learning and Sequence Decoding, F/M09 Output Mapping and Assisted Execution, F/Y03 Representative Implementations of Communication, Motor, and Closed-Loop Systems, and F/A01 Communication and Expression.
 
-Planned verification focuses on C-020, C-021, C-026, C-030, C-031, C-033, C-035, C-036, and C-043, covering brain regions, encoding, and task concepts. M-025 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experimental Paradigms and Task Design/Speech Decoding Task and Corpus Design|Speech Decoding Task and Corpus Design]] and M-036 supplement research-method background; C-090, C-092, and the evaluation concepts of F/C09 supplement communication function and evidence background.
+Planned verification focuses on C-020, C-021, C-026, C-030, C-031, C-033, C-035, C-036, and C-043, covering brain regions, encoding, and task concepts. M-025 Speech Decoding Task and Corpus Design and M-036 supplement research-method background; C-090, C-092, and the evaluation concepts of F/C09 supplement communication function and evidence background.
 
 Formal main text must distinguish the user's expressive goal, actual task, neural recording, model-internal representation, predicted sequence, language assistance, and final presentation. Relations among these layers require support from original evidence.
 
@@ -55,7 +55,7 @@ Formal main text should start from actual communication needs and study populati
 
 ### 2. Neural Functional Organization of Handwriting and Speech
 
-C-020 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Primary Motor Cortex|Primary Motor Cortex]], C-021 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Premotor Cortex and Supplementary Motor Area|Premotor Cortex and Supplementary Motor Area]], and C-026 Speech Production and Language Network are planned as the main reading entries, combined with C-030 and C-031 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Neural Coding|Neural Coding]] and Population Coding to explain the neural activity of interest in a study.
+C-020 Primary Motor Cortex, C-021 Premotor Cortex and Supplementary Motor Area, and C-026 Speech Production and Language Network are planned as the main reading entries, combined with C-030 and C-031 Neural Coding and Population Coding to explain the neural activity of interest in a study.
 
 For actual handwriting studies, verify the motor task, recording location, study population, and evidence linking neural activity to character or trajectory labels. For speech studies, specify separately whether the study addresses speech production, movement-related activity, language tasks, or other processes.
 
@@ -63,7 +63,7 @@ Do not infer a unique function from a brain region's name, and do not generalize
 
 ### 3. Actual Execution, Attempted Action, and Inner Speech
 
-C-033 Neural Representations of Motor Planning and Motor Intent, C-034 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Imagery|Motor Imagery]], C-035 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Attempted Movement|Attempted Movement]], C-036 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Execution|Motor Execution]], and C-043 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Inner Speech and Attempted Speech|Inner Speech and Attempted Speech]] are planned to organize distinctions among task conditions.
+C-033 Neural Representations of Motor Planning and Motor Intent, C-034 Motor Imagery, C-035 Attempted Movement, C-036 Motor Execution, and C-043 Inner Speech and Attempted Speech are planned to organize distinctions among task conditions.
 
 | Reading object | Actual conditions to be verified |
 | --- | --- |
@@ -101,7 +101,7 @@ At this stage, the original Y-017 study and reviewed nodes have not been obtaine
 
 ### 6. Speech Tasks, Corpora, and Supervisory Information
 
-With M-025 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experimental Paradigms and Task Design/Speech Decoding Task and Corpus Design|Speech Decoding Task and Corpus Design]] and M-036 as candidate background, the correspondence among corpora, labels, neural recordings, and model outputs is planned to be organized.
+With M-025 Speech Decoding Task and Corpus Design and M-036 as candidate background, the correspondence among corpora, labels, neural recordings, and model outputs is planned to be organized.
 
 The formal article needs to verify corpus source, language, task cues, vocabulary or sentence scope, training and test content, and whether participants actually vocalized, attempted to vocalize, or performed another task.
 
@@ -121,7 +121,7 @@ Relevant candidate methods in F/M07 form the main body, organizing model archite
 | M-084 Transformer | Model architecture, available context, and evaluation |
 | M-085 Self-supervised representation learning (extended) | Pretraining data, adaptation, and test boundaries |
 | M-086 Adaptation of foundation models for neural signals (extended) | Model identity, data, and actual task |
-| M-087 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Deep Learning and Sequence Decoding/Connectionist Temporal Classification (CTC)\|Connectionist Temporal Classification (CTC)]] | Label unit, alignment conditions, and decoding configuration |
+| M-087 Connectionist Temporal Classification (CTC) | Label unit, alignment conditions, and decoding configuration |
 | M-088 Language model assistance | External linguistic information and evaluation of its contribution |
 | M-089 Acoustic feature decoding | Actual acoustic output object and supervisory information |
 | M-090 Text decoding | Output unit, sequence results, and evaluation |
@@ -139,7 +139,7 @@ For constrained vocabulary versus open expression, state the actual scope accord
 
 ### 9. Acoustic Features and Voice Presentation
 
-A-005, M-089 Decoding Neural Signals to Acoustic Features, and M-108 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Output Mapping and Assistive Execution/Real-Time Speech Synthesis|Real-Time Speech Synthesis]] are planned as the core.
+A-005, M-089 Decoding Neural Signals to Acoustic Features, and M-108 Real-Time Speech Synthesis are planned as the core.
 
 | Reading stage | Evidence to be verified |
 | --- | --- |
@@ -165,7 +165,7 @@ Detailed technical comparison of text, acoustic, and digital-avatar outputs is h
 
 ### 11. Language Assistance and the Contribution of Neural Information
 
-M-088, M-107 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Output Mapping and Assistive Execution/Text Error Correction and Word Completion|Text Error Correction and Word Completion]], and Q-008 "How much information in language-model output comes from neural signals?" are planned as the core.
+M-088, M-107 Text Error Correction and Word Completion, and Q-008 "How much information in language-model output comes from neural signals?" are planned as the core.
 
 | Information level | Content the formal text must verify |
 | --- | --- |
@@ -236,8 +236,8 @@ Reviewed Foundation main text and original studies have not yet been obtained, s
 | F/M02, F/M03, F/M04, F/M05, F/M08 (supplementary candidates) | Task corpora, recording representations, and calibration |
 | F/C08, F/C09, F/M12, F/Q01 (supplementary candidates) | Communication needs, evaluation, language-model contribution, and evidence |
 
-The above are candidate dependencies whose formal files and human-review status have not been verified. Further reading directions: R-03, R-07, R-10, R-11, R-12, R-13, R-14, R-17, R-22, R-33; D-13, D-14, D-19, D-20; P-02, P-04, P-10. Candidate navigation entries N/A01 and N/S4.
+The above are candidate dependencies whose formal files and human-review status have not been verified. Further reading directions: R-03, R-07, R-10, R-11, R-12, R-13, R-14, R-17, R-22, R-33; D-13, D-14, D-19, D-20; P-02, P-04, P-10. Candidate navigation entries N/A01 and N/S4 are to be connected after review.
 
-## 关键文献与资料
+## References
 
 Editorial basis: R-23 and related candidate nodes of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; _BCI Knowledge Curation Construction Agent Prompt v1.0_. The above materials serve only to determine scope and production conventions. Reviewed Foundation main text and original scientific studies have not been obtained, so no scientific citations or reference table are generated for now.

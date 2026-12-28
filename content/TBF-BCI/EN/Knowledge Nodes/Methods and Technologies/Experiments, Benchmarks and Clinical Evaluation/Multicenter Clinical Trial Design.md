@@ -1,14 +1,12 @@
 ---
 publish: true
-type: method
+aliases:
+  - Multicenter clinical trial design
+  - Multisite clinical investigation
+  - BCI临床试验设计
 title: Multicenter Clinical Trial Design
 description: Evaluating the clinical performance, safety, and effectiveness of brain-computer interfaces through a common clinical research question, site coordination, randomization and control, estimands, sample size, site effects, and safety monitoring.
-aliases:
-- Multicenter clinical trial design
-- Multisite clinical investigation
-- BCI临床试验设计
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-18T18:36:11.648Z
 ---
 
 # Multicenter Clinical Trial Design
@@ -195,17 +193,17 @@ To be supplemented: indication-specific CIP/SAP, site and individual variance, f
 
 ## Related Nodes
 
-[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/Adverse Events and Risk-Benefit Assessment|Adverse Events and Risk-Benefit Assessment]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Long-Term Implant Reliability Testing|Long-Term Implant Reliability Testing]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/Public BCI Dataset Selection and Evaluation Protocols|Public BCI Dataset Selection and Evaluation Protocols]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/System Usability Scale (SUS) and User Interviews|System Usability Scale (SUS) and User Interviews]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/Medical Device Usability Engineering and Human Factors Validation|Medical Device Usability Engineering and Human Factors Validation]]. Actual archiving and backlink targets await verification.
+Adverse Events and Risk-Benefit Assessment; Long-Term Implant Reliability Testing; Public BCI Dataset Selection and Evaluation Protocols; System Usability Scale (SUS) and User Interviews; Medical Device Usability Engineering and Human Factors Validation. Actual archiving and backlink targets await verification.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/body, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitation |
 | --- | --- | --- | --- | --- | --- |
 | (ISO, 14155:2026) | ISO. Clinical investigation of medical devices for human subjects — Good clinical practice | 2026 | <https://www.iso.org/standard/14155> | International standard | Official catalog; full clauses not obtained |
 | (FDA, 2013, Pivotal Clinical Investigations) | FDA. Design Considerations for Pivotal Clinical Investigations for Medical Devices | 2013-11 | <https://www.fda.gov/regulatory-information/search-fda-guidance-documents/design-considerations-pivotal-clinical-investigations-medical-devices> | Regulatory guidance | Official release page; not read page by page |
-| (FDA, 2021, Implanted BCI) | FDA. Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation — Non-clinical Testing and Clinical Considerations | 2021-05 | <https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing> | Regulatory guidance | Official release page; applicable to implanted BCI |
+| (FDA, 2021, Implanted BCI) | FDA. Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation — Non-clinical Testing and Clinical Considerations | 2021-05 | <https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing> | Regulatory guidance | Official release page; applicable to implanted BCI |
 | (ICH, 2019, E9(R1)) | ICH. Addendum on Estimands and Sensitivity Analysis in Clinical Trials | 2019 | <https://ich.org/guidelines/e9-r1/> | Statistical guidance | Release page; estimands and sensitivity analysis |
 | (FDA, 2016, Adaptive Designs) | FDA. Adaptive Designs for Medical Device Clinical Studies | 2016 | <https://www.fda.gov/regulatory-information/search-fda-guidance-documents/adaptive-designs-medical-device-clinical-studies> | Regulatory guidance | Release page; prespecified adaptive modifications |
 | (SPIRIT–CONSORT, 2025) | SPIRIT–CONSORT Group. SPIRIT 2025 and CONSORT 2025 Statements | 2025 | <https://www.consort-spirit.org/published-statements> | Reporting guidance | Formal publication entry |
-| (Frolov et al., 2017, Front Neurosci) | Frolov AA et al. Post-stroke Rehabilitation Training with a Motor-Imagery-Based [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]]-Controlled Hand Exoskeleton: A Randomized Controlled Multicenter Trial | 11:400 | <https://doi.org/10.3389/fnins.2017.00400> | Original human study | Complete PubMed abstract and figure caption; no recomputation |
+| (Frolov et al., 2017, Front Neurosci) | Frolov AA et al. Post-stroke Rehabilitation Training with a Motor-Imagery-Based Brain-Computer Interface (BCI)-Controlled Hand Exoskeleton: A Randomized Controlled Multicenter Trial | 11:400 | <https://doi.org/10.3389/fnins.2017.00400> | Original human study | Complete PubMed abstract and figure caption; no recomputation |
 | (Med trial, 2024, PMID 38642555) | Rehabilitation with brain-computer interface and upper limb motor function in ischemic stroke: A randomized controlled trial | Med, 2024-06-14 | <https://pubmed.ncbi.nlm.nih.gov/38642555/>；<https://doi.org/10.1016/j.medj.2024.02.014> | Original human study | Indexed abstract; 17 centers, design, primary endpoint; full text restricted |

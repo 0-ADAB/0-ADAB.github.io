@@ -369,11 +369,11 @@ Processing throughput on 24-channel data reached 400 samples per second per chan
 - Optical contact loss, saturation, severe motion, and sampling aliasing cannot be repaired by regression to recover original observations; missing data must be explicitly marked.
 - Filtering, regression, and statistical prewhitening solve different problems; one step cannot replace validation of another step's effectiveness.
 - Evidence is concentrated on specific CW-fNIRS experiments and simulation designs. Optimal parameters for high-density diffuse tomography, children, clinical abnormal vascular responses, and cross-session BCI require independent validation.
-- This node has not completed software-run reproduction, full-library deduplication, or TBF-specific evidence-admission checks; some literature was obtained only as abstracts or body-index excerpts, and draft status is retained.
+- This node has not completed software-run reproduction, full-library deduplication, or TBF-specific evidence-admission checks; some literature was obtained only as abstracts or body-index excerpts
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Gagnon et al., 2011, NeuroImage) | Gagnon L et al. 2011. Improved recovery of the hemodynamic response in diffuse optical imaging using short optode separations and state-space modeling | 56(3):1362–1371 | [DOI](https://doi.org/10.1016/j.neuroimage.2011.03.001) | original method | abstract and discussion excerpts; static and dynamic joint estimation |
 | (Yücel et al., 2021, Neurophotonics) | Yücel MA et al. 2021. Best practices for fNIRS publications | 8(1):012101 | [DOI](https://doi.org/10.1117/1.NPh.8.1.012101) | professional guideline | Section 3.5; geometry, physiological confounds, reporting requirements |

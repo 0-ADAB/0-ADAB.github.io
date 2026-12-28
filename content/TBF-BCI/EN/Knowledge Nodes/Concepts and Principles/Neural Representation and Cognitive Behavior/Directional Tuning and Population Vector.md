@@ -1,11 +1,12 @@
 ---
 publish: true
-type: concept
-title: "Directional Tuning and Population Vector"
-description: "Single-cell directional tuning curves in motor cortex and the population vector algorithm that reads out movement direction by a firing-rate-weighted vector sum; includes formulas, assumptions, original evidence, and known limitations."
-aliases: ["Directional Tuning", "Population Vector", "PVA"]
-review_status: needs_review
-agent: DeepSeek-V4.1-Flash
+aliases:
+  - Directional Tuning
+  - Population Vector
+  - PVA
+title: Directional Tuning and Population Vector
+description: Single-cell directional tuning curves in motor cortex and the population vector algorithm that reads out movement direction by a firing-rate-weighted vector sum; includes formulas, assumptions, original evidence, and known limitations.
+created: 2026-12-18T17:55:04.891Z
 ---
 
 # Directional Tuning and Population Vector
@@ -102,9 +103,9 @@ The population vector has also been used to read out quantities more abstract th
 
 To be developed: development and plasticity of directional tuning, online adaptive variants of the population vector, and systematic comparisons between human intracortical population-vector control and offline optimal decoding.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| Citation in text | Authors/institution, year, and title | Journal/publication information | DOI/permanent link | Nature of source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Georgopoulos et al., 1982, J Neurosci) | Georgopoulos AP, Kalaska JF, Caminiti R, Massey JT. On the relations between the direction of two-dimensional arm movements and cell discharge in primate motor cortex. 1982 | J Neurosci. 1982;2(11):1527–1537 | 10.1523/JNEUROSCI.02-11-01527.1982 | Original experimental paper (rhesus monkey single-cell recording) | Supports cosine tuning and the 74.6% proportion; abstract-level verification only |
 | (Georgopoulos et al., 1986, Science) | Georgopoulos AP, Schwartz AB, Kettner RE. Neuronal population coding of movement direction. 1986 | Science. 1986;233(4771):1416–1419 | 10.1126/science.3749885 | Original experimental paper | Supports the population-vector definition and agreement of resultant-vector pointing; abstract-level verification only |

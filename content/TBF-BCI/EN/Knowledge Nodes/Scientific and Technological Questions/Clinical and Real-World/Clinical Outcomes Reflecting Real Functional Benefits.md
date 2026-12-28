@@ -1,11 +1,8 @@
 ---
 publish: true
-type: question
-title: "Which clinical outcomes reflect real functional benefit?"
-description: "Organizes clinical outcome evaluation for brain–computer interfaces, distinguishing technical performance, body function, activity capacity, real-life performance, participation, and quality of life, and clarifying evidence boundaries for functional substitution and rehabilitation."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: Which clinical outcomes reflect real functional benefit?
+description: Organizes clinical outcome evaluation for brain–computer interfaces, distinguishing technical performance, body function, activity capacity, real-life performance, participation, and quality of life, and clarifying evidence boundaries for functional substitution and rehabilitation.
+created: 2026-12-19T06:26:15.672Z
 ---
 
 # Which clinical outcomes reflect real functional benefit?
@@ -231,17 +228,17 @@ The following are questions that the evidence in this round cannot adequately an
 - How should the effects of progressive disease, spontaneous recovery, withdrawal, and death be handled in interpreting functional outcomes?
 - Do different BCI uses require their own core outcome sets, and how can cross-device comparability be validated?
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (WHO, 2001, ICF) | World Health Organization. International Classification of Functioning, Disability and Health | 2001, WHA54.21 | [Official introduction](https://www.who.int/classifications/international-classification-of-functioning-disability-and-health); [Original text](https://iris.who.int/handle/10665/42407) | International classification framework | Official introduction and excerpts of the original index; capacity, performance, and environmental factors |
 | (Dohle et al., 2025, Adv Sci) | Dohle E, Swanson E, Jovanovic L, et al. Toward the Clinical Translation of Implantable Brain–Computer Interfaces for Motor Impairment: Research Trends and Outcome Measures | Advanced Science 12(32), e01912 | https://doi.org/10.1002/advs.202501912 | Systematic review | Abstract and main text Sections 3.7–3.8, 4.7; outcome reporting and candidate tools |
 | (Card et al., 2024, N Engl J Med) | Card NS, Wairagkar M, Iacobacci C, et al. An Accurate and Rapidly Calibrating Speech Neuroprosthesis | New England Journal of Medicine 391, 609–618 | https://doi.org/10.1056/NEJMoa2314132 | Original human study | Abstract; speech decoding, conversation, and cumulative use, single case |
 | (Ajiboye et al., 2017, Lancet) | Ajiboye AB, Willett FR, Young DR, et al. Restoration of reaching and grasping movements through brain-controlled muscle stimulation in a person with tetraplegia: a proof-of-concept demonstration | Lancet 389(10081), 1821–1830 | https://doi.org/10.1016/S0140-6736(17)30601-3 | Original human proof of concept | Abstract; drinking and eating demonstrations, not a long-term home independence trial |
-| (Chen & Yun, 2026, J Med Internet Res) | Chen H, Yun G. Efficacy of Brain-Computer Interface Therapy for Upper Limb Rehabilitation in Chronic Stroke: [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Systematic Review\|Systematic Review]] and [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Meta-Analysis\|Meta-Analysis]] of Randomized Controlled Trials | Journal of Medical Internet Research 28, e79132 | https://doi.org/10.2196/79132 | Systematic review and meta-analysis | Abstract and bibliography; 21 RCTs, 650 participants, outcome differences, and follow-up |
+| (Chen & Yun, 2026, J Med Internet Res) | Chen H, Yun G. Efficacy of Brain-Computer Interface Therapy for Upper Limb Rehabilitation in Chronic Stroke: Systematic Review and Meta-Analysis of Randomized Controlled Trials | Journal of Medical Internet Research 28, e79132 | https://doi.org/10.2196/79132 | Systematic review and meta-analysis | Abstract and bibliography; 21 RCTs, 650 participants, outcome differences, and follow-up |
 | (Wolpaw et al., 2018, Neurology) | Wolpaw JR, Bedlack RS, Reda DJ, et al. Independent home use of a brain-computer interface by people with amyotrophic lateral sclerosis | Neurology 91(3), e258–e267 | https://doi.org/10.1212/WNL.0000000000005812 | Original home-use study | Abstract; actual use, perceived benefit, and quality of life, with screening and withdrawal |
-| (FDA, 2021, Implanted BCI Guidance) | FDA. Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations | Final guidance, 2021-05-20, FDA-2014-N-1130 | https://www.fda.gov/media/120362/download | Regulatory guidance | III.O(2)(c)(vii), printed pages 35–36, page figure checked; endpoints, MCID, and patient reports |
+| (FDA, 2021, Implanted BCI Guidance) | FDA. Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations | Final guidance, 2021-05-20, FDA-2014-N-1130 | https://www.fda.gov/media/120362/download | Regulatory guidance | III.O(2)(c)(vii), printed pages 35–36, page figure checked; endpoints, MCID, and patient reports |
 | (FDA, 2026, Device COA) | FDA. Clinical Outcome Assessments (COAs) in Medical Device Decision Making | Official web page, verified 2026-12-08 | https://www.fda.gov/about-fda/division-patient-centered-development/clinical-outcome-assessments-coas-medical-device-decision-making | Official methodological material | Four COA types and use in medical device evaluation |
 | (FDA, 2026, PFDD Glossary) | FDA. Patient-Focused Drug Development Glossary | Official web page, verified 2026-12-08 | https://www.fda.gov/drugs/development-approval-process-drugs/patient-focused-drug-development-glossary | Official terminology material | Definitions of clinical outcome and clinical significance |
 | (FDA, Roadmap, Outcome Measurement) | FDA. Roadmap to Patient-Focused Outcome Measurement in Clinical Trials (text version) | Official web page, verified 2026-12-08; original publication year not checked | https://www.fda.gov/drugs/drug-development-tool-ddt-qualification-programs/roadmap-patient-focused-outcome-measurement-clinical-trials-text-version | Official methodological framework | Target concept, context of use, and instrument validation |

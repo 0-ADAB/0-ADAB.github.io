@@ -1,11 +1,8 @@
 ---
 publish: true
-type: application
-title: "Human Speech Neural Representation Experiments"
-description: "Oriented toward fundamental speech brain-computer interface research, this entry organizes neural representation experiments on human speech production, perception, attempted speech, and inner speech, as well as experimental paradigms, evaluation metrics, representative evidence, and translation boundaries."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: Human Speech Neural Representation Experiments
+description: Oriented toward fundamental speech brain-computer interface research, this entry organizes neural representation experiments on human speech production, perception, attempted speech, and inner speech, as well as experimental paradigms, evaluation metrics, representative evidence, and translation boundaries.
+created: 2026-12-19T06:26:15.517Z
 ---
 
 # Human Speech Neural Representation Experiments
@@ -71,7 +68,7 @@ A study of four implanted-interface participants found that the motor cortex rep
 | --- | --- | --- |
 | Electrocorticography (ECoG) | Cortical surface electric field signals and their band features, such as high-gamma activity | Speech production and perception (Bouchard et al., 2013, Nature; Mesgarani et al., 2014, Science) |
 | Intracortical Microelectrode Array | Spike-related activity, such as threshold-crossing counts, multi-unit activity, and spike-band power | Attempted speech and inner speech (Willett et al., 2023, Nature; Kunz et al., 2025, Cell) |
-| scalp [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography\|Electroencephalography]] (EEG) | Scalp potentials and their time-frequency and spatial features | Non-invasive inner-speech data collection (Nieto et al., 2022, Sci Data) |
+| scalp Electroencephalography (EEG) | Scalp potentials and their time-frequency and spatial features | Non-invasive inner-speech data collection (Nieto et al., 2022, Sci Data) |
 
 High-gamma activity is related to local neural population activity, but is not a direct count of individual-neuron action potentials. Raw signals, extracted features, target variables, and model inference should be distinguished; numerical values obtained from different recording methods should not be treated as the same kind of observable.
 
@@ -233,9 +230,9 @@ Based on the above evidence, it is recommended that human research and subsequen
 
 These are risk-management recommendations; they do not indicate that any study has satisfied all of them, nor are they a regulatory-compliance conclusion for a specific region.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Bouchard et al., 2013, Nature) | Kristofer E. Bouchard et al. (2013). Functional organization of human sensorimotor cortex for speech articulation. | Nature 495, 327–332 | [DOI](https://doi.org/10.1038/nature11911); [PubMed](https://pubmed.ncbi.nlm.nih.gov/23426266/); [Erratum](https://doi.org/10.1038/nature12182) | Original human study | Verified abstract, captions of Figs. 1–4, and the full formal erratum; supports articulation topology, overlap, and dynamic organization, not a clinical communication-efficacy study. |
 | (Mesgarani et al., 2014, Science) | Nima Mesgarani et al. (2014). Phonetic feature encoding in human superior temporal gyrus. | Science 343(6174), 1006–1010 | [DOI](https://doi.org/10.1126/science.1245994); [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4350233/) | Original human study | Verified selected passages of the public main text on experiment and results; supports acoustic-phonetic feature selectivity in English natural speech. |

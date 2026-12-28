@@ -1,11 +1,8 @@
 ---
 publish: true
-type: question
 title: Can bidirectional feedback improve functional control?
 description: Synthesizes the effects of sensory feedback in bidirectional brain–computer interfaces on grasping, force control, object discrimination, and functional tasks, integrating comparisons with and without feedback in humans, motor-decoding interference, biomimetic encoding, and home-use studies of peripheral nerve prostheses to clarify net benefit and boundaries of clinical extrapolation.
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-19T06:26:15.827Z
 ---
 
 # Can bidirectional feedback improve functional control?
@@ -247,14 +244,14 @@ A relatively defensible conclusion is: bidirectional feedback has direct human e
 - How do different users learn and integrate feedback, and can benefits be maintained across tasks and in long-term home environments?
 - How can patient-level functional outcomes, negative control events, actual use, and net caregiving burden be reported uniformly?
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (O’Doherty et al., 2011, Nature) | O’Doherty JE, Lebedev MA, Ifft PJ, et al. Active tactile exploration using a brain-machine-brain interface | Nature 479, 228–231 | https://doi.org/10.1038/nature10489 | Animal proof of concept | PubMed and publisher abstracts; active exploration and artificial texture discrimination in two monkeys |
 | (Flesher et al., 2021, Science) | Flesher SN, Downey JE, Weiss JM, et al. A brain-computer interface that evokes tactile sensations improves robotic arm control | Science 372(6544), 831–836 | https://doi.org/10.1126/science.abd0380 | Human bidirectional BCI controlled-condition experiment | Public main-text results and text related to Figs. 2–3; single case, functional time, and success counts |
 | (Osborn et al., 2024, IEEE EMBC) | Osborn LE, Christie B, McMullen DP, et al. Artificial touch feedback using microstimulation of human somatosensory cortex to convey grip force from a robotic hand | 2024 IEEE EMBC, 1–4 | https://doi.org/10.1109/EMBC53108.2024.10782061 | Human conference paper | PubMed and author-institution repository abstracts; object recognition and deformation control |
-| (Shelchkova et al., 2023, Nat Commun) | Shelchkova ND, Downey JE, Greenspon CM, et al. [[TBF-BS/EN/03_Methods and Models/Causal Interventions/Microstimulation\|Microstimulation]] of human somatosensory cortex evokes task-dependent, spatially patterned responses in motor cortex | Nature Communications 14, 7270 | https://doi.org/10.1038/s41467-023-43140-2 | Human bidirectional BCI mechanism and function study | Publisher results and discussion excerpts; motor decoding interference and biomimetic feedback |
+| (Shelchkova et al., 2023, Nat Commun) | Shelchkova ND, Downey JE, Greenspon CM, et al. Microstimulation of human somatosensory cortex evokes task-dependent, spatially patterned responses in motor cortex | Nature Communications 14, 7270 | https://doi.org/10.1038/s41467-023-43140-2 | Human bidirectional BCI mechanism and function study | Publisher results and discussion excerpts; motor decoding interference and biomimetic feedback |
 | (Greenspon et al., 2025, Nat Biomed Eng) | Greenspon CM, Valle G, Shelchkova ND, et al. Evoking stable and precise tactile sensations via multi-electrode intracortical microstimulation of the somatosensory cortex | Nature Biomedical Engineering 9, 935–951; online 2024-12-06 | https://doi.org/10.1038/s41551-024-01299-z | Human psychophysics and function study | Publisher abstract and main text, PMC search excerpts; projected fields, intensity, and multi-electrode encoding |
 | (Hobbs et al., 2025, J Neural Eng) | Hobbs TG, Greenspon CM, Verbaarschot C, et al. Biomimetic stimulation patterns drive natural artificial touch percepts using intracortical microstimulation in humans | Journal of Neural Engineering 22(3), 2025-05-14 | https://doi.org/10.1088/1741-2552/adc2d4 | Human psychophysics study | PubMed abstract, PMC methods excerpts; mechanical indentation reference and naturalness/similarity |
 | (Schiefer et al., 2016, J Neural Eng) | Schiefer M, Tan D, Sidek SM, Tyler DJ. Sensory feedback by peripheral nerve stimulation improves task performance in individuals with upper limb loss using a myoelectric prosthesis | Journal of Neural Engineering 13(1), 016001; online 2015-12-08 | https://doi.org/10.1088/1741-2560/13/1/016001 | Human peripheral nerve prosthesis study | PubMed abstract; object tasks, SHAP, and embodiment |

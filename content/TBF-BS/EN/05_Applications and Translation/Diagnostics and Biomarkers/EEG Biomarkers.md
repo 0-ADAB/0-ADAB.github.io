@@ -1,22 +1,16 @@
 ---
 publish: true
-type: application
-title: "EEG Biomarkers"
-axis: Applications and Translation
-category: "Diagnostics and Biomarkers"
-core: false
-description: "Use of seizure-like discharges, background activity, event-related responses, and quantitative features in the EEG for adjunctive diagnosis, monitoring, or prognostic assessment of specific clinical questions; the strength of evidence varies substantially with the indicator, disease, and use context."
 aliases:
   - EEG biomarkers
   - Electroencephalographic biomarkers
   - Quantitative EEG biomarkers
   - electroencephalographic biomarkers
-  - EEG biomarkers
+title: EEG Biomarkers
+description: Use of seizure-like discharges, background activity, event-related responses, and quantitative features in the EEG for adjunctive diagnosis, monitoring, or prognostic assessment of specific clinical questions; the strength of evidence varies substantially with the indicator, disease, and use context.
+created: 2026-11-29T04:49:38.626Z
 tags:
   - Type/Application
   - Layer/World
-review_status: needs_review
-agent: "GPT-6"
 ---
 
 # EEG Biomarkers
@@ -64,7 +58,7 @@ This hierarchy is an **analytical framework for this node** combining the biomar
 | **Background activity** | Posterior dominant rhythm (PDR), continuity, symmetry, reactivity, diffuse slowing, burst suppression | Can reveal brain state, arousal level, or widespread dysfunction; influenced by sedation, hypothermia, metabolism, age, and sleep `(Westhall et al., 2016, Neurology; Rajajee et al., 2023, Neurocrit Care)` |
 | **Spectral features (qEEG)** | Absolute or relative power in δ/θ/α/β and other bands, peak frequency, band ratios | Can summarize the oscillatory spectrum; fixed band boundaries and confounding by the aperiodic background alter conclusions, and spectral slowing usually lacks disease specificity `(Donoghue et al., 2020, Nat Neurosci; De Keulenaer et al., 2025, Neurol Sci)` |
 | **Event-related potentials (ERP)** | Stimulus-locked averaged responses and latencies such as MMN and P300 | Point to certain aspects of sensory prediction, attention, and cognitive processing; group differences do not equal individual etiological determination `(Donaldson et al., 2023, Psychol Med; Fuentes-Claramonte et al., 2024, Schizophr Bull Open)` |
-| **Connectivity and networks** | [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Coherence\|Coherence]], phase relationships, graph metrics, source-space functional connectivity | Can express brain network coordination, but reference schemes, common sources, volume conduction, filtering, and source localization assumptions introduce spurious connectivity `(Chetty et al., 2024, Alzheimers Res Ther; Kucikova et al., 2024, Ageing Res Rev)` |
+| **Connectivity and networks** | Coherence, phase relationships, graph metrics, source-space functional connectivity | Can express brain network coordination, but reference schemes, common sources, volume conduction, filtering, and source localization assumptions introduce spurious connectivity `(Chetty et al., 2024, Alzheimers Res Ther; Kucikova et al., 2024, Ageing Res Rev)` |
 | **Complexity and AI embeddings** | Signal complexity, entropy, nonlinear dynamics, deep-learning representations | Can improve statistical classification but tend to learn age, device, institution differences, artifacts, and patient identity rather than disease mechanisms `(Sitt et al., 2014, Brain; Roy et al., 2019, J Neural Eng; Tveit et al., 2023, JAMA Neurol)` |
 
 **Spectral methodological pitfall:** The power spectrum contains both relatively periodic oscillatory peaks and an approximately 1/f aperiodic background. Different ages/diseases/arousal states may change the aperiodic background slope, causing changes in fixed α or θ band power to be misinterpreted as enhancement of a specific neural oscillation; parameterization can reduce such confounding but still requires reporting the fitting range, assumptions, and quality control. (Donoghue et al., 2020, Nat Neurosci)
@@ -236,15 +230,15 @@ For highly sensitive medical decisions such as coma and disorders of consciousne
 ## Related Nodes
 
 - **Diagnostics and biomarkers:** Standardized cognitive screening, Alzheimer's disease biomarkers, differential diagnosis of neurodegenerative diseases, bedside monitoring, clinical prognostic assessment.
-- **Methods and models:** [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography|Electroencephalography]] (EEG), quantitative EEG (qEEG), event-related potentials (ERP), power spectral density (PSD), phase and functional connectivity, EEG-BIDS, automated EEG interpretation, external validation.
+- **Methods and models:** Electroencephalography (EEG), quantitative EEG (qEEG), event-related potentials (ERP), power spectral density (PSD), phase and functional connectivity, EEG-BIDS, automated EEG interpretation, external validation.
 - **Diseases and problems:** Epilepsy, nonconvulsive status epilepticus, disorders of consciousness, hypoxic brain injury, Alzheimer's disease, dementia with Lewy bodies, mild cognitive impairment, ADHD, depression, and psychotic disorders.
 - **Evidence and ethics:** Sensitivity and specificity, positive predictive value, spectrum bias, inter-device drift, reproducibility, clinical utility, neural data privacy, trustworthiness of medical AI.
 
-## 关键文献与资料
+## References
 
 Note: The text uses `(Author et al., Year, Journal abbreviation)`; two critical-care consensus papers by the same authors in the same year are distinguished as `2015a` and `2015b`, and institutional sources use the institution name. The table lists the full title, original DOI or official permanent entry, source category, supported conclusions, and limitations. **Online verification cutoff: 2026-10-17.** Some standards and recommendations have multiple journal publication versions (e.g., the IFCN/ILAE 2023 routine EEG standard); this table counts only one bibliographic entry per guideline to avoid mistakenly treating it as multiple independent replications.
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors, year, and full title | Journal/institution and volume-pages | DOI/permanent link | Nature of source | Main support and evidence limitations |
 | --- | --- | --- | --- | --- | --- |
 | (FDA-NIH, 2025, BEST) | US Food and Drug Administration / NIH. About Biomarkers and Qualification; BEST (Biomarkers, EndpointS, and other Tools) glossary. | FDA / NIH official biomarker definition and classification page (webpage verified 2026-10-17) | [Original/Official entry](https://www.fda.gov/drugs/biomarker-qualification-program/about-biomarkers-and-qualification) | Regulatory terminology resource | Introduces distinctions among diagnostic, predictive, prognostic, monitoring, and pharmacodynamic/response uses; the definition is not proof of approval for any specific EEG indicator. |
 | (Peltola et al., 2023, Epilepsia) | Peltola ME et al. Routine and sleep EEG: minimum recording standards of the International Federation of Clinical Neurophysiology and the International League Against Epilepsy. | Epilepsia. 2023;64(3):602–618. | [Original/Official entry](https://doi.org/10.1111/epi.17448) | IFCN/ILAE standard and systematic review | Minimum requirements for routine and sleep EEG acquisition; some evidence is low or moderate, combined with expert consensus. |

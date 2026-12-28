@@ -1,16 +1,14 @@
 ---
 publish: true
-type: hardware
+aliases:
+  - Stentrode
+  - Endovascular stent-electrode array
+  - Endovascular neural electrode
+  - 血管内神经电极
+  - 血管内支架式电极
 title: Endovascular Stent Electrodes (Stentrode Devices)
 description: Minimally invasive implant interfaces that use an endovascular expandable stent to carry multisite neural recording contacts, centered on Stentrode animal prototypes and human study configurations, covering vascular endocortical EEG, device structure, tissue coupling, signal performance, and safety limits.
-aliases:
-- Stentrode
-- Endovascular stent-electrode array
-- Endovascular neural electrode
-- 血管内神经电极
-- 血管内支架式电极
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-19T06:26:15.270Z
 ---
 
 # Endovascular Stent Electrodes (Stentrode Devices)
@@ -84,7 +82,7 @@ where $Z_e$ is in Ω and $\theta_e$ is the impedance phase angle. The impedance 
 
 After chronic implantation, tissue integration between stent and vessel wall may change interfacial capacitive and resistive components. Opie et al. (2016, J. Neural Eng.), using electrochemical impedance spectroscopy, imaging, and histology, found that some interface changes appear clearly in impedance phase while the 1 kHz impedance magnitude can remain relatively stable. This shows that impedance at a single frequency is insufficient to track all tissue changes.
 
-Device performance is also constrained by electrode loading effects, input impedance, front-end noise, and other parasitic paths. Abnormally low impedance may arise from unintended conduction, and abnormally high impedance may be related to electrode or lead failure; both require interpretation together with the complete circuit, recorded signals, and imaging. Related electrode electrochemical mechanisms are maintained in the node "[[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Implantable and Endovascular Devices/Microelectrode Materials and Surface Coatings|Microelectrode Materials and Surface Coatings]]."
+Device performance is also constrained by electrode loading effects, input impedance, front-end noise, and other parasitic paths. Abnormally low impedance may arise from unintended conduction, and abnormally high impedance may be related to electrode or lead failure; both require interpretation together with the complete circuit, recorded signals, and imaging. Related electrode electrochemical mechanisms are maintained in the node "Microelectrode Materials and Surface Coatings."
 
 ### Endovascular Support and Tissue Integration
 
@@ -257,9 +255,9 @@ As of this material verification (2026-12-08), human evidence used in this artic
 
 The above are related topics provided or built in this batch; file paths and vault-wide bidirectional links after formal import still need verification.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | Oxley et al., 2016, Nat. Biotechnol. | Oxley TJ et al. (2016). Minimally invasive endovascular stent-electrode array for high-fidelity, chronic recordings of cortical neural activity | 34(3):320–327 | https://doi.org/10.1038/nbt.3428 | Animal original study (abstract verified) | Sheep chronic recording up to 190 days, vessel patency, and spectral comparison; not human long-term safety evidence. |
 | Opie et al., 2016, J. Neural Eng. | Opie NL et al. (2016). Chronic impedance spectroscopy of an endovascular stent-electrode array | 13(4):046020 | https://doi.org/10.1088/1741-2560/13/4/046020 | Animal original study (abstract verified) | 91-day impedance spectroscopy, 100 Hz phase angle, and tissue integration; interface not judged by impedance magnitude alone. |

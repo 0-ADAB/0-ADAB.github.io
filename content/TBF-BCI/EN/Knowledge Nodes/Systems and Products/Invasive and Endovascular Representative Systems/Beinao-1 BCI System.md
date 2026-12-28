@@ -1,15 +1,13 @@
 ---
 publish: true
-type: system
-title: "Beinao-1 Brain-Computer Interface System"
-description: "A 128-channel wireless fully implanted epidural ECoG system jointly developed by the Chinese Institute for Brain Research and XinzhiDa Neurotechnology; covers motor control, Chinese speech decoding, rehabilitation exploration, multicenter registered clinical trials, and evidence limitations."
 aliases:
-  - "北脑一号"
-  - "北脑一号智能脑机系统"
-  - "Beinao-1"
-  - "Beinao No. 1"
-review_status: needs_review
-agent: GPT-6.2
+  - 北脑一号
+  - 北脑一号智能脑机系统
+  - Beinao-1
+  - Beinao No. 1
+title: Beinao-1 Brain-Computer Interface System
+description: A 128-channel wireless fully implanted epidural ECoG system jointly developed by the Chinese Institute for Brain Research and XinzhiDa Neurotechnology; covers motor control, Chinese speech decoding, rehabilitation exploration, multicenter registered clinical trials, and evidence limitations.
+created: 2026-12-19T06:26:15.382Z
 ---
 
 # Beinao-1 Brain-Computer Interface System
@@ -297,16 +295,16 @@ This round has not confirmed a dedicated public human raw ECoG dataset, complete
 
 ## Related Nodes (As Needed)
 
-- [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Invasive and Endovascular Representative Systems/Neuracle NEO BCI System|Neuracle NEO BCI System]]: also an epidural implant approach; channel scale, actuators, and registration status must be evaluated separately.
-- [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Invasive and Endovascular Representative Systems/Clinatec WIMAGINE BCI System|Clinatec WIMAGINE BCI System]]: a comparative object for a wireless epidural recording platform and external decoding.
-- [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Invasive and Endovascular Representative Systems/UCSF BRAVO Speech BCI Research System|UCSF BRAVO Speech BCI Research System]]: a comparative object for direct speech-decoding tasks and metrics; interface location and connection differ.
+- Neuracle NEO BCI System: also an epidural implant approach; channel scale, actuators, and registration status must be evaluated separately.
+- Clinatec WIMAGINE BCI System: a comparative object for a wireless epidural recording platform and external decoding.
+- UCSF BRAVO Speech BCI Research System: a comparative object for direct speech-decoding tasks and metrics; interface location and connection differ.
 - Beinao-2: an independent penetrating platform in the same development system; not included in this node's parameters.
 
 The above are known node names or related topics; actual knowledge-base paths have not been verified, so no unverified bidirectional links are created.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (CIBR, 2025, first human implants) | Chinese Institute for Brain Research. Major breakthrough! "Beinao-1" completed the first human implants of a flexible, high-throughput, semi-invasive wireless fully implanted brain-computer system in the world. | 2025-03-21 | [Original](https://cibr.ac.cn/detail/researchAchievementpaper/502920626c2840769036d322c8aefab4) | Developer institution announcement; main text | System identity, 128 channels, effective channels, and early tasks; not a formal journal paper |
 | (China Science Daily, 2025, three early implants) | Shen Chunlei. The third surgery in one month! This technology may let paralyzed patients play the piano again. | Reposted on the CIBR website, 2025-03-24 | [Full repost](https://cibr.ac.cn/detail/cibrNewsnews/d155012d8e014a349b1c4bd6564f272f) | Media interview with direct statements from clinical and development teams; main text | Timing of three implants, early Chinese-decoding values, robotic-arm demonstration; original statistics lacking |

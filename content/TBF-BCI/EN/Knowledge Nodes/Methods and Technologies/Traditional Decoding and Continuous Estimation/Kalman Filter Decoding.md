@@ -1,13 +1,11 @@
 ---
 publish: true
-type: method
-title: "Kalman Filter Decoding"
-description: "A method that uses a linear state-space model and recursive Kalman filtering to estimate the continuous motor state corresponding to neural activity, including standard filtering, steady-state implementation, and closed-loop intention recalibration."
 aliases:
   - Kalman filter decoding
   - Kalman filter-based neural decoding
-review_status: needs_review
-agent: GPT-6.2
+title: Kalman Filter Decoding
+description: A method that uses a linear state-space model and recursive Kalman filtering to estimate the continuous motor state corresponding to neural activity, including standard filtering, steady-state implementation, and closed-loop intention recalibration.
+created: 2026-12-18T18:04:56.725Z
 ---
 
 # Kalman Filter Decoding
@@ -268,7 +266,7 @@ The performance evidence for ReFIT-KF involves training strategy and control-alg
 
 Both point-process neural decoding and Kalman filter decoding can perform recursive estimation based on state-space models, but the standard KF discussed in this node uses a linear Gaussian neural observation model, whereas point-process neural decoding uses conditional intensities of discrete events or related event likelihoods. The distinction between the two lies mainly in the observation probability model and the posterior solution method, not in a simple division between "using spikes" and "not using spikes."
 
-Basis: Wu et al. (2006, Neural Comput); Deng et al. (2015, Neural Comput). For the latter, only the abstract scope verified by retrieval in this round is used. Related node: [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Traditional Decoding and Continuous Estimation/Point-Process Neural Decoding|Point-Process Neural Decoding]] (already constructed; actual vault filename to be confirmed).
+Basis: Wu et al. (2006, Neural Comput); Deng et al. (2015, Neural Comput). For the latter, only the abstract scope verified by retrieval in this round is used. Related node: Point-Process Neural Decoding (already constructed; actual vault filename to be confirmed).
 
 ## Representative Studies and Reproduction Information
 
@@ -321,13 +319,13 @@ Reproduction basis: original Eqs. 1–12, §III-E, and Table II. The original an
 
 Basis: Wu et al. (2006, Neural Comput); Malik et al. (2011, IEEE TNSRE, §III–V); Gilja et al. (2012, Nat Neurosci). The matrix diagnostics, phase-wise analyses, and latency measurements in the table are engineering check recommendations. The studies included here support the technical feasibility of specific neural decoding and control tasks and are insufficient on their own to demonstrate long-term clinical functional benefit or general superiority over other algorithms.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| Cited in text | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Kalman, 1960, J Basic Eng) | Kalman RE. 1960. A New Approach to Linear Filtering and Prediction Problems | J Basic Eng, 82(1), 35–45 | [DOI](https://doi.org/10.1115/1.3662552) | Foundational theoretical paper | Verified publication information and abstract; supports the theoretical origin of linear optimal filtering; full text not verified page by page |
 | (Wu et al., 2006, Neural Comput) | Wu W, Gao Y, Bienenstock E, Donoghue JP, Black MJ. 2006. Bayesian Population Decoding of Motor Cortical Activity Using a Kalman Filter | Neural Comput, 18(1), 80–118 | [DOI](https://doi.org/10.1162/089976606774841585); [PubMed](https://pubmed.ncbi.nlm.nih.gov/16354382/); [Author institutional archive](https://www.dam.brown.edu/people/elie/papers/Wu%20et%20al%20Neural%20Comp%202006.pdf) | Original neural decoding study | Verified PubMed abstract and publication information; the institutional archive link was retrieved, but the full text was not verified page by page |
 | (Malik et al., 2011, IEEE TNSRE) | Malik WQ, Truccolo W, Brown EN, Hochberg LR. 2011. Efficient Decoding With Steady-State Kalman Filter in Neural Interface Systems | IEEE Trans Neural Syst Rehabil Eng, 19(1), 25–34; published online in 2010, volume/issue 2011 | [DOI](https://doi.org/10.1109/TNSRE.2010.2092443); [PMC full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC3044609/) | Original method and human-data study | Verified abstract, relevant main text in §II–V, and Tables I–III; supports the model, parameter fitting, and efficiency comparison on the specific data |
-| (Gilja et al., 2012, Nat Neurosci) | Gilja V, Nuyujukian P, Chestek CA, et al. 2012. A High-Performance [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Neural Prosthesis\|Neural Prosthesis]] Enabled by Control Algorithm Design | Nat Neurosci, 15(12), 1752–1757 | [DOI](https://doi.org/10.1038/nn.3265); [PubMed](https://pubmed.ncbi.nlm.nih.gov/23160043/); [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3638087/) | Original closed-loop animal study | Verified abstract and Fig. 1–2 captions; full-text access was restricted, and specific training formulas were not verified |
+| (Gilja et al., 2012, Nat Neurosci) | Gilja V, Nuyujukian P, Chestek CA, et al. 2012. A High-Performance Neural Prosthesis Enabled by Control Algorithm Design | Nat Neurosci, 15(12), 1752–1757 | [DOI](https://doi.org/10.1038/nn.3265); [PubMed](https://pubmed.ncbi.nlm.nih.gov/23160043/); [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3638087/) | Original closed-loop animal study | Verified abstract and Fig. 1–2 captions; full-text access was restricted, and specific training formulas were not verified |
 | (Särkkä & Svensson, 2023, Bayesian Filtering and Smoothing) | Särkkä S, Svensson L. 2023. Bayesian Filtering and Smoothing, 2nd ed. | Cambridge University Press, chs. 6, 12 | [Chapter 6](https://doi.org/10.1017/9781108917407.007); [Chapter 12 publication page](https://www.cambridge.org/core/books/abs/bayesian-filtering-and-smoothing/bayesian-smoothing-equations-and-exact-solutions/FD3F5FD058527CC5F102C2EE4455F841) | Professional textbook | Verified publisher chapter listing and Chapter 6 publication information; used only to distinguish the scope of filtering and smoothing, not as verification of specific formulas |
 | (Deng et al., 2015, Neural Comput) | Deng X, Liu DF, Kay K, Frank LM, Eden UT. 2015. Clusterless Decoding of Position from Multiunit Activity Using a Marked Point Process Filter | Neural Comput | [PubMed](https://pubmed.ncbi.nlm.nih.gov/25973549/) | Original method study | Used to distinguish marked point-process observations from linear Gaussian observations; only the abstract was used to support this scope |

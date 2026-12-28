@@ -1,11 +1,8 @@
 ---
 publish: true
-type: system
-title: "Nuyujukian et al. 2018 Brain-Controlled Tablet Research Implementation"
-description: "Based on BrainGate2 intracortical neural recording, two-dimensional cursor velocity decoding, click-intent classification, and a Bluetooth human-interface device, control of an unmodified commercial tablet computer was validated in three participants with tetraplegia."
-aliases: []
-review_status: needs_review
-agent: DeepSeek-V4.1-Flash
+title: Nuyujukian et al. 2018 Brain-Controlled Tablet Research Implementation
+description: Based on BrainGate2 intracortical neural recording, two-dimensional cursor velocity decoding, click-intent classification, and a Bluetooth human-interface device, control of an unmodified commercial tablet computer was validated in three participants with tetraplegia.
+created: 2026-12-19T06:26:15.436Z
 ---
 
 # Nuyujukian et al. 2018 Brain-Controlled Tablet Research Implementation
@@ -55,7 +52,7 @@ Motor cortex activity is sent via NeuroPort to a real-time computer, generating 
 
 | Participant | Cursor movement decoding | Click decoding | Attempted action for click |
 | --- | --- | --- | --- |
-| T6 | Recalibrated Feedback Intention Trained Kalman Filter (ReFIT-KF) | [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Traditional Decoding and Continuous Estimation/Hidden Markov Model (HMM)\|Hidden Markov Model (HMM)]] | Attempt to clench left hand |
+| T6 | Recalibrated Feedback Intention Trained Kalman Filter (ReFIT-KF) | Hidden Markov Model (HMM) | Attempt to clench left hand |
 | T9 | Cumulative closed-loop decoder | Linear Discriminant Analysis (LDA) | Attempt to clench right hand |
 | T5 | ReFIT-KF | HMM | Attempt to flex left arm |
 
@@ -180,8 +177,8 @@ The original paper provides the following locating materials:
 
 This round verified paper main text, figure/table captions, and video-related main-text descriptions; did not watch supplementary videos one by one, nor transcribe all data of the three tables cell by cell. The original paper states raw participant data were not public for privacy reasons and data-access requests can be made to the research team. Complete real-time decoding source code, Bluetooth interface implementation, and raw neural data were not obtained, so complete reproduction of the experiment is not claimed.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Nuyujukian et al., 2018, PLoS One) | Nuyujukian, P., Albites Sanabria, J., Saab, J., Pandarinath, C., Jarosiewicz, B., Blabe, C. H., Franco, B., Mernoff, S. T., Eskandar, E. N., Simeral, J. D., Hochberg, L. R., Shenoy, K. V., & Henderson, J. M. (2018). Cortical control of a tablet computer by people with paralysis. | PLoS ONE, 13(11), e0204566; 2018-11-21; PMID 30462658 | [DOI and open full text](https://doi.org/10.1371/journal.pone.0204566); [PubMed](https://pubmed.ncbi.nlm.nih.gov/30462658/); [PMC6248919](https://pmc.ncbi.nlm.nih.gov/articles/PMC6248919/) | Original human study, three-participant feasibility validation | Verified publisher HTML main text, Methods, Results, Discussion, figure/table captions, and data-availability statement; supports 2018 actual integrated configuration and functional performance, not long-term independent deployment or population clinical-efficacy conclusions. Original paper uses CC0 open license. |

@@ -1,11 +1,14 @@
 ---
 publish: true
-type: concept
-title: "Primary Somatosensory Cortex"
-description: "A cortical band on the postcentral gyrus composed of four cytoarchitectonic areas—Brodmann areas 3a, 3b, 1, and 2—that receives somatosensory projections from the ventroposterior complex of the thalamus and is organized as a sensory homunculus over the contralateral body surface; it is a core stimulation and recording target for sensory-feedback BCI and neural prostheses."
-aliases: ["primary somatosensory cortex", "S1", "SI", "postcentral cortex", "Brodmann areas 3a/3b/1/2"]
-review_status: needs_review
-agent: DeepSeek-V4.1-Flash
+aliases:
+  - primary somatosensory cortex
+  - S1
+  - SI
+  - postcentral cortex
+  - Brodmann areas 3a/3b/1/2
+title: Primary Somatosensory Cortex
+description: A cortical band on the postcentral gyrus composed of four cytoarchitectonic areas—Brodmann areas 3a, 3b, 1, and 2—that receives somatosensory projections from the ventroposterior complex of the thalamus and is organized as a sensory homunculus over the contralateral body surface; it is a core stimulation and recording target for sensory-feedback BCI and neural prostheses.
+created: 2026-12-18T17:51:03.898Z
 ---
 
 # Primary Somatosensory Cortex
@@ -95,7 +98,7 @@ agent: DeepSeek-V4.1-Flash
 - **Positional variability of 3a:** multiunit mapping in macaques by Krubitzer et al. found that 3a lies on the rostral wall relative to the central sulcus in half of individuals and on the caudal wall in the other half, implying systematic error when inferring 3a borders from sulcal-wall position (Krubitzer et al., 2004, J Comp Neurol; abstract verified only).
 - **Quantitative topography of human S1:** Saadon-Grosman et al. performed whole-body continuous brushing fMRI mapping in 20 healthy subjects, defined S1 using a probabilistic cytoarchitectonic map, and reported area allocations of 46.3% for the upper limb, 28.9% for the lips, 15.8% for the trunk, and 9.1% for the lower limbs, showing that this ratio differs from that of the whole somatosensory cortex (Saadon-Grosman et al., 2020, Brain Commun).
 - **Direct evidence for serial activation:** Papadelis et al. performed MEG source analysis of median-nerve stimulation in 6 subjects; after registration to probabilistic cytoarchitectonic maps, the N20 peak localized to contralateral BA3b, and an independent BA1 source appeared about 2 ms later, supporting serial processing within S1 (Papadelis et al., 2011, NeuroImage).
-- **[[TBF-BS/EN/03_Methods and Models/Causal Interventions/Microstimulation|Microstimulation]] writing touch:** Flesher et al. implanted a microelectrode array in the hand representation of 1 patient with chronic spinal cord injury and demonstrated that ICMS elicits well-localized, naturalistic touch, graded in intensity by amplitude, and stable for months (Flesher et al., 2016, Sci Transl Med; abstract verified only). Greenspon et al. implanted arrays in the BA1 hand representation of 3 patients with cervical spinal cord injury and tracked projection fields over the long term, demonstrating stable location and that multi-point stimulation can enhance intensity and localizability (Greenspon et al., 2025, Nat Biomed Eng).
+- **Microstimulation writing touch:** Flesher et al. implanted a microelectrode array in the hand representation of 1 patient with chronic spinal cord injury and demonstrated that ICMS elicits well-localized, naturalistic touch, graded in intensity by amplitude, and stable for months (Flesher et al., 2016, Sci Transl Med; abstract verified only). Greenspon et al. implanted arrays in the BA1 hand representation of 3 patients with cervical spinal cord injury and tracked projection fields over the long term, demonstrating stable location and that multi-point stimulation can enhance intensity and localizability (Greenspon et al., 2025, Nat Biomed Eng).
 - **Quantitative psychophysics of surface stimulation:** Kirin et al. stimulated human S1 with subdural ECoG arrays, measured perceptual and motor thresholds and the linear current–intensity relationship, and reproduced the topography with the thumb more medial and the tongue more lateral (Kirin et al., 2019, Front Neurosci).
 - **ECoG decoding:** Branco et al. compared classification of four gestures from S1 and M1 on high-density ECoG in 5 epilepsy patients; S1 reached 76.25%, supporting S1 as a source of command signals (Branco et al., 2016, NeuroImage).
 - **Plasticity and rhythms:** Ohashi et al. showed that in a force learning task S1 excitability changes precede M1 and correlate with behavior; Jones et al. and Pineda characterized the source architecture and functional properties of the mu rhythm, respectively (Ohashi et al., 2019, J Neurophysiol; Jones et al., 2009, J Neurophysiol; Pineda, 2005, Brain Res Rev; all abstract verified only).
@@ -121,7 +124,7 @@ agent: DeepSeek-V4.1-Flash
 - [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Recording Scales of Neural Electrical Activity/Depth Electroencephalography and Stereoelectroencephalography (SEEG Signal)|Depth Electroencephalography and Stereoelectroencephalography (SEEG Signal)]] — SEEG electrodes passing through the postcentral gyrus can stimulate and record S1 subareas for topographic mapping.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Physiological Basis of Sensorimotor Rhythms and Movement-Related Modulation|Physiological Basis of Sensorimotor Rhythms and Movement-Related Modulation]] — The cortical sources of mu/beta rhythms are distributed across the central sulcus and directly involve the contribution of S1.
 
-## 关键文献与资料
+## References
 
 | Section | In-text citation | Authors/institutions, year, and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

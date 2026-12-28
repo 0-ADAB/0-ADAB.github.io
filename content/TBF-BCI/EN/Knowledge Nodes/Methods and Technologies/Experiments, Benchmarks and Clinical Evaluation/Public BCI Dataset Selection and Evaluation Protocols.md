@@ -1,15 +1,13 @@
 ---
 publish: true
-type: method
+aliases:
+  - Public BCI dataset selection
+  - BCI dataset evaluation protocol
+  - Cross-dataset evaluation
+  - Public brain-computer interface datasets
 title: Public BCI Dataset Selection and Evaluation Protocols
 description: Select public neural data according to the research question, signal modality, participant and session structure, label semantics, data licensing, and generalization goals, and establish independent, reproducible training-test and statistical evaluation protocols.
-aliases:
-- Public BCI dataset selection
-- BCI dataset evaluation protocol
-- Cross-dataset evaluation
-- Public brain-computer interface datasets
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-18T18:31:43.536Z
 ---
 
 # Public BCI Dataset Selection and Evaluation Protocols
@@ -20,7 +18,7 @@ agent: GPT-6.2
 
 Public brain-computer interface datasets are not arbitrary collections of interchangeable EEG files. The same motor-imagery (MI) label may arise from different cues, feedback, limbs, devices, and populations; multiple tasks from the same group of people do not amount to multiple independent populations. A large dataset does not necessarily suit real-world use, and many experimental labels do not mean that every sample is an independent observation.
 
-Selecting a dataset should begin by clarifying the research question, then checking four levels: **acquisition context and signal source → labels and temporal support → independent partitioning and usable information → metrics, statistics, and extrapolation scope**. Frameworks such as MOABB can standardize loading and algorithm comparison, but cannot decide the scientific question, data independence, or licensing for the researcher. This node complements "[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/MOABB Benchmark Evaluation|MOABB Benchmark Evaluation]]", focusing on data selection and experimental protocols rather than software APIs.
+Selecting a dataset should begin by clarifying the research question, then checking four levels: **acquisition context and signal source → labels and temporal support → independent partitioning and usable information → metrics, statistics, and extrapolation scope**. Frameworks such as MOABB can standardize loading and algorithm comparison, but cannot decide the scientific question, data independence, or licensing for the researcher. This node complements "MOABB Benchmark Evaluation", focusing on data selection and experimental protocols rather than software APIs.
 
 ## Method Goals and Applicable Conditions
 
@@ -97,7 +95,7 @@ Establish a dataset card that fixes the intended research scope:
 | Independence | Whether there are sufficient participants, dates, centers, and independent trials |
 | Data completeness | Whether there are missing data, bad channels, untested cases, trial exclusions, and the original denominator |
 | Access | Actual version, persistent identifier, download, license, and ethical use |
-| [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility\|Reproducibility]] | Whether traces lead back to raw data and transformation rules |
+| Reproducibility | Whether traces lead back to raw data and transformation rules |
 | External validation | Whether independent of development and pretraining data |
 
 Selection should not be decided after seeing model performance across datasets. If data are excluded in advance because of licensing, data quality, or task mismatch, auditable reasons should be reported. If downloading fails, formats are corrupted, or algorithm runs fail, these should be retained as distinct types of "not evaluable" and not indiscriminately labeled invalid data.
@@ -237,11 +235,11 @@ To be supplemented: actual per-dataset downloads and raw-file verification, full
 
 ## Related Nodes
 
-[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/MOABB Benchmark Evaluation|MOABB Benchmark Evaluation]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/Multicenter Clinical Trial Design|Multicenter Clinical Trial Design]]; Software Version and Model Traceability; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Real-Time Processing and Buffer Scheduling|Real-Time Processing and Buffer Scheduling]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Neural Data Encryption and Access Control|Neural Data Encryption and Access Control]]. Wikilink targets to be verified.
+MOABB Benchmark Evaluation; Multicenter Clinical Trial Design; Software Version and Model Traceability; Real-Time Processing and Buffer Scheduling; Neural Data Encryption and Access Control. Wikilink targets to be verified.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Jayaram & Barachant, 2018, J Neural Eng)|Jayaram V, Barachant A. MOABB: trustworthy algorithm benchmarking for BCIs|2018, 15:066011|<https://pubmed.ncbi.nlm.nih.gov/30177583/>|Original methodological study|Indexed abstract; unified benchmark, not recomputed |
 | (PhysioNet, EEGMMIDB v1.0.0)|EEG Motor Movement/Imagery Dataset|2009, v1.0.0|<https://doi.org/10.13026/C28G6P>; <https://physionet.org/content/eegmmidb/1.0.0/>|Official data|Full HTML description and directory; not downloaded |

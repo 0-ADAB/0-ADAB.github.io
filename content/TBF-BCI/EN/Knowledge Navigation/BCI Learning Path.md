@@ -11,7 +11,7 @@ created: 2026-12-19T06:26:16.149Z
 
 | Path | Sites (in order) | Gaps |
 | --- | --- | --- |
-| P1 Introduction and overall understanding | [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/index\|index]] → [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Index\|Systems and Products]] → [[TBF-BCI/EN/Knowledge Nodes/Application Scenarios/Index\|Application Scenarios]] | Curation coverage list yet to be built |
+| P1 Introduction and overall understanding | [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Index\|index]] → [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Index\|Systems and Products]] → [[TBF-BCI/EN/Knowledge Nodes/Application Scenarios/Index\|Application Scenarios]] | Curation coverage list yet to be built |
 | P2 Neuroscience background | [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Index\|Neural Representation and Cognitive Behavior]] → [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Index\|Signal and Statistical Foundations]] → curation _BCI as a Tool for Basic Neuroscience Research_ | Curation entry point within the site to be verified |
 | P3 Electronics and hardware background | [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Index\|Brain Signal Acquisition and Localization]] → [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Non-invasive Electrophysiological Devices/Index\|Non-invasive Electrophysiological Devices]] → curation _Comparison of EEG Electrodes and Mounting Solutions_ | Curation entry point within the site to be verified |
 | P4 Algorithms and computer science background | [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Preprocessing and Artifact Handling/Index\|Preprocessing and Artifact Handling]] → [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Traditional Decoding and Continuous Estimation/Index\|Traditional Decoding and Continuous Estimation]] → [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Deep Learning and Sequence Decoding/Index\|Deep Learning and Sequence Decoding]] | Curation coverage list yet to be built |
@@ -24,5 +24,5 @@ created: 2026-12-19T06:26:16.149Z
 
 ## Related
 
-- Entry: [[TBF-BCI/EN/Knowledge Navigation/index|Knowledge Base Entry Portal]]
+- Entry: [[TBF-BCI/EN/Knowledge Navigation/Index|Knowledge Base Entry Portal]]
 - Terminology: [[TBF-BCI/EN/Knowledge Navigation/BCI Terminology Index|BCI Terminology Index]]

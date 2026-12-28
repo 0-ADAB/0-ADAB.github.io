@@ -11,8 +11,8 @@ agent: GPT-6.2
 # Neuromodulation, Neurofeedback and Bidirectional BCIs
 
 > **Topic introduction:** Starting from the direction of brain information interaction, this topic organizes reading relations among neural read-out, neural write-in, neurofeedback, and neuromodulation, with sensory restoration and neural state regulation as two important application directions. The focus is on clarifying what a system measures, what it outputs, where information returns, and what evidence can support claims of a closed-loop or bidirectional interface.
->
-> **Evidence boundary:** This is a deepened structural review draft. Candidate concepts, technologies, actuators, and applications are organized according to the master blueprint; reviewed Foundation main text and original scientific evidence have not yet been obtained. The organizational dimensions below are not a formal scientific classification, and no treatment plans, stimulation parameters, safety limits, clinical efficacy, or regulatory approval judgments are provided.
+
+Candidate concepts, technologies, actuators, and applications are organized according to the master blueprint; reviewed Foundation main text and original scientific evidence have not yet been obtained. The organizational dimensions below are not a formal scientific classification, and no treatment plans, stimulation parameters, safety limits, clinical efficacy, or regulatory approval judgments are provided.
 
 ## Topic Scope and Reading Objectives
 
@@ -47,7 +47,7 @@ Necessary background is planned from the ten concepts of F/C01, focusing on the 
 | C-001 Brain–Computer Interface | Definition and scope of interaction between brain information and external systems |
 | C-003 Information Interaction Direction | Actual meaning of read-out, write-in, and bidirectional interaction |
 | C-007 Open Loop and Closed Loop | Feedback target, control goal, and information return relation |
-| C-008 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Neural Prosthesis\|Neural Prosthesis]] | Functional goal, interface target, and relation to BCI |
+| C-008 Neural Prosthesis | Functional goal, interface target, and relation to BCI |
 | C-009 Boundary between Neuromodulation and BCI | Relation among stimulation, sensing, regulation, and brain information interaction |
 
 Also verify invasiveness, active/reactive/passive interaction, hybrid interfaces, and synchronous/asynchronous modes as needed. These dimensions cannot replace one another.
@@ -72,7 +72,7 @@ This section builds on the feedback-path discussion of R-13, avoiding describing
 
 ### 3. Conventional Sensory Feedback and Neurofeedback
 
-M-111 Visual Feedback, M-112 Auditory Feedback, and M-113 Vibrotactile and Tactile Feedback are candidate conventional feedback methods; C-081 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback|Neurofeedback]], C-082 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Operant Conditioning|Operant Conditioning]], and M-028 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experimental Paradigms and Task Design/Neurofeedback Training Paradigm|Neurofeedback Training Paradigm]] provide training-related background.
+M-111 Visual Feedback, M-112 Auditory Feedback, and M-113 Vibrotactile and Tactile Feedback are candidate conventional feedback methods; C-081 Neurofeedback, C-082 Operant Conditioning, and M-028 Neurofeedback Training Paradigm provide training-related background.
 
 Formal main text needs to distinguish what information is presented to the user, what the user's task is, what target variable the system measures, and how the study evaluates training or control effects.
 
@@ -86,15 +86,15 @@ Methods directly related to neural stimulation in F/M10 are planned to be fully 
 
 | Candidate method | Content to be verified in the formal text |
 | --- | --- |
-| M-114 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Neural Writing and Feedback Technologies/Intracortical Microstimulation (ICMS)\|Intracortical Microstimulation (ICMS)]] | Interface, research goals, perception, and functional evaluation |
+| M-114 Intracortical Microstimulation (ICMS) | Interface, research goals, perception, and functional evaluation |
 | M-115 Cortical-Surface Electrical Stimulation | Actual location, stimulation purpose, and system role |
-| M-116 [[TBF-BS/EN/03_Methods and Models/Causal Interventions/Transcranial Magnetic Stimulation\|Transcranial Magnetic Stimulation]] (TMS) | Target, study design, and relation to sensing |
-| M-117 [[TBF-BS/EN/03_Methods and Models/Causal Interventions/Transcranial Direct Current Stimulation\|Transcranial Direct Current Stimulation]] (tDCS) | Intervention target, experimental conditions, and evidence boundaries |
+| M-116 Transcranial Magnetic Stimulation (TMS) | Target, study design, and relation to sensing |
+| M-117 Transcranial Direct Current Stimulation (tDCS) | Intervention target, experimental conditions, and evidence boundaries |
 | M-118 Transcranial Alternating Current Stimulation (tACS) | Modulation target, task, and evaluation conditions |
 | M-119 Adaptive Deep Brain Stimulation (aDBS) | Sensed variables, state regulation, and closed-loop verification |
 | M-120 Brain-Triggered Spinal Cord Electrical Stimulation | Actual relation between brain information and execution, and functional evaluation |
-| M-121 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Neural Writing and Feedback Technologies/Focused Ultrasound Neuromodulation\|Focused Ultrasound Neuromodulation]] (extended) | Research object, action target, and verification scope |
-| M-122 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Neural Writing and Feedback Technologies/Optogenetic Neural Stimulation\|Optogenetic Neural Stimulation]] (extended) | Experimental subject, mechanism, and limits of extrapolation |
+| M-121 Focused Ultrasound Neuromodulation (extended) | Research object, action target, and verification scope |
+| M-122 Optogenetic Neural Stimulation (extended) | Experimental subject, mechanism, and limits of extrapolation |
 
 The above are candidate technologies in the blueprint and do not mean all have become mature bidirectional BCIs. Verify separately whether brain-activity recording is involved, whether stimulation is preset or responsive to actual information, the research goal, and closed-loop relations.
 
@@ -106,7 +106,7 @@ The twelve candidate devices of F/H05 are organized by physical output responsib
 
 | Candidate direction | Device nodes | Responsibilities to be verified |
 | --- | --- | --- |
-| Implanted and electrical stimulation | H-041 IPG; H-042 Constant-Current Stimulator; H-045 FES; H-046 [[TBF-BS/EN/05_Applications and Translation/Treatment and Neuromodulation/Spinal Cord Stimulation\|Spinal Cord Stimulation]] Electrode | Target, system interface, verification, and state records |
+| Implanted and electrical stimulation | H-041 IPG; H-042 Constant-Current Stimulator; H-045 FES; H-046 Spinal Cord Stimulation Electrode | Target, system interface, verification, and state records |
 | Non-invasive stimulation | H-043 TMS Coil; H-044 tES Stimulation Electrode | Specific stimulation mode, research role, and conditions of use |
 | Ultrasound modulation | H-051 Focused Ultrasound Transducer and Driver (extended) | Actual technical object and research scope |
 | Conventional feedback | H-047 Vibrotactile Actuator; H-048 Tactile Sensor and Force-Feedback Device; H-054 Visual Stimulation Display and Optical Stimulation Device | Information presentation, sensing, and execution relations |
@@ -118,7 +118,7 @@ This section centers on system responsibilities; specific device principles and 
 
 ### 6. Information Encoding, Sensory Calibration, and Verification
 
-M-123 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Neural Writing and Feedback Technologies/Stimulation Parameter Encoding and Sensory Calibration|Stimulation Parameter Encoding and Sensory Calibration]] is the core, combined with C-080 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Sensory Substitution and Sensory Restoration|Sensory Substitution and Sensory Restoration]], Q-023 "How do stimulation parameters affect the reproducibility of perception?", and Q-024 "What are the differences between artificial and natural sensation?" to organize the reading relation between written-in information and perception.
+M-123 Stimulation Parameter Encoding and Sensory Calibration is the core, combined with C-080 Sensory Substitution and Sensory Restoration, Q-023 "How do stimulation parameters affect the reproducibility of perception?", and Q-024 "What are the differences between artificial and natural sensation?" to organize the reading relation between written-in information and perception.
 
 | Reading stage | Evidence the formal text should verify |
 | --- | --- |
@@ -126,7 +126,7 @@ M-123 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Neural Writing and F
 | Encoding relation | How information enters stimulation or feedback configuration, and its source |
 | Physical output | Actual actuator, site of action, and study conditions |
 | Perceptual evaluation | Sensory reports, location, intensity, or other study-defined objects |
-| [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility\|Reproducibility]] | Repeated measurements, session conditions, and result variation |
+| Reproducibility | Repeated measurements, session conditions, and result variation |
 | Functional use | Whether the user uses the information in an actual task, and verification |
 
 Specific encoding rules, perceptual characteristics, and stimulation safety conditions must be interpreted based on reviewed studies. Emergence of a perception, discriminability, stability, and usefulness in a task are separate evaluation objects each requiring evidence.
@@ -135,7 +135,7 @@ Do not infer restoration of natural sensation from the presence of an artificial
 
 ### 7. Coordination of Simultaneous Recording and Stimulation
 
-M-124 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Neural Writing and Feedback Technologies/Stimulation and Recording Timing Coordination|Stimulation and Recording Timing Coordination]], M-046 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Preprocessing and Artifact Handling/Stimulation Artifact Suppression|Stimulation Artifact Suppression]], G-040 Stimulation-Evoked Recorded Artifacts, and Q-025 are the core.
+M-124 Stimulation and Recording Timing Coordination, M-046 Stimulation Artifact Suppression, G-040 Stimulation-Evoked Recorded Artifacts, and Q-025 are the core.
 
 Formal main text needs to verify whether recording and stimulation actually occurred simultaneously, how stimulation events were marked in the data, whether recording anomalies occurred, what processing the study used, and how usability of the remaining data was validated.
 
@@ -149,7 +149,7 @@ The four candidate applications of F/A04 form the full reading scope.
 
 | Candidate application | Core question to be verified in the formal text |
 | --- | --- |
-| A-021 [[TBF-BCI/EN/Knowledge Nodes/Application Scenarios/Sensory Restoration/Artificial Tactile Feedback for Neural Prostheses\|Artificial Tactile Feedback for Neural Prostheses]] | Feedback information, perceptual evaluation, and actual control tasks |
+| A-021 Artificial Tactile Feedback for Neural Prostheses | Feedback information, perceptual evaluation, and actual control tasks |
 | A-022 Proprioception Restoration and Movement Feedback | Sensory object, movement state, presentation, and functional evidence |
 | A-023 Brain-Interface Applications of Visual Neural Prostheses (extended) | Stimulation target, visual evaluation, research scope, and limitations |
 | A-024 Brain-Interface Applications of Auditory and Other Sensory Restoration (extended) | Interface location, target, perception, and domain boundaries |
@@ -166,9 +166,9 @@ The four candidate applications of F/A05 organize a second main line, discussed 
 
 | Candidate application | Target and evidence to be verified |
 | --- | --- |
-| A-025 [[TBF-BCI/EN/Knowledge Nodes/Application Scenarios/Neural State Modulation/Closed-Loop Brain State Regulation in Parkinson's Disease\|Closed-Loop Brain State Regulation in Parkinson's Disease]] (extended) | Sensed variables, actual regulation targets, clinical evaluation, and safety |
+| A-025 Closed-Loop Brain State Regulation in Parkinson's Disease (extended) | Sensed variables, actual regulation targets, clinical evaluation, and safety |
 | A-026 Responsive Neurostimulation for Epilepsy (adjacent application, extended) | Detection object, responsive system responsibilities, and applicable boundaries |
-| A-027 [[TBF-BCI/EN/Knowledge Nodes/Application Scenarios/Neural State Modulation/Neurofeedback for Attention and Self-Regulation\|Neurofeedback for Attention and Self-Regulation]] | State or training target, feedback conditions, controls, and evaluation |
+| A-027 Neurofeedback for Attention and Self-Regulation | State or training target, feedback conditions, controls, and evaluation |
 | A-028 Closed-Loop Brain Interface Research for Mood Regulation and Psychiatric Disorders (extended) | Study population, state definition, intervention, and actual evidence |
 
 The table retains the blueprint's extended and adjacent tags and is not a list of clinical indications. Formal main text must separately verify disease background, whether the system reads brain activity, whether stimulation or feedback is state-driven, and the actual clinical outcomes used.
@@ -210,7 +210,7 @@ Actual system nodes and original papers have not been obtained, so no completed 
 
 ### 12. Long-Term Safety, Ethics, and Evaluation Boundaries
 
-Q-027 "How are the safety boundaries of long-term neural stimulation determined?", M-133 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Electrical Stimulation Safety Testing|Electrical Stimulation Safety Testing]], M-153 Adverse Event and Risk–Benefit Assessment, and M-154 Longitudinal Follow-Up in Real-World Environments are supplementary candidate dependencies.
+Q-027 "How are the safety boundaries of long-term neural stimulation determined?", M-133 Electrical Stimulation Safety Testing, M-153 Adverse Event and Risk–Benefit Assessment, and M-154 Longitudinal Follow-Up in Real-World Environments are supplementary candidate dependencies.
 
 Formal main text should separately verify professional safety evaluation of stimulation or feedback devices, system verification when recording and stimulation coexist, adverse events in clinical studies, and long-term use records. Specific safety conditions must be supported by applicable device and professional research materials; no uniform stimulation limits are given.
 
@@ -245,8 +245,8 @@ Scientific evidence is not yet available to confirm specific write-in mechanisms
 | F/Q04 (supplementary candidate) | Q-023 to Q-027: perception, interference, function, and safety questions |
 | F/C05, F/C10, F/G05, F/M04, F/M11, F/M12 (supplementary candidates) | Write-in interface, ethics, artifact handling, professional safety, and clinical evaluation |
 
-The above are candidate mappings; node files and review records have not been verified. Further reading directions: R-01, R-04, R-12, R-13, R-14, R-15, R-17, R-18, R-20, R-25, R-27, R-29, R-35; D-16. Candidate navigation entries N/T04, N/A05, N/A04.
+The above are candidate mappings; node files and review records have not been verified. Further reading directions: R-01, R-04, R-12, R-13, R-14, R-15, R-17, R-18, R-20, R-25, R-27, R-29, R-35; D-16. Candidate navigation entries N/T04, N/A05, N/A04 are to be connected after review.
 
-## 关键文献与资料
+## References
 
 Editorial basis: R-19 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_ and corresponding candidate nodes; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; _BCI Knowledge Curation Construction Agent Prompt v1.0_. The above materials serve only to determine scope, classification, and production conventions and are not scientific or clinical safety evidence. Reviewed Foundation main text and original materials have not been obtained, so no scientific citations or reference table are generated for now.

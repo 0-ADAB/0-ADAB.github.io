@@ -1,11 +1,18 @@
 ---
 publish: true
-type: concept
-title: "Light Absorption and Scattering"
-description: "Tissue attenuation of light consists of two mechanisms, absorption and scattering, described by μa, μs, the anisotropy factor g, and the reduced scattering coefficient μs′; these are the physical prerequisites for fNIRS and intracranial optical measurements."
-aliases: ["tissue optics", "optical attenuation", "absorption coefficient", "scattering coefficient", "anisotropy factor", "reduced scattering coefficient", "μa", "μs", "μs′"]
-review_status: needs_review
-agent: Qwen3.8-Flash
+aliases:
+  - tissue optics
+  - optical attenuation
+  - absorption coefficient
+  - scattering coefficient
+  - anisotropy factor
+  - reduced scattering coefficient
+  - μa
+  - μs
+  - μs′
+title: Light Absorption and Scattering
+description: Tissue attenuation of light consists of two mechanisms, absorption and scattering, described by μa, μs, the anisotropy factor g, and the reduced scattering coefficient μs′; these are the physical prerequisites for fNIRS and intracranial optical measurements.
+created: 2026-12-18T17:36:15.200Z
 ---
 
 # Light Absorption and Scattering
@@ -122,9 +129,9 @@ Continuous-wave near-infrared measurements that provide only intensity informati
 - [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Magnetic, Hemodynamic, and Optical Signals/Optical Neural Calcium Activity Signals|Optical Neural Calcium Activity Signals]], [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Magnetic, Hemodynamic, and Optical Signals/Optical Neural Voltage Signals|Optical Neural Voltage Signals]]: signal types limited by tissue penetration depth.
 - [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Functional Magnetic Resonance Imaging (fMRI)|Functional Magnetic Resonance Imaging (fMRI)]]: a contrast modality with the same blood-oxygen target but a different physical mechanism (magnetic rather than optical).
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Jacques, 2013, Phys Med Biol) | Jacques S. L., 2013, Optical properties of biological tissues: a review | Physics in Medicine and Biology, 58(11): R37–R61 (erratum 58(14): 5007–5008) | https://doi.org/10.1088/0031-9155/58/11/R37 (PMID 23666068) | Review | Supports the chromophore list (blood, water, melanin, fat, yellow pigment) and "the ratio of small/large-scale scatterers determines the scattering spectrum"; verified at abstract level only, full text not obtained, not used for any specific numerical value |
 | (Cheong et al., 1990, IEEE J Quantum Electron) | Cheong W. F., Prahl S. A. & Welch A. J., 1990, A review of the optical properties of biological tissues | IEEE Journal of Quantum Electronics, 26(12): 2166–2185 | https://doi.org/10.1109/3.64354 | Review (paywalled full text) | Title and publication information verified only; used only to illustrate the tradition of tissue optical parameter reviews, supports no declarative detail of this node |
@@ -135,5 +142,5 @@ Continuous-wave near-infrared measurements that provide only intensity informati
 | (Shapey et al., 2022, J Biophotonics) | Shapey J., Xie Y., Nabavi E., et al., 2022, Optical properties of human brain and tumour tissue: An ex vivo study spanning the visible range to beyond the second near-infrared window | Journal of Biophotonics, 15(4): e202100072 | https://doi.org/10.1002/jbio.202100072 (PMID 35048541) | Database-type original study (ex vivo human brain, 9 types of healthy tissue + 5 types of tumor, 400–1800 nm, dual-beam integrating sphere, fresh and frozen samples) | Abstract-level verification only (not open access): supports "absorption spectra are similar across tissues, and tumor reduced scattering coefficients show visible differences from surrounding normal tissue"; specific spectral values not obtained |
 | (Oshina & Spigulis, 2021, J Biomed Opt) | Oshina I. & Spigulis J., 2021, Beer–Lambert law for optical tissue diagnostics: current state of the art and the main limitations | Journal of Biomedical Optics, 26(10): 100901 | https://doi.org/10.1117/1.JBO.26.10.100901 (PMID 34713647; PMC8553265) | Review (open access) | Full-text verification (PMC8553265): supports the definitions μt = μa + μs and μs′ = μs(1−g), "forward scattering makes 1/μs′ 10–20 times longer than the attenuation length", the coexistence of Mie and Rayleigh scattering with efficiencies varying with wavelength, the decrease of the scattering coefficient with wavelength across the visible–near-infrared, "scattering is the main problem for correctly applying the Beer–Lambert law", and the d\_io > 2.5 cm condition for the semi-infinite model; this paper is also the main source for the [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Modified Beer-Lambert Law\|Modified Beer-Lambert Law]] node |
 | (Arridge et al., 1993, Med Phys) | Arridge S. R., Schweiger M., Hiraoka M. & Delpy D. T., 1993, A finite element approach for modeling photon transport in tissue | Medical Physics, 20(2): 299–309 | https://doi.org/10.1118/1.597069 | Methodological study (finite-element solution of the diffusion approximation) | Abstract-level verification only (publisher abstract obtained, full text not obtained): supports "the diffusion approximation applies when scattering dominates, μs ≫ μa", "the finite-element solution agrees closely with Monte Carlo; its advantage is speed, its disadvantage the lack of photon histories"; not used for any tissue parameter values |
-| (Duncan et al., 1995, Phys Med Biol) | Duncan A., Meek J. H., Clemence M., Elwell C. E., Tyszczuk L., Cope M. & Delpy D. T., 1995, Optical pathlength measurements on adult head, calf and forearm and the head of the newborn infant using phase resolved optical spectroscopy | Physics in Medicine and Biology, 40(2): 295–304 | https://doi.org/10.1088/0031-9155/40/2/007 (PMID 7708855) | Original measurement (100 adults + 35 neonates, 200 MHz phase-resolved spectroscopy) | Abstract-level verification only: supports the scattering/geometric conclusion that "DPF is approximately constant at separations greater than about 2.5 cm"; its DPF values are used with the definition of the modified Beer–Lambert law in the "[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Modified Beer-Lambert Law\|Modified Beer-Lambert Law]]" node, and this node does not cite concentration-conversion content |
+| (Duncan et al., 1995, Phys Med Biol) | Duncan A., Meek J. H., Clemence M., Elwell C. E., Tyszczuk L., Cope M. & Delpy D. T., 1995, Optical pathlength measurements on adult head, calf and forearm and the head of the newborn infant using phase resolved optical spectroscopy | Physics in Medicine and Biology, 40(2): 295–304 | https://doi.org/10.1088/0031-9155/40/2/007 (PMID 7708855) | Original measurement (100 adults + 35 neonates, 200 MHz phase-resolved spectroscopy) | Abstract-level verification only: supports the scattering/geometric conclusion that "DPF is approximately constant at separations greater than about 2.5 cm"; its DPF values are used with the definition of the modified Beer–Lambert law in the "Modified Beer-Lambert Law" node, and this node does not cite concentration-conversion content |
 | (Okada & Delpy, 2003, Appl Opt I/II) | Okada E. & Delpy D. T., 2003, Near-infrared light propagation in an adult head model. I. Modeling of low-level scattering in the cerebrospinal fluid layer; II. Effect of superficial tissue thickness on the sensitivity of the near-infrared spectroscopy signal | Applied Optics, 42(16): 2906–2914; 42(16): 2915–2922 | https://doi.org/10.1364/AO.42.002906; https://doi.org/10.1364/AO.42.002915 (PMID 12790439; 12790440) | Modeling study (Monte Carlo in a layered adult head model, CSF layer containing discrete arachnoid trabecular scatterers) | Abstract-level verification only: supports that the low-scattering CSF layer has little effect on mean pathlength but markedly affects the partial pathlength and sensitivity profile in the brain, that increasing skull thickness decreases the partial mean pathlength in the brain, and that mean pathlength cannot substitute for partial pathlength; not used for any specific pathlength values |

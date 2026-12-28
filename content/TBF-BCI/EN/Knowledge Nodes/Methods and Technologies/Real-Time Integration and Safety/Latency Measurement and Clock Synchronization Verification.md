@@ -1,17 +1,15 @@
 ---
 publish: true
-type: method
+aliases:
+  - Latency measurement
+  - Clock synchronization validation
+  - End-to-end latency
+  - Time synchronization
+  - Timing verification
+  - End-to-end latency and synchronization verification
 title: Latency Measurement and Clock Synchronization Verification
 description: Establish a unified temporal relationship across neural recording, stimulation, decoding, communication, execution, and behavioral events; independently measure actual end-to-end latency, clock offset, drift, jitter, and synchronization error; and verify time-sensitive closed-loop function.
-aliases:
-- Latency measurement
-- Clock synchronization validation
-- End-to-end latency
-- Time synchronization
-- Timing verification
-- End-to-end latency and synchronization verification
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-18T18:21:15.580Z
 ---
 
 # Latency Measurement and Clock Synchronization Verification
@@ -329,7 +327,7 @@ Missing samples cannot be replaced by smoothed timestamps, nor can a fully regul
 - **Brain–spinal cord interfaces:** Brain activity, decoding, stimulation, EMG, and movement have different time scales, and engineering latency must be distinguished from neuromuscular response.
 - **Imaging-based BCIs:** The time range of sampling and reconstruction, the physical imaging latency, and the physiological response are distinct levels.
 
-This node divides the work with "[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Neural Writing and Feedback Technologies/Stimulation and Recording Timing Coordination|Stimulation and Recording Timing Coordination]]": the latter focuses on synchronized stimulation recording, artifacts, and data validity; this node focuses on how to establish a time base and independently verify event times. Together with "[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Closed-Loop Online Debugging|Closed-Loop Online Debugging]]" it supports causal operation testing, and it provides "[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Fault Detection and Degraded-Mode Control|Fault Detection and Degraded-Mode Control]]" with reviewable evidence about timeouts, stale data, and synchronization anomalies.
+This node divides the work with "Stimulation and Recording Timing Coordination": the latter focuses on synchronized stimulation recording, artifacts, and data validity; this node focuses on how to establish a time base and independently verify event times. Together with "Closed-Loop Online Debugging" it supports causal operation testing, and it provides "Fault Detection and Degraded-Mode Control" with reviewable evidence about timeouts, stale data, and synchronization anomalies.
 
 ## Representative studies and reproducibility information
 
@@ -337,7 +335,7 @@ This node divides the work with "[[TBF-BCI/EN/Knowledge Nodes/Methods and Techno
 
 (Wilson et al., 2010, IEEE TBME) proposed actual measurement of different timing stages of a BCI system, covering acquisition, processing, and feedback output, and compared several typical experimental configurations. The publicly retrievable full text reports that a preliminary test of one Bluetooth connection showed an ADC latency of about 40 ms, with greater latency jitter than a serial interface. That result pertains to the specific device and configuration at the time of the study and cannot be interpreted as all Bluetooth EEG having 40 ms latency, nor is it the end-to-end latency of the system.
 
-PubMed bibliographic identity, the formal abstract, and retrievable excerpts of the public manuscript were verified at <https://pmc.ncbi.nlm.nih.gov/articles/PMC3161621/>; direct access to the full text was restricted. Not all measured conditions in Table II were rechecked item by item, and the [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Non-invasive and Software Platforms/BCI2000|BCI2000]] test tools were not run.
+PubMed bibliographic identity, the formal abstract, and retrievable excerpts of the public manuscript were verified at <https://pmc.ncbi.nlm.nih.gov/articles/PMC3161621/>; direct access to the full text was restricted. Not all measured conditions in Table II were rechecked item by item, and the BCI2000 test tools were not run.
 
 ### 2. LSL multimodal synchronization
 
@@ -375,9 +373,9 @@ To be supplemented: the clock topology of the target BCI's actual devices, calib
 
 Closed-loop online debugging; stimulation and recording timing coordination; fault detection and degraded-mode control; software version and model traceability; functional ultrasound imaging (fUS); brain-triggered spinal cord stimulation. The actual archive paths and bidirectional link targets have not been verified, so plain-text associations are retained for now.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Wilson et al., 2010, IEEE TBME) | Wilson JA, Mellinger J, Schalk G, Williams JC. A procedure for measuring latencies in brain-computer interfaces | 57(7):1785–1797 | <https://doi.org/10.1109/TBME.2010.2047259> | Original BCI engineering study | Formal abstract and PMC-retrieved full text; ADC, processing, actual feedback, and specific Bluetooth observations; not recomputed |
 | (Kothe et al., 2025, Imaging Neurosci) | Kothe C et al. The lab streaming layer for synchronized multimodal recording | 3:IMAG.a.136 | <https://doi.org/10.1162/IMAG.a.136> | Method and software study | Formal abstract and figure captions retrieved from PMC <https://pmc.ncbi.nlm.nih.gov/articles/PMC12434378/>; device offset and synchronization examples |

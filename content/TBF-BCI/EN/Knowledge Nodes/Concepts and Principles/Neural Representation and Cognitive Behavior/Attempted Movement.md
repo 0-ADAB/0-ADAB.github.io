@@ -1,11 +1,12 @@
 ---
 publish: true
-type: concept
-title: "Attempted Movement"
-description: "Attempted movement refers to the state in which an individual genuinely intends to execute a movement but peripheral motor output is blocked by paralysis; the resulting modulation of the motor cortex remains decodable under paralysis and is a prerequisite for the feasibility of invasive motor BCIs."
-aliases: ["Attempted Movement", "Movement Attempt", "Motor Attempt"]
-review_status: needs_review
-agent: GPT-6.2
+aliases:
+  - Attempted Movement
+  - Movement Attempt
+  - Motor Attempt
+title: Attempted Movement
+description: Attempted movement refers to the state in which an individual genuinely intends to execute a movement but peripheral motor output is blocked by paralysis; the resulting modulation of the motor cortex remains decodable under paralysis and is a prerequisite for the feasibility of invasive motor BCIs.
+created: 2026-12-18T17:50:45.106Z
 ---
 
 # Attempted Movement
@@ -77,9 +78,9 @@ First, "preservation of modulation" is not all-or-nothing: single-case evidence 
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Clinical and Rehabilitation Foundations/C-085 Major Clinical Populations and Functional Impairments for BCI|C-085 Major Clinical Populations and Functional Impairments for BCI]]: definition of the populations for which attempted movement tasks are suitable.
 - To be developed: locked-in syndrome (a clinical/concept node, not yet established in this library); functional electrical stimulation (FES) (a technical node, not yet established in this library).
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| Citation in text | Authors/institution, year, and title | Journal/publication information | DOI/permanent link | Nature of source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Shoham et al., 2001, Nature) | Shoham S, Halgren E, Maynard EM, Normann RA. 2001. Motor-cortical activity in tetraplegics | Nature 413(6858):793 | 10.1038/35101651 | Primary observation (correspondence/short report) | Bibliographic-level verification: bibliographic record only; abstract or full text not obtained; used only to support the title-level statement that "the motor cortex of tetraplegic patients retains activity for attempted movements" |
 | (Kennedy & Bakay, 1998, Neuroreport) | Kennedy PR, Bakay RAE. 1998. Restoration of neural output from a paralyzed patient by a direct brain connection | Neuroreport 9(8):1707-1711 | 10.1097/00001756-199806010-00007 | Primary observation (single case) | Abstract-level verification: a locked-in ALS patient achieved on/off voluntary control of neural signals via neurotrophic electrodes; single-case sample |
@@ -93,7 +94,7 @@ First, "preservation of modulation" is not all-or-nothing: single-case evidence 
 | (Ajiboye et al., 2017, Lancet) | Ajiboye AB, Willett FR, Young DR, et al. 2017. Restoration of reaching and grasping movements through brain-controlled muscle stimulation in a person with tetraplegia: a proof-of-concept demonstration | Lancet 389(10081):1821-1830 | 10.1016/S0140-6736(17)30601-3 | Clinical trial (single case, proof of concept) | Abstract-level verification: C4 AIS-A subject, intracortical array + FES, point-to-point target acquisition 80–100%, self-paced cup grasping completed 463 days after implantation and independent eating achieved at 717 days; single-case exploratory proof of concept |
 | (Pandarinath et al., 2017, Elife) | Pandarinath C, Nuyujukian P, Blabe CH, et al. 2017. High performance communication by people with paralysis using an intracortical brain-computer interface | Elife 6:e18554 | 10.7554/eLife.18554 | Clinical trial (n=3) | Abstract-level verification: 3 paralyzed participants; typing rate improved 1.4–4.2-fold and information throughput 2.2–4.0-fold over previous iBCIs; performance values are limited to this system's conditions |
 | (Collinger et al., 2014, Front Integr Neurosci) | Collinger JL, Foldes S, Bindewald CN, et al. 2014. Motor-related brain activity during action observation: a neural substrate for electrocorticographic brain-computer interfaces after spinal cord injury | Front Integr Neurosci 8:17 | 10.3389/fnint.2014.00017 | Primary observation (ECoG, healthy individuals + 1 SCI) | Abstract-level verification: action observation evoked movement-related high gamma, which can be used to establish decoding mappings in paralyzed individuals; the SCI portion is a single subject |
-| (Han et al., 2019, J Neuroeng Rehabil) | Han J, Xia Y, Yang Y, et al. 2019. [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography\|Electroencephalography]]-based endogenous brain-computer interface for online communication with a completely locked-in patient | J Neuroeng Rehabil 16(1):18 | 10.1186/s12984-019-0493-0 | Clinical single case (EEG) | Abstract-level verification: online binary classification accuracy 87.5% in a CLIS patient; single case, the task was an endogenous imagery-type task rather than direct decoding of motor cortex attempts |
+| (Han et al., 2019, J Neuroeng Rehabil) | Han J, Xia Y, Yang Y, et al. 2019. Electroencephalography-based endogenous brain-computer interface for online communication with a completely locked-in patient | J Neuroeng Rehabil 16(1):18 | 10.1186/s12984-019-0493-0 | Clinical single case (EEG) | Abstract-level verification: online binary classification accuracy 87.5% in a CLIS patient; single case, the task was an endogenous imagery-type task rather than direct decoding of motor cortex attempts |
 | (Ting et al., 2021, J Neurophysiol) | Ting JE, Bring JI, Clary E, et al. 2021. Sensing and decoding the neural drive to paralyzed muscles during attempted movements of a person with tetraplegia using a sleeve array | J Neurophysiol 126(6):2104-2118 | 10.1152/jn.00220.2021 | Primary observation (single case, EMG sleeve array) | Abstract-level verification: motor-complete SCI users can recruit motor units below the lesion level; median accuracy >75% in single-finger attempt classification; mostly offline, online is simulated binary classification |
 | (Chaudhary et al., 2021, J Physiol) | Chaudhary U, Mrachacz-Kersting N, Birbaumer N. 2021. Neuropsychological and neurophysiological aspects of brain-computer-interface (BCI) control in paralysis | J Physiol 599(9):2351-2359 | 10.1113/JP278775 | Review | Abstract-level verification: reviews LIS/CLIS differences and BCI control evidence; used to support the qualified statement that "the literature mostly concerns non-completely locked-in patients", not original data |
 | (Mondini et al., 2024, Sci Rep) | Mondini A, Sburlea AI, Müller-Putz GR. 2024. Towards unlocking motor control in spinal cord injured by applying an online EEG-based framework to decode motor intention, trajectory and error processing | Sci Rep 14:4714 | 10.1038/s41598-024-55413-x | Primary observation (online EEG, healthy n=12 + SCI n=1) | Abstract-level verification: online reconstruction of attempted trajectories, reproduction of MRCP and error potentials; the SCI portion is a single subject |

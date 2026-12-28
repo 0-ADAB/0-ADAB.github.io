@@ -1,16 +1,14 @@
 ---
 publish: true
-type: method
+aliases:
+  - Phase features
+  - Functional connectivity features
+  - Phase synchronization
+  - Phase locking value
+  - PLV
 title: Phase and Functional Connectivity Features
 description: Constructs phase and functional connectivity features from neural oscillation phase, cross-signal phase difference, and spectral covariance, explaining finite-sample bias, volume conduction, common input, time-frequency resolution, and online BCI evaluation.
-aliases:
-- Phase features
-- Functional connectivity features
-- Phase synchronization
-- Phase locking value
-- PLV
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-19T06:26:15.067Z
 ---
 
 # Phase and Functional Connectivity Features
@@ -369,19 +367,19 @@ Bastos and Schoffelen's tutorial provides simulations of coherence, phase synchr
 - PAC can arise from nonsinusoidal waves, harmonics, or common transients; significance does not prove physiological coupling between two independent oscillations.
 - Current evidence comes mainly from abstracts of methods papers, public full text, and software interfaces; complete scores of original online phase-synchronization studies and specific protocols of recent connectivity-decoding experiments remain to be rechecked. Algorithms were not independently reproduced nor systematically reviewed, and no general performance ranking is made.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, title | Journal/release info | DOI/stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | Lachaux et al., 1999, Hum Brain Mapp | Lachaux JP, Rodriguez E, Martinerie J, Varela FJ (1999). Measuring phase synchrony in brain signals. | 8:194–208 | https://pubmed.ncbi.nlm.nih.gov/10619414/ | Original method | Abstract and PMC full-text entry; frequency-specific phase synchronization |
 | Nolte et al., 2004, Clin Neurophysiol | Nolte G et al. (2004). Identifying true brain interaction from EEG data using the imaginary part of coherency. | 115:2292–2307 | https://doi.org/10.1016/j.clinph.2004.04.029 | Original method and human study | Abstract; real mixing, ~20 Hz finger-movement result |
 | Stam et al., 2007, Hum Brain Mapp | Stam CJ, Nolte G, Daffertshofer A (2007). Phase lag index: assessment of functional connectivity from multi channel EEG and MEG with diminished bias from common sources. | 28:1178–1193 | https://doi.org/10.1002/hbm.20346 | Original method | Abstract; PLI and common-source problem |
 | Vinck et al., 2010, NeuroImage | Vinck M, van Wingerden M, Womelsdorf T, Fries P, Pennartz CMA (2010). The pairwise phase consistency: a bias-free measure of rhythmic neuronal synchronization. | 51:112–122 | https://doi.org/10.1016/j.neuroimage.2010.01.073 | Original method | Abstract and official formulas cross-checked; PPC |
 | Vinck et al., 2011, NeuroImage | Vinck M, Oostenveld R, van Wingerden M, Battaglia F, Pennartz CMA (2011). An improved index of phase-synchronization for electrophysiological data in the presence of volume-conduction, noise and sample-size bias. | 55:1548–1565 | https://doi.org/10.1016/j.neuroimage.2011.01.055 | Original method | Abstract and official interface; wPLI, debiased square |
-| Bastos & Schoffelen, 2016, Front Syst Neurosci | Bastos AM, Schoffelen JM (2016). A Tutorial Review of [[TBF-BS/EN/03_Methods and Models/Data Analysis/Functional Connectivity Analysis\|Functional Connectivity Analysis]] Methods and Their Interpretational Pitfalls. | 9:175; published 2016-01-08 | https://doi.org/10.3389/fnsys.2015.00175 | Tutorial review | Public full text and abstract; connectivity definitions, simulations, confounds |
+| Bastos & Schoffelen, 2016, Front Syst Neurosci | Bastos AM, Schoffelen JM (2016). A Tutorial Review of Functional Connectivity Analysis Methods and Their Interpretational Pitfalls. | 9:175; published 2016-01-08 | https://doi.org/10.3389/fnsys.2015.00175 | Tutorial review | Public full text and abstract; connectivity definitions, simulations, confounds |
 | MNE-Connectivity, 0.9.0, spectral\_connectivity\_epochs | MNE-Connectivity (0.9.0). spectral\_connectivity\_epochs. | Official API; verified 2026-12-08 | https://mne.tools/mne-connectivity/stable/generated/mne\_connectivity.spectral\_connectivity\_epochs.html | Official documentation | Metric formulas, epoch estimation axis, limitations; not run |
 | Tort et al., 2010, J Neurophysiol | Tort ABL, Komorowski R, Eichenbaum H, Kopell N (2010). Measuring phase-amplitude coupling between neuronal oscillations of different frequencies. | 104:1195–1210 | https://doi.org/10.1152/jn.00106.2010 | Original method | Abstract and journal entry; PAC modulation index; page marked with erratum, full details need checking |
 | Aru et al., 2015, Curr Opin Neurobiol | Aru J et al. (2015). Untangling cross-frequency coupling in neuroscience. | 31:51–61 | https://doi.org/10.1016/j.conb.2014.08.002 | Methods review | Abstract and highlights; nonstationary and spurious CFC |
 | Brunner et al., 2006, IEEE TBME | Brunner C, Scherer R, Graimann B, Supp G, Pfurtscheller G (2006). Online control of a brain-computer interface using phase synchronization. | 53:2501–2506 | https://doi.org/10.1109/TBME.2006.881775 | Original online BCI study | Metadata and abstract excerpt; specific scores unverified |
-| Delavari & Santaniello, 2024, IEEE EMBC | Delavari F, Santaniello S (2024). Role of Scalp EEG Brain Connectivity in [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Imagery\|Motor Imagery]] Decoding for BCI Applications. | 2024:1–4 | https://doi.org/10.1109/EMBC53108.2024.10781532 | Original BCI study | Abstract; connectivity vs traditional features; dataset naming to be rechecked |
+| Delavari & Santaniello, 2024, IEEE EMBC | Delavari F, Santaniello S (2024). Role of Scalp EEG Brain Connectivity in Motor Imagery Decoding for BCI Applications. | 2024:1–4 | https://doi.org/10.1109/EMBC53108.2024.10781532 | Original BCI study | Abstract; connectivity vs traditional features; dataset naming to be rechecked |
 | Nakanishi et al., 2015, PLoS One | Nakanishi M, Wang Y, Wang YT, Jung TP (2015). A Comparison Study of Canonical Correlation Analysis Based Methods for Detecting Steady-State Visual Evoked Potentials. | 10:e0140703 | https://doi.org/10.1371/journal.pone.0140703 | Original BCI study | Abstract; 10 people, 12 classes simulated online, stimulus template not FC |

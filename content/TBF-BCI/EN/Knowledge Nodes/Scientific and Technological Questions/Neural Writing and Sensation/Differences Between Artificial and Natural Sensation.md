@@ -1,11 +1,8 @@
 ---
 publish: true
-type: question
 title: What are the differences between artificial and natural sensation?
 description: Synthesizes the differences between artificial and natural sensation in neural activation pathways, spatial localization, intensity, quality, dynamic information, multisensory integration, and functional value, drawing on human psychophysics and neural prosthesis research to clarify perceptual similarity and the scope of restoration.
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-19T06:26:15.821Z
 ---
 
 # What are the differences between artificial and natural sensation?
@@ -212,9 +209,9 @@ The current evidence is insufficient to support a unified naturalness metric acr
 - For users lacking residual natural sensation, how can reliable and accessible naturalness/similarity references be obtained?
 - Can complex tactile information improve daily activities without imposing too much stimulation burden?
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Flesher et al., 2016, Sci Transl Med) | Flesher SN, Collinger JL, Foldes ST, et al. Intracortical microstimulation of human somatosensory cortex | Science Translational Medicine 8(361), 361ra141 | https://doi.org/10.1126/scitranslmed.aaf8083 | Early human study | PubMed abstract; body-surface localization, intensity, and multi-month stability |
 | (Tan et al., 2014, Sci Transl Med) | Tan DW, Schiefer MA, Keith MW, et al. A neural interface provides long-term stable natural touch perception | Science Translational Medicine 6(257), 257ra138 | https://doi.org/10.1126/scitranslmed.3008669 | Human peripheral nerve prosthesis study | Abstract and discussion excerpts; tactile reports and stability in 2 amputees |
@@ -224,5 +221,5 @@ The current evidence is insufficient to support a unified naturalness metric acr
 | (Valle et al., 2025, Science) | Valle G, Alamri AH, Downey JE, et al. Tactile edges and motion via patterned microstimulation of the human somatosensory cortex | Science 387(6731), 315–322 | https://doi.org/10.1126/science.adq5978 | Human multi-electrode stimulation study | PubMed abstract; percepts of edges, shapes, and motion; functional data not verified item by item |
 | (Verbaarschot et al., 2025, Nat Commun) | Verbaarschot C, Karapetyan V, Greenspon CM, et al. Conveying tactile object characteristics through customized intracortical microstimulation of the human somatosensory cortex | Nature Communications 16, 4017 | https://doi.org/10.1038/s41467-025-58616-6 | Human psychophysics study | Publisher abstract, Results, and Discussion; virtual objects, blinded replay, and across-session stability |
 | (Hughes et al., 2022, Brain Stimul) | Hughes CL, Flesher SN, Gaunt RA. Effects of stimulus pulse rate on somatosensory adaptation in the human cortex | Brain Stimulation 15(4), 987–995 | https://doi.org/10.1016/j.brs.2022.05.021 | Human psychophysics experiment | Abstract and results excerpts; adaptation to continuous and intermittent stimulation |
-| (Beauchamp et al., 2020, Cell) | Beauchamp MS, Oswalt D, Sun P, et al. Dynamic Stimulation of [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Visual Cortex\|Visual Cortex]] Produces Form Vision in Sighted and Blind Humans | Cell 181(4), 774–783.e5 | https://doi.org/10.1016/j.cell.2020.04.033 | Human visual cortex stimulation study | PubMed abstract and publisher highlights; dynamic stimulation and shape recognition |
+| (Beauchamp et al., 2020, Cell) | Beauchamp MS, Oswalt D, Sun P, et al. Dynamic Stimulation of Visual Cortex Produces Form Vision in Sighted and Blind Humans | Cell 181(4), 774–783.e5 | https://doi.org/10.1016/j.cell.2020.04.033 | Human visual cortex stimulation study | PubMed abstract and publisher highlights; dynamic stimulation and shape recognition |
 | (Flesher et al., 2021, Science) | Flesher SN, Downey JE, Weiss JM, et al. A brain-computer interface that evokes tactile sensations improves robotic arm control | Science 372(6544), 831–836 | https://doi.org/10.1126/science.abd0380 | Human bidirectional BCI controlled-condition experiment | Public main-text results and text related to Figs. 2–3; single case, functional time, and success counts |

@@ -1,15 +1,13 @@
 ---
 publish: true
-type: system
-title: "Neuracle NEO BCI System"
-description: "An epidural wireless implanted brain-computer interface platform co-developed by Tsinghua University and Neuracle, and the NEO-ONE SCI hand-motor-function substitution system registered as a Chinese medical device; distinguishes research configurations, clinical registration trials, functional substitution, and restorative evidence."
 aliases:
-  - "NEO"
-  - "Neural Electrical Opportunity"
-  - "NEO-ONE SCI"
-  - "植入式脑机接口手部运动功能代偿系统"
-review_status: needs_review
-agent: GPT-6.2
+  - NEO
+  - Neural Electrical Opportunity
+  - NEO-ONE SCI
+  - 植入式脑机接口手部运动功能代偿系统
+title: Neuracle NEO BCI System
+description: An epidural wireless implanted brain-computer interface platform co-developed by Tsinghua University and Neuracle, and the NEO-ONE SCI hand-motor-function substitution system registered as a Chinese medical device; distinguishes research configurations, clinical registration trials, functional substitution, and restorative evidence.
+created: 2026-12-19T06:26:15.387Z
 ---
 
 # Neuracle NEO BCI System
@@ -303,9 +301,9 @@ Verifiable research materials:
 
 Code entries and research archives were checked via public page searches; they were not downloaded and executed, videos were not reviewed frame by frame, and independent reproduction was not completed. Research code is not the production software of the registered product and cannot be used to infer the product's full functionality or medical safety. Complete hardware design files, production firmware, and raw clinical data were not obtained.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (NMPA, 2026, NEO marketing announcement) | National Medical Products Administration. First invasive brain-computer interface medical device approved for marketing. | 2026-03-13 | [Original](https://www.nmpa.gov.cn/zhuanti/cxylqx/cxylqxlm/20260313134742156.html); [Shanghai MPA official repost](https://yjj.sh.gov.cn/zjyw/20260313/04985a5fbe284e9c806ff5f370cb00b2.html) | Formal regulatory announcement; official full-text repost | Product composition, indication scope, registration decision; not a complete technical review report |
 | (Pudong New Area, 2026, innovative drug-device catalog) | Pudong New Area government departments. Innovative drug and device recommended catalog attachment. | 2026 government public document | [Government document page 3 search entry](https://www.pudong.gov.cn/zwgk/wjw_zdgz_tjxm/2026/133/355097/5f9c2ad7d2864d09933ed50e250b99bc.pdf#page=3) | Government public document; search excerpt | Certificate number and registrant; complete PDF or original certificate not obtained |
@@ -314,7 +312,7 @@ Code entries and research archives were checked via public page searches; they w
 | (Yao et al., 2025, medRxiv) | Yao R et al. Fine grained two-dimensional cursor control with epidural minimally invasive brain-computer interface. | medRxiv, 2025 | [10.1101/2025.10.06.25337264](https://doi.org/10.1101/2025.10.06.25337264); [video archive](https://zenodo.org/records/17394520) | Human preprint; abstract and research-material search | Eight electrodes, single-case 2D task, and Fitts ITR; full text not obtained |
 | (Yao et al., 2026, Zenodo) | Yao R, Zhou W, Zhang C et al. Bilateral Motor Representation in Unilateral Epidural BCI enables Fine-grained Two-dimensional Control. | Zenodo, 2026-09-24, v1 | [Author archive](https://zenodo.org/records/22928720) | Author video archive and abstract; web main text | Two-case electrode configuration, 2D task, ITR, and long-term recording; not a formal journal paper |
 | (ICH GCP, 2024, early study registration) | Clinical Trial to Evaluate the Safety and Efficacy of an Implantable Neural Acquisitor & Stimulator System in Patients With Motor Disability. | NCT05920174; repost marked updated 2024-12-03 | [Original registration entry](https://clinicaltrials.gov/study/NCT05920174); [repost](https://ichgcp.net/clinical-trials-registry/NCT05920174) | Registration repost; search record | Early study purpose and evaluation plan; current original registration not reviewed |
-| (ICH GCP, 2026, registration study record) | A Prospective, Multi-Center Clinical Trial to Evaluate the Safety and Efficacy of an Implantable Wireless [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] System NEO in Patients With Tetraplegia. | NCT06990412; 2026-08-25 update record | [Original registration entry](https://clinicaltrials.gov/study/NCT06990412); [repost](https://ichgcp.net/clinical-trials-registry/NCT06990412) | Registration repost; web main text | 32 people, study timing, single-arm design, endpoints, and inclusion conditions; not a results table |
+| (ICH GCP, 2026, registration study record) | A Prospective, Multi-Center Clinical Trial to Evaluate the Safety and Efficacy of an Implantable Wireless Brain-Computer Interface (BCI) System NEO in Patients With Tetraplegia. | NCT06990412; 2026-08-25 update record | [Original registration entry](https://clinicaltrials.gov/study/NCT06990412); [repost](https://ichgcp.net/clinical-trials-registry/NCT06990412) | Registration repost; web main text | 32 people, study timing, single-arm design, endpoints, and inclusion conditions; not a results table |
 | (Neuracle, 2026, prospectus) | Neuracle Technology (Shanghai) Co., Ltd. Prospectus for Initial Public Offering and Listing on the STAR Market (filing draft). | 2026-06-11, SSE public document | [Filing-draft PDF](https://static.sse.com.cn/stock/disclosure/announcement/c/202606/002198_20260611_0RN0.pdf) | Company statutory disclosure; search excerpts from pages 134, 138, 140, etc. | Product model, design, registration clinical, and unassisted scores; complete PDF not opened successfully, not an independent paper |
 | (CMDE, 2026, review-report entry) | Center for Medical Device Evaluation, NMPA. Technical review reports: implanted BCI hand-motor-function substitution system (CQZ2600324), implanted EEG electrode set (CQZ2600325). | Public in 2026 | [Official entry](https://www.cmde.org.cn/xwdt/shpbg/20260401161629107.html) | Official review entry; main text not successfully obtained | Report existence and acceptance numbers confirmed via public catalog; does not claim the complete review conclusion was verified |
 | (PharmCube, 2026, review-report summary) | PharmCube ByDrug. CMDE publishes: review report of the first invasive BCI medical device. | 2026-04-02 | [Summary](https://bydrug.pharmcube.com/news/detail/caaaf3291f6a44e829ebdcebd672022f) | Secondary review summary; web main text | Single-arm target value, 11 institutions, and 6-month follow-up; pending original report confirmation |

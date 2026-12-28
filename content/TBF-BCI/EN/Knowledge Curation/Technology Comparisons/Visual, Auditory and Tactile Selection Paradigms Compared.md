@@ -2,7 +2,7 @@
 publish: true
 type: technical_comparison
 title: "Visual, Auditory and Tactile Selection Paradigms Compared"
-description: "Organizes a technical comparison of brain–computer interface selection tasks under visual, auditory, and tactile stimulation around sensory-channel requirements, stimulus design, selection performance, usage burden, and conditions of application; currently a structural review draft awaiting supporting foundation knowledge and evidence."
+description: "Organizes a technical comparison of brain–computer interface selection tasks under visual, auditory, and tactile stimulation around sensory-channel requirements, stimulus design, selection performance, usage burden, and conditions of application"
 aliases: []
 review_status: draft
 agent: GPT-6.2
@@ -12,7 +12,6 @@ agent: GPT-6.2
 
 > **Comparison objective:** On the premise that the selection task, stimulus channel, user conditions, and evaluation protocol are clearly specified, to understand the technical differences among visual, auditory, and tactile selection paradigms and their usage limitations.
 >
-> [!warning] Draft status
 > This draft is organized according to D-07 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_ and the technical comparison template. Foundation node text, human review records, and original scientific evidence have not yet been obtained, so specific selection accuracy, information transfer rate, usage burden, or applicable-population conclusions are not provided for now.
 
 ## Comparison Scope and Objects
@@ -127,11 +126,11 @@ Candidate foundation dependencies designated by Master Blueprint D-07:
 - F/M10: Neural writing and feedback technologies.
 - F/A01: Communication and expression.
 
-Related navigation topics are N/T05, N/A01, and N/E04; related curation candidates include D-06 Comparison of [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Imagery|Motor Imagery]], P300, SSVEP and c-VEP Paradigms, D-16 [[TBF-BCI/EN/Knowledge Curation/Technology Comparisons/Visual, Auditory, Tactile and Neural Stimulation Feedback Compared|Visual, Auditory, Tactile and Neural Stimulation Feedback Compared]], and R-22 Brain-Controlled Spelling and Augmentative Communication Systems.
+Related navigation topics are N/T05, N/A01, and N/E04; related curation candidates include D-06 Comparison of Motor Imagery, P300, SSVEP and c-VEP Paradigms, D-16 Visual, Auditory, Tactile and Neural Stimulation Feedback Compared, and R-22 Brain-Controlled Spelling and Augmentative Communication Systems.
 
 The above is the candidate sourcing scope and reading entry points. Actual node files and review status have not yet been verified, and no formal Obsidian wikilinks are established.
 
-## 关键文献与资料
+## References
 
 This round has not obtained original scientific materials supporting selection paradigms for different sensory channels, conditions of use, or task performance, so no table of scientific references is listed for now.
 

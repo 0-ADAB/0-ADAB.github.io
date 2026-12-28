@@ -1,15 +1,13 @@
 ---
 publish: true
-type: method
-title: "Calcium Imaging and Optical Voltage Recording"
-description: "Uses calcium-sensitive or membrane-voltage-sensitive optical indicators to convert neural-activity-related intracellular calcium dynamics or membrane voltage changes into fluorescence, and obtains cellular and population activity representations through imaging and signal inference."
 aliases:
-- Calcium imaging
-- Optical voltage recording
-- Voltage imaging
-- Optical voltage imaging
-review_status: needs_review
-agent: GPT-6.2
+  - Calcium imaging
+  - Optical voltage recording
+  - Voltage imaging
+  - Optical voltage imaging
+title: Calcium Imaging and Optical Voltage Recording
+description: Uses calcium-sensitive or membrane-voltage-sensitive optical indicators to convert neural-activity-related intracellular calcium dynamics or membrane voltage changes into fluorescence, and obtains cellular and population activity representations through imaging and signal inference.
+created: 2026-12-19T06:26:15.140Z
 ---
 
 # Calcium Imaging and Optical Voltage Recording
@@ -240,7 +238,7 @@ The animal calcium-imaging closed loop of Clancy et al. (CaBMI) provided direct 
 
 ### 2. High-Speed Voltage Recording: ASAP3/ULoVE
 
-(Villette et al., 2019, Cell): developed ASAP3 and combined it with ULoVE local-volume sampling; performed high-speed two-photon recording and synchronized whole-cell electrophysiological validation in awake mice. ASAP3-Kv is one of its membrane-associated localization implementations. The paper reports that 11/12 recorded L5 neurons showed voltage-related fluorescence changes between up and down states, with ΔF/F of 9.9% ± 2.7% (mean ± SD). This number is the up/down-state response, not single-action-potential amplitude or absolute mV. Verified against the abstract and PMC Fig. 4/5 and related results excerpts; the complete optical path, all sampling point counts, and synchronization calibration parameters are as given in the original text.
+(Villette et al., 2019, Cell): developed ASAP3 and combined it with ULoVE local-volume sampling; performed high-speed two-photon recording and synchronized whole-cell electrophysiological validation in awake mice. ASAP3-Kv is one of its membrane-associated localization implementations. The paper reports that 11/12 recorded L5 neurons showed voltage-related fluorescence changes between up and down states, with ΔF/F of 9.9% ± 2.7% (mean ± SD). This number is the up/down-state response, not single-action-potential amplitude or absolute mV. Verified against the abstract and PMC Fig. 4/5 and related results excerpts; the complete optical path, all sampling point counts, and synchronization calibration parameters remain to be checked.
 
 ### 3. Calcium Imaging Analysis and Event Inference
 
@@ -267,17 +265,17 @@ To be supplemented: dedicated primary studies on chemical voltage dyes and diffe
 
 ## Related Nodes
 
-[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Intracortical Extracellular Electrical Recording|Intracortical Extracellular Electrical Recording]] (independent electrophysiological ground truth and intracellular/extracellular distinction); Functional Near-Infrared Spectroscopy (a different optical observable); Functional Ultrasound Imaging (hemodynamic proxy signals). Actual archive paths have not yet been verified, so unconfirmed bidirectional links are not created.
+Intracortical Extracellular Electrical Recording (independent electrophysiological ground truth and intracellular/extracellular distinction); Functional Near-Infrared Spectroscopy (a different optical observable); Functional Ultrasound Imaging (hemodynamic proxy signals). Actual archive paths have not yet been verified, so unconfirmed bidirectional links are not created.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Chen et al., 2013, Nature)|Chen TW et al. Ultrasensitive fluorescent proteins for imaging neuronal activity|499:295–300|<https://doi.org/10.1038/nature12354>|Original research|Publisher abstract; GCaMP6, single-spike and dendritic-spine validation |
 | (Zhang et al., 2023, Nature)|Zhang Y et al. Fast and sensitive GCaMP calcium indicators for imaging neural populations|615:884–891|<https://doi.org/10.1038/s41586-023-05828-9>|Original research|Abstract, Fig. 4 and related methods; kinetics and synchronized electrophysiology; conditions must not be mixed |
 | (Villette et al., 2019, Cell)|Villette V et al. Ultrafast Two-Photon Imaging of a High-Gain Voltage Indicator in Awake Behaving Mice|179:1590–1608.e23|<https://doi.org/10.1016/j.cell.2019.11.004>|Original research|Abstract and PMC Fig. 4/5, results excerpts; ASAP3, ULoVE, bleaching and up/down states |
-| (Pnevmatikakis et al., 2016, Neuron)|Pnevmatikakis EA et al. Simultaneous Denoising, Deconvolution, and Demixing of [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Calcium Imaging\|Calcium Imaging]] Data|89:285–299|<https://doi.org/10.1016/j.neuron.2015.11.037>|Original methods research|Abstract and searchable body text; CNMF and constrained deconvolution |
-| (Theis et al., 2016, Neuron)|Theis L et al. Benchmarking Spike Rate Inference in Population [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Calcium Imaging\|Calcium Imaging]]|2016|<https://doi.org/10.1016/j.neuron.2016.04.014>|Original benchmark research|Abstract and searchable methods; real synchronized recordings and limitations of synthetic data |
+| (Pnevmatikakis et al., 2016, Neuron)|Pnevmatikakis EA et al. Simultaneous Denoising, Deconvolution, and Demixing of Calcium Imaging Data|89:285–299|<https://doi.org/10.1016/j.neuron.2015.11.037>|Original methods research|Abstract and searchable body text; CNMF and constrained deconvolution |
+| (Theis et al., 2016, Neuron)|Theis L et al. Benchmarking Spike Rate Inference in Population Calcium Imaging|2016|<https://doi.org/10.1016/j.neuron.2016.04.014>|Original benchmark research|Abstract and searchable methods; real synchronized recordings and limitations of synthetic data |
 | (Pnevmatikakis & Giovannucci, 2017, J Neurosci Methods)|Pnevmatikakis EA, Giovannucci A. NoRMCorre: An online algorithm for piecewise rigid motion correction of calcium imaging data|2017|<https://pubmed.ncbi.nlm.nih.gov/28782629/>|Original methods research|Abstract and method description; patch-based rigid motion correction |
 | (Cai et al., 2021, PLoS Comput Biol)|Cai C et al. VolPy: Automated and scalable analysis pipelines for voltage imaging datasets|17:e1008806|<https://doi.org/10.1371/journal.pcbi.1008806>|Original methods and software research|Public body-text methods/validation excerpts; event extraction and subthreshold processing |
 | (Clancy et al., 2014, Nat Neurosci)|Clancy KB, Koralek AC, Costa RM et al. Volitional modulation of optically recorded calcium signals during neuroprosthetic learning|17:807–809|<https://doi.org/10.1038/nn.3712>|Animal closed-loop original research|Abstract and PMC manuscript experimental description; CaBMI, not human or GEVI closed loop |

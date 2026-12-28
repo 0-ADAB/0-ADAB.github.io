@@ -1,11 +1,8 @@
 ---
 publish: true
-type: application
-title: "Brain–Computer Interfaces in Cognitive Rehabilitation"
-description: "Organizes training targets, closed-loop paradigms, human evidence in stroke, traumatic brain injury and mild cognitive impairment, and the boundaries of cognitive transfer, follow-up and safety evaluation for brain–computer interfaces in cognitive rehabilitation."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: Brain–Computer Interfaces in Cognitive Rehabilitation
+description: Organizes training targets, closed-loop paradigms, human evidence in stroke, traumatic brain injury and mild cognitive impairment, and the boundaries of cognitive transfer, follow-up and safety evaluation for brain–computer interfaces in cognitive rehabilitation.
+created: 2026-12-19T06:26:15.553Z
 ---
 
 # Brain–Computer Interfaces in Cognitive Rehabilitation
@@ -51,7 +48,7 @@ This node centers on functional rehabilitation for people with cognitive impairm
 | Modality | Role of neural signals | Main research goal |
 | --- | --- | --- |
 | Task-based BCI | Estimate task selection or movement intention from neural activity and control an interface or feedback accordingly | Complete a cognitive or motor–cognitive task |
-| EEG [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback\|Neurofeedback]] | Convert specified EEG features into feedback so the participant attempts self-regulation | Learn to regulate neural activity and verify clinical transfer |
+| EEG Neurofeedback | Convert specified EEG features into feedback so the participant attempts self-regulation | Learn to regulate neural activity and verify clinical transfer |
 | Computerized Cognitive Training (CCT) | Does not require brain signals to enter a real-time control relationship | Improve performance through practice on cognitive tasks |
 | Closed-loop Neural Stimulation | Estimate state from neural activity and decide stimulation timing | Directly modulate neural activity in a specific state |
 
@@ -63,7 +60,7 @@ This article treats task-based BCI as the main body, while separately listing ne
 
 **Band-power neurofeedback:** Continuous or discrete feedback can be generated from an individual's EEG band power, ratios, or other features. For example, an MCI study selected individualized upper alpha band power at the centroid-parietal Pz electrode as the training target; a TBI study compared theta/beta neurofeedback with Z-score feedback from low-resolution brain electromagnetic tomography (Lavy et al., 2021, Front Aging Neurosci; Chen et al., 2023, Neurorehabil Neural Repair). These parameters are feedback variables chosen by the studies, not unique physiological representations of a specific cognitive function.
 
-**[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Imagery|Motor Imagery]] and cognitive engagement:** [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Imagery|Motor Imagery]] (MI) BCI may require sustained attention, target selection, and feedback monitoring; when combined with virtual-reality cognitive tasks, allocation of motor and attentional resources can also be studied. Such regimens may influence cognition through multiple training components, and all changes cannot be attributed to movement-related EEG activity (Wan et al., 2025, J Neuroeng Rehabil).
+**Motor Imagery and cognitive engagement:** Motor Imagery (MI) BCI may require sustained attention, target selection, and feedback monitoring; when combined with virtual-reality cognitive tasks, allocation of motor and attentional resources can also be studied. Such regimens may influence cognition through multiple training components, and all changes cannot be attributed to movement-related EEG activity (Wan et al., 2025, J Neuroeng Rehabil).
 
 ### Closed Loop and Candidate Mechanisms
 
@@ -73,7 +70,7 @@ Cognitive task or neuromodulation attempt → Neural activity recording
           └── Task feedback ← Feature estimation and feedback rules
 ```
 
-[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Operant Conditioning|Operant Conditioning]], task practice, and Activity-dependent Plasticity are candidate explanations for related training. Studies should separately verify whether participants learn to regulate the target signal, whether cognitive outcomes improve, and whether there is evidence supporting a mechanistic link between the two.
+Operant Conditioning, task practice, and Activity-dependent Plasticity are candidate explanations for related training. Studies should separately verify whether participants learn to regulate the target signal, whether cognitive outcomes improve, and whether there is evidence supporting a mechanistic link between the two.
 
 The MCI study by Lavy et al. reported improved memory scores, but neither absolute nor relative power in the target upper alpha band showed significant post-training change (Lavy et al., 2021, Front Aging Neurosci). Cognitive improvement therefore cannot be interpreted directly as successful regulation of the target band, still less as proof of a causal mechanism at specific synapses or cognitive networks.
 
@@ -105,7 +102,7 @@ Target selection, attention estimation, and cognitive difficulty adjustment are 
 | Evaluation dimension | Example metrics | Interpretation limits |
 | --- | --- | --- |
 | BCI technical performance | Classification accuracy, false triggers, proportion of effective feedback, preparation time | Cannot replace cognitive outcomes |
-| [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback\|Neurofeedback]] learning | Target feature change, across-session trend, ability to regulate without feedback | Need to rule out artifacts and natural fluctuation |
+| Neurofeedback learning | Target feature change, across-session trend, ability to regulate without feedback | Need to rule out artifacts and natural fluctuation |
 | Overall cognition | Montreal Cognitive Assessment (MoCA), Mini-Mental State Examination (MMSE) | Screening total scores cannot fully describe specific cognitive domains |
 | Attention and processing speed | Symbol Digit Modalities Test (SDMT), selective attention tasks | SDMT is influenced by processing speed and other functions |
 | Memory | Immediate and delayed recall, recognition, working memory tests | Distinguish different memory processes and practice effects |
@@ -133,7 +130,7 @@ Verification scope: PMC full-text abstract, introduction, and final discussion p
 
 #### 2. TBI cognitive neurofeedback: Chen et al., 2023
 
-Eighty-seven TBI patients with cognitive impairment were randomized to low-resolution brain electromagnetic tomography Z-score neurofeedback (Low-resolution Tomography Z-score [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback|Neurofeedback]], LZNFB), theta/beta neurofeedback, or standard care. The two feedback groups received training once per week, 60 minutes per session, for 10 weeks; the control group received standard care and telephone interviews. Participants were chronic patients at least 6 months after injury.
+Eighty-seven TBI patients with cognitive impairment were randomized to low-resolution brain electromagnetic tomography Z-score neurofeedback (Low-resolution Tomography Z-score Neurofeedback, LZNFB), theta/beta neurofeedback, or standard care. The two feedback groups received training once per week, 60 minutes per session, for 10 weeks; the control group received standard care and telephone interviews. Participants were chronic patients at least 6 months after injury.
 
 The paper reported that, relative to standard care, the LZNFB group had significant improvements in immediate recall, delayed recall, recognition, and selective attention, while the theta/beta group had significant improvements in immediate memory and selective attention. The LZNFB group also showed a significant between-group advantage in total score on the Community Integration Questionnaire-Revised (CIQ-R) (Chen et al., 2023, Neurorehabil Neural Repair).
 
@@ -225,13 +222,13 @@ Cognitive impairment may also affect task comprehension, feedback use, and the i
 
 An EEG index cannot serve directly as a basis for judgment about intelligence, personality, or willingness to recover. Insufficiently validated predictive tools should be avoided if they restrict patients' access to conventional rehabilitation. This node provides no individual treatment prescription, brain-stimulation parameters, or instructions for self-administered invasive intervention.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Wan et al., 2025, J Neuroeng Rehabil) | Chunli Wan et al. (2025). Effects of dual-task mode brain-computer interface based on motor imagery and virtual reality on balance and attention in patients with stroke: a randomized controlled pilot trial. | Journal of NeuroEngineering and Rehabilitation, 2025 | [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12395916/) | Human randomized exploratory trial | Verified abstract, introduction, and selected discussion; 38 randomized, 30 completed, SDMT secondary outcome; no multiple-comparison correction, combined regimen. |
-| (Chen et al., 2023, Neurorehabil Neural Repair) | Pin-Yuan Chen et al. (2023). Effects of [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback\|Neurofeedback]] on Cognitive Function, Productive Activity, and Quality of Life in Patients With Traumatic Brain Injury: A Randomized Controlled Trial. | Neurorehabilitation and Neural Repair 37(5), 277–287 | [DOI](https://doi.org/10.1177/15459683231170539); [PubMed](https://pubmed.ncbi.nlm.nih.gov/37125901/) | Human neurofeedback randomized trial | Verified abstract and publisher inclusion criteria; 87 randomized, short-term cognitive and community-integration outcomes; complete safety and effect sizes pending verification. |
-| (Lavy et al., 2021, Front Aging Neurosci) | Y. Lavy, T. Dwolatzky, Z. Kaplan, J. Guez, D. Todder (2021). Mild Cognitive Impairment and [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback\|Neurofeedback]]: A Randomized Controlled Trial. | Frontiers in Aging Neuroscience, 2021 | [DOI](https://doi.org/10.3389/fnagi.2021.657646); [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8236892/) | Human single-blind sham-feedback controlled study | Verified Methods and selected Results; retained within-group statistics, baseline differences, cognitive data exclusion, and no significant target-band change. |
+| (Chen et al., 2023, Neurorehabil Neural Repair) | Pin-Yuan Chen et al. (2023). Effects of Neurofeedback on Cognitive Function, Productive Activity, and Quality of Life in Patients With Traumatic Brain Injury: A Randomized Controlled Trial. | Neurorehabilitation and Neural Repair 37(5), 277–287 | [DOI](https://doi.org/10.1177/15459683231170539); [PubMed](https://pubmed.ncbi.nlm.nih.gov/37125901/) | Human neurofeedback randomized trial | Verified abstract and publisher inclusion criteria; 87 randomized, short-term cognitive and community-integration outcomes; complete safety and effect sizes pending verification. |
+| (Lavy et al., 2021, Front Aging Neurosci) | Y. Lavy, T. Dwolatzky, Z. Kaplan, J. Guez, D. Todder (2021). Mild Cognitive Impairment and Neurofeedback: A Randomized Controlled Trial. | Frontiers in Aging Neuroscience, 2021 | [DOI](https://doi.org/10.3389/fnagi.2021.657646); [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8236892/) | Human single-blind sham-feedback controlled study | Verified Methods and selected Results; retained within-group statistics, baseline differences, cognitive data exclusion, and no significant target-band change. |
 | (Ezzyat et al., 2018, Nat Commun) | Youssef Ezzyat et al. (2018). Closed-loop stimulation of temporal cortex rescues functional networks and improves memory. | Nature Communications, 2018-02-06 | [DOI](https://doi.org/10.1038/s41467-017-02753-0); [PubMed](https://pubmed.ncbi.nlm.nih.gov/29410414/) | Human invasive memory-task primary study | Verified publisher full-text study objectives and selected original abstract; state-dependent stimulation proof of concept, not long-term cognitive-rehabilitation efficacy. |
 | (Fan et al., 2026, J Neurol) | Yuwen Fan et al. (2026). The effect of brain–computer interface training on cognitive function in stroke patients: a systematic review and meta-analysis. | Journal of Neurology 273, 378; 2026-06-08 | [DOI](https://doi.org/10.1007/s00415-026-13915-w); [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13246830/) | Systematic review and meta-analysis | Verified abstract, methods, and outcome-subgroup full text; 12 studies, high heterogeneity and non-significant memory result; not independently recomputed. |
 | (Yang et al., 2026, Front Neurol) | L. Yang, L.-L. Chen, L. Chen, S.-J. Deng (2026). Efficacy of BCI-based interventions for post-stroke cognitive impairment: a systematic review with quantitative synthesis of recent randomized controlled trials (2021–2026). | Frontiers in Neurology, 2026 | [DOI](https://doi.org/10.3389/fneur.2026.1919047); [Publisher full text](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1919047/full) | Time-limited systematic review and quantitative synthesis | Verified abstract and selected methods; attention-outcome pooling and sensitivity analysis; working memory and processing speed each from a single trial, not all included studies independently checked. |

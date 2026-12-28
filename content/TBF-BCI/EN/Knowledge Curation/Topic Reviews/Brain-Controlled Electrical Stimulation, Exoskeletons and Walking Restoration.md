@@ -11,8 +11,8 @@ agent: GPT-6.2
 # Brain-Controlled Electrical Stimulation, Exoskeletons and Walking Restoration
 
 > **Topic introduction:** This topic focuses on how brain–computer interfaces (BCIs) are linked in research to motor-execution methods such as functional electrical stimulation, spinal cord stimulation, and exoskeletons. Two reading lines—restoration of one's own limb function and external motor assistance—distinguish neural-intent estimation, execution commands, body or device movement, assisted functional performance, and independent functional change after rehabilitation.
->
-> **Evidence boundary:** This is a deepened structural review draft. Candidate technologies, devices, applications, and study names come from the master blueprint; reviewed Foundation main text and original scientific materials have not yet been obtained. The reading relations below are pending verification and provide no stimulation parameters, treatment prescriptions, human–device operating plans, safety limits, or unverified clinical effects.
+
+Candidate technologies, devices, applications, and study names come from the master blueprint; reviewed Foundation main text and original scientific materials have not yet been obtained. The reading relations below are pending verification and provide no stimulation parameters, treatment prescriptions, human–device operating plans, safety limits, or unverified clinical effects.
 
 ## Topic Scope and Reading Objectives
 
@@ -26,7 +26,7 @@ This draft provides no electrical-stimulation implementation, electrode placemen
 
 Core candidate dependencies are F/M09 Output Mapping and Assistive Execution, F/M10 Neural Write-In and Feedback Techniques, F/H05 Neural Stimulation and Feedback Actuators, F/Y03 Representative Implementations of Communication, Motor and Closed-Loop Systems, F/A02 Motor and Functional Substitution, and F/A03 Rehabilitation and Functional Recovery.
 
-Supplemental knowledge includes C-027 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Sensorimotor Circuits|Sensorimotor Circuits]] and C-029 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Corticospinal Tract|Corticospinal Tract]] in F/C03; motor intent, attempted movement, sensorimotor integration, and motor learning in F/C04; control and feedback concepts in F/C07; and clinical impairment, functional substitution versus functional recovery, and task-specific training in F/C08.
+Supplemental knowledge includes C-027 Sensorimotor Circuits and C-029 Corticospinal Tract in F/C03; motor intent, attempted movement, sensorimotor integration, and motor learning in F/C04; control and feedback concepts in F/C07; and clinical impairment, functional substitution versus functional recovery, and task-specific training in F/C08.
 
 Formal main text must distinguish stimulation or device commands, actual physiological or mechanical responses, participant voluntary movement ability, and clinical evaluation objects. Specific mechanisms and relations must be supported by reviewed nodes and original evidence.
 
@@ -44,8 +44,8 @@ Necessary background is drawn from clinical and rehabilitation knowledge in F/C0
 
 | Candidate application | Organizational role in this topic |
 | --- | --- |
-| A-010 [[TBF-BCI/EN/Knowledge Nodes/Application Scenarios/Movement and Functional Replacement/Brain-Controlled Upper-Limb Functional Electrical Stimulation\|Brain-Controlled Upper-Limb Functional Electrical Stimulation]] | Own-limb upper-limb movement execution and task evaluation |
-| A-011 [[TBF-BCI/EN/Knowledge Nodes/Application Scenarios/Movement and Functional Replacement/Brain-Controlled Lower-Limb Standing and Walking\|Brain-Controlled Lower-Limb Standing and Walking]] | Standing, walking, and actual assistance conditions |
+| A-010 Brain-Controlled Upper-Limb Functional Electrical Stimulation | Own-limb upper-limb movement execution and task evaluation |
+| A-011 Brain-Controlled Lower-Limb Standing and Walking | Standing, walking, and actual assistance conditions |
 | A-012 Brain-Controlled Exoskeleton for Daily Assistance (extended) | External wearable motor assistance and use evidence |
 | A-014 to A-016 | Motor rehabilitation background after stroke or spinal cord injury |
 | A-017, A-018 | Background on rehabilitation robotics and FES training |
@@ -55,7 +55,7 @@ The applications in the table are not confirmed indications. Formal curation mus
 
 ### 2. Functional Substitution, Assisted Movement, and Functional Recovery
 
-C-093 Functional Substitution and Functional Recovery, C-094 Activity and Participation, and C-095 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Clinical and Rehabilitation Foundations/Neurorehabilitation and Task-Specific Training|Neurorehabilitation and Task-Specific Training]] are candidate background.
+C-093 Functional Substitution and Functional Recovery, C-094 Activity and Participation, and C-095 Neurorehabilitation and Task-Specific Training are candidate background.
 
 | Reading object | Evaluation conditions to be verified |
 | --- | --- |
@@ -71,7 +71,7 @@ D-18 handles detailed conditioned comparison of functional substitution and reha
 
 ### 3. Neural Motor Representation, Tasks, and Output
 
-Background is planned from C-033 to C-036, C-041 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Sensorimotor Integration|Sensorimotor Integration]], C-042 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Learning|Motor Learning]], and task nodes such as M-015, M-016, and M-026.
+Background is planned from C-033 to C-036, C-041 Sensorimotor Integration, C-042 Motor Learning, and task nodes such as M-015, M-016, and M-026.
 
 Formal cases must verify whether the user actually moved, attempted movement, used motor imagery, or performed another task; what the signal and label sources were; and whether the model predicted a category, continuous variable, movement phase, or other defined state.
 
@@ -101,7 +101,7 @@ This draft provides no stimulation settings, body-site configuration, stimulatio
 
 ### 6. Upper-Limb FES and Functional Restoration Studies
 
-Y-021 Bouton et al. 2016 Brain-Controlled FES System and Y-022 [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Representative Implementations for Communication, Movement and Closed-Loop/Ajiboye et al. 2017 Brain-Controlled Upper-Limb Functional Restoration System|Ajiboye et al. 2017 Brain-Controlled Upper-Limb Functional Restoration System]] are the main candidate cases.
+Y-021 Bouton et al. 2016 Brain-Controlled FES System and Y-022 Ajiboye et al. 2017 Brain-Controlled Upper-Limb Functional Restoration System are the main candidate cases.
 
 | Case review direction | Original evidence to be retained |
 | --- | --- |
@@ -116,7 +116,7 @@ The two studies must be traced independently; do not mix their device structures
 
 ### 7. Brain–Spinal Cord Interface and Lower-Limb Movement Restoration
 
-M-120 Brain-Triggered Spinal Cord Electrical Stimulation, H-046 [[TBF-BS/EN/05_Applications and Translation/Treatment and Neuromodulation/Spinal Cord Stimulation|Spinal Cord Stimulation]] Electrode, and Y-024 Lorach et al. 2023 Brain–Spinal Cord Interface are the core.
+M-120 Brain-Triggered Spinal Cord Electrical Stimulation, H-046 Spinal Cord Stimulation Electrode, and Y-024 Lorach et al. 2023 Brain–Spinal Cord Interface are the core.
 
 Formal main text needs to explain the relation among brain recording, model prediction, stimulation-related output, execution system, and human movement in the actual study. For spinal cord stimulation, verify the actual target, research purpose, device configuration, and evaluation conditions; do not describe it as an identical execution mechanism to peripheral FES.
 
@@ -126,7 +126,7 @@ No specific paper has been obtained, so no walking distance, duration, independe
 
 ### 8. Brain-Controlled Exoskeletons and Mechanical Assistance
 
-M-106 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Output Mapping and Assistive Execution/Brain-Controlled Exoskeleton Gait State Machine|Brain-Controlled Exoskeleton Gait State Machine]], H-049 Robotic Joint Actuator, H-050 Rehabilitation Exoskeleton Actuation Device, and A-012 are the core, with the extended tag retained.
+M-106 Brain-Controlled Exoskeleton Gait State Machine, H-049 Robotic Joint Actuator, H-050 Rehabilitation Exoskeleton Actuation Device, and A-012 are the core, with the extended tag retained.
 
 | Candidate reading stage | Actual implementation to be verified |
 | --- | --- |
@@ -171,7 +171,7 @@ Relevant devices of F/H05 are organized by actual system responsibility:
 | H-041 Implantable Pulse Generator | Actual stimulation system and state records |
 | H-042 Constant-Current Neural Stimulator | Execution responsibility, verification, and conditions of use |
 | H-045 FES Stimulation Electrodes and Stimulator | Actual movement-execution system |
-| H-046 [[TBF-BS/EN/05_Applications and Translation/Treatment and Neuromodulation/Spinal Cord Stimulation\|Spinal Cord Stimulation]] Electrode | Target and research configuration |
+| H-046 Spinal Cord Stimulation Electrode | Target and research configuration |
 | H-047 Vibrotactile Actuator | Feedback target and actual effect |
 | H-048 Tactile Sensor and Force-Feedback Device | Actual source of sensing and feedback information |
 | H-049 Robotic Joint Actuator | External device movement and control interface |
@@ -181,7 +181,7 @@ Other stimulation and feedback devices are included only when relevant to the ac
 
 ### 12. Closed-Loop Feedback, Sensorimotor Integration, and Adaptation
 
-Candidate background is drawn from conventional feedback in M-111 to M-113, M-123 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Neural Writing and Feedback Technologies/Stimulation Parameter Encoding and Sensory Calibration|Stimulation Parameter Encoding and Sensory Calibration]], and M-124 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Neural Writing and Feedback Technologies/Stimulation and Recording Timing Coordination|Stimulation and Recording Timing Coordination]].
+Candidate background is drawn from conventional feedback in M-111 to M-113, M-123 Stimulation Parameter Encoding and Sensory Calibration, and M-124 Stimulation and Recording Timing Coordination.
 
 Formal main text should verify visual, auditory, tactile, or other feedback received by the user, whether the system uses movement and device state, and whether feedback participates in model updates or training. Where neural stimulation and simultaneous recording exist, verify evidence on recording artifacts, timing, and usable data.
 
@@ -221,7 +221,7 @@ Each scale and assessment tool must be verified against the specific study popul
 
 ### 15. Risk, Exception Handling, and Long-Term Use
 
-M-110, M-128, M-129, M-133 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Electrical Stimulation Safety Testing|Electrical Stimulation Safety Testing]], M-153 Adverse Event and Risk–Benefit Assessment, and M-154 Longitudinal Follow-Up in Real-World Environments are supplementary candidate dependencies.
+M-110, M-128, M-129, M-133 Electrical Stimulation Safety Testing, M-153 Adverse Event and Risk–Benefit Assessment, and M-154 Longitudinal Follow-Up in Real-World Environments are supplementary candidate dependencies.
 
 Formal main text needs to record actual study devices, stimulation or mechanical assistance conditions, anomalies and failures, user stop authority, safety verification, and observation scope. For implanted devices, connect to R-17 and R-35 to verify risk–benefit and follow-up services in specific studies.
 
@@ -246,8 +246,8 @@ Reviewed foundational main text and original studies are currently lacking, so s
 | F/C03, F/C04, F/C07, F/C08 (supplementary candidates) | Sensorimotor foundations, control, clinical and rehabilitation background |
 | F/C09, F/M02, F/M11, F/M12, F/Q06 (supplementary candidates) | Tasks, evaluation, safety, and real-use evidence |
 
-The above are candidate dependencies; actual node files and review status have not been confirmed. Further reading directions: R-07, R-12, R-13, R-14, R-15, R-17, R-19, R-24, R-26, R-27, R-35; D-15, D-16, D-18, D-20; P-05, P-06, P-08, P-09, P-10. Candidate navigation entries N/A02 and N/A03.
+The above are candidate dependencies; actual node files and review status have not been confirmed. Further reading directions: R-07, R-12, R-13, R-14, R-15, R-17, R-19, R-24, R-26, R-27, R-35; D-15, D-16, D-18, D-20; P-05, P-06, P-08, P-09, P-10. Candidate navigation entries N/A02, N/A03 are to be connected after review.
 
-## 关键文献与资料
+## References
 
 Editorial basis: R-25 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_ and related candidate nodes; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; _BCI Knowledge Curation Construction Agent Prompt v1.0_. The above materials serve only to determine scope and production conventions and do not constitute medical, scientific, or device-safety evidence. Reviewed Foundation main text and original studies have not been obtained, so no scientific citations or reference table are established for now.

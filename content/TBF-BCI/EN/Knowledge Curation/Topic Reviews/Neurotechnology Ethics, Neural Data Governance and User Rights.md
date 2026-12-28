@@ -11,8 +11,8 @@ agent: GPT-6.2
 # Neurotechnology Ethics, Neural Data Governance and User Rights
 
 > **Topic introduction:** Organized along the rights of neurotechnology users, real information interaction, and governance responsibilities, this topic brings together candidate knowledge on informed consent, neural data privacy, cognitive liberty, autonomy of control, and fairness and accessibility. The focus is on understanding how ethical issues in neurotechnology connect with data flows, model outputs, control authority, clinical studies, and ongoing services in actual systems, rather than treating ethics as an afterthought once technical construction is complete.
->
-> **Evidence boundary:** This is a deepened structural review draft. Candidate concepts and questions are organized according to the master blueprint, topic review template, and curation norms; reviewed Foundation main text, original ethics research, formal legal and governance documents, and evidence-admission rules have not yet been obtained. The following is an editorial reading framework; it does not claim that any ethical principle has become a universally applicable legal right, and provides no specific legal advice, decision-capacity determination, or unverified safety-assurance conclusions.
+
+Candidate concepts and questions are organized according to the master blueprint, topic review template, and curation norms; reviewed Foundation main text, original ethics research, formal legal and governance documents, and evidence-admission rules have not yet been obtained. The following is an editorial reading framework; it does not claim that any ethical principle has become a universally applicable legal right, and provides no specific legal advice, decision-capacity determination, or unverified safety-assurance conclusions.
 
 ## Topic Scope and Reading Objectives
 
@@ -26,9 +26,9 @@ The reading objective is to identify which individuals, data, decisions, and res
 
 Core candidate dependencies are F/C10 Ethics and Translation Concepts, F/M11 Real-Time Integration and Safety, and F/Q07 Ethics, Industry and Accessibility.
 
-Main ethical concepts are C-112 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Informed Consent and Decision-Making Capacity|Informed Consent and Decision-Making Capacity]], C-113 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Neural Data Privacy and Mental Privacy|Neural Data Privacy and Mental Privacy]], C-114 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Cognitive Liberty and Mental Autonomy|Cognitive Liberty and Mental Autonomy]], and C-115 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Equity and Accessibility in Neurotechnology|Equity and Accessibility in Neurotechnology]]. C-116 to C-119 connect to risk management, device lifecycle, clinical trials and post-market surveillance, and lifecycle costs and payment accessibility.
+Main ethical concepts are C-112 Informed Consent and Decision-Making Capacity, C-113 Neural Data Privacy and Mental Privacy, C-114 Cognitive Liberty and Mental Autonomy, and C-115 Equity and Accessibility in Neurotechnology. C-116 to C-119 connect to risk management, device lifecycle, clinical trials and post-market surveillance, and lifecycle costs and payment accessibility.
 
-F/C07 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Shared Control|Shared Control]] and Sense of Agency, F/C08 Disorders of Consciousness and Assistive Communication, human-factors and cybersecurity verification in F/M12, and safety and long-term use questions in F/Q05 and F/Q06 are supplemented. Formal main text should inherit definitions from reviewed nodes and real sources; concept names must not be turned directly into specific legal rights or liability rules.
+F/C07 Shared Control and Sense of Agency, F/C08 Disorders of Consciousness and Assistive Communication, human-factors and cybersecurity verification in F/M12, and safety and long-term use questions in F/Q05 and F/Q06 are supplemented. Formal main text should inherit definitions from reviewed nodes and real sources; concept names must not be turned directly into specific legal rights or liability rules.
 
 ## Topic Organization Framework
 
@@ -70,7 +70,7 @@ The above roles are candidate descriptions and do not establish who is legally a
 
 ### 3. Content and Continuity of Informed Consent
 
-C-112 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Informed Consent and Decision-Making Capacity|Informed Consent and Decision-Making Capacity]] and Q-043 are the core.
+C-112 Informed Consent and Decision-Making Capacity and Q-043 are the core.
 
 Formal main text should verify the information actually provided to participants, including research purpose, device use, operational burden, risks, uncertainties, data collection and subsequent use, possible long-term support, and real arrangements for stopping participation.
 
@@ -115,7 +115,7 @@ For issues such as identity linkage, inference of sensitive states, and secondar
 
 ### 7. Data Control, Access Permissions, and Change of Purpose
 
-Centered on Q-042 "How can users maintain control over the collection and use of neural data?", M-130 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Neural Data Encryption and Access Control|Neural Data Encryption and Access Control]] is supplemented.
+Centered on Q-042 "How can users maintain control over the collection and use of neural data?", M-130 Neural Data Encryption and Access Control is supplemented.
 
 | Governance question | Real arrangement to be verified |
 | --- | --- |
@@ -140,7 +140,7 @@ Rights claims proposed in ethical literature must not be described directly as l
 
 ### 9. User Autonomy, Shared Control, and Expression of Will
 
-Q-044, C-078 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Shared Control|Shared Control]], and C-083 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Sense of Agency and Body Ownership|Sense of Agency and Body Ownership]] are the main entry points.
+Q-044, C-078 Shared Control, and C-083 Sense of Agency and Body Ownership are the main entry points.
 
 | Interaction stage | Actual authority to be verified |
 | --- | --- |
@@ -173,7 +173,7 @@ Do not blame the user directly because a device executed an incorrect command, a
 
 ### 11. Neural Data Security and Unauthorized Control
 
-M-130, M-131 Software Version and Model Traceability, M-164 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/Medical Device Cybersecurity Threat Modeling|Medical Device Cybersecurity Threat Modeling]], and Q-033 are supplementary dependencies.
+M-130, M-131 Software Version and Model Traceability, M-164 Medical Device Cybersecurity Threat Modeling, and Q-033 are supplementary dependencies.
 
 Verify the actual system's data flow, access permissions, communication security, software updates, model changes, and verified risk controls. For risks of unauthorized access, data leakage, or control, organize related evidence, potential impact, and real response arrangements separately.
 
@@ -266,6 +266,6 @@ Current legal rights, research ethics requirements, effects of technical safegua
 
 The above are candidate dependencies pending verification; actual node existence and review status have not been confirmed. Further reading directions: R-13, R-19, R-20, R-22, R-23, R-24, R-28, R-29, R-30, R-34, R-35, R-36, R-38; P-02, P-07, P-08, P-10, P-11, P-12. Candidate navigation entries: N/H1, N/Q09.
 
-## 关键文献与资料
+## References
 
 Editorial basis: R-37 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; _BCI Knowledge Curation Construction Agent Prompt v1.0_. The above materials serve only to define topic scope and production conventions and do not constitute specific ethical, legal, or safety grounds. Reviewed Foundation main text, original research, and formal governance documents have not been obtained, so no scientific citations or reference table are generated for now.

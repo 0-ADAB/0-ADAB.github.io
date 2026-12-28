@@ -1,16 +1,14 @@
 ---
 publish: true
-type: method
+aliases:
+  - Brain-contingent motor rehabilitation paradigm
+  - BCI-based motor rehabilitation
+  - Brain state-dependent rehabilitation
+  - Neural activity-contingent motor rehabilitation
+  - Brain–computer interface closed-loop motor rehabilitation paradigm
 title: Neural Activity-Dependent Motor Rehabilitation Training Paradigm
 description: By making assisted movement, electrical stimulation, or sensory feedback contingent on the participant's target neural activity, a closed loop of motor rehabilitation is constructed, and the link between neural activity and feedback, training dose, voluntary motor recovery, and long-term retention are independently verified.
-aliases:
-- Brain-contingent motor rehabilitation paradigm
-- BCI-based motor rehabilitation
-- Brain state-dependent rehabilitation
-- Neural activity-contingent motor rehabilitation
-- Brain–computer interface closed-loop motor rehabilitation paradigm
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-19T06:26:14.930Z
 ---
 
 # Neural Activity-Dependent Motor Rehabilitation Training Paradigm
@@ -211,7 +209,7 @@ Particular attention is needed:
 | Orthosis/exoskeleton contingent movement | Starts, maintains, or selects assisted actions | Can produce relatively controllable joint movement; actual voluntary muscle contribution must be measured separately |
 | BCI-FES | Triggers or modulates stimulation of target muscles | May produce voluntarily related sensory input and assisted movement; stimulation and movement outcomes need independent verification |
 | Contingent peripheral nerve stimulation | Time-paired with the specified neural state | Can be used for mechanism research; does not necessarily require a complete functional movement |
-| [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback\|Neurofeedback]]-assisted motor practice | Uses the target neural variable to modulate display or other feedback | Can train neural control, but is not the same as real peripheral movement feedback |
+| Neurofeedback-assisted motor practice | Uses the target neural variable to modulate display or other feedback | Can train neural control, but is not the same as real peripheral movement feedback |
 | Task-related composite feedback | Combines visual, motor, tactile, etc. | Effect attribution must distinguish each component and its contingency rules |
 
 Original studies support several specific implementations, but there is insufficient basis to prescribe that all patients should choose the same kind of feedback. Ramos-Murguialday et al. provide orthosis evidence, Biasiucci et al. provide BCI-FES evidence, Pichiorri et al. provide evidence for BCI-supported motor imagery training, and Mrachacz-Kersting et al. provide physiological and clinical research evidence for contingent stimulation.
@@ -605,9 +603,9 @@ Verification scope: Cochrane official abstract and PubMed formal abstract; the r
 
 The above limitations are summarized from original studies of contingent stimulation and BCI motor rehabilitation, control designs, and the 2026 Cochrane review. Current evidence supports neural activity-dependent feedback as a BCI rehabilitation experimental paradigm with years of human practice; however, it cannot yet determine a unified optimal neural target, feedback latency, dose, or treatment plan with established specific efficacy for all patients.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Fugl-Meyer et al., 1975, Scand J Rehabil Med) | A. R. Fugl-Meyer, L. Jääskö, I. Leyman, S. Olsson & S. Steglind. The post-stroke hemiplegic patient. 1. A method for evaluation of physical performance | Scand J Rehabil Med 7:13–31 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/1135616/) | Foundational clinical measurement method | Bibliographic record and formal abstract: hemiplegic motor function evaluation; complete original scoring manual not obtained. |
 | (Mrachacz-Kersting et al., 2012, J Physiol) | Natalie Mrachacz-Kersting, Signe Rom Kristensen, Imran Khan Niazi & Dario Farina. Precise temporal association between cortical potentials evoked by motor imagination and afference induces cortical plasticity | J Physiol 590:1669–1682 | [DOI](https://doi.org/10.1113/jphysiol.2011.222851) | Original human neurophysiological study | Abstract: motor imagery and afference timing, MEP changes; not long-term clinical efficacy. |

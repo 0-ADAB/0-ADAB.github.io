@@ -1,16 +1,14 @@
 ---
 publish: true
-type: method
+aliases:
+  - Electromagnetic compatibility
+  - EMC testing
+  - Electrical safety testing
+  - Medical electrical equipment safety
+  - EMC and electrical safety
 title: Electromagnetic Compatibility and Electrical Safety Testing
 description: For neural recording, stimulation, and closed-loop brain–computer interface systems, this method carries out electromagnetic emissions, immunity, electrical protection, basic performance, and system-level safety verification based on intended use and risk management, while maintaining standard versions and test evidence.
-aliases:
-- Electromagnetic compatibility
-- EMC testing
-- Electrical safety testing
-- Medical electrical equipment safety
-- EMC and electrical safety
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-18T18:07:26.498Z
 ---
 
 # Electromagnetic Compatibility and Electrical Safety Testing
@@ -107,7 +105,7 @@ $$
 
 Actual common-mode rejection depends on frequency, electrode-impedance mismatch, the reference, cables, and the front-end operating range. The data-sheet CMRR of an amplifier alone is not the immunity of the entire recording system in use, nor does it guarantee patient electrical safety. Beyond the operating range, distortion or saturation occurs, and digital re-referencing cannot recover information that has been lost.
 
-For BCIs, analog common-mode coupling, residual differential-mode signals, sampling aliasing, and feature contamination need to be evaluated separately. Full reference and grounding theory is found in "[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Neural Recording Reference and Grounding Strategies|Neural Recording Reference and Grounding Strategies]]"; here, the recording bias terminal is not conflated with protective earth.
+For BCIs, analog common-mode coupling, residual differential-mode signals, sampling aliasing, and feature contamination need to be evaluated separately. Full reference and grounding theory is found in "Neural Recording Reference and Grounding Strategies"; here, the recording bias terminal is not conflated with protective earth.
 
 ### 4. Electromagnetic Emissions and Immunity
 
@@ -374,9 +372,9 @@ To be supplemented: full texts of applicable formal standards and a clause-by-cl
 
 Neural recording reference and grounding strategies; stimulation and recording timing coordination; closed-loop online debugging; cortical surface electrical stimulation; intracortical microstimulation (ICMS); closed-loop deep brain stimulation (aDBS). Actual archive paths and wikilink targets were not verified, so plain text is retained for now.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (IEC, 60601-1 Ed.3.2)|IEC. Medical electrical equipment — Part 1: General requirements for basic safety and essential performance|2005+A1:2012+A2:2020 consolidated edition|<https://webstore.iec.ch/en/publication/67497>|International standard|Official catalogue, scope, and relationship to particular standards; complete clauses not obtained |
 | (IEC, 60601-1-2 Ed.4.1)|IEC. Medical electrical equipment — Part 1-2: Electromagnetic disturbances — Requirements and tests|2014+A1:2020 consolidated edition|<https://webstore.iec.ch/en/publication/67554>|International standard|Official catalogue and main changes; environment, ports, risk, and criteria; complete level tables not obtained |
@@ -390,7 +388,7 @@ Neural recording reference and grounding strategies; stimulation and recording t
 | (FDA, Recognition 19-36)|FDA. Recognized Consensus Standards: IEC 60601-1-2 Ed.4.1|Record verified 2026-12-08|<https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfStandards/detail.cfm?standard__identification_no=41539>|Regulatory recognition database|Official HTML; exceptions to partial recognition and rationale |
 | (FDA, Recognition 17-23)|FDA. Recognized Consensus Standards: IEC 80601-2-26 2024 consolidated|Incorporated 2026-05-25, verified 2026-12-08|<https://www.accessdata.fda.gov/SCRIPTs/cdrh/cfdocs/cfstandards/detail.cfm?standard__identification_no=47162>|Regulatory recognition database|Official HTML; scope and exceptions to partial recognition |
 | (FDA, 2022, EMC Guidance)|FDA. Electromagnetic Compatibility (EMC) of Medical Devices|2022-06|<https://www.fda.gov/regulatory-information/search-fda-guidance-documents/electromagnetic-compatibility-emc-medical-devices>|U.S. regulatory guidance|Official publication page; testing and labeling recommendations; PDF text not checked clause by clause |
-| (FDA, 2021, Implanted BCI Guidance)|FDA. Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation — Non-clinical Testing and Clinical Considerations|2021-05|<https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing>|U.S. regulatory guidance|Official publication page; nonclinical and clinical scope for specific implanted BCIs |
+| (FDA, 2021, Implanted BCI Guidance)|FDA. Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation — Non-clinical Testing and Clinical Considerations|2021-05|<https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing>|U.S. regulatory guidance|Official publication page; nonclinical and clinical scope for specific implanted BCIs |
 | (FDA, 2023, Physiologic Closed-Loop Control)|FDA. Technical Considerations for Medical Devices with Physiologic Closed-Loop Control Technology|2023-09|<https://www.fda.gov/regulatory-information/search-fda-guidance-documents/technical-considerations-medical-devices-physiologic-closed-loop-control-technology>|U.S. regulatory guidance|Official publication page; physiological closed-loop design and verification scope |
 | (FDA, Wireless Medical Devices)|FDA. Wireless Medical Devices|Online page, verified 2026-12-08|<https://www.fda.gov/medical-devices/digital-health-center-excellence/wireless-medical-devices>|Regulatory technical information|Wireless coexistence, AAMI TIR69, and ANSI C63.27 |
 | (ANSI, C63.27-2021)|ANSI. American National Standard for Evaluation of Wireless Coexistence|2021, FDA recognition record|<https://www.accessdata.fda.gov/scrIpts/cdrh/cfdocs/cfStandards/detail.cfm?standard__identification_no=43691>|Wireless coexistence standard|Official FDA scope and record; complete clauses not obtained |

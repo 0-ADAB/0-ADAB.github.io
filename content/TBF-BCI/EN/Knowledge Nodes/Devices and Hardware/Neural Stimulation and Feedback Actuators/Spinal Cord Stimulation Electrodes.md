@@ -1,15 +1,13 @@
 ---
 publish: true
-type: hardware
-title: "Spinal Cord Stimulation Electrodes"
-description: "Implanted electrode contacts, leads, and array structures for spinal cord electrical stimulation, covering epidural coupling, spatial recruitment, electrochemical and mechanical properties, brain–spine interface evidence, and long-term safety limits."
 aliases:
-- Spinal cord stimulation electrode
-- SCS lead
-- Epidural spinal stimulation electrode
-- 硬膜外脊髓刺激电极
-review_status: needs_review
-agent: GPT-6.2
+  - Spinal cord stimulation electrode
+  - SCS lead
+  - Epidural spinal stimulation electrode
+  - 硬膜外脊髓刺激电极
+title: Spinal Cord Stimulation Electrodes
+description: Implanted electrode contacts, leads, and array structures for spinal cord electrical stimulation, covering epidural coupling, spatial recruitment, electrochemical and mechanical properties, brain–spine interface evidence, and long-term safety limits.
+created: 2026-12-19T06:26:15.297Z
 ---
 
 # Spinal Cord Stimulation Electrodes
@@ -286,17 +284,17 @@ A spinal cord stimulation electrode, stimulator, extension lead, packaging, and 
 
 Public descriptions of commercial pain-treatment products should be clearly distinguished from the intended use in motor-function restoration research. Regulatory status for specific regions, indications, and versions on sale still requires verification of the corresponding formal regulatory records; this node does not infer from research papers or manufacturer product pages that motor-restoration indications have been approved.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/organization, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
-| (Capogrosso et al., 2013, J. Neurosci.) | Marco Capogrosso et al. A Computational Model for Epidural Electrical Stimulation of Spinal [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Sensorimotor Circuits\|Sensorimotor Circuits]] | Journal of Neuroscience 33(49), 19326–19340 | [DOI](https://doi.org/10.1523/JNEUROSCI.1688-13.2013) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6618777/) | Original modeling and experimental study; abstract and full-text search snippets verified | Epidural current distribution, sensory afferent recruitment; not individualized human dosing evidence. |
+| (Capogrosso et al., 2013, J. Neurosci.) | Marco Capogrosso et al. A Computational Model for Epidural Electrical Stimulation of Spinal Sensorimotor Circuits | Journal of Neuroscience 33(49), 19326–19340 | [DOI](https://doi.org/10.1523/JNEUROSCI.1688-13.2013) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6618777/) | Original modeling and experimental study; abstract and full-text search snippets verified | Epidural current distribution, sensory afferent recruitment; not individualized human dosing evidence. |
 | (Cogan, 2008, Annu. Rev. Biomed. Eng.) | Stuart F. Cogan. Neural stimulation and recording electrodes | Annual Review of Biomedical Engineering 10, 275–309 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/18429704/) | Professional review; public abstract search snippet verified | Electrode materials, electrochemical potentials, and reversible charge injection; full text not obtained. |
 | (Rowald et al., 2022, Nat. Med.) | Andreas Rowald, Salif Komi, Robin Demesmaeker et al. Activity-dependent spinal cord neuromodulation rapidly restores trunk and leg motor functions after complete paralysis | Nature Medicine 28, 260–271 | [DOI](https://doi.org/10.1038/s41591-021-01663-5) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/35132264/) | Original clinical study; abstract and publisher search snippets verified | Novel dorsal-root-targeting array, three-person functional study; complete individual parameters not obtained. |
 | (Lorach et al., 2023, Nature) | Henri Lorach, Andrea Galvez, Valeria Spagnolo et al. Walking naturally after spinal cord injury using a brain–spine interface | Nature 618, 126–133 | [DOI](https://doi.org/10.1038/s41586-023-06094-5) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/37225984/) | Original human BSI study; abstract search content and system-structure full-text snippets verified | 16-contact Specify 5-6-5, brain-controlled stimulation, and one-year observation; single-case evidence. |
 | (Medtronic, accessed 2026, Vectris Percutaneous Lead) | Medtronic. Vectris SureScan percutaneous lead | Official U.S. technical webpage, page version UC202410230EN-NEW053511: 2024-06; accessed 2026-12-08 | [Official specs](https://www.medtronic.com/en-us/healthcare-professionals/products/neurological/spinal-cord-stimulation/mri-leads/vectris-surescan-surgical-lead.html) | Official manufacturer material; ordering information and safety instructions verified | 977A160 and 977A260 model specifications; not independent testing or motor-restoration approval. |
 | (Medtronic, accessed 2026, Specify Surgical Lead) | Medtronic. Specify SureScan surgical lead | Official U.S. technical webpage, page version UC202410229EN-NEW053517: 2024-06; accessed 2026-12-08 | [Official specs](https://www.medtronic.com/en-us/healthcare-professionals/products/neurological/spinal-cord-stimulation/mri-leads/specify-surescan-surgical-lead.html) | Official manufacturer material; ordering information and safety instructions verified | 977C265 and 977C165 structures; not independent validation or BSI-specific indication proof. |
 | (Parker et al., 2025, J. Neural Eng.) | Samuel R. Parker et al. An active electronic, high-density epidural paddle array for chronic spinal cord neuromodulation | Journal of Neural Engineering 22(2), 026023 | [DOI](https://doi.org/10.1088/1741-2552/adba8b) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11920892/) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/40104941/) | Original engineering and animal study; abstract, bibliography, and full-text search snippets verified | HD64 active array, programmable contacts, and 15-month animal observation; not long-term human safety validation. |
-| (West et al., 2023, Neuromodulation) | Tyler West et al. Incidence of Lead Migration With Loss of Efficacy or Paresthesia Coverage After Spinal Cord Stimulator Implantation: [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Systematic Review\|Systematic Review]] and Proportional [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Meta-Analysis\|Meta-Analysis]] of Prospective Studies and Randomized Clinical Trials | Neuromodulation 26(5), 917–927 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/37204361/) | Systematic review and meta-analysis; complete abstract verified | 53 studies, 2,932 patients, and migration incidence; asymptomatic migration cannot be estimated. |
-| (Lee et al., 2022, J. Pain Res.) | Jennifer M. Lee et al. [[TBF-BS/EN/05_Applications and Translation/Treatment and Neuromodulation/Spinal Cord Stimulation\|Spinal Cord Stimulation]] in Special Populations: Best Practices from the American Society of Pain and Neuroscience to Improve Safety and Efficacy | Journal of Pain Research 15, 3263–3273 | [DOI](https://doi.org/10.2147/JPR.S372921) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/36304486/) | Professional review and practice recommendations; bibliography and full-text search snippets verified | Special populations, material reactions, infection, and related risks; not an individual use guide. |
+| (West et al., 2023, Neuromodulation) | Tyler West et al. Incidence of Lead Migration With Loss of Efficacy or Paresthesia Coverage After Spinal Cord Stimulator Implantation: Systematic Review and Proportional Meta-Analysis of Prospective Studies and Randomized Clinical Trials | Neuromodulation 26(5), 917–927 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/37204361/) | Systematic review and meta-analysis; complete abstract verified | 53 studies, 2,932 patients, and migration incidence; asymptomatic migration cannot be estimated. |
+| (Lee et al., 2022, J. Pain Res.) | Jennifer M. Lee et al. Spinal Cord Stimulation in Special Populations: Best Practices from the American Society of Pain and Neuroscience to Improve Safety and Efficacy | Journal of Pain Research 15, 3263–3273 | [DOI](https://doi.org/10.2147/JPR.S372921) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/36304486/) | Professional review and practice recommendations; bibliography and full-text search snippets verified | Special populations, material reactions, infection, and related risks; not an individual use guide. |
 | (ISO, 2017, ISO 14708-3) | International Organization for Standardization. Implants for surgery — Active implantable medical devices — Part 3: Implantable neurostimulators | ISO 14708-3:2017, 2nd edition; official page notes 2026 review confirmation | [Official scope](https://www.iso.org/standard/60539.html) | Formal standard; public scope and version status verified | Active implantable neurostimulators and type-test scope; full text not obtained. |

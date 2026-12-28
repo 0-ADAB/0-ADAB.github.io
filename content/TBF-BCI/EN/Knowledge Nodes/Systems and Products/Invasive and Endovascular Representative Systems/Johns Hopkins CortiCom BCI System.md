@@ -1,14 +1,12 @@
 ---
 publish: true
-type: system
-title: "Johns Hopkins CortiCom BCI System"
-description: "The Johns Hopkins University chronic subdural ECoG communication research system, covering speech commands, digital-switch spelling, synthesized speech, silent speech, cross-time decoding stability, and limitations related to ALS disease progression."
 aliases:
-  - "CortiCom"
-  - "Cortical Communication System"
-  - "Johns Hopkins CortiCom"
-review_status: needs_review
-agent: GPT-6.2
+  - CortiCom
+  - Cortical Communication System
+  - Johns Hopkins CortiCom
+title: Johns Hopkins CortiCom BCI System
+description: The Johns Hopkins University chronic subdural ECoG communication research system, covering speech commands, digital-switch spelling, synthesized speech, silent speech, cross-time decoding stability, and limitations related to ALS disease progression.
+created: 2026-12-19T06:26:15.357Z
 ---
 
 # Johns Hopkins CortiCom BCI System
@@ -349,16 +347,16 @@ The research code and raw data were not downloaded or run, and the algorithms we
 
 ## Related nodes (as needed)
 
-- [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Invasive and Endovascular Representative Systems/Utrecht Fully Implanted BCI (Utrecht BCI)|Utrecht Fully Implanted BCI (Utrecht BCI)]]: related collaborative research, focusing on long-term use and ALS disease progression.
-- [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Invasive and Endovascular Representative Systems/UCSF BRAVO Speech BCI Research System|UCSF BRAVO Speech BCI Research System]]: high-density cortical-surface speech decoding, with different tasks and output vocabulary.
-- [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Invasive and Endovascular Representative Systems/Clinatec WIMAGINE BCI System|Clinatec WIMAGINE BCI System]]: chronic ECoG, cross-time stability, and wireless vs percutaneous architecture comparison.
-- [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Invasive and Endovascular Representative Systems/Precision Neuroscience Layer 7 Interface System|Precision Neuroscience Layer 7 Interface System]]: high-density cortical-surface array; clinical validation evidence cannot be shared.
+- Utrecht Fully Implanted BCI (Utrecht BCI): related collaborative research, focusing on long-term use and ALS disease progression.
+- UCSF BRAVO Speech BCI Research System: high-density cortical-surface speech decoding, with different tasks and output vocabulary.
+- Clinatec WIMAGINE BCI System: chronic ECoG, cross-time stability, and wireless vs percutaneous architecture comparison.
+- Precision Neuroscience Layer 7 Interface System: high-density cortical-surface array; clinical validation evidence cannot be shared.
 
 Only delivered node titles are listed; actual ingestion paths and wikilinks have not been verified.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Johns Hopkins Medicine, undated, BCI research) | Brain-Computer Interface Clinical Trials | Hospital website, verified 2026-12-08 | [website](https://www.hopkinsmedicine.org/neurology-neurosurgery/clinical-trials/brain-computer-interface) | Formal research-institution statement; body text | CortiCom identity, 128 electrodes, past research and INTENT boundary |
 | (Johns Hopkins Medicine, undated, INTENT) | Interfacing with NeuroTechnology to Expand Neural Throughput (INTENT) | Hospital clinical-research page | [institutional registration](https://www.hopkinsmedicine.org/clinical-trials/results/irb00516445) | Institutional research record; search abstract | NCT07521930; not the original CortiCom |

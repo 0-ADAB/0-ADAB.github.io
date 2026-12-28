@@ -1,16 +1,14 @@
 ---
 publish: true
-type: method
+aliases:
+  - Uncertainty quantification
+  - Uncertainty estimation
+  - Out-of-distribution detection
+  - OOD detection
+  - UQ
 title: Uncertainty Estimation and Out-of-Distribution Detection
 description: Estimate the trustworthiness of neural decoding predictions, identify anomalous inputs relative to the training distribution, and evaluate reliability under uncertainty and distribution shift through independent validation.
-aliases:
-- Uncertainty quantification
-- Uncertainty estimation
-- Out-of-distribution detection
-- OOD detection
-- UQ
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-19T06:26:14.994Z
 ---
 
 # Uncertainty Estimation and Out-of-Distribution Detection
@@ -19,9 +17,9 @@ agent: GPT-6.2
 
 ## Quick Understanding
 
-Even if a motor imagery classifier has learned only left hand and right hand, it will output a left- or right-hand probability for EEG from foot motor imagery. The output space of a classification network is predefined and does not automatically add an "unknown" class just because the input is unfamiliar. [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability|Reliability]] detection branches can be built outside the decoder: estimate whether the model disagrees substantially, whether input features are far from training samples, and whether probabilities represent true accuracy, yielding risk information separately. These quantities are not synonyms (Hendrycks & Gimpel, 2017, ICLR; Mulder et al., 2026, J Neural Eng).
+Even if a motor imagery classifier has learned only left hand and right hand, it will output a left- or right-hand probability for EEG from foot motor imagery. The output space of a classification network is predefined and does not automatically add an "unknown" class just because the input is unfamiliar. Reliability detection branches can be built outside the decoder: estimate whether the model disagrees substantially, whether input features are far from training samples, and whether probabilities represent true accuracy, yielding risk information separately. These quantities are not synonyms (Hendrycks & Gimpel, 2017, ICLR; Mulder et al., 2026, J Neural Eng).
 
-[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability|Reliability]] estimation serves decision-making but is not equivalent to a rejection rule. The former produces probabilities, intervals, scores, or alarms; the latter chooses to execute, wait, remeasure, or reject according to task costs. Even if a detection score can rank anomaly degree, it cannot necessarily be interpreted as an error probability.
+Reliability estimation serves decision-making but is not equivalent to a rejection rule. The former produces probabilities, intervals, scores, or alarms; the latter chooses to execute, wait, remeasure, or reject according to task costs. Even if a detection score can rank anomaly degree, it cannot necessarily be interpreted as an error probability.
 
 ## Method Objectives and Applicable Conditions
 
@@ -267,9 +265,9 @@ Guo et al. examined probability calibration of modern networks and gave single-p
 
 Related topics (to be confirmed across the whole base): confidence thresholds and rejection, online decoder updating, semi-supervised and weakly supervised calibration, cross-session feature alignment.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | Gal & Ghahramani, 2016, ICML | Gal Y; Ghahramani Z (2016). Dropout as a Bayesian Approximation: Representing Model Uncertainty in Deep Learning | PMLR 48:1050–1059 | https://proceedings.mlr.press/v48/gal16.html | Original method | Conference abstract and bibliographic information; approximate Bayesian interpretation of dropout, not a BCI validation |
 | Kendall & Gal, 2017, NeurIPS | Kendall A; Gal Y (2017). What Uncertainties Do We Need in Bayesian Deep Learning for Computer Vision? | NeurIPS 30 | https://proceedings.neurips.cc/paper\_files/paper/2017/file/2650d6089a6d640c5e85b2b88265dc2b-Paper.pdf | Original method | Retrieved body snippets; two types of uncertainty and probabilistic loss, vision tasks |
@@ -279,5 +277,5 @@ Related topics (to be confirmed across the whole base): confidence thresholds an
 | Ovadia et al., 2019, NeurIPS | Ovadia Y et al. (2019). Can You Trust Your Model's Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift | NeurIPS 32 | https://arxiv.org/abs/1906.02530 | Benchmark study | Abstract and authors' research description; calibration and ensemble comparison under data shift |
 | Liu et al., 2020, NeurIPS | Liu W; Wang X; Owens JD; Li Y (2020). Energy-based Out-of-distribution Detection | NeurIPS 33 | https://arxiv.org/abs/2010.03759 | Original method | Conference record and body index snippets; energy score, not BCI |
 | Ma et al., 2023, IEEE TNSRE | Ma R et al. (2023). Bayesian Uncertainty Modeling for P300-Based Brain-Computer Interface | IEEE Trans Neural Syst Rehabil Eng 31:2789–2799 | https://doi.org/10.1109/TNSRE.2023.3286688 | Original BCI study | PubMed abstract; Bayesian CNN, pruning, rejection |
-| Mulder et al., 2026, J Neural Eng | Mulder MQ; Valdenegro-Toro M; Sburlea AI; de Jong IP (2026). The Challenge of Out-of-Distribution Detection in [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Imagery\|Motor Imagery]] BCIs | J Neural Eng; preprint arXiv:2603.13324 | https://pubmed.ncbi.nlm.nih.gov/42790484/；https://arxiv.org/abs/2603.13324 | Original BCI study | Preprint body, journal index abstract; leave-one-class-out, cannot be equated with arbitrary unknown states |
+| Mulder et al., 2026, J Neural Eng | Mulder MQ; Valdenegro-Toro M; Sburlea AI; de Jong IP (2026). The Challenge of Out-of-Distribution Detection in Motor Imagery BCIs | J Neural Eng; preprint arXiv:2603.13324 | https://pubmed.ncbi.nlm.nih.gov/42790484/；https://arxiv.org/abs/2603.13324 | Original BCI study | Preprint body, journal index abstract; leave-one-class-out, cannot be equated with arbitrary unknown states |
 | Wu et al., 2006, Neural Comput | Wu W et al. (2006). Bayesian Population Decoding of Motor Cortical Activity Using a Kalman Filter | Neural Comput 18:80–118 | https://pubmed.ncbi.nlm.nih.gov/16354382/ | Original study | Abstract and body index; linear Gaussian state decoding, OOD detection not validated |

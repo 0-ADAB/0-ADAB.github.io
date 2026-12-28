@@ -1,8 +1,8 @@
 ---
 publish: true
-title: BCI Systems and Workflows
-description: Thematic reading-entry skeleton for BCI systems and workflows, listing topic entries by signal, acquisition, preprocessing, decoding, output, feedback, evaluation, and system integration. Professional curation has not yet been completed, and this is not a verified scientific review.
-created: 2026-12-19T06:26:16.128Z
+title: BCI Technology Exploration
+description: Thematic reading-entry skeleton for BCI technology exploration, listing topic entries by invasiveness, acquisition mechanism, signal source, interaction direction, paradigm, architecture, decoding method, and device hardware. Professional curation has not yet been completed, and this is not a verified scientific review.
+created: 2026-12-27T04:11:53.811Z
 ---
 
 # BCI Systems and Workflows
@@ -24,7 +24,7 @@ How does a BCI system work?
 
 ## Reviewed Topics and Knowledge Nodes
 
-No formal knowledge content from this package has been connected yet. Reviewed content will be introduced later from [[TBF-BCI/EN/Knowledge Curation/index|BCI Knowledge Curation Overview]] and [[TBF-BCI/EN/Knowledge Nodes/index|BCI Knowledge Nodes Overview]].
+No formal knowledge content from this package has been connected yet. Reviewed content will be introduced later from [[TBF-BCI/EN/Knowledge Curation/Index|BCI Knowledge Curation Overview]] and [[TBF-BCI/EN/Knowledge Nodes/Index|BCI Knowledge Nodes Overview]].
 
 ## Reading Path
 

@@ -1,11 +1,8 @@
 ---
 publish: true
-type: question
-title: "How Can the Long-Term Calibration Burden Be Reduced?"
-description: "Organizes explicit calibration, background adaptation, stable features, multi-day training, on-demand recalibration, and human–machine co-adaptation in long-term use of implantable BCI, clarifying burden, function, and safety evaluation based on systematic reviews and long-term human cases."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: How Can the Long-Term Calibration Burden Be Reduced?
+description: Organizes explicit calibration, background adaptation, stable features, multi-day training, on-demand recalibration, and human–machine co-adaptation in long-term use of implantable BCI, clarifying burden, function, and safety evaluation based on systematic reviews and long-term human cases.
+created: 2026-12-19T06:26:15.842Z
 ---
 
 # How Can the Long-Term Calibration Burden Be Reduced?
@@ -234,7 +231,7 @@ The table below is a review framework proposed by this node based on the above s
 | Explicit recalibration | Trigger reason, frequency, duration per instance, actual acquisition and waiting |
 | Background adaptation | Data used, update frequency, algorithm execution, failure and rollback records |
 | Functional continuity | Calibration interruptions, unavailability time, recovery success, independent tasks after retraining |
-| [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability\|Reliability]] | Misoperations, rejections, accuracy, task time, abnormalities and safety events |
+| Reliability | Misoperations, rejections, accuracy, task time, abnormalities and safety events |
 | User and caregiver | Subjective burden, active assistance, whether on-site technicians are required |
 | Long-term observation | Actual days and hours of use, intervals, device and patient status, reasons for withdrawal |
 
@@ -269,9 +266,9 @@ For continual-learning systems, at a minimum the basis for updating, model versi
 - Can monitoring indicators prospectively identify genuine functional decline requiring recalibration while reducing unnecessary interruptions?
 - How can functional continuity and appropriate handoff be verified when recalibration fails, a device malfunctions, or the disease course changes?
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/organization, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Swanson et al., 2026, J Neural Eng) | Swanson E, Dohle E, Bashford L, et al. Recalibration of implantable brain–computer interfaces to enable long-term independent use–a systematic review | Journal of Neural Engineering 23(3), 031004; 2026-06-23 | https://doi.org/10.1088/1741-2552/ae7694 | Systematic review | Official PubMed record, publisher §3.2, 3.4–3.8, 4.4; study-level denominators and reporting gaps |
 | (Jarosiewicz et al., 2015, Sci Transl Med) | Jarosiewicz B, Sarma AA, Bacher D, et al. Virtual typing by people with tetraplegia using a self-calibrating intracortical brain-computer interface | Science Translational Medicine 7(313), 313ra179 | https://doi.org/10.1126/scitranslmed.aac7328 | Human online BCI study | PubMed abstract and PMC Discussion; self-paced typing and self-calibration on/off comparison |

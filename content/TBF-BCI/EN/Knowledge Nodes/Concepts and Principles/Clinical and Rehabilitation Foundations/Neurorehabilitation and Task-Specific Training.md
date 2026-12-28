@@ -1,15 +1,12 @@
 ---
 publish: true
-type: concept
-title: "Neurorehabilitation and Task-Specific Training"
-description: "Defines the meaning and boundaries of task-specific training (TST) in neurorehabilitation: the motor, sensory, and cognitive demands of training closely match those of the target task; and distinguishes it from neighboring concepts such as repetitive task practice, constraint-induced movement therapy, conventional non-specific training, and generalization. The core conclusions are that training effects are often confined to the trained task and functional domain, that dose and practice structure determine effect size, and that mechanistic inference (experience-dependent plasticity) and clinical effect sizes belong to different levels of evidence. The page also explains why this framework is a necessary shell for BCI rehabilitation training, and the limitations of existing controlled studies in blinding, sample size, and dose standardization."
 aliases:
   - task-specific training
   - TST
-  - task-specific training
   - task-oriented training
-review_status: needs_review
-agent: DeepSeek-V4.1-Flash
+title: Neurorehabilitation and Task-Specific Training
+description: "Defines the meaning and boundaries of task-specific training (TST) in neurorehabilitation: the motor, sensory, and cognitive demands of training closely match those of the target task; and distinguishes it from neighboring concepts such as repetitive task practice, constraint-induced movement therapy, conventional non-specific training, and generalization. The core conclusions are that training effects are often confined to the trained task and functional domain, that dose and practice structure determine effect size, and that mechanistic inference (experience-dependent plasticity) and clinical effect sizes belong to different levels of evidence. The page also explains why this framework is a necessary shell for BCI rehabilitation training, and the limitations of existing controlled studies in blinding, sample size, and dose standardization."
+created: 2026-12-18T17:29:42.340Z
 ---
 
 # Neurorehabilitation and Task-Specific Training
@@ -136,11 +133,11 @@ The position of BCI within this framework can be summarized in one sentence: **B
 - [[TBF-BCI/EN/Knowledge Nodes/Application Scenarios/Rehabilitation and Functional Recovery/BCI-Combined Rehabilitation Robot Training|BCI-Combined Rehabilitation Robot Training]]: The main source of device-control designs and the direction in which negative results cluster.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/C-108 Clinical and User Outcome Metrics (MCID, ADL, Quality of Life)|C-108 Clinical and User Outcome Metrics (MCID, ADL, Quality of Life)]]: Value conventions for MCID, scales, and transfer outcomes.
 - [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/M-147 Clinical Trial Design and Clinical Outcome Assessment (RCT, Single-Case, Scales, FM, GRASSP-SCIM)|M-147 Clinical Trial Design and Clinical Outcome Assessment (RCT, Single-Case, Scales, FM, GRASSP-SCIM)]]: Methodological requirements for sham controls, assessor blinding, and dose recording.
-- (To be developed: [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Learning|Motor Learning]] and Skill Acquisition); (To be developed: [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Neuroplasticity|Neuroplasticity]] and Learning); (To be developed: Rehabilitation Training Dose and Intensity)
+- (To be developed: Motor Learning and Skill Acquisition); (To be developed: Neuroplasticity and Learning); (To be developed: Rehabilitation Training Dose and Intensity)
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/permanent link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Hubbard et al., 2009, Occup Ther Int) | Hubbard IJ, Parsons MW, Neilson C, Carey LM. 2009. Task-specific training: evidence for and translation to clinical practice | Occupational Therapy International, 2009, 16(3-4):175-189 | 10.1002/oti.275 (PMID 19504501) | Narrative review | Abstract-level verification. Supports the defining features of task-specific training and the five implementation strategies; cannot provide effect sizes. Practice-structure recommendations derive mostly from motor learning literature in healthy people rather than stroke RCTs. |
 | (Veerbeek et al., 2014, PLoS One) | Veerbeek JM, van Wegen E, van Peppen R, et al. 2014. What is the evidence for physical therapy poststroke? A systematic review and meta-analysis | PLoS One, 2014, 9(2):e87987 | 10.1371/journal.pone.0087987 (PMID 24505342) | Systematic review and meta-analysis | Abstract-level verification. 467 RCTs, 25,373 participants; supports high-intensity, high-repetition, task-specific training and dose effects, and notes that effects are confined to trained functions; did not use individual patient data or correct for multiple comparisons, so effect-size intervals are wide. |

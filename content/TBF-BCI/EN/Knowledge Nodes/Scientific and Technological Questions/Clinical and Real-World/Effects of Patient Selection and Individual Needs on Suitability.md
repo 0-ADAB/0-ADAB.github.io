@@ -1,11 +1,8 @@
 ---
 publish: true
-type: question
-title: "How do patient selection and individual needs affect suitability?"
-description: "Reviews how clinical BCI patient selection, individual functional needs, residual abilities, risk preferences, disease progression, and caregiving environment affect suitability, distinguishing evidence boundaries among study eligibility, technical operability, clinical benefit, and long-term actual use."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: How do patient selection and individual needs affect suitability?
+description: Reviews how clinical BCI patient selection, individual functional needs, residual abilities, risk preferences, disease progression, and caregiving environment affect suitability, distinguishing evidence boundaries among study eligibility, technical operability, clinical benefit, and long-term actual use.
+created: 2026-12-19T06:26:15.681Z
 ---
 
 # How do patient selection and individual needs affect suitability?
@@ -59,7 +56,7 @@ The questions in the table are a synthesis for examining matching conditions and
 
 ### 2. Residual abilities affect both BCI operation and the value of alternatives
 
-The feature-matching framework for [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Clinical and Rehabilitation Foundations/Augmentative and Alternative Communication (AAC)|Augmentative and Alternative Communication (AAC)]] proposed by Pitt and Brumberg covers sensory, medical, motor, motor-imagery, cognitive, and literacy abilities. Its main value is clarifying the different demands different devices place on users, rather than assigning devices according to severity of disability (Pitt & Brumberg, 2018, Am J Speech Lang Pathol).
+The feature-matching framework for Augmentative and Alternative Communication (AAC) proposed by Pitt and Brumberg covers sensory, medical, motor, motor-imagery, cognitive, and literacy abilities. Its main value is clarifying the different demands different devices place on users, rather than assigning devices according to severity of disability (Pitt & Brumberg, 2018, Am J Speech Lang Pathol).
 
 | Ability or condition | Impact on matching evaluation |
 | --- | --- |
@@ -234,13 +231,13 @@ The following are questions that the evidence in this round cannot adequately an
 - How can representational bias caused by communication barriers or insufficient caregiving resources be reduced in clinical studies while preserving necessary risk controls?
 - For rehabilitation BCIs, which clinical phenotypes have reliable interactions with treatment response? Further verification is needed for specific diseases, interventions, and control conditions.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Brannigan et al., 2024, J Neural Eng) | Brannigan JFM, Liyanage K, Horsfall HL, Bashford L, Muirhead W, Fry A. Brain-computer interfaces patient preferences: a systematic review | Journal of Neural Engineering 21(6), 061005 | https://doi.org/10.1088/1741-2552/ad94a6 | Systematic review | Publisher abstract and institutional bibliography; patient preferences and disease differences, not validation of clinical selection strategies |
 | (Huggins et al., 2011, Amyotroph Lateral Scler) | Huggins JE, Wren PA, Gruis KL. What would brain-computer interface users want? Opinions and priorities of potential users with amyotrophic lateral sclerosis | Amyotrophic Lateral Sclerosis 12(5), 318–324 | https://doi.org/10.3109/17482968.2011.572978 | Original survey | Publisher and PubMed abstracts; preferences of 61 ALS patients |
 | (Pitt & Brumberg, 2018, Am J Speech Lang Pathol) | Pitt KM, Brumberg JS. Guidelines for Feature Matching Assessment of Brain–Computer Interfaces for Augmentative and Alternative Communication | American Journal of Speech-Language Pathology 27(3), 950–964 | https://doi.org/10.1044/2018\_AJSLP-17-0135 | Clinical feature-matching framework | Publisher abstract and relevant PMC main-text passages; hypothetical cases, not predictive-model validation |
 | (Wolpaw et al., 2018, Neurology) | Wolpaw JR, Bedlack RS, Reda DJ, et al. Independent home use of a brain-computer interface by people with amyotrophic lateral sclerosis | Neurology 91(3), e258–e267 | https://doi.org/10.1212/WNL.0000000000005812 | Original home-use study | Abstract, Results, and Discussion of the [open-access main text](https://pmc.ncbi.nlm.nih.gov/articles/PMC6059033/); screening, withdrawal, and actual use |
 | (Vansteensel et al., 2024, N Engl J Med) | Vansteensel MJ, Leinders S, Branco MP, et al. Longevity of a Brain–Computer Interface for Amyotrophic Lateral Sclerosis | New England Journal of Medicine 391, 619–626 | https://doi.org/10.1056/NEJMoa2314598 | Original long-term case report | Publisher main text Results and Discussion, and PubMed abstract; changes in needs and function over disease course, single case |
-| (FDA, 2021, Implanted BCI Guidance) | FDA. Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations | Final guidance, 2021-05-20, FDA-2014-N-1130 | https://www.fda.gov/media/120362/download | Regulatory guidance | III.O(2), printed pages 30–35, page 33 original page figure checked; clinical study design recommendations, not general clinical indications |
+| (FDA, 2021, Implanted BCI Guidance) | FDA. Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations | Final guidance, 2021-05-20, FDA-2014-N-1130 | https://www.fda.gov/media/120362/download | Regulatory guidance | III.O(2), printed pages 30–35, page 33 original page figure checked; clinical study design recommendations, not general clinical indications |

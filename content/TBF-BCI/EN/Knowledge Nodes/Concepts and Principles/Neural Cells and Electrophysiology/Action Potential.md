@@ -1,11 +1,8 @@
 ---
 publish: true
-type: concept
-title: "Action Potential"
-description: "The action potential is a rapid, all-or-none reversal of membrane potential that arises in excitable cells after suprathreshold depolarization, serving as the basic electrical signal by which neurons transmit information over long distances."
-aliases: []
-review_status: needs_review
-agent: hy4flash-free
+title: Action Potential
+description: The action potential is a rapid, all-or-none reversal of membrane potential that arises in excitable cells after suprathreshold depolarization, serving as the basic electrical signal by which neurons transmit information over long distances.
+created: 2026-12-18T17:44:54.857Z
 ---
 
 # Action Potential
@@ -99,7 +96,7 @@ Action potentials are the direct or indirect source of several BCI signal modali
 - [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Event-Related and Evoked Signals/G-017 Other Evoked Potentials and Movement-Related Potentials (VEP, ASSR, SEP, MRCP, BP, N200, MMN)|G-017 Other Evoked Potentials and Movement-Related Potentials (VEP, ASSR, SEP, MRCP, BP, N200, MMN)]] — event-related population potentials.
 - [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Magnetic, Hemodynamic, and Optical Signals/BOLD fMRI Signal|BOLD fMRI Signal]] — a hemodynamic signal indirectly linked to metabolic cost.
 
-## 关键文献与资料
+## References
 
 | Section of attribution | In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -108,9 +105,9 @@ Action potentials are the direct or indirect source of several BCI signal modali
 | Quick understanding, conceptual definition, core principles, key studies, limitations | (Bean, 2007, Nat Rev Neurosci) | Bean BP, 2007, The action potential in mammalian central neurons | Nat Rev Neurosci 8:451–465 | https://doi.org/10.1038/nrn2148 | Review | Supports channel diversity, waveform differences, fast-spiking phenotype, and repolarization mechanisms; this round verified the abstract and key points, and the full text was not obtained |
 | Core principles (saltatory conduction) | (Debanne et al., 2011, Physiol Rev) | Debanne D, Campanac E, Bialowas A, Carlier E & Alcaraz G, 2011, Axon Physiology | Physiol Rev 91(2):555–608 | https://doi.org/10.1152/physrev.00048.2009 | Review | Supports regeneration at the nodes of Ranvier, passive internodal spread, and axonal voltage-gated channels; conclusions are at the review level |
 | Core principles (diameter and conduction velocity) | (Hursh, 1939, Am J Physiol) | Hursh JB, 1939, Conduction velocity and diameter of nerve fibers | Am J Physiol 127(1):131 | https://doi.org/10.1152/ajplegacy.1939.127.1.131 | Original research | Supports the approximately linear relationship between conduction velocity and diameter in myelinated fibers; limited to the peripheral nerve preparations measured |
-| Core principles (trigger zone) | (Leterrier, 2018, J Neurosci) | Leterrier C, 2018, The [[TBF-BS/EN/02_Research Objects and Scales/Subcellular Structures and Synapses/Axon Initial Segment\|Axon Initial Segment]]: An Updated Viewpoint | J Neurosci 38(9):2135–2145 | https://www.jneurosci.org/content/38/9/2135 | Review | Supports the axon initial segment's generation and shaping of action potentials and its determination of excitability; this round verified the abstract |
+| Core principles (trigger zone) | (Leterrier, 2018, J Neurosci) | Leterrier C, 2018, The Axon Initial Segment: An Updated Viewpoint | J Neurosci 38(9):2135–2145 | https://www.jneurosci.org/content/38/9/2135 | Review | Supports the axon initial segment's generation and shaping of action potentials and its determination of excitability; this round verified the abstract |
 | Core principles (trigger zone structure) | (Palay & Sotelo, 1968, J Cell Biol) | Palay SL & Sotelo C, 1968, The axon hillock and the initial segment | J Cell Biol 38(1):193–201 | https://doi.org/10.1083/jcb.38.1.193 | Original research (electron microscopy) | Supports the ultrastructure of the axon hillock and initial segment; structural evidence that does not directly provide functional data on the trigger site |
 | Core principles (metabolic cost), relationship to BCI | (Attwell & Laughlin, 2001, J Cereb Blood Flow Metab) | Attwell D & Laughlin SB, 2001, An energy budget for signaling in the grey matter of the brain | J Cereb Blood Flow Metab 21(10):1133–1145 | https://doi.org/10.1097/00004647-200110000-00001 | Quantitative model/review | Supports the energy shares of about 47% for action potentials and about 34% for postsynaptic effects; model estimates that depend on parameter assumptions |
 | Relationship to BCI, key studies, limitations | (Buzsáki et al., 2012, Nat Rev Neurosci) | Buzsáki G, Anastassiou CA & Koch C, 2012, The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes | Nat Rev Neurosci 13:407–420 | https://doi.org/10.1038/nrn3241 | Review | Supports synaptic currents as the main contributors and synchronous firing as the source of high-frequency LFP; this round verified the abstract and key points, and the full text was not obtained |
-| Relationship to BCI (MEG) | (Hämäläinen et al., 1993, Rev Mod Phys) | Hämäläinen M, Hari R, Ilmoniemi RJ, Knuutila J & Lounasmaa OV, 1993, [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Magnetoencephalography\|Magnetoencephalography]] — theory, instrumentation, and applications to noninvasive studies of the working human brain | Rev Mod Phys 65:413–497 | https://doi.org/10.1103/RevModPhys.65.413 | Review/textbook | Supports that MEG measures the magnetic fields generated by population synaptic currents; verified through citation in Buzsáki et al. 2012, and the full text was not obtained this round |
+| Relationship to BCI (MEG) | (Hämäläinen et al., 1993, Rev Mod Phys) | Hämäläinen M, Hari R, Ilmoniemi RJ, Knuutila J & Lounasmaa OV, 1993, Magnetoencephalography — theory, instrumentation, and applications to noninvasive studies of the working human brain | Rev Mod Phys 65:413–497 | https://doi.org/10.1103/RevModPhys.65.413 | Review/textbook | Supports that MEG measures the magnetic fields generated by population synaptic currents; verified through citation in Buzsáki et al. 2012, and the full text was not obtained this round |
 | Relationship to BCI (calcium imaging) | (Vogelstein et al., 2010, J Neurophysiol) | Vogelstein JT, Packer AM, Machado TA, Sipyagin R, Memishi RV, Paninski L & G Fishell, 2010, Fast non-negative deconvolution for spike train inference from population calcium imaging | J Neurophysiol 104(6):3691–3704 | https://doi.org/10.1152/jn.01073.2009 | Methodological research | Supports that inferring firing from fluorescence is limited by sampling rate, noise, and nonlinearity; this round verified bibliographic and abstract-level information |

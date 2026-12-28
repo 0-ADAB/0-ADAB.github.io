@@ -2,7 +2,7 @@
 publish: true
 type: topic_review
 title: "Neural Representation Foundations of Movement, Speech and Sensation"
-description: "Organizes a structural review draft on movement, speech, and sensation around task-related brain regions, neural representations, observable signals, and interpretation boundaries."
+description: "Organizes a topic review on movement, speech, and sensation around task-related brain regions, neural representations, observable signals, and interpretation boundaries."
 aliases: []
 review_status: draft
 agent: GPT-6.2
@@ -11,8 +11,8 @@ agent: GPT-6.2
 # Neural Representation Foundations of Movement, Speech and Sensation
 
 > **Topic introduction:** Centered on three task classes—movement, speech, and sensation—this topic aims to establish a reading framework running from functional organization and neural representations to observable signals, providing scientific background for understanding information read-out, task design, and subsequent feedback topics in BCIs.
->
-> **Evidence boundary:** This is currently a structural review draft. The master blueprint provides candidate knowledge objects and topic boundaries but does not include reviewed node main text, experimental conditions, or original evidence. Brain regions, functions, or signal associations awaiting verification are not presented below as established scientific conclusions.
+
+The master blueprint provides candidate knowledge objects and topic boundaries but does not include reviewed node main text, experimental conditions, or original evidence. Brain regions, functions, or signal associations awaiting verification are not presented below as established scientific conclusions.
 
 ## Topic Scope and Reading Objectives
 
@@ -36,7 +36,7 @@ Each section is organized as "task conditions → relevant functional organizati
 
 This section organizes shared background around neural coding, population coding, and task-related neural activity. Reviewed nodes are needed to explain how representations are defined in specific experimental tasks, how evidence is obtained, and how observed associations are distinguished from mechanistic explanations.
 
-The intended dependencies are C-030 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Neural Coding|Neural Coding]] and C-031 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Neural Population Coding|Neural Population Coding]]. Detailed signal-generation mechanisms are handled by R-02 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Generation of Neural Electrical Activity and Multi-Scale Recording|Generation of Neural Electrical Activity and Multi-Scale Recording]].
+The intended dependencies are C-030 Neural Coding and C-031 Neural Population Coding. Detailed signal-generation mechanisms are handled by R-02 Generation of Neural Electrical Activity and Multi-Scale Recording.
 
 ### 2. Neural Representations of Movement Tasks
 
@@ -83,8 +83,8 @@ The following are candidate knowledge dependencies in the master blueprint, not 
 | F/G01 Recording Scales of Neural Electrical Activity | Recording objects and observation scales used in task-related research |
 | F/G03 Event-Related and Evoked Signals | Event-related potentials; visual, auditory, and somatosensory evoked signals; movement-related signals |
 
-Further reading directions: R-02 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Generation of Neural Electrical Activity and Multi-Scale Recording|Generation of Neural Electrical Activity and Multi-Scale Recording]]; R-04 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Cognitive States, Learning and Plasticity in BCIs|Cognitive States, Learning and Plasticity in BCIs]]; R-08 S1 Systematic Reviews of Neural Signals and Neural Foundations; R-23 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Handwriting, Speech and Voice Neuroprostheses|Handwriting, Speech and Voice Neuroprostheses]]; R-27 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Sensory Feedback and Sensory Neuroprostheses|Sensory Feedback and Sensory Neuroprostheses]]. Formal links will be established after file confirmation and review status are checked.
+Further reading directions: R-02 Generation of Neural Electrical Activity and Multi-Scale Recording; R-04 Cognitive States, Learning and Plasticity in BCIs; R-08 S1 Systematic Reviews of Neural Signals and Neural Foundations; R-23 Handwriting, Speech and Voice Neuroprostheses; R-27 Sensory Feedback and Sensory Neuroprostheses. Formal links will be established after file confirmation and review status are checked.
 
-## 关键文献与资料
+## References
 
 Editorial basis for this draft: R-03 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1. No verifiable scientific sources have been obtained, so no scientific citations or reference table are generated for now.

@@ -1,15 +1,13 @@
 ---
 publish: true
-type: hardware
+aliases:
+  - Rehabilitation exoskeleton
+  - Robotic rehabilitation exoskeleton
+  - Wearable rehabilitation robot
+  - 康复机器人外骨骼
 title: Rehabilitation Exoskeleton Actuation Devices
 description: Wearable mechanical actuation hardware for motor rehabilitation, covering rigid and soft exoskeletons, human mechanical interfaces, assistive control, multi-layer performance validation, and closed-loop BCI applications.
-aliases:
-- Rehabilitation exoskeleton
-- Robotic rehabilitation exoskeleton
-- Wearable rehabilitation robot
-- 康复机器人外骨骼
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-19T06:26:15.281Z
 ---
 
 # Rehabilitation Exoskeleton Actuation Devices
@@ -286,15 +284,15 @@ IEC 80601-2-78:2019 and its 2024 amendment concern basic safety and essential pe
 
 FDA K200574 is a US substantial equivalence record for a specific historical version, not permission for a BCI combined system, nor equivalent to permission in other countries, all current indications, or suitability for every patient. This article does not provide individualized training or advice on self-using medical exoskeletons.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Cha et al., 2025, Ann. Rehabil. Med.) | Jun Min Cha, Juntaek Hong, Jehyun Yoo, Dong-Wook Rha. Wearable Robots for Rehabilitation and Assistance of Gait: A Narrative Review | Annals of Rehabilitation Medicine 49(4), 187–195 | [DOI](https://doi.org/10.5535/arm.250093) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12411867/) | Narrative review; abstract and body snippets | Rigid and soft devices, rehabilitation and assistance uses, translation limits; not systematic efficacy evaluation. |
 | (Shahid et al., 2018, Biomimetics) | Talha Shahid, Darwin Gouwanda, Surya G. Nurzaman, Alpha A. Gopalai. Moving toward Soft Robotics: A Decade Review of the Design of Hand Exoskeletons | Biomimetics 3(3), 17 | [DOI](https://doi.org/10.3390/biomimetics3030017) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6352684/) | Technical review; abstract and actuation section | 45 hand exoskeleton designs, pneumatic and cable transmission; not model specifications. |
 | (Awad et al., 2017, Sci. Transl. Med.) | Louis N. Awad et al. A soft robotic exosuit improves walking in patients after stroke | Science Translational Medicine 9(400), eaai9084 | [DOI](https://doi.org/10.1126/scitranslmed.aai9084) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/28747517/) | Original human study; abstract | Mechanical coupling and immediate biomechanical results; does not prove long-term recovery. |
 | (Awad et al., 2020, IEEE Open J. Eng. Med. Biol.) | Louis N. Awad, Pawel Kudzia, Dheepak Arumukhom Revi, Terry D. Ellis, Conor J. Walsh. Walking faster and farther with a soft robotic exosuit: Implications for post-stroke gait assistance and rehabilitation | IEEE Open Journal of Engineering in Medicine and Biology 1, 108–115 | [DOI](https://doi.org/10.1109/OJEMB.2020.2984429) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/33748765/) | Human prototype study; abstract | Portable prototype mass, speed, distance, statistical details pending full-text review. |
-| (Frolov et al., 2017, Front. Neurosci.) | Alexander A. Frolov et al. Post-stroke Rehabilitation Training with a Motor-Imagery-Based [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]]-Controlled Hand Exoskeleton: A Randomized Controlled Multicenter Trial | Frontiers in Neuroscience 11, 400 | [DOI](https://doi.org/10.3389/fnins.2017.00400) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5517482/) | Multicenter randomized controlled human study; abstract and training procedure body | Pneumatic hand exoskeleton, online feedback, clinical subscore results; within-group change does not replace between-group comparison. |
+| (Frolov et al., 2017, Front. Neurosci.) | Alexander A. Frolov et al. Post-stroke Rehabilitation Training with a Motor-Imagery-Based Brain-Computer Interface (BCI)-Controlled Hand Exoskeleton: A Randomized Controlled Multicenter Trial | Frontiers in Neuroscience 11, 400 | [DOI](https://doi.org/10.3389/fnins.2017.00400) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5517482/) | Multicenter randomized controlled human study; abstract and training procedure body | Pneumatic hand exoskeleton, online feedback, clinical subscore results; within-group change does not replace between-group comparison. |
 | (Ramos-Murguialday et al., 2013, Ann. Neurol.) | Ander Ramos-Murguialday et al. Brain-machine interface in chronic stroke rehabilitation: A controlled study | Annals of Neurology 74(1), 100–108 | [DOI](https://doi.org/10.1002/ana.23879) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/23494615/) | Randomized sham-controlled study; abstract | 32 patients, brain-controlled orthosis plus physical therapy evidence; not device-alone validation. |
 | (FDA, 2020, K200574) | U.S. FDA. 510(k) Premarket Notification K200574, EksoNR; Ekso Bionics 510(k) Summary | US regulatory record, 2020-06-19; accessed 2026-12-08 | [Database](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K200574) | Official regulatory record and submission summary search snippet | Historical device identity, structure, and decision; no complete current labeling or safety report. |
 | (IEC, 2019+AMD1:2024, IEC 80601-2-78) | IEC. Medical electrical equipment – Part 2-78: Particular requirements for basic safety and essential performance of medical robots for rehabilitation, assessment, compensation or alleviation | 2019+AMD1:2024, consolidated version 1.1; accessed 2026-12-08 | [IEC](https://webstore.iec.ch/en/publication/93014) · [ISO version record](https://www.iso.org/standard/68474.html) · [Edition 2 draft](https://www.iso.org/standard/90453.html) | Standards body public scope and version information | Scope and revision status; full text not obtained, no declaration of passing tests. |

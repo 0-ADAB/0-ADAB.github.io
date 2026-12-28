@@ -1,14 +1,12 @@
 ---
 publish: true
-type: signal
+aliases:
+  - Optical neuronal calcium activity signal
+  - calcium imaging signal
+  - calcium fluorescence signal
 title: Optical Neural Calcium Activity Signals
 description: Explains the physiological origin of calcium-indicator fluorescence, its temporal and spatial representation, conditions for inferring firing, and evidence from optical closed-loop experiments in animals.
-aliases:
-- Optical neuronal calcium activity signal
-- calcium imaging signal
-- calcium fluorescence signal
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-18T18:00:57.525Z
 ---
 
 # Optical Neural Calcium Activity Signals
@@ -140,14 +138,14 @@ The direct closed-loop evidence obtained for this node comes mainly from mouse s
 
 (Grienberger & Konnerth, 2012, Neuron; Theis et al., 2016, Neuron; Clancy et al., 2014, Nat Neurosci)
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | Grienberger & Konnerth, 2012, Neuron | Grienberger & Konnerth (2012). Imaging Calcium in Neurons. | Neuron 73:862–885 | https://doi.org/10.1016/j.neuron.2012.02.011 | Review | Calcium physiology, probes, and imaging fundamentals; published abstract and open-access main-text entry; the equations are simplified models. |
 | Chen et al., 2013, Nature | Chen et al. (2013). Ultrasensitive fluorescent proteins for imaging neuronal activity. | Nature 499:295–300 | https://doi.org/10.1038/nature12354 | Original research | GCaMP6, somata/dendritic spines, and simultaneous cell-attached recordings; abstract and relevant paragraphs of the PMC main text. |
 | Zhang et al., 2023, Nature | Zhang et al. (2023). Fast and sensitive GCaMP calcium indicators for imaging neural populations. | Nature 615:884–891 | https://doi.org/10.1038/s41586-023-05828-9 | Original research | jGCaMP8 response speed and differences among variants; relevant excerpts from the published main text. |
-| Pnevmatikakis et al., 2016, Neuron | Pnevmatikakis et al. (2016). Simultaneous Denoising, Deconvolution, and Demixing of [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Calcium Imaging\|Calcium Imaging]] Data. | Neuron 89:285–299 | https://doi.org/10.1016/j.neuron.2015.11.037 | Methodological research | Spatial separation and dynamic models; relevant content of the open-access main text. |
-| Theis et al., 2016, Neuron | Theis et al. (2016). Benchmarking Spike Rate Inference in Population [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Calcium Imaging\|Calcium Imaging]]. | Neuron 90:471–482 | https://doi.org/10.1016/j.neuron.2016.04.014 | Benchmark study | Paired real recordings and limits of firing inference; abstract and relevant content of the open-access main text. |
+| Pnevmatikakis et al., 2016, Neuron | Pnevmatikakis et al. (2016). Simultaneous Denoising, Deconvolution, and Demixing of Calcium Imaging Data. | Neuron 89:285–299 | https://doi.org/10.1016/j.neuron.2015.11.037 | Methodological research | Spatial separation and dynamic models; relevant content of the open-access main text. |
+| Theis et al., 2016, Neuron | Theis et al. (2016). Benchmarking Spike Rate Inference in Population Calcium Imaging. | Neuron 90:471–482 | https://doi.org/10.1016/j.neuron.2016.04.014 | Benchmark study | Paired real recordings and limits of firing inference; abstract and relevant content of the open-access main text. |
 | Clancy et al., 2014, Nat Neurosci | Clancy et al. (2014). Volitional modulation of optically recorded calcium signals during neuroprosthetic learning. | Nat Neurosci 17:807–809 | https://doi.org/10.1038/nn.3712 | Original research | Optical closed-loop auditory cursor in mice; journal abstract and excerpts from the PMC main text. |
 | Hira et al., 2014, Nat Commun | Hira et al. (2014). Reward-timing-dependent bidirectional modulation of cortical microcircuits during optical single-neuron operant conditioning. | Nat Commun 5:5551 | https://doi.org/10.1038/ncomms6551 | Original research | Single-target-neuron conditioning; journal main-text abstract and relevant excerpts. |

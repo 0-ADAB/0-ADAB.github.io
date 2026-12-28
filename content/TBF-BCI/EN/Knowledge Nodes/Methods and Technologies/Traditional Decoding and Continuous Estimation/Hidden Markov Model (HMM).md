@@ -1,13 +1,11 @@
 ---
 publish: true
-type: method
-title: "Hidden Markov Model (HMM)"
-description: "A method that describes neural time series through Markov transitions among discrete hidden states and state-conditional observation distributions, enabling state-probability estimation, sequence decoding, and discrete control in brain–computer interfaces."
 aliases:
   - Hidden Markov model
   - HMM
-review_status: needs_review
-agent: GPT-6.2
+title: Hidden Markov Model (HMM)
+description: A method that describes neural time series through Markov transitions among discrete hidden states and state-conditional observation distributions, enabling state-probability estimation, sequence decoding, and discrete control in brain–computer interfaces.
+created: 2026-12-18T18:05:12.972Z
 ---
 
 # Hidden Markov Model (HMM)
@@ -680,14 +678,14 @@ For the following topics, related node texts have been provided, but the formal 
 - Linear regression and Wiener filtering: direct continuous prediction with a finite history window.
 - Template matching and minimum-distance classification: discrete class discrimination.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| Cited in text | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Paninski, 2007, Columbia HMM Notes) | Paninski L. 2007. Statistical analysis of neural data: Hidden Markov models and applications to multi-state neural models | Columbia University, May 21, 2007, §§1–1.5, 2 | [Course notes](https://sites.stat.columbia.edu/liam/teaching/neurostat-spr07/hmm-notes.pdf) | University course notes | Verified the model definitions, conditional dependencies, Poisson model, and algorithm sections in the extractable PDF text; screenshot access failed, so page-by-page visual verification was not completed |
 | (Fraser, 2008, SIAM, ch. 2) | Fraser AM. 2008. Hidden Markov Models and Dynamical Systems, Chapter 2: Basic Algorithms | SIAM, pp. 19–46 | [Chapter DOI](https://doi.org/10.1137/1.9780898717747.ch2) | Specialized academic book | Verified the chapter abstract, which supports the three classic problems and the forward, Viterbi, and Baum–Welch algorithms; detailed formulas are mainly based on the lecture notes and standard algebraic derivations |
 | (Kemere et al., 2008, J Neurophysiol) | Kemere C, Santhanam G, Yu BM, Afshar A, Ryu SI, Meng TH, Shenoy KV. 2008. Detecting Neural-State Transitions Using Hidden Markov Models for Motor Cortical Prostheses | J Neurophysiol, 100(4), 2441–2452 | [DOI](https://doi.org/10.1152/jn.00924.2007); [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2576226/) | Original methods study | Verified the abstract, searchable full text, and Fig. 2 caption; complete experimental parameters and results were not verified item by item |
-| (Kao et al., 2017, IEEE TBME) | Kao JC, Nuyujukian P, Ryu SI, Shenoy KV. 2017. A High-Performance [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Neural Prosthesis\|Neural Prosthesis]] Incorporating Discrete State Selection With Hidden Markov Models | IEEE Trans Biomed Eng, 64(4), 935–945 | [DOI](https://doi.org/10.1109/TBME.2016.2582691); [PubMed](https://pubmed.ncbi.nlm.nih.gov/27337709/) | Original closed-loop study | Verified the abstract and publication information; supports closed-loop discrete selection in non-human primates and the reported bit rates; full text not obtained |
+| (Kao et al., 2017, IEEE TBME) | Kao JC, Nuyujukian P, Ryu SI, Shenoy KV. 2017. A High-Performance Neural Prosthesis Incorporating Discrete State Selection With Hidden Markov Models | IEEE Trans Biomed Eng, 64(4), 935–945 | [DOI](https://doi.org/10.1109/TBME.2016.2582691); [PubMed](https://pubmed.ncbi.nlm.nih.gov/27337709/) | Original closed-loop study | Verified the abstract and publication information; supports closed-loop discrete selection in non-human primates and the reported bit rates; full text not obtained |
 | (Speier et al., 2014, IEEE TNSRE) | Speier W, Arnold C, Lu J, Deshpande A, Pouratian N. 2014. Integrating language information with a hidden Markov model to improve communication rate in the P300 speller | IEEE Trans Neural Syst Rehabil Eng, 22(3), 678–684 | [DOI](https://doi.org/10.1109/TNSRE.2014.2300091); [UCLA archive](https://escholarship.org/uc/item/1gb7953c) | Original BCI study | Verified the institutional-repository abstract and PubMed publication information; supports the offline and online pilot results; full-text details were not verified |
 | (Obermaier et al., 1999, Biomed Tech) | Obermaier B, Guger C, Pfurtscheller G. 1999. Hidden Markov models used for the offline classification of EEG data | Biomed Tech (Berl), 44(6), 158–162 | [DOI](https://doi.org/10.1515/bmte.1999.44.6.158); [PubMed](https://pubmed.ncbi.nlm.nih.gov/10427911/) | Original methods study | Verified the abstract; supports Hjorth parameters and offline classification of left- and right-hand motor imagery |
 | (Obermaier et al., 2001, Pattern Recognit Lett) | Obermaier B, Guger C, Neuper C, Pfurtscheller G. 2001. Hidden Markov models for online classification of single trial EEG data | Pattern Recognit Lett, 22(12), 1299–1309 | [DOI](https://doi.org/10.1016/S0167-8655\(01\)00075-7) | Original online study | Verified the publisher abstract and publication information; specific classification accuracies and model parameters were not verified |

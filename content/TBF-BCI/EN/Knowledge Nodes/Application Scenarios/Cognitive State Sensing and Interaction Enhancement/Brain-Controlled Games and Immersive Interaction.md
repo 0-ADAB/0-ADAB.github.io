@@ -1,11 +1,8 @@
 ---
 publish: true
-type: application
-title: "Brain-Controlled Games and Immersive Interaction"
-description: "Game and immersive brain-interface applications under the theme of cognitive state sensing and interaction enhancement, organizing brain-signal-driven game control, hybrid interaction, state adaptation, and virtual-reality feedback, with emphasis on evidence about online task performance, player experience, accessibility, and safety."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: Brain-Controlled Games and Immersive Interaction
+description: Game and immersive brain-interface applications under the theme of cognitive state sensing and interaction enhancement, organizing brain-signal-driven game control, hybrid interaction, state adaptation, and virtual-reality feedback, with emphasis on evidence about online task performance, player experience, accessibility, and safety.
+created: 2026-12-19T06:26:15.623Z
 ---
 
 # Brain-Controlled Games and Immersive Interaction
@@ -210,9 +207,9 @@ Players should be able to know whether brain signals are collected, whether they
 
 For competitive games, it is necessary to clarify what capabilities the brain interface, other inputs, and game-autonomous assistance respectively provide, avoiding treating classification errors as player skill or imposing penalties through opaque neural-state inference. The above are application-governance and design requirements, not factual reports of privacy violations or unfair incidents in specific products.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Lalor et al., 2005, EURASIP J Adv Signal Process) | Lalor EC, et al. (2005). Steady-State VEP-Based Brain-Computer Interface Control in an Immersive 3D Gaming Environment. | EURASIP Journal on Advances in Signal Processing, 2005, 706906. | [10.1155/ASP.2005.3156](https://doi.org/10.1155/ASP.2005.3156) | Online human game experiment | Journal abstract and bibliography verified; distinguishes successful game rounds from real-time accuracy. |
 | (Zander & Kothe, 2011, J Neural Eng) | Zander TO & Kothe C (2011). Towards passive brain–computer interfaces: applying brain–computer interface technology to human–machine systems in general. | Journal of Neural Engineering, 8(2), 025005. | [10.1088/1741-2560/8/2/025005](https://doi.org/10.1088/1741-2560/8/2/025005) | Conceptual and methodological review | Journal and PubMed abstracts verified; supports the passive-BCI concept, not game-experience evidence. |
@@ -222,7 +219,7 @@ For competitive games, it is necessary to clarify what capabilities the brain in
 | (Ewing et al., 2016, Front Hum Neurosci) | Ewing KC, Fairclough SH & Gilleade K (2016). Evaluation of an Adaptive Game that Uses EEG Measures Validated during the Design Process as Inputs to a Biocybernetic Loop. | Frontiers in Human Neuroscience, 10, 223. | [10.3389/fnhum.2016.00223](https://doi.org/10.3389/fnhum.2016.00223) | Indicator validation and online adaptive-game controlled experiment | Journal full text Study One, Development, Study Two, Tables 5–6, and Discussion verified; negative experience results and control limitations retained. |
 | (Leite et al., 2018, Comput Intell Neurosci) | Leite HMA, et al. (2018). Analysis of User Interaction with a Brain-Computer Interface Based on Steady-State Visually Evoked Potentials: Case Study of a Game. | Computational Intelligence and Neuroscience, 2018, 4920132. | [10.1155/2018/4920132](https://doi.org/10.1155/2018/4920132) | Human game and user-experience experiment | PMC full-text abstract, methods, and interaction-experience results verified; scale direction and acoustic-feedback results retained. |
 | (Juliano et al., 2020, Sensors) | Juliano JM, et al. (2020). Embodiment Is Related to Better Performance on a Brain–Computer Interface in Immersive Virtual Reality: A Pilot Study. | Sensors, 20(4), 1204. | [10.3390/s20041204](https://doi.org/10.3390/s20041204) | Display-condition comparison pilot study in healthy participants | PubMed, journal abstract, and PMC searchable Discussion verified; does not support general headset superiority or rehabilitation efficacy. |
-| (Saredakis et al., 2020, Front Hum Neurosci) | Saredakis D, et al. (2020). Factors Associated With Virtual Reality Sickness in Head-Mounted Displays: A [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Systematic Review\|Systematic Review]] and [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Meta-Analysis\|Meta-Analysis]]. | Frontiers in Human Neuroscience, 14, 96. | [10.3389/fnhum.2020.00096](https://doi.org/10.3389/fnhum.2020.00096) | Systematic review and meta-analysis | PubMed abstract verified; general VR safety evidence, not BCI-specific risk estimates. |
+| (Saredakis et al., 2020, Front Hum Neurosci) | Saredakis D, et al. (2020). Factors Associated With Virtual Reality Sickness in Head-Mounted Displays: A Systematic Review and Meta-Analysis. | Frontiers in Human Neuroscience, 14, 96. | [10.3389/fnhum.2020.00096](https://doi.org/10.3389/fnhum.2020.00096) | Systematic review and meta-analysis | PubMed abstract verified; general VR safety evidence, not BCI-specific risk estimates. |
 | (Fisher et al., 2022, Epilepsia) | Fisher RS, et al. (2022). Visually sensitive seizures: An updated review by the Epilepsy Foundation. | Epilepsia; published 2022. | [PubMed PMID 35132632](https://pubmed.ncbi.nlm.nih.gov/35132632/) | Expert review | PubMed abstract verified; supports visual-stimulation-related risk, does not provide unified safe-stimulation parameters. |
 | (Arpaia et al., 2025, J Neural Eng) | Arpaia P, Esposito A, Galasso E, Galdieri F & Natalizio A (2025). A wearable brain-computer interface to play an endless runner game by self-paced motor imagery. | Journal of Neural Engineering, 22(2); 2025-03-26. | [10.1088/1741-2552/adc205](https://doi.org/10.1088/1741-2552/adc205); [open data](https://doi.org/10.5281/zenodo.14850421) | Human self-paced game experiment | PubMed abstract and dataset identifier verified; distinguishes classification metrics from game performance, data not independently reviewed. |
 | (Esteves & Vourvopoulos, 2026, Front Syst Neurosci) | Esteves D & Vourvopoulos A (2026). EEG biomarkers of the sense of embodiment: methodological gaps and evidence-based recommendations from a systematic review. | Frontiers in Systems Neuroscience, 20, 1756407; 2026-03-20. | [10.3389/fnsys.2026.1756407](https://doi.org/10.3389/fnsys.2026.1756407) | Systematic review | PubMed abstract verified; search covered 2010 to June 2025; cannot establish a universal embodiment indicator. |

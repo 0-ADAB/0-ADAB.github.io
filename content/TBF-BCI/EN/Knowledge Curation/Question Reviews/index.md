@@ -41,7 +41,7 @@ This page is a group overview and internal reading index—not a new curation ar
 
 ## Content Index of the Group
 
-The following reading questions directly inherit the editorial questions of the master blueprint; links point only to the same-name structural review drafts readable in this run and do not mean reviewed or publishable. Objects not yet built or not re-readable in this run retain their original names, with no fabricated bidirectional links.
+The following reading questions directly inherit the editorial questions of the master blueprint. Objects not yet built or not re-readable in this run retain their original names, with no fabricated bidirectional links.
 
 ### 1. Sources of Neural Information and Decodability
 
@@ -103,16 +103,16 @@ These paths serve different reading needs; numbers correspond to the index above
 
 ## Relation to Other Curation Groups
 
-- [[TBF-BCI/EN/Knowledge Curation/Technology Comparisons/index|Technology Comparisons]]: compares technologies around common questions, unified definitions, and applicable conditions.
-- [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/index|Topical Reviews]]: provides coherent explanations of scientific foundations, system workflows, technologies, and applications.
+- [[TBF-BCI/EN/Knowledge Curation/Technology Comparisons/Index|Technology Comparisons]]: compares technologies around common questions, unified definitions, and applicable conditions.
+- [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Index|Topical Reviews]]: provides coherent explanations of scientific foundations, system workflows, technologies, and applications.
 
 For example, when discussing long-term implant signal degradation, one may first read R-17 and R-34 to understand interfaces and engineering validation, then consult the comparison scope of D-04 and D-17, and finally turn to P-03 and P-04 to synthesize actual failure and generalization evidence. This is not a presupposed judgment about the cause of failure.
 
 ## Build Status and Maintenance Notes
 
-As of this index compilation (2026-12-09), the master blueprint lists 12 candidate topics; according to earlier generation records, 1 structural review draft exists, of which 0 are readable in the current environment and 1 was generated previously but cannot be re-read in this run, with 11 pending. Formal scientific review status has not been verified. The above is an internal build snapshot, not real-time statistics or a formal completion metric.
+As of this index compilation (2026-12-09), the master blueprint lists 12 candidate topics; formal scientific review status has not been verified. The above is an internal build snapshot, not real-time statistics or a formal completion metric.
 
-Maintenance should follow actual files and review records: update corresponding titles and links after node creation or renaming; update status only after a draft passes review; feed knowledge and evidence gaps back to Foundation; formal navigation should connect content that has reading value and passed review. File existence, index coverage, or draft completion must not be equated with scientific acceptance.
+Maintenance should follow actual files and review records: update corresponding titles and links after node creation or renaming; feed knowledge and evidence gaps back to Foundation; formal navigation should connect to content that has reading value and passed review.
 
 This page is recommended for `02_知识策展/03_问题综述/`. The existing index name recorded in the blueprint is `Index`; if that file already exists in the actual repository, first check its content and references, then integrate or rename it to this page to avoid maintaining two synonymous indexes. The old index was neither read nor modified in this run.
 

@@ -1,16 +1,14 @@
 ---
 publish: true
-type: method
+aliases:
+  - Implantable device packaging
+  - Hermeticity testing
+  - Hermetic sealing
+  - Implant encapsulation
+  - Implant packaging reliability
 title: Implantable Device Packaging and Hermeticity Testing
 description: For the housings, sealed seams, feedthroughs, and thin-film encapsulation of chronically implanted neural interfaces, this method evaluates the mechanisms by which gases and moisture enter, leak rates, internal humidity, electrical reliability, and the uncertainty of lifetime extrapolation.
-aliases:
-- Implantable device packaging
-- Hermeticity testing
-- Hermetic sealing
-- Implant encapsulation
-- Implant packaging reliability
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-18T18:20:58.483Z
 ---
 
 # Implantable Device Packaging and Hermeticity Testing
@@ -232,7 +230,7 @@ For example, if $n$ independent samples under identical conditions show no failu
 
 Packaging reliability directly affects the number of channels available long term, neural recording quality, stimulation output, power supply, and telemetry. Miniaturization of high-channel-count BCIs increases design pressure on feedthroughs, thin films, and connections, while smaller cavities may make it difficult for conventional hermeticity testing to adequately support long-lifetime claims. In vivo tissue reaction, degradation of exposed electrodes, and internal package failure may coexist, and evidence for each must be obtained independently.
 
-HIL can verify system behavior when package failure causes signal or communication anomalies, but it cannot measure true permeation or material lifetime. [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Biocompatibility|Biocompatibility]] evaluation addresses biological risk between device and tissue, whereas hermeticity addresses package physics and electronic protection; together they support the argument for chronic implantation, and neither can replace the other.
+HIL can verify system behavior when package failure causes signal or communication anomalies, but it cannot measure true permeation or material lifetime. Biocompatibility evaluation addresses biological risk between device and tissue, whereas hermeticity addresses package physics and electronic protection; together they support the argument for chronic implantation, and neither can replace the other.
 
 ## Representative Studies and Reproduction Information
 
@@ -276,18 +274,18 @@ To be supplemented: target device structure and expected lifetime, full text of 
 
 ## Related Nodes
 
-[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Biocompatibility|Biocompatibility]] evaluation methods; electrical stimulation safety testing; electromagnetic compatibility and electrical safety testing; fault detection and degradation control; hardware-in-the-loop testing. Plain-text associations retained for now.
+Biocompatibility evaluation methods; electrical stimulation safety testing; electromagnetic compatibility and electrical safety testing; fault detection and degradation control; hardware-in-the-loop testing. Plain-text associations retained for now.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Vanhoestenberghe & Donaldson, 2011, Artif Organs)|Vanhoestenberghe A, Donaldson N. The limits of hermeticity test methods for micropackages|2011|<https://doi.org/10.1111/j.1525-1594.2011.01222.x>|Methodological review|Publisher abstract; detection sensitivity limits for micro-cavities, full text not verified |
-| (Vanhoestenberghe & Donaldson, 2013, J Neural Eng)|Vanhoestenberghe A, Donaldson N. Corrosion of silicon integrated circuits and lifetime predictions in implantable electronic devices|10:031002|<https://doi.org/10.1088/1741-2560/10/3/031002>|[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability\|Reliability]] review|PubMed <https://pubmed.ncbi.nlm.nih.gov/23685410/> abstract; corrosion, lifetime, and detection capability, not recomputed |
+| (Vanhoestenberghe & Donaldson, 2013, J Neural Eng)|Vanhoestenberghe A, Donaldson N. Corrosion of silicon integrated circuits and lifetime predictions in implantable electronic devices|10:031002|<https://doi.org/10.1088/1741-2560/10/3/031002>|Reliability review|PubMed <https://pubmed.ncbi.nlm.nih.gov/23685410/> abstract; corrosion, lifetime, and detection capability, not recomputed |
 | (Han, 2012, Sensors)|Han B. Measurements of True Leak Rates of MEMS Packages|12:3082–3104|<https://doi.org/10.3390/s120303082>|Methodological review|Publisher/PMC abstract and searchable Fig. 2 content; differences between metal and polymer sealing |
 | (Lee et al., 2021, Biomed Eng Lett)|Lee DH, Kim CH, Youn J, Jeong J. Evaluation methods for long-term reliability of polymer-based implantable biomedical devices|2021|<https://pmc.ncbi.nlm.nih.gov/articles/PMC8155150/>|Implant reliability review|Abstract and searchable full text; limitations of small cavities, polymers, and helium adsorption |
 | (Jiang et al., 2021, Front Neurosci)|Jiang D et al. A Versatile Hermetically Sealed Microelectronic Implant for Peripheral Nerve Stimulation Applications|15:681021|<https://doi.org/10.3389/fnins.2021.681021>|Original engineering study of an implant stimulator|Full-text Results/Discussion; 15-day acceleration and conditional lifetime model, nonclinical |
 | (ISO, 14708-1:2014)|ISO. Implants for surgery — Active implantable medical devices — Part 1: General requirements for safety, marking and for information to be provided by the manufacturer|2014|<https://www.iso.org/standard/52804.html>|International standard|Official catalog and scope, complete clauses not obtained |
 | (ISO, 14708-3:2017)|ISO. Implants for surgery — Active implantable medical devices — Part 3: Implantable neurostimulators|2017|<https://www.iso.org/standard/60539.html>|International specific standard|Official catalog and the aforementioned FDA guidance scope; full text not obtained |
-| (FDA, 2021, Implanted BCI Guidance)|FDA. Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation — Non-clinical Testing and Clinical Considerations|2021-05|<https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing>|Regulatory guidance|Official release page and searchable hermeticity and environmental testing text; PDF not verified page by page |
+| (FDA, 2021, Implanted BCI Guidance)|FDA. Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation — Non-clinical Testing and Clinical Considerations|2021-05|<https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing>|Regulatory guidance|Official release page and searchable hermeticity and environmental testing text; PDF not verified page by page |
 | (DLA, MIL-STD-883)|US Defense Logistics Agency. MIL-STD-883, Test Method Standard, Microcircuits|Official catalog, searched 2026-12-08|<https://quicksearch.dla.mil/qsDocDetails.aspx?ident_number=283310>|Military microelectronics test standard|Official catalog; historical Method 1014 cited in the Jiang study, current full text and clauses pending verification |

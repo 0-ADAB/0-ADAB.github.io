@@ -2,7 +2,7 @@
 publish: true
 type: topic_review
 title: "Closed-Loop Brain-Environment Systems and Real-Time System Integration"
-description: "Provides a systematic explanation organized around BCI signals, acquisition, processing, decoding, execution, feedback, and evaluation; currently a structural review draft awaiting foundational knowledge and evidence."
+description: "Provides a systematic explanation organized around BCI signals, acquisition, processing, decoding, execution, feedback, and evaluation"
 aliases: []
 review_status: draft
 agent: GPT-6.2
@@ -12,7 +12,6 @@ agent: GPT-6.2
 
 > **Topic introduction:** Taking the system as a whole, this topic organizes the components, information-processing workflow, interactive execution, and feedback of brain–computer interfaces (BCIs), helping readers understand the questions each part must explain and the boundaries of system integration.
 >
-> [!warning] Draft status
 > The current inputs are the BCI construction master blueprint, the three-stage knowledge organization principles, and curation norms; they do not include Foundation node main text, human review records, or original scientific evidence. The topic scope and explanatory structure below have been completed; this cannot yet be published as a professionally reviewed scientific review.
 
 ## Topic Scope and Reading Objectives
@@ -96,7 +95,7 @@ The following are candidate foundational dependency ranges specified by R-15 of 
 
 Related extended ranges include the S1–S7 system-workflow topics and the SX system-integration navigation topic. Actual node filenames and review status have not been confirmed, so plain-text identifiers are used and no formal Obsidian bidirectional links are established.
 
-## 关键文献与资料
+## References
 
 No original literature, standards, or technical documents supporting professional scientific statements were obtained in this round, so no scientific reference table is listed for now.
 

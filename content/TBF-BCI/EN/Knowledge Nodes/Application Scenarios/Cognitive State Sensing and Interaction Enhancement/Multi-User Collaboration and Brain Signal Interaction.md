@@ -1,11 +1,8 @@
 ---
 publish: true
-type: application
-title: "Multi-User Collaboration and Brain Signal Interaction"
-description: "Multi-user brain-interface applications under the theme of cognitive state sensing and interaction enhancement, organizing evidence on multi-brain information fusion, collaborative control, inter-brain state sensing and neurofeedback, and brain-to-brain information transfer, along with their practical application boundaries."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: Multi-User Collaboration and Brain Signal Interaction
+description: Multi-user brain-interface applications under the theme of cognitive state sensing and interaction enhancement, organizing evidence on multi-brain information fusion, collaborative control, inter-brain state sensing and neurofeedback, and brain-to-brain information transfer, along with their practical application boundaries.
+created: 2026-12-19T06:26:15.613Z
 ---
 
 # Multi-User Collaboration and Brain Signal Interaction
@@ -74,7 +71,7 @@ Hakim et al. reviewed methods from 2000–2022, identifying 215 studies computin
 | Information level | Interpretation conditions to preserve |
 | --- | --- |
 | Raw observation | EEG is an observation related to electrical activity; fNIRS and the like reflect hemodynamic-related changes. Different participants must have time-aligned recordings. |
-| Inter-brain features | [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Coherence\|Coherence]], phase relationships, or other cross-individual statistics, depending on the specific method, time window, frequency band, and region selection. |
+| Inter-brain features | Coherence, phase relationships, or other cross-individual statistics, depending on the specific method, time window, frequency band, and region selection. |
 | Group-state inference | Shared attention, engagement, or cooperative state are interpretations built on task labels and behavioral data, not the direct meaning of a synchrony metric. |
 | Feedback and functional outcomes | Once a metric is used in interaction, task performance, social experience, or other predefined goals must still be evaluated independently. |
 
@@ -207,18 +204,18 @@ Brain-signal weights, inter-brain synchrony scores, and state inferences derived
 
 The above are data-governance and design requirements for this application, not evidence that a specific system has been observed violating privacy, causing discrimination, or manipulating thoughts.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
-| (Valeriani et al., 2017, Sci Rep) | Valeriani D, Cinel C & Poli R (2017). Group Augmentation in Realistic Visual-Search Decisions via a [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Hybrid Brain-Computer Interface\|Hybrid Brain-Computer Interface]]. | Scientific Reports, 7, 7772. | [10.1038/s41598-017-08265-7](https://doi.org/10.1038/s41598-017-08265-7) | Human visual-search experiment | Journal abstract, PMC searchable Methods, Group Decisions, Discussion verified; confirms the distinction between offline assembly and actual two-person communication. |
+| (Valeriani et al., 2017, Sci Rep) | Valeriani D, Cinel C & Poli R (2017). Group Augmentation in Realistic Visual-Search Decisions via a Hybrid Brain-Computer Interface. | Scientific Reports, 7, 7772. | [10.1038/s41598-017-08265-7](https://doi.org/10.1038/s41598-017-08265-7) | Human visual-search experiment | Journal abstract, PMC searchable Methods, Group Decisions, Discussion verified; confirms the distinction between offline assembly and actual two-person communication. |
 | (Dikker et al., 2017, Curr Biol) | Dikker S, et al. (2017). Brain-to-Brain Synchrony Tracks Real-World Dynamic Group Interactions in the Classroom. | Current Biology, 27(9), 1375–1380. | [10.1016/j.cub.2017.04.002](https://doi.org/10.1016/j.cub.2017.04.002) | Natural-setting observational study | PubMed abstract and bibliography verified; does not support causal conclusions of feedback intervention or learning-outcome improvement. |
 | (Jiang et al., 2019, Sci Rep) | Jiang L, et al. (2019). BrainNet: A Multi-Person Brain-to-Brain Interface for Direct Collaboration Between Brains. | Scientific Reports, 9, 6115. | [10.1038/s41598-019-41895-7](https://doi.org/10.1038/s41598-019-41895-7) | Online multi-person brain-to-brain interface human experiment | Journal abstract, Fig. 1, Results, Methods, and visible Discussion verified; applies to this binary game and three-person groups. |
 | (Hamilton, 2021, Neuron) | Hamilton AF de C (2021). Hyperscanning: Beyond the Hype. | Neuron, 109(3), 404–407. | [10.1016/j.neuron.2020.11.008](https://doi.org/10.1016/j.neuron.2020.11.008) | Methodological perspective article | PubMed abstract verified; supports interpreting hyperscanning results with behavioral data and interaction models, not intervention evidence. |
 | (Holroyd, 2022, Trends Neurosci) | Holroyd CB (2022). Interbrain synchrony: on wavy ground. | Trends in Neurosciences, 45(5), 346–357. | [10.1016/j.tins.2022.02.002](https://doi.org/10.1016/j.tins.2022.02.002) | Theoretical and methodological review | PubMed abstract verified; supports controversies over definitions, theory, and analytical flexibility. |
 | (Hakim et al., 2023, Neuroimage) | Hakim U, et al. (2023). Quantification of inter-brain coupling: A review of current methods used in haemodynamic and electrophysiological hyperscanning studies. | NeuroImage, 120354. | [10.1016/j.neuroimage.2023.120354](https://doi.org/10.1016/j.neuroimage.2023.120354) | Methods review | Journal abstract and Highlights verified; supports heterogeneity of hyperscanning methods and metrics. |
 | (Zimmermann et al., 2024, Imaging Neurosci) | Zimmermann M, Schultz-Nielsen K, Dumas G & Konvalinka I (2024). Arbitrary methodological decisions skew inter-brain synchronization estimates in hyperscanning-EEG studies. | Imaging Neuroscience, 2. | [10.1162/imag\_a\_00350](https://doi.org/10.1162/imag_a_00350) | Method study with empirical and simulated data | PubMed abstract and PMC searchable abstract verified; supports confounds of segment length, signal-to-noise ratio, and temporal factors. |
-| (Cheng et al., 2025, Ann N Y Acad Sci) | Cheng X, et al. (2025). Promoting Social Connectedness Through Interbrain [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback\|Neurofeedback]]. | Annals of the New York Academy of Sciences, 1554(1), 267–279. | [10.1111/nyas.70135](https://doi.org/10.1111/nyas.70135) | Dyadic randomized sham-feedback controlled study | PubMed abstract and journal, PMC searchable task and grouping paragraphs verified; subjective outcomes and mediation analysis cannot confirm long-term social function. |
+| (Cheng et al., 2025, Ann N Y Acad Sci) | Cheng X, et al. (2025). Promoting Social Connectedness Through Interbrain Neurofeedback. | Annals of the New York Academy of Sciences, 1554(1), 267–279. | [10.1111/nyas.70135](https://doi.org/10.1111/nyas.70135) | Dyadic randomized sham-feedback controlled study | PubMed abstract and journal, PMC searchable task and grouping paragraphs verified; subjective outcomes and mediation analysis cannot confirm long-term social function. |
 | (Douglas et al., 2026, Front Hum Neurosci) | Douglas H, et al. (2026). Levels of shared autonomy in brain-robot interfaces: enabling multi-robot multi-human collaboration for activities of daily living. | Frontiers in Human Neuroscience, 19 (2025 volume), 1718713; published 2026-01-15. | [10.3389/fnhum.2025.1718713](https://doi.org/10.3389/fnhum.2025.1718713) | Multi-user brain-robot controlled-task experiment | Journal full-text Sections 4–6 verified; cites the actual publication year, distinguishing autonomy levels, input configurations, and healthy-subject limitations. |
 | (Francis et al., 2026, iScience) | Francis M, Markus A, Stuhr-Wulff F & Shamay-Tsoory S (2026). Shaping inter-brain plasticity: A feasibility study of enhancing inter-brain synchrony with dyadic neurofeedback. | iScience, 29(3), 114894; published online 2026-02-04. | [10.1016/j.isci.2026.114894](https://doi.org/10.1016/j.isci.2026.114894) | Dyadic neurofeedback feasibility study | PubMed abstract and journal Summary verified; only actually visible training and result information used. |
 | (Jiang et al., 2026, Biol Psychol) | Jiang L, Zou Q & Yu S (2026). EEG inter-brain synchrony in social interaction: A systematic review and meta-analysis of condition effects and outcome associations. | Biological Psychology, 210, 109367; published online 2026-08-09. | [10.1016/j.biopsycho.2026.109367](https://doi.org/10.1016/j.biopsycho.2026.109367) | Systematic review and meta-analysis | PubMed abstract verified; preserves the number of studies and statistical conventions of core analyses, not a pooled efficacy estimate for neurofeedback. |

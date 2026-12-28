@@ -1,24 +1,19 @@
 ---
 publish: true
-type: method
-title: "Rate Model"
-axis: Methods and Models
-category: "Theoretical and Computational Models"
-core: false
-description: "Using continuously varying neural activity or population-averaged firing rates in place of individual action potentials, employing differential equations to study gain, stability, attractors, and population dynamics in recurrent networks; the correspondence between their variables and physiological mechanisms must be tested independently."
 aliases:
-  - "Rate model"
-  - "Firing-rate model"
-  - "Firing rate models"
-  - "Rate-based neural network"
-  - "Neural firing rate model"
-  - "Firing rate model"
-  - "Neural rate dynamics model"
+  - Rate model
+  - Firing-rate model
+  - Firing rate models
+  - Rate-based neural network
+  - Neural firing rate model
+  - Firing rate model
+  - Neural rate dynamics model
+title: Rate Model
+description: Using continuously varying neural activity or population-averaged firing rates in place of individual action potentials, employing differential equations to study gain, stability, attractors, and population dynamics in recurrent networks; the correspondence between their variables and physiological mechanisms must be tested independently.
+created: 2026-11-29T03:51:21.403Z
 tags:
   - Type/Method
   - Layer/Observation
-review_status: needs_review
-agent: "GPT-6"
 ---
 
 # Rate Model
@@ -225,7 +220,7 @@ In this stable one-dimensional continuous system, if one mistakenly sets (h=50,\
 | A connectome can correspond to a type of dynamics | "The connectome fully determines the computation" | Vary neural time constants, cell nonlinearities, recording subsets, and perturbation conditions to test identifiability (Beiran & Litwin-Kumar, 2025, Nat Neurosci) |
 | Neural-field activity forms a stable bump | "Proves a fixed topologically localized cell system exists" | Test spatial kernels, receptive fields, neural recordings, and circuit interventions (Amari, 1977, Biol Cybern) |
 
-**[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] judgment:** Wilson–Cowan, attractor networks, random rate networks, and E/I stabilization are long-studied theoretical frameworks; results across models, brain regions, and species provide converging support, but "the same rate equation is a physiologically universal neural algorithm" remains an overly strong conclusion. Report reproducible mathematical properties, specific manipulation effects verified experimentally, and open questions about circuit mechanisms separately. (Wilson & Cowan, 1972, Biophys J; Rubin et al., 2015, Neuron; Sadeh & Clopath, 2021, Nat Rev Neurosci; Obeid & Miller, 2025, eNeuro)
+**Reproducibility judgment:** Wilson–Cowan, attractor networks, random rate networks, and E/I stabilization are long-studied theoretical frameworks; results across models, brain regions, and species provide converging support, but "the same rate equation is a physiologically universal neural algorithm" remains an overly strong conclusion. Report reproducible mathematical properties, specific manipulation effects verified experimentally, and open questions about circuit mechanisms separately. (Wilson & Cowan, 1972, Biophys J; Rubin et al., 2015, Neuron; Sadeh & Clopath, 2021, Nat Rev Neurosci; Obeid & Miller, 2025, eNeuro)
 
 ## Representative Experiments or Applications
 
@@ -280,15 +275,15 @@ In this stable one-dimensional continuous system, if one mistakenly sets (h=50,\
 
 ## Related Nodes
 
-- **Related topics already drafted in earlier rounds:** Divisive normalization model, Hebbian learning, reinforcement learning models, Bayesian perceptual models, drift-diffusion models, and the central executive network. These focus respectively on "gain," "weight updating," "value learning," "probabilistic inference," "decision timing," and "brain-network scale."
+- These focus respectively on "gain," "weight updating," "value learning," "probabilistic inference," "decision timing," and "brain-network scale."
 - **Suggested to verify/build separately:** Wilson–Cowan model, neural mass models, neural field models, mean-field approximations, excitation–inhibition balance, inhibition-stabilized networks (ISN), stabilized supralinear networks (SSN), spiking neural networks, attractor networks, continuous attractors, rate RNNs, low-rank RNNs, chaotic neural networks, working memory, neural population dynamics, model identifiability, and neural-recording observation models.
 - **Possible hierarchy:** Treat "rate model" as an upper-level computational method; treat "Wilson–Cowan," "continuous attractor," "neural mass model," and "stabilized supralinear network" as specialized topics; do not mistake application cases for strict synonyms of the model.
 
-## 关键文献与资料
+## References
 
 > **Bibliographic arrangement:** The main text uses the author–year–journal format `(author et al., year, journal abbreviation)`; two authors retain both surnames. Sources are sorted by formal publication year and cover original theory, mathematical analysis, model–experiment comparisons, neural perturbations, methodological counterexamples, and recent research. **This is a representative bibliography for manual item-by-item verification, not a preregistered systematic review or quantitative meta-analysis.** For papers published online in 2026 whose final volume/pages are not yet confirmed, no speculative numbers are given.
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors, year, and full paper title | Journal and volume/pages | DOI/permanent link | Nature of source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Wilson & Cowan, 1972, Biophys J) | Hugh R. Wilson; Jack D. Cowan (1972). _Excitatory and inhibitory interactions in localized populations of model neurons_ | Biophys J 12(1):1–24 | [10.1016/S0006-3495(72)86068-5](https://doi.org/10.1016/S0006-3495\(72\)86068-5) | Foundational mathematical model | Coupled nonlinear differential equations for E/I populations can produce multistability and oscillations; not a direct circuit identification of each cortical cell class. |
 | (Wilson & Cowan, 1973, Kybernetik) | Hugh R. Wilson; Jack D. Cowan (1973). _A mathematical theory of the functional dynamics of cortical and thalamic nervous tissue_ | Kybernetik 13(2):55–80 | [10.1007/BF00288786](https://doi.org/10.1007/BF00288786) | Neural field theory | Extended the population model to spatially distributed networks in cortex and thalamus; parameters and spatial scale are modeling assumptions. |
@@ -320,7 +315,7 @@ In this stable one-dimensional continuous system, if one mistakenly sets (h=50,\
 | (Sadeh & Clopath, 2021, Nat Rev Neurosci) | Sadra Sadeh; Claudia Clopath (2021). _Inhibitory stabilization and cortical computation_ | Nat Rev Neurosci 22:21–37 | [10.1038/s41583-020-00390-z](https://doi.org/10.1038/s41583-020-00390-z) | Mechanistic review | Synthesized ISN theory and experiments, emphasizing the interaction of strong recurrent excitation and feedback inhibition; a review does not replace causal proof for each circuit. |
 | (Driscoll et al., 2024, Nat Neurosci) | Laura N. Driscoll; Krishna Shenoy; David Sussillo (2024). _Flexible multitask computation in recurrent networks utilizes shared dynamical motifs_ | Nat Neurosci 27:1349–1363 | [10.1038/s41593-024-01668-6](https://doi.org/10.1038/s41593-024-01668-6) | Multitask artificial rate RNN | Different tasks can reuse dynamical modules such as attractors; mainly model results, not direct verification of all cognitive functions in the brain. |
 | (Langdon & Engel, 2025, Nat Neurosci) | Christopher Langdon; Tatiana A. Engel (2025). _Latent circuit inference from heterogeneous neural responses during cognitive tasks_ | Nat Neurosci 28:665–675 | [10.1038/s41593-025-01869-7](https://doi.org/10.1038/s41593-025-01869-7) | Latent circuit inference + macaque recording | Proposed candidate inhibitory connections among task variables in models and PFC data; the latent-variable mechanism is not a unique reconstruction of anatomical connectivity. |
-| (Obeid & Miller, 2025, eNeuro) | Dina Obeid; Kenneth D. Miller (2025). _Stabilized Supralinear Network Model of Responses to Surround Stimuli in [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Primary Visual Cortex\|Primary Visual Cortex]]_ | eNeuro 12(5):ENEURO.0459-24.2025 | [10.1523/ENEURO.0459-24.2025](https://doi.org/10.1523/ENEURO.0459-24.2025) | Rate vs conductance spiking model comparison | Examined visual surround response patterns with two models; closeness to data does not guarantee correctness under all perturbation conditions. |
+| (Obeid & Miller, 2025, eNeuro) | Dina Obeid; Kenneth D. Miller (2025). _Stabilized Supralinear Network Model of Responses to Surround Stimuli in Primary Visual Cortex_ | eNeuro 12(5):ENEURO.0459-24.2025 | [10.1523/ENEURO.0459-24.2025](https://doi.org/10.1523/ENEURO.0459-24.2025) | Rate vs conductance spiking model comparison | Examined visual surround response patterns with two models; closeness to data does not guarantee correctness under all perturbation conditions. |
 | (Oby et al., 2025, Nat Neurosci) | Emily R. Oby; Alan D. Degenhart; Erinn M. Grigsby; Asma Motiwala; Nicole T. McClain; Patrick J. Marino; Byron M. Yu; Aaron P. Batista (2025). _Dynamical constraints on neural population activity_ | Nat Neurosci 28:383–393 | [10.1038/s41593-024-01845-7](https://doi.org/10.1038/s41593-024-01845-7) | Macaque BCI behavioral challenge | Animals had difficulty violating natural motor cortical population trajectories, supporting network dynamical constraints; does not uniquely support a particular rate equation. |
 | (Dunworth et al., 2025, Nat Commun) | Jeffrey B. Dunworth; Yunlong Xu; Michael Graupner; Bard Ermentrout; Alex D. Reyes; Brent Doiron (2025). _Interleaving asynchronous and synchronous activity in balanced cortical networks with short term synaptic depression_ | Nat Commun 16:8657 | [10.1038/s41467-025-63818-z](https://doi.org/10.1038/s41467-025-63818-z) | Mouse auditory cortex slices + dual rate/spiking models | Short-term synaptic depression can help explain intermittent synchrony within asynchronous activity; results cannot be extended to a synchronization mechanism for all brain regions. |
 | (Beiran & Litwin-Kumar, 2025, Nat Neurosci) | Manuel Beiran; Ashok Litwin-Kumar (2025). _Prediction of neural activity in connectome-constrained recurrent networks_ | Nat Neurosci 28:2561–2574 | [10.1038/s41593-025-02080-4](https://doi.org/10.1038/s41593-025-02080-4) | Connectome-constrained network theory | The same connection weights can yield different dynamics under different biophysical parameters; a connectivity map alone is often insufficient to identify function. |

@@ -1,11 +1,8 @@
 ---
 publish: true
-type: question
-title: "How Should Liability for Brain-Control Errors and User Autonomy Be Defined?"
-description: "Distinguishes technical causal attribution of brain-control errors, actual user control, subjective sense of agency, moral responsibility, and legal liability, drawing on neuroethics reviews and BCI experiments to explain evidentiary bases and limits."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: How Should Liability for Brain-Control Errors and User Autonomy Be Defined?
+description: Distinguishes technical causal attribution of brain-control errors, actual user control, subjective sense of agency, moral responsibility, and legal liability, drawing on neuroethics reviews and BCI experiments to explain evidentiary bases and limits.
+created: 2026-12-19T06:26:15.719Z
 ---
 
 # How Should Liability for Brain-Control Errors and User Autonomy Be Defined?
@@ -109,7 +106,7 @@ This indicates that subjective experience is related to the mode of control and 
 
 ### 4. Gaining and losing autonomous communication: a long-term human case
 
-Vansteensel et al. (2024) reported the long-term experience of an ALS patient with an implanted assistive communication BCI. For more than three years, this system was the only communication technology the patient used and the means of actively calling caregivers. [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability|Reliability]] declined about six years after implantation, and use finally stopped 7.5 years after implantation.
+Vansteensel et al. (2024) reported the long-term experience of an ALS patient with an implanted assistive communication BCI. For more than three years, this system was the only communication technology the patient used and the means of actively calling caregivers. Reliability declined about six years after implantation, and use finally stopped 7.5 years after implantation.
 
 (Vansteensel et al., 2024, NEJM)
 
@@ -171,9 +168,9 @@ Basis: Davidoff, 2020, Rutgers J Bioeth; Burwell et al., 2017, BMC Med Ethics; N
 - Which shared-control approaches can improve function while preserving the user's genuine ability to choose and refuse?
 - How do existing judicial systems handle specific disputes arising from brain-control device errors? Direct legal sources must be verified separately for each jurisdiction.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Davidoff, 2020, Rutgers J Bioeth) | Davidoff EJ. Agency and Accountability: Ethical Considerations for Brain-Computer Interfaces | Rutgers Journal of Bioethics 11, 9–20 | https://pmc.ncbi.nlm.nih.gov/articles/PMC7654969/ | Ethical analysis | Abstract and main text; systematic processing stages and responsibility questions |
 | (Burwell et al., 2017, BMC Med Ethics) | Burwell S, Sample M, Racine E. Ethical aspects of brain computer interfaces: a scoping review | BMC Medical Ethics, 2017 | https://pmc.ncbi.nlm.nih.gov/articles/PMC5680604/ | Scoping review | Searchable content of the responsibility section; differing ethical positions |

@@ -12,7 +12,7 @@ agent: GPT-6.2
 
 > **Topic Guide:** This topic is the curation entry point for S2 acquisition and hardware in the BCI systems and pipeline. Starting from the signal objects of interest to S1, it is intended to organize knowledge on sensing, recording configurations, signal chains, digital acquisition, and data delivery, helping readers understand hardware composition and its connection to subsequent signal processing.
 
-> **Evidence Boundary:** This document is a structural review draft. It currently organizes candidate devices, methods, and processes according to the Master Blueprint; reviewed Foundation main texts and primary evidence have not yet been obtained. It does not provide specific device performance, design parameters, safety limits, or unverified system architectures.
+It currently organizes candidate devices, methods, and processes according to the Master Blueprint; reviewed Foundation main texts and primary evidence have not yet been obtained. It does not provide specific device performance, design parameters, safety limits, or unverified system architectures.
 
 ## Scope of the Topic and Reading Objectives
 
@@ -43,7 +43,7 @@ Intended to follow the signal definitions and research tasks of S1 and, based on
 | Scalp electrophysiology | M-001 scalp electroencephalography recording technology (EEG) | H-001 through H-009 |
 | Intracortical, cortical surface, and deep recordings | M-002 through M-004 | H-010 through H-017, H-019 through H-021 |
 | Endovascular neural electrical recording | M-005 | H-018 endovascular stent electrodes and related devices |
-| [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Magnetoencephalography\|Magnetoencephalography]] measurement | M-006 | H-022, H-023 |
+| Magnetoencephalography measurement | M-006 | H-022, H-023 |
 | Near-infrared, magnetic resonance, and functional ultrasound | M-007 through M-009 | H-024 through H-026 |
 | Extended optical recording | M-010 | H-027 |
 
@@ -123,8 +123,8 @@ The following are candidate foundational dependencies specified in the Blueprint
 | F/H04 signal chains and implant packaging | H-028 through H-040, H-052, H-053: sampling, processing, transmission, and packaging |
 | F/C05 measurement physics and materials (supplementary background) | Measurement principles and material interfaces, also the main foundation scope of N/S2 |
 
-Directions for further reading: R-06 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Physical Measurement and Materials Foundations for BCIs|Physical Measurement and Materials Foundations for BCIs]]; R-08 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/S1 Systematic Review of Neural Signals and Neural Foundations|S1 Systematic Review of Neural Signals and Neural Foundations]]; R-10 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/S3 Systematic Review of Neural Signal Preprocessing and Feature Engineering|S3 Systematic Review of Neural Signal Preprocessing and Feature Engineering]]; R-17 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Implanted and Endovascular BCI Technology Systems|Implanted and Endovascular BCI Technology Systems]]; D-03 Comparison of EEG Electrodes and Wearing Solutions; D-04 Comparison of Intracortical, Cortical Surface, and Endovascular Recording Devices; P-03 Long-Term Implanted Signal Attenuation and Interface Failure. Candidate navigation entries are N/S2 and N/T08.
+Directions for further reading: R-06 Physical Measurement and Materials Foundations for BCIs; R-08 S1 Systematic Review of Neural Signals and Neural Foundations; R-10 S3 Systematic Review of Neural Signal Preprocessing and Feature Engineering; R-17 Implanted and Endovascular BCI Technology Systems; D-03 Comparison of EEG Electrodes and Wearing Solutions; D-04 Comparison of Intracortical, Cortical Surface, and Endovascular Recording Devices; P-03 Long-Term Implanted Signal Attenuation and Interface Failure. Candidate navigation entries are N/S2 and N/T08, to be connected after review.
 
-## 关键文献与资料
+## References
 
 Editorial basis: BCI Knowledge Base Content Development Master Blueprint v1.0, R-09 and N/S2; Three-Stage Knowledge Organization Principles v1.0; Topic Review Template v0.1; Knowledge Curation Agent Prompt v1.0. Actual foundational nodes and primary scientific materials have not been obtained at present; no fabricated device parameters, scientific citations, or reference list are generated.

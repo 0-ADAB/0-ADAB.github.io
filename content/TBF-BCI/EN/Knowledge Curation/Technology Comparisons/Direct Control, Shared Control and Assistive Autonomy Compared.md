@@ -2,7 +2,7 @@
 publish: true
 type: technical_comparison
 title: "Direct Control, Shared Control and Assistive Autonomy Compared"
-description: "Organizes a technical comparison of brain–computer interface control around control authority, user commands, device autonomy, environmental information, arbitration and takeover, task performance, user burden, and safety validation; currently a structural review draft."
+description: "Organizes a technical comparison of brain–computer interface control around control authority, user commands, device autonomy, environmental information, arbitration and takeover, task performance, user burden, and safety validation."
 aliases: []
 review_status: draft
 agent: GPT-6.2
@@ -12,7 +12,6 @@ agent: GPT-6.2
 
 > **Comparison objective:** On the basis of a clear specification of user control intent, neural decoding output, device execution authority, and environmental conditions, to understand the actual organizational differences among direct control, shared control, and assistive autonomy control, and to distinguish the evaluation of neural decoding performance, complete-system function, and user autonomy.
 >
-> [!warning] Draft status
 > This draft is organized according to D-15 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_ and the technical comparison template. Actual Foundation node text, review records, and original scientific evidence have not yet been obtained. The control levels, candidate implementations, and validation frameworks below are all editorial designs; they do not represent validated system architectures, safety mechanisms, or recommendations for control strategies.
 
 ## Comparison Scope and Objects
@@ -24,7 +23,7 @@ This note focuses on the actual control responsibilities among the user, the dec
 | Candidate object | Control-organization questions proposed for verification |
 | --- | --- |
 | Direct control (Direct Control) | How user-related decoding outputs are mapped to device actions, and what low-level controls and constraints the system also contains |
-| Shared control ([[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Shared Control\|Shared Control]]) | How user commands and device assistance jointly participate in control, and what arbitration or coordination mechanism is actually used |
+| Shared control (Shared Control) | How user commands and device assistance jointly participate in control, and what arbitration or coordination mechanism is actually used |
 | Assistive autonomy control (Assistive Autonomy) | How user goals connect with autonomous device execution, and whether the user can modify, stop, or take over |
 | Hybrid or dynamic switching (as needed) | How control authority changes at different stages or under different conditions, and how switching and recovery rules are verified |
 
@@ -79,7 +78,7 @@ If a study provides the assistance module with additional goal, position, or env
 | Neural decoding | Classification, event detection, continuous prediction error | Does not directly substitute for device task performance |
 | System function | Success rate, completion time, path and action performance | Retain the assistance module and device configuration |
 | Control authority | Execution of user commands, assistance intervention, and takeover records | Specify the unit of analysis and the definition of authority |
-| [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability\|Reliability]] | Unintended actions, timeouts, interruptions, recovery | Record all valid tasks and failures |
+| Reliability | Unintended actions, timeouts, interruptions, recovery | Record all valid tasks and failures |
 | User experience | Burden, perceived control, autonomy, trust, and satisfaction | Retain the evaluation instrument, respondents, and time points |
 | Safety validation | Actual risk events, verification of stopping and constraints | Specify risk scenarios, exposure duration, and endpoints |
 
@@ -219,7 +218,7 @@ Further verification may cover C-074 discrete and continuous control, M-101 sele
 
 Related navigation topics are N/S5, N/S6, and N/Q05; related curation notes are D-08, D-12, D-16, R-12, R-15, R-24, P-05, and P-07. Actual files and review status have not yet been confirmed, and no formal wikilinks are generated.
 
-## 关键文献与资料
+## References
 
 This round has not obtained original scientific materials actually supporting control architecture, arbitration methods, task effects, user experience, or safety validation, so no table of scientific references is listed for now.
 

@@ -1,13 +1,8 @@
 ---
-title: "BCI 科学基础"
 publish: true
-bci_scaffold_kind: navigation
-bci_scaffold_status: planned
-type: index
-agent: GPT-6.2
-description: "BCI 科学基础的主题阅读入口骨架，列出神经科学、神经电生理、认知行为、数学统计、物理材料与医学康复六类主题入口；尚未完成专业策展，不是经过核验的科学综述。"
-aliases: []
-review_status: draft
+title: BCI 科学基础
+description: BCI 科学基础的主题阅读入口骨架，列出神经科学、神经电生理、认知行为、数学统计、物理材料与医学康复六类主题入口；尚未完成专业策展，不是经过核验的科学综述。
+created: 2026-12-18T14:40:59.662Z
 ---
 
 # BCI 科学基础

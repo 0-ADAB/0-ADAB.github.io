@@ -1,14 +1,12 @@
 ---
 publish: true
-type: system
-title: "Paradromics Connexus BCI System"
-description: "The system composition, neural decoding, long-term animal recording, human speech communication, and Connect-One clinical-translation evidence of the Paradromics Connexus fully implanted intracortical microelectrode brain–computer interface."
 aliases:
-  - "Connexus BCI"
-  - "Connexus Brain-Computer Interface"
-  - "Connexus Direct Data Interface"
-review_status: needs_review
-agent: GPT-6.2
+  - Connexus BCI
+  - Connexus Brain-Computer Interface
+  - Connexus Direct Data Interface
+title: Paradromics Connexus BCI System
+description: The system composition, neural decoding, long-term animal recording, human speech communication, and Connect-One clinical-translation evidence of the Paradromics Connexus fully implanted intracortical microelectrode brain–computer interface.
+created: 2026-12-19T06:26:15.366Z
 ---
 
 # Paradromics Connexus BCI System
@@ -257,9 +255,9 @@ These events are not a complete hardware-revision record. Verifiable entry point
 
 This round did not obtain production-grade device design files, raw human neural recordings, complete decoder code, or clinical performance-evaluation data, and did not independently reproduce experiments. The Argo and microwire papers are not complete reproduction protocols for the current clinical Connexus.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Obaid et al., 2020, Sci Adv) | Obaid A et al. Massively parallel microwire arrays integrated with CMOS chips for neural recording. | Sci Adv 6(12), eaay2789 | [10.1126/sciadv.aay2789](https://doi.org/10.1126/sciadv.aay2789) | original technology research; public full-text search excerpt | microwire and CMOS integration; not clinical Connexus performance |
 | (Sahasrabuddhe et al., 2021, J Neural Eng) | Sahasrabuddhe K et al. The Argo: a high channel count recording system for neural recording in vivo. | J Neural Eng 18(1), 015002 | [10.1088/1741-2552/abd0ce](https://doi.org/10.1088/1741-2552/abd0ce); [PubMed](https://pubmed.ncbi.nlm.nih.gov/33624614/) | original engineering and animal study; abstract, figure captions | Argo capacity, sampling rate, and animal recordings; interest disclosure |
@@ -270,7 +268,7 @@ This round did not obtain production-grade device design files, raw human neural
 | (Paradromics, 2025, First human recording) | Paradromics Completes First-In-Human Recording with the Connexus Brain-Computer Interface. | 2025-06-02 | [announcement](https://paradromics.com/news/paradromics-completes-first-in-human-recording-with-the-connexus-brain-computer-interface/) | manufacturer human-study announcement; main text | temporary recording and removal; not a long-term human study |
 | (Paradromics, 2025, IDE announcement) | Paradromics Receives FDA Approval for the Connect-One Clinical Study with the Connexus Brain-Computer Interface. | 2025-11-20 | [announcement](https://paradromics.com/news/paradromics-receives-fda-approval-for-the-connect-one-clinical-study-with-the-connexus-brain-computer-interface/) | manufacturer regulatory announcement; main text | IDE, initial two-person plan, clinical centers; not the original permission letter |
 | (UC Health, n.d., Connect-One registry) | University of California Health. Paradromics – Connexus Brain-Computer Interface. | NCT07357428; verified 2026-12-07 | [clinical study page](https://clinicaltrials.ucbraid.org/trial/NCT07357428) | clinical-institution registry page; main text | study purpose, planned times, and population; not results |
-| (ClinicalTrials.gov, 2026, Connect-One search record) | Connect-One: Early Feasibility Study of Connexus [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] to Provide Human Connection Through Communication. | NCT07357428; search record marked updated 2026-04-14 | [registry](https://clinicaltrials.gov/study/NCT07357428) | official registry search abstract; direct access verification-limited | long-term safety evaluation period and study purpose; complete registration not obtained |
+| (ClinicalTrials.gov, 2026, Connect-One search record) | Connect-One: Early Feasibility Study of Connexus Brain-Computer Interface (BCI) to Provide Human Connection Through Communication. | NCT07357428; search record marked updated 2026-04-14 | [registry](https://clinicaltrials.gov/study/NCT07357428) | official registry search abstract; direct access verification-limited | long-term safety evaluation period and study purpose; complete registration not obtained |
 | (University of Michigan Health, 2026, First long-term implant) | Fromson N. University of Michigan implants first-in-human Paradromics wireless brain-computer interface, designed to restore communication. | hospital official site, 2026-06-17 | [hospital announcement](https://www.uofmhealth.org/news-release/university-michigan-implants-first-human-paradromics-wireless-brain-computer-interface-designed) | clinical institution's formal description; main text | first long-term implant, 421 electrodes, chest transceiver, IDE; not complete study results |
 | (Paradromics, 2026, Personal device expansion) | Paradromics Receives FDA Approval to Expand BCI Access to Personal Computing Devices in Connect-One Clinical Study. | 2026-08-26 | [announcement](https://paradromics.com/news/paradromics-receives-fda-approval-to-expand-bci-access-to-personal-computing-devices-in-connect-one-clinical-study/) | manufacturer protocol-change announcement; main text | Convey, compatible-device testing, and deployment path |
 | (Paradromics, 2026, Real-time speech) | Paradromics Achieves Real-Time Speech with Connexus Brain-Computer Interface. | 2026-09-14 | [announcement](https://paradromics.com/news/paradromics-achieves-real-time-speech-connexus-brain-computer-interface/) | manufacturer first-in-human functional report; main text | free expression, synthesized speech, and distinct neural activity patterns; lacks overall quantitative metrics |

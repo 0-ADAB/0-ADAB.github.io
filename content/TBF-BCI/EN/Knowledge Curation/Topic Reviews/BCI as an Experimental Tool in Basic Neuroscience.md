@@ -12,7 +12,7 @@ agent: GPT-6.2
 
 > **Topic Guide:** This topic is not organized solely around device performance or clinical function. Instead, it starts from research questions in basic neuroscience and discusses how to read experiments that use BCIs to study motor coding, neural population learning, plasticity, sensorimotor integration, and human speech representation. The focus is on distinguishing model predictions, experimental manipulations, behavioral results, and explanations of scientific mechanisms.
 
-> **Evidence Boundary:** This document is an in-depth structural review draft. Candidate scientific questions and knowledge objects are organized according to the Master Blueprint; reviewed Foundation main texts and primary experimental studies have not yet been obtained. What follows is a scientific reading framework awaiting verification; it does not provide unverified coding mechanisms, causal explanations, experimental effects, or directly executable protocols for human or animal experiments.
+Candidate scientific questions and knowledge objects are organized according to the Master Blueprint; reviewed Foundation main texts and primary experimental studies have not yet been obtained. What follows is a scientific reading framework awaiting verification; it does not provide unverified coding mechanisms, causal explanations, experimental effects, or directly executable protocols for human or animal experiments.
 
 ## Scope of the Topic and Reading Objectives
 
@@ -220,8 +220,8 @@ Reviewed Foundation main texts and primary scientific studies are still lacking,
 | F/M10, F/M12, F/Y03 (supplementary candidates) | Sensory experiments, evaluation, and named studies |
 | F/C10 (supplementary candidate) | Research consent, data privacy, and ethics |
 
-All of the above are candidate dependencies awaiting verification. Directions for further reading: R-02, R-03, R-04, R-05, R-11, R-13, R-21, R-23, R-27, R-32; P-01, P-02, P-04, P-06, P-07. Candidate navigation entries N/A08 and N/F01.
+All of the above are candidate dependencies awaiting verification. Directions for further reading: R-02, R-03, R-04, R-05, R-11, R-13, R-21, R-23, R-27, R-32; P-01, P-02, P-04, P-06, P-07. Candidate navigation entries N/A08 and N/F01 will be connected after review.
 
-## 关键文献与资料
+## References
 
 Editorial basis: BCI Knowledge Base Content Development Master Blueprint v1.0, R-31; Three-Stage Knowledge Organization Principles v1.0; Topic Review Template v0.1; Knowledge Curation Agent Prompt v1.0. These materials are used only to determine the topic scope and editorial standards and do not constitute evidence for scientific mechanisms. Reviewed Foundation main texts, primary experimental materials, and specific evidence admission criteria have not been obtained; no fabricated scientific citations or reference list are generated.

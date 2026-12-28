@@ -1,15 +1,13 @@
 ---
 publish: true
-type: concept
-title: "Interaction Taxonomy of Active, Reactive, and Passive Brain-Computer Interfaces"
-description: "A classification framework dividing brain-computer interfaces into active, reactive, and passive types according to the source of intention, dependence on stimulation, and output goal, together with its criteria, properties, and applicable boundaries."
 aliases:
   - Active/Reactive/Passive BCI Classification
   - Active, Reactive and Passive BCI
   - Passive Brain-Computer Interface
   - passive BCI
-review_status: needs_review
-agent: DeepSeek-V4.1-Flash
+title: Interaction Taxonomy of Active, Reactive, and Passive Brain-Computer Interfaces
+description: A classification framework dividing brain-computer interfaces into active, reactive, and passive types according to the source of intention, dependence on stimulation, and output goal, together with its criteria, properties, and applicable boundaries.
+created: 2026-12-18T17:59:23.962Z
 ---
 
 # Interaction Taxonomy of Active, Reactive, and Passive Brain-Computer Interfaces
@@ -58,7 +56,7 @@ This taxonomy is the first-level criterion for paradigm selection. Given a user 
 
 It also determines the mode of synchronization. Reactive BCI naturally provides stimulus onset times, which can be used to segment trials, and is therefore synchronous control; active BCI lacks an external time anchor and needs to rely on detection of the user's spontaneous intention onset (e.g., a brain switch) to achieve asynchronous control. The two thus form a cross-cutting relationship with synchronous/asynchronous control modes and cannot substitute for each other.
 
-It also determines the conventions for evaluation metrics. Reactive and active BCI mainly use classification accuracy, ITR, and target acquisition time ([[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/C-099 Interaction Efficiency and System Performance Metrics (ITR, Target Acquisition, Latency, Available Time)|C-099 Interaction Efficiency and System Performance Metrics (ITR, Target Acquisition, Latency, Available Time)]]); passive BCI mainly uses regression error, sensitivity and false-alarm rate of state detection, and correlation with subjective scales. In addition, the mapping from output to feedback itself affects performance; inconsistent control–display mapping significantly increases reaction time and errors (Thurlings et al., 2012, Ergonomics).
+It also determines the conventions for evaluation metrics. Reactive and active BCI mainly use classification accuracy, ITR, and target acquisition time (C-099 Interaction Efficiency and System Performance Metrics (ITR, Target Acquisition, Latency, Available Time)); passive BCI mainly uses regression error, sensitivity and false-alarm rate of state detection, and correlation with subjective scales. In addition, the mapping from output to feedback itself affects performance; inconsistent control–display mapping significantly increases reaction time and errors (Thurlings et al., 2012, Ergonomics).
 
 ## Key Studies and Evidence
 
@@ -87,15 +85,15 @@ Two gaps exist at the evidence level. First, state labels for passive BCI mostly
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/Calibration Time and Training Burden|Calibration Time and Training Burden]]: a quantitative entry point for differences in training burden.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/C-096 Classification and Detection Metrics (Accuracy, Sensitivity, AUC)|C-096 Classification and Detection Metrics (Accuracy, Sensitivity, AUC)]]: evaluation conventions for detection performance in reactive and passive BCI.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Zander et al., 2010, Brain-Computer Interfaces) | Zander T. O., Kothe C., Jatzev S., Gaertner M., 2010. Enhancing human-computer interaction with input from active and passive brain-computer interfaces | Brain-Computer Interfaces (Human-Computer Interaction Series), pp. 181–199, Springer | https://doi.org/10.1007/978-1-84996-272-8\_11 | Book chapter (original source of the taxonomy) | Supports the tripartite taxonomy, the grouping of active/reactive types, the positioning of passive BCI as a low-cost interaction channel, and the possibility of superimposing types into hybrid systems; verification was limited to the abstract and chapter metadata, and the full text was not read |
 | (Zander & Kothe, 2011, J Neural Eng) | Zander T. O., Kothe C., 2011. Towards passive brain-computer interfaces: applying brain-computer interface technology to human–machine systems in general | Journal of Neural Engineering, 8(2): 025005 | https://doi.org/10.1088/1741-2560/8/2/025005 | Original theoretical paper | Supports the definition of passive BCI, the RBSD technical core, and the proposals oriented toward healthy users and a unified taxonomy; verification was limited to the abstract |
 | (Wolpaw et al., 2002, Clin Neurophysiol) | Wolpaw J. R., Birbaumer N., McFarland D. J., Pfurtscheller G., Vaughan T. M., 2002. Brain–computer interfaces for communication and control | Clinical Neurophysiology, 113(6): 767–791 | https://doi.org/10.1016/S1388-2457(02)00057-3 | Review/position paper | Supports the general definition of BCI (central activity as direct input, bypassing muscles, real-time feedback); verification was limited to bibliographic metadata |
 | (Pfurtscheller & Neuper, 2001, Proc IEEE) | Pfurtscheller G., Neuper C., 2001. Motor imagery and direct brain-computer communication | Proceedings of the IEEE, 89(7): 1123–1134 | https://doi.org/10.1109/5.939829 | Review | Supports the physiological basis of motor imagery as an active paradigm and the ERD/ERS mechanism; verification was limited to bibliographic metadata |
-| (Farwell & Donchin, 1988, Electroencephalogr Clin Neurophysiol) | Farwell L. A., Donchin E., 1988. Talking off the top of your head: toward a mental prosthesis utilizing event-related brain potentials | [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography\|Electroencephalography]] and Clinical Neurophysiology, 70(6): 510–523 | https://doi.org/10.1016/0013-4694(88)90149-6 | Original experimental paper | Supports the P300 speller principle and the rate of 0.20 bit/s (about 2.3 characters per minute); the sample was healthy volunteers in two sessions and did not include patients |
+| (Farwell & Donchin, 1988, Electroencephalogr Clin Neurophysiol) | Farwell L. A., Donchin E., 1988. Talking off the top of your head: toward a mental prosthesis utilizing event-related brain potentials | Electroencephalography and Clinical Neurophysiology, 70(6): 510–523 | https://doi.org/10.1016/0013-4694(88)90149-6 | Original experimental paper | Supports the P300 speller principle and the rate of 0.20 bit/s (about 2.3 characters per minute); the sample was healthy volunteers in two sessions and did not include patients |
 | (Cheng et al., 2002, IEEE Trans Biomed Eng) | Cheng M., Gao X., Gao S., Xu D., 2002. Design and implementation of a brain-computer interface with high transfer rates | IEEE Transactions on Biomedical Engineering, 49(10): 1181–1186 | https://doi.org/10.1109/TBME.2002.803536 | Original system paper | Supports the early implementation of high information transfer rates with SSVEP; verification was limited to bibliographic metadata, and the abstract was not obtained |
 | (Nakanishi et al., 2018, IEEE Trans Biomed Eng) | Nakanishi M., Wang Y., Chen X., Wang Y.-T., Gao X., Jung T.-P., 2018. Enhancing detection of SSVEPs for a high-speed brain speller using task-related component analysis | IEEE Transactions on Biomedical Engineering, 65(1): 104–112 | https://doi.org/10.1109/TBME.2017.2694818 | Original methods paper | Supports TRCA and the online results of 325.33 ± 38.17 bit/min (cued) and 198.67 ± 50.48 bit/min (free spelling); conditions were 40 classes, healthy participants, and a laboratory setting |
 | (Bin et al., 2011, J Neural Eng) | Bin G., Gao X., Wang Y., Hong B., Gao S., 2011. A high-speed BCI based on code modulation VEP | Journal of Neural Engineering, 8(2): 025015 | https://doi.org/10.1088/1741-2560/8/2/025015 | Original methods paper | Supports c-VEP encoding of targets through pseudorandom sequence modulation; verification was limited to bibliographic metadata, and the abstract was not obtained |

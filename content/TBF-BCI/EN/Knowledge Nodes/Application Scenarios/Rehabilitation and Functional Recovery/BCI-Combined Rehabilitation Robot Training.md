@@ -1,11 +1,8 @@
 ---
 publish: true
-type: application
-title: "Brain-Computer Interface-Combined Rehabilitation Robot Training"
-description: "Introducing closed-loop motor training applications combining brain-computer interfaces with rehabilitation robots, focusing on controlled studies in stroke upper limb and spinal cord injury lower limb, training dose, clinical functional outcomes, sustained effects, and safety and translation limitations."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: Brain-Computer Interface-Combined Rehabilitation Robot Training
+description: Introducing closed-loop motor training applications combining brain-computer interfaces with rehabilitation robots, focusing on controlled studies in stroke upper limb and spinal cord injury lower limb, training dose, clinical functional outcomes, sustained effects, and safety and translation limitations.
+created: 2026-12-19T06:26:15.543Z
 ---
 
 # Brain-Computer Interface-Combined Rehabilitation Robot Training
@@ -39,11 +36,11 @@ Clinical applicability requires individualized evaluation based on etiology, inj
 
 ### Movement-Related Brain Activity and Closed-Loop Feedback
 
-Representative studies use scalp [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography|Electroencephalography]] (EEG) to record Sensorimotor Rhythm (SMR), using movement-related band power changes to identify movement states.
+Representative studies use scalp Electroencephalography (EEG) to record Sensorimotor Rhythm (SMR), using movement-related band power changes to identify movement states.
 
 Event-related desynchronization (ERD) is a reduction in band power relative to baseline. Ramos-Murguialday et al. used desynchronization of the sensorimotor rhythm in the affected hemisphere as the control condition for robot orthosis movement (Ramos-Murguialday et al., 2013, Ann Neurol).
 
-[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Imagery|Motor Imagery]] (MI) and [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Attempted Movement|Attempted Movement]] should be distinguished according to experimental instructions. The former does not require actual execution of the movement; the latter requires attempting execution and may be accompanied by residual movement. EEG features are only observables related to the task, not directly measured muscle force or a complete movement command.
+Motor Imagery (MI) and Attempted Movement should be distinguished according to experimental instructions. The former does not require actual execution of the movement; the latter requires attempting execution and may be accompanied by residual movement. EEG features are only observables related to the task, not directly measured muscle force or a complete movement command.
 
 ### Robot Assistance and Contingent Feedback
 
@@ -246,14 +243,14 @@ The evidence uncertainty of investigational interventions, alternative rehabilit
 
 This node does not provide individualized training prescriptions or robot control parameters.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Ramos-Murguialday et al., 2013, Ann Neurol) | Ander Ramos-Murguialday et al. (2013). Brain-machine interface in chronic stroke rehabilitation: a controlled study. | Annals of Neurology 74(1), 100–108 | [DOI](https://doi.org/10.1002/ana.23879)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/23494615/) | Human randomized double-blind sham-feedback controlled study | Original abstract and Figure 1 caption; contingent feedback and modified cFMA results, full text not fully verified. |
 | (Ramos-Murguialday et al., 2019, Neurorehabil Neural Repair) | Ander Ramos-Murguialday et al. (2019). Brain-Machine Interface in Chronic Stroke: Randomized Trial Long-Term Follow-up. | Neurorehabilitation and Neural Repair, 2019 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/30722727/)；[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6420378/) | Follow-up of original randomized trial | Original abstract public excerpt; 28 people completed follow-up, overlapping with the 2013 cohort, not an independent randomized trial. |
-| (Ang et al., 2015, Clin EEG Neurosci) | Kai Keng Ang et al. (2015). A Randomized Controlled Trial of EEG-Based [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Imagery\|Motor Imagery]] Brain-Computer Interface Robotic Rehabilitation for Stroke. | Clinical EEG and Neuroscience 46(4), 310–320；published online 2014 | [DOI](https://doi.org/10.1177/1550059414522229)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/24756025/) | Human single-blind randomized controlled trial | Original abstract; 26 people, 4-week training, 12-week evaluation, nonsignificant between-group difference and movement count differences. |
+| (Ang et al., 2015, Clin EEG Neurosci) | Kai Keng Ang et al. (2015). A Randomized Controlled Trial of EEG-Based Motor Imagery Brain-Computer Interface Robotic Rehabilitation for Stroke. | Clinical EEG and Neuroscience 46(4), 310–320；published online 2014 | [DOI](https://doi.org/10.1177/1550059414522229)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/24756025/) | Human single-blind randomized controlled trial | Original abstract; 26 people, 4-week training, 12-week evaluation, nonsignificant between-group difference and movement count differences. |
 | (Cantillo-Negrete et al., 2025, Front Hum Neurosci) | Jessica Cantillo-Negrete et al. (2025). The ReHand-BCI trial: a randomized controlled trial of a brain-computer interface for upper extremity stroke neurorehabilitation. | Frontiers in Human Neuroscience, 2025 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/40606836/) | Human randomized sham-feedback controlled trial | Original abstract public excerpt; within-group functional changes, between-group superiority not inferred from them; full text pending review. |
 | (Hu et al., 2026, Ann Neurol) | Xuantao Hu et al. (2026). Brain-Computer Interface-Controlled Exoskeleton Training for Lower-Limb Rehabilitation in Spinal Cord Injury: A Pilot Randomized Clinical Trial. | Annals of Neurology 99(5), 1124–1138 | [DOI](https://doi.org/10.1002/ana.78144)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/41480666/) | Human randomized exploratory trial | Publisher abstract; 21 people, 4-week training, walking between-group nonsignificant; primary outcome complete data and safety follow-up pending verification. |
-| (Hu et al., 2026, Brain Sci) | Song Hu, Fengjiao Wang, Xiaoxue Gao, Yong Zhi, Daehee Kim (2026). Effects of Brain-Computer Interface-Controlled Hand Robot Training on Post-Stroke Recovery of Upper Limb Motor Functions: A [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Meta-Analysis\|Meta-Analysis]] of Dose-Matched Randomized Controlled Trials. | Brain Sciences 16(6), 552；2026-05-22 | [DOI](https://doi.org/10.3390/brainsci16060552)；[Publisher full text](https://www.mdpi.com/2076-3425/16/6/552) | Systematic review and meta-analysis | Verified abstract, methods, GRADE and relevant Discussion paragraphs; 11 trials, 380 people, total time matched; evidence low to very low, not independently recomputed. |
+| (Hu et al., 2026, Brain Sci) | Song Hu, Fengjiao Wang, Xiaoxue Gao, Yong Zhi, Daehee Kim (2026). Effects of Brain-Computer Interface-Controlled Hand Robot Training on Post-Stroke Recovery of Upper Limb Motor Functions: A Meta-Analysis of Dose-Matched Randomized Controlled Trials. | Brain Sciences 16(6), 552；2026-05-22 | [DOI](https://doi.org/10.3390/brainsci16060552)；[Publisher full text](https://www.mdpi.com/2076-3425/16/6/552) | Systematic review and meta-analysis | Verified abstract, methods, GRADE and relevant Discussion paragraphs; 11 trials, 380 people, total time matched; evidence low to very low, not independently recomputed. |
 | (NICE, 2023, NG236) | National Institute for Health and Care Excellence (2023). Stroke rehabilitation in adults. | NICE guideline NG236, UK | [Recommendation item](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations)；[Rationale](https://www.nice.org.uk/guidance/NG236/chapter/rationale-and-impact) | Clinical guideline | Official public item and rationale excerpt, verification date 2026-12-07; ordinary robot upper-limb training recommendation, not a specific BCI robot guideline. |

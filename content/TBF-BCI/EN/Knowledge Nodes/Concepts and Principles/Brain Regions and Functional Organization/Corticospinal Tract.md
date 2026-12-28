@@ -1,11 +1,14 @@
 ---
 publish: true
-type: concept
-title: "Corticospinal Tract"
-description: "A descending pathway arising from layer V pyramidal cells of the cortex and passing through the pyramidal decussation to the ventral horn and intermediate zone of the spinal cord; it is the final common output for voluntary movement and the anatomical basis of motor impairment after spinal cord injury and stroke, as well as of the output pathway of invasive brain–computer interfaces."
-aliases: [corticospinal tract, pyramidal tract, lateral corticospinal tract, anterior corticospinal tract, CST]
-review_status: needs_review
-agent: DeepSeek-V4.1-Flash
+aliases:
+  - corticospinal tract
+  - pyramidal tract
+  - lateral corticospinal tract
+  - anterior corticospinal tract
+  - CST
+title: Corticospinal Tract
+description: A descending pathway arising from layer V pyramidal cells of the cortex and passing through the pyramidal decussation to the ventral horn and intermediate zone of the spinal cord; it is the final common output for voluntary movement and the anatomical basis of motor impairment after spinal cord injury and stroke, as well as of the output pathway of invasive brain–computer interfaces.
+created: 2026-12-18T17:59:40.078Z
 ---
 
 ## Quick Understanding
@@ -90,7 +93,7 @@ Fourth, the decussation proportion and Betz cell counts lack verifiable original
 - Transcranial magnetic stimulation (TMS): Methodological basis for MEPs and cortical excitability measurement (node to be developed).
 - Functional electrical stimulation (to be developed): Device and parameter details of downstream BCI actuators.
 
-## 关键文献与资料
+## References
 
 | Section | In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/permanent link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

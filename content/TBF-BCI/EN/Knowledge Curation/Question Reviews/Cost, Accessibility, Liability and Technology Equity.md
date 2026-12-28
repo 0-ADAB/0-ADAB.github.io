@@ -12,7 +12,7 @@ agent: GPT-6.2
 
 > **Overall question:** Can BCIs be obtained, used, and maintained over the long term by different users on the premise of actual functional value and safety evidence, and how should their cost, service, payment, liability, and equity be evaluated?
 >
-> **Draft status:** This is an in-depth structural review draft. Current inputs are the construction master blueprint, methodology, Agent norms, and curation template; they do not include reviewed Foundation node main text or original scientific, technical, or normative evidence. What follows is a problem organization, evidence-extraction dimensions, and scope awaiting verification—not verified research conclusions or institutional judgments.
+> Current inputs are the construction master blueprint, methodology, Agent norms, and curation template; they do not include reviewed Foundation node main text or original scientific, technical, or normative evidence. What follows is a problem organization, evidence-extraction dimensions, and scope awaiting verification—not verified research conclusions or institutional judgments.
 
 ## Question Background and Scope
 
@@ -50,7 +50,7 @@ This section reserves research-organization and evidence-verification dimensions
 
 Centered on Q-048 and C-117, formal curation first verifies the name, version, actual research status, intended use, and relevant official documents of each specific system. Record separately whether it is a research implementation, trial use, product supply, approved indication, or routine clinical service, and in which regions and at what times these states hold.
 
-If BrainGate, Neuralink N1, Synchron Stentrode, [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Non-invasive and Software Platforms/BCI2000|BCI2000]], or other candidate systems from the master blueprint are used as examples, obtain the actual system node and corresponding original materials. The candidate list only indicates the scope of material selection and does not prove these objects share product attributes, commercial status, or regulatory approval.
+If BrainGate, Neuralink N1, Synchron Stentrode, BCI2000, or other candidate systems from the master blueprint are used as examples, obtain the actual system node and corresponding original materials. The candidate list only indicates the scope of material selection and does not prove these objects share product attributes, commercial status, or regulatory approval.
 
 When using manufacturer materials, research papers, official regulatory documents, and service-institution materials, distinguish the facts each can support. Research success cannot prove approval for sale, commercial promotion cannot prove clinical effectiveness, and approval for a specific use cannot be extrapolated to other uses or regional service accessibility.
 
@@ -190,6 +190,6 @@ Candidate dependency ranges specified by the master blueprint: F/C10 Ethics and 
 
 Specific candidate nodes are listed in "Sub-Questions and Organizational Framework." Adjacent curation numbers serve only to explain editorial division of labor. Since actual files, node main text, and human-review status have not been verified, no Obsidian bidirectional links are established and candidate dependencies are not treated as reviewed reading entries.
 
-## 关键文献与资料
+## References
 
 No original materials actually obtained and verified to support this article's scientific, technical, ethical, or institutional statements are available; no empty table or fabricated citations are generated. The question scope and candidate dependencies are based on the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; evidence boundaries follow the _Three-Stage Knowledge Organization Principles v1.0_ and the _BCI Knowledge Curation Agent Prompt v1.0_; main-text structure follows _BCI\_Template\_question\_review\_v0.1_. These construction documents are editorial-organization grounds, not scientific evidence or proof of current norms.

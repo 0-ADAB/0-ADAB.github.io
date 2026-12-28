@@ -2,7 +2,7 @@
 publish: true
 type: topic_review
 title: "Generation of Neural Electrical Activity and Multi-Scale Recording"
-description: "Organizes a structural review draft around the physiological sources of neural electrical activity, population activity, measurement locations, and different recording scales."
+description: "Organizes a topic review around the physiological sources of neural electrical activity, population activity, measurement locations, and different recording scales."
 aliases: []
 review_status: draft
 agent: GPT-6.2
@@ -11,8 +11,8 @@ agent: GPT-6.2
 # Generation of Neural Electrical Activity and Multi-Scale Recording
 
 > **Topic introduction:** Starting from the electrophysiological foundations of neural cells, this topic is planned to progressively organize neural population activity, extracellular measurements, and neural electrical signals at different spatial scales, helping readers understand the sources of signals recorded by BCIs and the boundaries of their interpretation.
->
-> **Evidence boundary:** This is currently a structural review draft. Topic scope and candidate-dependency mapping have been completed according to the master blueprint; reviewed foundational node main text and original evidence have not yet been obtained. All listed mechanistic relations are reading questions pending verification.
+
+Topic scope and candidate-dependency mapping have been completed according to the master blueprint; reviewed foundational node main text and original evidence have not yet been obtained. All listed mechanistic relations are reading questions pending verification.
 
 ## Topic Scope and Reading Objectives
 
@@ -54,10 +54,10 @@ Necessary principles are planned to be drawn from F/C05 Measurement Physics and 
 
 | Candidate observed object | Core question this topic plans to explain | Candidate nodes |
 | --- | --- | --- |
-| [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Recording Scales of Neural Electrical Activity/Single-Unit Activity (SUA)\|Single-Unit Activity (SUA)]] and [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Recording Scales of Neural Electrical Activity/Multi-Unit Activity (MUA)\|Multi-Unit Activity (MUA)]] | How are single-unit and multi-unit signals defined, and what are the recording and identification conditions? | G-001, G-002 |
-| [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Recording Scales of Neural Electrical Activity/Extracellular Local Field Potential (LFP)\|Extracellular Local Field Potential (LFP)]] | How do the sources and recording conditions of field potentials affect interpretation? | G-003 |
+| Single-Unit Activity (SUA) and Multi-Unit Activity (MUA) | How are single-unit and multi-unit signals defined, and what are the recording and identification conditions? | G-001, G-002 |
+| Extracellular Local Field Potential (LFP) | How do the sources and recording conditions of field potentials affect interpretation? | G-003 |
 | Electrocorticography (ECoG) | How should recording location and signal sources be described? | G-004 |
-| Scalp [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography\|Electroencephalography]] (EEG) | How is the relation between scalp measurements and brain-activity sources interpreted? | G-005 |
+| Scalp Electroencephalography (EEG) | How is the relation between scalp measurements and brain-activity sources interpreted? | G-005 |
 | Deep and Stereoelectroencephalography (SEEG), endovascular recording | How do anatomical locations correspond to recorded objects? | G-006, G-007 |
 | Direct current and slow cortical potentials (SCP) | How must the temporal characteristics and recording conditions of the signal be delimited? | G-008 |
 
@@ -85,8 +85,8 @@ The following are only candidate dependencies in the master blueprint; node exis
 | F/G01 Recording Scales of Neural Electrical Activity | G-001 to G-008: definitions and sources of each recorded object |
 | F/G02 Rhythms and Frequency Bands | G-009 to G-016: rhythms, frequency bands, and event-related modulation |
 
-Further reading directions: D-05 Comparison of SUA, MUA, LFP, ECoG, and EEG Signals; R-03 Neural Representation Foundations of Movement, Speech, and Sensation; R-08 [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Systematic Review|Systematic Review]] of S1 Neural Signals and Neural Foundations. Unverified bidirectional links are not established for now.
+Further reading directions: D-05 Comparison of SUA, MUA, LFP, ECoG, and EEG Signals; R-03 Neural Representation Foundations of Movement, Speech, and Sensation; R-08 Systematic Review of S1 Neural Signals and Neural Foundations. Unverified bidirectional links are not established for now.
 
-## 关键文献与资料
+## References
 
 Editorial basis for this draft: R-02 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1. No verifiable scientific sources have been obtained, so no fabricated citations or blank reference table are generated.

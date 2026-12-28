@@ -1,12 +1,10 @@
 ---
 publish: true
-type: application
-title: "Upper-Limb Motor Rehabilitation After Stroke"
-description: "Introducing the clinical need, staging by illness course, closed-loop training, randomized controlled evidence, long-term functional outcomes, and conditions for translation to home-based rehabilitation for brain–computer interface support of upper-limb motor recovery after stroke."
 aliases:
   - 脑卒中后上肢运动康复
-review_status: needs_review
-agent: GPT-6.2
+title: Upper-Limb Motor Rehabilitation After Stroke
+description: Introducing the clinical need, staging by illness course, closed-loop training, randomized controlled evidence, long-term functional outcomes, and conditions for translation to home-based rehabilitation for brain–computer interface support of upper-limb motor recovery after stroke.
+created: 2026-12-19T06:26:15.530Z
 ---
 
 # Upper-Limb Motor Rehabilitation After Stroke
@@ -58,7 +56,7 @@ This node does not discuss reperfusion therapy for acute stroke, secondary strok
 
 ### Movement-Related Brain Activity and Residual Motor Capacity
 
-Representative rehabilitation systems mainly use scalp electroencephalography (EEG), extracting movement-related features from the sensorimotor rhythm (SMR). [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Imagery|Motor Imagery]] (MI) refers to the mental simulation of a movement that is not required to be actually executed; [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Attempted Movement|Attempted Movement]] requires the patient to attempt to execute the action and may be accompanied by residual movement.
+Representative rehabilitation systems mainly use scalp electroencephalography (EEG), extracting movement-related features from the sensorimotor rhythm (SMR). Motor Imagery (MI) refers to the mental simulation of a movement that is not required to be actually executed; Attempted Movement requires the patient to attempt to execute the action and may be accompanied by residual movement.
 
 Event-related desynchronization (ERD) refers to a reduction in band power relative to baseline. It can serve as a task-related brain activity feature, but is not a direct measure of a complete motor command, muscle strength, or degree of recovery. Clinical systems need to establish control relationships based on the patient's actual signal quality (Tong et al., 2026, PLoS One; Chen & Yun, 2026, J Med Internet Res).
 
@@ -268,14 +266,14 @@ Informed consent, the right to withdraw, access permissions for neural data and 
 
 This node does not provide individual training prescriptions, stimulation parameters, or advice to replace acute stroke treatment.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Bernhardt et al., 2017, Int J Stroke) | Julie Bernhardt et al. (2017). Agreed definitions and a shared vision for new standards in stroke recovery research: The Stroke Recovery and Rehabilitation Roundtable taskforce. | International Journal of Stroke, 2017 | [DOI](https://doi.org/10.1177/1747493017711816) | Expert consensus | Verified publisher and staging-related index; temporal staging does not represent individual recovery limits. |
 | (Wang et al., 2024, Med) | Anxin Wang et al. (2024). Rehabilitation with brain-computer interface and upper limb motor function in ischemic stroke: A randomized controlled trial. | Med 5(6), 559–569.e4 | [DOI](https://doi.org/10.1016/j.medj.2024.02.014); [PubMed](https://pubmed.ncbi.nlm.nih.gov/38642555/) | Multicenter human randomized controlled trial | Verified original abstract index and publicly available publisher design; 296 people, one-month primary outcome, open-label; full text and safety details pending verification. |
 | (Li et al., 2025, J Neuroeng Rehabil) | Dan Li et al. (2025). Effects of brain-computer interface based training on post-stroke upper-limb rehabilitation: a meta-analysis. | Journal of NeuroEngineering and Rehabilitation 22, 44 | [DOI](https://doi.org/10.1186/s12984-025-01588-x); [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11874405/) | Systematic review and meta-analysis | Verified original abstract, inclusion criteria, and publicly available control subgroup excerpts; 21 trials, 886 people, not independently recalculated. |
-| (Chen & Yun, 2026, J Med Internet Res) | HongJie Chen, GuoJun Yun (2026). Efficacy of Brain-Computer Interface Therapy for Upper Limb Rehabilitation in Chronic Stroke: [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Systematic Review\|Systematic Review]] and [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Meta-Analysis\|Meta-Analysis]] of Randomized Controlled Trials. | Journal of Medical Internet Research 28, e79132; 2026-01-28 | [DOI](https://doi.org/10.2196/79132); [Publisher full text](https://www.jmir.org/2026/1/e79132) | Chronic stroke-specific systematic review and meta-analysis | Verified abstract and methods; 21 trials, 650 people, retaining prediction intervals, nonsignificant outcomes, and follow-up limitations. |
+| (Chen & Yun, 2026, J Med Internet Res) | HongJie Chen, GuoJun Yun (2026). Efficacy of Brain-Computer Interface Therapy for Upper Limb Rehabilitation in Chronic Stroke: Systematic Review and Meta-Analysis of Randomized Controlled Trials. | Journal of Medical Internet Research 28, e79132; 2026-01-28 | [DOI](https://doi.org/10.2196/79132); [Publisher full text](https://www.jmir.org/2026/1/e79132) | Chronic stroke-specific systematic review and meta-analysis | Verified abstract and methods; 21 trials, 650 people, retaining prediction intervals, nonsignificant outcomes, and follow-up limitations. |
 | (Tong et al., 2026, PLoS One) | Qifeng Tong et al. (2026). Motor imagery-based brain-computer interface training for upper-limb rehabilitation after subacute stroke: A randomized sham-controlled trial. | PLOS One 21(11), e0363060; 2026-11-20 | [DOI](https://doi.org/10.1371/journal.pone.0363060) | Human sham-feedback randomized controlled trial | Verified publisher abstract, introduction, and registration information; 32 people, 4-week training, MBI and gray matter volume nonsignificant between groups; data not recalculated. |
 | (Leuthardt et al., 2026, Stroke Vasc Interv Neurol) | Eric C. Leuthardt et al. (2026). At-Home BCI Rehabilitation Therapy for Chronic Upper Extremity Deficit After Stroke (BCI-REHAB): A Randomized Trial. | Stroke: Vascular and Interventional Neurology 6, e002345 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/42708130/); [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13549587/); [Trial registration](https://clinicaltrials.gov/study/NCT05965713) | Human home-based randomized controlled trial | Verified original abstract index and publicly available full-text excerpts; 12-week results and conflict-of-interest statement; full sample flow, long-term outcomes, and safety details pending verification. |
 | (FDA, 2021, DEN200046) | U.S. Food and Drug Administration (2021). Neurolutions Upper Extremity Rehabilitation System, De Novo DEN200046. | US FDA, decision date 2021-04-23 | [Official regulatory database and review entry](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?id=DEN200046); [Official announcement](https://content.govdelivery.com/accounts/USFDA/bulletins/2cfa7cb) | Regulatory agency original material | Verified official database, announcement, and publicly available review index; product-specific indications and risks, not a field-wide efficacy guideline. |

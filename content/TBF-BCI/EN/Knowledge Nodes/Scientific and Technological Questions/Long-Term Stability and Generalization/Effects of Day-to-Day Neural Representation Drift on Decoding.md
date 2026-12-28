@@ -1,11 +1,8 @@
 ---
 publish: true
-type: question
-title: "How Does Day-to-Day Neural Representation Drift Affect Decoding?"
-description: "Reviews effects of day-to-day neural representations, sampling changes, and statistical-distribution drift on fixed decoders, drawing on human intracortical, electrocorticographic, and non-invasive EEG studies plus animal latent-dynamics research to clarify stability, plasticity, and validation boundaries."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: How Does Day-to-Day Neural Representation Drift Affect Decoding?
+description: Reviews effects of day-to-day neural representations, sampling changes, and statistical-distribution drift on fixed decoders, drawing on human intracortical, electrocorticographic, and non-invasive EEG studies plus animal latent-dynamics research to clarify stability, plasticity, and validation boundaries.
+created: 2026-12-19T06:26:15.858Z
 ---
 
 # How Does Day-to-Day Neural Representation Drift Affect Decoding?
@@ -35,7 +32,7 @@ This node focuses mainly on same-user cross-day motor or motor-imagery decoding,
 | Neural manifold | Low-dimensional space or geometric structure describing the main co-varying structure of population activity |
 | Cross-day generalization | Ability to maintain task decoding on data from a new day not used to train the evaluated model |
 | Fixed decoder | Specified model parameters held fixed over a defined observation period; whether preprocessing and alignment change must be stated separately |
-| [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Neuroplasticity\|Neuroplasticity]] | Activity or structural change in the nervous system during learning, injury, or other processes, not necessarily harmful drift |
+| Neuroplasticity | Activity or structural change in the nervous system during learning, injury, or other processes, not necessarily harmful drift |
 
 Based on Gallego et al., 2020, Nat Neurosci; Degenhart et al., 2020, Nat Biomed Eng; Natraj et al., 2025, Cell; Pun et al., 2024, Commun Biol. These are node-level analytical conventions, not unified clinical diagnostic or statistical standards. "Manifold stability" must specify whether it refers to dimensionality, covariance structure, relative distances, dynamic trajectories, or similarity after alignment.
 
@@ -229,7 +226,7 @@ This metric is a node-proposed comparison convention, not a pathological or safe
 
 1. Cross-day changes can occur in neural activity, the measurement space, and the decoding/control system; a fixed model is sensitive to baseline, tuning, and channel changes, but model error alone cannot determine the cause.
 2. Instability of single neurons or channels does not necessarily mean the whole population task structure is lost. Both animal and human studies support a degree of latent-structure stability.
-3. [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Neuroplasticity|Neuroplasticity]] may improve control. Daily decoder reset is not necessarily better than preserving an established control mapping.
+3. Neuroplasticity may improve control. Daily decoder reset is not necessarily better than preserving an established control mapping.
 4. Multi-day training, latent-space alignment, and appropriate adaptation can improve cross-day performance in specific systems; these methods cannot guarantee recovery of lost task information.
 5. Evaluation should retain actual recording conditions, fixed-model performance, same-day information content, adaptation-data volume, and closed-loop task outcomes, rather than judging long-term stability from statistical distance or average accuracy alone.
 
@@ -253,9 +250,9 @@ Based on Gallego et al., 2020, Nat Neurosci; Degenhart et al., 2020, Nat Biomed 
 - Can unlabeled drift metrics prospectively identify genuine functional failure with acceptable false-alarm and missed-detection rates?
 - How does task-specific sensitivity to cross-day error determine the actual need for reassessment and adaptation?
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/organization, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Perge et al., 2013, J Neural Eng) | Perge JA, Homer ML, Malik WQ, et al. Intra-day signal instabilities affect decoding performance in an intracortical neural interface system | Journal of Neural Engineering 10(3), 036004 | https://doi.org/10.1088/1741-2560/10/3/036004 | Human recording and functional observation | PubMed abstract and PMC Discussion; intra-day changes and technical/physiological attribution limits |
 | (Gallego et al., 2020, Nat Neurosci) | Gallego JA, Perich MG, Chowdhury RH, Solla SA, Miller LE. Long-term stability of cortical population dynamics underlying consistent behavior | Nature Neuroscience 23, 260–270 | https://doi.org/10.1038/s41593-019-0555-4 | Non-human primate longitudinal neurophysiology | Publisher bibliographic data, PMC abstract, and alignment method; natural movement, not clinical BCI |

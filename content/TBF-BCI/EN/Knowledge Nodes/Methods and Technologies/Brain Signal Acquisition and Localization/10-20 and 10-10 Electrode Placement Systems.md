@@ -1,15 +1,13 @@
 ---
 publish: true
-type: method
+aliases:
+  - International 10–20 system
+  - International 10–10 system
+  - 10/20 system
+  - 10/10 system
 title: 10–20 and 10–10 Electrode Placement Systems
 description: A standardized method that defines EEG electrode positions and nomenclature based on cranial anatomical landmarks and specified proportional arcs along the scalp, supporting acquisition layouts, cross-recording alignment, and spatial model construction.
-aliases:
-- International 10–20 system
-- International 10–10 system
-- 10/20 system
-- 10/10 system
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-19T06:26:15.100Z
 ---
 
 # 10–20 and 10–10 Electrode Placement Systems
@@ -175,7 +173,7 @@ Units are mm or cm; the median, quantiles, extreme positions, and exclusion rule
 
 Correct labels do not guarantee that the cap's actual positions are correct; accurate coordinates do not guarantee good electrode contact. Position diagrams, channel order, left–right landmarks, and events should be checked, along with bad channels, saturation, power-line interference, motion artifacts, and bridging between adjacent electrodes. Abnormally high similarity between electrodes may come from a conductive bridge or from genuine shared activity; a correlation coefficient alone cannot confirm a short circuit.
 
-No unified millimeter-level tolerance applies to all BCI tasks. Source imaging, local spatial filtering, and classification using only a few channels differ in sensitivity to position error; evidence on specific coordinate errors is maintained by the "[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Electrode Localization and Image Registration|Electrode Localization and Image Registration]]" node.
+No unified millimeter-level tolerance applies to all BCI tasks. Source imaging, local spatial filtering, and classification using only a few channels differ in sensitivity to position error; evidence on specific coordinate errors is maintained by the "Electrode Localization and Image Registration" node.
 
 ## Relationship to brain–computer interfaces
 
@@ -199,7 +197,7 @@ The benefit of adding channels should be compared within the same participants, 
 
 ### 4. Public EEG motor and motor-imagery data
 
-(PhysioNet, 2009, EEGMMIDB) contains EEG data acquired by the [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Non-invasive and Software Platforms/BCI2000|BCI2000]] system from 109 volunteers, with more than 1500 recordings, 64 channels, 160 Hz, EDF+, arranged on a subset of 10–10 positions. In principle, each participant has two baseline recordings and 12 task recordings; tasks include actual movement and motor imagery, and event-code meanings change with the run number. For example, T1/T2 have different meanings in left/right hand tasks and in both-fists/both-feet tasks and cannot be treated directly as the same labels across all runs.
+(PhysioNet, 2009, EEGMMIDB) contains EEG data acquired by the BCI2000 system from 109 volunteers, with more than 1500 recordings, 64 channels, 160 Hz, EDF+, arranged on a subset of 10–10 positions. In principle, each participant has two baseline recordings and 12 task recordings; tasks include actual movement and motor imagery, and event-code meanings change with the run number. For example, T1/T2 have different meanings in left/right hand tasks and in both-fists/both-feet tasks and cannot be treated directly as the same labels across all runs.
 
 Official data: <https://physionet.org/content/eegmmidb/1.0.0/>. Reproduction requires checking channel naming order, run types, original annotations, and each participant's usable data, while retaining cross-participant splits. The data have not been downloaded and rerun, nor have individual anomalous recordings been checked file by file. These data support the use of standard labels for large-scale BCI data organization; they are not a controlled trial of the optimality of 64 channels.
 
@@ -217,14 +215,14 @@ To be verified: all extended positions and counting details in the original stan
 
 Electrode localization and image registration (actual coordinates and individual anatomy); EEG source localization (head model and lead field); neural recording reference and grounding strategies (measurement channels and reference). Actual archive names and wikilink targets have not been verified, so plain text is retained for now.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Seeck et al., 2017, Clin Neurophysiol) | Seeck M et al. The standardized EEG electrode array of the IFCN | 128:2070–2077 | <https://doi.org/10.1016/j.clinph.2017.06.254> | Professional guideline | Abstract and searchable full text; 25 electrodes, inferior temporal positions, and placement; figures not verified one by one |
 | (ACNS, 2016, Guideline 2) | American Clinical Neurophysiology Society. Guideline 2: Guidelines for Standard Electrode Position Nomenclature | 2016 | <https://doi.org/10.1097/WNP.0000000000000316> | Professional guideline | Searchable full text; combinatorial naming and inferior temporal positions |
 | (Peltola et al., 2023, Clin Neurophysiol) | Peltola ME et al. Routine and sleep EEG: Minimum recording standards of the IFCN and ILAE | 147:108–120 | <https://doi.org/10.1016/j.clinph.2023.01.002> | Joint guideline | Searchable full text §3.2.1; §3.2.2 based on verification records already obtained by an earlier node; clinical recommendation |
 | (Oostenveld & Praamstra, 2001, Clin Neurophysiol) | Oostenveld R, Praamstra P. The five percent electrode system for high-resolution EEG and ERP measurements | 112:713–719 | <https://pubmed.ncbi.nlm.nih.gov/11275545/> | Original method study | Abstract; 74 and about 345 positions; figures not verified one by one |
 | (Jurcak et al., 2007, Neuroimage) | Jurcak V, Tsuzuki D, Dan I. 10/20, 10/10, and 10/5 systems revisited: their validity as relative head-surface-based positioning systems | 34:1600–1611 | <https://doi.org/10.1016/j.neuroimage.2006.09.024> | Original research | Abstract and searchable full text; 17-person MRI and 329 landmarks, not real placement error |
-| (BIDS, EEG Specification) | Brain Imaging Data Structure contributors. [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography\|Electroencephalography]] | Online specification, verified 2026-12-08 | <https://bids-specification.readthedocs.io/en/stable/modality-specific-files/electroencephalography.html> | Official data specification | Electrode coordinates, units, and channel metadata; version not locked |
+| (BIDS, EEG Specification) | Brain Imaging Data Structure contributors. Electroencephalography | Online specification, verified 2026-12-08 | <https://bids-specification.readthedocs.io/en/stable/modality-specific-files/electroencephalography.html> | Official data specification | Electrode coordinates, units, and channel metadata; version not locked |
 | (PhysioNet, 2009, EEGMMIDB) | Schalk G. EEG Motor Movement/Imagery Dataset | v1.0.0 | <https://doi.org/10.13026/C28G6P> | Public data | Official data description, acquisition parameters, runs, and tasks; not downloaded and rerun |

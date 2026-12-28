@@ -11,8 +11,8 @@ agent: GPT-6.2
 # Verification and Risk Management of Implantable Systems Engineering
 
 > **Topic introduction:** Starting from the actual systems and conditions of use of implanted brain–computer interfaces (BCIs), this topic organizes verification of biological, electrical, mechanical, packaging, software, cybersecurity, and long-term reliability aspects. The reading focus is to identify risk sources, affected objects, actual verification methods, and evidence scope, and to distinguish component testing, system verification, clinical safety, and long-term use.
->
-> **Evidence boundary:** This is a deepened structural review draft. Candidate knowledge is organized according to the master blueprint; reviewed Foundation main text, device design materials, original professional standards, and original verification reports have not yet been obtained. No specific engineering safety limits, test parameters, medical operating procedures, regulatory conformity judgments, or verified risk-control designs are provided.
+
+Candidate knowledge is organized according to the master blueprint; reviewed Foundation main text, device design materials, original professional standards, and original verification reports have not yet been obtained. No specific engineering safety limits, test parameters, medical operating procedures, regulatory conformity judgments, or verified risk-control designs are provided.
 
 ## Topic Scope and Reading Objectives
 
@@ -24,9 +24,9 @@ The reading objective is to be able to trace which actual components, conditions
 
 ## Foundational Knowledge Needed for Understanding
 
-Core candidate dependencies are F/C05 Measurement Physics and Materials, F/C10 Ethics and Translation Concepts, F/H02 Implanted and Endovascular Devices, F/H04 Signal Chain and Implant Packaging, F/M11 Real-Time Integration and Safety, and F/Q05 Safety and [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability|Reliability]].
+Core candidate dependencies are F/C05 Measurement Physics and Materials, F/C10 Ethics and Translation Concepts, F/H02 Implanted and Endovascular Devices, F/H04 Signal Chain and Implant Packaging, F/M11 Real-Time Integration and Safety, and F/Q05 Safety and Reliability.
 
-Priority verification targets include C-046, C-047, C-048, C-054 through C-056, and C-124, together with C-116 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Medical Device Risk Management|Medical Device Risk Management]], C-117 Lifecycle and Regulatory Pathways, and C-118 Clinical Trials and Post-Market Surveillance. M-153, M-155, and M-164 in F/M12 supplement clinical risk, human factors, and cybersecurity background.
+Priority verification targets include C-046, C-047, C-048, C-054 through C-056, and C-124, together with C-116 Medical Device Risk Management, C-117 Lifecycle and Regulatory Pathways, and C-118 Clinical Trials and Post-Market Surveillance. M-153, M-155, and M-164 in F/M12 supplement clinical risk, human factors, and cybersecurity background.
 
 Formal main text should separately define professional concepts such as actual hazard, failure, risk, verification object, test conditions, and residual risk; specific definitions and evaluation methods are subject to reviewed nodes and applicable materials.
 
@@ -84,7 +84,7 @@ Different interfaces may involve different risks and conditions of use, which mu
 
 ### 4. Biocompatibility and Tissue Response
 
-C-055 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Biocompatibility|Biocompatibility]], C-056 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Foreign Body Response and Glial Scar|Foreign Body Response and Glial Scar]], and M-135 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Biocompatibility Evaluation Methods|Biocompatibility Evaluation Methods]] are the core.
+C-055 Biocompatibility, C-056 Foreign Body Response and Glial Scar, and M-135 Biocompatibility Evaluation Methods are the core.
 
 Formal main text needs to verify specific materials and processing state, actual tissue contact, contact extent and duration, test object, evaluation endpoints, and study limitations. Evaluation boundaries for the device surface and the whole device should be recorded separately.
 
@@ -100,7 +100,7 @@ This section provides no implantation surgery, infection management, postoperati
 
 ### 6. Electrode Interface, Electrochemistry, and Recording Quality
 
-C-046 Electrode–Electrolyte Interface, C-047 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Electrode Impedance|Electrode Impedance]], C-048 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Electrochemical Charge Injection|Electrochemical Charge Injection]], and C-124 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Electrode Polarization and Charge Balance|Electrode Polarization and Charge Balance]] are planned as candidate knowledge entry points.
+C-046 Electrode–Electrolyte Interface, C-047 Electrode Impedance, C-048 Electrochemical Charge Injection, and C-124 Electrode Polarization and Charge Balance are planned as candidate knowledge entry points.
 
 | Reading object | Evidence to be verified |
 | --- | --- |
@@ -114,7 +114,7 @@ Electrical requirements for recording and stimulation must be organized separate
 
 ### 7. Mechanical Reliability, Materials, and Connections
 
-H-019 [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Implantable and Endovascular Devices/Microelectrode Materials and Surface Coatings|Microelectrode Materials and Surface Coatings]], H-020 Implanted Leads and Connectors, H-021 [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Implantable and Endovascular Devices/Stretchable and Soft-Tissue-Matched Neural Electrodes|Stretchable and Soft-Tissue-Matched Neural Electrodes]], and Q-029 are the main candidate entry points.
+H-019 Microelectrode Materials and Surface Coatings, H-020 Implanted Leads and Connectors, H-021 Stretchable and Soft-Tissue-Matched Neural Electrodes, and Q-029 are the main candidate entry points.
 
 Verify the actual device structure, test object, environment, mechanical load or motion conditions, connection status, observation period, and failure records. For the relation between structural changes and electrical performance, retain actual supporting evidence.
 
@@ -122,7 +122,7 @@ Failures of mechanics, materials, packaging, and connections cannot be distingui
 
 ### 8. Signal Chain, Electrical Safety, and Electromagnetic Compatibility
 
-C-054 and M-134 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Electromagnetic Compatibility and Electrical Safety Testing|Electromagnetic Compatibility and Electrical Safety Testing]] are planned to be combined to cover relevant signal-chain components of F/H04.
+C-054 and M-134 Electromagnetic Compatibility and Electrical Safety Testing are planned to be combined to cover relevant signal-chain components of F/H04.
 
 | Candidate component | Verification reading focus |
 | --- | --- |
@@ -160,7 +160,7 @@ Normal communication does not prove power-supply and thermal safety, and nominal
 
 ### 11. Neural Stimulation Safety and Coordination with Recording
 
-M-133 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Electrical Stimulation Safety Testing|Electrical Stimulation Safety Testing]], C-048, C-124, and Q-030 Neural Stimulation Injury Risk are the main candidate objects, supplemented by M-124 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Neural Writing and Feedback Technologies/Stimulation and Recording Timing Coordination|Stimulation and Recording Timing Coordination]].
+M-133 Electrical Stimulation Safety Testing, C-048, C-124, and Q-030 Neural Stimulation Injury Risk are the main candidate objects, supplemented by M-124 Stimulation and Recording Timing Coordination.
 
 If an actual system has a neural stimulation function, formal main text needs to verify stimulation targets, devices, conditions of use, actual professional safety testing, related adverse events, and recording quality. Evaluation for stimulators should not be applied unconditionally to recording-only systems.
 
@@ -168,7 +168,7 @@ No stimulation dose, waveform design, body-location configuration, or test opera
 
 ### 12. Real-Time Software, Timing, and Closed-Loop System Testing
 
-M-125 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Real-Time Processing and Buffer Scheduling|Real-Time Processing and Buffer Scheduling]], M-126 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Latency Measurement and Clock Synchronization Verification|Latency Measurement and Clock Synchronization Verification]], M-127 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Closed-Loop Online Debugging|Closed-Loop Online Debugging]], and M-128 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Hardware-in-the-Loop Testing|Hardware-in-the-Loop Testing]] are the core.
+M-125 Real-Time Processing and Buffer Scheduling, M-126 Latency Measurement and Clock Synchronization Verification, M-127 Closed-Loop Online Debugging, and M-128 Hardware-in-the-Loop Testing are the core.
 
 | Candidate verification method | Actual object to be verified |
 | --- | --- |
@@ -189,7 +189,7 @@ For actual safe states and degradation, record their definition, applicable devi
 
 ### 14. Neural Data, Cybersecurity, and Unauthorized Control
 
-M-130 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Neural Data Encryption and Access Control|Neural Data Encryption and Access Control]], M-164 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/Medical Device Cybersecurity Threat Modeling|Medical Device Cybersecurity Threat Modeling]], and Q-033 are the core.
+M-130 Neural Data Encryption and Access Control, M-164 Medical Device Cybersecurity Threat Modeling, and Q-033 are the core.
 
 | Reading object | Real governance or verification material to be verified |
 | --- | --- |
@@ -203,7 +203,7 @@ This section organizes only protection and risk evidence; it provides no attack 
 
 ### 15. Long-Term Reliability Testing and Failure Analysis
 
-M-136 Long-Term Implantation [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability|Reliability]] Testing, Q-029, and P-03 are the core.
+M-136 Long-Term Implantation Reliability Testing, Q-029, and P-03 are the core.
 
 Formal main text should retain the actual test environment, samples, device version, duration, evaluation metrics, failure definitions, and study limitations. Accelerated testing, bench testing, real implantation observation, and clinical follow-up must be recorded separately.
 
@@ -249,7 +249,7 @@ No reviewed design or test materials are currently available, so no separate rep
 
 This draft establishes a candidate framework for the twelve devices of F/H02, the fifteen signal-chain and packaging components of F/H04, the twelve verification methods of F/M11, and the seven risk questions of F/Q05, preserving separate evidence boundaries for biological, electrical, mechanical, software, network, and long-term safety.
 
-Engineering verification results, residual risks, long-term safety, or compliance status of any actual device cannot currently be verified. Formal curation should retain scope of application, original professional materials, system version, and actual verification conditions item by item; this structural review draft must not serve as an engineering safety plan or compliance proof.
+Engineering verification results, residual risks, long-term safety, or compliance status of any actual device cannot currently be verified. Formal curation should retain scope of application, original professional materials, system version, and actual verification conditions item by item; this document must not serve as an engineering safety plan or compliance proof.
 
 ## Foundation Nodes and Further Reading
 
@@ -260,12 +260,12 @@ Engineering verification results, residual risks, long-term safety, or complianc
 | F/H02 Implanted and Endovascular Devices | H-010 to H-021: twelve devices |
 | F/H04 Signal Chain and Implant Packaging | H-028 to H-040, H-052, H-053: fifteen components |
 | F/M11 Real-Time Integration and Safety | M-125 to M-136: twelve methods |
-| F/Q05 Safety and [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability\|Reliability]] | Q-028 to Q-034: seven questions |
+| F/Q05 Safety and Reliability | Q-028 to Q-034: seven questions |
 | F/M09, F/M10, F/M12 (supplementary candidates) | Commands, stimulation coordination, human factors, risk–benefit, and cybersecurity |
 | F/M08, F/C09, F/Q06 (supplementary candidates) | Model anomalies, reliability evaluation, and sustained use |
 
 The above are candidate mappings pending verification. Further reading directions: R-06, R-09, R-13, R-14, R-15, R-17, R-19, R-32, R-33, R-35, R-36, R-37; P-03, P-05, P-08, P-11. Candidate navigation entries: N/E03, N/Q07.
 
-## 关键文献与资料
+## References
 
 Editorial basis: R-34 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; _BCI Knowledge Curation Construction Agent Prompt v1.0_. The above materials serve only to determine scope and organizational conventions and do not constitute engineering verification, device safety, or regulatory evidence. Reviewed Foundation main text, original applicable standards, actual test reports, and clinical materials have not been obtained, so no scientific citations or reference table are generated for now.

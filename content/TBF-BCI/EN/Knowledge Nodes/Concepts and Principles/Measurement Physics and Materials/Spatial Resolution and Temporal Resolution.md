@@ -1,11 +1,20 @@
 ---
 publish: true
-type: concept
-title: "Spatial and Temporal Resolution"
-description: "Clarifies the multiple operational definitions of spatial/temporal resolution, the chain of physical and algorithmic trade-offs, and the methodological reasons why values across modalities cannot be compared directly."
-aliases: ["Spatial Resolution", "Temporal Resolution", "spatial resolution", "temporal resolution", "PSF", "Point Spread Function", "FWHM", "Full Width at Half Maximum", "Localization Precision", "localization precision", "Effective Resolution"]
-review_status: needs_review
-agent: Qwen3.8-Flash
+aliases:
+  - Spatial Resolution
+  - Temporal Resolution
+  - spatial resolution
+  - temporal resolution
+  - PSF
+  - Point Spread Function
+  - FWHM
+  - Full Width at Half Maximum
+  - Localization Precision
+  - localization precision
+  - Effective Resolution
+title: Spatial and Temporal Resolution
+description: Clarifies the multiple operational definitions of spatial/temporal resolution, the chain of physical and algorithmic trade-offs, and the methodological reasons why values across modalities cannot be compared directly.
+created: 2026-12-18T17:52:05.869Z
 ---
 
 # Spatial and Temporal Resolution
@@ -101,7 +110,7 @@ agent: Qwen3.8-Flash
 - This node provides no numerical ranking among modalities; the qualitative ratings in the table come from a single review (secondary convention) and have not obtained independent replication verification.
 - All cited orders of magnitude (1.1 mm, 3.5 mm, 1 cycle/9 mm, 1/√N, 200–500 ms, 1–2 s, 100 μm, 1.2±1/2.2±1.3, 1–2 cm, ≤15 mm, "halved/about one third") are results of abstract-level or full-text-level sources under their own conditions—the value holds under that convention; where conditions are missing this library treats it as "not yet verified."
 - Hämäläinen et al. 1993 (MEG review, Rev Mod Phys 65:413–497), as a classic source for MEG theory and instrumentation, was verified only for title and publication information (the publisher provided no abstract) and is not used for any numerical claim.
-- Formal definition texts for terms such as "effective resolution" and "time constant" in different engineering standards (IEC/AIUM, etc.) have not yet been verified in this library; for ultrasound conventions see the [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Ultrasound Doppler Effect|Ultrasound Doppler Effect]] node and the skeleton nodes in this directory, "[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Sampling Theorem and Aliasing|Sampling Theorem and Aliasing]]" and "[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Signal-to-Noise Ratio (SNR)|Signal-to-Noise Ratio (SNR)]]" (the latter two are not yet fully built and are mentioned in plain text only).
+- Formal definition texts for terms such as "effective resolution" and "time constant" in different engineering standards (IEC/AIUM, etc.) have not yet been verified in this library; for ultrasound conventions see the [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Ultrasound Doppler Effect|Ultrasound Doppler Effect]] node and the skeleton nodes in this directory, "Sampling Theorem and Aliasing" and "Signal-to-Noise Ratio (SNR)" (the latter two are not yet fully built and are mentioned in plain text only).
 
 ## Related Nodes (As Needed)
 
@@ -113,9 +122,9 @@ agent: Qwen3.8-Flash
 - [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Effect Size and Confidence Interval|Effect Size and Confidence Interval]] / [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/Levels of Research Evidence and Bias|Levels of Research Evidence and Bias]]: statistical and evidentiary standards when reporting resolution values
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)|Brain-Computer Interface (BCI)]]
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author(s)/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | Wheelock et al., 2019, Rev Sci Instrum | Wheelock MD, Culver JP, Eggebrecht AT. High-density diffuse optical tomography for imaging human brain function | Rev Sci Instrum, 2019, 90(5):051101 | 10.1063/1.5086809 | Review (CC-BY, PMC open access) | Full-text level: EEG/MEG/ECoG millisecond-scale claim, qualitative ratings in Table I, fNIRS 1–2 cm and HD-DOT ≤15 mm conventions; qualitative ratings are a secondary compilation |
 | Engel et al., 1997, Cereb Cortex | Engel SA, Zhang X, Wandell BA. Retinotopic organization in human visual cortex and the precision of fMRI | Cereb Cortex, 1997, 7(2):181–192 | 10.1093/cercor/7.2.181 | Primary research | Abstract-level: localization 1.1 mm, 60%@1 cycle/9 mm, LSF FWHM≈3.5 mm; applicable only to the human V1 retinotopic paradigm convention |
@@ -128,5 +137,5 @@ agent: Qwen3.8-Flash
 | Soulioti et al., 2025, Phys Med Biol | Soulioti DE, Jones J, Pinton G. Quantification of the relative contribution of phase aberration and reverberation in transcranial ultrasound imaging | Phys Med Biol, 2025, 70(16):165010 | 10.1088/1361-6560/adf2f3 | Simulation study (PMC open access) | Full-text level: effects of skull phase aberration + reverberation on effective PSF/contrast and their depth dependence; in silico convention |
 | Aaslid et al., 1982, J Neurosurg | Aaslid R, Lindegaard KF, Markus H, Nornes H. Noninvasive transcranial Doppler ultrasound recording of flow velocity in basal cerebral arteries | J Neurosurg, 1982, 57(6):769–774 | 10.3171/jns.1982.57.6.0769 | Primary research | Abstract-level: technical convention of continuous TCD flow-velocity monitoring (temporal channel real-time, spatial vascular territory); no quantitative resolution |
 | Tortoli et al., 2026, IEEE Trans Ultrason | Tortoli P, et al. Design of a Multiangle Multidepth Flow Phantom for Ultrasound Flow Calibration | IEEE Trans Ultrason Ferroelectr Freq Control, 2026, 73(6):658–668 | 10.1109/TUSON.2026.3689951 | Phantom study | Abstract-level: beam-width/gate design alters spectral broadening and velocity estimation (an example of setting–resolution coupling); in vitro convention |
-| Hämäläinen et al., 1993, Rev Mod Phys | Hämäläinen M, et al. [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Magnetoencephalography\|Magnetoencephalography]]—theory, instrumentation, and applications to noninvasive studies of the working human brain | Rev Mod Phys, 1993, 65:413–497 | 10.1103/RevModPhys.65.413 | Review | Title and publication information only (publisher provided no abstract): existence of the MEG methodological framework; supports no numerical values |
+| Hämäläinen et al., 1993, Rev Mod Phys | Hämäläinen M, et al. Magnetoencephalography—theory, instrumentation, and applications to noninvasive studies of the working human brain | Rev Mod Phys, 1993, 65:413–497 | 10.1103/RevModPhys.65.413 | Review | Title and publication information only (publisher provided no abstract): existence of the MEG methodological framework; supports no numerical values |
 | Moeller et al., 2013/2020, Springer chapter | Moeller S, Siniatchkin M, Gotman J. Simultaneous EEG and fMRI Recordings (EEG–fMRI) | In fMRI (Springer), 2013:269–281; 2020:175–191 | 10.1007/978-3-642-34342-1\_20; 10.1007/978-3-030-41874-8\_13 | Methodological chapter | Title and version information only: existence of a source on simultaneous EEG–fMRI acquisition and processing (including the effect of averaging/filtering on temporal conventions); full text not obtained |

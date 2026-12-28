@@ -1,16 +1,14 @@
 ---
 publish: true
-type: method
+aliases:
+  - Closed-loop online debugging
+  - Online BCI calibration
+  - Real-time closed-loop validation
+  - BCI online troubleshooting
+  - Closed-loop real-time debugging
 title: Closed-Loop Online Debugging
 description: Under real-time constraints and feedback conditions, perform layered diagnosis, calibration, verification, and controlled changes on the acquisition, synchronization, feature, decoding, execution, and feedback chain of a brain–computer interface, maintaining observable, reproducible, and safe system operation.
-aliases:
-- Closed-loop online debugging
-- Online BCI calibration
-- Real-time closed-loop validation
-- BCI online troubleshooting
-- Closed-loop real-time debugging
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-18T18:24:59.032Z
 ---
 
 # Closed-Loop Online Debugging
@@ -38,7 +36,7 @@ This node is a BCI engineering method spanning recording modalities, applicable 
 | Execution and feedback | Commands, communication, and effectors | Actual execution and observable feedback |
 | Safety and operations | Logs, quality status, and risk controls | Anomaly handling, fallback records, and traceable versions |
 
-Schalk and colleagues' [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Non-invasive and Software Platforms/BCI2000|BCI2000]] organizes the system into four modules: data source, signal processing, user application, and operator interface. This architecture provides a basis for layered testing; this node further refines responsibility boundaries for synchronization, control, and actual output as an engineering clarification, not as a requirement that all BCIs use [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Non-invasive and Software Platforms/BCI2000|BCI2000]] (Schalk et al., 2004, IEEE TBME).
+Schalk and colleagues' BCI2000 organizes the system into four modules: data source, signal processing, user application, and operator interface. This architecture provides a basis for layered testing; this node further refines responsibility boundaries for synchronization, control, and actual output as an engineering clarification, not as a requirement that all BCIs use BCI2000 (Schalk et al., 2004, IEEE TBME).
 
 ## Fundamental Principles
 
@@ -172,7 +170,7 @@ Jarosiewicz and colleagues demonstrated self-calibrating communication by automa
 
 ### 1. Staged Debugging and Gate Criteria
 
-The following stages are an engineering verification framework suggested by this node, synthesized from [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Non-invasive and Software Platforms/BCI2000|BCI2000]]'s modular architecture, real-time latency studies, and medical-device software verification principles; they are not the only process prescribed verbatim by any regulator (Schalk et al., 2004, IEEE TBME; Wilson et al., 2010, IEEE TBME; FDA, 2023, Device Software Functions).
+The following stages are an engineering verification framework suggested by this node, synthesized from BCI2000's modular architecture, real-time latency studies, and medical-device software verification principles; they are not the only process prescribed verbatim by any regulator (Schalk et al., 2004, IEEE TBME; Wilson et al., 2010, IEEE TBME; FDA, 2023, Device Software Functions).
 
 | Stage | Environment and task | Basis for entering the next stage |
 | --- | --- | --- |
@@ -284,9 +282,9 @@ The FDA 2023 guidance on physiologic closed-loop control technology addresses me
 
 ### 1. Modular BCI2000 and Real-Time Measurement
 
-(Schalk et al., 2004, IEEE TBME) proposed the general-purpose [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Non-invasive and Software Platforms/BCI2000|BCI2000]] platform, describing the data source, signal processing, user application, and operator interface. It supports modularizing devices, algorithms, and tasks in research; it does not prove that any configuration has deterministic real-time performance.
+(Schalk et al., 2004, IEEE TBME) proposed the general-purpose BCI2000 platform, describing the data source, signal processing, user application, and operator interface. It supports modularizing devices, algorithms, and tasks in research; it does not prove that any configuration has deterministic real-time performance.
 
-(Wilson et al., 2010, IEEE TBME) measured latencies across several [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Non-invasive and Software Platforms/BCI2000|BCI2000]] configurations, sampling rates, and channel counts, distinguishing ADC, processing, and actual feedback output. The searchable full text, Table II describes the configurations, and in the Results the relationship of video output latency to channel count, sampling rate, and task differs from processing latency. The abstract and public manuscript excerpt <https://pmc.ncbi.nlm.nih.gov/articles/PMC3161621/> were checked; all measured latencies in Table II were not verified item by item, and no universal millisecond ceiling is stated.
+(Wilson et al., 2010, IEEE TBME) measured latencies across several BCI2000 configurations, sampling rates, and channel counts, distinguishing ADC, processing, and actual feedback output. The searchable full text, Table II describes the configurations, and in the Results the relationship of video output latency to channel count, sampling rate, and task differs from processing latency. The abstract and public manuscript excerpt <https://pmc.ncbi.nlm.nih.gov/articles/PMC3161621/> were checked; all measured latencies in Table II were not verified item by item, and no universal millisecond ceiling is stated.
 
 ### 2. Matched Human Comparison of Open-Loop and Closed-Loop Calibration
 
@@ -308,7 +306,7 @@ Here target inference uses completed behavioral information for later calibratio
 
 ### 6. Formal Study of LSL Multimodal Synchronization
 
-(Kothe et al., 2025, Imaging Neurosci) formal paper doi:10.1162/IMAG.a.136 describes network data streams, timestamps, offset and jitter correction, and connection recovery. Public full text: <https://pmc.ncbi.nlm.nih.gov/articles/PMC12434378/>; in the EEG/EMG synchronization example the corrected difference is less than 0.5 ms. This round checked the formal abstract and figure-caption search excerpts and does not treat the result as a latency guarantee for all network hardware. [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] requires retaining device-side buffering, drivers, software versions, network topology, and independent synchronization measurements, not merely comparing timestamp fields.
+(Kothe et al., 2025, Imaging Neurosci) formal paper doi:10.1162/IMAG.a.136 describes network data streams, timestamps, offset and jitter correction, and connection recovery. Public full text: <https://pmc.ncbi.nlm.nih.gov/articles/PMC12434378/>; in the EEG/EMG synchronization example the corrected difference is less than 0.5 ms. This round checked the formal abstract and figure-caption search excerpts and does not treat the result as a latency guarantee for all network hardware. Reproducibility requires retaining device-side buffering, drivers, software versions, network topology, and independent synchronization measurements, not merely comparing timestamp fields.
 
 ## Applicability Limits and Failure Conditions
 
@@ -323,13 +321,13 @@ To be supplemented: independent benchmarks of real-time scheduling and worst-cas
 
 ## Related Nodes
 
-Stimulation–Recording Timing Coordination; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Neural Recording Reference and Grounding Strategies|Neural Recording Reference and Grounding Strategies]]; Stimulation Parameter Coding and Sensory Calibration; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Neural Writing and Feedback Technologies/Closed-Loop Deep Brain Stimulation (aDBS)|Closed-Loop Deep Brain Stimulation (aDBS)]]; Brain-Triggered Spinal Cord Electrical Stimulation; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Electromagnetic Compatibility and Electrical Safety Testing|Electromagnetic Compatibility and Electrical Safety Testing]]. Actual archives and backlinks have not been checked.
+Stimulation–Recording Timing Coordination; Neural Recording Reference and Grounding Strategies; Stimulation Parameter Coding and Sensory Calibration; Closed-Loop Deep Brain Stimulation (aDBS); Brain-Triggered Spinal Cord Electrical Stimulation; Electromagnetic Compatibility and Electrical Safety Testing. Actual archives and backlinks have not been checked.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institution, year and title | Journal / release information | DOI / stable link | Nature of source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
-| (Schalk et al., 2004, IEEE TBME) | Schalk G et al. [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Non-invasive and Software Platforms/BCI2000\|BCI2000]]: a general-purpose brain-computer interface (BCI) system | 51:1034–1043 | <https://doi.org/10.1109/TBME.2004.827072> | Method and platform paper | Formal abstract and research-institution records; modular architecture |
+| (Schalk et al., 2004, IEEE TBME) | Schalk G et al. BCI2000: a general-purpose brain-computer interface (BCI) system | 51:1034–1043 | <https://doi.org/10.1109/TBME.2004.827072> | Method and platform paper | Formal abstract and research-institution records; modular architecture |
 | (Wilson et al., 2010, IEEE TBME) | Wilson JA et al. A procedure for measuring latencies in brain-computer interfaces | 2010 Jul | <https://doi.org/10.1109/TBME.2010.2047259> | Engineering primary study | Formal abstract and public full-text excerpts; actual latency and output, tables not recalculated |
 | (Jarosiewicz et al., 2013, J Neural Eng) | Jarosiewicz B et al. Advantages of closed-loop calibration in intracortical brain–computer interfaces for people with tetraplegia | 10:046012 | <https://doi.org/10.1088/1741-2560/10/4/046012> | Human methodological study | Abstract; two people, matched open/closed-loop calibration |
 | (Gilja et al., 2012, Nat Neurosci) | Gilja V et al. A high-performance neural prosthesis enabled by control algorithm design | 15:1752–1757 | <https://doi.org/10.1038/nn.3265> | Animal primary study | Abstract and public results excerpts; ReFIT-KF and feedback intent |

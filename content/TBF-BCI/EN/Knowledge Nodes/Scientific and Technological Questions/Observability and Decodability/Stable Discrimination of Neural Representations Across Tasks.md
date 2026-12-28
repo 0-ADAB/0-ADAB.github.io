@@ -1,11 +1,8 @@
 ---
 publish: true
-type: question
-title: "Can Neural Representations of Different Tasks Be Stably Distinguished?"
-description: "Organizes evidence on the discriminability of neural activity during motor imagery, cognitive tasks, and movement directions, distinguishing within-session decoding, cross-session stability, cross-subject generalization, and representational-level stability, and explaining the corresponding evidence boundaries."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: Can Neural Representations of Different Tasks Be Stably Distinguished?
+description: Organizes evidence on the discriminability of neural activity during motor imagery, cognitive tasks, and movement directions, distinguishing within-session decoding, cross-session stability, cross-subject generalization, and representational-level stability, and explaining the corresponding evidence boundaries.
+created: 2026-12-19T06:26:15.728Z
 ---
 
 # Can Neural Representations of Different Tasks Be Stably Distinguished?
@@ -49,7 +46,7 @@ The following levels should be distinguished:
 | Level | Examples | Question that can be answered |
 | --- | --- | --- |
 | Neural activity | Single-neuron firing, neural population activity | Which activity is task-related? |
-| Actual observed signal | [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography\|Electroencephalography]] (EEG), magnetoencephalography (MEG), blood-oxygen-level-dependent (BOLD) signal in functional magnetic resonance imaging (fMRI) | Which task-related differences can be observed with a given recording method? |
+| Actual observed signal | Electroencephalography (EEG), magnetoencephalography (MEG), blood-oxygen-level-dependent (BOLD) signal in functional magnetic resonance imaging (fMRI) | Which task-related differences can be observed with a given recording method? |
 | Analyzed representation | EEG band power, spatial features, fMRI multivoxel activity patterns, low-dimensional latent dynamics of population activity | Under a given feature set or model, what are the differences and similarities among task conditions? |
 | Decoding outcome | Task-class prediction, movement-target prediction | Can these observations or features support prediction on data not used for training? |
 
@@ -282,13 +279,13 @@ Based on the verified studies in this node, the following questions cannot yet r
 
 The above are specific questions that the selected evidence cannot adequately answer, not assertions that no relevant research exists in the field as a whole. Specific clinical populations, non-motor EEG paradigms, and cross-device long-term validation were not comprehensively verified in this node, and their conclusions should be evaluated together with the corresponding studies.
 
-## 关键文献与资料
+## References
 
 The following sources are all used in the main text; verification date: 2026-12-07. The verification scope is stated in the last column; statements supported by formal abstracts have not been expanded into conclusions verified against the full text.
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
-| (Pfurtscheller et al., 1997, Electroencephalogr Clin Neurophysiol) | Pfurtscheller G, Neuper C, Flotzinger D, Pregenzer M. (1997). EEG-based discrimination between imagination of right and left hand movement. | [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography\|Electroencephalography]] and Clinical Neurophysiology, 103(6), 642–651. | [DOI](https://doi.org/10.1016/S0013-4694\(97\)00080-1)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/9546492/) | Original experimental study | Verified PubMed abstract: left/right-hand imagery, online accuracy, repeated-session ERD/ERS; 3-participant sample, does not support long-term fixed-model performance. |
+| (Pfurtscheller et al., 1997, Electroencephalogr Clin Neurophysiol) | Pfurtscheller G, Neuper C, Flotzinger D, Pregenzer M. (1997). EEG-based discrimination between imagination of right and left hand movement. | Electroencephalography and Clinical Neurophysiology, 103(6), 642–651. | [DOI](https://doi.org/10.1016/S0013-4694\(97\)00080-1)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/9546492/) | Original experimental study | Verified PubMed abstract: left/right-hand imagery, online accuracy, repeated-session ERD/ERS; 3-participant sample, does not support long-term fixed-model performance. |
 | (Tangermann et al., 2012, Front Neurosci) | Tangermann M et al. (2012). Review of the BCI Competition IV. | Frontiers in Neuroscience, 6, 55. | [DOI / full text](https://doi.org/10.3389/fnins.2012.00055) | Review of competition organizers' data and benchmark results | Verified publisher full text Sections 5.2–5.6 and Table 3: four-class motor imagery, cross-day testing, κ, delay, and EOG restrictions; not an online control validation. |
 | (Ma et al., 2022, Sci Data) | Ma J, Yang B, Qiu W, Li Y, Gao S, Xia X. (2022). A large EEG dataset for studying cross-session variability in motor imagery brain-computer interface. | Scientific Data, 9, 531. | [DOI](https://doi.org/10.1038/s41597-022-01647-1)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/36050394/) | Original data paper and benchmark analysis | Verified PubMed abstract: 25 participants, 5 days, WS/CS/CSA results; full-text adaptation parameters, target data volume, and detailed statistical comparisons not fully verified. |
 | (Halme & Parkkonen, 2018, Sci Rep) | Halme H-L, Parkkonen L. (2018). Across-subject offline decoding of motor imagery from MEG and EEG. | Scientific Reports, 8, 10087. | [DOI](https://doi.org/10.1038/s41598-018-28295-z)；[author institution archive](https://research.aalto.fi/en/publications/across-subject-offline-decoding-of-motor-imagery-from-meg-and-eeg/)；[name erratum](https://doi.org/10.1038/s41598-018-30241-y) | Original experimental and offline decoding study | Verified formal abstract from the authors' institution and publisher erratum: cross-subject MI classification, negative result for passive movement training; full-text sample and training details not fully verified. |

@@ -1,12 +1,10 @@
 ---
 publish: true
-type: application
-title: "Lower-Limb Motor Rehabilitation After Stroke"
-description: "Introducing the clinical need, closed-loop training approaches, lower-limb movement and balance and gait outcomes, clinical controlled evidence, and safety limitations for brain–computer interface support of lower-limb motor recovery after stroke."
 aliases:
   - 脑卒中后下肢运动康复
-review_status: needs_review
-agent: GPT-6.2
+title: Lower-Limb Motor Rehabilitation After Stroke
+description: Introducing the clinical need, closed-loop training approaches, lower-limb movement and balance and gait outcomes, clinical controlled evidence, and safety limitations for brain–computer interface support of lower-limb motor recovery after stroke.
+created: 2026-12-19T06:26:15.533Z
 ---
 
 # Lower-Limb Motor Rehabilitation After Stroke
@@ -42,7 +40,7 @@ This node centers on the lower-limb motor function of stroke patients themselves
 
 ### Movement-Related Brain Activity and Intention Recognition
 
-Representative approaches use scalp electroencephalography (EEG), establishing control relationships from [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Imagery|Motor Imagery]] (MI), [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Attempted Movement|Attempted Movement]], or other task-related EEG features.
+Representative approaches use scalp electroencephalography (EEG), establishing control relationships from Motor Imagery (MI), Attempted Movement, or other task-related EEG features.
 
 Motor imagery does not require actual execution of the movement; attempted movement requires actively trying to produce the action and may be accompanied by residual electromyographic activity. Event-related desynchronization (ERD) is a reduction in band power relative to baseline; it can serve as a movement-related feature, but cannot be directly interpreted as muscle strength, movement trajectory, or a complete neural command.
 
@@ -224,14 +222,14 @@ Informed consent, the right to withdraw and pause training, access permissions f
 
 This node does not provide individual training prescriptions, electrical stimulation parameters, or unsupervised gait operating procedures.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Chung et al., 2020, Medicine) | Eunjung Chung, Byoung-Hee Lee, Sujin Hwang (2020). Therapeutic effects of brain-computer interface-controlled functional electrical stimulation training on balance and gait performance for stroke: A pilot randomized controlled trial. | Medicine 99(51), e22612 | [DOI](https://doi.org/10.1097/MD.0000000000022612)；[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7748200/) | Human randomized exploratory trial | Original abstract and publisher table excerpts; 25 analyzed, short-term gait results; long-term follow-up, safety, and assistance state at testing pending verification. |
 | (Biswas et al., 2024, BMC Neurol) | Piyashi Biswas et al. (2024). A single-center, assessor-blinded, randomized controlled clinical trial to test the safety and efficacy of a novel brain-computer interface controlled functional electrical stimulation (BCI-FES) intervention for gait rehabilitation in the chronic stroke population. | BMC Neurology 24, 200 | [DOI](https://doi.org/10.1186/s12883-024-03710-3)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/38872109/) | Clinical trial protocol | Verified original abstract and follow-up figure caption; 66 planned and primary outcome, not efficacy results. |
 | (Wan et al., 2025, J Neuroeng Rehabil) | Chunli Wan et al. (2025). Effects of dual-task mode brain-computer interface based on motor imagery and virtual reality on balance and attention in patients with stroke: a randomized controlled pilot trial. | Journal of NeuroEngineering and Rehabilitation 22, 187 | [DOI](https://doi.org/10.1186/s12984-025-01730-9)；[Publisher full text](https://link.springer.com/article/10.1186/s12984-025-01730-9) | Human randomized exploratory trial | Verified abstract, Results, and post-registration primary-outcome change; 38 randomized, 30 completed, retaining the nonsignificant FMA-LE result. |
-| (Zhai et al., 2026, Neurorehabil Neural Repair) | Xiaoxue Zhai et al. (2026). Effect of Brain-Computer Interface-Controlled Ankle Robot Training on Post-Stroke Motor Rehabilitation and Resting QEEG [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Neuroplasticity\|Neuroplasticity]]: A Randomized Controlled Trial. | Neurorehabilitation and Neural Repair 40(4), 278–290；online 2026-02-12 | [DOI](https://doi.org/10.1177/15459683251412286)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/41677796/) | Human randomized controlled trial | Verified original abstract; 32 people, 2-week active control; long-term, complete effect sizes, and safety data pending verification. |
+| (Zhai et al., 2026, Neurorehabil Neural Repair) | Xiaoxue Zhai et al. (2026). Effect of Brain-Computer Interface-Controlled Ankle Robot Training on Post-Stroke Motor Rehabilitation and Resting QEEG Neuroplasticity: A Randomized Controlled Trial. | Neurorehabilitation and Neural Repair 40(4), 278–290；online 2026-02-12 | [DOI](https://doi.org/10.1177/15459683251412286)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/41677796/) | Human randomized controlled trial | Verified original abstract; 32 people, 2-week active control; long-term, complete effect sizes, and safety data pending verification. |
 | (Liu et al., 2026, Front Neurol) | Changshuo Liu et al. (2026). Effects of brain-computer interface-based rehabilitation on lower limb function and activities of daily living after stroke: a systematic review and meta-analysis. | Frontiers in Neurology 17, 1746958；2026-02-25 | [DOI](https://doi.org/10.3389/fneur.2026.1746958)；[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12975493/) | Systematic review and meta-analysis | Verified abstract, methods, and limitations; 13 studies, 582 people, all Chinese studies; not independently recalculated or all original trials audited. |
 | (ClinicalTrials.gov, 2026, NCT04279067) | University of California, Irvine. BCI-FES Therapy for Stroke Rehabilitation. | ClinicalTrials.gov；updated 2026-02-10 | [Official registration](https://clinicaltrials.gov/study/NCT04279067) | Clinical trial registration | Verified Completed status and design; results page access limited, not used as efficacy results. |
 | (NICE, 2023, NG236) | National Institute for Health and Care Excellence (2023). Stroke rehabilitation in adults. | UK clinical guideline NG236 | [Official recommendations](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations) | Clinical practice guideline | Verified gait training and ankle-foot orthosis recommendations; not a BCI-specific guideline. |

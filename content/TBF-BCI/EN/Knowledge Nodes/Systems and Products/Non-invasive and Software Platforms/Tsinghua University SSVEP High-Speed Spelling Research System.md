@@ -1,20 +1,17 @@
 ---
 publish: true
-type: system
-title: "Tsinghua University SSVEP High-Speed Spelling Research System"
-description: "A noninvasive brain-computer interface research system based on multi-institution collaborative research involving Tsinghua University, using joint frequency-phase modulated visual stimulation and individualized brain electrical decoding to achieve forty-target high-speed character selection."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: Tsinghua University SSVEP High-Speed Spelling Research System
+description: A noninvasive brain-computer interface research system based on multi-institution collaborative research involving Tsinghua University, using joint frequency-phase modulated visual stimulation and individualized brain electrical decoding to achieve forty-target high-speed character selection.
+created: 2026-12-19T06:26:15.508Z
 ---
 
 # Tsinghua University SSVEP High-Speed Spelling Research System
 
-> **One-line introduction:** This system is a noninvasive brain-computer interface (Brain–Computer Interface, BCI) spelling prototype jointly developed by researchers at Tsinghua University, the Institute of Semiconductors of the Chinese Academy of Sciences, and the University of California, San Diego. It uses Joint Frequency-Phase Modulation (JFPM) visual stimulation and individualized [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Event-Related and Evoked Signals/Steady-State Visual Evoked Potential (SSVEP)|Steady-State Visual Evoked Potential (SSVEP)]] decoding to achieve online character selection among 40 candidate targets. (Chen et al., 2015, PNAS)
+> **One-line introduction:** This system is a noninvasive brain-computer interface (Brain–Computer Interface, BCI) spelling prototype jointly developed by researchers at Tsinghua University, the Institute of Semiconductors of the Chinese Academy of Sciences, and the University of California, San Diego. It uses Joint Frequency-Phase Modulation (JFPM) visual stimulation and individualized Steady-State Visual Evoked Potential (SSVEP) decoding to achieve online character selection among 40 candidate targets. (Chen et al., 2015, PNAS)
 
 ## Quick Understanding
 
-The user gazes at the character on the screen that they wish to select. Different targets flicker at pre-designed frequencies and phases, and an oscillatory response related to the visual stimulation appears in the scalp electroencephalography ([[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography|Electroencephalography]], EEG). The system identifies the target according to how well these responses match the candidate targets, and outputs a character or an operation command.
+The user gazes at the character on the screen that they wish to select. Different targets flicker at pre-designed frequencies and phases, and an oscillatory response related to the visual stimulation appears in the scalp electroencephalography (Electroencephalography, EEG). The system identifies the target according to how well these responses match the candidate targets, and outputs a character or an operation command.
 
 The 2015 study used stimulation windows as short as 0.5 s; a related 2018 collaborative study used Task-Related Component Analysis (TRCA) to further shorten the online stimulation time to 0.3 s. The stimulation time is not the total time to complete one character entry; gaze shifts and error correction must also be considered. (Chen et al., 2015, PNAS; Nakanishi et al., 2018, IEEE Trans Biomed Eng)
 
@@ -186,11 +183,11 @@ For reproduction, it is advisable to record the display model, refresh rate and 
 
 In this round no data were downloaded, no flickering stimulation was actually generated, no decoding program was run, and no experiment was reproduced; no complete historical prototype source code or individual model parameters were obtained.
 
-## 关键文献与资料
+## References
 
 Verification date: 2026-12-07. The formal publication year and the online publication year of a paper may differ; original research, data descriptions, and archive metadata each support the corresponding facts.
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Chen et al., 2015, PNAS) | Chen X, Wang Y, Nakanishi M, Gao X, Jung TP, Gao S. High-speed spelling with a noninvasive brain-computer interface | PNAS, 112(44), E6058–E6067, 2015 | [DOI](https://doi.org/10.1073/pnas.1508080112); [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4640776/) | Original human study; abstract and results sections, Table 2 | 40-target JFPM, peak ITR, uncued task and error correction; full-text re-access restricted, hardware parameters not comprehensively re-verified |
 | (Nakanishi et al., 2018, IEEE Trans Biomed Eng) | Nakanishi M, Wang Y, Chen X, Wang YT, Gao X, Jung TP. Enhancing Detection of SSVEPs for a High-Speed Brain Speller Using Task-Related Component Analysis | IEEE Transactions on Biomedical Engineering, 65(1), 104–112; published online 2017, formally published 2018 | [DOI](https://doi.org/10.1109/TBME.2017.2694818); [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5783827/) | Original human experiment; methods, results, and Table I–II | TRCA, online calibration, stimulation timing and performance; short-term task in healthy adults, not long-term patient validation |

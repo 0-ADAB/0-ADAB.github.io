@@ -1,11 +1,8 @@
 ---
 publish: true
-type: question
-title: "How Does a BCI Enter a Safe State Under Model Failure and Device Fault?"
-description: "Reviews decoding failure, hardware faults, and risk control during brain–computer interface operation, distinguishing command suppression, actuator-side safe states, backup control, and validating evidence."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: How Does a BCI Enter a Safe State Under Model Failure and Device Fault?
+description: Reviews decoding failure, hardware faults, and risk control during brain–computer interface operation, distinguishing command suppression, actuator-side safe states, backup control, and validating evidence.
+created: 2026-12-19T06:26:15.769Z
 ---
 
 # How Does a BCI Enter a Safe State Under Model Failure and Device Fault?
@@ -152,11 +149,11 @@ The following are questions the evidence of this round cannot answer, not claims
 
 Further answers require original fault test reports for the corresponding device version, complete algorithm validation materials, and clinical use evidence.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/organization, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
-| (FDA, 2021, Implanted BCI Guidance) | FDA. 2021. Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations | Final guidance, 2021-05-20; includes 2023 software guidance addendum | [Official PDF](https://www.fda.gov/media/120362/download) | Regulatory guidance | Verified III.B–C (printed pp. 7–8), III.L (printed pp. 16–21, etc.), and addendum; not experimental results |
+| (FDA, 2021, Implanted BCI Guidance) | FDA. 2021. Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations | Final guidance, 2021-05-20; includes 2023 software guidance addendum | [Official PDF](https://www.fda.gov/media/120362/download) | Regulatory guidance | Verified III.B–C (printed pp. 7–8), III.L (printed pp. 16–21, etc.), and addendum; not experimental results |
 | (FDA, 2023, Device Software Functions) | FDA. 2023. Content of Premarket Submissions for Device Software Functions | Final guidance, June 2023 | [Official page](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/content-premarket-submissions-device-software-functions) | Regulatory guidance | Verified publication page and addendum to the 2021 guidance; unverified detailed clauses not cited |
 | (ISO, 2019, ISO 14971) | ISO. 2019. Medical devices — Application of risk management to medical devices | ISO 14971:2019, edition 3 | [ISO official page](https://www.iso.org/standard/14971) | International standard | Official introduction and version; full text not verified |
 | (Mason & Birch, 2000, IEEE Trans Biomed Eng) | Mason SG, Birch GE. 2000. A brain-controlled switch for asynchronous control applications | IEEE Transactions on Biomedical Engineering, 47(10), 1297–1307 | [DOI](https://doi.org/10.1109/10.871402)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/11059164/) | Original study | Abstract; offline false triggering and true positive rate of the asynchronous switch |

@@ -1,8 +1,5 @@
 ---
 publish: true
-type: concept
-title: "Power Spectral Density (PSD)"
-description: "Power spectral density represents the power distribution of a random signal by frequency: definitions and units, the relationship between autocorrelation and the Wiener–Khinchin theorem, the bias–variance trade-off of periodogram and Welch/multitaper estimation, windows and frequency resolution, 1/f aperiodic components, and its uses and pitfalls in EEG/BCI band-power features, ERD/ERS, and cross-study comparisons."
 aliases:
   - Power Spectral Density
   - PSD
@@ -10,8 +7,9 @@ aliases:
   - Auto-power spectral density
   - Auto-spectral density
   - Power spectrum
-review_status: needs_review
-agent: DeepSeek-V4.1-Flash
+title: Power Spectral Density (PSD)
+description: "Power spectral density represents the power distribution of a random signal by frequency: definitions and units, the relationship between autocorrelation and the Wiener–Khinchin theorem, the bias–variance trade-off of periodogram and Welch/multitaper estimation, windows and frequency resolution, 1/f aperiodic components, and its uses and pitfalls in EEG/BCI band-power features, ERD/ERS, and cross-study comparisons."
+created: 2026-12-18T17:38:58.698Z
 ---
 
 # Power Spectral Density (PSD)
@@ -79,7 +77,7 @@ Software naming is not standardized. In SciPy, for example, `scaling='density'` 
 - **Band power** is the integral of PSD over a given frequency band, the first step in compressing PSD into features; **ERD/ERS** further expresses band power as a percentage change relative to baseline (Pfurtscheller & Lopes da Silva, 1999, Clin Neurophysiol).
 - **Cross-spectrum and coherence** are two-channel extensions of PSD that describe the covariance structure of two signals at different frequencies and are outside the scope of this page.
 - **1/f parameterization** is a model-based description of the overall PSD shape (offset, exponent, and peaks), not another spectral estimation method (Donoghue et al., 2020, Nat Neurosci).
-- **Sampling and aliasing** determine the effective upper limit of PSD: components above $f_s/2$ fold into the observable band and are recorded as true power; see "[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Sampling Theorem and Aliasing|Sampling Theorem and Aliasing]]."
+- **Sampling and aliasing** determine the effective upper limit of PSD: components above $f_s/2$ fold into the observable band and are recorded as true power; see "Sampling Theorem and Aliasing."
 
 ## Core Principles and Key Properties
 
@@ -113,7 +111,7 @@ Frequency resolution is determined by the effective observation duration $T$, on
 
 ### Bias, Variance, and Uncertainty
 
-PSD estimation error has two sources: bias comes from smoothing due to the window, segment length, and averaging, while variance comes from random fluctuation. Reporting a single PSD curve without uncertainty prevents readers from judging whether differences between two conditions exceed estimation noise. For a general discussion of effect sizes and confidence intervals, see "[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Effect Size and Confidence Interval|Effect Size and Confidence Interval]]"; at the spectral estimation level, multitaper methods can provide per-frequency confidence intervals, and robust methods further reduce the impact of intermittent large artifacts on interval coverage (Melman & Victor, 2016, J Neurosci Methods).
+PSD estimation error has two sources: bias comes from smoothing due to the window, segment length, and averaging, while variance comes from random fluctuation. Reporting a single PSD curve without uncertainty prevents readers from judging whether differences between two conditions exceed estimation noise. For a general discussion of effect sizes and confidence intervals, see "Effect Size and Confidence Interval"; at the spectral estimation level, multitaper methods can provide per-frequency confidence intervals, and robust methods further reduce the impact of intermittent large artifacts on interval coverage (Melman & Victor, 2016, J Neurosci Methods).
 
 For EEG containing large artifacts, mean averaging is pulled upward by a few extreme segments; switching to median averaging or using quantile statistics at the estimation stage can significantly reduce this sensitivity (SciPy Developers, 2026, scipy.signal.welch documentation; Melman & Victor, 2016, J Neurosci Methods). The cost is that the estimator is no longer a strict sum of squares, and interpretation and normalization need corresponding adjustment.
 
@@ -227,9 +225,9 @@ These lines of evidence fall into three layers: theory (inconsistency of the per
 
 The following topics are directly related to this page, but the knowledge base currently has only empty templates or has not yet been built, and they are listed as pending construction: signal-to-noise ratio (SNR), signal stationarity and nonstationarity, event-related desynchronization/synchronization (ERD/ERS), coherence and phase synchronization, cross-spectrum, spectral parameterization (1/f and peak fitting), and implementation of multitaper spectral estimation.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text Citation | Author/Institution, Year, and Title | Journal/Publication Information | DOI/Stable Link | Source Type | Main Support and Limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Schuster, 1898, Terr Magn) | Schuster A. On the investigation of hidden periodicities with application to a supposed 26 day period of meteorological phenomena. | Terrestrial Magnetism. 1898;3(1):13-41. | https://doi.org/10.1029/TM003i001p00013 | Original theoretical literature | Crossref metadata verified. Support: historical origin of the periodogram method. Limitation: does not contain modern bias–variance analysis; this page uses it only for methodological provenance. |
 | (Wiener, 1930, Acta Math) | Wiener N. Generalized harmonic analysis. | Acta Mathematica. 1930;55:117-258. | https://doi.org/10.1007/BF02546511 | Original theoretical literature | Crossref metadata verified. Support: generalized harmonic analysis framework, one theoretical source for the PSD–autocorrelation relationship. Limitation: mathematical literature, does not address finite-sample estimation. |

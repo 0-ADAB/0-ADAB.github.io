@@ -1,11 +1,12 @@
 ---
 publish: true
-type: concept
-title: "Neurofeedback"
-description: "A closed-loop training technique in which features of brain activity extracted in real time serve as reinforcement signals and trainees learn to self-regulate those features. This page defines the training loop, target categories and learnability, learning and expectancy effects, clinical evidence stratified by indication, and interpretive limitations arising from the lack of blinding and learning criteria."
-aliases: ["neurofeedback", "NFB", "Neurofeedback"]
-review_status: needs_review
-agent: DeepSeek-V4.1-Flash
+aliases:
+  - neurofeedback
+  - NFB
+  - Neurofeedback
+title: Neurofeedback
+description: A closed-loop training technique in which features of brain activity extracted in real time serve as reinforcement signals and trainees learn to self-regulate those features. This page defines the training loop, target categories and learnability, learning and expectancy effects, clinical evidence stratified by indication, and interpretive limitations arising from the lack of blinding and learning criteria.
+created: 2026-12-18T17:35:35.544Z
 ---
 
 # Neurofeedback
@@ -103,9 +104,9 @@ The division of labor in visual function is supported by lesion–behavior disso
 - [[TBF-BS/EN/04_Evidence and Reasoning/Types of Inference/Correlation and Causation|Correlation and Causation]]: a correlation between target change and symptom improvement cannot be read as causation.
 - [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Effect Size and Confidence Interval|Effect Size and Confidence Interval]]: small-sample trials must report effect intervals rather than only significance.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Sitaram et al., 2017, Nat Rev Neurosci) | Sitaram R, Ros T, Stoeckel L, Haller S, Scharnowski F, Lewis-Peacock J, et al., 2017, Closed-loop brain training: the science of neurofeedback | Nat Rev Neurosci, 18(2): 86–100 | https://doi.org/10.1038/nrn.2016.164 | Review | Systematically maps the closed-loop training loop, target types, and learning criteria; narrative review without quantitative pooling |
 | (Wolpaw et al., 2002, Clin Neurophysiol) | Wolpaw JR, Birbaumer N, McFarland DJ, Pfurtscheller G, Vaughan TM, 2002, Brain–computer interfaces for communication and control | Clin Neurophysiol, 113(6): 767–791 | https://doi.org/10.1016/S1388-2457(02)00057-3 | Review | Defines the BCI extraction–conversion–feedback loop, supporting "shares a loop with neurofeedback"; no original data |
@@ -121,7 +122,7 @@ The division of labor in visual function is supported by lesion–behavior disso
 | (Cortese et al., 2016, J Am Acad Child Adolesc Psychiatry) | Cortese S, Ferrin M, Brandeis D, Holtmann M, Aggensteiner P, Daley D, et al., 2016, Neurofeedback for attention-deficit/hyperactivity disorder: meta-analysis of clinical and neuropsychological outcomes from randomized controlled trials | J Am Acad Child Adolesc Psychiatry, 55(6): 444–455 | https://doi.org/10.1016/j.jaac.2016.03.007 | Meta-analysis | 13 RCTs, 520 children; SMD=0.35 (0.11–0.59) only on the weakest-blinded rating, not significant under blinded rating/sham control; only 4 studies checked learning |
 | (Arnold et al., 2021, J Am Acad Child Adolesc Psychiatry) | Arnold LE, Arns M, Barterian J, Bergman R, Black S, Conners CK, et al., 2021, Double-blind placebo-controlled randomized clinical trial of neurofeedback for attention-deficit/hyperactivity disorder with 13-month follow-up | J Am Acad Child Adolesc Psychiatry, 60(7): 841–855 | https://doi.org/10.1016/j.jaac.2020.07.906 | Double-blind sham-feedback RCT | Two-center double-blind trial; both groups improved (d≈1.5), and TBR training was not superior to control at endpoint or at 13-month follow-up (d=0.01/0.23); TBR target only |
 | (Schabus et al., 2017, Brain) | Schabus M, Griessenberger H, Gnjezda MT, Heib DPJ, Wislowska M, Hoedlmoser K, et al., 2017, Better than sham? A double-blind placebo-controlled neurofeedback study in primary insomnia | Brain, 140(4): 1041–1052 | https://doi.org/10.1093/brain/awx011 | Double-blind sham-feedback RCT | 25 patients with insomnia, nine nights of polysomnography; subjective complaints improved equally in both groups, objective measures did not improve |
-| (Young et al., 2017, Am J Psychiatry) | Young KD, Siegle GJ, Zotev V, Phillips R, Misaki M, Yuan H, et al., 2017, Randomized clinical trial of real-time fMRI amygdala neurofeedback for major depressive disorder: effects on symptoms and autobiographical memory recall | Am J Psychiatry, 174(8): 748–755 | https://doi.org/10.1176/appi.ajp.2017.16060637 | Randomized controlled trial | [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Amygdala\|Amygdala]] response increased; >50% MADRS reduction in 12 vs 2 people, remission in 6 vs 1 (NNT=4); small sample, preliminary positive |
+| (Young et al., 2017, Am J Psychiatry) | Young KD, Siegle GJ, Zotev V, Phillips R, Misaki M, Yuan H, et al., 2017, Randomized clinical trial of real-time fMRI amygdala neurofeedback for major depressive disorder: effects on symptoms and autobiographical memory recall | Am J Psychiatry, 174(8): 748–755 | https://doi.org/10.1176/appi.ajp.2017.16060637 | Randomized controlled trial | Amygdala response increased; >50% MADRS reduction in 12 vs 2 people, remission in 6 vs 1 (NNT=4); small sample, preliminary positive |
 | (Tan et al., 2009, Clin EEG Neurosci) | Tan G, Thornby J, Hammond DC, Strehl U, Canady B, Arnemann K, et al., 2009, Meta-analysis of EEG biofeedback in treating epilepsy | Clin EEG Neurosci, 40(3): 173–179 | https://doi.org/10.1177/155005940904000310 | Meta-analysis | 64 of 87 patients (74%) had fewer weekly seizures; included studies were mostly case series and lacked blinding |
 | (Bai et al., 2020, J Neuroeng Rehabil) | Bai Z, Fong KNK, Zhang JJ, Chan CCH, Ting KH, 2020, Immediate and long-term effects of BCI-based rehabilitation of the upper extremity after stroke: a systematic review and meta-analysis | J Neuroeng Rehabil, 17(1): 57 | https://doi.org/10.1186/s12984-020-00686-2 | Systematic review and meta-analysis | 18 single-arm and 15 controlled studies; supports upper-limb functional improvement, but controls were mostly conventional rehabilitation and blinding was difficult |
 | (Ramos-Murguialday et al., 2013, Ann Neurol) | Ramos-Murguialday A, Broetz D, Rea M, Läer L, Yilmaz Ö, Brasil FL, et al., 2013, Brain-machine interface in chronic stroke rehabilitation: a controlled study | Ann Neurol, 74(1): 100–108 | https://doi.org/10.1002/ana.23879 | Controlled study | Pairs motor intention with robotic assistance; the controlled study shows upper-limb functional improvement; small sample |

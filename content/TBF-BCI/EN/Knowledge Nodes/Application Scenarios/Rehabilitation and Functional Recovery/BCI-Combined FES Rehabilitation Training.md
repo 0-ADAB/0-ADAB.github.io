@@ -1,12 +1,10 @@
 ---
 publish: true
-type: application
-title: "Brain-Computer Interface-Combined FES Rehabilitation Training"
-description: "Introducing closed-loop motor rehabilitation applications of brain-computer interface-driven functional electrical stimulation, organizing implementation approaches in stroke and spinal cord injury populations, clinical controlled evidence, functional maintenance, evaluation conditions, and safety limitations."
 aliases:
   - 脑控功能性电刺激康复
-review_status: needs_review
-agent: GPT-6.2
+title: Brain-Computer Interface-Combined FES Rehabilitation Training
+description: Introducing closed-loop motor rehabilitation applications of brain-computer interface-driven functional electrical stimulation, organizing implementation approaches in stroke and spinal cord injury populations, clinical controlled evidence, functional maintenance, evaluation conditions, and safety limitations.
+created: 2026-12-19T06:26:15.539Z
 ---
 
 # Brain-Computer Interface-Combined FES Rehabilitation Training
@@ -53,11 +51,11 @@ The terms FES and Neuromuscular Electrical Stimulation (NMES) overlap. This node
 
 ### Neural Signals and Movement-Related Features
 
-Representative noninvasive systems use scalp [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography|Electroencephalography]] (EEG), extracting features from spectral changes in sensorimotor areas that distinguish movement attempts from rest.
+Representative noninvasive systems use scalp Electroencephalography (EEG), extracting features from spectral changes in sensorimotor areas that distinguish movement attempts from rest.
 
 Event-related desynchronization (ERD) describes a reduction in band power relative to baseline during a task. It is a statistical feature useful for identifying movement-related states, not the movement command itself. The usable frequency bands and spatial locations may differ across patients and need calibration on actual signals (Biasiucci et al., 2018, Nat Commun; Jovanovic et al., 2021, Spinal Cord Ser Cases).
 
-[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Imagery|Motor Imagery]] (MI) and [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Attempted Movement|Attempted Movement]] are not the same task. The former does not require actual execution of the movement; the latter requires trying to produce movement and may be accompanied by residual muscle activity. Studies should report the specific instructions and control of non-target information such as electromyographic and eye movement signals.
+Motor Imagery (MI) and Attempted Movement are not the same task. The former does not require actual execution of the movement; the latter requires trying to produce movement and may be accompanied by residual muscle activity. Studies should report the specific instructions and control of non-target information such as electromyographic and eye movement signals.
 
 ### Closed-Loop Association and Candidate Plasticity Mechanisms
 
@@ -259,13 +257,13 @@ For participants with low BCI detection ability or marked fatigue, inability to 
 
 This node does not provide individual treatment prescriptions for electrode placement, stimulation amplitude, pulse width, or frequency, nor does it support self-administering human stimulation without professional assessment.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Osuagwu et al., 2016, J Neural Eng) | Bethel C. A. Osuagwu, Leslie Wallace, Matthew Fraser, Aleksandra Vuckovic (2016). Rehabilitation of hand in subacute tetraplegic patients based on brain computer interface and functional electrical stimulation: a randomised pilot study. | Journal of Neural Engineering 13(6), 065002 | [DOI](https://doi.org/10.1088/1741-2560/13/6/065002)；[University of Glasgow repository](https://eprints.gla.ac.uk/128112/) | Human randomized exploratory trial | Verified institutional repository original abstract and publication record; 12 people, 20 sessions, neurophysiological and strength results; complete between-group statistics and follow-up not verified. |
 | (Biasiucci et al., 2018, Nat Commun) | Andrea Biasiucci et al. (2018). Brain-actuated functional electrical stimulation elicits lasting arm motor recovery after stroke. | Nature Communications 9, 2421 | [DOI](https://doi.org/10.1038/s41467-018-04673-z)；[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6010454/) | Human double-blind sham-feedback controlled original study | Verified Results, Discussion, Methods, and related figures/tables text; 27 people, primary functional outcome, follow-up, and safety; retains the original sequential and balanced-allocation limitations. |
 | (Jovanovic et al., 2021, Spinal Cord Ser Cases) | Lazar I. Jovanovic et al. (2021). Brain–computer interface-triggered functional electrical stimulation therapy for rehabilitation of reaching and grasping after spinal cord injury: a feasibility study. | Spinal Cord Series and Cases, 2021 | [DOI](https://doi.org/10.1038/s41394-020-00380-4)；[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7979732/) | Human single-group feasibility study | Verified abstract, participants, Tables 2–3, results, and follow-up statement; 5 people, 149 sessions; no concurrent control, missing 6-month follow-up. |
-| (Liang et al., 2026, Clin EEG Neurosci) | Fengjiao Liang, Xiang Chen, Baoying Li, Banghua Yang (2026). Brain-Computer Interface Combined with Functional Electrical Stimulation for Post-Stroke Upper Limb Motor Recovery: A [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Systematic Review\|Systematic Review]] and [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Meta-Analysis\|Meta-Analysis]]. | Clinical EEG and Neuroscience 57(6), 529–541；published online 2026-04-15 | [DOI](https://doi.org/10.1177/15500594261441055)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/41983993/) | Systematic review and meta-analysis | Verified formal abstract; 12 trials, 619 people and pooled effect, authors' reported GRADE results; full-text included studies and parameter subgroups not independently verified. |
+| (Liang et al., 2026, Clin EEG Neurosci) | Fengjiao Liang, Xiang Chen, Baoying Li, Banghua Yang (2026). Brain-Computer Interface Combined with Functional Electrical Stimulation for Post-Stroke Upper Limb Motor Recovery: A Systematic Review and Meta-Analysis. | Clinical EEG and Neuroscience 57(6), 529–541；published online 2026-04-15 | [DOI](https://doi.org/10.1177/15500594261441055)；[PubMed](https://pubmed.ncbi.nlm.nih.gov/41983993/) | Systematic review and meta-analysis | Verified formal abstract; 12 trials, 619 people and pooled effect, authors' reported GRADE results; full-text included studies and parameter subgroups not independently verified. |
 | (Canadian Stroke Best Practices, 2025, Upper Extremity Function) | Canadian Stroke Best Practices (2025). Upper Extremity Function – General Principles and Therapies. | Rehabilitation, Recovery and Community Participation Following Stroke, Part Two, 7th edition update, §1.2 | [Official recommendations page](https://www.strokebestpractices.ca/recommendations/stroke-rehabilitation-delivery/1-initial-stroke-rehabilitation-screening-and-assessment) | Clinical practice guideline | Verified official item 1.2 FES and task training recommendations, verification date 2026-12-07; not a BCI-FES-specific guideline. |
 | (NICE, 2023, NG236) | National Institute for Health and Care Excellence (2023). Stroke rehabilitation in adults. | NICE guideline NG236, UK, 2023 | [Official recommendations page](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations) | Clinical practice guideline | Verified upper-limb electrical stimulation recommendation content, verification date 2026-12-07; general electrical-stimulation applicability conditions, does not support direct inference of BCI combined approach efficacy. |

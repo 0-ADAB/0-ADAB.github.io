@@ -1,16 +1,14 @@
 ---
 publish: true
-type: method
+aliases:
+  - Medical device cybersecurity threat modeling
+  - Threat modelling
+  - STRIDE
+  - Threat Model
+  - BCI Cybersecurity Risk Modeling
 title: Medical Device Cybersecurity Threat Modeling
 description: Based on the system architecture, assets, trust boundaries, and use contexts of medical devices, identify cybersecurity threats and their potential clinical consequences, and establish a traceable model for security risk control, verification, and lifecycle updates.
-aliases:
-- Medical device cybersecurity threat modeling
-- Threat modelling
-- STRIDE
-- Threat Model
-- BCI Cybersecurity Risk Modeling
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-18T18:34:32.598Z
 ---
 
 # Medical Device Cybersecurity Threat Modeling
@@ -165,7 +163,7 @@ The FDA official FAQ likewise states that vulnerabilities should be considered i
 
 ### 7. Security design, real-time performance, and clinical continuity
 
-Defense in depth means mutually complementary layers of controls: authentication, authorization, integrity, isolation, logging, monitoring, controlled release, and recovery each address different problems. Keys and cryptographic mechanisms themselves are maintained in "[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Neural Data Encryption and Access Control|Neural Data Encryption and Access Control]]"; this node focuses on which threats generate security requirements, whether they are actually effective, and their effect on risk.
+Defense in depth means mutually complementary layers of controls: authentication, authorization, integrity, isolation, logging, monitoring, controlled release, and recovery each address different problems. Keys and cryptographic mechanisms themselves are maintained in "Neural Data Encryption and Access Control"; this node focuses on which threats generate security requirements, whether they are actually effective, and their effect on risk.
 
 For real-time BCI, security processing may add latency, power consumption, and resource demands; unavailability of security services may also affect clinical function. End-to-end latency, tail latency, data age, and deadline violations should be measured with security measures actually enabled, taking abnormal states and recovery into account. Authentication must not be removed merely to pursue low latency, nor can a uniform rule be prescribed that all therapeutic devices must immediately stop or continue output on any anomaly. The actual safety state is determined by the product's intended use and approved risk controls.
 
@@ -267,7 +265,7 @@ Threat model review should be performed by personnel with appropriate systems kn
 
 BCI security consequences involve not only neural data privacy but also the authenticity of neural signals, intent inference, actual execution, and long-term necessary functions. For assistive communication, focus on autonomous expression and communication reliability; for motor control, focus on actual execution and risk-related states; for therapeutic closed loops, combine cybersecurity with physiological feedback, real output, and independent risk control. High offline accuracy cannot prove these security objectives.
 
-Division of labor with "[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Neural Data Encryption and Access Control|Neural Data Encryption and Access Control]]": the latter studies specific protection mechanisms and data governance; this node studies how to derive risks and verification requirements from the real architecture. Together with "Fault Detection and Degraded Control", "[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Hardware-in-the-Loop Testing|Hardware-in-the-Loop Testing]]", and "[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Real-Time Processing and Buffer Scheduling|Real-Time Processing and Buffer Scheduling]]", it forms evidence for abnormal states and actual functions, and shares build, model, and configuration identity with "Software Version and Model Traceability".
+Division of labor with "Neural Data Encryption and Access Control": the latter studies specific protection mechanisms and data governance; this node studies how to derive risks and verification requirements from the real architecture. Together with "Fault Detection and Degraded Control", "Hardware-in-the-Loop Testing", and "Real-Time Processing and Buffer Scheduling", it forms evidence for abnormal states and actual functions, and shares build, model, and configuration identity with "Software Version and Model Traceability".
 
 ## Representative Studies and Reproduction Information
 
@@ -298,11 +296,11 @@ To be supplemented: real-device system architecture, trust boundaries and risk f
 
 ## Related Nodes
 
-[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Neural Data Encryption and Access Control|Neural Data Encryption and Access Control]]; Software Version and Model Traceability; Fault Detection and Degraded Control; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Hardware-in-the-Loop Testing|Hardware-in-the-Loop Testing]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Real-Time Processing and Buffer Scheduling|Real-Time Processing and Buffer Scheduling]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Electrical Stimulation Safety Testing|Electrical Stimulation Safety Testing]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/Medical Device Usability Engineering and Human Factors Validation|Medical Device Usability Engineering and Human Factors Validation]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/Adverse Events and Risk-Benefit Assessment|Adverse Events and Risk-Benefit Assessment]]. Actual archiving and backlink targets await whole-vault verification.
+Neural Data Encryption and Access Control; Software Version and Model Traceability; Fault Detection and Degraded Control; Hardware-in-the-Loop Testing; Real-Time Processing and Buffer Scheduling; Electrical Stimulation Safety Testing; Medical Device Usability Engineering and Human Factors Validation; Adverse Events and Risk-Benefit Assessment. Actual archiving and backlink targets await whole-vault verification.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/body, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitation |
 | --- | --- | --- | --- | --- | --- |
 | (FDA, 2026, Cybersecurity) | FDA. Cybersecurity in Medical Devices: Quality Management System Considerations and Content of Premarket Submissions | Official 2026-02 guidance | <https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cybersecurity-medical-devices-quality-management-system-considerations-and-content-premarket> | Regulatory guidance | Official release page; PDF not read page by page |
 | (FDA, Cybersecurity FAQ) | FDA. Cybersecurity Resources for Medical Device Manufacturers: Guidance, Resources, and FAQs | Official web page, retrieved 2026-12-09 | <https://www.fda.gov/medical-devices/medical-device-cybersecurity/cybersecurity-resources-medical-device-manufacturers-guidance-resources-and-faqs> | Regulatory information | Threat modeling, 524B and SBOM, system context |

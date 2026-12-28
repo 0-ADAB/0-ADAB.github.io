@@ -1,13 +1,11 @@
 ---
 publish: true
-type: system
-title: "g.tec intendiX Spelling System"
-description: "A non-invasive P300 brain–computer interface spelling system developed by g.tec in Austria, which infers the character a user intends to select through scalp electroencephalography acquisition, visual character-matrix stimulation, and individualized classification, to support character selection and assistive communication."
 aliases:
   - intendiX
   - intendiX-SPELLER
-review_status: needs_review
-agent: GPT-6.2
+title: g.tec intendiX Spelling System
+description: A non-invasive P300 brain–computer interface spelling system developed by g.tec in Austria, which infers the character a user intends to select through scalp electroencephalography acquisition, visual character-matrix stimulation, and individualized classification, to support character selection and assistive communication.
+created: 2026-12-19T06:26:15.471Z
 ---
 
 # g.tec intendiX Spelling System
@@ -25,7 +23,7 @@ The system provides an input method for selecting from a finite set of candidate
 - **Formal name:** intendiX; the manufacturer's 2012 announcement also uses intendiX-SPELLER to refer to the spelling system.
 - **Developer:** g.tec medical engineering GmbH, Austria.
 - **Design goal:** To integrate EEG spelling technology into a hardware and software system that can be installed and operated by caregivers, lowering the technical barrier for non-specialists to use BCI.
-- **Primary use:** [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Clinical and Rehabilitation Foundations/Augmentative and Alternative Communication (AAC)|Augmentative and Alternative Communication (AAC)]], especially character input and message expression for individuals whose traditional motor output channels are impaired.
+- **Primary use:** Augmentative and Alternative Communication (AAC), especially character input and message expression for individuals whose traditional motor output channels are impaired.
 
 The above identity and goals are based on historical manufacturer release materials. (g.tec, 2009, Launch Announcement; g.tec, 2012, SOCI Announcement)
 
@@ -169,11 +167,11 @@ Materials that researchers may consult further include:
 
 The above materials support understanding of historical experimental configurations and partial method reproduction, but this round did not obtain intendiX proprietary software source code, original classifier weights, research raw EEG data, or the complete stimulus program. For reproduction, it is advisable to record the actual software version, electrode and amplifier models, channel layout, sampling rate, matrix layout, flash timing, training strategy, online error-correction method, and actual character-selection duration. No reproduction experiment was actually performed.
 
-## 关键文献与资料
+## References
 
 Online material verification date: 2026-12-07. Manufacturer release materials are used to support identity, historical launch, and function claims; papers are used to support their actual research conditions and results. Manufacturer-involved studies are not regarded as fully independent product validation.
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (g.tec, 2009, Launch Announcement) | g.tec medical engineering GmbH. 2009. intendiX - Communication by Thoughts: First Patient-Ready System on the Market | CNW, 2009-11-09 | [Original manufacturer press release](https://www.newswire.ca/news-releases/intendix---communication-by-thoughts-first-patient-ready-system-on-themarket-538877601.html) | Manufacturer release announcement; full text | Historical launch, design goals, rental, and output functions; does not verify regulatory status or current availability |
 | (g.tec, 2012, SOCI Announcement) | g.tec Guger Technologies OG. 2012. "intendiX-SOCI": g.tec Introduces Mind-controlled Computer Gaming at CeBIT2012 | CNW, 2012-03-05 | [Original manufacturer press release](https://www.newswire.ca/news-releases/intendix-soci-gtec-introduces-mind-controlled-computer-gaming-at-cebit2012-509747061.html) | Manufacturer release announcement; full text | Distinguishes SPELLER from SOCI; SOCI is prerelease in the announcement and does not prove subsequent formal launch |

@@ -1,13 +1,8 @@
 ---
-title: "BCI 评估与转化"
 publish: true
-bci_scaffold_kind: navigation
-bci_scaffold_status: planned
-type: index
-agent: GPT-6.2
-description: "BCI 评估与转化的主题阅读入口骨架，按科学有效性、技术性能、系统验证、人因、临床证据、真实部署、伦理法规与产业产品列出主题入口；尚未完成专业策展，不是经过核验的科学综述。"
-aliases: []
-review_status: draft
+title: BCI 评估与转化
+description: BCI 评估与转化的主题阅读入口骨架，按科学有效性、技术性能、系统验证、人因、临床证据、真实部署、伦理法规与产业产品列出主题入口；尚未完成专业策展，不是经过核验的科学综述。
+created: 2026-12-18T14:40:59.748Z
 ---
 
 # BCI 评估与转化

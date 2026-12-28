@@ -1,34 +1,72 @@
 ---
 publish: true
 title: Neural Signals
-description: Organizes knowledge on neural electrical activity, rhythms and frequency bands, event-related and evoked signals, magnetic, hemodynamic, and optical signals, and auxiliary physiological and interference signals involved in brain-computer interfaces.
+description: This section covers the sources of neural signals, acquisition principles, signal characteristics, and analysis foundations
 created: 2026-12-18T17:57:45.316Z
+tags:
+  - type/navigation
+  - layer/navigation
 ---
 
 # Neural Signals
 
-## Type Overview
+This section covers the sources of neural signals, acquisition principles, signal characteristics, and analysis foundations. 5 topic groups and 23 articles. For a first read, start with [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Recording Scales of Neural Electrical Activity/Single-Unit Activity (SUA)|Single-Unit Activity (SUA)]].
 
-Neural signals (Signal) are one of the foundational node types in the knowledge foundation (Foundation) for brain–computer interfaces (BCIs). Organized around specific signal objects and their modes of representation, they cover the different recording scales of neural electrical activity, rhythms and frequency bands, event-related and evoked signals, magnetic, hemodynamic, and optical measurement signals, as well as auxiliary physiological information and interference signals.
+## Read by Topic
 
-This type mainly addresses which signals are involved in BCI research and implementation, what measurement objects each signal describes, and how readers should distinguish signal sources, recording locations, temporal and frequency characteristics, event conditions, and informational purposes when reading the relevant acquisition, processing, and decoding methods. Its scope is not limited to neural electrical signals; it also includes signal objects related to brain activity measurement, auxiliary information acquisition, and interference identification. It is currently divided into five groups according to the existing knowledge organization structure, covering 23 basic node list entries.
+Click any article title to start reading.
 
-## Core Knowledge Groups
+### Recording Scales of Neural Electrical Activity
 
-> This page is organized on the basis of the Content list and the drafts outlining the five groups; the group introductions and knowledge associations are editorial overviews, and the body text and research evidence of the individual basic nodes have not yet been verified.
+- [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Recording Scales of Neural Electrical Activity/Single-Unit Activity (SUA)|Single-Unit Activity (SUA)]]
+- [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Recording Scales of Neural Electrical Activity/Multi-Unit Activity (MUA)|Multi-Unit Activity (MUA)]]
+- [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Recording Scales of Neural Electrical Activity/Electrocorticography (ECoG Signal)|Electrocorticography (ECoG Signal)]]
+- [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Recording Scales of Neural Electrical Activity/Depth Electroencephalography and Stereoelectroencephalography (SEEG Signal)|Depth Electroencephalography and Stereoelectroencephalography (SEEG Signal)]]
+- [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Recording Scales of Neural Electrical Activity/Scalp Electroencephalography (EEG Signal)|Scalp Electroencephalography (EEG Signal)]]
+- [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Recording Scales of Neural Electrical Activity/Extracellular Local Field Potential (LFP)|Extracellular Local Field Potential (LFP)]]
+- [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Recording Scales of Neural Electrical Activity/Endovascular Neural Electrical Recordings|Endovascular Neural Electrical Recordings]]
+- [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Recording Scales of Neural Electrical Activity/Direct Current and Slow Cortical Potentials (SCP)|Direct Current and Slow Cortical Potentials (SCP)]]
 
-- [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Recording Scales of Neural Electrical Activity/Index|Recording Scales of Neural Electrical Activity]] (8 items): Organizes knowledge around single-unit spiking, multi-unit activity, extracellular local field potentials, and neural electrical signals recorded from the cortex, scalp, deep structures, and blood vessels, and also includes direct-current and slow cortical potentials; the reading focus is to distinguish the recording scale of neural activity, the electrode recording location, and the temporal characteristics of the signal, rather than to understand these dimensions as mutually exclusive signal classifications.
-- [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Rhythms and Frequency Bands/Index|Rhythms and Frequency Bands]] (2 items): Organizes knowledge around neural oscillation bands such as δ, θ, α, μ, β, γ, and high γ, as well as event-related desynchronization (ERD) and event-related synchronization (ERS), with emphasis on distinguishing band representations from rhythmic changes related to specific events, thereby providing a basis for reading the corresponding signal features and task paradigms.
-- [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Event-Related and Evoked Signals/Index|Event-Related and Evoked Signals]] (5 items): Organizes sensory evoked potentials, movement-related potentials, and other event-related components, and separately introduces P300, steady-state visual evoked potentials (SSVEP), error-related potentials (ErrP), and code-modulated visual evoked responses (c-VEP); the reading focus is to distinguish the relevant event, the stimulus conditions, the behavioral task, and the signal response of interest.
-- [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Magnetic, Hemodynamic, and Optical Signals/Index|Magnetic, Hemodynamic, and Optical Signals]] (6 items): Organizes knowledge around magnetic brain signals, concentration changes of oxygenated and deoxygenated hemoglobin, blood-oxygen-level-dependent (BOLD) functional magnetic resonance signals, functional ultrasound cerebral blood flow and blood volume signals, as well as neural calcium activity and voltage optical signals, with emphasis on distinguishing the signal objects under different measurement modalities and the physiological variables they represent.
-- [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Auxiliary Physiological and Interference Signals/Index|Auxiliary Physiological and Interference Signals]] (2 items): Organizes auxiliary information related to electrooculography, electromyography, electrocardiography, and movement inertia, as well as signal topics such as respiratory and cardiovascular activity, power-line interference, and stimulation artifacts, with emphasis on distinguishing the informational uses in auxiliary measurement, interference identification, and signal quality evaluation, and judging the role of the relevant signals in light of the specific task.
+### Rhythms and Frequency Bands
 
-## Knowledge Associations
+- [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Rhythms and Frequency Bands/G-009 Neural Oscillation Frequency Bands (Delta, Theta, Alpha, Mu, Beta, Gamma, High Gamma)|Neural Oscillation Frequency Bands (δ/θ/α/μ/β/γ/High γ)]]
+- [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Rhythms and Frequency Bands/Event-Related Desynchronization and Synchronization (ERD and ERS)|Event-Related Desynchronization and Synchronization (ERD and ERS)]]
 
-**Recording Scales and Signal Representation.** [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Recording Scales of Neural Electrical Activity/Index|Recording Scales of Neural Electrical Activity]] focuses on the recorded neural electrical signal objects and their dimensions related to space, time, and recording location; [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Rhythms and Frequency Bands/Index|Rhythms and Frequency Bands]] and [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Event-Related and Evoked Signals/Index|Event-Related and Evoked Signals]] organize knowledge from rhythmic representation, frequency-band changes, and event- or stimulus-related responses, respectively. When reading them together, one should distinguish the signals obtained by recording, the ways in which signals are described, and the response features of interest under specific task conditions, and should not treat the different groups as mutually exclusive scientific classifications.
+### Event-Related and Evoked Signals
 
-**Measurement Modalities and Physiological Objects.** [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Magnetic, Hemodynamic, and Optical Signals/Index|Magnetic, Hemodynamic, and Optical Signals]] can be read in conjunction with the groups related to neural electrical activity, identifying respectively the signal objects of interest in electrical, magnetic, hemodynamic/blood-oxygen, and optical measurements. When reading, it is advisable to clarify the actual measured quantity, the neural activity or physiological variable to be studied, and the evidence for the relationship between the two, and to avoid inferring the signal source, resolving capability, or decoding value solely from the modality name.
+- [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Event-Related and Evoked Signals/G-017 Other Evoked Potentials and Movement-Related Potentials (VEP, ASSR, SEP, MRCP, BP, N200, MMN)|Other Evoked Potentials and Movement-Related Potentials (VEP/ASSR/SEP/MRCP/BP/N200/MMN)]]
+- [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Event-Related and Evoked Signals/P300 Potential|P300 Potential]]
+- [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Event-Related and Evoked Signals/Error-Related Potential (ErrP)|Error-Related Potential (ErrP)]]
+- [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Event-Related and Evoked Signals/Code-Modulated Visual Evoked Potentials (c-VEP Signal)|Code-Modulated Visual Evoked Potentials (c-VEP Signal)]]
+- [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Event-Related and Evoked Signals/Steady-State Visual Evoked Potential (SSVEP)|Steady-State Visual Evoked Potential (SSVEP)]]
 
-**Target Information and Auxiliary Information.** [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Auxiliary Physiological and Interference Signals/Index|Auxiliary Physiological and Interference Signals]] supplements the issues of signal sources and informational uses in the other groups. It is recommended that, according to the specific research task, one separately identify target information, auxiliary measurement information, potential confounders, and interference components, and distinguish signal quality evaluation from judgments about information sources in decoding results. The use of a given signal cannot be fixed across all tasks solely on the basis of its name, nor does this page presuppose the contribution of the relevant information to decoding performance.
+### Magnetic, Hemodynamic, and Optical Signals
 
-**Node Type Boundaries.** Neural signals (Signal) are organized around signal objects; Concepts and Principles (Concept) focus on the physiological, physical, and theoretical foundations of signals; Methods and Technologies (Method) focus on the acquisition, processing, feature extraction, and decoding of signals; Devices and Hardware (Hardware) focus on the relevant measurement and actuation hardware; Systems and Products (System) focus on specific systems and platforms; Application Scenarios (Application) focus on the usage goals and tasks that signals serve; and Scientific and Technological Questions (Question) focus on signal observability, decodability, and other questions that need to be discussed on the basis of evidence. This page only organizes the five existing groups under the Neural Signals type; it does not replace the body text of individual nodes, nor does it carry out technical performance comparisons of different signals or re-divide membership.
+- [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Magnetic, Hemodynamic, and Optical Signals/BOLD fMRI Signal|BOLD fMRI Signal]]
+- [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Magnetic, Hemodynamic, and Optical Signals/Functional Ultrasound Cerebral Blood Flow and Blood Volume Signals|Functional Ultrasound Cerebral Blood Flow and Blood Volume Signals]]
+- [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Magnetic, Hemodynamic, and Optical Signals/Magnetoencephalographic (MEG) Signals|Magnetoencephalographic Signals]]
+- [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Magnetic, Hemodynamic, and Optical Signals/Optical Neural Voltage Signals|Optical Neural Voltage Signals]]
+- [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Magnetic, Hemodynamic, and Optical Signals/Optical Neural Calcium Activity Signals|Optical Neural Calcium Activity Signals]]
+- [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Magnetic, Hemodynamic, and Optical Signals/Concentration Changes in Oxyhemoglobin and Deoxyhemoglobin|Concentration Changes in Oxyhemoglobin and Deoxyhemoglobin]]
+
+### Auxiliary Physiological and Interference Signals
+
+- [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Auxiliary Physiological and Interference Signals/G-034 Auxiliary Physiological Signals (EOG, EMG, ECG, Inertial Motion)|Auxiliary Physiological Signals (EOG/EMG/ECG/Inertial Motion)]]
+- [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Auxiliary Physiological and Interference Signals/G-038 Physiological and Electromagnetic Interference Signals (Respiration, Cardiovascular, Mains, Stimulation Artifacts)|Physiological and Electromagnetic Interference Signals (Respiration and Cardiovascular, Mains, Stimulation Artifacts)]]
+
+## How to Read Neural Signals?
+
+Distinguish the signal source and acquisition modality first, then examine signal features and analysis goals.
+
+Read signal characteristics alongside downstream decoding methods so metrics are not interpreted outside their task context.
+
+## Explore Other Types
+
+- [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Index|Concepts and Principles]]：Foundational concepts and taxonomies
+- [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Index|Methods and Technologies]]：Algorithms, paradigms, and evaluation
+- [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Index|Devices and Hardware]]：Electrodes, chips, and packaging
+- [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Index|Systems and Products]]：Research systems and translation cases
+- [[TBF-BCI/EN/Knowledge Nodes/Application Scenarios/Index|Applications]]：Restoration and assistance directions
+- [[TBF-BCI/EN/Knowledge Nodes/Scientific and Technological Questions/Index|Scientific and Technical Questions]]：Frontier questions and debates
+
+[[TBF-BCI/EN/Knowledge Nodes/Index|Back to Knowledge Nodes Overview]]

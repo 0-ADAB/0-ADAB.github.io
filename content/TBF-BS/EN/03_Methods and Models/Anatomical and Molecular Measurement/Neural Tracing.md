@@ -1,22 +1,17 @@
 ---
 publish: true
-type: method
-title: "Neural Tracing"
-axis: Methods and Models
-category: "Anatomical and Molecular Measurement"
-core: false
-description: "A group of experimental methods that use transportable or expressible labels to track the origin, course, terminals, and some transneuronal connections of neurons and their axons, thereby inferring the anatomical organization of neural circuits in a hierarchical manner."
 aliases:
-  - "Neural Circuit Tracing"
-  - "Neuroanatomical Tracing"
-  - "Neural Pathway Tracing"
-  - "Neural tracing"
-  - "Neuroanatomical tract tracing"
+  - Neural Circuit Tracing
+  - Neuroanatomical Tracing
+  - Neural Pathway Tracing
+  - Neural tracing
+  - Neuroanatomical tract tracing
+title: Neural Tracing
+description: A group of experimental methods that use transportable or expressible labels to track the origin, course, terminals, and some transneuronal connections of neurons and their axons, thereby inferring the anatomical organization of neural circuits in a hierarchical manner.
+created: 2026-11-29T04:20:32.878Z
 tags:
   - Type/Method
   - Layer/Observation
-review_status: needs_review
-agent: "GPT-6"
 ---
 
 # Neural Tracing
@@ -169,7 +164,7 @@ Transfer efficiency can differ markedly among rabies virus strains and glycoprot
 
 ### 5. Minimum Fields Recommended for Reporting
 
-It is recommended to record: species/strain, age, and sex of the subjects; target brain regions and anatomical parcellation criteria; the full identity of the label/viral vector; tracing direction and expected number of transneuronal steps; injection site and actual coverage; acquisition time window; staining and imaging systems; thresholds for scoring cells and terminals as positive; starter cells, and negative and positive controls; sample exclusions, batches, and statistical units; atlas and software versions; control methods and negative results. This table consists of **editorial quality-control recommendations**, not mandatory standards of any society. (Saleeba et al., 2019, Front Neurosci; Ruigrok, 2026, [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Cerebellum|Cerebellum]])
+It is recommended to record: species/strain, age, and sex of the subjects; target brain regions and anatomical parcellation criteria; the full identity of the label/viral vector; tracing direction and expected number of transneuronal steps; injection site and actual coverage; acquisition time window; staining and imaging systems; thresholds for scoring cells and terminals as positive; starter cells, and negative and positive controls; sample exclusions, batches, and statistical units; atlas and software versions; control methods and negative results. This table consists of **editorial quality-control recommendations**, not mandatory standards of any society. (Saleeba et al., 2019, Front Neurosci; Ruigrok, 2026, Cerebellum)
 
 ## Representative Experiments or Applications
 
@@ -211,7 +206,7 @@ Economo et al. developed a platform for serial whole-brain imaging and reconstru
 
 ### 7. Re-examination in 2026: The Stronger the Viral Tools, the Higher the Demands on Interpretation
 
-Boldogkői et al. synthesized single-step and multi-step transsynaptic viruses and conditionally targeted tools; Ruigrok focused on cerebellar circuits to discuss how viral tracing results may be overinterpreted. These articles emphasize that the directionality, spread efficiency, experimental conditions, and evidence levels of transviral tools must be clearly defined. (Boldogkői et al., 2026, Front Neural Circuits; Ruigrok, 2026, [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Cerebellum|Cerebellum]])
+Boldogkői et al. synthesized single-step and multi-step transsynaptic viruses and conditionally targeted tools; Ruigrok focused on cerebellar circuits to discuss how viral tracing results may be overinterpreted. These articles emphasize that the directionality, spread efficiency, experimental conditions, and evidence levels of transviral tools must be clearly defined. (Boldogkői et al., 2026, Front Neural Circuits; Ruigrok, 2026, Cerebellum)
 
 **Nature of evidence:** recent methodological reviews and critical discussion, **not** new large-scale independent replication experiments, still less proof that all viral tracing conclusions are wrong.
 
@@ -225,7 +220,7 @@ Boldogkői et al. synthesized single-step and multi-step transsynaptic viruses a
 | **MAPseq / BARseq** | Use molecular barcodes to read widely distributed candidate single-neuron projections, complementing the low throughput of microscope-by-microscope reconstruction | Cannot by themselves recover continuous axon trajectories or direct synaptic pairings |
 | **Sparse labeling + serial whole-brain imaging / clearing** | Converts the same tracing readout into three-dimensional cell morphology and brain-region projection resources | Requires handling branch stitching, tissue deformation, section continuity, and registration |
 | **Electron microscopy connectomics** | Obtains higher-resolution synaptic structural evidence within limited sample volumes to test contact relationships | Observes fixed tissue structure and does not directly prove effective signal transmission under natural activity states |
-| **[[TBF-BS/EN/03_Methods and Models/Causal Interventions/Optogenetics\|Optogenetics]]-assisted patch clamp** | Tests functional synaptic inputs for candidate pathways suggested by tracing, helping resolve some anatomy–function gaps | Slices, illumination conditions, and indirect network activation affect readouts |
+| **Optogenetics-assisted patch clamp** | Tests functional synaptic inputs for candidate pathways suggested by tracing, helping resolve some anatomy–function gaps | Slices, illumination conditions, and indirect network activation affect readouts |
 | **Diffusion MRI tractography** | Can noninvasively estimate white-matter fiber bundles in the human brain for large-scale comparison with invasive anatomical tracing in animals | Measures a water-diffusion model; false and missed paths have been directly demonstrated |
 | **Single-cell / spatial transcriptomics** | Adds cell-type or molecular identity to labeled neurons, establishing "cell type–projection" associations | Knowing gene expression alone cannot determine actual projections or synaptic partners |
 | **Lineage tracing** | Shares the vocabulary of "label and trace" with this node but mainly concerns cell descendants and developmental fate | Cell-lineage connections should not be mistaken for information-transmission pathways between neurons |
@@ -239,15 +234,15 @@ Boldogkői et al. synthesized single-step and multi-step transsynaptic viruses a
 - **Higher-/lower-level methods:** AAV viral vector tracing, anterograde tracing, retrograde tracing, transsynaptic tracing, monosynaptic rabies virus tracing, PRV multi-step tracing, TRIO/cTRIO, MAPseq, BARseq, single-neuron morphological reconstruction.
 - **Observation and imaging methods:** PHA-L, Fluoro-Gold, cholera toxin B subunit (CTB), BDA, DiI, tissue clearing, light-sheet microscopy, serial two-photon tomography, electron microscopy connectomics.
 - **Adjacent scientific concepts:** anatomical connectivity, synaptic connectivity, functional connectivity, neural circuits, axonal transport, cortical projection, transsynaptic spread, cell type, structural connectome.
-- **Complementary validation and reasoning:** optogenetics, patch clamp, diffusion MR tractography, reproducibility, measurement validity, false positives and false negatives, [[TBF-BS/EN/04_Evidence and Reasoning/Types of Inference/Correlation and Causation|correlation and causation]].
+- **Complementary validation and reasoning:** optogenetics, patch clamp, diffusion MR tractography, reproducibility, measurement validity, false positives and false negatives, correlation and causation.
 
-## 关键文献与资料
+## References
 
 **In-text citation format:** `(Author et al., Year, Journal abbreviation)`, with `&` for two authors and semicolons separating multiple citations. Each end-of-text row gives the same citation key, title, journal volume/pages, DOI, nature of source, and evidence support and limitations. Priority is given to original experiments, method comparisons, and counterexamples; reviews are explicitly labeled as reviews and do not masquerade as independent replication experiments.
 
 **Special note:** the Nature article by Chen et al. published online in 2024 is assigned to the 2025 volume/issue on the journal website; the main text codes it by the **first online publication year (2024)** and states both dates explicitly in the bibliographic information; the Miyamichi et al. article was online in 2010 and in volume/issue 2011, and the main text uses the volume/issue year (2011).
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors, year, and paper title | Journal and volume/pages | DOI / permanent link | Nature of source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | `(Kristensson & Olsson, 1971, Brain Res)` | Kristensson K, Olsson Y (1971). Retrograde axonal transport of protein. | Brain Res 29(2):363–365 | [DOI](https://doi.org/10.1016/0006-8993\(71\)90044-8) | Classic original experiment | Early evidence that exogenous protein can be transported retrogradely along axons; does not prove that tracers are generally free of uptake bias. |
 | `(Gerfen & Sawchenko, 1984, Brain Res)` | Gerfen CR, Sawchenko PE (1984). An anterograde neuroanatomical tracing method that shows the detailed morphology of neurons, their axons and terminals: Immunohistochemical localization of an axonally transported plant lectin, Phaseolus vulgaris-leucoagglutinin (PHA-L). | Brain Res 290(2):219–238 | [DOI](https://doi.org/10.1016/0006-8993\(84\)90940-5) | Original anterograde tracing method | Established PHA-L anterograde labeling of axons and terminal morphology; seeing terminal-like structures is not equivalent to determining pre/postsynaptic pairing. |
@@ -284,7 +279,7 @@ Boldogkői et al. synthesized single-step and multi-step transsynaptic viruses a
 | `(Reveley et al., 2015, PNAS)` | Reveley C, Seth AK, Pierpaoli C, et al. (2015). Superficial white matter fiber systems impede detection of long-range cortical connections in diffusion MR tractography. | PNAS 112(21):E2820–E2828 | [DOI](https://doi.org/10.1073/pnas.1418198112) | Imaging–histology validation | Showed that superficial white-matter layout can cause missed detections in tractography; a negative dMRI result cannot be taken as absence of axonal projection. |
 | `(Petreanu et al., 2007, Nat Neurosci)` | Petreanu L, Huber D, Sobczyk A, Svoboda K (2007). Channelrhodopsin-2-assisted circuit mapping of long-range callosal projections. | Nat Neurosci 10:663–668 | [DOI](https://doi.org/10.1038/nn1891) | Original structure–function cross-validation experiment | Optical stimulation of labeled projecting axons plus patch clamp can test candidate functional synaptic inputs; indirect network activity must be controlled. |
 | `(Boldogkői et al., 2026, Front Neural Circuits)` | Boldogkői Z, Torma G, Csabai Z, et al. (2026). Transsynaptic viral tools in neural circuit analysis: from anatomical mapping to functional interrogation. | Front Neural Circuits 20 (online 2026-07-22) | [DOI](https://doi.org/10.3389/fncir.2026.1893057) | Recent review of transsynaptic tools | Compares multi-step and single-step transneuronal viruses and cell-targeting schemes; a review synthesis is not independent replication. |
-| `(Ruigrok, 2026, Cerebellum)` | Ruigrok TJH (2026). Viral Tracing Gone Viral: Expanded Possibilities Call for Increased Caution in Describing Cerebellar Network Connections. | [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Cerebellum\|Cerebellum]] 25:147 (2026-09-29) | [DOI](https://doi.org/10.1007/s12311-026-02089-w) | Recent critical methodological review | Focuses on cerebellar networks to discuss interpretive pitfalls of viral tracing; cannot serve as a general quantitative calibration for all other brain regions. |
+| `(Ruigrok, 2026, Cerebellum)` | Ruigrok TJH (2026). Viral Tracing Gone Viral: Expanded Possibilities Call for Increased Caution in Describing Cerebellar Network Connections. | Cerebellum 25:147 (2026-09-29) | [DOI](https://doi.org/10.1007/s12311-026-02089-w) | Recent critical methodological review | Focuses on cerebellar networks to discuss interpretive pitfalls of viral tracing; cannot serve as a general quantitative calibration for all other brain regions. |
 
 1. **Relatively stable:** traditional retrograde/anterograde labels have genuine transport or membrane-diffusion mechanisms; multiple independent techniques support the systematic measurement of interregional anatomical projections; monosynaptic rabies tools can provide candidate first-order presynaptic inputs under conditional restrictions, but are not perfect or complete connectivity lists.
 2. **Conditionally valid:** the retrograde efficiency of a given AAV, the spread pattern of a given PRV, the direction and selectivity of a given transsynaptic tool, barcode recovery rates, and comparisons of connection strength across atlases must all be qualified by virus/dye, species, brain region, expression system, and statistical criteria.

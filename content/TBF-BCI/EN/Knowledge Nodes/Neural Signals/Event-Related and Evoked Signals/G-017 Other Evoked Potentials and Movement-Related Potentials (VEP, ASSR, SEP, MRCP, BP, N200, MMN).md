@@ -1,16 +1,13 @@
 ---
 publish: true
-type: signal
-title: "Other Evoked Potentials and Movement-Related Potentials (VEP/ASSR/SEP/MRCP/BP/N200/MMN)"
+title: Other Evoked Potentials and Movement-Related Potentials (VEP/ASSR/SEP/MRCP/BP/N200/MMN)
 description: "Evoked potentials and movement-related potentials are electrophysiological components time-locked to a stimulus or to an action: VEP, ASSR, and SEP are locked to external stimuli, MRCP and BP to self-initiated movements, and N200 and MMN to deviance and conflict. Together they constitute the second signal route in BCI besides spontaneous rhythms."
-aliases: []
-review_status: needs_review
-agent: DeepSeek-V4.1-Flash
+created: 2026-12-18T18:19:29.234Z
 ---
 
 # Other Evoked Potentials and Movement-Related Potentials (VEP/ASSR/SEP/MRCP/BP/N200/MMN)
 
-> **One-sentence definition:** Evoked potentials and movement-related potentials are voltage changes extracted from the background EEG by time-locked averaging across trials, and they bear a fixed temporal relationship to a specific stimulus or action; their defining feature is a predictable waveform and latency rather than sustained rhythmic power (Luck, 2014, An Introduction to the [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Event-Related Potential|Event-Related Potential]] Technique).
+> **One-sentence definition:** Evoked potentials and movement-related potentials are voltage changes extracted from the background EEG by time-locked averaging across trials, and they bear a fixed temporal relationship to a specific stimulus or action; their defining feature is a predictable waveform and latency rather than sustained rhythmic power (Luck, 2014, An Introduction to the Event-Related Potential Technique).
 
 ## Quick understanding
 
@@ -276,14 +273,14 @@ The distinction from N2b is the most critical: MMN requires no attention, appear
 
 The distinction from P300/P3a lies in polarity and function: P3a appears after MMN and is related to novel stimuli and attentional orienting; in the same dataset the MMN at 180–230 ms and the P3a at 250–350 ms can be separated in both time and function (Herrera-Diaz et al., 2023, Front Neurol). There is also a mismatch positivity (mismatch positivity, MMP) of opposite polarity to MMN, reported to be related to particular types of stimulus change; the present search did not obtain a verifiable primary source on MMP, so it is mentioned here only as an opposite-polarity contrast, and its specific eliciting conditions remain to be verified.
 
-## 关键文献与资料
+## References
 
 | Section | In-text citation | Authors/institution, year, and title | Journal/publisher information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |
 | Event-related potential (ERP) | (Buzsáki et al., 2012, Nat Rev Neurosci) | Buzsáki, G., Anastassiou, C. A., Koch, C. The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes. | Nat Rev Neurosci. 2012;13(6):407-420. | https://doi.org/10.1038/nrn3241 | Review | Crossref bibliographic record verified; full text not read, cannot support current-density values for specific cortical layers |
 | Event-related potential (ERP) | (Donchin et al., 2000, IEEE Trans Rehabil Eng) | Donchin, E., Spencer, K. M., Wijesinghe, R. The mental prosthesis: assessing the speed of a P300-based brain-computer interface. | IEEE Trans Rehabil Eng. 2000;8(2):174-179. | https://doi.org/10.1109/86.847808 | Original research | Crossref bibliographic record verified; full text not read, cannot support the specific bit-rate values it reports |
 | Event-related potential (ERP) | (Farwell & Donchin, 1988, Electroencephalogr Clin Neurophysiol) | Farwell, L. A., Donchin, E. Talking off the top of your head: toward a mental prosthesis utilizing event-related brain potentials. | Electroencephalogr Clin Neurophysiol. 1988;70(6):510-523. | https://doi.org/10.1016/0013-4694(88)90149-6 | Original research | Crossref bibliographic record verified; full text not read, cannot support the specific accuracy and transfer-rate figures of its speller |
-| Event-related potential (ERP) | (Luck, 2014, MIT Press) | Luck, S. J. An Introduction to the [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Event-Related Potential\|Event-Related Potential]] Technique, 2nd ed. | MIT Press. 2014;416 pp. | No DOI; ISBN 9780262525855 | Methodological monograph | Verified to publisher and bookseller catalogue pages (edition, year, ISBN, page count); body text not read, cannot support specific page numbers or individual experimental conclusions |
+| Event-related potential (ERP) | (Luck, 2014, MIT Press) | Luck, S. J. An Introduction to the Event-Related Potential Technique, 2nd ed. | MIT Press. 2014;416 pp. | No DOI; ISBN 9780262525855 | Methodological monograph | Verified to publisher and bookseller catalogue pages (edition, year, ISBN, page count); body text not read, cannot support specific page numbers or individual experimental conclusions |
 | Event-related potential (ERP) | (Michel & Murray, 2012, Neuroimage) | Michel, C. M., Murray, M. M. Towards the utilization of EEG as a brain imaging tool. | Neuroimage. 2012;61(2):371-385. | https://doi.org/10.1016/j.neuroimage.2011.12.039 | Methodological review | Crossref bibliographic record verified; full text not read, cannot support the accuracy of specific source-localization algorithms |
 | Event-related potential (ERP); N200 potential; mismatch negativity (MMN) | (Näätänen et al., 2007, Clin Neurophysiol) | Näätänen, R., Paavilainen, P., Rinne, T., Alho, K. The mismatch negativity (MMN) in basic research of central auditory processing: a review. | Clin Neurophysiol. 2007;118(12):2544-2590. | https://doi.org/10.1016/j.clinph.2007.04.026 | Review | Verified to bibliographic record; supports that MMN is elicited by auditory deviance, that source localization points to the auditory cortex of the superior temporal gyrus, and that it can be elicited by passive paradigms. Cannot support that MMN and N2b are the same component — the main text distinguishes them on its basis. |
 | Event-related potential (ERP) | (Odom et al., 2016, Doc Ophthalmol) | Odom, J. V., Bach, M., Brigell, M., et al.; International Society for Clinical Electrophysiology of Vision. ISCEV standard for clinical visual evoked potentials: (2016 update). | Doc Ophthalmol. 2016;133(1):1-9. | https://doi.org/10.1007/s10633-016-9553-y | Guideline | Crossref bibliographic record verified; record level only, cannot support normal ranges for each VEP subtype |

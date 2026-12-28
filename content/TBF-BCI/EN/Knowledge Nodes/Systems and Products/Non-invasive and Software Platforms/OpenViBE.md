@@ -1,11 +1,8 @@
 ---
 publish: true
-type: system
-title: "OpenViBE"
-description: "An open-source brain-computer interface software platform developed with the participation of Inria and other institutions, using an acquisition server, graphical scenario design, and extensible processing modules to achieve neurophysiological data acquisition, online analysis, decoding, and feedback."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: OpenViBE
+description: An open-source brain-computer interface software platform developed with the participation of Inria and other institutions, using an acquisition server, graphical scenario design, and extensible processing modules to achieve neurophysiological data acquisition, online analysis, decoding, and feedback.
+created: 2026-12-19T06:26:15.500Z
 ---
 
 # OpenViBE
@@ -14,7 +11,7 @@ agent: GPT-6.2
 
 ## Quick Understanding
 
-In OpenViBE, researchers can first connect an electroencephalography ([[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography|Electroencephalography]], EEG) device through the acquisition server, then link existing processing modules in the graphical designer. For example, data input, filtering, feature extraction, classification, and feedback modules can be composed into a runnable experimental program. The platform calls a program formed by such modules, their connections, and their configurations a Scenario. (Renard et al., 2010, Presence; NITRC, verified 2026, OpenViBE)
+In OpenViBE, researchers can first connect an electroencephalography (Electroencephalography, EEG) device through the acquisition server, then link existing processing modules in the graphical designer. For example, data input, filtering, feature extraction, classification, and feedback modules can be composed into a runnable experimental program. The platform calls a program formed by such modules, their connections, and their configurations a Scenario. (Renard et al., 2010, Presence; NITRC, verified 2026, OpenViBE)
 
 For motor-imagery BCIs that require individualized training, separate scenarios can be established for training-data acquisition, model calibration, and online feedback. Training parameters are saved and reused across different scenarios, without having to write all steps into a single program. (Dreyer et al., 2023, Sci Data)
 
@@ -157,7 +154,7 @@ These values demonstrate that the specified historical scenarios could execute i
 
 ### 4. Humanoid Robot Motor-Imagery Feedback Study (2020)
 
-Daeglau et al. used OpenViBE 0.17.1 with a wireless SMARTING EEG system to conduct a foot motor-imagery neurofeedback ([[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback|Neurofeedback]], NF) study with 25 healthy young participants, comparing single-person feedback with a competitive dual-robot task.
+Daeglau et al. used OpenViBE 0.17.1 with a wireless SMARTING EEG system to conduct a foot motor-imagery neurofeedback (Neurofeedback, NF) study with 25 healthy young participants, comparing single-person feedback with a competitive dual-robot task.
 
 | Item | Experimental configuration or result |
 | --- | --- |
@@ -191,7 +188,7 @@ This material supports that OpenViBE can run in larger-scale studies and reprodu
 
 ## Application and Translation Status
 
-The applications verified in this round include virtual-reality interaction, humanoid-robot neurofeedback, and multi-participant motor-imagery experiments. The NITRC project record additionally lists demonstration scenarios for P300, [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Event-Related and Evoked Signals/Steady-State Visual Evoked Potential (SSVEP)|Steady-State Visual Evoked Potential (SSVEP)]], and motor imagery; the existence of demonstration scenarios does not mean the corresponding applications have obtained evidence of clinical efficacy. (NITRC, verified 2026, OpenViBE; Daeglau et al., 2020, Sensors; Dreyer et al., 2023, Sci Data)
+The applications verified in this round include virtual-reality interaction, humanoid-robot neurofeedback, and multi-participant motor-imagery experiments. The NITRC project record additionally lists demonstration scenarios for P300, Steady-State Visual Evoked Potential (SSVEP), and motor imagery; the existence of demonstration scenarios does not mean the corresponding applications have obtained evidence of clinical efficacy. (NITRC, verified 2026, OpenViBE; Daeglau et al., 2020, Sensors; Dreyer et al., 2023, Sci Data)
 
 The main translation value of OpenViBE lies in providing a development environment for research and application prototypes. The Inria 2025 annual report still records software-maintenance matters for the project. Its open access and laboratory-use evidence do not prove that a specified medical-device product has obtained regulatory approval. (Inria, 2025, SEAMLESS Activity Report)
 
@@ -251,16 +248,16 @@ Source: (Dreyer et al., 2023, Sci Data, OV-Scenarios)
 
 For reproduction, it is advisable to record the OpenViBE release number, source commit, operating system and dependencies, actual devices and drivers, scenario XML, plug-in configurations, sampling rate, data-block size, event codes, training data, model parameters, and feedback device. Time-sensitive experiments in particular should additionally measure physical stimulus and output latency. This round did not install the software, execute scenarios, or independently reproduce experiments.
 
-## 关键文献与资料
+## References
 
 Verification date: 2026-12-07. Institutional reports, project registrations, and device-manufacturer documents are used to support public functions and historical records; original studies are used to support specific experimental configurations and results. The verification year of a dynamic page is not its first publication time. Restricted access to the official project website and source repository is noted in the main text.
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Renard et al., 2010, Presence) | Renard Y, Lotte F, Gibert G, Congedo M, Maby E, Delannoy V, Bertrand O, Lécuyer A. OpenViBE: An Open-Source Software Platform to Design, Test, and Use Brain–Computer Interfaces in Real and Virtual Environments | Presence: Teleoperators and Virtual Environments, 19(1), 35–53, 2010 | [DOI](https://doi.org/10.1162/pres.19.1.35); [full text hosted by a university course](https://www.cs.ucf.edu/courses/cap6121/spr16/readings/OpenViBEPaper.pdf) | Original system paper; verified relevant full-text passages and key pages | §4–11, Fig. 1, 7, 9, Table 1; historical architecture, license, online experiments, and computational load; validated by the development team, not a performance guarantee for all current versions |
 | (Lécuyer & Renard, 2009, ERCIM News) | Lécuyer A, Renard Y. OpenViBE: Open-Source Software for Brain-Computer Interfaces | ERCIM News, No. 78, 2009-07-07 | [original team introduction](https://ercim-news.ercim.eu/en78/rd/openvibe-open-source-software-for-brain-computer-interfaces) | Contemporary project introduction by the developers | Joint development and design positioning; not an independent performance study |
 | (Inria, 2025, SEAMLESS Activity Report) | Inria. SEAMLESS — Rapport annuel d'activité 2025 | Official annual research activity report, §7.1.1 OpenVIBE | [institutional report](https://radar.inria.fr/report/2025/seamless/index.html) | Formal report of the developing institution | 2009 official release time, AGPL, maintenance matters; no unified release number specified for the examined changes |
 | (NITRC, verified 2026, OpenViBE) | Neuroimaging Informatics Tools and Resources Clearinghouse. OpenViBE | Project registration page, RRID: SCR\_014156 | [project registration](https://www.nitrc.org/projects/openvibe) | Research-software resource registration | Core components, AGPL v3, environments, and demonstration scenarios; not clinical certification or proof of the latest version |
 | (OpenBCI, verified 2026, OpenViBE Guide) | OpenBCI. OpenViBE | OpenBCI Documentation, Compatible Third Party Software | [device connection documentation](https://docs.openbci.com/Software/CompatibleThirdPartySoftware/OpenVibe/) | Technical documentation from an external device manufacturer | Cyton direct driver, LSL forwarding, and compatibility limits; not independently measured |
-| (Daeglau et al., 2020, Sensors) | Daeglau M, Wallhoff F, Debener S, Condro IS, Kranczioch C, Zich C. Challenge Accepted? Individual Performance Gains for [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Imagery\|Motor Imagery]] Practice with Humanoid Robotic EEG [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback\|Neurofeedback]] | Sensors, 20(6), 1620, 2020-03-14 | [DOI](https://doi.org/10.3390/s20061620); [PMC text](https://pmc.ncbi.nlm.nih.gov/articles/PMC7146190/) | Original human experiment; verified abstract and public methods and results passages | §2.3–2.4, Results; 0.17.1, robot feedback, and classification not significantly exceeding the statistical chance threshold; not a medical efficacy study |
+| (Daeglau et al., 2020, Sensors) | Daeglau M, Wallhoff F, Debener S, Condro IS, Kranczioch C, Zich C. Challenge Accepted? Individual Performance Gains for Motor Imagery Practice with Humanoid Robotic EEG Neurofeedback | Sensors, 20(6), 1620, 2020-03-14 | [DOI](https://doi.org/10.3390/s20061620); [PMC text](https://pmc.ncbi.nlm.nih.gov/articles/PMC7146190/) | Original human experiment; verified abstract and public methods and results passages | §2.3–2.4, Results; 0.17.1, robot feedback, and classification not significantly exceeding the statistical chance threshold; not a medical efficacy study |
 | (Dreyer et al., 2023, Sci Data) | Dreyer P, Roc A, Pillette L, Rimbert S, Lotte F. A large EEG database with users' profile information for motor imagery brain-computer interface research | Scientific Data, 10, 580, 2023-09-05 | [DOI](https://doi.org/10.1038/s41597-023-02445-z); [PMC full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC10480224/); [data archive](https://doi.org/10.5281/zenodo.8089820) | Original data-description study; verified public text | Methods, Data Records, Technical Validation, Usage Notes, Code availability; 87 people, versions, configurations, evaluation metrics, and missing records; database results not recomputed |

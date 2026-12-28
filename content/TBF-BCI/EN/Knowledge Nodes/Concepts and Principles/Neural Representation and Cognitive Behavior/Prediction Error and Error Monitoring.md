@@ -1,16 +1,12 @@
 ---
 publish: true
-type: concept
+aliases:
+  - Prediction error
+  - Error monitoring
+  - Performance monitoring
 title: Prediction Error and Error Monitoring
 description: Mismatch between expectation and actual outcome in neurocognitive and computational frameworks, and the mechanisms for monitoring actions, feedback, and control failures, covering reward and sensory prediction error, ERN, Pe, FRN, and closed-loop BCI.
-aliases:
-- Prediction error
-- Error monitoring
-- Performance monitoring
-- Prediction error
-- Error monitoring
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-18T17:47:09.154Z
 ---
 
 # Prediction Error and Error Monitoring
@@ -88,7 +84,7 @@ $$
 
 Here $y$ is the actual sensory observation comparable to the prediction, such as visual position or a proprioceptive variable. Different sensory modalities cannot be subtracted directly without defining coordinates and scales. Sensory delays also require that prediction and actual feedback correspond to the same physical event, rather than simply being aligned by computer receipt time.
 
-Sensory prediction error may drive calibration of internal models and may also participate in immediate action correction, but across-trial adaptation and online correction are distinct processes. Tseng et al. studied this dissociation using reaching-movement conditions in which online correction was or was not permitted; Morehead et al. further studied sensory deviations dissociated from task performance (Tseng et al., 2007, J. Neurophysiol.; Morehead et al., 2017, J. Cogn. Neurosci.). Related state-estimation and multisensory-integration mechanisms are covered by "[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Sensorimotor Integration|Sensorimotor Integration]]" in this batch.
+Sensory prediction error may drive calibration of internal models and may also participate in immediate action correction, but across-trial adaptation and online correction are distinct processes. Tseng et al. studied this dissociation using reaching-movement conditions in which online correction was or was not permitted; Morehead et al. further studied sensory deviations dissociated from task performance (Tseng et al., 2007, J. Neurophysiol.; Morehead et al., 2017, J. Cogn. Neurosci.). Related state-estimation and multisensory-integration mechanisms are covered by "Sensorimotor Integration" in this batch.
 
 ### Prediction Error Magnitude, Surprise, and Uncertainty
 
@@ -98,7 +94,7 @@ $$
 \mathcal S(o_t)=-\log_2 p(o_t\mid\mathcal H_t).
 $$
 
-The unit is bit. This expression comes from Shannon's definition of self-information; for relevant background, see "[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Information Entropy and Mutual Information|Information Entropy and Mutual Information]]." For example, visual outcomes with the same deviation can have different probabilities under a highly stable predictive model and under a predictive model with broad uncertainty. Continuous outcomes require defining probability density, coordinate scale, or appropriate discretization; the logarithm of a density cannot be treated directly as surprise comparable across units.
+The unit is bit. This expression comes from Shannon's definition of self-information; for relevant background, see "Information Entropy and Mutual Information." For example, visual outcomes with the same deviation can have different probabilities under a highly stable predictive model and under a predictive model with broad uncertainty. Continuous outcomes require defining probability density, coordinate scale, or appropriate discretization; the logarithm of a density cannot be treated directly as surprise comparable across units.
 
 In an ideal model with Gaussian prediction residuals and a positive-definite covariance $\Sigma$, the standardized squared residual is $e_t^\top\Sigma^{-1}e_t$, which is dimensionless. This is a statistical model's expression of error scale and does not prove that the brain computes all cognitive errors with this formula. For learning increments, a larger error also need not make learning grow without bound linearly; for the experimental counterexample reported by (Morehead et al., 2017, J. Cogn. Neurosci.), see below.
 
@@ -189,12 +185,12 @@ The study shows that machine feedback errors can be an object of neural detectio
 
 Sensorimotor integration: prediction of action consequences and sensory error; attention and selective attention: conflict and control demands; information entropy and mutual information: probabilistic surprise; covariate shift and concept drift: transfer of error-detection models. ErrP, ERN, feedback-related potentials, and reinforcement learning are separate related topics whose formal node paths remain to be verified.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institutions, year, and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | Schultz et al., 1997, Science | Schultz W, Dayan P, Montague PR. A neural substrate of prediction and reward | 275(5306):1593–1599 | https://doi.org/10.1126/science.275.5306.1593 | Review of theoretical and physiological research; verified PubMed abstract | Theoretical link between primate dopamine activity and reward prediction error; does not prove all dopamine activity encodes reward error. |
-| Schultz, 2016, Nat. Rev. Neurosci. | Schultz W. [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/Dopamine\|Dopamine]] reward prediction-error signalling: a two-component response | 17(3):183–195 | https://doi.org/10.1038/nrn.2015.26 | Review; verified abstract | Early nonselective detection and subsequent value-related components of the dopamine response. |
+| Schultz, 2016, Nat. Rev. Neurosci. | Schultz W. Dopamine reward prediction-error signalling: a two-component response | 17(3):183–195 | https://doi.org/10.1038/nrn.2015.26 | Review; verified abstract | Early nonselective detection and subsequent value-related components of the dopamine response. |
 | Holroyd & Coles, 2002, Psychol. Rev. | Holroyd CB, Coles MGH. The neural basis of human error processing: reinforcement learning, dopamine, and the error-related negativity | 109(4):679–709 | https://doi.org/10.1037/0033-295X.109.4.679 | Theoretical and experimental research; verified abstract | Reinforcement-learning account of error monitoring; not the only ERN mechanism. |
 | Yeung et al., 2004, Psychol. Rev. | Yeung N, Botvinick MM, Cohen JD. The neural basis of error detection: conflict monitoring and the error-related negativity | 111(4):931–959 | https://doi.org/10.1037/0033-295X.111.4.931 | Computational model and human studies; verified abstract | Conflict-monitoring model and its relation to ERN and N2; does not exclude other mechanisms. |
 | Steinhauser et al., 2008, J. Exp. Psychol. Hum. Percept. Perform. | Steinhauser M, Maier M, Hübner R. Modeling behavioral measures of error detection in choice tasks: response monitoring versus conflict monitoring | 34(1):158–176 | https://doi.org/10.1037/0096-1523.34.1.158 | Model comparison and human studies; verified abstract | Under specific flanker conditions, behavioral error reports favor the response-monitoring account. |

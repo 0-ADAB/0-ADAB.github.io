@@ -1,15 +1,12 @@
 ---
 publish: true
-type: concept
+aliases:
+  - Sensorimotor integration
+  - Sensory-motor integration
+  - Perceptual-motor integration
 title: Sensorimotor Integration
 description: The process by which the nervous system combines sensory feedback, motor commands, and internal state predictions to estimate body and environmental states, organize goal-directed action, and adapt; covers reliability weighting, internal models, feedback control, and bidirectional BCI.
-aliases:
-- Sensorimotor integration
-- Sensory-motor integration
-- Sensorimotor integration
-- Perceptual-motor integration
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-18T17:54:20.926Z
 ---
 
 # Sensorimotor Integration
@@ -125,7 +122,7 @@ $$
 
 This expression shows how the relative reliability of prediction and observation affects the update: when measurement noise increases, the update usually relies more on prediction; when prediction uncertainty increases, measurements may play a greater role. In the multidimensional case the gain is a matrix and cannot simply be interpreted as a single uniform percentage for each sensory modality.
 
-The above is a standard engineering framework related to the optimal state estimation ideas used by Wolpert et al. (1995, Science); it does not mean that the experiment directly recorded the nervous system computing the above matrices item by item, nor that all neural integration uses linear Gaussian algorithms. For related concepts see "[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Observability and Identifiability|Observability and Identifiability]]": whether a state can be determined from a measurement history and how an estimator updates are two different questions.
+The above is a standard engineering framework related to the optimal state estimation ideas used by Wolpert et al. (1995, Science); it does not mean that the experiment directly recorded the nervous system computing the above matrices item by item, nor that all neural integration uses linear Gaussian algorithms. For related concepts see "Observability and Identifiability": whether a state can be determined from a measurement history and how an estimator updates are two different questions.
 
 Feedback delay causes temporal correspondence errors. If the state prediction at time $k$ is subtracted from physical feedback at time $k-\ell$, the resulting difference may be merely a temporal offset during normal movement. Closed-loop BCIs also contain delays from sensors, data acquisition, decoding, actuators, and feedback presentation, which must be recorded separately.
 
@@ -162,7 +159,7 @@ $$
 
 $a_n$ is the adaptation state on trial $n$, $e_n$ is the defined error signal, $A_r$ is the retention coefficient, and $B_r$ is the error sensitivity coefficient. If $a,e$ are both angles, the coefficients are dimensionless. The sign of the error must match the state definition; this single-state form is used to illustrate retention and error sensitivity. The two-state study of Smith et al. (2006, PLoS Biol.) distinguished a fast-learning but weakly retaining process from a slow-learning but strongly retaining process, and verified spontaneous recovery under zero-error feedback after washout (Smith et al., 2006, PLoS Biol.). This is model and behavioral evidence, not evidence that two neural systems have been uniquely localized. The model does not require that error magnitude and learning amount be linearly related over an arbitrary range.
 
-Tseng et al. (2007, J. Neurophysiol.) provided evidence that sensory prediction error and online correction can be dissociated in reaching movements. Morehead et al. (2017, J. Cogn. Neurosci.) further found that task-irrelevant clamped feedback can also induce implicit adaptation, and that its error–learning relationship is not linear growth over an arbitrary range. Prediction error and its cognitive meaning are maintained by "[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Prediction Error and Error Monitoring|Prediction Error and Error Monitoring]]".
+Tseng et al. (2007, J. Neurophysiol.) provided evidence that sensory prediction error and online correction can be dissociated in reaching movements. Morehead et al. (2017, J. Cogn. Neurosci.) further found that task-irrelevant clamped feedback can also induce implicit adaptation, and that its error–learning relationship is not linear growth over an arbitrary range. Prediction error and its cognitive meaning are maintained by "Prediction Error and Error Monitoring".
 
 ### Encoding and closed-loop mapping of artificial sensory feedback
 
@@ -231,14 +228,14 @@ Sadtler et al. (2014, Nature) manipulated the mapping between neural population 
 
 Prediction error and error monitoring: sensory error and task error; observability and identifiability: structural boundaries of state estimation; covariate shift and concept drift: human–machine co-adaptation; attention and selective attention: selection of task-relevant information. The formal node paths for motor control, motor adaptation, sensory feedback, and bidirectional BCI are pending verification.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| Citation in text | Authors/institution, year, and title | Journal/publication information | DOI/permanent link | Nature of source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | Wolpert et al., 1995, Science | Wolpert DM, Ghahramani Z, Jordan MI. An internal model for sensorimotor integration | 269(5232):1880–1882 | https://doi.org/10.1126/science.7569931 | Original human study; abstract verified | Hand-position estimation after movement in a dark environment and external force manipulation; supports the internal model framework. |
 | Shadmehr et al., 2010, Annu. Rev. Neurosci. | Shadmehr R, Smith MA, Krakauer JW. Error Correction, Sensory Prediction, and Adaptation in Motor Control | 33:89–108 | https://doi.org/10.1146/annurev-neuro-060909-153135 | Review; publisher abstract verified | Feedback delay and noise, forward models, and adaptation; does not represent all motor control mechanisms. |
 | Proske & Gandevia, 2012, Physiol. Rev. | Proske U, Gandevia SC. The proprioceptive senses: their roles in signaling body shape, body position and movement, and muscle force | 92(4):1651–1697 | https://doi.org/10.1152/physrev.00048.2011 | Review; abstract verified | Multiple types of proprioceptive information and peripheral receptors. |
-| Ernst & Banks, 2002, Nature | Ernst MO, Banks MS. Humans integrate visual and haptic information in a statistically optimal fashion | 415(6870):429–433 | https://doi.org/10.1038/415429a | Original human study; abstract verified | [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability\|Reliability]] weighting in visual and haptic height estimation; the mathematical model applies under specific conditions. |
+| Ernst & Banks, 2002, Nature | Ernst MO, Banks MS. Humans integrate visual and haptic information in a statistically optimal fashion | 415(6870):429–433 | https://doi.org/10.1038/415429a | Original human study; abstract verified | Reliability weighting in visual and haptic height estimation; the mathematical model applies under specific conditions. |
 | Hillis et al., 2002, Science | Hillis JM, Ernst MO, Banks MS, Landy MS. Combining sensory information: mandatory fusion within, but not between, senses | 298(5598):1627–1630 | https://doi.org/10.1126/science.1075396 | Original human study; abstract verified | Differences in single-cue information retention for within-modality and cross-modal fusion. |
 | Todorov & Jordan, 2002, Nat. Neurosci. | Todorov E, Jordan MI. Optimal feedback control as a theory of motor coordination | 5(11):1226–1235 | https://doi.org/10.1038/nn963 | Theoretical and behavioral experiment; abstract verified | Task-relevant corrections, variability in redundant directions, and stochastic optimal feedback control. |
 | Tseng et al., 2007, J. Neurophysiol. | Tseng YW, Diedrichsen J, Krakauer JW, Shadmehr R, Bastian AJ. Sensory prediction errors drive cerebellum-dependent adaptation of reaching | 98(1):54–62 | https://doi.org/10.1152/jn.00266.2007 | Original human study; abstract verified | Dissociating online motor correction from sensory prediction error; reaching movements and cerebellar ataxia conditions. |

@@ -1,13 +1,11 @@
 ---
 publish: true
-type: hardware
+aliases:
+  - Portable EEG amplifier
+  - Mobile EEG amplifier
 title: Portable EEG Amplifiers
 description: Bioelectric analog front-end, digital conversion, power and communication, timing synchronization, and performance and safety evaluation for mobile EEG acquisition.
-aliases:
-- Portable EEG amplifier
-- Mobile EEG amplifier
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-19T06:26:15.311Z
 ---
 
 # Portable EEG Amplifiers
@@ -162,9 +160,9 @@ Source: (Xu et al., 2017, IEEE Rev. Biomed. Eng.; Niso et al., 2023, NeuroImage;
 
 IEC 80601-2-26:2019 and its 2024 amendment concern the basic safety and essential performance of electroencephalographs within scope. This node verifies only the public scope and version of the IEC standard and does not provide leakage-current, isolation, or test-pass limits. Nominal specifications of research equipment cannot serve as proof of medical-device conformity (IEC, 2019+AMD1:2024, IEC 80601-2-26).
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Xu et al., 2017, IEEE Rev. Biomed. Eng.) | Jiawei Xu et al. Active Electrodes for Wearable EEG Acquisition: Review and Electronics Design Methodology | IEEE Reviews in Biomedical Engineering 10, 2017 | [DOI](https://doi.org/10.1109/RBME.2017.2656388) | Engineering review; abstract and institutional records verified | Active electrodes, front-end noise, offset, CMRR, input impedance; full text not fully verified. |
 | (Niso et al., 2023, NeuroImage) | Guiomar Niso et al. Wireless EEG: A survey of systems and studies | NeuroImage 269, 119774 | [DOI](https://doi.org/10.1016/j.neuroimage.2022.119774) | Survey; publisher search excerpts verified | Wireless devices, mobile applications, and evaluation boundaries; not independent testing of current products. |

@@ -1,11 +1,8 @@
 ---
 publish: true
-type: application
-title: "Brain Interface Applications for Auditory and Other Sensory Restoration"
-description: "Neural interface applications for auditory, olfactory, gustatory, and vestibular sensory disorders, focusing on central auditory neuroprostheses and distinguishing sensory elicitation, information delivery, actual functional benefit, and natural sensory restoration."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: Brain Interface Applications for Auditory and Other Sensory Restoration
+description: Neural interface applications for auditory, olfactory, gustatory, and vestibular sensory disorders, focusing on central auditory neuroprostheses and distinguishing sensory elicitation, information delivery, actual functional benefit, and natural sensory restoration.
+created: 2026-12-19T06:26:15.559Z
 ---
 
 # Brain Interface Applications for Auditory and Other Sensory Restoration
@@ -14,7 +11,7 @@ agent: GPT-6.2
 
 ## Quick Understanding
 
-The goal of sensory-restoration interfaces is to give users functionally meaningful sensory information. Depending on the site of damage, artificial input can act on peripheral sensory nerves, the brainstem, the midbrain, or the cerebral cortex. For example, cochlear implants stimulate the auditory nerve, auditory brainstem implants stimulate the cochlear nucleus, and auditory midbrain implants target the inferior colliculus of the midbrain (NIDCD, 核验于2026-12-07, Cochlear Implants; FDA, 2000, P000015; Lim et al., 2009, Trends Amplif).
+The goal of sensory-restoration interfaces is to give users functionally meaningful sensory information. Depending on the site of damage, artificial input can act on peripheral sensory nerves, the brainstem, the midbrain, or the cerebral cortex. For example, cochlear implants stimulate the auditory nerve, auditory brainstem implants stimulate the cochlear nucleus, and auditory midbrain implants target the inferior colliculus of the midbrain (NIDCD, verified 2026-12-07, Cochlear Implants; FDA, 2000, P000015; Lim et al., 2009, Trends Amplif).
 
 The term brain interface in this node includes interfaces that input sensory information directly into the central nervous system. Cochlear implants and vestibular neuroprostheses are adjacent peripheral nerve interfaces and are not automatically classified as direct brain–computer interfaces (BCI) merely because their signals are ultimately processed by the brain. Sensory-stimulating interfaces also do not necessarily possess brain-activity decoding or bidirectional information-transfer capability.
 
@@ -24,7 +21,7 @@ To understand this application, three goals should be examined separately: wheth
 
 | Scenario | Main functional need | Evidence and applicability boundary |
 | --- | --- | --- |
-| Severe hearing loss | Acquire environmental sounds and speech information | The cochlear implant is the clinical reference for a peripheral auditory neuroprosthesis; its efficacy cannot be directly extrapolated to central stimulation devices (NIDCD, 核验于2026-12-07, Cochlear Implants) |
+| Severe hearing loss | Acquire environmental sounds and speech information | The cochlear implant is the clinical reference for a peripheral auditory neuroprosthesis; its efficacy cannot be directly extrapolated to central stimulation devices (NIDCD, verified 2026-12-07, Cochlear Implants) |
 | Auditory nerve injury or insufficient benefit from a cochlear implant | Provide artificial input at a more central auditory pathway | Auditory brainstem implantation has clinical studies and approval records for specific indications; midbrain implantation has early human studies (FDA, 2000, P000015; Garcia et al., 2024, Otolaryngol Head Neck Surg; Lim et al., 2009, Trends Amplif) |
 | Difficulty understanding speech in noise | Improve intelligibility of target speech | Auditory cortex stimulation studies provide single-case experimental evidence; they have not shown replacement of lost peripheral auditory input (Patel et al., 2022, J Neurosci) |
 | Olfactory dysfunction | Detect and discriminate odor-related information | Olfactory bulb stimulation has sensory-elicitation studies; environmental odor coding and long-term use still need validation (Holbrook et al., 2019, Int Forum Allergy Rhinol; Henderson et al., 2026, Neuromodulation) |
@@ -50,7 +47,7 @@ The primary functional goal is sensory substitution; studies of auditory cortex 
 | Inferior Colliculus (IC) | Auditory Midbrain Implant (AMI) | Expresses auditory-related information through midbrain stimulation |
 | Auditory cortex | Direct cortical electrical stimulation | Elicits sound perception or alters perception of existing acoustic input in human experiments |
 
-Source: official cochlear-implant introduction, ABI approval record, AMI research review, and human auditory cortex experiments (NIDCD, 核验于2026-12-07, Cochlear Implants; FDA, 2000, P000015; Lim et al., 2009, Trends Amplif; Fenoy et al., 2006, Brain Res).
+Source: official cochlear-implant introduction, ABI approval record, AMI research review, and human auditory cortex experiments (NIDCD, verified 2026-12-07, Cochlear Implants; FDA, 2000, P000015; Lim et al., 2009, Trends Amplif; Fenoy et al., 2006, Brain Res).
 
 Tonotopic organization is one important basis for artificial auditory coding, but pitch, loudness, and temporal cues obtained at different stimulation locations need to be evaluated jointly. Early AMI studies showed that providing these cues alone is still insufficient to guarantee open-set speech recognition (Lim et al., 2009, Trends Amplif).
 
@@ -74,9 +71,9 @@ Vestibular sensation and proprioception are different sensory sources; both may 
 
 | Route | Information source and output | Existing tasks and conditions of use |
 | --- | --- | --- |
-| CI | Environmental acoustic signals processed to drive intracochlear electrodes | Sound and speech perception; requires appropriate clinical evaluation and auditory rehabilitation (NIDCD, 核验于2026-12-07, Cochlear Implants) |
+| CI | Environmental acoustic signals processed to drive intracochlear electrodes | Sound and speech perception; requires appropriate clinical evaluation and auditory rehabilitation (NIDCD, verified 2026-12-07, Cochlear Implants) |
 | ABI | External sound processed to drive cochlear-nucleus stimulation | Sound detection, closed-set and open-set speech recognition; outcomes vary with etiology and study population (Garcia et al., 2024, Otolaryngol Head Neck Surg) |
-| AMI | Acoustic information converted to inferior-colliculus stimulation | Early human studies evaluating auditory psychophysics and speech tasks, plus a trial registration for a dual-probe array (Lim et al., 2009, Trends Amplif; ClinicalTrials.gov, 核验于2026-12-07, NCT02984202) |
+| AMI | Acoustic information converted to inferior-colliculus stimulation | Early human studies evaluating auditory psychophysics and speech tasks, plus a trial registration for a dual-probe array (Lim et al., 2009, Trends Amplif; ClinicalTrials.gov, verified 2026-12-07, NCT02984202) |
 | Auditory cortex stimulation | Intracranial electrodes directly stimulate auditory-related regions | Eliciting sound or altering existing sound perception; experimental stimulation cannot yet be regarded as a mature microphone-driven auditory prosthesis (Fenoy et al., 2006, Brain Res; Patel et al., 2022, J Neurosci) |
 | Olfactory bulb stimulation | Human experiments directly testing the relationship between electrical stimulation and olfactory reports | Sensory elicitation and repeated testing; daily-use validation driven by an external odor sensor was not completed in that study (Holbrook et al., 2019, Int Forum Allergy Rhinol) |
 | Insular stimulation | Intracranial stimulation during clinical monitoring | Reports of taste, smell, and other perceptions and functional localization; not equivalent to a usable taste prosthesis (Mazzola et al., 2017, Ann Neurol) |
@@ -84,7 +81,7 @@ Vestibular sensation and proprioception are different sensory sources; both may 
 
 ### Typical Interaction Flow
 
-The following is a functional flow summarized from cochlear-implant, auditory-implant, and vestibular-prosthesis studies and does not represent that all sensory prostheses have realized these steps (NIDCD, 核验于2026-12-07, Cochlear Implants; Lim et al., 2009, Trends Amplif; Chow et al., 2021, N Engl J Med).
+The following is a functional flow summarized from cochlear-implant, auditory-implant, and vestibular-prosthesis studies and does not represent that all sensory prostheses have realized these steps (NIDCD, verified 2026-12-07, Cochlear Implants; Lim et al., 2009, Trends Amplif; Chow et al., 2021, N Engl J Med).
 
 1. Clarify functional goals, site of sensory impairment, and available neural pathways.
 2. Acquire environmental sound, head motion, or other information to be delivered.
@@ -156,11 +153,11 @@ The original U.S. FDA premarket approval (PMA) record P000015 shows that the Nuc
 
 The above describes only that original approval record and cannot replace current full labeling, subsequent supplemental approvals, and individual indication review. Regulatory status in other countries, etiologies, or systems must be verified separately.
 
-The cochlear implant is a related mature clinical technology, but its peripheral stimulation mechanism differs from central auditory interfaces (NIDCD, 核验于2026-12-07, Cochlear Implants).
+The cochlear implant is a related mature clinical technology, but its peripheral stimulation mechanism differs from central auditory interfaces (NIDCD, verified 2026-12-07, Cochlear Implants).
 
 ### Midbrain, Cortical, and Other Sensory Interfaces
 
-- AMI has early human studies. Registration NCT02984202 describes safety, reliability, and performance objectives of a novel dual-probe AMI for deaf NF2 patients; this round did not verify the trial's latest recruitment status, completion, or result data (Lim et al., 2009, Trends Amplif; ClinicalTrials.gov, 核验于2026-12-07, NCT02984202).
+- AMI has early human studies. Registration NCT02984202 describes safety, reliability, and performance objectives of a novel dual-probe AMI for deaf NF2 patients; this round did not verify the trial's latest recruitment status, completion, or result data (Lim et al., 2009, Trends Amplif; ClinicalTrials.gov, verified 2026-12-07, NCT02984202).
 - Auditory cortex stimulation has human functional-localization and sensory-modulation studies, but this round did not verify commercial approval records for a direct-cortex auditory prosthesis (Fenoy et al., 2006, Brain Res; Patel et al., 2022, J Neurosci).
 - The 2026 systematic review of olfactory bulb and tract stimulation included research retrieved through 2025-12-31 and still treats electrode selection, placement, and clinical translation requirements as important issues; technical prospects in the review are not described as achieved therapy (Henderson et al., 2026, Neuromodulation).
 - Current included evidence for taste is mainly human sensory functional localization; vestibular evidence includes long-term wear and functional-outcome studies. This round did not independently verify the latest commercial regulatory status of either (Mazzola et al., 2017, Ann Neurol; Chow et al., 2021, N Engl J Med).
@@ -188,11 +185,11 @@ It is recommended to clearly inform users of the implant purpose, expected senso
 
 The above are application review recommendations of this node, not ethical events reported in the literature, nor do they constitute clinical-indication judgments or operating standards.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
-| (NIDCD, 核验于2026-12-07, Cochlear Implants) | National Institute on Deafness and Other Communication Disorders. Cochlear Implants. | Official NIH/NIDCD educational webpage | [Official webpage](https://www.nidcd.nih.gov/health/cochlear-implants) | Official professional education | Verification scope: official webpage search excerpt; supports cochlear-implant target and auditory-rehabilitation background; does not replace product labeling or individual efficacy evidence. |
+| (NIDCD, verified 2026-12-07, Cochlear Implants) | National Institute on Deafness and Other Communication Disorders. Cochlear Implants. | Official NIH/NIDCD educational webpage | [Official webpage](https://www.nidcd.nih.gov/health/cochlear-implants) | Official professional education | Verification scope: official webpage search excerpt; supports cochlear-implant target and auditory-rehabilitation background; does not replace product labeling or individual efficacy evidence. |
 | (FDA, 2000, P000015) | U.S. Food and Drug Administration. Nucleus 24 Auditory Brainstem Implant System. | U.S. original PMA record P000015 | [FDA approval record](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P000015) | Official regulatory record | Verification scope: FDA database search excerpt, direct page access limited; supports original approval target, NF2 and age conditions; current full labeling or all supplemental approvals not verified. |
 | (Fenoy et al., 2006, Brain Res) | Fenoy AJ et al. 2006. Hearing suppression induced by electrical stimulation of human auditory cortex. | Brain Research | [DOI](https://doi.org/10.1016/j.brainres.2006.08.013) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3816378/) | Human primary study | Verification scope: PubMed abstract and PMC full-text search excerpts; supports sensory elicitation and suppression at different auditory cortex sites; complete experimental statistics not verified. |
 | (Lim et al., 2009, Trends Amplif) | Lim HH, Lenarz M, Lenarz T. 2009. Auditory midbrain implant: a review. | Trends in Amplification, 13(3), 149–180 | [DOI](https://doi.org/10.1177/1084713809348372) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/19762428/) | Development review and summary of early human studies | Verification scope: PubMed bibliographic information, complete abstract, and related figure captions; supports AMI target, configuration, early cases, and speech-recognition boundaries. |
@@ -201,6 +198,6 @@ The above are application review recommendations of this node, not ethical event
 | (Holbrook et al., 2019, Int Forum Allergy Rhinol) | Holbrook EH, Puram SV, See RB, Tripp AG, Nair DG. 2019. Induction of smell through transethmoid electrical stimulation of the olfactory bulb. | International Forum of Allergy & Rhinology, 9(2), 158–164; published online 2018-11-27 | [DOI](https://doi.org/10.1002/alr.22237) | Human pilot study | Verification scope: publisher complete abstract Methods, Results, Conclusion; supports 3/5 subjective olfactory reports, reproducible observation after experimental anosmia, and objective-evidence gap; full text not obtained. |
 | (Chow et al., 2021, N Engl J Med) | Chow MR et al. 2021. Posture, Gait, Quality of Life, and Hearing with a Vestibular Implant. | New England Journal of Medicine | [DOI](https://doi.org/10.1056/NEJMoa2020457) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/33567192/) | Human early clinical study | Verification scope: journal abstract and full-text result search excerpts; supports 8 participants, 6-month and 1-year evaluations, DGI statistics, and hearing risk; not all appendices and event tables fully re-checked. |
 | (Patel et al., 2022, J Neurosci) | Patel P et al. 2022. Improved Speech Hearing in Noise with Invasive Electrical Brain Stimulation. | Journal of Neuroscience, 42(17), 3648–3658 | [DOI](https://doi.org/10.1523/JNEUROSCI.1468-21.2022) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/35347046/) · [Erratum](https://doi.org/10.1523/JNEUROSCI.1096-22.2022) | Human case study | Verification scope: PubMed complete abstract, related figure captions, and erratum record; supports planum temporale stimulation improving speech perception in noise; single case, erratum and effect sizes not fully re-checked. |
-| (Garcia et al., 2024, Otolaryngol Head Neck Surg) | Garcia A et al. 2024. Auditory Brainstem Implant Outcomes in Tumor and Nontumor Patients: A [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Systematic Review\|Systematic Review]]. | Otolaryngology–Head and Neck Surgery, 170(6), 1648–1658 | [DOI](https://doi.org/10.1002/ohn.662) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/38329219/) | Systematic review | Verification scope: PubMed complete abstract search scope, number of included studies, sample, and pooled results; full text not obtained for heterogeneity and bias review. |
-| (Henderson et al., 2026, Neuromodulation) | Henderson D et al. 2026. Electrical Stimulation of the Olfactory Bulb and Tract: A [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Systematic Review\|Systematic Review]] of Preclinical and Clinical Studies. | Neuromodulation; published 2026 | [DOI](https://doi.org/10.1016/j.neurom.2026.05.009) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42429716/) | Systematic review | Verification scope: journal and database abstract, full-text search excerpts; supports scope of olfactory bulb and tract stimulation studies, search through 2025-12-31, and translation issues; included studies and bias assessment not fully verified. |
-| (ClinicalTrials.gov, 核验于2026-12-07, NCT02984202) | ClinicalTrials.gov. Auditory Midbrain Implant Study. | Clinical trial registration NCT02984202 | [Registration page](https://clinicaltrials.gov/study/NCT02984202) | Formal trial registration | Verification scope: registration-page search excerpts of objectives and dual-probe AMI description; not evidence of trial completion, current recruitment status, or efficacy. |
+| (Garcia et al., 2024, Otolaryngol Head Neck Surg) | Garcia A et al. 2024. Auditory Brainstem Implant Outcomes in Tumor and Nontumor Patients: A Systematic Review. | Otolaryngology–Head and Neck Surgery, 170(6), 1648–1658 | [DOI](https://doi.org/10.1002/ohn.662) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/38329219/) | Systematic review | Verification scope: PubMed complete abstract search scope, number of included studies, sample, and pooled results; full text not obtained for heterogeneity and bias review. |
+| (Henderson et al., 2026, Neuromodulation) | Henderson D et al. 2026. Electrical Stimulation of the Olfactory Bulb and Tract: A Systematic Review of Preclinical and Clinical Studies. | Neuromodulation; published 2026 | [DOI](https://doi.org/10.1016/j.neurom.2026.05.009) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42429716/) | Systematic review | Verification scope: journal and database abstract, full-text search excerpts; supports scope of olfactory bulb and tract stimulation studies, search through 2025-12-31, and translation issues; included studies and bias assessment not fully verified. |
+| (ClinicalTrials.gov, verified 2026-12-07, NCT02984202) | ClinicalTrials.gov. Auditory Midbrain Implant Study. | Clinical trial registration NCT02984202 | [Registration page](https://clinicaltrials.gov/study/NCT02984202) | Formal trial registration | Verification scope: registration-page search excerpts of objectives and dual-probe AMI description; not evidence of trial completion, current recruitment status, or efficacy. |

@@ -1,15 +1,13 @@
 ---
 publish: true
-type: hardware
+aliases:
+  - Vibrotactile actuator
+  - Vibrotactile tactor
+  - Vibration motor
+  - 振动触觉刺激器
 title: Vibrotactile Actuators
 description: Mechanical vibration actuators for tactile stimulation and feedback, covering eccentric rotating mass, linear resonance, voice coil, piezoelectric drive, human coupling, dynamic characterization, and BCI validation.
-aliases:
-- Vibrotactile actuator
-- Vibrotactile tactor
-- Vibration motor
-- 振动触觉刺激器
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-19T06:26:15.287Z
 ---
 
 # Vibrotactile Actuators
@@ -235,14 +233,14 @@ Sustained vibration can change motor performance or sensory-related neural activ
 
 This node did not obtain a complete risk analysis, long-term fatigue testing, or medical-device certification report for any specific wearing system, and does not provide individualized vibration stimulation dosage or self-directed rehabilitation training plans. Single- or short-term task results in BCI research cannot prove long-term efficacy.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Chatterjee et al., 2007, J. Neuroeng. Rehabil.) | Aniruddha Chatterjee et al. A brain-computer interface with vibrotactile biofeedback for haptic information | Journal of NeuroEngineering and Rehabilitation 4, 40 | [DOI](https://doi.org/10.1186/1743-0003-4-40) · [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC2104531/) | Original human study; body text | Voice-coil feedback, sample, task results, and location bias. |
 | (TI, accessed 2026, DRV2605) | Texas Instruments. DRV2605 Haptic driver for ERM/LRA with waveform library & auto-resonance tracking | Official product page, accessed 2026-12-08 | [official site](https://www.ti.com/product/DRV2605) | Manufacturer material | Driver structure, functions, and chip specs, not human or mechanical system measurement. |
 | (Precision Microdrives, 2024, C10-100) | Precision Microdrives. Product Data Sheet C10-100, 10mm Linear Resonant Actuator | R006-PROD, 2024, page 3; related material on pages 1 and 6 | [data sheet](https://www.precisionmicrodrives.com/datasheets/C10-100%20-%20datasheet-006.pdf) | Manufacturer data sheet; spec-page image verification | Structure, frequency, load, and peak-to-peak; not human output. |
 | (Interleaving Study, 2022, Front. Virtual Real.) | Psychophysical Studies of Interleaving Narrowband Tactile Stimuli to Achieve Broadband Perceptual Effects | Frontiers in Virtual Reality, 2022, Table 1 | [DOI](https://doi.org/10.3389/frvir.2022.894575) | Psychophysical study; body-text search snippet | Actuator categories and commercial device bands; author list and all experimental conditions not fully verified here, distinguished by short title. |
 | (Yao et al., 2013, IEEE EMBC) | Lin Yao et al. Mechanical vibrotactile stimulation effect in motor imagery based brain-computer interface | IEEE EMBC 2013, 2772–2775 | [DOI](https://doi.org/10.1109/EMBC.2013.6610115) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/24110302/) | Original human study; abstract | Sample, partial improvement, and train–test inconsistency limitation. |
-| (Hehenberger et al., 2021, Front. Hum. Neurosci.) | Lea Hehenberger et al. Directional Decoding From EEG in a Center-Out [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Imagery\|Motor Imagery]] Task With Visual and Vibrotactile Guidance | Frontiers in Human Neuroscience 15, 687252 | [DOI](https://doi.org/10.3389/fnhum.2021.687252) | Original human study; abstract | No significant group difference in direction decoding and movement-state features. |
+| (Hehenberger et al., 2021, Front. Hum. Neurosci.) | Lea Hehenberger et al. Directional Decoding From EEG in a Center-Out Motor Imagery Task With Visual and Vibrotactile Guidance | Frontiers in Human Neuroscience 15, 687252 | [DOI](https://doi.org/10.3389/fnhum.2021.687252) | Original human study; abstract | No significant group difference in direction decoding and movement-state features. |
 | (ISO, 2001/2021, ISO 13091) | ISO 13091-1:2001 Mechanical vibration — Vibrotactile perception thresholds for the assessment of nerve dysfunction — Part 1: Methods of measurement at the fingertips；ISO 13091-2:2021 Part 2: Analysis and interpretation of measurements at the fingertips | ISO, public catalog, accessed 2026-12-08 | [Part 1](https://www.iso.org/standard/32509.html) · [Part 2](https://www.iso.org/standard/76366.html) | Standard public scope | Fingertip threshold measurement and interpretation; full text not obtained. |

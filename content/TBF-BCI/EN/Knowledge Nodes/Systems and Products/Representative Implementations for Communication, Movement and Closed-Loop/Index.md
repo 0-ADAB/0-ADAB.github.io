@@ -1,11 +1,8 @@
 ---
 publish: true
-type: group_overview
-title: "Representative Implementations for Communication, Movement and Closed-Loop"
-description: "Organizes case knowledge around representative research implementations of BCI communication output, movement control, functional restoration, bidirectional feedback, implantable recording, and adjacent neurostimulation systems."
-aliases: []
-review_status: needs_review
-agent: DeepSeek-V4.1-Flash
+title: Representative Implementations for Communication, Movement and Closed-Loop
+description: Organizes case knowledge around representative research implementations of BCI communication output, movement control, functional restoration, bidirectional feedback, implantable recording, and adjacent neurostimulation systems.
+created: 2026-12-19T06:26:15.416Z
 ---
 
 # Representative Implementations for Communication, Movement and Closed-Loop

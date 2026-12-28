@@ -1,15 +1,12 @@
 ---
 publish: true
-type: method
+aliases:
+  - Intracortical extracellular recording
+  - Intracortical electrophysiology
+  - Intracortical microelectrode recording
 title: Intracortical Extracellular Electrical Recording
 description: Extracellular potentials recorded with microelectrodes penetrating cortical tissue yield action potential events, neuronal unit activity and local field potentials, used for studies of neural coding and for invasive brain-computer interfaces.
-aliases:
-- Intracortical extracellular recording
-- Intracortical electrophysiology
-- Intracortical microelectrode recording
-- Intracortical microelectrode recording
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-19T06:26:15.123Z
 ---
 
 # Intracortical Extracellular Electrical Recording
@@ -155,7 +152,7 @@ $d$ is the site spacing (m). This expression is an approximation under special g
 | Features | Threshold crossings, sorted-unit event rates, spike-band power | Time-domain waveform, spectral power, phase, CSD |
 | Time window | Event locking, counting windows and smoothing | Welch, multitaper, time-frequency windows, etc. |
 | Online output | Causal detection, counting, normalization and decoding | Causal filtering, feature accumulation and decision-making |
-| [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility\|Reproducibility]] parameters | Threshold algorithm, sorter version, templates, drift correction, quality control | Filtering, frequency bands, baseline, spectral estimation and reference |
+| Reproducibility parameters | Threshold algorithm, sorter version, templates, drift correction, quality control | Filtering, frequency bands, baseline, spectral estimation and reference |
 
 For SpikeInterface methods and quality assessment see (Buccino et al., 2020, eLife; SpikeInterface, Quality Metrics). Record the recording software and sorter versions, random seeds, manual revisions and reasons for unit exclusion. Do not assume that all raw broadband features can be recomputed simply because sorted events were saved.
 
@@ -277,9 +274,9 @@ To be supplemented: device-level parameters of the extracellular microelectrode 
 
 Electrocorticography (ECoG) (surface population field potentials); stereoelectroencephalography (SEEG) (deep macroelectrode sampling); neural recording reference and grounding strategies (differential potentials and interference control); brain source localization (electromagnetic forward and inverse models, which cannot replace microelectrode observation). The archive path remains to be checked; plain-text associations are used.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institution, year and title | Journal/publication information | DOI/stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Buzsáki et al., 2012, Nat Rev Neurosci)|Buzsáki G, Anastassiou CA, Koch C. The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes|13:407–420|<https://doi.org/10.1038/nrn3241>|Biophysical review|Abstract and retrievable full text; transmembrane currents, extracellular fields and scales |
 | (Einevoll et al., 2013, Nat Rev Neurosci)|Einevoll GT et al. Modelling and analysis of local field potentials for studying the function of cortical circuits|14:770–785|<https://doi.org/10.1038/nrn3599>|Biophysical review|Abstract and relevant publisher text excerpts; LFP, source contributions, CSD |

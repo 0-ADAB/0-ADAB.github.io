@@ -1,11 +1,8 @@
 ---
 publish: true
-type: question
 title: How can simultaneous recording and stimulation avoid mutual interference?
 description: Synthesizes the mechanisms of electrical stimulation artifacts, recording front-end saturation, and genuine evoked neural responses in bidirectional brain–computer interfaces, comparing hardware suppression, timing control, signal processing, and decoder co-design, and clarifying verification metrics and boundaries of applicability.
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-19T06:26:15.833Z
 ---
 
 # How can simultaneous recording and stimulation avoid mutual interference?
@@ -109,7 +106,7 @@ For decoders relying on spike counts, the effective observation duration in the 
 
 Template subtraction is applicable when artifacts are relatively repeatable and estimable; when amplitude, waveform, channels, and overlap relationships vary continuously, a fixed template may be insufficient. Models that take the actual stimulation current as input can accommodate more combinations but require the coupling relationship to be reliably estimated.
 
-Methods such as [[TBF-BS/EN/03_Methods and Models/Data Analysis/Independent Component Analysis|Independent Component Analysis]] (ICA) may rely on the separability of artifacts and neural activity. When stimulation evokes synchronized neural activity, these assumptions may not hold, and the estimated components may contain genuine neural responses. (Sadeghi Najafabadi et al., 2020, Front Neurosci)
+Methods such as Independent Component Analysis (ICA) may rely on the separability of artifacts and neural activity. When stimulation evokes synchronized neural activity, these assumptions may not hold, and the estimated components may contain genuine neural responses. (Sadeghi Najafabadi et al., 2020, Front Neurosci)
 
 Therefore, evaluations of algorithms cannot report only smoother output or a reduced spectral peak at the stimulation frequency. They must check whether the algorithm introduces spurious spikes, removes genuine responses, alters event timing, or destroys features required for decoding.
 
@@ -229,13 +226,13 @@ Based on: Weiss et al., 2019, J Neural Eng; Culaclii et al., 2018, IEEE TBCAS; S
 - How can device-specific comprehensive evaluation be conducted among functional benefit, stimulation burden, recording gaps, and control reliability?
 - Can consistent definitions of recovery time, signal fidelity, and closed-loop performance tests be established across devices and studies?
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Zhou et al., 2018, Curr Opin Neurobiol) | Zhou A, Johnson BC, Muller R. Toward true closed-loop neuromodulation: artifact-free recording during stimulation | Current Opinion in Neurobiology 50, 119–127 | https://doi.org/10.1016/j.conb.2018.01.012 | Engineering review | Abstract and publication page; joint suppression by system configuration, front-end, and back-end |
 | (Weiss et al., 2019, J Neural Eng) | Weiss JM, Flesher SN, Franklin R, Collinger JL, Gaunt RA. Artifact-free recordings in human bidirectional brain-computer interfaces | Journal of Neural Engineering 16(1), 016002; online 2018-11-16 | https://doi.org/10.1088/1741-2552/aae748 | Human engineering validation | PubMed abstract; synchronous blanking and filtering, 740 μs spike-detection recovery |
 | (Culaclii et al., 2018, IEEE TBCAS) | Culaclii S, Kim B, Lo YK, Li L, Liu W. Online Artifact Cancelation in Same-Electrode Neural Stimulation and Recording Using a Combined Hardware and Software Architecture | IEEE Transactions on Biomedical Circuits and Systems 12(3), 601–613 | https://doi.org/10.1109/TBCAS.2018.2816464 | In vitro and animal engineering validation | PubMed abstract; same-electrode reading and writing and combined hardware–software cancellation |
 | (Sadeghi Najafabadi et al., 2020, Front Neurosci) | Sadeghi Najafabadi M, Chen L, Dutta K, et al. Optimal Multichannel Artifact Prediction and Removal for Neural Stimulation and Brain Machine Interfaces | Frontiers in Neuroscience 14, 709 | https://doi.org/10.3389/fnins.2020.00709 | Original methods study | Abstract, methods, and discussion; multichannel linear prediction and applicability assumptions |
-| (Shelchkova et al., 2023, Nat Commun) | Shelchkova ND, Downey JE, Greenspon CM, et al. [[TBF-BS/EN/03_Methods and Models/Causal Interventions/Microstimulation\|Microstimulation]] of human somatosensory cortex evokes task-dependent, spatially patterned responses in motor cortex | Nature Communications 14, 2023 | https://doi.org/10.1038/s41467-023-43140-2 | Human mechanism and task study | Results related to Fig. 7 in the main text; genuine neural interference and biomimetic feedback |
-| (FDA, 2021, Implanted BCI Guidance) | FDA. Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations | Final guidance, 2021-05-20, FDA-2014-N-1130 | https://www.fda.gov/media/120362/download | Regulatory guidance | Scope, III.L(4–5), III.N; checked page images of printed pages 22 and 26; non-binding recommendations |
+| (Shelchkova et al., 2023, Nat Commun) | Shelchkova ND, Downey JE, Greenspon CM, et al. Microstimulation of human somatosensory cortex evokes task-dependent, spatially patterned responses in motor cortex | Nature Communications 14, 2023 | https://doi.org/10.1038/s41467-023-43140-2 | Human mechanism and task study | Results related to Fig. 7 in the main text; genuine neural interference and biomimetic feedback |
+| (FDA, 2021, Implanted BCI Guidance) | FDA. Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations | Final guidance, 2021-05-20, FDA-2014-N-1130 | https://www.fda.gov/media/120362/download | Regulatory guidance | Scope, III.L(4–5), III.N; checked page images of printed pages 22 and 26; non-binding recommendations |

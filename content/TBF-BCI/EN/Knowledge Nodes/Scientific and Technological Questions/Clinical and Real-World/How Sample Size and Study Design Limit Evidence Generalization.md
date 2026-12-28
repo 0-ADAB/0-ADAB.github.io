@@ -1,11 +1,8 @@
 ---
 publish: true
-type: question
-title: "How Do Sample Size and Study Design Limit Evidence Generalization?"
-description: "Reviewing independent sample size, repeated measures, study design, statistical precision, selection bias, and external validity in clinical BCI research, and clarifying conditions for generalization with reference to implant feasibility studies, rehabilitation randomized trials, and reporting guidelines."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: How Do Sample Size and Study Design Limit Evidence Generalization?
+description: Reviewing independent sample size, repeated measures, study design, statistical precision, selection bias, and external validity in clinical BCI research, and clarifying conditions for generalization with reference to implant feasibility studies, rehabilitation randomized trials, and reporting guidelines.
+created: 2026-12-19T06:26:15.685Z
 ---
 
 # How Do Sample Size and Study Design Limit Evidence Generalization?
@@ -177,7 +174,7 @@ This round verified FDA's official release page and relevant CONSORT full-text i
 | Observation time | Actual exposure time, specified endpoints, withdrawal, and death |
 | Generalization target | Intended population, setting, device, and time range |
 | Independent validation | Whether new patients, new centers, other research teams, or independent data have verified it |
-| Data completeness | [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Preregistration\|Preregistration]], result reporting, missing data, and duplicate publication |
+| Data completeness | Preregistration, result reporting, missing data, and duplicate publication |
 
 Basis: Dohle et al., 2025, Adv Sci; CONSORT Group, 2025, BMJ; CONSORT Group, 2025, BMJ, Explanation; FDA, 2013, Pivotal Study Guidance.
 
@@ -211,15 +208,15 @@ The following are questions this round's evidence cannot fully answer; they do n
 - How can applicability across patients, centers, device versions, and real-life environments be validated?
 - How should withdrawal, death, and functional change related to progressive disease be handled to obtain long-term estimates matching clinical goals?
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/body, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Dohle et al., 2025, Adv Sci) | Dohle E, Swanson E, Jovanovic L, et al. Toward the Clinical Translation of Implantable Brain–Computer Interfaces for Motor Impairment: Research Trends and Outcome Measures | Advanced Science, 2025 | https://doi.org/10.1002/advs.202501912 | Systematic review | Full text §3.2, Table 3; 112 papers, 57 published subjects, 23 subjects from other sources |
 | (Rubin et al., 2023, Neurology) | Rubin DB, et al. Interim Safety Profile From the Feasibility Study of the BrainGate Neural Interface System | Neurology, 2023, PMID 36639237 | https://pubmed.ncbi.nlm.nih.gov/36639237/ | Human feasibility study | Abstract; 14 patients, implant-person-days, and safety events |
 | (Hanley & Lippman-Hand, 1983, JAMA) | Hanley JA, Lippman-Hand A. If Nothing Goes Wrong, Is Everything All Right? Interpreting Zero Numerators | JAMA 249(13), 1743–1745 | https://doi.org/10.1001/jama.1983.03330370053031 | Statistical methodology paper | Abstract and bibliography; zero-event interpretation; formulas and table derived independently in this node |
 | (Wolpaw et al., 2018, Neurology) | Wolpaw JR, Bedlack RS, Reda DJ, et al. Independent home use of a brain-computer interface by people with amyotrophic lateral sclerosis | Neurology 91(3), e258–e267 | https://doi.org/10.1212/WNL.0000000000005812 | Home observation study | Abstract; recruitment, screening, and withdrawal |
-| (Chen & Yun, 2026, J Med Internet Res) | Chen H, Yun G. Efficacy of Brain-Computer Interface Therapy for Upper Limb Rehabilitation in Chronic Stroke: [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Systematic Review\|Systematic Review]] and [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Meta-Analysis\|Meta-Analysis]] of Randomized Controlled Trials | Journal of Medical Internet Research 28, e79132 | https://doi.org/10.2196/79132 | Systematic review and meta-analysis | Formal version abstract and discussion; confidence intervals, prediction intervals, and follow-up |
+| (Chen & Yun, 2026, J Med Internet Res) | Chen H, Yun G. Efficacy of Brain-Computer Interface Therapy for Upper Limb Rehabilitation in Chronic Stroke: Systematic Review and Meta-Analysis of Randomized Controlled Trials | Journal of Medical Internet Research 28, e79132 | https://doi.org/10.2196/79132 | Systematic review and meta-analysis | Formal version abstract and discussion; confidence intervals, prediction intervals, and follow-up |
 | (FDA, EFS Program) | FDA. Early Feasibility Studies (EFS) Program | Official webpage, verified 2026-12-08 | https://www.fda.gov/medical-devices/investigational-device-exemption-ide/early-feasibility-studies-efs-program | Regulatory explanation | Early feasibility purpose and small samples |
 | (FDA, 2013, Pivotal Study Guidance) | FDA. Design Considerations for Pivotal Clinical Investigations for Medical Devices | Final guidance, November 2013 | https://www.fda.gov/regulatory-information/search-fda-guidance-documents/design-considerations-pivotal-clinical-investigations-medical-devices | Regulatory guidance | Official release page; scope of pivotal study design |
 | (CONSORT Group, 2025, BMJ) | CONSORT 2025 statement: updated guideline for reporting randomised trials | BMJ 389, e081123 | https://doi.org/10.1136/bmj-2024-081123 | Reporting guideline | Full text; analysis population, missing data, intervention delivery, and limitations |

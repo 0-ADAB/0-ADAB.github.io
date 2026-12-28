@@ -1,20 +1,15 @@
 ---
 publish: true
-type: question
-title: "Does Perception Depend on Prediction Error"
-axis: Scientific Questions
-category: "Sensation and Perception"
-core: false
-description: "Overview of the cross-modal evidence and boundaries of the predictive coding hypothesis of perception: evidence that expectations modulate sensory responses is strong, sensorimotor mismatch signals have a clear neural implementation, but competing explanations such as normalization and adaptation have not yet been ruled out."
 aliases:
-  - "Predictive coding"
-  - "Predictive processing"
-  - "Predictive coding theory of perception"
+  - Predictive coding
+  - Predictive processing
+  - Predictive coding theory of perception
+title: Does Perception Depend on Prediction Error
+description: "Overview of the cross-modal evidence and boundaries of the predictive coding hypothesis of perception: evidence that expectations modulate sensory responses is strong, sensorimotor mismatch signals have a clear neural implementation, but competing explanations such as normalization and adaptation have not yet been ruled out."
+created: 2026-11-28T19:11:44.942Z
 tags:
   - Type/Scientific Question
   - Layer/World
-review_status: needs_review
-agent: "glm-5.3-flash"
 ---
 
 # Does Perception Depend on Prediction Error
@@ -93,10 +88,10 @@ Stated in layers by evidence strength:
 
 The following related nodes already exist in this vault (all unpublished, so no wikilinks are used; listed as plain text only):
 
-- [[TBF-BS/EN/01_Scientific Questions/Sensation and Perception/How Do Top-Down Expectations Shape Perception|How Do Top-Down Expectations Shape Perception]] (`01_Scientific Questions/Sensation and Perception/`)
-- [[TBF-BS/EN/01_Scientific Questions/Sensation and Perception/How Does the Visual Cortex Construct Object Constancy|How Does the Visual Cortex Construct Object Constancy]] (`01_Scientific Questions/Sensation and Perception/`)
-- [[TBF-BS/EN/01_Scientific Questions/Sensation and Perception/What Statistical Principles Does Multisensory Integration Follow|What Statistical Principles Does Multisensory Integration Follow]] (`01_Scientific Questions/Sensation and Perception/`)
-- [[TBF-BS/EN/01_Scientific Questions/Sensation and Perception/How Does the Brain Integrate Visual and Auditory Information|How Does the Brain Integrate Visual and Auditory Information]] (`01_Scientific Questions/Sensation and Perception/`)
+- How Do Top-Down Expectations Shape Perception (`01_Scientific Questions/Sensation and Perception/`)
+- How Does the Visual Cortex Construct Object Constancy (`01_Scientific Questions/Sensation and Perception/`)
+- What Statistical Principles Does Multisensory Integration Follow (`01_Scientific Questions/Sensation and Perception/`)
+- How Does the Brain Integrate Visual and Auditory Information (`01_Scientific Questions/Sensation and Perception/`)
 
 Also related at the methodological level to evidence-quality topics under `04_Evidence and Reasoning` (such as reproducibility).
 

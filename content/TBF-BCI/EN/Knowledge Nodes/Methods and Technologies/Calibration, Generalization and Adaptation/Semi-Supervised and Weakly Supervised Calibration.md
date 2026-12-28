@@ -1,16 +1,13 @@
 ---
 publish: true
-type: method
+aliases:
+  - Semi-supervised calibration
+  - Weakly supervised calibration
+  - Semi-supervised BCI learning
+  - Weak supervision
 title: Semi-Supervised and Weakly Supervised Calibration
 description: Calibration methods, noise modeling, and independent evaluation in BCI using a small number of true labels, unlabeled recordings, pseudo-labels, structural constraints, error-related potentials, and language proxies.
-aliases:
-- Semi-supervised calibration
-- Weakly supervised calibration
-- Semi-supervised BCI learning
-- Weak supervision
-- Semi-supervised calibration
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-19T06:26:15.001Z
 ---
 
 # Semi-Supervised and Weakly Supervised Calibration
@@ -254,7 +251,7 @@ The pseudocode is a generic engineering example. `fuse_if_valid` requires a vali
 | Trusted target-label budget | trials, characters, s/min | State per-class coverage and user confirmation cost |
 | Unlabeled budget | trials, s/min | List actively acquired and normal-use data separately |
 | Pseudo-label confidence threshold | 0–1 or score units | Independently validate error rate and coverage |
-| Weak-label source weight | Non-negative weight or probabilistic model | [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability\|Reliability]], dependence, and conflict |
+| Weak-label source weight | Non-negative weight or probabilistic model | Reliability, dependence, and conflict |
 | Unlabeled loss weight | Dimensionless or loss ratio | Ablation and stability |
 | Teacher update strategy | Fixed, moving average, periodic | Prevent self-reinforcement of errors |
 | Augmentation parameters | Hz, ms, channels, and transformations | Verify label-preserving conditions |
@@ -346,9 +343,9 @@ Chen et al. used multi-session P300 EEG in simulations and reported that languag
 
 This node uses verified public abstracts, journal and conference original-research entry points, and partially accessible full-text excerpts. General SSL, label-noise, and consistency formulas are marked as model principles and are not equivalent to measured effects for a specific BCI. Access to some full texts is restricted; source code has not been run, study statistics have not been recomputed, and TBF-specific admission review has not been completed, so `draft` is retained.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | Gu et al., 2013, IEEE Trans Biomed Eng | Gu Z, Yu Z, Shen Z, Li Y. An online semi-supervised brain-computer interface. | 60(9):2614–2623 | https://doi.org/10.1109/TBME.2013.2261994 | Original research | PubMed abstract: LS-SVM, eight online participants, calibration duration, and accuracy. |
 | Spüler et al., 2012, PLoS One | Spüler M, Rosenstiel W, Bogdan M. Online Adaptation of a c-VEP Brain-Computer Interface(BCI) Based on Error-Related Potentials and Unsupervised Learning. | 7(12):e51077 | https://doi.org/10.1371/journal.pone.0051077 | Original online study | Publisher abstract: ErrP, online accuracy, and free spelling. |
@@ -357,7 +354,7 @@ This node uses verified public abstracts, journal and conference original-resear
 | Lotte et al., 2018, J Neural Eng | Lotte F et al. A review of classification algorithms for EEG-based brain–computer interfaces: a 10 year update. | 15(3):031005 | https://doi.org/10.1088/1741-2552/aab2f2 | Review | Full-text excerpts on adaptation: successful ERP studies and negative semi-supervised MI cases. |
 | Sohn et al., 2020, NeurIPS | Sohn K et al. FixMatch: Simplifying Semi-Supervised Learning with Consistency and Confidence. | Adv Neural Inf Process Syst 33 | https://proceedings.neurips.cc/paper/2020/hash/06964dce9addb1c5cb5d6e3d9838f733-Abstract.html | General original method | Conference abstract: confident pseudo-labels and consistency; original experiments not on BCI. |
 | Kindermans et al., 2012, PLoS One | Kindermans PJ, Verstraeten D, Schrauwen B. A bayesian model for exploiting application constraints to enable unsupervised training of a P300-based BCI. | 7(4):e33758 | https://doi.org/10.1371/journal.pone.0033758 | Original method | PubMed abstract: application constraints, EM, public-data validation. |
-| Gao et al., 2023, IEEE Trans Neural Syst Rehabil Eng | Gao W et al. Eliminating or Shortening the Calibration for a P300 Brain-Computer Interface Based on a Convolutional Neural Network and Big [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography\|Electroencephalography]] Data: An Online Study. | 31:1754–1763 | https://doi.org/10.1109/TNSRE.2023.3259991 | Original online study | PubMed abstract: 150-participant source, 20 online participants, three sets of results. |
+| Gao et al., 2023, IEEE Trans Neural Syst Rehabil Eng | Gao W et al. Eliminating or Shortening the Calibration for a P300 Brain-Computer Interface Based on a Convolutional Neural Network and Big Electroencephalography Data: An Online Study. | 31:1754–1763 | https://doi.org/10.1109/TNSRE.2023.3259991 | Original online study | PubMed abstract: 150-participant source, 20 online participants, three sets of results. |
 | Ratner et al., 2016, NeurIPS | Ratner A, De Sa C, Wu S, Selsam D, Ré C. Data Programming: Creating Large Training Sets, Quickly. | Adv Neural Inf Process Syst 29:3567–3575 | https://proceedings.neurips.cc/paper/2016/hash/6709e8d64a5f47269ed5cea9f625f7ab-Abstract.html | General original method | Conference abstract: noisy labeling functions; original experiments not on BCI. |
 | Ferrez & Millán, 2008, IEEE Trans Biomed Eng | Ferrez PW, Millán JDR. Error-related EEG potentials generated during simulated brain-computer interaction. | 55(3):923–929 | https://doi.org/10.1109/TBME.2007.908083 | Original research | PubMed abstract: ErrP elicited by system errors. |
 | Chavarriaga & Millán, 2010, IEEE Trans Neural Syst Rehabil Eng | Chavarriaga R, Millán JDR. Learning from EEG error-related potentials in noninvasive brain-computer interfaces. | 18(4):381–388 | https://doi.org/10.1109/TNSRE.2010.2053387 | Original research | Abstract: ErrP while monitoring an external agent and interactive learning. |

@@ -1,16 +1,13 @@
 ---
 publish: true
-type: concept
+aliases:
+  - Bias–variance trade-off
+  - Bias-variance tradeoff
+  - Bias–variance decomposition
+  - Bias-variance decomposition
 title: Bias-Variance Trade-off
 description: The relationship among systematic bias, sampling fluctuation, and irreducible error in statistical estimation and prediction error, covering squared-loss decomposition, regularization, model complexity, double descent, and BCI generalization.
-aliases:
-- Bias–variance trade-off
-- Bias-variance tradeoff
-- Bias–variance decomposition
-- Bias–variance trade-off
-- Bias-variance decomposition
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-18T17:36:50.365Z
 ---
 
 # Bias-Variance Trade-off
@@ -186,7 +183,7 @@ $$
 R_{01}(h)=P(h(X)\ne Y).
 $$
 
-This is not the MSE of the probabilistic prediction. A change in threshold may increase or decrease probability bias while the classification result remains unchanged. The Bayes-optimal probability distribution and additional risk for cross-entropy loss can be described using entropy and KL divergence, but its risk cannot be decomposed into an undefined "squared bias + variance + noise." For related information concepts, see "[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Information Entropy and Mutual Information|Information Entropy and Mutual Information]]" in this batch.
+This is not the MSE of the probabilistic prediction. A change in threshold may increase or decrease probability bias while the classification result remains unchanged. The Bayes-optimal probability distribution and additional risk for cross-entropy loss can be described using entropy and KL divergence, but its risk cannot be decomposed into an undefined "squared bias + variance + noise." For related information concepts, see "Information Entropy and Mutual Information" in this batch.
 
 ### Double Descent and Overparameterization
 
@@ -207,7 +204,7 @@ Double descent is not a counterexample to the squared-loss bias-variance identit
 | Long-term closed-loop decoding | Data accumulation, adaptation speed, and parameter-update stability | Nonstationarity is not synonymous with variance under a fixed distribution. |
 | Deep decoding networks | Model capacity, training data, and implicit regularization | The number of parameters alone cannot determine future-session risk. |
 
-The evaluation target must be made explicit: random new trials within the same session, future sessions, subjects never trained, and real-time closed-loop tasks are different risks. Treating many correlated EEG windows as independent training samples may overestimate the effective sample size and lead to overly optimistic performance estimates. Cross-domain performance degradation should also not be explained solely by bias or variance under a fixed distribution; the corresponding distributional conditions are maintained by "[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Covariate Shift and Concept Drift|Covariate Shift and Concept Drift]]."
+The evaluation target must be made explicit: random new trials within the same session, future sessions, subjects never trained, and real-time closed-loop tasks are different risks. Treating many correlated EEG windows as independent training samples may overestimate the effective sample size and lead to overly optimistic performance estimates. Cross-domain performance degradation should also not be explained solely by bias or variance under a fixed distribution; the corresponding distributional conditions are maintained by "Covariate Shift and Concept Drift."
 
 ## Key Studies and Evidence
 
@@ -243,9 +240,9 @@ Basis: (University of Toronto, accessed 2026, CSC311; Belkin et al., 2019, PNAS;
 
 Covariate shift and concept drift: distributional conditions of training and target risk; observability and identifiability: whether unknown quantities can be structurally recovered; information entropy and mutual information: statistical information and other losses. Formal node paths for regularization, cross-validation, model complexity, and spatial filtering remain to be verified.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text Citation | Author/Institution, Year, and Title | Journal/Publication Information | DOI/Stable Link | Source Type | Main Support and Limitations |
 | --- | --- | --- | --- | --- | --- |
 | University of Toronto, accessed 2026, CSC311 | University of Toronto. Bias-Variance Decomposition | CSC311 Introduction to Machine Learning, online lecture notes | https://www.teach.cs.toronto.edu/~csc311notes/bias\_variance\_decomposition/bv.html | University course; text verified | Squared loss, training-sample expectation, Bayes error, and decomposition. |
 | Belkin et al., 2019, PNAS | Belkin M, Hsu D, Ma S, Mandal S. Reconciling modern machine-learning practice and the classical bias–variance trade-off | 116(32):15849–15854 | https://doi.org/10.1073/pnas.1903070116 | Original methods research; text and Figure 2 caption verified | Double descent, interpolation threshold, and random-feature MNIST experiment; not a universal law for BCI. |

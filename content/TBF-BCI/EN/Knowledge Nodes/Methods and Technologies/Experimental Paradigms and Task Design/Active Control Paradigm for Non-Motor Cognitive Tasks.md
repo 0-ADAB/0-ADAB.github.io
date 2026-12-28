@@ -1,15 +1,13 @@
 ---
 publish: true
-type: method
+aliases:
+  - Non-motor mental task-based BCI
+  - Mental task-based active BCI
+  - Cognitive task-based BCI
+  - Non-motor cognitive task BCI paradigm
 title: Active Control Paradigm for Non-Motor Cognitive Tasks
 description: Achieving brain-computer interface command control by actively generating discriminable neural patterns through non-motor cognitive tasks such as mental arithmetic, word association, mental rotation, spatial navigation imagery, and auditory imagery, covering task screening, individualized mapping, online training, and cross-day and no-control validation.
-aliases:
-- Non-motor mental task-based BCI
-- Mental task-based active BCI
-- Cognitive task-based BCI
-- Non-motor cognitive task BCI paradigm
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-19T06:26:14.964Z
 ---
 
 # Active Control Paradigm for Non-Motor Cognitive Tasks
@@ -40,7 +38,7 @@ However, such studies do not show that non-motor cognitive tasks are generally s
 | Sensory stimulation selection | Attend to external stimuli according to the selection target | Stimulus-related or attention-modulated responses |
 | Passive cognitive state monitoring | Perform other primary tasks without generating designated activity to send commands | Estimates of states such as workload and attention |
 | Neural speech decoding | Attempt or produce speech content to be expressed | Text, phoneme, or acoustic sequences |
-| [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback\|Neurofeedback]] training | Learn to regulate a specified neural variable | Regulation performance and transfer |
+| Neurofeedback training | Learn to regulate a specified neural variable | Regulation performance and transfer |
 
 The key distinction is not only which brain region the signal comes from, but the purpose for which the user actively generates neural activity, the target of the model's prediction, and the control semantics.
 
@@ -640,9 +638,9 @@ The study developed an fNIRS framework for online binary-decision decoding, in w
 
 The above boundaries are organized from studies of classic mental-task classification, long-term online control, individualized screening, and clinically relevant data (Keirn & Aunon, 1990, IEEE TBME; Faradji et al., 2009, J Neurosci Methods; Friedrich et al., 2013, Clin Neurophysiol, Long-term; Friedrich et al., 2013, PLoS One; Scherer et al., 2015, PLoS One). The mathematical definitions, log structures, and comparison matrices are explicitly marked reproductions of design considerations, not unverified scientific findings or universally optimal parameters. A validation protocol specifically for Chinese-language tasks, the full text of all historical studies, and the raw data have not yet been obtained and remain within the scope of subsequent review.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Keirn & Aunon, 1990, IEEE TBME) | Z. A. Keirn & J. I. Aunon. A new mode of communication between man and his surroundings | IEEE Trans Biomed Eng 37:1209–1214 | [DOI](https://doi.org/10.1109/10.64464); [PubMed](https://pubmed.ncbi.nlm.nih.gov/2149711/) | Foundational human study | Formal abstract: pairwise classification of five mental tasks; task details drawn from the later data study, original split not verified. |
 | (Millán et al., 2004, IEEE TBME) | José del R. Millán, Frédéric Renkens, Josep Mouriño & Wulfram Gerstner. Noninvasive brain-actuated control of a mobile robot by human EEG | IEEE Trans Biomed Eng 51:1026–1033 | [DOI](https://doi.org/10.1109/TBME.2004.827086) | Original human online-control study | Abstract: robot control by 2 participants and performance ratio relative to manual control; not classification accuracy. |

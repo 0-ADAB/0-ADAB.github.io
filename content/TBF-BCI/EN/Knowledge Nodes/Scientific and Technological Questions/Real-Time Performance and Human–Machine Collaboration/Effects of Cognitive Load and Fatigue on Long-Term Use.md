@@ -1,12 +1,10 @@
 ---
 publish: true
-type: question
-title: "How do cognitive load and fatigue affect long-term use?"
-description: "Synthesizes the effects of cognitive load, task-induced fatigue, vigilance, and signal changes during BCI use on online performance and continued use, distinguishing short-term experiments, home-use evidence, and long-term causal inference."
 aliases:
-  - "How do cognitive workload and fatigue affect long-term BCI use?"
-review_status: needs_review
-agent: GPT-6.2
+  - How do cognitive workload and fatigue affect long-term BCI use?
+title: How do cognitive load and fatigue affect long-term use?
+description: Synthesizes the effects of cognitive load, task-induced fatigue, vigilance, and signal changes during BCI use on online performance and continued use, distinguishing short-term experiments, home-use evidence, and long-term causal inference.
+created: 2026-12-19T06:26:15.807Z
 ---
 
 # How do cognitive load and fatigue affect long-term use?
@@ -227,21 +225,21 @@ The following questions cannot yet be adequately answered by the evidence verifi
 ## Related Nodes
 
 - "How Do Humans and Decoders Adapt Together?": Discusses skill learning, decoder updating, and signal drift, to avoid attributing day-to-day performance changes directly to fatigue.
-- "How Does [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Shared Control|Shared Control]] Preserve User Autonomy?": Discusses the degree of assistance, workload, control authority, and user preferences.
+- "How Does Shared Control Preserve User Autonomy?": Discusses the degree of assistance, workload, control authority, and user preferences.
 - "How Are Decoding Errors Transmitted to the Effector?": Discusses neural feature changes, command errors, and online feedback compensation.
 - "How Does Closed-Loop Latency Affect Control Performance?": Discusses time constraints on feedback correction and control dynamics.
 
-The above nodes have been delivered in previous tasks and are currently cited as plain text.
+The above nodes have been delivered as drafts for review in previous tasks; the formal knowledge-base directory and bidirectional link targets have not been verified, so plain-text citations are used for now.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (NASA, undated, NASA-TLX) | National Aeronautics and Space Administration. NASA Task Load Index (TLX). | NASA Human Systems Integration Division official page. | [NASA official description](https://www.nasa.gov/human-systems-integration-division/nasa-task-load-index-tlx/) | Official measurement tool description | Verified the official index's description of subjective workload and six-dimension scoring; not a fatigue diagnostic criterion. |
 | (Käthner et al., 2014, Biol Psychol) | Käthner I, Wriessnegger SC, Müller-Putz GR, Kübler A, Halder S. 2014. Effects of mental workload and fatigue on the P300, alpha and theta band power during operation of an ERP (P300) brain-computer interface. | Biological Psychology, 102:118–129. | [DOI](https://doi.org/10.1016/j.biopsycho.2014.07.014) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/25088378/) | Original human experiment | Verified bibliographic details and full abstract; supports load manipulation and repeated-use-related changes; full text not obtained. |
 | (Li et al., 2021, Front Neurosci) | Li S, Duan J, Sun Y, Sheng X, Zhu X, Meng J. 2021. Exploring Fatigue Effects on Performance Variation of Intensive Brain–Computer Interface Practice. | Frontiers in Neuroscience, 15:773790. | [DOI](https://doi.org/10.3389/fnins.2021.773790) · [journal full text](https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2021.773790/full) | Original human online MI BCI experiment | Verified the journal full-text abstract, experimental methods, discussion, and conclusions; supports the dissociation between subjective fatigue and control performance and the negative results of the rest comparison. |
 | (Keough et al., 2024, J Neuroeng Rehabil) | Keough JRG, Irvine B, Kelly D, Wrightson J, Comaduran Marquez D, Kinney-Lang E, Kirton A. 2024. Fatigue in children using motor imagery and P300 brain-computer interfaces. | Journal of NeuroEngineering and Rehabilitation, 21:61. | [DOI](https://doi.org/10.1186/s12984-024-01349-2) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/38658998/) | Original human crossover study | Verified bibliographic details, abstract, figure legends, and conflict-of-interest statement; supports the non-BCI control, the lack of correlation between subjective and objective measures, and the boundary of typically developing children. |
-| (Pasqualotto et al., 2015, Neurorehabil Neural Repair) | Pasqualotto E, Matuz T, Federici S, Ruf CA, Bartl M, Olivetti M, Birbaumer N, Halder S. 2015. Usability and [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Workload\|Workload]] of Access Technology for People With Severe Motor Impairment: A Comparison of Brain-Computer Interfacing and Eye Tracking. | Neurorehabilitation and Neural Repair, 29(10). | [DOI](https://doi.org/10.1177/1545968315575611) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/25753951/) | Original human comparison study in severe motor impairment | Verified bibliographic details and the methods and NASA-TLX results paragraphs in the journal index; direct page access was restricted, and the complete full text was not obtained. |
+| (Pasqualotto et al., 2015, Neurorehabil Neural Repair) | Pasqualotto E, Matuz T, Federici S, Ruf CA, Bartl M, Olivetti M, Birbaumer N, Halder S. 2015. Usability and Workload of Access Technology for People With Severe Motor Impairment: A Comparison of Brain-Computer Interfacing and Eye Tracking. | Neurorehabilitation and Neural Repair, 29(10). | [DOI](https://doi.org/10.1177/1545968315575611) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/25753951/) | Original human comparison study in severe motor impairment | Verified bibliographic details and the methods and NASA-TLX results paragraphs in the journal index; direct page access was restricted, and the complete full text was not obtained. |
 | (Klee et al., 2026, J Neural Eng) | Klee D, Memmott T, Oken BS. 2026. Measures of fatigue and performance are related to user interface and task in a communication BCI. | Journal of Neural Engineering, 23(2), 2026-04-30. | [DOI](https://doi.org/10.1088/1741-2552/ae60d2) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/41990822/) | Original human exploratory study | Verified bibliographic details and structured abstract; supports the difference in burden between calibration and copying; single-session experiment in healthy adults. |
 | (Myrden & Chau, 2015, Front Hum Neurosci) | Myrden A, Chau T. 2015. Effects of user mental state on EEG-BCI performance. | Frontiers in Human Neuroscience, 9:308. | [DOI](https://doi.org/10.3389/fnhum.2015.00308) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4451337/) | Original human EEG BCI study | Verified journal bibliographic details and the PMC abstract and introduction; supports the multivariable association of psychological states, but does not prove a causal benefit of moderate fatigue. |
 | (Wolpaw et al., 2018, Neurology) | Wolpaw JR, Bedlack RS, Reda DJ, et al. 2018. Independent home use of a brain-computer interface by people with amyotrophic lateral sclerosis. | Neurology, 91(3):e258–e267. | [DOI](https://doi.org/10.1212/WNL.0000000000005812) · [PMC full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC6059033/) | Original long-term home-use study | Verified Methods, Results, Discussion, and the legends for Fig. 2–3; supports data on use and composite burden, but does not provide the independent effect of mental fatigue on discontinuation. |

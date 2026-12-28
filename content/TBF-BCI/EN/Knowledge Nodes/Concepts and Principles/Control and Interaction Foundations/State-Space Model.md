@@ -1,11 +1,15 @@
 ---
 publish: true
-type: concept
-title: "State-Space Model"
-description: "A state-space model (SSM) uses a state equation to describe how unobservable latent states evolve over time and an observation equation to describe how latent states generate observable data, formulating inference as recursive Bayesian estimation of the posterior. This page defines the general form of this framework, the linear Gaussian special case (Kalman filter) and smoothing, steady-state gain, observability, and other key properties, explains its place in motor cortex decoding and closed-loop BCI, and distinguishes model assumptions from algorithmic implementation, and the interpretability of state coordinates from causal mechanisms."
-aliases: [State-space model, state-space model, state space model, SSM, state-space formulation, state-space modeling]
-review_status: needs_review
-agent: DeepSeek-V4.1-Flash
+aliases:
+  - State-space model
+  - state-space model
+  - state space model
+  - SSM
+  - state-space formulation
+  - state-space modeling
+title: State-Space Model
+description: A state-space model (SSM) uses a state equation to describe how unobservable latent states evolve over time and an observation equation to describe how latent states generate observable data, formulating inference as recursive Bayesian estimation of the posterior. This page defines the general form of this framework, the linear Gaussian special case (Kalman filter) and smoothing, steady-state gain, observability, and other key properties, explains its place in motor cortex decoding and closed-loop BCI, and distinguishes model assumptions from algorithmic implementation, and the interpretability of state coordinates from causal mechanisms.
+created: 2026-12-18T17:34:43.862Z
 ---
 
 # State-Space Model
@@ -124,7 +128,7 @@ Mappings in real systems are often nonlinear and noise is often non-Gaussian; th
 | --- | --- | --- | --- | --- |
 | Kalman (1960) | Theoretical problem of linear filtering and prediction | State-space formulation, recursive filtering, observability criterion | Methodological source of the framework and criterion | Contains no neural data and does not involve BCI |
 | Rauch et al. (1965) | Maximum likelihood estimation of linear dynamical systems | Backward recursion for fixed-interval smoothing | Closed-form solution for offline smoothing | Does not address online decoding or real-time constraints |
-| Brown et al. (1998) | Rat [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/CA1\|CA1]] place cells, 10 min foraging data | Inhomogeneous Poisson observations + Gaussian random-walk state + Bayesian recursion | Observation equation can be non-Gaussian; median error 8.0/7.7 cm for 34/33 cells | Animal, offline; random-walk state amounts to assuming position has no inertia |
+| Brown et al. (1998) | Rat CA1 place cells, 10 min foraging data | Inhomogeneous Poisson observations + Gaussian random-walk state + Bayesian recursion | Observation equation can be non-Gaussian; median error 8.0/7.7 cm for 34/33 cells | Animal, offline; random-walk state amounts to assuming position has no inertia |
 | Brown et al. (2004) | Review of statistical methods for multi-unit spiking | Overall picture of state-space and point-process methods | Source of phrasing "distinguish state evolution from observation generation and parameterize the two uncertainty types separately" | Review; no new data |
 | Wu et al. (2006) | Monkey primary motor cortex, hand movement reconstruction | Linear Gaussian likelihood and prior; learnable with a small amount of training data; Kalman filter | Real-time decoding with uncertainty | Accuracy is offline reconstruction; subjects are monkeys |
 | Kim et al. (2008) | 2 participants with tetraplegia, cursor control | Velocity state vs position state; Kalman filter vs linear filter | Velocity state more accurate and faster to reach targets; KF outperformed linear filter | Sample of 2; pilot setting |
@@ -166,19 +170,19 @@ Three synthesis judgments:
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Discrete and Continuous Control|Discrete and Continuous Control]]: evaluation differences between continuous state estimation and discrete classification decoding.
 - [[TBF-BS/EN/04_Evidence and Reasoning/Types of Inference/Correlation and Causation|Correlation and Causation]]: latent states are statistical constructs; interpretability is not causal mechanism.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Kalman, 1960, J Basic Eng) | Kalman, R. E., 1960, A New Approach to Linear Filtering and Prediction Problems | J Basic Eng 82(1): 35–45 | https://doi.org/10.1115/1.3662552 | Original methodological paper | State-space formulation, recursive filtering, and observability concept; no neural data |
 | (Särkkä, 2013, Bayesian Filtering and Smoothing) | Särkkä, S., 2013, Bayesian Filtering and Smoothing | Cambridge University Press, 2013 | https://doi.org/10.1017/CBO9781139344203 | Textbook | Unified recursions for Bayesian filtering and smoothing, EKF/UKF/particle filtering, and parameter estimation; does not cover empirical BCI work |
 | (Rauch et al., 1965, AIAA J) | Rauch, H. E., Tung, F., Striebel, C. T., 1965, Maximum Likelihood Estimates of Linear Dynamic Systems | AIAA J 3(8): 1445–1450 | https://doi.org/10.2514/3.3166 | Original methodological paper | Backward recursion for fixed-interval smoothing; verification limited to bibliographic record and abstract |
-| (Brown et al., 1998, J Neurosci) | Brown, E. N., Frank, L. M., Tang, D., Quirk, M. C., Wilson, M. A., 1998, A Statistical Paradigm for Neural Spike Train Decoding Applied to Position Prediction from Ensemble Firing Patterns of Rat Hippocampal [[TBF-BS/EN/02_Research Objects and Scales/Functional Neuronal Populations/Place Cells\|Place Cells]] | J Neurosci 18(18): 7411–7425 | https://doi.org/10.1523/JNEUROSCI.18-18-07411.1998 | Original research (animal, offline) | Poisson observations plus random-walk state; 34/33 place cells, median error 8.0/7.7 cm; subjects are rats |
+| (Brown et al., 1998, J Neurosci) | Brown, E. N., Frank, L. M., Tang, D., Quirk, M. C., Wilson, M. A., 1998, A Statistical Paradigm for Neural Spike Train Decoding Applied to Position Prediction from Ensemble Firing Patterns of Rat Hippocampal Place Cells | J Neurosci 18(18): 7411–7425 | https://doi.org/10.1523/JNEUROSCI.18-18-07411.1998 | Original research (animal, offline) | Poisson observations plus random-walk state; 34/33 place cells, median error 8.0/7.7 cm; subjects are rats |
 | (Brown et al., 2004, Nat Neurosci) | Brown, E. N., Kass, R. E., Mitra, P. P., 2004, Multiple Neural Spike Train Data Analysis: State-of-the-Art and Future Challenges | Nat Neurosci 7(5): 456–461 | https://doi.org/10.1038/nn1228 | Review | Overall picture of statistical methods for multi-unit spiking; verification limited to abstract |
 | (Wu et al., 2006, Neural Comput) | Wu, W., Gao, Y., Bienenstock, E., Donoghue, J. P., Black, M. J., 2006, Bayesian Population Decoding of Motor Cortical Activity Using a Kalman Filter | Neural Comput 18(1): 80–118 | https://doi.org/10.1162/089976606774841585 | Original research (animal) | Linear Gaussian likelihood and prior, real-time hand-movement decoding, uncertainty estimation; accuracy is offline reconstruction; subjects are monkeys |
 | (Kim et al., 2008, J Neural Eng) | Kim, S.-P., Simeral, J. D., Hochberg, L. R., Donoghue, J. P., Black, M. J., 2008, Neural Control of Computer Cursor Velocity by Decoding Motor Cortical Spiking Activity in Humans with Tetraplegia | J Neural Eng 5(4): 455–476 | https://doi.org/10.1088/1741-2560/5/4/010 | Original research (human, pilot) | Velocity state outperformed position state; Kalman filter outperformed linear filter; sample of 2 |
 | (Malik et al., 2011, IEEE Trans Neural Syst Rehabil Eng) | Malik, W. Q., Truccolo, W., Brown, E. N., Hochberg, L. R., 2011, Efficient Decoding with Steady-State Kalman Filter in Neural Interface Systems | IEEE Trans Neural Syst Rehabil Eng 19(1): 25–34 | https://doi.org/10.1109/TNSRE.2010.2092443 | Original research (human data) | Gain reaches 95% of steady state within 1.5±0.5 s, velocity correlation 0.99, execution time reduced to 1/(7.0±0.9); 25±3 single units; subjects are pilot participants |
-| (Gilja et al., 2012, Nat Neurosci) | Gilja, V., Nuyujukian, P., Chestek, C. A., Cunningham, J. P., Yu, B. M., Fan, J. M., Churchland, M. M., Kaufman, M. T., Kao, J. C., Ryu, S. I., Shenoy, K. V., 2012, A High-Performance [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Neural Prosthesis\|Neural Prosthesis]] Enabled by Control Algorithm Design | Nat Neurosci 15(12): 1752–1757 | https://doi.org/10.1038/nn.3265 | Original research (animal, closed-loop) | ReFIT-KF halves target acquisition time and enables hours of continuous use without retraining; subjects are 2 rhesus macaques |
+| (Gilja et al., 2012, Nat Neurosci) | Gilja, V., Nuyujukian, P., Chestek, C. A., Cunningham, J. P., Yu, B. M., Fan, J. M., Churchland, M. M., Kaufman, M. T., Kao, J. C., Ryu, S. I., Shenoy, K. V., 2012, A High-Performance Neural Prosthesis Enabled by Control Algorithm Design | Nat Neurosci 15(12): 1752–1757 | https://doi.org/10.1038/nn.3265 | Original research (animal, closed-loop) | ReFIT-KF halves target acquisition time and enables hours of continuous use without retraining; subjects are 2 rhesus macaques |
 | (Hochberg et al., 2006, Nature) | Hochberg, L. R., Serruya, M. D., Friehs, G. M., Mukand, J. A., Saleh, M., Caplan, A. H., Branner, A., Chen, D., Penn, R. D., Donoghue, J. P., 2006, Neuronal Ensemble Control of Prosthetic Devices by a Human with Tetraplegia | Nature 442(7099): 164–171 | https://doi.org/10.1038/nature04970 | Original research (human, pilot) | A 96-channel array drove a cursor, prosthetic hand, and robotic arm three years after injury; sample of 1 |
 | (Sussillo et al., 2016, Nat Commun) | Sussillo, D., Stavisky, S. D., Kao, J. C., Ryu, S. I., Shenoy, K. V., 2016, Making Brain–Machine Interfaces Robust to Future Neural Variability | Nat Commun 7: 13749 | https://doi.org/10.1038/ncomms13749 | Original research (animal) | Changes in recording conditions make KF decoders trained on a small amount of recent data fail; recurrent networks trained on multi-month data are the remedy; subjects are nonhuman primates |
 | (Cunningham & Yu, 2014, Nat Neurosci) | Cunningham, J. P., Yu, B. M., 2014, Dimensionality Reduction for Large-Scale Neural Recordings | Nat Neurosci 17(11): 1500–1509 | https://doi.org/10.1038/nn.3776 | Review | Dimensionality reduction and latent-variable formulations of population activity; verification limited to abstract |

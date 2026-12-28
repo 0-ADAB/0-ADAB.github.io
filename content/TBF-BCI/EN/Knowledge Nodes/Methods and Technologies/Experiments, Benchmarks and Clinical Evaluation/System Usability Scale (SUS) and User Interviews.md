@@ -1,16 +1,14 @@
 ---
 publish: true
-type: method
+aliases:
+  - System Usability Scale
+  - SUS
+  - User interviews
+  - Semi-structured interview
+  - BCI subjective usability evaluation
 title: System Usability Scale (SUS) and User Interviews
 description: Uses the System Usability Scale to measure users' perceived overall usability, and, through semi-structured interviews, behavioral observation, and mixed-methods analysis, understands the actual use difficulties, burden, needs, and improvement directions of brain–computer interface users.
-aliases:
-- System Usability Scale
-- SUS
-- User interviews
-- Semi-structured interview
-- BCI subjective usability evaluation
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-19T06:26:14.921Z
 ---
 
 # System Usability Scale (SUS) and User Interviews
@@ -100,7 +98,7 @@ An individual score of 80 differs from a system's overall mean of 80; the latter
 
 ### 4. Reliability, Validity, and Language Applicability of the Scale
 
-[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability|Reliability]] evaluates the consistency of score measurement and is not equivalent to validity or actual safety. The common internal-consistency Cronbach's alpha is expressed as
+Reliability evaluates the consistency of score measurement and is not equivalent to validity or actual safety. The common internal-consistency Cronbach's alpha is expressed as
 
 $$
 \alpha=\frac{K}{K-1}\left(1-\frac{\sum_{i=1}^K s_i^2}{s_{\rm total}^2}\right).
@@ -262,9 +260,9 @@ To be supplemented: the full text of the target Chinese version and psychometric
 
 Medical device usability engineering and human-factors validation; multicenter clinical trial design; adverse event and risk–benefit assessment; closed-loop online debugging; long-term implant reliability testing. Wikilink targets and vault-wide archiving to be verified.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Brooke, 1996, SUS)|Brooke J. SUS: A quick and dirty usability scale|1996, Usability Evaluation in Industry|<https://germanupa.de/sites/default/files/2021-12/brooke1996sus.pdf>|Original scale chapter|PDF pages 4–5 image-verified; ten items and scoring, administration time point |
 | (ISO, 9241-11:2018)|ISO. Ergonomics of human-system interaction — Part 11: Usability: Definitions and concepts|2018|<https://www.iso.org/standard/63500.html>|International standard|Official scope and public terminology citation; full clauses not obtained |
@@ -272,6 +270,6 @@ Medical device usability engineering and human-factors validation; multicenter c
 | (Wang et al., Chinese SUS, DOI 10.1080/10447318.2019.1700644)|Wang Y et al. Chinese System Usability Scale: Translation, Revision, Psychological Measurement|2019 online record|<https://doi.org/10.1080/10447318.2019.1700644>|Cross-cultural scale study|Publisher abstract; complete Chinese version, volume/issue and specific patient validation to be verified |
 | (Braun & Clarke, 2006, Qual Res Psychol)|Braun V, Clarke V. Using thematic analysis in psychology|2006|<https://doi.org/10.1191/1478088706qp063oa>|Qualitative methodology paper|Publisher title and abstract; method workflow is a synthesized description |
 | (Tong et al., 2007, Int J Qual Health Care)|Tong A, Sainsbury P, Craig J. Consolidated criteria for reporting qualitative research (COREQ): a 32-item checklist for interviews and focus groups|19(6):349–357|<https://doi.org/10.1093/intqhc/mzm042>|Reporting guideline|Formal literature record; interviews and focus-group reporting |
-| (Pasqualotto et al., 2015, Neurorehabil Neural Repair)|Pasqualotto E et al. Usability and [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Workload\|Workload]] of Access Technology for People With Severe Motor Impairment: A Comparison of Brain-Computer Interfacing and Eye Tracking|2015|<https://pubmed.ncbi.nlm.nih.gov/25753951/>|Human comparison study|Indexed abstract; SUS and ITR comparison, full text restricted |
+| (Pasqualotto et al., 2015, Neurorehabil Neural Repair)|Pasqualotto E et al. Usability and Workload of Access Technology for People With Severe Motor Impairment: A Comparison of Brain-Computer Interfacing and Eye Tracking|2015|<https://pubmed.ncbi.nlm.nih.gov/25753951/>|Human comparison study|Indexed abstract; SUS and ITR comparison, full text restricted |
 | (BCI interview study, 2020, BMC Med Ethics)|What is it like to use a BCI? – insights from an interview study with brain-computer interface users|BMC Med Ethics 21:2, 2020|<https://doi.org/10.1186/s12910-019-0442-2>|Original human qualitative study|Abstract, publisher search; 9 interviews; original materials not obtained |
 | (Wolpaw et al., 2018, Neurology)|Wolpaw JR et al. Independent home use of a brain-computer interface by people with amyotrophic lateral sclerosis|2018|<https://doi.org/10.1212/WNL.0000000000005812>; <https://pubmed.ncbi.nlm.nih.gov/29950436/>|Human home-use study|Indexed abstract; up to 18 months, benefits and burden, not SUS |

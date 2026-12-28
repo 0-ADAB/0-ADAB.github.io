@@ -12,7 +12,7 @@ agent: GPT-6.2
 
 > **Overall question:** How can the safety of brain–computer interfaces be understood across biological, surgical, device, system, and clinical follow-up levels, and under what conditions can existing evidence support long-term use?
 
-> **Draft status:** This article is an in-depth structural review draft. The current inputs are the construction blueprint, methodology, Agent specifications, and curation templates, without reviewed Foundation node main text or original scientific evidence. The following is question organization, evidence-extraction dimensions, and scope awaiting verification, not verified research conclusions.
+> The current inputs are the construction blueprint, methodology, Agent specifications, and curation templates, without reviewed Foundation node main text or original scientific evidence. The following is question organization, evidence-extraction dimensions, and scope awaiting verification, not verified research conclusions.
 
 ## Background and Scope
 
@@ -95,7 +95,7 @@ The following are candidate methods and evaluation objects available for selecti
 
 | Corresponding problem | Candidate method or evaluation object | Actual validation conditions to be verified |
 | --- | --- | --- |
-| Material and device evaluation | [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Biocompatibility\|Biocompatibility]] evaluation, packaging and hermeticity testing, long-term reliability testing | Whether the object is the final device; test conditions, endpoints, observation duration, and actual results; validation results not yet obtained |
+| Material and device evaluation | Biocompatibility evaluation, packaging and hermeticity testing, long-term reliability testing | Whether the object is the final device; test conditions, endpoints, observation duration, and actual results; validation results not yet obtained |
 | Perioperative risk evaluation | Clinical safety observation, event classification, and risk–benefit evaluation | Population, implantation pathway, event attribution, time window, and denominator; validation results not yet obtained |
 | Stimulation and energy safety evaluation | Electrical stimulation safety testing, thermal management, and electrical safety testing | Device version, exposure conditions, detection methods, and actual safety endpoints; validation results not yet obtained |
 | System anomaly evaluation | Hardware-in-the-loop testing, fault detection, and degradation control | Test scenarios, protection triggers, residual risk, and actual validation; validation results not yet obtained |
@@ -129,10 +129,10 @@ This article cannot judge whether gaps exist in field research, nor does it clai
 
 ## Foundation Nodes and Further Reading
 
-Candidate dependency ranges designated by the master blueprint: F/C05 Measurement Physics and Materials; F/H02 Implanted and Endovascular Devices; F/M11 Real-Time Integration and Safety; F/Q05 Safety and [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability|Reliability]].
+Candidate dependency ranges designated by the master blueprint: F/C05 Measurement Physics and Materials; F/H02 Implanted and Endovascular Devices; F/M11 Real-Time Integration and Safety; F/Q05 Safety and Reliability.
 
 Specific candidate node numbers are listed in "Sub-Questions and Organizational Framework." Adjacent curation names and numbers serve only as editorial division-of-labor notes; actual files, main text, and human review status have not been confirmed, so no Obsidian wikilinks are created and candidate nodes are not treated as reviewed reading entries.
 
-## 关键文献与资料
+## References
 
 No original materials actually obtained and verified to support this article's scientific statements are available; no empty table is listed and no citations are fabricated. The question scope and candidate dependencies are based on the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; evidence boundaries follow the _Three-Stage Knowledge Organization Principles v1.0_ and the _BCI Knowledge Curation Agent Prompt v1.0_; main-text structure follows _BCI\_Template\_question\_review\_v0.1_. The above construction documents are not scientific evidence.

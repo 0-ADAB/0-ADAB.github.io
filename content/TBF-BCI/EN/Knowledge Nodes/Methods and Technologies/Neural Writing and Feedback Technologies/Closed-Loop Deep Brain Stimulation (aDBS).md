@@ -1,15 +1,13 @@
 ---
 publish: true
-type: method
-title: "Closed-Loop Deep Brain Stimulation (aDBS)"
-description: "Automatically adjusting the therapeutic output of deep brain stimulation based on neural or behavioral state feedback, with emphasis on Parkinson disease neurobiomarkers, feedback control, stimulation artifacts, and clinical validation."
 aliases:
-- Adaptive deep brain stimulation
-- aDBS
-- Closed-loop deep brain stimulation
-- 自适应深部脑刺激
-review_status: needs_review
-agent: GPT-6.2
+  - Adaptive deep brain stimulation
+  - aDBS
+  - Closed-loop deep brain stimulation
+  - 自适应深部脑刺激
+title: Closed-Loop Deep Brain Stimulation (aDBS)
+description: Automatically adjusting the therapeutic output of deep brain stimulation based on neural or behavioral state feedback, with emphasis on Parkinson disease neurobiomarkers, feedback control, stimulation artifacts, and clinical validation.
+created: 2026-12-19T06:26:15.096Z
 ---
 
 # Closed-Loop Deep Brain Stimulation (aDBS)
@@ -99,7 +97,7 @@ $$
 
 $s_{\mathrm{neural}}$ is the true neural signal affected by stimulation, $a_{\mathrm{stim}}$ is the measurement artifact produced by stimulation current coupling through tissue, electrodes, and circuitry, and $n$ is the remaining noise. Genuine evoked neural activity is not an artifact. If a change in stimulation amplitude creates spurious power in the feedback band, the controller may further change output based on interference it created itself, producing an erroneous closed loop.
 
-Stanslaski and colleagues pointed out that factors such as tissue–electrode impedance mismatch can still contaminate concurrent recordings; Ansó and colleagues summarized concurrent-stimulation recording problems at the hardware, spectral, clock, and algorithmic levels (Stanslaski et al., 2012, IEEE TNSRE; Ansó et al., 2022, J Neural Eng). Relevant front-end recovery, artifact removal, and timing coordination are maintained in the separate node "[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Neural Writing and Feedback Technologies/Stimulation and Recording Timing Coordination|Stimulation and Recording Timing Coordination]]."
+Stanslaski and colleagues pointed out that factors such as tissue–electrode impedance mismatch can still contaminate concurrent recordings; Ansó and colleagues summarized concurrent-stimulation recording problems at the hardware, spectral, clock, and algorithmic levels (Stanslaski et al., 2012, IEEE TNSRE; Ansó et al., 2022, J Neural Eng). Relevant front-end recovery, artifact removal, and timing coordination are maintained in the separate node "Stimulation and Recording Timing Coordination."
 
 ## Implementation Workflow and Key Parameters
 
@@ -205,11 +203,11 @@ To be supplemented: the full statistical plan of ADAPT-PD and denominators for e
 
 ## Related Nodes
 
-[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Neural Writing and Feedback Technologies/Stimulation and Recording Timing Coordination|Stimulation and Recording Timing Coordination]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Neural Writing and Feedback Technologies/Stimulation Parameter Encoding and Sensory Calibration|Stimulation Parameter Encoding and Sensory Calibration]] (parameter and output representation, but a different therapeutic goal); [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Intracortical Extracellular Electrical Recording|Intracortical Extracellular Electrical Recording]]; Stereoencephalography (SEEG); [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Neural Recording Reference and Grounding Strategies|Neural Recording Reference and Grounding Strategies]]. Actual archive locations have not been verified; associations are made provisionally by thematic text.
+Stimulation and Recording Timing Coordination; Stimulation Parameter Encoding and Sensory Calibration (parameter and output representation, but a different therapeutic goal); Intracortical Extracellular Electrical Recording; Stereoencephalography (SEEG); Neural Recording Reference and Grounding Strategies. Actual archive locations have not been verified; associations are made provisionally by thematic text.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Little et al., 2013, Ann Neurol) | Little S et al. Adaptive deep brain stimulation in advanced Parkinson disease | 74:449–457 | <https://doi.org/10.1002/ana.23951> | Human acute primary study | Public manuscript <https://pmc.ncbi.nlm.nih.gov/articles/PMC3886292/> and publisher discussion passages; 8 people, blinded rating, and stimulation time |
 | (Oehrn et al., 2024, Nat Med) | Oehrn CR et al. Chronic adaptive deep brain stimulation versus conventional stimulation in Parkinson's disease: a blinded randomized feasibility trial | 30:3345–3356 | <https://doi.org/10.1038/s41591-024-03196-z> | Human blinded randomized feasibility study | Abstract and searchable passages of public manuscript <https://pmc.ncbi.nlm.nih.gov/articles/PMC11826929/>; 4 people and individualized biomarkers |

@@ -1,11 +1,13 @@
 ---
 publish: true
-type: concept
-title: "Statistical Hypothesis Testing and Multiple Comparisons"
+aliases:
+  - statistical hypothesis testing and multiple comparisons
+  - Hypothesis testing
+  - Multiple-comparison correction
+  - Statistical Hypothesis Testing and Multiple Comparisons
+title: Statistical Hypothesis Testing and Multiple Comparisons
 description: "A concept note for brain–computer interface research: explains frequentist hypothesis testing and the meaning of p-values, the inflation of false positives due to multiple comparisons, control methods such as Bonferroni, false discovery rate (BH/BY), permutation tests, and cluster permutation tests, and the testing standards for classifier evidence."
-aliases: ["statistical hypothesis testing and multiple comparisons", "Hypothesis testing", "Multiple-comparison correction", "Statistical Hypothesis Testing and Multiple Comparisons"]
-review_status: needs_review
-agent: DeepSeek-V4.1-Flash
+created: 2026-12-18T17:28:03.895Z
 ---
 
 # Statistical Hypothesis Testing and Multiple Comparisons
@@ -48,7 +50,7 @@ The problem arises from the scale of the research: a single BCI experiment typic
 
 **Effect size and statistical power.** Small-sample studies are not only more prone to false positives but also more likely to overestimate the size of true effects. Button et al.’s reanalysis and simulations of neuroscience literature showed that with a median sample size of only about 21, if an effect truly exists, a sample size far beyond conventional practice is needed for reliable detection, while reported effect sizes are often exaggerated (Button et al., 2013). In BCI research, “high accuracy” reports without power and effect-size information are difficult to assess for reproducibility.
 
-**[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] and multiple testing.** Ioannidis’s classic analysis noted that the smaller the research field, the smaller the effect, the more flexible the testing, and the less controlled the multiple comparisons, the greater the likelihood that published conclusions are false positives or exaggerated (Ioannidis, 2005). This conclusion is especially relevant to reports of “significant decoding channels/frequency bands” in BCI: selective reporting of significant results is itself a form of multiple comparison.
+**Reproducibility and multiple testing.** Ioannidis’s classic analysis noted that the smaller the research field, the smaller the effect, the more flexible the testing, and the less controlled the multiple comparisons, the greater the likelihood that published conclusions are false positives or exaggerated (Ioannidis, 2005). This conclusion is especially relevant to reports of “significant decoding channels/frequency bands” in BCI: selective reporting of significant results is itself a form of multiple comparison.
 
 ### Relationship to BCI
 
@@ -69,9 +71,9 @@ The problem arises from the scale of the research: a single BCI experiment typic
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Overfitting and Regularization|Overfitting and Regularization]]
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Correlation and Causation|Correlation and Causation]]
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution/year/title | Journal or publication information | DOI or stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | Elements of hypothesis testing, definition of p-value, and necessity of permutation testing (Maris & Oostenveld, 2007) | Maris E., Oostenveld R. (2007) “Nonparametric statistical testing of EEG- and MEG-data” | Journal of Neuroscience Methods, 164(1), 177–190 | https://doi.org/10.1016/j.jneumeth.2007.03.024 | Methods paper | Support: feasibility of nonparametric permutation testing for EEG/MEG data and cluster-test procedure; limitation: method performance depends on data smoothness and cluster definition, and example data are not from an online BCI setting |
 | Definitions of FWER and Bonferroni; systematization of the multiple-comparisons problem (Nichols & Holmes, 2002) | Nichols T. E., Holmes A. P. (2002) “Nonparametric permutation tests for functional neuroimaging: A primer with examples” | Human Brain Mapping, 15(1), 1–25 | https://doi.org/10.1002/hbm.1058 | Review/methods paper | Support: systematic framework for multiple comparisons, permutation, and cluster-level inference; limitation: focused mainly on functional imaging data, whereas EEG has different spatiotemporal structure |

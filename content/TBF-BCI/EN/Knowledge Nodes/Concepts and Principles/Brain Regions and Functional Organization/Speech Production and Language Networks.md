@@ -1,11 +1,11 @@
 ---
 publish: true
-type: concept
-title: "Speech Production and Language Networks"
-description: "Speech production converts lexical and phonological representations into temporally ordered sequences of articulatory movements. It depends on Broca's area, Wernicke's area, and the dorsal/ventral dual streams; its motor output lies in the face, tongue, and larynx representations of the sensorimotor cortex, providing the recording substrate for speech brain–computer interfaces."
-aliases: ["speech production and the language network", "dual-stream model of language processing"]
-review_status: needs_review
-agent: DeepSeek-V4.1-Flash
+aliases:
+  - speech production and the language network
+  - dual-stream model of language processing
+title: Speech Production and Language Networks
+description: Speech production converts lexical and phonological representations into temporally ordered sequences of articulatory movements. It depends on Broca's area, Wernicke's area, and the dorsal/ventral dual streams; its motor output lies in the face, tongue, and larynx representations of the sensorimotor cortex, providing the recording substrate for speech brain–computer interfaces.
+created: 2026-12-18T17:57:29.068Z
 ---
 
 # Speech Production and Language Networks
@@ -42,7 +42,7 @@ Research on word production assigns semantic selection, phonological encoding, s
 
 ### Auditory Feedback
 
-During speaking, the auditory cortex is not shut off; its gain is reset. [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Magnetoencephalography|Magnetoencephalography]] showed that evoked responses to self-produced speech are weaker than responses to playback speech matched in amplitude, responses to pure tones presented during vocalization are similarly reduced, and responses to gated noise do not differ—vocalization simultaneously lowers auditory cortical sensitivity and modulates its activity according to predicted auditory feedback (Houde et al., 2002, J Cogn Neurosci). Moving from mechanism to causation requires perturbation: when real-time pitch perturbations were superimposed, responses to normal feedback were suppressed at some posterior superior temporal gyrus sites, whereas a separate, spatially distinct set of sites showed enhanced responses to altered feedback; single-trial analysis showed that compensatory vocal changes could be predicted from the amplitude of auditory cortical and subsequent ventral premotor responses to the perturbation (Chang et al., 2013, PNAS).
+During speaking, the auditory cortex is not shut off; its gain is reset. Magnetoencephalography showed that evoked responses to self-produced speech are weaker than responses to playback speech matched in amplitude, responses to pure tones presented during vocalization are similarly reduced, and responses to gated noise do not differ—vocalization simultaneously lowers auditory cortical sensitivity and modulates its activity according to predicted auditory feedback (Houde et al., 2002, J Cogn Neurosci). Moving from mechanism to causation requires perturbation: when real-time pitch perturbations were superimposed, responses to normal feedback were suppressed at some posterior superior temporal gyrus sites, whereas a separate, spatially distinct set of sites showed enhanced responses to altered feedback; single-trial analysis showed that compensatory vocal changes could be predicted from the amplitude of auditory cortical and subsequent ventral premotor responses to the perturbation (Chang et al., 2013, PNAS).
 
 ## Relationship to Brain–Computer Interfaces
 
@@ -76,7 +76,7 @@ Primary evidence for articulatory somatotopy comes from intracranial electrode a
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Neural Population Coding|Neural Population Coding]] — the intermingled population-level coding of articulatory parameters is the basis for decoder design.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)|Brain-Computer Interface (BCI)]] — speech BCI belongs to its invasive output-type application branch.
 
-## 关键文献与资料
+## References
 
 | Section | In-text citation | Authors/institutions, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -97,4 +97,4 @@ Primary evidence for articulatory somatotopy comes from intracranial electrode a
 | Relationship to BCI; key studies and evidence; applicability limits | Willett et al., 2023, Nature | Willett FR, Kunz EM, Fan C, et al. A high-performance speech neuroprosthesis | Nature, 2023, 620(7976):1031–1036 | https://doi.org/10.1038/s41586-023-06377-x | Original research (intracortical arrays, single-participant clinical trial) | Supports 9.1% word error rate with 50 words, 23.8% with 125,000 words, 62 words/min, and intermingled articulatory tuning; single ALS participant, metrics not extrapolable; abstract only examined |
 | Relationship to BCI; key studies and evidence; applicability limits | Metzger et al., 2023, Nature | Metzger SL, Littlejohn KT, Silva AB, et al. A high-performance neuroprosthesis for speech decoding and avatar control | Nature, 2023, 620(7976):1037–1046 | https://doi.org/10.1038/s41586-023-06443-4 | Original research (high-density ECoG, single-participant clinical trial) | Supports 78 words/min, 25% word error rate, and multimodal speech/orofacial animation output; single participant and an attempted-silent-speech paradigm; abstract only examined |
 | Relationship to BCI; applicability limits | Martin et al., 2016, Sci Rep | Martin S, Brunner P, Iturrate I, et al. Word pair classification during imagined speech using direct brain recordings | Sci Rep, 2016, 6:25803 | https://doi.org/10.1038/srep25803 | Original research (ECoG binary classification) | Supports significantly lower inner-speech accuracy than listening and overt-speaking conditions and distributed word representations; 15 word pairs, 5 participants, offline analysis; abstract only examined |
-| Applicability limits | Meekings & Scott, 2021, J Cogn Neurosci | Meekings S, Scott SK. Error in the Superior Temporal Gyrus? A [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Systematic Review\|Systematic Review]] and Activation Likelihood Estimation [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Meta-Analysis\|Meta-Analysis]] of Speech Production Studies | J Cogn Neurosci, 2021, 33(3):422–444 | https://doi.org/10.1162/jocn\_a\_01661 | Systematic review + activation likelihood estimation meta-analysis | Notes that no study met all four criteria and that activation foci lie in the anterior superior temporal gyrus; included studies are heterogeneous and perturbation types vary; abstract only examined |
+| Applicability limits | Meekings & Scott, 2021, J Cogn Neurosci | Meekings S, Scott SK. Error in the Superior Temporal Gyrus? A Systematic Review and Activation Likelihood Estimation Meta-Analysis of Speech Production Studies | J Cogn Neurosci, 2021, 33(3):422–444 | https://doi.org/10.1162/jocn\_a\_01661 | Systematic review + activation likelihood estimation meta-analysis | Notes that no study met all four criteria and that activation foci lie in the anterior superior temporal gyrus; included studies are heterogeneous and perturbation types vary; abstract only examined |

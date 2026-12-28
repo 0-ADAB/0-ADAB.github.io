@@ -1,12 +1,10 @@
 ---
 publish: true
-type: system
-title: "MNE-Python Neural Signal Analysis Platform"
-description: "An open-source Python analysis package for EEG, MEG, and other neurophysiological data, providing standardized data objects, preprocessing, time-frequency analysis, source localization, statistics, and machine-learning interfaces to support signal analysis and decoding validation in BCI research."
 aliases:
   - MNE-Python
-review_status: needs_review
-agent: DeepSeek-V4.1-Flash
+title: MNE-Python Neural Signal Analysis Platform
+description: An open-source Python analysis package for EEG, MEG, and other neurophysiological data, providing standardized data objects, preprocessing, time-frequency analysis, source localization, statistics, and machine-learning interfaces to support signal analysis and decoding validation in BCI research.
+created: 2026-12-19T06:26:15.489Z
 ---
 
 # MNE-Python Neural Signal Analysis Platform
@@ -46,7 +44,7 @@ MNE-Python uses objects to organize signals, channel properties, experimental ti
 | `Epochs` | epoched recording; data typically trials × channels × time samples | 1.13.2; constructed from events or specified time intervals | (MNE Developers, 1.13.2, Overview) |
 | `Evoked` | sensor-space results such as the averaged response of multiple trials under the same condition | 1.13.2; often obtained via `Epochs.average()` | (MNE Developers, 1.13.2, Overview) |
 | `SourceEstimate` | stores estimated source-space activity time series; not directly acquired neural signals | 1.13.2; depends on inverse solution and source-space type | (MNE Developers, 1.13.2, Overview) |
-| `mne.preprocessing` | artifact detection and handling, e.g., [[TBF-BS/EN/03_Methods and Models/Data Analysis/Independent Component Analysis\|Independent Component Analysis]] (ICA) | 1.13.2; must be selected per signal and artifact type | (MNE Developers, 1.13.2, Overview) |
+| `mne.preprocessing` | artifact detection and handling, e.g., Independent Component Analysis (ICA) | 1.13.2; must be selected per signal and artifact type | (MNE Developers, 1.13.2, Overview) |
 | `mne.decoding` | machine-learning-related transforms such as Common Spatial Patterns (CSP), combinable with classifiers | 1.13.2; requires corresponding training and evaluation data | (MNE Developers, 1.13.2, CSP API) |
 | Source-space and inverse-solution interfaces | forward model, noise covariance, minimum-norm estimate, beamforming, etc. | 1.13.2; requires appropriate spatial models and analysis conditions | (MNE Developers, 1.13.2, Overview) |
 
@@ -241,11 +239,11 @@ For reproduction, it is recommended to save the original data source, subject an
 
 This round did not install a specified version, download experimental data, run classification or localization code, or complete independent computational reproduction of the paper's results.
 
-## 关键文献与资料
+## References
 
 Material verification date: 2026-12-07. The online documentation marked 1.13.2 shows the version displayed at the time of access this round; the stable link may be updated with maintenance, and the access date is not treated as the first release date. Research papers, official examples, and version records support the respective facts and do not substitute for one another.
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Gramfort et al., 2013, Front Neurosci) | Gramfort A, Luessi M, Larson E, Engemann DA, Strohmeier D, Brodbeck C, Goj R, Jas M, Brooks T, Parkkonen L, Hämäläinen M. MEG and EEG data analysis with MNE-Python | Frontiers in Neuroscience, 7, 267, 2013-12-26 | [DOI](https://doi.org/10.3389/fnins.2013.00267); [PMC full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC3872725/) | original software paper; public text sections and PubMed bibliography verified | §1–4, Fig. 8, Table 3; software design, analysis examples, and historical functions, not all current interfaces |
 | (MNE Developers, 1.13.2, Homepage) | MNE Developers. MNE-Python Homepage | official stable documentation, shows 1.13.2 | [homepage](https://mne.tools/stable/index.html) | developer technical introduction | software positioning, supported signal types; not independent performance proof |

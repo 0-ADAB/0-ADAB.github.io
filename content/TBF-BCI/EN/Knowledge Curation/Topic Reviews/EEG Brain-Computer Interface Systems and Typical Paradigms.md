@@ -12,7 +12,7 @@ agent: GPT-6.2
 
 > **Topic Guide:** This topic is a curation entry point for EEG brain–computer interfaces organized by technical route. Starting from the objects of observation and recording conditions of scalp EEG, it is intended to connect typical paradigms, features, decoding, actual interaction, and representative system platforms, helping readers understand how an EEG BCI study constitutes a complete technical implementation.
 
-> **Evidence Boundary:** This document is an in-depth structural review draft. The Master Blueprint provides candidate signals, devices, methods, paradigms, and platforms; reviewed Foundation main texts and primary evidence have not yet been obtained. The side-by-side organization of paradigms, signals, and algorithms below is a reading mapping awaiting verification, not a validated relationship of applicability, a technology ranking, or a statement of product capability.
+The Master Blueprint provides candidate signals, devices, methods, paradigms, and platforms; reviewed Foundation main texts and primary evidence have not yet been obtained. The side-by-side organization of paradigms, signals, and algorithms below is a reading mapping awaiting verification, not a validated relationship of applicability, a technology ranking, or a statement of product capability.
 
 ## Scope of the Topic and Reading Objectives
 
@@ -185,8 +185,8 @@ F/Y02 contains eight candidate objects in total. This section only establishes e
 | --- | --- |
 | Y-008 Graz motor imagery BCI research system | Example of tasks, signals, processing, and feedback in motor imagery research |
 | Y-009 Wadsworth BCI research system | Paradigms, system configurations, and evaluation evidence of representative studies |
-| Y-010 [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Non-invasive and Software Platforms/BCI2000\|BCI2000]] | Actual software versions, data and task modules, and system implementation |
-| Y-011 [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Non-invasive and Software Platforms/OpenViBE\|OpenViBE]] | Actual workflows, module configurations, and supported research examples |
+| Y-010 BCI2000 | Actual software versions, data and task modules, and system implementation |
+| Y-011 OpenViBE | Actual workflows, module configurations, and supported research examples |
 | Y-012 OpenBCI acquisition platform | Actual hardware versions, recording configurations, and interface documentation |
 | Y-013 g.tec intendiX spelling system | Specific spelling system, interaction conditions, and validation materials |
 | Y-014 BrainFlow neural data interface | Software versions, device interfaces, and data delivery responsibilities |
@@ -215,8 +215,8 @@ Specific EEG physiological sources, signal mechanisms of paradigms, algorithm su
 | F/Y02 non-invasive and software platforms | Y-008 through Y-015: eight systems and tools |
 | F/C05, F/C06, F/G05, F/M03 through F/M09, F/M12 (supplementary candidates) | Measurement, processing, decoding, execution, and evaluation required for actual EEG implementations |
 
-The above are candidate mappings, not reviewed formal knowledge dependencies. Directions for further reading: R-02, R-06, R-09, R-10, R-11, R-12, R-13, R-14, R-15, R-21, R-26, R-29; D-03, D-06, D-07, D-08, D-09, D-10, D-11. Candidate navigation entries N/T02, N/T05, N/T08.
+The above are candidate mappings, not reviewed formal knowledge dependencies. Directions for further reading: R-02, R-06, R-09, R-10, R-11, R-12, R-13, R-14, R-15, R-21, R-26, R-29; D-03, D-06, D-07, D-08, D-09, D-10, D-11. Candidate navigation entries N/T02, N/T05, N/T08 will be connected after review.
 
-## 关键文献与资料
+## References
 
 Editorial basis: BCI Knowledge Base Content Development Master Blueprint v1.0, R-16, N/T02, N/T05, N/T08, and related candidate nodes; Three-Stage Knowledge Organization Principles v1.0; Topic Review Template v0.1; Knowledge Curation Agent Prompt v1.0. The above documents are used to determine scope, classification, and production standards, and are not evidence of scientific or product performance. Reviewed Foundation main texts and related primary materials have not been obtained; no scientific citations or reference list are established at present.

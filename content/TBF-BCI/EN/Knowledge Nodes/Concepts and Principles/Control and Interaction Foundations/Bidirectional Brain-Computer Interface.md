@@ -1,16 +1,13 @@
 ---
 publish: true
-type: concept
-title: "Bidirectional Brain-Computer Interface"
-description: "A neural interface technology that decodes neural activity to control external devices and sends device state back to the user through neural stimulation or other means, forming a sensorimotor loop; clinical applications remain mainly in research and early translation."
 aliases:
   - bidirectional BCI
   - bidirectional brain-machine interface
   - Bidirectional brain-computer interface
   - Brain-machine-brain interface
-review_status: needs_review
-agent: GPT-6
-source: "Copied from Brain Science Forest: forAccess/05_Applications and Translation/Neuroengineering/Bidirectional Brain-Computer Interface.md (newly added by copy on 2026-12-07)"
+title: Bidirectional Brain-Computer Interface
+description: A neural interface technology that decodes neural activity to control external devices and sends device state back to the user through neural stimulation or other means, forming a sensorimotor loop; clinical applications remain mainly in research and early translation.
+created: 2026-12-18T17:34:17.781Z
 ---
 
 # Bidirectional Brain-Computer Interface
@@ -95,7 +92,7 @@ The 2020 report on an osseointegrated neuromusculoskeletal prosthesis and later 
 | Motor function | Task time with/without neural feedback, miss-grasps/drops, force regulation, visual dependence | Gains from algorithms or automatic robot control get mixed into sensory feedback |
 | Real-life use | Time using the device independently at home, activity participation, patient-reported outcomes, care dependence | A single laboratory demonstration is presented as general daily-life independence |
 | Long-term safety | Implant infection/skin breakdown, tissue reactions, electrode failure, assessment of seizure risk, reoperation, maintenance | Short-term "no reported adverse events" is presented as long-term safety |
-| [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility\|Reproducibility]] | Across individuals, devices, and centers; prespecified endpoints and reproducible algorithms | Multiple sessions/papers from the same participant are treated as independent clinical replications |
+| Reproducibility | Across individuals, devices, and centers; prespecified endpoints and reproducible algorithms | Multiple sessions/papers from the same participant are treated as independent clinical replications |
 
 Genuine tension exists between different types of endpoints: more "natural" sensation does not necessarily make movements faster, and faster operation does not necessarily indicate improved body ownership, quality of life, or long-term independence. Study designs should separate neural feedback from visual cues, decoders, shared autonomous control, and other factors ((Valle et al., 2018, Neuron); (Flesher et al., 2021, Science); (Pandarinath & Bensmaia, 2022, Physiol Rev)).
 
@@ -143,7 +140,7 @@ Genuine tension exists between different types of endpoints: more "natural" sens
 
 > This section contains in-vault links added after copying (2026-12-07); the original forest page's "Related Nodes" was a plain-text list and was not retained. The source path is in the frontmatter `source` field.
 
-## 关键文献与资料
+## References
 
 **Organization rules:** The main text uses `(作者 et al., 年份, 期刊简称)`; two authors retain both surnames, and institutional normative documents use the institution's name. Each row in the table below corresponds one-to-one with an in-text citation. The compilation follows a mixed research lineage: "mechanisms and motor output → peripheral bidirectional prostheses → cortical bidirectional human studies → regulation and ethics." For articles published online first in 2020/2024 with issue publication in 2023/2025, the main text gives priority to the official volume/issue year, with a note in the table. Study type must be read separately from clinical maturity.
 

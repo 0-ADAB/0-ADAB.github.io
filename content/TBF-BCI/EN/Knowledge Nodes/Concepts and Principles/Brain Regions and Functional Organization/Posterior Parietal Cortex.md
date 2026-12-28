@@ -1,11 +1,13 @@
 ---
 publish: true
-type: concept
-title: "Posterior Parietal Cortex"
-description: "The posterior parietal cortex is the association cortex in the posterior part of the parietal lobe, comprising the superior parietal lobule, the inferior parietal lobule, and subregions of the intraparietal sulcus. It integrates somatosensory and visual inputs, encodes spatial position through gain fields, and participates in the formation of motor intention; it is an important source region for P300 and sensorimotor rhythms."
-aliases: ["posterior parietal cortex", "PPC", "superior parietal lobule", "SPL"]
-review_status: needs_review
-agent: DeepSeek-V4.1-Flash
+aliases:
+  - posterior parietal cortex
+  - PPC
+  - superior parietal lobule
+  - SPL
+title: Posterior Parietal Cortex
+description: The posterior parietal cortex is the association cortex in the posterior part of the parietal lobe, comprising the superior parietal lobule, the inferior parietal lobule, and subregions of the intraparietal sulcus. It integrates somatosensory and visual inputs, encodes spatial position through gain fields, and participates in the formation of motor intention; it is an important source region for P300 and sensorimotor rhythms.
+created: 2026-12-18T17:55:29.957Z
 ---
 
 # Posterior Parietal Cortex
@@ -113,7 +115,7 @@ The field contains several parcellation frameworks that answer different questio
 - [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Event-Related and Evoked Signals/P300 Potential|P300 Potential]] — The posterior parietal lobe is one of the main generators of P3b, directly determining the separability of P300-BCI.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Physiological Basis of Sensorimotor Rhythms and Movement-Related Modulation|Physiological Basis of Sensorimotor Rhythms and Movement-Related Modulation]] — The cortical sources of mu/beta desynchronization include covarying activity of the posterior parietal lobe and sensorimotor areas.
 
-## 关键文献与资料
+## References
 
 | Section referred to | Citation in text | Authors/institutions, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -144,4 +146,4 @@ The field contains several parcellation frameworks that answer different questio
 | Forest excerpt | (Culham & Valyear, 2006, Curr Opin Neurobiol) | Culham J. C., Valyear K. F., 2006, Human parietal cortex in action | Curr Opin Neurobiol 16(2):205–212 | 10.1016/j.conb.2006.03.005 | Review | Supports the action-related functional organization of the human parietal lobe; only bibliographic identity confirmed |
 | Forest excerpt | (Kravitz et al., 2011, Nat Rev Neurosci) | Kravitz D. J. et al., 2011, A new neural framework for visuospatial processing | Nat Rev Neurosci 12(4):217–230 | 10.1038/nrn3008 | Review (framework) | Supports the framework of three posterior parietal pathways; only bibliographic identity confirmed; it is a multisynaptic network framework |
 | Forest excerpt | (Pisella et al., 2000, Nat Neurosci) | Pisella L. et al., 2000, An 'automatic pilot' for the hand in human posterior parietal cortex: toward reinterpreting optic ataxia | Nat Neurosci 3(7):729–736 | 10.1038/76694 | Original research | Supports parietal involvement in automatic online grasp correction; only bibliographic identity and volume/pages confirmed |
-| Forest excerpt | (Rice et al., 2006, J Neurosci) | Rice N. J. et al., 2006, The Anterior Intraparietal Sulcus Mediates Grasp Execution, Independent of Requirement to Update: New Insights from [[TBF-BS/EN/03_Methods and Models/Causal Interventions/Transcranial Magnetic Stimulation\|Transcranial Magnetic Stimulation]] | J Neurosci 26(31):8176–8182 | 10.1523/jneurosci.1641-06.2006 | Original research (TMS) | Supports that the contribution of aIPS to grasp execution does not depend on the requirement to update; only bibliographic identity and volume/pages confirmed |
+| Forest excerpt | (Rice et al., 2006, J Neurosci) | Rice N. J. et al., 2006, The Anterior Intraparietal Sulcus Mediates Grasp Execution, Independent of Requirement to Update: New Insights from Transcranial Magnetic Stimulation | J Neurosci 26(31):8176–8182 | 10.1523/jneurosci.1641-06.2006 | Original research (TMS) | Supports that the contribution of aIPS to grasp execution does not depend on the requirement to update; only bibliographic identity and volume/pages confirmed |

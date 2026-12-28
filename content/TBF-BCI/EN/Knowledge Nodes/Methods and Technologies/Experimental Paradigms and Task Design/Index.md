@@ -16,7 +16,7 @@ This group introduces the methods used in brain–computer interface (Brain–Co
 
 ## Core Knowledge Content
 
-> **Draft note:** This page follows the already-confirmed 22 group members. The 13 readable deliverable drafts are all `needs_review`; the double links listed below correspond only to the currently verifiable deliverable filenames, and the official knowledge-base paths or human review status have not yet been confirmed. The main text and actual filenames of the remaining 9 items have not yet been obtained; they are retained as items pending verification under their directory names, and the scope hints are not to be treated as reviewed main-text summaries.
+> The 13 readable deliverable drafts are all `needs_review`; the double links listed below correspond only to the currently verifiable deliverable filenames, and the official knowledge-base paths or human review status have not yet been confirmed. The main text and actual filenames of the remaining 9 items have not yet been obtained; they are retained as items pending verification under their directory names, and the scope hints are not to be treated as reviewed main-text summaries.
 
 ### Active Neural Activity Generation Paradigms
 

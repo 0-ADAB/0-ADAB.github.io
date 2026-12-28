@@ -1,11 +1,17 @@
 ---
 publish: true
-type: concept
-title: "Electrochemical Charge Injection"
-description: "Electrochemical charge injection refers to the mechanism by which the electrode/electrolyte interface transfers charge to tissue under a stimulation pulse through double-layer charging and Faradaic reactions, as well as its capacity limits (CSC/QIC) and the water-electrolysis safety window."
-aliases: ["Electrochemical Charge Injection", "Charge Injection", "Charge Storage Capacity", "CSC", "Charge Injection Capacity", "CIC", "Charge Injection Limit", "CIL"]
-review_status: needs_review
-agent: Qwen3.8-Flash
+aliases:
+  - Electrochemical Charge Injection
+  - Charge Injection
+  - Charge Storage Capacity
+  - CSC
+  - Charge Injection Capacity
+  - CIC
+  - Charge Injection Limit
+  - CIL
+title: Electrochemical Charge Injection
+description: Electrochemical charge injection refers to the mechanism by which the electrode/electrolyte interface transfers charge to tissue under a stimulation pulse through double-layer charging and Faradaic reactions, as well as its capacity limits (CSC/QIC) and the water-electrolysis safety window.
+created: 2026-12-18T17:43:09.988Z
 ---
 
 # Electrochemical Charge Injection
@@ -118,15 +124,15 @@ The stimulation path of BCI (intracortical microstimulation, DBS, FES, visual/au
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Electrode Polarization and Charge Balance|Electrode Polarization and Charge Balance]]—charge-balancing mechanisms and recharge strategies for biphasic/multiphasic waveforms.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Electrode-Electrolyte Interface|Electrode-Electrolyte Interface]] and [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Electrode Impedance|Electrode Impedance]]—double-layer capacitance, interfacial equivalent circuits, and small-signal impedance conventions.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/organization, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Cogan, 2008, Annu Rev Biomed Eng) | Cogan SF; 2008; Neural stimulation and recording electrodes | Annu Rev Biomed Eng 10:275-309 | 10.1146/annurev.bioeng.10.061807.160518; PMID 18429704 | Review (Annual Review) | Supports: Faradaic/non-Faradaic charge-transfer classification, the materials landscape, and the general safety framework. Limitations: this library checked the bibliographic record via the reference lists of Cogan et al. 2016 and Zheng et al. 2021 and did not read the full text directly → title and publication information only (verification date 2026-12-07). |
 | (Cogan et al., 2016, J Neural Eng) | Cogan SF, Ludwig KA, Welle CG, Takmakov P; 2016; Tissue damage thresholds during therapeutic electrical stimulation | J Neural Eng 13(2):021001 | 10.1088/1741-2560/13/2/021001; PMCID PMC5386002; PMID 26792176 | Systematic review (open-access full text) | Supports: Shannon $k$=1.5–2.0 and its applicability; sources and conditions of 30/12/60 μC/cm² and 4 nC/phase; in vivo CIC lower than in saline (Pt/AIROF about 10-fold, SIROF about 4-fold); AIROF potential lower limit and ISO 14708-3 regulatory status. Limitations: mainly animal data for therapeutic stimulation, not long-term human BCI evidence. Full-text level (2026-12-07). |
 | (Shannon, 1992, IEEE TBME) | Shannon RV; 1992; A model of safe levels for electrical stimulation | IEEE Trans Biomed Eng 39(4):424-426 | 10.1109/10.126616; PMID 1592409 | Theoretical model (original research) | Supports the form of the $\log D = k - \log Q$ criterion. Limitations: IEEE abstract withheld by publisher; this library verified the formula and $k$ values only via the full text of Cogan et al. 2016 → title and publication information only; the model does not distinguish charge polarity, waveform, or electrode configuration. |
 | (McCreery et al., 1990, IEEE TBME) | McCreery DB, Agnew WF, Yuen TGH, Bullara LA; 1990; Charge density and charge per phase as cofactors in neural injury induced by electrical stimulation | IEEE Trans Biomed Eng 37(10):996-1001 | 10.1109/10.102812; PMID 2249872 | Original animal experiment (cat) | Supports that charge density and charge per phase jointly affect injury. Limitations: abstract withheld → title and publication information only; parameters such as platinum-disc area 0.01–0.5 cm², 50 pps, anodic-first 0.4 ms/phase were verified indirectly via Cogan et al. 2016; animal results cannot be taken as human limits. |
-| (Zheng et al., 2021, Adv Healthc Mater) | Zheng XS, Tan C, Castagnola E, Cui XT; 2021; Electrode Materials for Chronic Electrical [[TBF-BS/EN/03_Methods and Models/Causal Interventions/Microstimulation\|Microstimulation]] | Adv Healthc Mater 10(12):e2100119 | 10.1002/adhm.202100119; PMCID PMC8257249; PMID 34029008 | Review (open-access full text) | Supports: CIL definition and water window (−0.6 to +0.8 V vs Ag/AgCl), CV/EIS/voltage-transient measurement conventions, terminology and pulse-width/area dependence, material values in Table 2/Table 4, interphase delay <100 μs, accelerated-aging models. Limitations: values are cited from other groups, test conditions are not uniform, and cross-comparison should not be made; full-text level (2026-12-07). |
+| (Zheng et al., 2021, Adv Healthc Mater) | Zheng XS, Tan C, Castagnola E, Cui XT; 2021; Electrode Materials for Chronic Electrical Microstimulation | Adv Healthc Mater 10(12):e2100119 | 10.1002/adhm.202100119; PMCID PMC8257249; PMID 34029008 | Review (open-access full text) | Supports: CIL definition and water window (−0.6 to +0.8 V vs Ag/AgCl), CV/EIS/voltage-transient measurement conventions, terminology and pulse-width/area dependence, material values in Table 2/Table 4, interphase delay <100 μs, accelerated-aging models. Limitations: values are cited from other groups, test conditions are not uniform, and cross-comparison should not be made; full-text level (2026-12-07). |
 | (Rose & Robblee, 1990, IEEE TBME) | Rose TL, Robblee LS; 1990; Electrical stimulation with Pt electrodes. VIII. Electrochemically safe charge injection limits with 0.2 ms pulses | IEEE Trans Biomed Eng 37(11):1118-1120 | 10.1109/10.61038; PMID 2276759 | Original in vitro experiment | Supports: electrochemically safe injection limits for Pt electrodes under 0.2 ms pulses. Limitations: this library checked the bibliographic record via the reference list of Cogan et al. 2016 → title and publication information only; the 0.2 ms pulse-width convention limits the scope of applicability. |
 | (Beebe & Rose, 1988, IEEE TBME) | Beebe X, Rose TL; 1988; Charge injection limits of activated iridium oxide electrodes with 0.2 ms pulses in bicarbonate buffered saline | IEEE Trans Biomed Eng 35(6):494-495 | 10.1109/10.2122; PMID 3397105 | Original in vitro experiment | Supports: injection limits of AIROF in bicarbonate-buffered saline. Limitations: title and publication information only; differences between buffer conditions and in vivo were not verified by this library. |
 | (Weiland et al., 2002, IEEE TBME) | Weiland JD, Anderson DJ, Humayun MS; 2002; In vitro electrical properties for iridium oxide versus titanium nitride stimulating electrodes | IEEE Trans Biomed Eng 49(12 Pt 2):1574-1579 | 10.1109/TBME.2002.805487; PMID 12549739 | Original in vitro comparative study | Supports a direct comparison of the electrical properties of IrOx and TiN interfaces. Limitations: this library checked the bibliographic record via the reference list of Cogan et al. 2016 → title and publication information only; in vitro results are not extrapolated to chronic in vivo conditions. |

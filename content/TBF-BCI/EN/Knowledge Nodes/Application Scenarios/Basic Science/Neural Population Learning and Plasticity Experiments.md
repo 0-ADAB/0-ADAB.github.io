@@ -1,11 +1,8 @@
 ---
 publish: true
-type: application
-title: "Neural Population Learning and Plasticity Experiments"
-description: "Using closed-loop brain–computer interfaces as an experimental tool, this entry organizes representative evidence and evaluation boundaries for learning constraints of neural population activity, reassociation of activity patterns, across-day plasticity, corticostriatal mechanisms, and human–machine co-adaptation."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: Neural Population Learning and Plasticity Experiments
+description: Using closed-loop brain–computer interfaces as an experimental tool, this entry organizes representative evidence and evaluation boundaries for learning constraints of neural population activity, reassociation of activity patterns, across-day plasticity, corticostriatal mechanisms, and human–machine co-adaptation.
+created: 2026-12-19T06:26:15.523Z
 ---
 
 # Neural Population Learning and Plasticity Experiments
@@ -39,7 +36,7 @@ For rehabilitation applications, this entry can only provide basic research evid
 
 ### Operant Conditioning and Closed-Loop Learning
 
-[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Operant Conditioning|Operant Conditioning]] refers to the establishment of a connection between a behavior or modifiable activity and its consequences, thereby changing the probability of that activity occurring. In 1969, Fetz reported that in awake macaques, reinforcing a high firing rate of a single precentral cortical neuron with food reward could bring the related neural activity under operant conditioning (Fetz, 1969, Science).
+Operant Conditioning refers to the establishment of a connection between a behavior or modifiable activity and its consequences, thereby changing the probability of that activity occurring. In 1969, Fetz reported that in awake macaques, reinforcing a high firing rate of a single precentral cortical neuron with food reward could bring the related neural activity under operant conditioning (Fetz, 1969, Science).
 
 In modern closed-loop BCI tasks, recorded neural signals are converted into external outputs; the subject adjusts subsequent activity based on feedback and task outcomes. The experimenter can control which signals directly affect the output, and which activity patterns can achieve success or reward (Ganguly & Carmena, 2009, PLoS Biol; Koralek et al., 2012, Nature).
 
@@ -47,7 +44,7 @@ Such experiments can establish a clear causal relationship from neural signals t
 
 ### Neural Population Activity and the Intrinsic Manifold
 
-[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Neural Population Activity|Neural Population Activity]] describes the activity patterns produced simultaneously by multiple neurons or recording channels. Taking intracortical recording as an example, the spike counts of each channel within a time window can be represented as a vector:
+Neural Population Activity describes the activity patterns produced simultaneously by multiple neurons or recording channels. Taking intracortical recording as an example, the spike counts of each channel within a time window can be represented as a vector:
 
 $$
 \mathbf{x}_t=(x_{1,t},x_{2,t},\ldots,x_{N,t})^\top
@@ -153,7 +150,7 @@ For neural activity changes, it is advisable to check baseline estimation error,
 
 #### 1. Fixed Mapping and Long-Term Skill Acquisition: Ganguly and Carmena, 2009
 
-The study recorded populations of neurons in [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Primary Motor Cortex|Primary Motor Cortex]] (M1) of two macaques, used a fixed decoder to control a 2D cursor, and tracked across-day training.
+The study recorded populations of neurons in Primary Motor Cortex (M1) of two macaques, used a fixed decoder to control a 2D cursor, and tracked across-day training.
 
 Improved behavioral performance was accompanied by gradual stabilization of population directional tuning patterns; changing the decoder or reducing the number of neural units involved in control could reversibly affect learned control. The study also reported that after one mapping was consolidated, another mapping could be learned (Ganguly & Carmena, 2009, PLoS Biol).
 
@@ -171,7 +168,7 @@ The authors found that skilled control was accompanied by differential activity 
 
 #### 3. Cortico-Striatal Mechanism: Koralek et al., 2012
 
-Rodents controlled sound pitch by modulating M1 activity to reach specified auditory targets. The study also examined activity in the Dorsal [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Striatum|Striatum]] (DS).
+Rodents controlled sound pitch by modulating M1 activity to reach specified auditory targets. The study also examined activity in the Dorsal Striatum (DS).
 
 Training was accompanied by changes in functional interaction between cortex and striatum. Compared with littermate control mice, mice with a genetic intervention reducing striatal NMDA receptor function did not show the same learning improvement and related neural activity changes (Koralek et al., 2012, Nature).
 
@@ -292,9 +289,9 @@ Animal studies should meet corresponding animal-ethics approval and welfare requ
 
 The above are risk-management suggestions for this entry, do not indicate that cited studies have satisfied all requirements item by item, and do not constitute a regulatory-compliance conclusion for a specific jurisdiction.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Fetz, 1969, Science) | Eberhard E. Fetz (1969). Operant conditioning of cortical unit activity. | Science 163(3870), 955–958 | [DOI](https://doi.org/10.1126/science.163.3870.955); [PubMed](https://pubmed.ncbi.nlm.nih.gov/4974291/) | Original animal study | Original PubMed abstract verified; supports operant reinforcement of single-unit activity, not evidence of population manifold or synaptic mechanism. |
 | (Ganguly & Carmena, 2009, PLoS Biol) | Karunesh Ganguly, Jose M. Carmena (2009). Emergence of a stable cortical map for neuroprosthetic control. | PLoS Biology 7(7), e1000153 | [DOI](https://doi.org/10.1371/journal.pbio.1000153); [PubMed](https://pubmed.ncbi.nlm.nih.gov/19621062/) | Original animal study | Abstract, Figs. 1–4 and perturbation captions verified; supports fixed-mapping across-day skill and population tuning stability, synaptic mechanism not located. |

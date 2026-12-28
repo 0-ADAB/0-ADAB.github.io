@@ -1,16 +1,14 @@
 ---
 publish: true
-type: method
+aliases:
+  - Transfer learning
+  - Domain adaptation
+  - TL
+  - DA
+  - BCI transfer learning
 title: Transfer Learning and Domain Adaptation
 description: Transfer learning and domain adaptation settings for BCI across subjects, sessions, devices, and tasks, distribution shift, risk bounds, instance and parameter transfer, representation learning, negative transfer, and independent generalization evaluation.
-aliases:
-- Transfer learning
-- Domain adaptation
-- TL
-- DA
-- BCI transfer learning
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-19T06:26:15.023Z
 ---
 
 # Transfer Learning and Domain Adaptation
@@ -256,7 +254,7 @@ Negative transfer can arise from contaminated source samples, incompatible sourc
 | Marginal distribution changes, prediction relationship roughly stable | Importance weighting, reference-statistic adjustment | Support overlap and weight stability |
 | A few target labels for the same task | Parameter fine-tuning, shared features, target head | Source-model structure match, regularization, label amount |
 | Unlabeled target data available | MMD, CORAL, DANN, EA, UDA | Domain invariance compatible with class semantics |
-| Class structure can be paired | Conditional alignment, OT, class prototypes | [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability\|Reliability]] of class labels or pseudo-labels |
+| Class structure can be paired | Conditional alignment, OT, class prototypes | Reliability of class labels or pseudo-labels |
 | No target data | DG, population pretraining, historical models | Whether training domains cover future changes |
 | Multiple sources of uneven quality | Source selection, instance weights, ensemble | Source selection does not rely on outer test labels |
 | Target data arriving continuously | Causal online updates | Access order, drift detection, freezing, and rollback |
@@ -376,9 +374,9 @@ The study constructs examples where invariant features and low source error unde
 
 The theoretical formulas in this node are standard statements of the corresponding literature or explicitly marked generic models, not line-by-line reproductions of specific algorithms. Current evidence is mainly EEG studies and machine-learning theory, with no systematic ranking of new deep models; some papers had only abstracts or text excerpts verified, and no data/code reproduction or comprehensive collection of all negative results was performed; the review status remains `draft`.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitation |
 | --- | --- | --- | --- | --- | --- |
 | Wu et al., 2022, IEEE Trans Cogn Dev Syst | Wu D, Xu Y, Lu BL. Transfer Learning for EEG-Based Brain–Computer Interfaces: A Review of Progress Made Since 2016. | 14(1):4–19 | https://doi.org/10.1109/TCDS.2020.3007453 ; https://arxiv.org/abs/2004.06286 | Review | Formal record and preprint abstract: multi-paradigm, cross-subject/device/task taxonomy. |
 | Zhao et al., 2019, ICML | Zhao H, Tachet des Combes R, Zhang K, Gordon G. On Learning Invariant Representations for Domain Adaptation. | PMLR 97:7523–7532 | https://proceedings.mlr.press/v97/zhao19a.html | Theory and experiments | Conference abstract: conditional-shift counterexample and invariance tradeoff; not BCI validation. |
@@ -388,8 +386,8 @@ The theoretical formulas in this node are standard statements of the correspondi
 | He & Wu, 2020, IEEE Trans Biomed Eng | He H, Wu D. Transfer Learning for Brain-Computer Interfaces: A Euclidean Space Data Alignment Approach. | 67(2):399–410 | https://doi.org/10.1109/TBME.2019.2913914 ; https://arxiv.org/abs/1808.05464 | Original method | Abstract: EA and offline/simulated-online MI and ERP validation. |
 | Zanini et al., 2018, IEEE Trans Biomed Eng | Zanini P, Congedo M, Jutten C, Said S, Berthoumieu Y. Transfer Learning: A Riemannian Geometry Framework With Applications to Brain-Computer Interfaces. | 65(5):1107–1116 | https://doi.org/10.1109/TBME.2017.2742541 | Original method | PubMed abstract: cross-session/subject SPD affine transform and two-dataset validation. |
 | Ganin et al., 2016, JMLR | Ganin Y et al. Domain-Adversarial Training of Neural Networks. | 17(59):1–35 | https://jmlr.csail.mit.edu/beta/papers/v17/15-239.html | Original method | Journal abstract: gradient reversal and domain-invariant representations; original experiments not BCI. |
-| Chen et al., 2022, IEEE Trans Neural Syst Rehabil Eng | Chen P, Wang H, Sun X, Li H, Grebogi C, Gao Z. Transfer Learning With Optimal Transportation and Frequency Mixup for EEG-Based [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Imagery\|Motor Imagery]] Recognition. | 30:2866–2875 | https://doi.org/10.1109/TNSRE.2022.3211881 | Original method | PubMed abstract: OT and frequency-domain mixup; full experimental values not verified. |
-| Chen et al., 2025, IEEE J Biomed Health Inform | Chen P et al. Unsupervised Domain Adaptation With Synchronized Self-Training for Cross-Domain [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Imagery\|Motor Imagery]] Recognition. | 29(5):3664–3677 | https://doi.org/10.1109/JBHI.2025.3525577 | Original method | PubMed abstract: SSTDA, datasets, and cross-subject accuracies. |
+| Chen et al., 2022, IEEE Trans Neural Syst Rehabil Eng | Chen P, Wang H, Sun X, Li H, Grebogi C, Gao Z. Transfer Learning With Optimal Transportation and Frequency Mixup for EEG-Based Motor Imagery Recognition. | 30:2866–2875 | https://doi.org/10.1109/TNSRE.2022.3211881 | Original method | PubMed abstract: OT and frequency-domain mixup; full experimental values not verified. |
+| Chen et al., 2025, IEEE J Biomed Health Inform | Chen P et al. Unsupervised Domain Adaptation With Synchronized Self-Training for Cross-Domain Motor Imagery Recognition. | 29(5):3664–3677 | https://doi.org/10.1109/JBHI.2025.3525577 | Original method | PubMed abstract: SSTDA, datasets, and cross-subject accuracies. |
 | Samek et al., 2013, IEEE Trans Biomed Eng | Samek W, Meinecke FC, Müller KR. Transferring subspaces between subjects in brain--computer interfacing. | 60(8):2289–2298 | https://doi.org/10.1109/TBME.2013.2253608 | Original study | Abstract: cross-subject shared variation structure, effect size pending verification. |
 | Jayaram & Barachant, 2018, J Neural Eng | Jayaram V, Barachant A. MOABB: trustworthy algorithm benchmarking for BCIs. | 15(6):066011 | https://doi.org/10.1088/1741-2552/aadea0 | Benchmark method | Abstract: unified evaluation interface and reproducibility. |
 | MOABB, 1.8.0, API/Release notes | MOABB contributors. API and Main Concepts; Version 1.8.0 release notes. | Official documentation; 2026-10-06 version notes; verified 2026-12-08 | https://moabb.neurotechx.com/docs/api.html ; https://moabb.neurotechx.com/docs/whats\_new.html | Technical documentation | Evaluation and split interfaces; software not run. |

@@ -2,7 +2,7 @@
 publish: true
 type: technical_comparison
 title: "Text, Acoustic and Digital Avatar Outputs for Speech Decoding Compared"
-description: "Distinguishes the actual validation conditions and functional boundaries of text, acoustic, and digital avatar outputs around speech-related neural information, output targets, training supervision, sequence models, language priors, and end-to-end evaluation; currently a structural review draft."
+description: "Distinguishes the actual validation conditions and functional boundaries of text, acoustic, and digital avatar outputs around speech-related neural information, output targets, training supervision, sequence models, language priors, and end-to-end evaluation."
 aliases: []
 review_status: draft
 agent: GPT-6.2
@@ -12,7 +12,6 @@ agent: GPT-6.2
 
 > **Comparison objective:** On the basis of a clear specification of the speech task, neural recording conditions, what the model actually predicts, and the output form, to understand the technical-organizational differences among text, acoustic, and digital avatar speech outputs, their evaluation methods, and the evidence boundaries of actual communication capability.
 >
-> [!warning] Draft status
 > This note is built according to D-13 of the Master Blueprint and the technical comparison template. Foundation node text, review records, and original scientific evidence have not yet been obtained. The technical objects, output variables, model names, and evaluation metrics below are all editorial scope awaiting verification; unverified conclusions about neural mechanisms, word error rates, generation speed, speech quality, or clinical benefit are not provided.
 
 ## Comparison Scope and Objects
@@ -230,7 +229,7 @@ Further verification may cover C-026 speech production and language networks, C-
 
 Related navigation topics are N/A01, N/S4, and N/S5; related curation notes are R-03, R-22, R-23, P-02, and D-19. The above is the candidate sourcing and reading scope; actual files, review status, and sources have not yet been confirmed, and no formal Obsidian wikilinks are established.
 
-## 关键文献与资料
+## References
 
 This round has not obtained original scientific materials supporting speech neural representation, model architecture, text and speech performance, digital avatar evaluation, or clinical results, so no table of scientific references is listed for now.
 

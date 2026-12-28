@@ -2,7 +2,7 @@
 publish: true
 type: technical_comparison
 title: "BCI Interface Locations and System Costs Across Three Invasive Pathways"
-description: "Organizes a comparison of brain–computer interface invasive pathways by actual anatomical interface location, recording scale, surgical conditions, system maintenance, and risk evidence; currently a structural review draft awaiting foundational knowledge and evidence."
+description: "Organizes a comparison of brain–computer interface invasive pathways by actual anatomical interface location, recording scale, surgical conditions, system maintenance, and risk evidence"
 aliases: []
 review_status: draft
 agent: GPT-6.2
@@ -12,7 +12,6 @@ agent: GPT-6.2
 
 > **Comparison objective:** On the basis of clarifying the actual anatomical location of the interface, the interaction task, and the system implementation conditions, understand the recording methods, system costs, and boundaries of applicability of different invasive pathways.
 >
-> [!warning] Draft status
 > This draft is organized according to D-01 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_ and the technical comparison template. Foundation node text, human review records, and original scientific evidence have not yet been obtained, so no specific technical performance, surgical risk, maintenance cost, or overall superiority conclusions are provided.
 
 ## Comparison Scope and Objects
@@ -102,11 +101,11 @@ Candidate foundational dependencies designated by master blueprint D-01:
 - F/H02: Implantable and endovascular devices.
 - F/Y01: Typical implanted and endovascular systems.
 
-Related navigation topics are N/T01, N/T08, and N/S2; related curation candidates are D-04, Comparison of Intracortical, Cortical-Surface and Endovascular Recording Devices, and D-05, [[TBF-BCI/EN/Knowledge Curation/Technology Comparisons/Comparison of SUA, MUA, LFP, ECoG and EEG Signals|Comparison of SUA, MUA, LFP, ECoG and EEG Signals]].
+Related navigation topics are N/T01, N/T08, and N/S2; related curation candidates are D-04, Comparison of Intracortical, Cortical-Surface and Endovascular Recording Devices, and D-05, Comparison of SUA, MUA, LFP, ECoG and EEG Signals.
 
 All of the above are candidate dependencies or reading scopes; the actual node files and review status have not been verified, so no formal Obsidian wikilinks are created.
 
-## 关键文献与资料
+## References
 
 No original studies, standards, or technical documents supporting a technical comparison were obtained in this round, so no scientific reference table is listed.
 

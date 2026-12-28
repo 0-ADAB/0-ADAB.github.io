@@ -1,16 +1,12 @@
 ---
 publish: true
-type: concept
+aliases:
+  - Time-domain representation
+  - Frequency-domain representation
+  - Time and frequency domain representations
 title: Time-Domain and Frequency-Domain Representations
 description: Mathematical representations of a signal as a waveform varying over time and as frequency components, covering the Fourier transform, power spectral density, time–frequency localization, and the boundaries of interpreting neural signals.
-aliases:
-- Time-domain representation
-- Frequency-domain representation
-- Time and frequency domain representations
-- Time-domain representation
-- Frequency-domain representation
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-18T17:40:40.376Z
 ---
 
 # Time-Domain and Frequency-Domain Representations
@@ -148,7 +144,7 @@ $\tau$ is the window-center time and $w$ is the analysis window; the spectrogram
 
 ### Transforms between the two domains and linear systems
 
-If $y(t)=h*x(t)$ is the response of a linear time-invariant system, then $Y(f)=H(f)X(f)$. The magnitude-frequency response of a filter changes the moduli of frequency components, and the complex phase response changes the temporal structure. An ideal delay $y(t)=x(t-\tau_0)$ corresponds to $Y(f)=e^{-i2\pi f\tau_0}X(f)$, with unchanged modulus but changed phase. This shows that exactly the same amplitude spectrum can correspond to different time-domain waveforms (SciPy, accessed 2026, Signal Processing). For the conditions linking phase and actual time delay, see "[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Phase and Amplitude|Phase and Amplitude]]" in this batch.
+If $y(t)=h*x(t)$ is the response of a linear time-invariant system, then $Y(f)=H(f)X(f)$. The magnitude-frequency response of a filter changes the moduli of frequency components, and the complex phase response changes the temporal structure. An ideal delay $y(t)=x(t-\tau_0)$ corresponds to $Y(f)=e^{-i2\pi f\tau_0}X(f)$, with unchanged modulus but changed phase. This shows that exactly the same amplitude spectrum can correspond to different time-domain waveforms (SciPy, accessed 2026, Signal Processing). For the conditions linking phase and actual time delay, see "Phase and Amplitude" in this batch.
 
 ## Relationship to Brain–Computer Interfaces
 
@@ -191,9 +187,9 @@ Basis: (SciPy, accessed 2026, Signal Processing; Donoghue et al., 2020, Nat. Neu
 
 Related nodes in this batch: autocorrelation and cross-correlation (correspondence of second-order statistics between the two domains); coherence (normalized cross-spectrum); phase and amplitude (complex coefficients and instantaneous quantities). After the files are imported into the knowledge base, bidirectional links can be created using the actual formal file names.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institutions, year, and title | Journal/publication information | DOI/stable link | Nature of the source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | NumPy, accessed 2026, DFT | NumPy. Discrete Fourier Transform | NumPy v2.5 Manual (version of the page at the time of access) | https://numpy.org/doc/stable/reference/routines.fft.html | Official technical documentation | DFT, inverse transform, frequency ordering, and normalization; not neurophysiological evidence. |
 | SciPy, accessed 2026, Signal Processing | SciPy. Signal Processing (scipy.signal) | SciPy v1.18.0 Manual (version of the page at the time of access) | https://docs.scipy.org/doc/scipy/tutorial/signal.html | Official technical tutorial | Correlation, Spectral Analysis, and STFT sections; mathematical definitions, windows, spectral scaling, and estimation conditions. |
@@ -201,4 +197,4 @@ Related nodes in this batch: autocorrelation and cross-correlation (corresponden
 | Donoghue et al., 2020, Nat. Neurosci. | Donoghue T et al. (2020). Parameterizing neural power spectra into periodic and aperiodic components | 23:1655–1665 | https://doi.org/10.1038/s41593-020-00744-x | Methods study; simulations and analysis of existing data | Confounding of periodic and aperiodic spectral components, counterexample in Extended Data Figure 1; model fitting is not neural-source validation. |
 | Pfurtscheller & Lopes da Silva, 1999, Clin. Neurophysiol. | Pfurtscheller G, Lopes da Silva FH (1999). Event-related EEG/MEG synchronization and desynchronization: basic principles | 110(11):1842–1857 | https://doi.org/10.1016/S1388-2457(99)00141-8 | Review (abstract verified) | Distinction between ERP and ERD/ERS, band specificity, and motor experiments; no specific effect sizes are added from the abstract. |
 | Wang et al., 2017, IEEE TNSRE | Wang Y, Chen X, Gao X, Gao S (2017). A Benchmark Dataset for SSVEP-Based Brain-Computer Interfaces | 25(10):1746–1752; online 2016 | https://doi.org/10.1109/TNSRE.2016.2627556 | Human dataset paper (abstract verified) | 35 participants, 40 targets, joint frequency and phase coding; not online clinical efficacy. |
-| Bastos & Schoffelen, 2016, Front. Syst. Neurosci. | Bastos AM, Schoffelen JM (2016). A Tutorial Review of [[TBF-BS/EN/03_Methods and Models/Data Analysis/Functional Connectivity Analysis\|Functional Connectivity Analysis]] Methods and Their Interpretational Pitfalls | 9:175; published 2016-01-08 | https://doi.org/10.3389/fnsys.2015.00175 | Methods review and simulations | [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Coherence\|Coherence]], phase synchronization, and interpretational pitfalls; does not support directly inferring causation from functional connectivity. |
+| Bastos & Schoffelen, 2016, Front. Syst. Neurosci. | Bastos AM, Schoffelen JM (2016). A Tutorial Review of Functional Connectivity Analysis Methods and Their Interpretational Pitfalls | 9:175; published 2016-01-08 | https://doi.org/10.3389/fnsys.2015.00175 | Methods review and simulations | Coherence, phase synchronization, and interpretational pitfalls; does not support directly inferring causation from functional connectivity. |

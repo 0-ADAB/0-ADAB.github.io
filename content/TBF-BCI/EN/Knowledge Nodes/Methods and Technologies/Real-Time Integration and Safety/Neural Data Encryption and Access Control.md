@@ -1,16 +1,14 @@
 ---
 publish: true
-type: method
+aliases:
+  - Neural data encryption
+  - Neural data security
+  - Neural data access control
+  - Neuroprivacy
+  - BCI data protection
 title: Neural Data Encryption and Access Control
 description: Establishes transport and storage encryption, key lifecycle, identity authentication, least privilege, auditing, and controlled sharing mechanisms according to the sensitivity, actual use, and threat model of neural data, and verifies their impact on brain–computer interface security and real-time function.
-aliases:
-- Neural data encryption
-- Neural data security
-- Neural data access control
-- Neuroprivacy
-- BCI data protection
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-18T18:23:00.574Z
 ---
 
 # Neural Data Encryption and Access Control
@@ -199,7 +197,7 @@ Successful backup recovery means that the necessary data, versions, configuratio
 
 Neural data security concerns not only databases but also real-time decoding and device actuation. Motor BCIs need to protect intentions and movement trajectories; language BCIs need to protect neural recordings and text output; sensory feedback and stimulation closed loops need to distinguish data access from actual control authority. Models and calibration data also need to be protected and traceable, to prevent model mismatch and leakage of sensitive information.
 
-This node shares artifact identity, logs, and change records with "[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Software Versioning and Model Traceability|Software Versioning and Model Traceability]]", but version traceability cannot replace confidentiality and authorization. Together with "[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Fault Detection and Degraded-Mode Control|Fault Detection and Degraded-Mode Control]]" and "[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Latency Measurement and Clock Synchronization Verification|Latency Measurement and Clock Synchronization Verification]]", it evaluates how security-mechanism failure and processing overhead affect closed-loop risk.
+This node shares artifact identity, logs, and change records with "Software Versioning and Model Traceability", but version traceability cannot replace confidentiality and authorization. Together with "Fault Detection and Degraded-Mode Control" and "Latency Measurement and Clock Synchronization Verification", it evaluates how security-mechanism failure and processing overhead affect closed-loop risk.
 
 ## Representative studies and reproduction information
 
@@ -230,11 +228,11 @@ To be supplemented: specific data assets and threat models, project ethics and j
 
 ## Related nodes
 
-[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Software Versioning and Model Traceability|Software Versioning and Model Traceability]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Fault Detection and Degraded-Mode Control|Fault Detection and Degraded-Mode Control]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Closed-Loop Online Debugging|Closed-Loop Online Debugging]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Latency Measurement and Clock Synchronization Verification|Latency Measurement and Clock Synchronization Verification]]; [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Hardware-in-the-Loop Testing|Hardware-in-the-Loop Testing]]. Formal archiving and bidirectional-link targets were not verified.
+Software Versioning and Model Traceability; Fault Detection and Degraded-Mode Control; Closed-Loop Online Debugging; Latency Measurement and Clock Synchronization Verification; Hardware-in-the-Loop Testing. Formal archiving and bidirectional-link targets were not verified.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (NIH, BRAIN 2.0 Neuroethics)|NIH. BRAIN 2.0 Neuroethics: Enabling and Enhancing Neuroscience Advances for Society|Official report webpage|<https://www.nih.gov/brain/about/vision/brain-20-neuroethics-enabling-enhancing-neuroscience-advances-society>|Neuroethics report|Neural data privacy and scientific sharing; not a specific encryption specification |
 | (NIST, FIPS 197, 2023)|NIST. Advanced Encryption Standard (AES)|2001; updated 2023-05-09|<https://csrc.nist.gov/pubs/fips/197/final>|Cryptographic standard|Official publication page; algorithm and version, full implementation not checked |

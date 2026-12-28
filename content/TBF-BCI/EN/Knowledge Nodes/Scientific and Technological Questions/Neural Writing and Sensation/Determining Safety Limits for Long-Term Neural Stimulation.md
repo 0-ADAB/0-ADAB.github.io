@@ -1,11 +1,8 @@
 ---
 publish: true
-type: question
 title: How are safety limits for long-term neural stimulation determined?
 description: Synthesizes tissue, electrochemical, neural-function, and device risks of long-term neural electrical stimulation, distinguishing empirical damage models, chronic animal studies, cumulative human exposure, and device-specific safety controls, and clarifying the evidence requirements for establishing and continuously updating the safe operating envelope.
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-19T06:26:15.837Z
 ---
 
 # How are safety limits for long-term neural stimulation determined?
@@ -249,15 +246,15 @@ This round is insufficient to propose unified safe current, charge density, stim
 - With cumulative exposure matched, how large is the independent effect of different stimulation timings on chronic tissue and neural function?
 - How can uncertainty about rare adverse events and long-term risk be further constrained through larger human follow-up and appropriate animal evidence?
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (McCreery et al., 1990, IEEE TBME) | McCreery DB, Agnew WF, Yuen TG, Bullara L. Charge density and charge per phase as cofactors in neural injury induced by electrical stimulation | IEEE Transactions on Biomedical Engineering 37(10), 996–1001 | https://doi.org/10.1109/10.102812 | Original animal study | IEEE and PubMed abstracts; interaction of surface-electrode charge and density |
 | (Shannon, 1992, IEEE TBME) | Shannon RV. A model of safe levels for electrical stimulation | IEEE Transactions on Biomedical Engineering 39(4), 424–426 | https://doi.org/10.1109/10.126616 | Empirical model | PubMed abstract; formula and conditions separately verified in the Cogan review |
 | (McCreery et al., 2010, J Neural Eng) | McCreery D, Pikov V, Troyk PR. Neuronal loss due to prolonged controlled-current stimulation with chronically implanted microelectrodes in the cat cerebral cortex | Journal of Neural Engineering 7(3), 036005 | https://doi.org/10.1088/1741-2560/7/3/036005 | Original chronic animal experiment | Publisher abstract; 7 cats, charge, duty cycle, and histological results |
 | (Cogan et al., 2016, J Neural Eng) | Cogan SF, Ludwig KA, Welle CG, Takmakov P. Tissue damage thresholds during therapeutic electrical stimulation | Journal of Neural Engineering 13(2), 021001 | https://doi.org/10.1088/1741-2560/13/2/021001 | Review of mechanisms and damage thresholds | Relevant PMC main text; Shannon model, microelectrodes, and electrochemical limitations |
 | (Greenspon et al., 2026, Sci Transl Med) | Greenspon CM, Hobbs TG, Verbaarschot C, et al. Long-term safety and efficacy of intracortical microstimulation in humans | Science Translational Medicine 18(858), eaec3728, 2026-07-15 | https://doi.org/10.1126/scitranslmed.aec3728 | Long-term human early feasibility study | Formal-version abstract and PMC main-text retrieved text; 5 people, cumulative exposure and adverse events; not a universal safety threshold |
-| (FDA, 2021, Implanted BCI Guidance) | FDA. Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations | Final guidance, 2021-05-20, FDA-2014-N-1130 | https://www.fda.gov/media/120362/download | Regulatory guidance | Scope, III.L(4–5), III.N; checked page images of printed pages 22 and 26; non-binding recommendations |
+| (FDA, 2021, Implanted BCI Guidance) | FDA. Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations | Final guidance, 2021-05-20, FDA-2014-N-1130 | https://www.fda.gov/media/120362/download | Regulatory guidance | Scope, III.L(4–5), III.N; checked page images of printed pages 22 and 26; non-binding recommendations |
 | (ISO, 2017, 14708-3) | ISO 14708-3:2017. Implants for surgery — Active implantable medical devices — Part 3: Implantable neurostimulators | Second edition, 2017-04; official page confirmed in 2026 | https://www.iso.org/standard/60539.html | International standard | Official scope and status; full-text clauses not verified |
 | (ISO, 2019, 14971) | ISO 14971:2019. Medical devices — Application of risk management to medical devices | Third edition, 2019-12; official page confirmed in 2025 | https://www.iso.org/standard/14971 | International standard | Official introduction and status; lifecycle risk management, does not provide a uniform risk limit; full text not verified |

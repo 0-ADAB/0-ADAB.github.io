@@ -11,8 +11,8 @@ agent: GPT-6.2
 # Brain State Detection and Closed-Loop Neuromodulation Applications
 
 > **Topic introduction:** This topic organizes reading around brain-state detection and closed-loop neuromodulation, focusing on what actual systems sense, how states are defined, what information participates in modulation, and how studies evaluate neural activity, behavior, and clinical outcomes. It specifically distinguishes neurofeedback, therapeutic responsive stimulation, and brain–computer interfaces (BCIs) in the strict sense.
->
-> **Evidence boundary:** This is an in-depth structural review draft. Candidate concepts, signals, methods, and applications are organized according to the master blueprint; reviewed Foundation main text, original scientific research, and clinical materials have not yet been obtained. This article provides no disease-treatment advice, stimulation configurations, detection thresholds, clinical efficacy figures, safety limits, or judgments on the regulatory status of specific devices.
+
+Candidate concepts, signals, methods, and applications are organized according to the master blueprint; reviewed Foundation main text, original scientific research, and clinical materials have not yet been obtained. This article provides no disease-treatment advice, stimulation configurations, detection thresholds, clinical efficacy figures, safety limits, or judgments on the regulatory status of specific devices.
 
 ## Topic Scope and Reading Objectives
 
@@ -47,7 +47,7 @@ The relevant concepts in F/C01 are intended to provide a classificatory reading 
 | Reading object | Actual responsibility to be verified |
 | --- | --- |
 | Brain-state monitoring | Whether brain signals are used to estimate a research-defined state |
-| [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback\|Neurofeedback]] | How information is presented to the user and what the training target is |
+| Neurofeedback | How information is presented to the user and what the training target is |
 | Neuromodulation | The actual target and objective of stimulation or intervention |
 | Responsive modulation | Whether modulation output changes based on sensed information |
 | Bidirectional BCI | Whether read-out and write-in constitute actual information interaction |
@@ -242,8 +242,8 @@ State indicators, specific modulation mechanisms, clinical effectiveness, long-t
 | F/Y03, F/H02, F/H05 (supplementary candidates) | Y-027 and actual sensing and stimulation devices |
 | F/C09, F/C10, F/M11, F/M12 (supplementary candidates) | Evaluation, safety, ethics, and clinical evidence |
 
-The above are candidate dependencies; node main text and review records have not been verified. Subsequent reading directions: R-04, R-11, R-13, R-14, R-17, R-19, R-27, R-29, R-35; D-16, D-20; P-06, P-08, P-09, P-11. Candidate navigation entry N/A05.
+The above are candidate dependencies; node main text and review records have not been verified. Subsequent reading directions: R-04, R-11, R-13, R-14, R-17, R-19, R-27, R-29, R-35; D-16, D-20; P-06, P-08, P-09, P-11. Candidate navigation entry N/A05, to be connected after review.
 
-## 关键文献与资料
+## References
 
 Editorial basis: _BCI Knowledge Base Content Construction Master Blueprint v1.0_ R-28 and related candidate nodes; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; Knowledge Curation Agent Prompt v1.0. The above materials serve only for scope and organizational norms and do not constitute evidence of clinical efficacy or safety. Reviewed Foundation main text, original research, and specific clinical materials have not been obtained; no fabricated scientific citations or reference table are generated.

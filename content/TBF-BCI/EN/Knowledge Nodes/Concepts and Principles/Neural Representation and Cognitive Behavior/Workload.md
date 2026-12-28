@@ -1,16 +1,12 @@
 ---
 publish: true
-type: concept
+aliases:
+  - Workload
+  - Mental workload
+  - Cognitive workload
 title: Workload
 description: The interrelationships among task demands, resource allocation, subjective effort, and behavioral performance in human factors engineering and cognitive neuroscience, with emphasis on mental workload, NASA-TLX, physiological proxy measures, and the interpretive boundaries of passive BCIs.
-aliases:
-- Workload
-- Mental workload
-- Cognitive workload
-- Mental workload
-- Cognitive workload
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-18T17:53:03.809Z
 ---
 
 # Workload
@@ -35,7 +31,7 @@ This node adopts workload in the human factors engineering context and does not 
 | Working memory load | The demand to temporarily maintain and manipulate information | One source of mental workload. |
 | Cognitive load | Broadly, the burden of cognitive processing; specialized theories also exist in instructional research | Do not automatically apply specialized classifications from educational psychology to all BCI tasks. |
 | Attention | Processing priority and task selection | Focused attention does not guarantee low load. |
-| [[TBF-BS/EN/02_Research Objects and Scales/Whole-Brain States and Physiological Processes/Arousal\|Arousal]] and vigilance | Readiness for responding and sustained monitoring capacity | Drowsiness and low vigilance can coexist with or dissociate from high load. |
+| Arousal and vigilance | Readiness for responding and sustained monitoring capacity | Drowsiness and low vigilance can coexist with or dissociate from high load. |
 | Stress, fatigue | Emotional, physiological, or long-term functional states | Interact with load but are not the same construct. |
 | Behavioral performance | External outcomes such as accuracy, time, and task success | Not the load itself. |
 
@@ -151,7 +147,7 @@ For continuous state estimation, the length of the observation window is also pa
 
 Multiple sensors can provide complementary information, but may also share the same confounding factors. For example, pupil, electrodermal activity, and EEG can all change with task difficulty, but may simultaneously reflect arousal or emotion. Only when the observations, target, and evaluation conditions are clearly specified can the contribution of an added sensor be determined.
 
-For a fixed joint distribution, the additional information about label $Y$ provided by a new observation $Z$ is the conditional mutual information $I(Y;Z\mid X)$. If the new signal only repeats the relevant information in the existing observation, the theoretical gain may be small; even with additional overall information, adding features under limited training samples may increase estimation variance. For the relevant mathematical foundations, see "[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Information Entropy and Mutual Information|Information Entropy and Mutual Information]]" and "Bias–Variance Trade-off".
+For a fixed joint distribution, the additional information about label $Y$ provided by a new observation $Z$ is the conditional mutual information $I(Y;Z\mid X)$. If the new signal only repeats the relevant information in the existing observation, the theoretical gain may be small; even with additional overall information, adding features under limited training samples may increase estimation variance. For the relevant mathematical foundations, see "Information Entropy and Mutual Information" and "Bias–Variance Trade-off".
 
 Hogervorst et al. (2014, Front. Neurosci.) provide a direct negative result: although fusion of different modalities had numerically higher values in some comparisons, it achieved no significant improvement over the best single modality. Thus more sensors does not equal more accurate load estimation.
 
@@ -213,9 +209,9 @@ $g$ is a cross-study standardized difference, dimensionless, and is not a power 
 
 Attention and selective attention: resource selection and task control; arousal and vigilance: basic readiness and sustained monitoring; bias–variance trade-off: short-window estimation and multi-feature models; covariate shift and concept drift: cross-task and cross-session transfer. The formal independent node paths for NASA-TLX, n-back, and passive BCI are pending verification.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| Citation in text | Authors/institution, year, and title | Journal/publication information | DOI/permanent link | Nature of source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | NASA, accessed 2026, TLX | NASA. NASA Task Load Index (TLX) | Official webpage of the Human Systems Integration Division; accessed 2026-12-08 | https://www.nasa.gov/human-systems-integration-division/nasa-task-load-index-tlx/ | Official tool documentation; webpage verified | Six dimensions and weighted average; the page notes its historical reference nature and does not represent a new version specification. |
 | Wickens, 2008, Hum. Factors | Wickens CD. Multiple resources and mental workload | 50(3):449–455 | https://doi.org/10.1518/001872008X288394 | Theoretical review; abstract verified | Multiple resource model, dual-task interference; provides only a partial explanation of workload. |

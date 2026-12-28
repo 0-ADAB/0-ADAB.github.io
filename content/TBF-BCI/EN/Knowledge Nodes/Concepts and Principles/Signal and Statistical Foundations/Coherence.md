@@ -1,17 +1,15 @@
 ---
 publish: true
-type: concept
+aliases:
+  - Coherence
+  - Spectral coherence
+  - Magnitude-squared coherence
+  - MSC
+  - Spectral-domain coherence
+  - Frequency-domain coherence
 title: Coherence
 description: The normalized cross-spectral relationship between two signals at each frequency, covering complex coherency, magnitude-squared coherence, phase and amplitude weighting, statistical estimation, and the interpretational limits of neural functional connectivity.
-aliases:
-- Coherence
-- Spectral coherence
-- Magnitude-squared coherence
-- MSC
-- Spectral-domain coherence
-- Frequency-domain coherence
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-18T17:26:22.496Z
 ---
 
 # Coherence
@@ -53,7 +51,7 @@ $$
 
 If segmented Fourier coefficients $X_j(f),Y_j(f)$ are used, the cross-spectrum estimate is formed by the complex average of $X_j(f)^*Y_j(f)$ after applying the same window and density scaling. $S_{xx},S_{yy}$ are the corresponding autospectra and are nonnegative real-valued; $S_{yx}=S_{xy}^*$. If both recordings are voltages, the cross-spectral density has units of V²/Hz; if one is a magnetic field and the other a voltage, the cross-spectrum may have units of T·V/Hz.
 
-The conjugation convention here is consistent with SciPy CSD and with this batch’s “[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Autocorrelation and Cross-Correlation|Autocorrelation and Cross-Correlation]]” note; some papers use $XY^*$, which reverses the sign of the phase and imaginary part of complex coherency but does not change its squared modulus. Sources: (SciPy, accessed 2026, csd; Penn State, accessed 2026, STAT 510-12).
+The conjugation convention here is consistent with SciPy CSD and with this batch’s “Autocorrelation and Cross-Correlation” note; some papers use $XY^*$, which reverses the sign of the phase and imaginary part of complex coherency but does not change its squared modulus. Sources: (SciPy, accessed 2026, csd; Penn State, accessed 2026, STAT 510-12).
 
 ### Complex coherency, magnitude, and squared magnitude
 
@@ -198,13 +196,13 @@ Sources: (Bastos & Schoffelen, 2016, Front. Syst. Neurosci.; SciPy, accessed 202
 
 ## Related notes
 
-Related notes in this batch: [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Autocorrelation and Cross-Correlation|Autocorrelation and Cross-Correlation]] (cross-covariance); [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Time-Domain and Frequency-Domain Representations|Time-Domain and Frequency-Domain Representations]] (autospectra and cross-spectra); [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Phase and Amplitude|Phase and Amplitude]] (phase difference and amplitude weighting). The formal maintenance sources for independent topics such as functional connectivity, directed measures, and phase synchronization remain to be confirmed.
+Related notes in this batch: Autocorrelation and Cross-Correlation (cross-covariance); Time-Domain and Frequency-Domain Representations (autospectra and cross-spectra); Phase and Amplitude (phase difference and amplitude weighting). The formal maintenance sources for independent topics such as functional connectivity, directed measures, and phase synchronization remain to be confirmed.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
-| Bastos & Schoffelen, 2016, Front. Syst. Neurosci. | Bastos AM, Schoffelen JM (2016). A Tutorial Review of [[TBF-BS/EN/03_Methods and Models/Data Analysis/Functional Connectivity Analysis\|Functional Connectivity Analysis]] Methods and Their Interpretational Pitfalls | 9:175; published 2016-01-08 | https://doi.org/10.3389/fnsys.2015.00175 | Methods review and simulations | Coherence, phase synchronization, and interpretational pitfalls; does not support inferring causality directly from functional connectivity. |
+| Bastos & Schoffelen, 2016, Front. Syst. Neurosci. | Bastos AM, Schoffelen JM (2016). A Tutorial Review of Functional Connectivity Analysis Methods and Their Interpretational Pitfalls | 9:175; published 2016-01-08 | https://doi.org/10.3389/fnsys.2015.00175 | Methods review and simulations | Coherence, phase synchronization, and interpretational pitfalls; does not support inferring causality directly from functional connectivity. |
 | SciPy, accessed 2026, coherence | SciPy. scipy.signal.coherence | SciPy v1.18.0 Manual (page version at time of access) | https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.coherence.html | Official technical documentation | Definition of magnitude-squared coherence and Welch estimation. |
 | SciPy, accessed 2026, csd | SciPy. scipy.signal.csd | SciPy v1.18.0 Manual (page version at time of access) | https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.csd.html | Official technical documentation | Cross-spectral scaling and conjugation convention; estimation settings. |
 | Penn State, accessed 2026, STAT 510-12 | Pennsylvania State University. Spectral Analysis | STAT 510, Lesson 12 | https://online.stat.psu.edu/stat510/Lesson12 | University course | Fourier relationships, integrals, and variance for autocovariance and spectral density; frequency is in cycles/sample, converted to Hz in the main text. |

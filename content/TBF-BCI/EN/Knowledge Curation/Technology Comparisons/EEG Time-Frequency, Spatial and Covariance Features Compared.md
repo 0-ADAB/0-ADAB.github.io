@@ -2,7 +2,7 @@
 publish: true
 type: technical_comparison
 title: "EEG Time-Frequency, Spatial and Covariance Features Compared"
-description: "Organizes a comparison of EEG feature methods around feature definitions, data representations, estimation conditions, temporal and spatial information, data requirements, interpretability, generalization, and downstream decoding validation; currently a structural review draft."
+description: "Organizes a comparison of EEG feature methods around feature definitions, data representations, estimation conditions, temporal and spatial information, data requirements, interpretability, generalization, and downstream decoding validation."
 aliases: []
 review_status: draft
 agent: GPT-6.2
@@ -11,15 +11,14 @@ agent: GPT-6.2
 # EEG Time-Frequency, Spatial and Covariance Features Compared
 
 > **Comparison objective:** On the premise that the EEG task, input data, feature computation definitions, and validation protocol are clearly specified, to understand the information organized by different feature representations, their data dependencies, and the conditions for evaluating downstream tasks.
->
-> [!warning] Draft status
-> This note is an in-depth structural review draft built according to D-10 of the Master Blueprint. Actual Foundation node text, review records, and original scientific evidence have not yet been obtained. Therefore, the feature classification, method names, and comparison framework below are editorial designs awaiting verification; feature mechanisms, performance rankings, optimal parameters, or unverified mathematical formulas are not provided for now.
+
+Actual Foundation node text, review records, and original scientific evidence have not yet been obtained. Therefore, the feature classification, method names, and comparison framework below are editorial designs awaiting verification; feature mechanisms, performance rankings, optimal parameters, or unverified mathematical formulas are not provided for now.
 
 ## Comparison Scope and Objects
 
 ### Comparison Levels of Feature Representation
 
-This note focuses on feature extraction and representation in scalp electroencephalography ([[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography|Electroencephalography]], EEG) brain–computer interfaces. It mainly compares three candidate feature directions: time–frequency, spatial, and covariance, and includes the time-domain and frequency-domain baselines needed to understand time–frequency methods.
+This note focuses on feature extraction and representation in scalp electroencephalography (Electroencephalography, EEG) brain–computer interfaces. It mainly compares three candidate feature directions: time–frequency, spatial, and covariance, and includes the time-domain and frequency-domain baselines needed to understand time–frequency methods.
 
 Formal comparisons should distinguish raw recordings, preprocessed signals, feature computation methods, feature output forms, subsequent representational transformations, and decoding models. The effect of a complete decoding pipeline must not be directly attributed to the independent effect of a single feature.
 
@@ -200,7 +199,7 @@ Related navigation topics are N/S3 and N/T07; related curation notes include D-0
 
 The above is the candidate dependency and in-depth reading scope; actual files and review status have not been confirmed, and no formal Obsidian wikilinks are generated.
 
-## 关键文献与资料
+## References
 
 This round has not obtained scientific materials supporting the mathematical definitions of features, actual computational parameters, data requirements, or task performance, so no table of scientific references is listed for now.
 

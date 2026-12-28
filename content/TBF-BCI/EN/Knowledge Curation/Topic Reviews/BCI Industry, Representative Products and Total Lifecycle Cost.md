@@ -12,7 +12,7 @@ agent: GPT-6.2
 
 > **Topic Guide:** This topic starts from BCI research, technology supply, product development, and actual use, and organizes representative systems, industrial roles, clinical services, payment, and total lifecycle costs. The focus is on understanding whether a given technological result corresponds to a research implementation, a device, a software tool, or a complete product; what service actual users receive; and whether the costs and commercial status reported by different sources can be compared.
 
-> **Evidence Boundary:** This document is an in-depth structural review draft. Candidate knowledge is organized according to the Master Blueprint, the topic review template, and the curation Agent specification; reviewed Foundation main texts, primary studies, formal product materials, regulatory decisions, and cost data have not yet been obtained. All named entities are candidate entry points from the Blueprint and do not indicate that their current commercial supply, cleared uses, clinical effects, or market position have been verified. This document does not provide unverified market size, financing amounts, product prices, payment policies, or investment judgments.
+Candidate knowledge is organized according to the Master Blueprint, the topic review template, and the curation Agent specification; reviewed Foundation main texts, primary studies, formal product materials, regulatory decisions, and cost data have not yet been obtained. All named entities are candidate entry points from the Blueprint and do not indicate that their current commercial supply, cleared uses, clinical effects, or market position have been verified. This document does not provide unverified market size, financing amounts, product prices, payment policies, or investment judgments.
 
 ## Scope of the Topic and Reading Objectives
 
@@ -109,8 +109,8 @@ The eight candidate objects of F/Y02 are organized by their actual responsibilit
 | --- | --- | --- |
 | Y-008 | Graz motor imagery BCI research system | Research tasks, system, and technical contributions |
 | Y-009 | Wadsworth BCI research system | Research implementation and application background |
-| Y-010 | [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Non-invasive and Software Platforms/BCI2000\|BCI2000]] | Software identity, versions, uses, and license |
-| Y-011 | [[TBF-BCI/EN/Knowledge Nodes/Systems and Products/Non-invasive and Software Platforms/OpenViBE\|OpenViBE]] | Software framework, interfaces, and actual applications |
+| Y-010 | BCI2000 | Software identity, versions, uses, and license |
+| Y-011 | OpenViBE | Software framework, interfaces, and actual applications |
 | Y-012 | OpenBCI acquisition platform | Specific hardware, data interfaces, and supply conditions |
 | Y-013 | g.tec intendiX spelling system | Actual system, functions, uses, and materials |
 | Y-014 | BrainFlow neural data interface | Interface, supported scope, versions, and license |
@@ -301,8 +301,8 @@ The absence of corresponding materials from the knowledge base does not mean tha
 | F/M11, F/M12 (supplementary candidates) | Technical support, risks, versions, and evaluation evidence |
 | F/Q06 (supplementary candidate) | Real-world function, maintenance, care, exit, and ongoing services |
 
-All of the above are candidate dependencies awaiting verification; the actual node texts and review status have not yet been confirmed. Directions for further reading: R-14, R-16 through R-21, R-22 through R-30, R-33 through R-37; P-09, P-10, P-11, P-12. Candidate navigation entries N/H2 and N/E06.
+All of the above are candidate dependencies awaiting verification; the actual node texts and review status have not yet been confirmed. Directions for further reading: R-14, R-16 through R-21, R-22 through R-30, R-33 through R-37; P-09, P-10, P-11, P-12. Candidate navigation entries N/H2 and N/E06 will be connected after review.
 
-## 关键文献与资料
+## References
 
 Editorial basis: BCI Knowledge Base Content Development Master Blueprint v1.0, R-38 and related candidate nodes; Three-Stage Knowledge Organization Principles v1.0; Topic Review Template v0.1; Knowledge Curation Agent Prompt v1.0. The above materials are used only to determine the topic scope, candidate objects, and editorial standards, and do not constitute evidence for industry, market, product, regulatory, or economic evaluation. Reviewed Foundation main texts, primary research, formal product and regulatory materials, and cost sources have not been obtained; consequently, no scientific citations or reference list are generated at present.

@@ -2,7 +2,7 @@
 publish: true
 type: technical_comparison
 title: "Functional Replacement vs. Rehabilitation-Training BCIs"
-description: "Distinguishes online device assistance from post-training functional recovery around functional substitution, assistive use, and rehabilitation-training goals for brain–computer interfaces, along with tasks, clinical outcomes, comparator designs, and long-term follow-up; currently a structural review draft."
+description: "Distinguishes online device assistance from post-training functional recovery around functional substitution, assistive use, and rehabilitation-training goals for brain–computer interfaces, along with tasks, clinical outcomes, comparator designs, and long-term follow-up."
 aliases: []
 review_status: draft
 agent: GPT-6.2
@@ -12,7 +12,6 @@ agent: GPT-6.2
 
 > **Comparison objective:** With target population, intended use, system role, tasks, and evaluation time points specified, understand the organizational differences between functional-substitution and rehabilitation-training brain–computer interfaces, and distinguish assistive function while the device is in use from functional change after training ends.
 >
-> [!warning] Draft status
 > This draft is organized according to D-18 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_ and the technical comparison template. Actual Foundation node text, review records, and original scientific evidence have not yet been obtained. The populations, tasks, candidate metrics, and study designs below are editorial scopes awaiting verification; they do not represent confirmed therapeutic mechanisms, clinical efficacy, or rehabilitation recommendations.
 
 ## Comparison Scope and Objects
@@ -86,7 +85,7 @@ For post-training evaluation, one must state whether the device was switched off
 | Task success | Actual target, completion criterion, failures, and timeouts |
 | Operational efficiency | Complete operation time, error correction, preparation, and waiting |
 | Independence | User's actual control scope, assistance modules, and personnel support |
-| [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability\|Reliability]] | Interruptions, false triggers, failure recovery, and usable time |
+| Reliability | Interruptions, false triggers, failure recovery, and usable time |
 | Actual use | Daily tasks, usage frequency, settings, and functional accessibility |
 | User experience | Burden, comfort, preference, and actual evaluation tools |
 
@@ -133,7 +132,7 @@ Evidence of task completion should correspond to actual device state. Completing
 
 The formal version intends to organize training tasks, feedback or execution methods, training cycle, co-intervention, and actual functional evaluation on the basis of actual intervention studies.
 
-If [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Neuroplasticity|Neuroplasticity]], sensorimotor integration, or other physiological explanations are involved, they should rely on corresponding foundational knowledge and actual research evidence. A scale improvement, EEG change, or the presence of feedback does not justify inferring that a specific neural mechanism has been confirmed.
+If Neuroplasticity, sensorimotor integration, or other physiological explanations are involved, they should rely on corresponding foundational knowledge and actual research evidence. A scale improvement, EEG change, or the presence of feedback does not justify inferring that a specific neural mechanism has been confirmed.
 
 Training-related neural signal changes, behavioral performance, and clinical functional improvement should be presented separately. Substantive relationships among these changes are organized only where corresponding sources support them.
 
@@ -222,7 +221,7 @@ Related navigation entries are N/A02, N/A03, N/E05; related curation entries are
 
 One may further verify actually existing nodes on clinical functional impairment, motor assistance, rehabilitation training, clinical scales, intervention studies, and long-term follow-up. Actual files, review status, and sources have not been confirmed, and no formal Obsidian wikilinks are created.
 
-## 关键文献与资料
+## References
 
 No original scientific materials supporting functional-substitution effects, rehabilitation mechanisms, clinical outcomes, or long-term maintenance were obtained in this round, so no scientific reference table is listed.
 

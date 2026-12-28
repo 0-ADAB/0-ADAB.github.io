@@ -1,20 +1,15 @@
 ---
 publish: true
-type: concept
-title: "Sampling Theorem and Aliasing"
-description: "The fundamental relationships when converting continuous signals into discrete samples: the Nyquist–Shannon condition, periodic extension of the spectrum and aliasing fold-over, sinc reconstruction, anti-aliasing filtering, oversampling and decimation, bandpass and nonuniform sampling, and how these relationships affect EEG/BCI sampling-rate selection, interference aliasing, and event timing."
 aliases:
   - Sampling Theorem
   - Nyquist–Shannon Sampling Theorem
   - Nyquist Sampling Theorem
   - Aliasing
   - Nyquist Frequency
-  - Nyquist Sampling Theorem
-  - Sampling Theorem
-  - Aliasing
   - Sampling Theorem and Aliasing
-review_status: needs_review
-agent: DeepSeek-V4.1-Flash
+title: Sampling Theorem and Aliasing
+description: "The fundamental relationships when converting continuous signals into discrete samples: the Nyquist–Shannon condition, periodic extension of the spectrum and aliasing fold-over, sinc reconstruction, anti-aliasing filtering, oversampling and decimation, bandpass and nonuniform sampling, and how these relationships affect EEG/BCI sampling-rate selection, interference aliasing, and event timing."
+created: 2026-12-18T17:33:06.275Z
 ---
 
 # Sampling Theorem and Aliasing
@@ -58,7 +53,7 @@ None of the four premises is perfectly satisfied in real systems: physiological 
 | Downsampling/decimation | How to reduce the rate of already sampled data | Must low-pass before decimation, otherwise aliasing is equivalently introduced in the digital domain (Vaidyanathan, 2001, IEEE Trans Circuits Syst I) |
 | Bandpass sampling | Can a bandpass signal be sampled below $2f_H$ | An extension of the theorem; requires the band to fall within a single Nyquist zone (Vaughan et al., 1991, IEEE Trans Signal Process) |
 | Compressed sensing | Can a signal be reconstructed from far fewer measurements than the theorem requires | Relies on additional priors such as sparsity and does not overturn the sampling theorem under the band-limited premise (Candès & Wakin, 2008, IEEE Signal Process Mag) |
-| Spatial aliasing | What happens when there are too few electrodes | The same kind of problem in the spatial dimension with a different mechanism; see the node “[[TBF-BCI/EN/Knowledge Nodes/Scientific and Technological Questions/Observability and Decodability/How Spatial Aliasing of Neural Signals Limits Observability\|How Spatial Aliasing of Neural Signals Limits Observability]]” |
+| Spatial aliasing | What happens when there are too few electrodes | The same kind of problem in the spatial dimension with a different mechanism; see the node “How Spatial Aliasing of Neural Signals Limits Observability” |
 
 ## Core principles and key properties
 
@@ -230,9 +225,9 @@ These studies share a common feature: the mechanism and consequences of aliasing
 
 The following topics are directly related to this page but currently have only empty templates or have not yet been developed in the knowledge base, so they are listed as pending: quantization and ADC resolution, implementation of resampling and decimation, event markers and stimulus synchronization, steady-state visual evoked potentials (SSVEP), P300 potentials, scalp electroencephalography (EEG signals), and signal-quality checks and bad-channel detection.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Nyquist, 1928, Trans AIEE) | Nyquist H. Certain topics in telegraph transmission theory. | Trans AIEE. 1928;47(2):617-644. | https://doi.org/10.1109/T-AIEE.1928.5055024 | Original theoretical paper | Crossref metadata verified. Support: historical source of the relationship between bandwidth and transmission rate. Limitation: not the complete modern sampling theorem; used here only for historical positioning. |
 | (Shannon, 1949, Proc IRE) | Shannon CE. Communication in the presence of noise. | Proc IRE. 1949;37(1):10-21. | https://doi.org/10.1109/JRPROC.1949.232969 | Original theoretical paper | Crossref metadata verified. Support: sampling and reconstruction of band-limited signals; $2W$ sample rate. Limitation: idealized premises; does not discuss real filters or finite samples. |

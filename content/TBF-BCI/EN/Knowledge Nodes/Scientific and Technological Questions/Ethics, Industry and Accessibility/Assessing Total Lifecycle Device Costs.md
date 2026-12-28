@@ -1,11 +1,8 @@
 ---
 publish: true
-type: question
-title: "How Should Total Lifecycle Device Costs Be Evaluated?"
-description: "Organizes the cost components, economic evaluation methods, real resource use, and uncertainty of clinical brain–computer interfaces from assessment and acquisition through implantation or configuration, maintenance, upgrades, replacement, and exit, distinguishing price, payment, total cost, and cost-effectiveness."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: How Should Total Lifecycle Device Costs Be Evaluated?
+description: Organizes the cost components, economic evaluation methods, real resource use, and uncertainty of clinical brain–computer interfaces from assessment and acquisition through implantation or configuration, maintenance, upgrades, replacement, and exit, distinguishing price, payment, total cost, and cost-effectiveness.
+created: 2026-12-19T06:26:15.722Z
 ---
 
 # How Should Total Lifecycle Device Costs Be Evaluated?
@@ -118,7 +115,7 @@ This process supports considering resources consumed by screening and by those w
 
 ### 3. Long-term implanted case: time changes in functional benefit and exit
 
-Vansteensel et al. (2024) reported long-term home BCI use in one ALS patient. As eye-control gradually failed, the BCI became an important communication method; for more than three years it was the only communication technology used and the means of actively calling caregivers. [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability|Reliability]] declined about six years after implantation, and use finally stopped 7.5 years after implantation.
+Vansteensel et al. (2024) reported long-term home BCI use in one ALS patient. As eye-control gradually failed, the BCI became an important communication method; for more than three years it was the only communication technology used and the means of actively calling caregivers. Reliability declined about six years after implantation, and use finally stopped 7.5 years after implantation.
 
 (Vansteensel et al., 2024, NEJM)
 
@@ -217,9 +214,9 @@ Basis: CMS, 2024, HCPCS B1; NICE, PMG36, Economic Evaluation; Husereau et al., 2
 - Which quality-of-life instruments adequately capture the value of communication and activity gained through BCI by people with severe motor impairment?
 - How do different payment systems and service capacities change cost-effectiveness and budget impact?
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (FDA, 2021, DEN200046) | FDA. Neurolutions IpsiHand Upper Extremity Rehabilitation System, De Novo classification order | 2021-04-23, DEN200046 | https://www.accessdata.fda.gov/cdrh\_docs/pdf20/DEN200046.pdf | Official regulatory decision | Main text and page image on page 1; specific device and indication |
 | (CMS, 2024, HCPCS B1) | Centers for Medicare & Medicaid Services. HCPCS Level II Final Coding, Benefit Category and Payment Determinations, First Biannual 2024 | First biannual 2024 non-drug and non-biological item and service coding decisions, IpsiHand HCP230701PDW27, pages 87–88 | https://www.cms.gov/files/document/2024-hcpcs-application-summary-biannual-1-2024-non-drug-and-non-biological-items-and-services.pdf | Official payment decision | Main text and page images on pages 87–88; historical pricing, not an individual coverage commitment |

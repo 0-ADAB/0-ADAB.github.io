@@ -1,17 +1,14 @@
 ---
 publish: true
-type: concept
+aliases:
+  - Arousal and vigilance
+  - Arousal
+  - Vigilance
+  - Alertness
+  - Arousal level
 title: Arousal and Vigilance
 description: Overall activation along the sleep–wake axis and the capacity to maintain response readiness to potential stimuli and sustained monitoring, covering terminology conventions, neuromodulation, sleep homeostasis and circadian rhythms, vigilance decrement, and passive BCI.
-aliases:
-- Arousal and vigilance
-- Arousal
-- Vigilance
-- Alertness
-- Arousal level
-- Alertness
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-18T17:56:58.809Z
 ---
 
 # Arousal and Vigilance
@@ -31,7 +28,7 @@ The Chinese term "警觉" may correspond to alertness, alerting, or vigilance; "
 | Term | Main meaning in this node | Interpretive boundary |
 | --- | --- | --- |
 | Wakefulness | The overall behavioral/physiological state distinguished from sleep | Wakefulness does not guarantee good attention or cognitive performance. |
-| [[TBF-BS/EN/02_Research Objects and Scales/Whole-Brain States and Physiological Processes/Arousal\|Arousal]] (arousal level) | The state dimension of overall activation and response readiness | May also specifically refer to a transient rise event elicited by a stimulus. |
+| Arousal (arousal level) | The state dimension of overall activation and response readiness | May also specifically refer to a transient rise event elicited by a stimulus. |
 | Alertness (immediate alertness) | Readiness to respond quickly and effectively to stimuli at the present moment | Baseline and short-term changes can be discussed; long-term maintenance is not necessarily included. |
 | Alerting | Changes in readiness induced by warning signals and the like | One of the functions within the attention-network framework. |
 | Vigilance (sustained vigilance) | The capacity to maintain perception of potential events or monitoring over time | Some literature uses it approximately interchangeably with sustained attention or tonic alertness. |
@@ -60,7 +57,7 @@ A change at one level does not guarantee that other levels change in the same di
 
 ### Neural Systems of Sleep–Wake Regulation
 
-[[TBF-BS/EN/02_Research Objects and Scales/Whole-Brain States and Physiological Processes/Arousal|Arousal]] state is regulated by multiple interconnected neural and neurotransmitter systems and cannot be attributed to a single "arousal center". (Oken et al., 2006, Clin. Neurophysiol.) discusses the physiological basis of vigilance from a multisystem perspective. (Saper et al., 2010, Neuron) discusses wake-promoting and sleep-promoting circuits, state transitions, and drivers such as homeostasis and circadian rhythms.
+Arousal state is regulated by multiple interconnected neural and neurotransmitter systems and cannot be attributed to a single "arousal center". (Oken et al., 2006, Clin. Neurophysiol.) discusses the physiological basis of vigilance from a multisystem perspective. (Saper et al., 2010, Neuron) discusses wake-promoting and sleep-promoting circuits, state transitions, and drivers such as homeostasis and circadian rhythms.
 
 | System or mechanism | Role in this concept | Interpretive boundary |
 | --- | --- | --- |
@@ -219,7 +216,7 @@ The study also suggests that ocular signals can provide information different fr
 
 ## Applicability Limits and Uncertainties
 
-- [[TBF-BS/EN/02_Research Objects and Scales/Whole-Brain States and Physiological Processes/Arousal|Arousal]], vigilance, alerting, sustained attention, and fatigue differ in their usage across the literature; the actual observations and targets must be specified first.
+- Arousal, vigilance, alerting, sustained attention, and fatigue differ in their usage across the literature; the actual observations and targets must be specified first.
 - A single physiological signal cannot uniquely identify vigilance, subjective sleepiness, consciousness, or task capacity without considering other conditions.
 - Eye movements, EMG, illumination, posture, medication, and sensory and motor capacity can all influence the indices; the actual task and acquisition conditions should be retained.
 - Physiological state, behavioral performance, and subjective experience can dissociate. Absence of a behavioral response alone cannot prove absence of arousal or unconsciousness.
@@ -231,9 +228,9 @@ The study also suggests that ocular signals can provide information different fr
 
 Attention and selective attention: objects of attention and executive control; prediction error and error monitoring: task failure and neural evaluation; time-domain and frequency-domain representation: EEG and ERP measurement; covariate shift and concept drift: transfer of state models. Formal independent node paths for sleep staging, PVT, passive BCI, and consciousness assessment remain to be verified.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | Oken et al., 2006, Clin. Neurophysiol. | Oken BS, Salinsky MC, Elsas SM. Vigilance, alertness, or sustained attention: physiological basis and measurement | 117(9):1885–1901 | https://doi.org/10.1016/j.clinph.2006.01.017 | Review; abstract and PMC search snippets verified | Terminological differences, multisystem mechanisms, and EEG, eye-movement, autonomic, and behavioral measures. |
 | van Schie et al., 2021, Sleep Med. | van Schie MKM, Lammers GJ, Fronczek R, Middelkoop HAM, van Dijk JG. Vigilance: discussion of related concepts and proposal for a definition | 83:175–181 | https://doi.org/10.1016/j.sleep.2021.04.038 | Conceptual review; abstract verified | A terminological definition proposal in the sleep-medicine context, not a unified field standard. |

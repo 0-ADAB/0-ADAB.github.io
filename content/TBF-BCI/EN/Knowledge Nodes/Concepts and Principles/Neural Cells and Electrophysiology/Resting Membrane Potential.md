@@ -1,11 +1,8 @@
 ---
 publish: true
-type: concept
-title: "Resting Membrane Potential"
-description: "The voltage difference across the membrane when a cell is not firing an action potential; jointly determined by ionic concentration gradients and the resting membrane's predominant permeability to K⁺, it is the baseline for neuronal excitability and firing threshold (PhysiologyWeb lecture notes, 2014)."
-aliases: []
-review_status: needs_review
-agent: hy4flash-free
+title: Resting Membrane Potential
+description: The voltage difference across the membrane when a cell is not firing an action potential; jointly determined by ionic concentration gradients and the resting membrane's predominant permeability to K⁺, it is the baseline for neuronal excitability and firing threshold (PhysiologyWeb lecture notes, 2014).
+created: 2026-12-18T17:52:47.233Z
 ---
 
 # Resting Membrane Potential
@@ -54,7 +51,7 @@ Intracellular recording with glass microelectrodes and whole-cell patch-clamp re
 
 ### Postsynaptic Potentials and Astrocytic K⁺ Homeostasis
 
-Excitatory postsynaptic potentials shift membrane potential in the depolarizing direction, and inhibitory postsynaptic potentials move it away from threshold; both are transient shifts from the resting baseline. In the tDCS schematic, after the anode shifts the resting potential, the same EPSP changes from "not reaching threshold" to "crossing threshold" (Antal & Herrmann, 2016, Neural Plast). Neural activity releases K⁺ into the extracellular space of the central nervous system; if K⁺ accumulates, it depolarizes neurons and impairs firing. [[TBF-BS/EN/02_Research Objects and Scales/Cell Types/Astrocytes|Astrocytes]] participate in clearance through high K⁺ permeability (Kir4.1, inwardly rectifying K⁺ channel 4.1) (Larsen & MacAulay, 2014, Channels (Austin)). The mechanism is spatial buffering: a local rise in \[K⁺]ₒ drives K⁺ through Kir4.1 into astrocytes, followed by electrotonic diffusion through the syncytium formed by Cx30/Cx43 gap junctions, and efflux at distant endfeet—an "in-and-out" process; BaCl₂ can inhibit this spatial-buffering current, supporting the molecular identity of Kir4.1 (Larsen & MacAulay, 2014, Channels (Austin)). The process occurs mainly during rather than after neural activity; when high-frequency stimulation raises \[K⁺]ₒ over a large area and adjacent low-\[K⁺]ₒ regions are lacking, spatial buffering cannot occur, and its temporal and quantitative contributions are difficult to establish experimentally (Larsen & MacAulay, 2014, Channels (Austin)).
+Excitatory postsynaptic potentials shift membrane potential in the depolarizing direction, and inhibitory postsynaptic potentials move it away from threshold; both are transient shifts from the resting baseline. In the tDCS schematic, after the anode shifts the resting potential, the same EPSP changes from "not reaching threshold" to "crossing threshold" (Antal & Herrmann, 2016, Neural Plast). Neural activity releases K⁺ into the extracellular space of the central nervous system; if K⁺ accumulates, it depolarizes neurons and impairs firing. Astrocytes participate in clearance through high K⁺ permeability (Kir4.1, inwardly rectifying K⁺ channel 4.1) (Larsen & MacAulay, 2014, Channels (Austin)). The mechanism is spatial buffering: a local rise in \[K⁺]ₒ drives K⁺ through Kir4.1 into astrocytes, followed by electrotonic diffusion through the syncytium formed by Cx30/Cx43 gap junctions, and efflux at distant endfeet—an "in-and-out" process; BaCl₂ can inhibit this spatial-buffering current, supporting the molecular identity of Kir4.1 (Larsen & MacAulay, 2014, Channels (Austin)). The process occurs mainly during rather than after neural activity; when high-frequency stimulation raises \[K⁺]ₒ over a large area and adjacent low-\[K⁺]ₒ regions are lacking, spatial buffering cannot occur, and its temporal and quantitative contributions are difficult to establish experimentally (Larsen & MacAulay, 2014, Channels (Austin)).
 
 ## Relationship to Brain–Computer Interfaces
 
@@ -91,7 +88,7 @@ The resting membrane potential belongs within the scope of BCI knowledge because
 - [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Scalp EEG Recording Technology (EEG)|Scalp EEG Recording Technology (EEG)]]
 - [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Magnetoencephalography Recording (MEG)|Magnetoencephalography Recording (MEG)]]
 
-## 关键文献与资料
+## References
 
 | Section | In-text citation | Authors/Institutions, Year, and Title | Journal/Publication Information | DOI/Stable Link | Source Type | Main Support and Limitations |
 | --- | --- | --- | --- | --- | --- | --- |

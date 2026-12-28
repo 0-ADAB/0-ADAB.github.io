@@ -1,18 +1,13 @@
 ---
 publish: true
-type: concept
-title: "Cognitive Liberty and Mental Autonomy"
-description: "Cognitive liberty refers to the individual's right to self-determination over their own mental processes, including the freedom to use neurotechnology to alter one's own mind and the protection against coercion and non-consensual intervention; mental integrity refers to freedom from unauthorized intrusion into the mind that causes physical or mental harm; mental autonomy refers to self-direction in decision-making and action and the attribution of behavioral outcomes. Together, the three constitute an ethical framework for the 'write' side of BCIs beyond 'reading': China's Ethical Guidelines for Brain-Computer Interface Research require respect for participants' autonomous decision-making rights, safeguard mental and conscious integrity, and prohibit enhancement-oriented research that clearly interferes with or obscures human autonomy and self-awareness."
 aliases:
   - cognitive liberty
   - mental integrity
   - mental autonomy
-  - cognitive liberty
-  - mental integrity
-  - mental autonomy
   - mental self-determination
-review_status: needs_review
-agent: DeepSeek-V4.1-Flash
+title: Cognitive Liberty and Mental Autonomy
+description: "Cognitive liberty refers to the individual's right to self-determination over their own mental processes, including the freedom to use neurotechnology to alter one's own mind and the protection against coercion and non-consensual intervention; mental integrity refers to freedom from unauthorized intrusion into the mind that causes physical or mental harm; mental autonomy refers to self-direction in decision-making and action and the attribution of behavioral outcomes. Together, the three constitute an ethical framework for the 'write' side of BCIs beyond 'reading': China's Ethical Guidelines for Brain-Computer Interface Research require respect for participants' autonomous decision-making rights, safeguard mental and conscious integrity, and prohibit enhancement-oriented research that clearly interferes with or obscures human autonomy and self-awareness."
+created: 2026-12-18T17:28:06.667Z
 ---
 
 # Cognitive Liberty and Mental Autonomy
@@ -125,7 +120,7 @@ Informed consent, withdrawal at any time, and re-consent are procedural safeguar
 | \[S3] | Sententia W, 2004, "Neuroethical considerations: cognitive liberty and converging technologies for improving human cognition" | Ann N Y Acad Sci, 2004;1013:221-228 | 10.1196/annals.1305.014 | Peer-reviewed/collection | Supports the thesis that "control over one's own consciousness and thought processes is a precondition for other freedoms"; an argumentative article |
 | \[S4] | Caspar EA, De Beir A, Lauwers G, Cleeremans A, Vanderborght B, 2021, "How using brain-machine interfaces influences the human sense of agency" | PLoS One, 2021;16:e0245191 | 10.1371/journal.pone.0245191 | Peer-reviewed/empirical | Supports control quality modulating the sense of control and ownership of the robotic hand; healthy participants, short-term motor-imagery paradigm |
 | \[S5] | Appleby BS, Duggan PS, Regenberg A, Rabins PV, 2007, "Psychiatric and neuropsychiatric adverse events associated with deep brain stimulation: a meta-analysis of ten years' experience" | Mov Disord, 2007;22:1722-1728 | 10.1002/mds.21551 | Peer-reviewed/meta-analysis | Supports DBS-associated depression at 2–4% and mania at 0.9–1.7%; literature covers 1996–2005, non-closed-loop devices |
-| \[S6] | Zhao Y, Lin Y, 2026, "Constructing [[TBF-BS/EN/05_Applications and Translation/Law and Policy/Neurorights\|Neurorights]] in the Era of Clinical Brain-Computer Interfaces: China's Emerging Governance Pathway" | J Bioeth Inq, 2026 (online) | 10.1007/s11673-026-10645-6 | Peer-reviewed/analytical | Supports the judgment of China's pathway of "interpretive expansion of personality rights + ethical guidelines + local legislative experimentation"; authors' view, not statutory text |
+| \[S6] | Zhao Y, Lin Y, 2026, "Constructing Neurorights in the Era of Clinical Brain-Computer Interfaces: China's Emerging Governance Pathway" | J Bioeth Inq, 2026 (online) | 10.1007/s11673-026-10645-6 | Peer-reviewed/analytical | Supports the judgment of China's pathway of "interpretive expansion of personality rights + ethical guidelines + local legislative experimentation"; authors' view, not statutory text |
 | \[S7] | Fridmanska VI, Hretsa SM, Shandra BB, Shchoka SV, 2026, "The right to cognitive liberty in the context of neurotechnology development" | Wiad Lek, 2026 | 10.36740/wlek/242241 | Peer-reviewed/legal analysis | Supports the position that "cognitive liberty should be interpreted as an extension of freedom of thought" and comparative-law discussion; the view of a single author group |
 
 ## Limitations and Uncertainties
@@ -146,14 +141,14 @@ Informed consent, withdrawal at any time, and re-consent are procedural safeguar
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Equity and Accessibility in Neurotechnology|Equity and Accessibility in Neurotechnology]]——how disparities in access to enhancement technologies affect autonomy
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Basic Concepts of Clinical Trials and Post-Market Surveillance|Basic Concepts of Clinical Trials and Post-Market Surveillance]]——the right to withdraw during trials and post-market monitoring of autonomy
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 |---|---|---|---|---|---|
 | \[S1] | AI Ethics Subcommittee of the National Science and Technology Ethics Committee, 2023, "Ethical Guidelines for Brain-Computer Interface Research" | Released by the Ministry of Science and Technology on 2024-02-02; full text reproduced by Shanghai Jiao Tong University IRB | https://irb.sjtu.edu.cn/info/1232/1941.htm | National ethical guidelines (advisory) | Supports requirements on autonomous decision-making rights, mental and conscious integrity, and restrictions on enhancement; not mandatory regulation |
 | \[S2] | Ienca M, Andorno R, 2017, "Towards new human rights in the age of neuroscience and neurotechnology" | Life Sci Soc Policy, 2017;13:5 | 10.1186/s40504-017-0050-1 | Peer-reviewed/theoretical | Source of the definitions of the four neurorights; normative claims |
 | \[S3] | Sententia W, 2004, "Neuroethical considerations: cognitive liberty and converging technologies" | Ann N Y Acad Sci, 2004;1013:221-228 | 10.1196/annals.1305.014 | Peer-reviewed/collection | An early systematic discussion of cognitive liberty; an argumentative article |
 | \[S4] | Caspar EA et al., 2021, "How using brain-machine interfaces influences the human sense of agency" | PLoS One, 2021;16:e0245191 | 10.1371/journal.pone.0245191 | Peer-reviewed/empirical | Experimental evidence on the sense of control and sense of ownership; healthy participants in a short-term paradigm |
 | \[S5] | Appleby BS et al., 2007, "Psychiatric and neuropsychiatric adverse events associated with deep brain stimulation" | Mov Disord, 2007;22:1722-1728 | 10.1002/mds.21551 | Peer-reviewed/meta-analysis | Incidence of psychiatric symptoms in DBS; relatively early literature |
-| \[S6] | Zhao Y, Lin Y, 2026, "Constructing [[TBF-BS/EN/05_Applications and Translation/Law and Policy/Neurorights\|Neurorights]] in the Era of Clinical Brain-Computer Interfaces" | J Bioeth Inq, 2026 (online) | 10.1007/s11673-026-10645-6 | Peer-reviewed/analytical | A third-party analysis of China's governance pathway; authors' view |
+| \[S6] | Zhao Y, Lin Y, 2026, "Constructing Neurorights in the Era of Clinical Brain-Computer Interfaces" | J Bioeth Inq, 2026 (online) | 10.1007/s11673-026-10645-6 | Peer-reviewed/analytical | A third-party analysis of China's governance pathway; authors' view |
 | \[S7] | Fridmanska VI et al., 2026, "The right to cognitive liberty in the context of neurotechnology development" | Wiad Lek, 2026 | 10.36740/wlek/242241 | Peer-reviewed/legal analysis | The debate on the rights positioning of cognitive liberty; the view of a single author group |

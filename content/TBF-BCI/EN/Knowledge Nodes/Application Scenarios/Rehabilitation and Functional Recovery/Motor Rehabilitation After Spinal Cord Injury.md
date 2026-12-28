@@ -1,11 +1,8 @@
 ---
 publish: true
-type: application
-title: "Motor Rehabilitation After Spinal Cord Injury"
-description: "Organizing the clinical need, closed-loop training mechanisms, brain–spine interfaces, and representative human evidence for brain–computer interface support of upper- and lower-limb motor rehabilitation after spinal cord injury, distinguishing device-assisted and sustained functional improvement from controlled rehabilitation efficacy."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: Motor Rehabilitation After Spinal Cord Injury
+description: Organizing the clinical need, closed-loop training mechanisms, brain–spine interfaces, and representative human evidence for brain–computer interface support of upper- and lower-limb motor rehabilitation after spinal cord injury, distinguishing device-assisted and sustained functional improvement from controlled rehabilitation efficacy.
+created: 2026-12-19T06:26:15.536Z
 ---
 
 # Motor Rehabilitation After Spinal Cord Injury
@@ -68,9 +65,9 @@ Rehabilitation goals should not be uniformly limited to restoring walking. Upper
 
 SCI may prevent cortical motor commands from effectively reaching the corresponding spinal motor networks, yet movement-related brain activity may still be recorded. Human brain–spine interface studies use cortical electroencephalographic activity during attempted lower-limb movement to drive spinal stimulation below the injury level, producing intention-related limb movement (Lorach et al., 2023, Nature; Jiang et al., 2026, Med).
 
-[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Imagery|Motor Imagery]] (MI) refers to the mental simulation of a movement without requiring actual execution; [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Attempted Movement|Attempted Movement]] requires the user to try to execute the action even when actual movement is limited. The experimental instructions and actual residual movement should be recorded separately for each, and detected brain activity cannot be directly interpreted as normal muscle control ability.
+Motor Imagery (MI) refers to the mental simulation of a movement without requiring actual execution; Attempted Movement requires the user to try to execute the action even when actual movement is limited. The experimental instructions and actual residual movement should be recorded separately for each, and detected brain activity cannot be directly interpreted as normal muscle control ability.
 
-Noninvasive studies typically use scalp [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography|Electroencephalography]] (EEG) and its movement-related features to identify task states. Implanted studies can use Electrocorticography (ECoG) or intracortical recordings to obtain movement-related information. Different recording methods yield different features, spatial scales, and clinical risks (Nicolelis et al., 2022, Sci Rep; Lorach et al., 2023, Nature; Chandrasekaran et al., 2026, Nat Med).
+Noninvasive studies typically use scalp Electroencephalography (EEG) and its movement-related features to identify task states. Implanted studies can use Electrocorticography (ECoG) or intracortical recordings to obtain movement-related information. Different recording methods yield different features, spatial scales, and clinical risks (Nicolelis et al., 2022, Sci Rep; Lorach et al., 2023, Nature; Chandrasekaran et al., 2026, Nat Med).
 
 ### Active Movement Training and Activity-Dependent Plasticity
 
@@ -95,7 +92,7 @@ Detecting EEG desynchronization or functional network index changes during train
 | Functional Electrical Stimulation (FES) | Peripheral neuromuscular system | Produces functionally meaningful contractions in target muscle groups, assisting reaching, grasping, and other movements |
 | Functional Electrical Stimulation Therapy (FEST) | Combines electrical stimulation with repeated active movement training | Aims at improved voluntary function after training, not only immediate movement assistance |
 | Epidural Electrical Stimulation (EES) | Spinal cord-related neural structures | Modulates spinal motor networks to support standing, walking, and intention-related movement |
-| Transcutaneous [[TBF-BS/EN/05_Applications and Translation/Treatment and Neuromodulation/Spinal Cord Stimulation\|Spinal Cord Stimulation]] (tSCS) | Spinal cord-related neural structures stimulated through the skin | Can be part of a neuromodulation combination; specific effects depend on study configuration |
+| Transcutaneous Spinal Cord Stimulation (tSCS) | Spinal cord-related neural structures stimulated through the skin | Can be part of a neuromodulation combination; specific effects depend on study configuration |
 
 Upper-limb BCI-FEST and Brain–Spine Interfaces (BSI) are different implementation routes. The former can trigger peripheral electrical stimulation from brain activity; the latter can modulate spinal stimulation from cortical activity to make use of neural networks below the injury level (Jovanovic et al., 2021, Spinal Cord Ser Cases; Lorach et al., 2023, Nature).
 
@@ -312,9 +309,9 @@ Studies should ensure participants understand the difference between device assi
 
 Rehabilitation research should not evaluate user benefit solely by whether the person can walk, but also in light of their own needs, living environment, upper-limb function, and autonomy. For users who already have reliable wheelchairs or other assistive means, a new BCI approach should be evaluated on actual function and risk burden together, rather than presupposing a necessarily higher life value.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Rupp et al., 2021, Top Spinal Cord Inj Rehabil) | Ruediger Rupp et al. (2021). International Standards for Neurological Classification of Spinal Cord Injury: Revised 2019. | Topics in Spinal Cord Injury Rehabilitation, formally published 2019 revision | [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/) | International clinical classification standard | Verified relevant original content and version information; supports interpretation of historical study grading, not a full description of the new-version classification. |
 | (ASIA, 2026, ISNCSCI Resources) | American Spinal Injury Association (2026). ISNCSCI Resources / New 2026 ISNCSCI. | ASIA official resources page; ninth edition | [Resources page](https://asia-spinalinjury.org/isncsci-resources/)；[New-edition publication DOI](https://doi.org/10.46292/sci26-00067) | Standards organization official material | Verified ninth-edition release and publication record, 2026-12-07; new-version full text not reviewed item by item. |

@@ -1,17 +1,15 @@
 ---
 publish: true
-type: method
+aliases:
+  - Fault detection and isolation
+  - Fault-tolerant control
+  - Graceful degradation
+  - FDI
+  - FTC
+  - Fault diagnosis and fault-tolerant control
 title: Fault Detection and Degraded-Mode Control
 description: Through fault analysis, online quality monitoring, independent diagnosis, and constrained state transitions, maintain verified safety functions or enter a use-relevant degraded state when a brain-computer interface is abnormal, and evaluate fault coverage and recovery capability.
-aliases:
-- Fault detection and isolation
-- Fault-tolerant control
-- Graceful degradation
-- FDI
-- FTC
-- Fault diagnosis and fault-tolerant control
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-18T18:21:54.032Z
 ---
 
 # Fault Detection and Degraded-Mode Control
@@ -53,7 +51,7 @@ The following engineering working definitions are used, without presenting them 
 
 For example, a clock reset in the acquisition driver is a fault, a feature window containing discontinuous samples is an error, and an erroneous control output is a functional failure; if the device connected has mechanical or therapeutic effects, a hazardous situation may further result. Not every error causes harm, and not all risks come from hardware faults. Design errors, misuse, mislabeling, model drift, and hazards under normal conditions of use likewise require risk evaluation (ISO, 14971:2019).
 
-[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability|Reliability]], availability, and safety are also distinct: reliability concerns the continued performance of a function over a specified period, availability concerns whether the system is usable when needed, and safety concerns unacceptable risk. A system that frequently drops out may reduce some erroneous outputs but is unavailable; a system that always produces output may appear highly available yet be unsafe. A single "online rate" cannot replace all risk-control evidence.
+Reliability, availability, and safety are also distinct: reliability concerns the continued performance of a function over a specified period, availability concerns whether the system is usable when needed, and safety concerns unacceptable risk. A system that frequently drops out may reduce some erroneous outputs but is unavailable; a system that always produces output may appear highly available yet be unsafe. A single "online rate" cannot replace all risk-control evidence.
 
 ### 2. Fault classification and observability
 
@@ -250,7 +248,7 @@ Availability can be expressed as the fraction of time during which specific func
 
 Changes in neural signals are a common problem in BCIs, and reliable models can reduce the recalibration burden, but improving robustness alone is insufficient to solve fault diagnosis. For active asynchronous BCIs, false triggering at rest should be evaluated in particular; for motor-assistance systems, commands, actual movements, and feedback must be verified; for stimulation closed loops, the real output and the safety behavior of abnormal states must be independently verified.
 
-Fault detection and degraded-mode control divide the work with "[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Closed-Loop Online Debugging|Closed-Loop Online Debugging]]": the latter focuses on locating and reproducing system problems, while this node focuses on designing risk-related abnormal responses during operation and controlled recovery. Together with "Software Version and Model Traceability" it enables tracing from an erroneous output back to the data, model, device, and change.
+Fault detection and degraded-mode control divide the work with "Closed-Loop Online Debugging": the latter focuses on locating and reproducing system problems, while this node focuses on designing risk-related abnormal responses during operation and controlled recovery. Together with "Software Version and Model Traceability" it enables tracing from an erroneous output back to the data, model, device, and change.
 
 ## Representative studies and reproducibility information
 
@@ -289,9 +287,9 @@ To be supplemented: the risk matrix for the actual target devices, independent f
 
 Closed-loop online debugging; electrical stimulation safety testing; electromagnetic compatibility and electrical safety testing; stimulation and recording timing coordination; software version and model traceability; latency measurement and clock synchronization verification. The archive paths and bidirectional link targets have not been checked.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Isermann, 2005, Annu Rev Control) | Isermann R. Model-based fault-detection and diagnosis – status and applications | 29, 2005 | <https://www.sciencedirect.com/science/article/pii/S1367578805000052> | Control engineering review | Abstract and retrieved full text; model-based diagnosis and residual concepts, not BCI clinical evidence |
 | (Zhang & Jiang, 2008, Annu Rev Control) | Zhang Y, Jiang J. Bibliographical review on reconfigurable fault-tolerant control systems | 32:229–252 | <https://doi.org/10.1016/j.arcontrol.2008.03.008> | Control engineering review | Publisher-retrieved abstract; active reconfiguration and fault tolerance |

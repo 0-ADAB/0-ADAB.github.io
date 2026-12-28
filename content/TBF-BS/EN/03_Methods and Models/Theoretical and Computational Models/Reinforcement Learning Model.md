@@ -1,20 +1,15 @@
 ---
 publish: true
-type: method
-title: "Reinforcement Learning Model"
-axis: Methods and Models
-category: "Theoretical and Computational Models"
-core: false
-description: "A computational modeling framework that formalizes experience-driven value updating and sequential decision making in terms of states, actions, rewards, and prediction errors, and tests candidate mechanisms through behavioral fitting, simulation, and neural data."
 aliases:
   - RL model
   - Reinforcement learning modeling
   - reinforcement learning models
+title: Reinforcement Learning Model
+description: A computational modeling framework that formalizes experience-driven value updating and sequential decision making in terms of states, actions, rewards, and prediction errors, and tests candidate mechanisms through behavioral fitting, simulation, and neural data.
+created: 2026-11-29T03:46:35.928Z
 tags:
   - Type/Method
   - Layer/Observation
-review_status: needs_review
-agent: "GPT-6"
 ---
 
 # Reinforcement Learning Model
@@ -176,11 +171,11 @@ Recent human imaging and network-modeling studies suggest that thalamic–prefro
 
 ## Related Nodes
 
-## 关键文献与资料
+## References
 
 > **Citation convention:** The main text consistently uses `(author, year, journal abbreviation)`; for two authors, both surnames are retained, and for multiple authors `et al.` is used; books/chapters use the publication type in place of a journal. The table below is sorted by publication year, taking into account theoretical foundations, neuroscience validation, methodological limitations, and recent evidence. **Source type** distinguishes theory/review, original observation, experimental intervention, and methods guides; each entry notes its support boundary. Verification is based mainly on publishers, society journals, PubMed, or original author institutional entries.
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors, year, and paper/book title | Journal, volume/pages or publisher | DOI/permanent link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | `(Rescorla & Wagner, 1972, Book chapter)` | Rescorla, R. A. & Wagner, A. R. (1972). _A theory of Pavlovian conditioning: Variations in the effectiveness of reinforcement and nonreinforcement._ | In _Classical Conditioning II: Current Theory and Research_, pp. 64–99; Appleton-Century-Crofts | [Original entry](https://wagner.yale.edu/publications) | Classic theoretical chapter | Associative strength updates by prediction error; not a general action-planning algorithm. |
 | `(Sutton, 1988, Mach Learn)` | Sutton, R. S. (1988). _Learning to predict by the methods of temporal differences._ | Machine Learning **3**, 9–44 | [Original entry](https://doi.org/10.1007/BF00115009) | Original method / mathematical study | Proposed TD learning and analyzed properties under specific conditions; not an experimental proof of brain mechanisms. |
@@ -199,7 +194,7 @@ Recent human imaging and network-modeling studies suggest that thalamic–prefro
 | `(Matsumoto & Hikosaka, 2009, Nature)` | Matsumoto, M. & Hikosaka, O. (2009). _Two types of dopamine neuron distinctly convey positive and negative motivational signals._ | Nature **459**, 837–841 | [Original entry](https://doi.org/10.1038/nature08028) | Original primate electrophysiology study | Revealed heterogeneity of dopamine signals; cannot be merged into one homogeneous RPE. |
 | `(Gläscher et al., 2010, Neuron)` | Gläscher, J., Daw, N., Dayan, P. & O'Doherty, J. P. (2010). _States versus rewards: Dissociable neural prediction error signals underlying model-based and model-free reinforcement learning._ | Neuron **66**(4), 585–595 | [Original entry](https://doi.org/10.1016/j.neuron.2010.04.016) | Human fMRI / computational model | State prediction errors and reward-error-related signals can be dissociated; still correlational. |
 | `(Daw et al., 2011, Neuron)` | Daw, N. D., Gershman, S. J., Seymour, B., Dayan, P. & Dolan, R. J. (2011). _Model-based influences on humans’ choices and striatal prediction errors._ | Neuron **69**(6), 1204–1215 | [Original entry](https://doi.org/10.1016/j.neuron.2011.02.027) | Original human behavior/fMRI study | MB/MF interactions affect behavior and striatal signals; does not prove neural independence of the two. |
-| `(Jocham et al., 2011, J Neurosci)` | Jocham, G., Klein, T. A. & Ullsperger, M. (2011). _[[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/Dopamine\|Dopamine]]-mediated reinforcement learning signals in the striatum and ventromedial prefrontal cortex underlie value-based choices._ | Journal of Neuroscience **31**(5), 1606–1613 | [Original entry](https://doi.org/10.1523/JNEUROSCI.3904-10.2011) | Original human pharmacology/fMRI study | Linked dopamine manipulation to value-related measures; drug actions do not isolate single-target algorithms. |
+| `(Jocham et al., 2011, J Neurosci)` | Jocham, G., Klein, T. A. & Ullsperger, M. (2011). _Dopamine-mediated reinforcement learning signals in the striatum and ventromedial prefrontal cortex underlie value-based choices._ | Journal of Neuroscience **31**(5), 1606–1613 | [Original entry](https://doi.org/10.1523/JNEUROSCI.3904-10.2011) | Original human pharmacology/fMRI study | Linked dopamine manipulation to value-related measures; drug actions do not isolate single-target algorithms. |
 | `(Collins & Frank, 2012, Eur J Neurosci)` | Collins, A. G. E. & Frank, M. J. (2012). _How much of reinforcement learning is working memory, not reinforcement learning? A behavioral, computational, and neurogenetic analysis._ | European Journal of Neuroscience **35**(7), 1024–1035 | [Original entry](https://doi.org/10.1111/j.1460-9568.2011.07980.x) | Human behavior / model comparison | Working memory can confound RL parameters; task-specific dissociation does not guarantee cross-paradigm stability. |
 | `(Steinberg et al., 2013, Nat Neurosci)` | Steinberg, E. E. et al. (2013). _A causal link between prediction errors, dopamine neurons and learning._ | Nature Neuroscience **16**, 966–973 | [Original entry](https://doi.org/10.1038/nn.3413) | Animal optogenetic intervention | Supported the teaching role of RPE in specific associative learning tasks; does not generalize to all dopamine functions. |
 | `(Wilson et al., 2014, J Exp Psychol Gen)` | Wilson, R. C., Geana, A., White, J. M., Ludvig, E. A. & Cohen, J. D. (2014). _Humans use directed and random exploration to solve the explore-exploit dilemma._ | Journal of Experimental Psychology: General **143**(6), 2074–2081 | [Original entry](https://doi.org/10.1037/a0038199) | Human behavior / computational model | Task evidence distinguishing directed and random exploration; depends on task information manipulation. |
@@ -213,7 +208,7 @@ Recent human imaging and network-modeling studies suggest that thalamic–prefro
 | `(Wilson & Collins, 2019, eLife)` | Wilson, R. C. & Collins, A. G. E. (2019). _Ten simple rules for the computational modeling of behavioral data._ | eLife **8**, e49547 | [Original entry](https://doi.org/10.7554/eLife.49547) | Methods guide / review | Recommendations on experiments, simulation, parameter and model recovery, and model validation; not an independent replication report of empirical studies. |
 | `(Dabney et al., 2020, Nature)` | Dabney, W., Kurth-Nelson, Z., Uchida, N. et al. (2020). _A distributional code for value in dopamine-based reinforcement learning._ | Nature **577**, 671–675 | [Original entry](https://doi.org/10.1038/s41586-019-1924-6) | Animal neural data / computational model | Supported the hypothesis of population distributional coding of reward in dopamine; still requires cross-circuit testing. |
 | `(Eckstein et al., 2021, Curr Opin Behav Sci)` | Eckstein, M. K., Wilbrecht, L. & Collins, A. G. E. (2021). _What do reinforcement learning models measure? Interpreting model parameters in cognition and neuroscience._ | Current Opinion in Behavioral Sciences **41**, 128–137 | [Original entry](https://doi.org/10.1016/j.cobeha.2021.06.004) | Critical review | Meanings of RL parameters can vary across models/tasks; provides inference boundaries rather than independent causal validation. |
-| `(Kim et al., 2024, Nat Commun)` | Kim, M. J., Gibson, D. J., Hu, D. et al. (2024). _[[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/Dopamine\|Dopamine]] release plateau and outcome signals in dorsal striatum contrast with classic reinforcement learning formulations._ | Nature Communications **15**, 8856 | [Original entry](https://doi.org/10.1038/s41467-024-53176-7) | Original animal dopamine-release study | Dorsal striatal release signals deviate from classic RPE; brain-region and task dependent. |
+| `(Kim et al., 2024, Nat Commun)` | Kim, M. J., Gibson, D. J., Hu, D. et al. (2024). _Dopamine release plateau and outcome signals in dorsal striatum contrast with classic reinforcement learning formulations._ | Nature Communications **15**, 8856 | [Original entry](https://doi.org/10.1038/s41467-024-53176-7) | Original animal dopamine-release study | Dorsal striatal release signals deviate from classic RPE; brain-region and task dependent. |
 | `(Greenstreet et al., 2025, Nature)` | Greenstreet, F., Martinez Vergara, H., Johansson, Y. et al. (2025). _Dopaminergic action prediction errors serve as a value-free teaching signal._ | Nature **643**, 1333–1342 | [Original entry](https://doi.org/10.1038/s41586-025-09008-9) | Animal neural recording / intervention | Supported a value-free action-prediction-error teaching signal; not all action learning necessarily works this way. |
 | `(Hess et al., 2025, Comput Psychiatry)` | Hess, A. J., Iglesias, S., Köchli, L. et al. (2025). _Bayesian workflow for generative modeling in computational psychiatry._ | Computational Psychiatry **9**(1), 76–99 | [Original entry](https://doi.org/10.5334/cpsy.116) | Methodological workflow / example | Priors and posterior predictive checks, identifiability and recovery tests; methodological advice must be combined with the specific design. |
 | `(Romero Pinto & Uchida, 2025, Nat Commun)` | Romero Pinto, S. & Uchida, N. (2025). _Tonic dopamine and biases in value learning linked through a biologically inspired reinforcement learning model._ | Nature Communications **16**, 7529 | [Original entry](https://doi.org/10.1038/s41467-025-62280-1) | Biologically inspired model / interpretation of experimental data | Proposed a mechanism by which baseline dopamine levels change learning bias; model components require independent experimental testing. |

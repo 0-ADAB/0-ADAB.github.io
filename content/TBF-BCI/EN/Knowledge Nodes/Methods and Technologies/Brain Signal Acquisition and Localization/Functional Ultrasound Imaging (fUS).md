@@ -1,16 +1,14 @@
 ---
 publish: true
-type: method
+aliases:
+  - Functional ultrasound
+  - Functional ultrasound imaging
+  - Functional ultrasound neuroimaging
+  - fUS
+  - fUSI
 title: Functional Ultrasound Imaging (fUS)
 description: Uses ultrafast ultrasound and highly sensitive Doppler processing to measure blood-flow-related signals in the brain, estimate changes in cerebral blood volume, and study functional activity and BCI decoding through neurovascular coupling.
-aliases:
-- Functional ultrasound
-- Functional ultrasound imaging
-- Functional ultrasound neuroimaging
-- fUS
-- fUSI
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-19T06:26:15.108Z
 ---
 
 # Functional Ultrasound Imaging (fUS)
@@ -300,7 +298,7 @@ The official Nature Neuroscience abstract and searchable full text (Methods, Res
 
 ### 5. Intraoperative human functional imaging
 
-(Imbault et al., 2017, Sci Rep) used acoustic access created by clinical surgery to perform functional ultrasound imaging in adult brain tissue after craniotomy and dural opening. The study supports human functional mapping and intraoperative mapping potential; it is not non-invasive imaging through an intact skull or a long-term BCI trial. The official abstract and accessible full-text Methods were verified; patient-by-patient tasks, errors relative to electrical-stimulation mapping, and all statistics are as given in the original text.
+(Imbault et al., 2017, Sci Rep) used acoustic access created by clinical surgery to perform functional ultrasound imaging in adult brain tissue after craniotomy and dural opening. The study supports human functional mapping and intraoperative mapping potential; it is not non-invasive imaging through an intact skull or a long-term BCI trial. The official abstract and accessible full-text Methods were verified; patient-by-patient tasks, errors relative to electrical-stimulation mapping, and all statistics remain to be checked.
 
 ### 6. Human artificial acoustic windows and public data
 
@@ -324,9 +322,9 @@ To be supplemented: independent imaging benchmarks and correction methods under 
 
 Functional near-infrared spectroscopy (both involve neurovascular coupling, but the actual observables differ); calcium imaging and optical voltage recording (optical observations related to cellular activity and voltage); electrode localization and image registration (conceptually related to spatial alignment); EEG source localization (an electrophysiological inverse problem, different from hemodynamic functional maps). Archive names and whole-library links are unconfirmed, so plain-text associations are retained for now.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Macé et al., 2011, Nat Methods) | Macé E et al. Functional ultrasound imaging of the brain | 8:662–664 | <https://doi.org/10.1038/nmeth.1641> | Original research | Publisher abstract and supplementary video description; rat functional imaging and blood-volume changes |
 | (Macé et al., 2013, IEEE TUFFC) | Macé E et al. Functional ultrasound imaging of the brain: theory and basic principles | 2013 | <https://doi.org/10.1109/TUFFC.2013.2592> | Method and theory research | Abstract; ultrafast compounding, signal averaging, and micro-Doppler sensitivity; not recomputed |

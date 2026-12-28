@@ -1,11 +1,10 @@
 ---
 publish: true
-type: concept
-title: "Neural Coding"
-description: "Neural coding refers to the portion of statistical structure in neural responses from which a variable can be read out; its assumptions are the premise of every BCI decoder."
-aliases: ["Neural Coding"]
-review_status: needs_review
-agent: DeepSeek-V4.1-Flash
+aliases:
+  - Neural Coding
+title: Neural Coding
+description: Neural coding refers to the portion of statistical structure in neural responses from which a variable can be read out; its assumptions are the premise of every BCI decoder.
+created: 2026-12-18T17:51:35.610Z
 ---
 
 # Neural Coding
@@ -93,9 +92,9 @@ Shannon information theory treats neural responses as random variables and measu
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/Levels of Research Evidence and Bias|Levels of Research Evidence and Bias]]: the basis for evidence stratification on this page.
 - To be built: point-process neural decoding, encoding models and receptive-field estimation (method nodes); noise correlations and information capacity (concept nodes).
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Adrian, 1926, J Physiol) | Adrian E. D., 1926, The impulses produced by sensory nerve endings | Journal of Physiology, 61(1): 49–72 | https://doi.org/10.1113/jphysiol.1926.sp002273 | Original experiment (peripheral nerve, single-fiber recording) | Supports the first exemplar of "stimulus intensity modulates impulse frequency" and is the historical starting point of rate coding; bibliographic-level verification (Crossref metadata), abstract and full text not obtained, so specific frequency values are not cited |
 | (Mountcastle, 1957, J Neurophysiol) | Mountcastle V. B., 1957, Modality and topographic properties of single neurons of cat's somatic sensory cortex | Journal of Neurophysiology, 20(4): 408–434 | https://doi.org/10.1152/jn.1957.20.4.408 | Original experiment (cat somatosensory cortex, single-cell recording) | Supports dual modality and topographic selectivity of cortical single neurons, i.e. establishment of the tuning-curve paradigm; bibliographic-level verification, abstract and full text not obtained |
@@ -105,7 +104,7 @@ Shannon information theory treats neural responses as random variables and measu
 | (Shannon, 1948, Bell Syst Tech J) | Shannon C. E., 1948, A mathematical theory of communication | Bell System Technical Journal, 27(3): 379–423 | https://doi.org/10.1002/j.1538-7305.1948.tb01338.x | Foundational theoretical literature | Provides readout-algorithm-independent information measures such as mutual information and is the mathematical basis for neural information estimation; bibliographic-level verification; this is an original communication-theory paper and does not involve neural data |
 | (Bialek et al., 1991, Science) | Bialek W., Rieke F., de Ruyter van Steveninck R. R. & Warland D., 1991, Reading a neural code | Science, 252(5014): 1854–1857 | https://doi.org/10.1126/science.2063199 | Original methodological study (stimulus reconstruction) | Supports the temporal-coding evidence direction that "the stimulus can be reconstructed from the spike train"; bibliographic-level verification, abstract and full text not obtained, so reconstruction-fidelity values and electrode types used are not cited |
 | (Zohary et al., 1994, Nature) | Zohary E., Shadlen M. N. & Newsome W. T., 1994, Correlated neuronal discharge rate and its implications for psychophysical performance | Nature, 370(6485): 140–143 | https://doi.org/10.1038/370140a0 | Original experiment + theoretical analysis (paired recordings in monkey MT) | Supports "weak noise correlations (mean r≈0.12) still significantly limit population information capacity"; abstract-level verification; r≈0.12 is a measured value for this brain region and task, not a universal constant |
-| (Mainen & Sejnowski, 1995, Science) | Mainen Z. F. & Sejnowski T. J., 1995, [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability\|Reliability]] of spike timing in neocortical neurons | Science, 268(5216): 1503–1506 | https://doi.org/10.1126/science.7770778 | Original experiment (rat neocortical slice, in vitro) | Supports "under synapse-like fluctuating stimuli, spike timing can be reproduced with precision better than 1 ms"; abstract-level verification; in vitro slice results are not equivalent to in vivo evidence of timing reliability |
+| (Mainen & Sejnowski, 1995, Science) | Mainen Z. F. & Sejnowski T. J., 1995, Reliability of spike timing in neocortical neurons | Science, 268(5216): 1503–1506 | https://doi.org/10.1126/science.7770778 | Original experiment (rat neocortical slice, in vitro) | Supports "under synapse-like fluctuating stimuli, spike timing can be reproduced with precision better than 1 ms"; abstract-level verification; in vitro slice results are not equivalent to in vivo evidence of timing reliability |
 | (Olshausen & Field, 1996, Nature) | Olshausen B. A. & Field D. J., 1996, Emergence of simple-cell receptive field properties by learning a sparse code for natural images | Nature, 381(6583): 607–609 | https://doi.org/10.1038/381607a0 | Computational modeling study | Supports the sparse-coding hypothesis and the conclusion that "learning a sparse basis can give rise to simple-cell receptive fields"; bibliographic-level verification, abstract and full text not obtained |
 | (Thorpe et al., 1996, Nature) | Thorpe S., Fize D. & Marlot C., 1996, Speed of processing in the human visual system | Nature, 381(6582): 520–522 | https://doi.org/10.1038/381520a0 | Original experiment (human ERP + behavior) | Supports only the phenomenon that "human visual categorization can be completed in an extremely short time", which this page uses only as indirect evidence for temporal coding; bibliographic-level verification, abstract and full text not obtained, reaction-time and latency values not cited |
 | (Strong et al., 1998, Phys Rev Lett) | Strong S. P., Koberle R., de Ruyter van Steveninck R. R. & Bialek W., 1998, Entropy and information in neural spike trains | Physical Review Letters, 80(1): 197–200 | https://doi.org/10.1103/PhysRevLett.80.197 | Original methodological study (direct estimation of spike-train entropy) | Supports the methodological path that "the information carried by a spike train at millisecond precision can be estimated directly"; bibliographic-level verification, abstract and full text not obtained, so bit-rate values are not cited |

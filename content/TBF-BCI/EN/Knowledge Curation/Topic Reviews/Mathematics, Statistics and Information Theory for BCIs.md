@@ -12,7 +12,7 @@ agent: GPT-6.2
 
 > **Topic Guide:** This topic is intended to organize mathematical, statistical, and information-theoretic knowledge according to the data processing and evaluation needs of brain–computer interfaces, helping readers understand the foundational concepts needed to move from discrete data to features, models, and evaluation metrics.
 
-> **Evidence Boundary:** This is currently a structural review draft. Reviewed Foundation main texts and primary sources have not yet been obtained; the following content is an editorial arrangement of candidate knowledge relationships. Mathematical formulas, theorem conditions, model assumptions, and metric definitions will be included after the foundational nodes and evidence have been verified.
+Reviewed Foundation main texts and primary sources have not yet been obtained; the following content is an editorial arrangement of candidate knowledge relationships. Mathematical formulas, theorem conditions, model assumptions, and metric definitions will be included after the foundational nodes and evidence have been verified.
 
 ## Scope of the Topic and Reading Objectives
 
@@ -105,8 +105,8 @@ The following are candidate knowledge dependencies in the Blueprint; actual file
 | F/M05 feature extraction and representation | M-051 through M-068: temporal, frequency, spatial, and population features |
 | F/M06 traditional decoding and continuous estimation | M-069 through M-080: classification, regression, and state estimation methods |
 
-Directions for further reading: R-10 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/S3 Systematic Review of Neural Signal Preprocessing and Feature Engineering|S3 Systematic Review of Neural Signal Preprocessing and Feature Engineering]]; R-11 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/S4 Systematic Review of Neural Decoding and Models|S4 Systematic Review of Neural Decoding and Models]]; R-14 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/S7 Systematic Review of BCI Evaluation and Clinical Translation|S7 Systematic Review of BCI Evaluation and Clinical Translation]]; D-10 Comparison of EEG Time–Frequency, Spatial, and Covariance Features. Formal bidirectional links will be established after verification.
+Directions for further reading: R-10 S3 Systematic Review of Neural Signal Preprocessing and Feature Engineering; R-11 S4 Systematic Review of Neural Decoding and Models; R-14 S7 Systematic Review of BCI Evaluation and Clinical Translation; D-10 Comparison of EEG Time–Frequency, Spatial, and Covariance Features. Formal bidirectional links will be established after verification.
 
-## 关键文献与资料
+## References
 
 Editorial basis: BCI Knowledge Base Content Development Master Blueprint v1.0, R-05; Three-Stage Knowledge Organization Principles v1.0; Topic Review Template v0.1; and Knowledge Curation Agent Prompt v1.0. The above documents are not primary evidence for mathematical theorems, method definitions, or scientific conclusions. The corresponding sources have not yet been obtained; no fabricated citations or reference list are generated.

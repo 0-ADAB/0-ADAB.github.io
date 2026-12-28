@@ -95,7 +95,7 @@ $$
 H(f)=\frac{Z_{\mathrm{in}}(f)}{Z_e(f)+Z_{\mathrm{in}}(f)}
 $$
 
-This expression approximates signal division only when simplified conditions such as measurement reference, parasitic branches, and front-end characteristics hold. High input impedance and appropriate site impedance help reduce loading effects, but signal-to-noise ratio is still affected by tissue potential, amplifier noise, and motion. Detailed electrochemical metrics of electrode surface materials are maintained by "[[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Implantable and Endovascular Devices/Microelectrode Materials and Surface Coatings|Microelectrode Materials and Surface Coatings]]."
+This expression approximates signal division only when simplified conditions such as measurement reference, parasitic branches, and front-end characteristics hold. High input impedance and appropriate site impedance help reduce loading effects, but signal-to-noise ratio is still affected by tissue potential, amplifier noise, and motion. Detailed electrochemical metrics of electrode surface materials are maintained by "Microelectrode Materials and Surface Coatings."
 
 ### Neural signals and spatial sampling
 
@@ -202,7 +202,7 @@ Figures 7–8 of the white paper give recording results for System A in rats: on
 
 Source: (Luan et al., 2017, Sci. Adv.; Chung et al., 2019, Neuron; Jorfi et al., 2015, J. Neural Eng.; FDA, 2021, Implanted BCI Guidance).
 
-[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability|Reliability]] verification should be divided into material/structure specimens, complete electrodes, devices with connectors, implanted systems, and clinical-use evidence. Accelerated aging must show that the chosen environment has not changed the dominant failure mechanism; multi-year implantation life must not be claimed directly from a single acceleration factor. The FDA 2021 guidance addresses nonclinical testing and clinical study considerations for implanted BCI in patients with paralysis or amputation and is not an approval list for any polymer material or electrode. Current indications, sterilization, and MRI conditions of specific commercial models should be maintained according to actual regulatory documents.
+Reliability verification should be divided into material/structure specimens, complete electrodes, devices with connectors, implanted systems, and clinical-use evidence. Accelerated aging must show that the chosen environment has not changed the dominant failure mechanism; multi-year implantation life must not be claimed directly from a single acceleration factor. The FDA 2021 guidance addresses nonclinical testing and clinical study considerations for implanted BCI in patients with paralysis or amputation and is not an approval list for any polymer material or electrode. Current indications, sterilization, and MRI conditions of specific commercial models should be maintained according to actual regulatory documents.
 
 ## Related nodes
 
@@ -211,9 +211,9 @@ Source: (Luan et al., 2017, Sci. Adv.; Chung et al., 2019, Neuron; Jorfi et al.,
 - 高密度微皮层脑电阵列（μECoG）: Adjacent cortical-surface thin-film arrays.
 - Microelectrode materials and surface coatings: functional-site electrochemistry; microwire electrode arrays: independent filamentary conductor configurations.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Nature of source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | Luan et al., 2017, Sci. Adv. | Luan L et al. Ultraflexible nanoelectronic probes form reliable, glial scar–free neural integration. | Sci. Adv. 3 (2017), e1601966 | https://pubmed.ncbi.nlm.nih.gov/28246640/ | Original animal study | Abstract and main-text search excerpts; NET and tissue interface, not extrapolated to humans |
 | Chung et al., 2019, Neuron | Chung JE et al. High-Density, Long-Lasting, and Multi-region Electrophysiological Recordings Using Polymer Electrode Arrays. | Neuron 101, 21–31.e5 | https://doi.org/10.1016/j.neuron.2018.11.002 | Original animal study | Abstract and main-text search excerpts; channels, duration, and failed modules |
@@ -222,4 +222,4 @@ Source: (Luan et al., 2017, Sci. Adv.; Chung et al., 2019, Neuron; Jorfi et al.,
 | Musk, 2019, JMIR | Musk E; Neuralink. An Integrated Brain-Machine Interface Platform With Thousands of Channels. | J. Med. Internet Res. 21(10):e16194 | https://doi.org/10.2196/16194 | Developer research white paper | Journal main text Threads, Results, Figures 7–8; 2019 version and animal results |
 | Jorfi et al., 2015, J. Neural Eng. | Jorfi M et al. Progress towards biocompatible intracortical microelectrodes for neural interfacing applications. | J. Neural Eng. (2015) | https://pmc.ncbi.nlm.nih.gov/articles/PMC4428498/ | Professional review | Main-text search excerpts; materials and tissue interface |
 | Bioinspired flexible electronics, 2020, Materials Today Bio | Bioinspired flexible electronics for seamless neural interfacing and chronic recording. | Materials Today Bio (title search) | https://www.sciencedirect.com/org/science/article/pii/S2516023023006056 | Review | Main-text search excerpts; NET-10 geometry; bibliographic details subject to publisher page |
-| FDA, 2021, Implanted BCI Guidance | FDA. Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations. | May 2021, final guidance | https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing | Regulatory guidance | Official scope statement; not a device-approval document |
+| FDA, 2021, Implanted BCI Guidance | FDA. Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations. | May 2021, final guidance | https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing | Regulatory guidance | Official scope statement; not a device-approval document |

@@ -12,7 +12,7 @@ agent: GPT-6.2
 
 > **Overall question:** Under what task and validation conditions can a BCI output be regarded as reflecting the user's neural intention, and how can the respective contributions of neural signals and external information such as language models be distinguished?
 >
-> **Draft status:** This is a structural review draft. Current inputs are the construction master blueprint, methodology, Agent norms, and curation template; they do not include reviewed Foundation node main text or original scientific evidence. What follows is a problem organization and scope awaiting verification—not verified research conclusions.
+> Current inputs are the construction master blueprint, methodology, Agent norms, and curation template; they do not include reviewed Foundation node main text or original scientific evidence. What follows is a problem organization and scope awaiting verification—not verified research conclusions.
 
 ## Question Background and Scope
 
@@ -72,6 +72,6 @@ Candidate dependency ranges specified by the master blueprint: F/C04 Neural Repr
 
 The above ranges serve only for subsequent node selection; actual filenames, main text, and human-review status have not been confirmed, so no Obsidian bidirectional links are established and candidate nodes are not treated as completed reading entries.
 
-## 关键文献与资料
+## References
 
 No original sources actually obtained and verified to support this article's scientific statements are available, so no blank reference table or fabricated citations are generated. The question scope and editorial organization are based on the _BCI Knowledge Base Content Construction Master Blueprint v1.0_ and the _Three-Stage Knowledge Organization Principles v1.0_; main-text structure follows _BCI\_Template\_question\_review\_v0.1_. These construction documents are not scientific evidence.

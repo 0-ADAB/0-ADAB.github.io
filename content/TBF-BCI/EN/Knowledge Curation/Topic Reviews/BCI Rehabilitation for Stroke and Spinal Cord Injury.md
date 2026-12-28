@@ -11,8 +11,8 @@ agent: GPT-6.2
 # BCI Rehabilitation for Stroke and Spinal Cord Injury
 
 > **Topic introduction:** Starting from the functional needs of people studied in stroke and spinal cord injury research, this topic organizes the systematic process by which brain–computer interfaces (BCIs) participate in rehabilitation training and clinical evaluation. The focus is on understanding the relationship among neural activity, motor tasks, and feedback during training, and on distinguishing movements performed with system assistance, performance changes during training, and independent functional recovery after training.
->
-> **Evidence boundary:** This is a deepened structural review draft. Candidate knowledge is organized according to the master blueprint and the topic review template; reviewed Foundation main text and original clinical studies have not yet been obtained. This note provides no individualized rehabilitation plan, training dose, stimulation parameters, clinical efficacy judgment, or indication recommendation. What follows is an editorial reading framework pending verification.
+
+Candidate knowledge is organized according to the master blueprint and the topic review template; reviewed Foundation main text and original clinical studies have not yet been obtained. This note provides no individualized rehabilitation plan, training dose, stimulation parameters, clinical efficacy judgment, or indication recommendation. What follows is an editorial reading framework pending verification.
 
 ## Topic Scope and Reading Objectives
 
@@ -26,7 +26,7 @@ The reading objective is to understand which function the study aims to restore,
 
 Core dependencies are F/C08 Clinical and Rehabilitation Foundations, F/A03 Rehabilitation and Functional Recovery, F/M12 Experiments, Benchmarks and Clinical Evaluation, and F/Q06 Clinical and Real-World Use.
 
-Key concepts to verify include C-086 BCI-Relevant Functional Impairment in Spinal Cord Injury, C-087 BCI-Relevant Functional Impairment in Stroke, C-093 Functional Substitution and Functional Restoration, C-094 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Clinical and Rehabilitation Foundations/Activity and Participation (ICF)|Activity and Participation (ICF)]], and C-095 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Clinical and Rehabilitation Foundations/Neurorehabilitation and Task-Specific Training|Neurorehabilitation and Task-Specific Training]]. Supplementary candidates include C-018 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Neuroplasticity|Neuroplasticity]], C-041 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Sensorimotor Integration|Sensorimotor Integration]], C-042 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Learning|Motor Learning]], and the clinical outcome and evidence concepts of F/C09.
+Key concepts to verify include C-086 BCI-Relevant Functional Impairment in Spinal Cord Injury, C-087 BCI-Relevant Functional Impairment in Stroke, C-093 Functional Substitution and Functional Restoration, C-094 Activity and Participation (ICF), and C-095 Neurorehabilitation and Task-Specific Training. Supplementary candidates include C-018 Neuroplasticity, C-041 Sensorimotor Integration, C-042 Motor Learning, and the clinical outcome and evidence concepts of F/C09.
 
 Formal main text must inherit definitions from reviewed nodes and explain the relationship among neural activity changes, task performance, motor function, and activity and participation in light of the study's actual measurement conditions. None of these changes may directly substitute for another evaluation object.
 
@@ -67,7 +67,7 @@ This distinction is intended to prevent successful brain-controlled execution fr
 
 ### 3. Rehabilitation Goals and Neural Task Design
 
-M-015 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experimental Paradigms and Task Design/Motor Imagery Paradigm|Motor Imagery Paradigm]], M-016 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experimental Paradigms and Task Design/Attempted Movement Paradigm|Attempted Movement Paradigm]], M-017 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experimental Paradigms and Task Design/Motor Execution and Observation Paradigm|Motor Execution and Observation Paradigm]] (extended), and C-095 are planned to be combined in organizing training tasks.
+M-015 Motor Imagery Paradigm, M-016 Attempted Movement Paradigm, M-017 Motor Execution and Observation Paradigm (extended), and C-095 are planned to be combined in organizing training tasks.
 
 Formal main text needs to explain the user's actual task, target movement, cues, behavioral capacity, and the neural activity of interest to the study. Definitions of motor imagery, attempted movement, observation, and execution must be distinguished; a study's uniform use of one term does not establish identical training conditions.
 
@@ -110,7 +110,7 @@ Specific motor execution and exoskeleton technology are covered by R-25; clinica
 
 ### 7. Motor Rehabilitation After Spinal Cord Injury
 
-With A-016 as the core, C-086, C-029 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Corticospinal Tract|Corticospinal Tract]], and actual motor studies are planned to be combined in organizing injury background and rehabilitation goals.
+With A-016 as the core, C-086, C-029 Corticospinal Tract, and actual motor studies are planned to be combined in organizing injury background and rehabilitation goals.
 
 The formal article should specify the injury characteristics, functional status, and residual abilities of the study population, and distinguish upper- versus lower-limb tasks, assisted execution, and post-training evaluation. For studies involving brain–spinal interfaces, FES, or exoskeletons, retain the specific system and combined intervention conditions.
 
@@ -120,7 +120,7 @@ Y-022 Ajiboye et al. 2017 brain-controlled upper-limb functional restoration sys
 
 ### 8. Combined Rehabilitation Robot Training
 
-A-017 BCI Combined with Rehabilitation Robot Training, H-049 [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Neural Stimulation and Feedback Actuators/Robotic Joint Actuators|Robotic Joint Actuators]], and H-050 Rehabilitation Exoskeleton Actuator Devices are planned as candidate dependencies.
+A-017 BCI Combined with Rehabilitation Robot Training, H-049 Robotic Joint Actuators, and H-050 Rehabilitation Exoskeleton Actuator Devices are planned as candidate dependencies.
 
 Verify the motor tasks during training, BCI output, the assistance actually provided by the robot, the participant's own movements, and feedback. For systems with voluntary execution or assisted control, explain the portion of task completion borne by the device.
 
@@ -128,7 +128,7 @@ If a formal study compares BCI plus robot training with other robot training app
 
 ### 9. Combined Functional Electrical Stimulation Training
 
-A-018 BCI Combined with FES Rehabilitation Training, M-105 Functional Electrical Stimulation Command Mapping, and H-045 [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Neural Stimulation and Feedback Actuators/FES Stimulation Electrodes and Stimulators|FES Stimulation Electrodes and Stimulators]] are planned as candidate entries.
+A-018 BCI Combined with FES Rehabilitation Training, M-105 Functional Electrical Stimulation Command Mapping, and H-045 FES Stimulation Electrodes and Stimulators are planned as candidate entries.
 
 Formal main text needs to explain the correspondence among the neural task, decoding result, and actual stimulation execution, as well as the user's movement and feedback conditions. For stimulation, training, and clinical outcomes in the study, retain the original study's actual definitions and scope of verification.
 
@@ -146,7 +146,7 @@ For cognitive rehabilitation, distinguish cognitive training goals, neural-state
 
 ### 11. Training Dose, Co-Interventions, and Actual Controls
 
-M-147 Randomized Controlled Trials and Sham Stimulation Controls, M-148 Single-Case and Crossover Designs, and M-163 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/Multicenter Clinical Trial Design|Multicenter Clinical Trial Design]] are planned to organize clinical evidence.
+M-147 Randomized Controlled Trials and Sham Stimulation Controls, M-148 Single-Case and Crossover Designs, and M-163 Multicenter Clinical Trial Design are planned to organize clinical evidence.
 
 | Study information | Content to be retained in formal curation |
 | --- | --- |
@@ -219,12 +219,12 @@ Reviewed Foundation nodes, actual trial designs, and original results are still 
 | F/A03 Rehabilitation and Functional Recovery | A-014 to A-020: seven applications |
 | F/M12 Experiments, Benchmarks and Clinical Evaluation | M-147 to M-155, M-163, and other clinical research methods |
 | F/Q06 Clinical and Real-World Use | Q-035 to Q-041: seven questions |
-| F/C02, F/C03, F/C04 (supplementary candidates) | [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Neuroplasticity\|Neuroplasticity]], motor, and sensorimotor background |
+| F/C02, F/C03, F/C04 (supplementary candidates) | Neuroplasticity, motor, and sensorimotor background |
 | F/M02, F/M09, F/M10, F/H05 (supplementary candidates) | Neural tasks, training execution, and feedback |
 | F/C09, F/Y03 (supplementary candidates) | Evaluation concepts and candidate studies directly relevant to rehabilitation |
 
-The above are unverified candidate dependencies. Further reading directions: R-04, R-07, R-13, R-14, R-25, R-27, R-32, R-33, R-35; D-18, D-19, D-20; P-09, P-10. Candidate navigation entries N/A03, N/F06, and N/E05.
+The above are unverified candidate dependencies. Further reading directions: R-04, R-07, R-13, R-14, R-25, R-27, R-32, R-33, R-35; D-18, D-19, D-20; P-09, P-10. Candidate navigation entries N/A03, N/F06, and N/E05 are to be connected after review.
 
-## 关键文献与资料
+## References
 
 Editorial basis: R-26 and related candidate nodes of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; _BCI Knowledge Curation Construction Agent Prompt v1.0_. The above documents support only topic scope and editorial structure. Reviewed Foundation main text, original clinical trial texts, and specific evidence-admission rules have not been obtained; no fabricated citations or scientific reference table are generated.

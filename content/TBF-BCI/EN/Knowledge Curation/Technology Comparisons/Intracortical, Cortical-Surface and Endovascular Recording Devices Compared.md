@@ -2,7 +2,7 @@
 publish: true
 type: technical_comparison
 title: "Intracortical, Cortical-Surface and Endovascular Recording Devices Compared"
-description: "Organizes a technical comparison of neural recording devices around their actual anatomical locations, structures and materials, signal acquisition, packaging, and long-term reliability; currently a structural review draft awaiting supporting foundation knowledge and evidence."
+description: "Organizes a technical comparison of neural recording devices around their actual anatomical locations, structures and materials, signal acquisition, packaging, and long-term reliability"
 aliases: []
 review_status: draft
 agent: GPT-6.2
@@ -12,7 +12,6 @@ agent: GPT-6.2
 
 > **Comparison objective:** On the basis of a clear specification of the actual recording location, device structure, and usage conditions, to understand the technical differences among intracortical, cortical-surface, and endovascular recording devices, and the scope within which evidence on long-term use applies.
 >
-> [!warning] Draft status
 > This draft is organized according to D-04 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_ and the technical comparison template. Foundation node text, human review records, and original scientific evidence have not yet been obtained, so specific device parameters, signal performance, long-term reliability, or safety conclusions are not provided for now.
 
 ## Comparison Scope and Objects
@@ -120,11 +119,11 @@ Candidate foundation dependencies designated by Master Blueprint D-04:
 - F/Q02: Long-term stability and generalization.
 - F/Q05: Safety and reliability.
 
-Related navigation topics are N/T01, N/T08, and N/S2. Related curation notes include D-01 Comparison of Interface Locations and System Costs Across the Three Invasive Pathways of BCI, D-05 [[TBF-BCI/EN/Knowledge Curation/Technology Comparisons/Comparison of SUA, MUA, LFP, ECoG and EEG Signals|Comparison of SUA, MUA, LFP, ECoG and EEG Signals]], and P-03 Long-Term Implanted Signal Degradation and Interface Failure.
+Related navigation topics are N/T01, N/T08, and N/S2. Related curation notes include D-01 Comparison of Interface Locations and System Costs Across the Three Invasive Pathways of BCI, D-05 Comparison of SUA, MUA, LFP, ECoG and EEG Signals, and P-03 Long-Term Implanted Signal Degradation and Interface Failure.
 
 Actual foundation node files, review status, and corresponding sources have not yet been verified; therefore, only the names of candidate dependencies are retained, and no formal Obsidian wikilinks are established.
 
-## 关键文献与资料
+## References
 
 This round has not obtained scientific materials actually supporting device structure, recording performance, long-term reliability, or safety conclusions, so no table of scientific references is listed for now.
 

@@ -1,18 +1,15 @@
 ---
 publish: true
-type: concept
-title: "Electromagnetic Interference and Common-Mode Noise"
-description: "The mechanism, metrics, and suppression principles by which external electromagnetic energy coupled into a biopotential recording chain appears as a common-mode voltage at both differential inputs and, through impedance mismatch and device nonlinearity, is converted into differential-mode noise."
 aliases:
-  - "Electromagnetic Interference"
-  - "EMI"
-  - "Common-mode noise"
-  - "Common Mode Rejection Ratio"
-  - "CMRR"
-  - "Common-mode noise"
-  - "Power-line interference"
-review_status: needs_review
-agent: Qwen3.8-Flash
+  - Electromagnetic Interference
+  - EMI
+  - Common-mode noise
+  - Common Mode Rejection Ratio
+  - CMRR
+  - Power-line interference
+title: Electromagnetic Interference and Common-Mode Noise
+description: The mechanism, metrics, and suppression principles by which external electromagnetic energy coupled into a biopotential recording chain appears as a common-mode voltage at both differential inputs and, through impedance mismatch and device nonlinearity, is converted into differential-mode noise.
+created: 2026-12-18T17:50:45.109Z
 ---
 
 # Electromagnetic Interference and Common-Mode Noise
@@ -133,16 +130,16 @@ At the EMC-standards level, this library has verified only the bibliographic rec
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Measurement Physics and Materials/Electrode Impedance|Electrode Impedance]]: interface-side parameters by which imbalance in the two interface impedances converts common mode into differential mode, and the conventions and controversies surrounding their specification.
 - Nodes to be built (currently only skeletons in this library, so links are not yet created): EMC and electrical safety testing; neural-recording reference and grounding strategies.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author(s)/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Huhta & Webster, 1973, IEEE Trans Biomed Eng) | Huhta JC, Webster JG. 60-Hz Interference in Electrocardiography | IEEE Transactions on Biomedical Engineering, 1973, BME-20(2): 91-101 | https://doi.org/10.1109/TBME.1973.324169 | Primary methodological research (journal) | Title and publication information only (Crossref record verified volume, issue, pages, and DOI); full text not read. Supports the provenance statement that the coupling pathways of power-line interference and grounding and isolation countermeasures are classic topics in biopotential recording; this page cites no numerical values or circuit parameters from it. |
 | (Metting van Rijn et al., 1990, Med Biol Eng Comput) | Metting van Rijn AC, Peper A, Grimbergen CA. High-quality recording of bioelectric events. Part 1. Interference reduction, theory and practice | Medical & Biological Engineering & Computing, 1990, 28(5): 389-397 | https://doi.org/10.1007/BF02441961 | Methodological review (journal) | Abstract-level verification (PubMed abstract read): supports "failure to consider the measurement context as a whole can severely degrade even a high-quality amplifier's performance" and "guarding and driven-right-leg are among the most important interference-suppression techniques." The abstract contains no specific suppression factors; the derivations and parameters in the full text were not verified for this page. |
 | (Winter & Webster, 1983, IEEE Trans Biomed Eng) | Winter BB, Webster JG. Driven-right-leg circuit design | IEEE Transactions on Biomedical Engineering, 1983, BME-30(1): 62-66 | https://doi.org/10.1109/TBME.1983.325168 | Primary methodological research (journal) | Title and publication information only (Crossref record verified): supports the provenance that dedicated circuit-design research exists for DRL. Full text not read, so this page states only the generic feedback relation "loop gain determines residual common mode" and cites none of its specific resistance values or suppression amounts. |
 | (Pallàs-Areny & Webster, 1991, IEEE Trans Instrum Meas) | Pallàs-Areny R, Webster JG. Common mode rejection ratio in differential amplifiers | IEEE Transactions on Instrumentation and Measurement, 1991, 40(4): 669-676 | https://doi.org/10.1109/19.85332 | Methodological study (journal) | Title and publication information only (Crossref record verified): supports that "the CMRR definition and measurement conditions of differential amplifiers are themselves topics requiring dedicated discussion." Full text not read, so this page states only that CMRR depends on frequency, gain, and source-impedance conditions, without citing its measurement scheme or details of its conclusions. |
 | (Ferree et al., 2001, Clin Neurophysiol) | Ferree TC, Luu P, Russell GS, Tucker DM. Scalp electrode impedance, infection risk, and EEG data quality | Clinical Neurophysiology, 2001, 112(3): 536-544 | https://doi.org/10.1016/S1388-2457(00)00533-2 | Primary research (journal) | Abstract-level verification (PubMed abstract read): supports no significant change in amplitude in any EEG band when impedance rises from <10 kΩ to 40 kΩ, 60 Hz amplitude being almost independent of impedance mismatch, and the result being based on a high-input-impedance amplifier with subject isolation. Conditions are explicit and cannot be extrapolated to low-input-impedance or unshielded systems. |
-| (Symeonidou et al., 2018, Sensors) | Symeonidou ER, Nordin AD, Hairston WD, Ferris DP. Effects of Cable Sway, Electrode Surface Area, and Electrode Mass on [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography\|Electroencephalography]] Signal Quality during Motion | Sensors, 2018, 18(4): 1073 | https://doi.org/10.3390/s18041073 | Primary research / phantom experiment (open-access journal) | Abstract-level verification (PubMed abstract read): supports the use of an antenna embedded in a gel head phantom as ground truth, robot-applied 0–2 Hz sinusoidal displacement, cable sway as the main contributor to motion artifacts, and only a small but significant improvement from increasing electrode surface area. Phantom and controlled-displacement conditions; not equal to artifact magnitudes during free human movement. |
+| (Symeonidou et al., 2018, Sensors) | Symeonidou ER, Nordin AD, Hairston WD, Ferris DP. Effects of Cable Sway, Electrode Surface Area, and Electrode Mass on Electroencephalography Signal Quality during Motion | Sensors, 2018, 18(4): 1073 | https://doi.org/10.3390/s18041073 | Primary research / phantom experiment (open-access journal) | Abstract-level verification (PubMed abstract read): supports the use of an antenna embedded in a gel head phantom as ground truth, robot-applied 0–2 Hz sinusoidal displacement, cable sway as the main contributor to motion artifacts, and only a small but significant improvement from increasing electrode surface area. Phantom and controlled-displacement conditions; not equal to artifact magnitudes during free human movement. |
 | (Lepola et al., 2014, IEEE Sensors J) | Lepola P, Myllymaa S, Töyräs J, Mervaala E, Lappalainen R. Shielded Design of Screen-Printed EEG Electrode Set Reduces Interference Pick-Up | IEEE Sensors Journal, 2014, 14(8): 2692-2697 | https://doi.org/10.1109/JSEN.2014.2314318 | Primary research / device (journal) | Title and publication information only (Crossref record verified volume, issue, pages, and DOI): supports the title-level conclusion that "a shielded electrode-set design can reduce interference pickup"; full text not read, so its improvement factors, electrode materials, and test conditions cannot be cited. |
 | (Wallin et al., 2021, IEEE I2MTC) | Wallin E, Andersson P, Angskog F, Chilo J. Femtocoulomb range triboelectric noise meter for super-low noise cables | 2021 IEEE International Instrumentation and Measurement Technology Conference (I2MTC), 2021: 1-6 | https://doi.org/10.1109/I2MTC50364.2021.9460067 | Conference paper (measurement method) | Title and publication information only (Crossref record verified): supports the existence statement that "a dedicated femtocoulomb-range measurement apparatus exists for triboelectric noise of ultra-low-noise cables"; full text not read, and no quantitative conclusions for EEG scenarios are involved. |
 | (Huigen et al., 2002, Med Biol Eng Comput) | Huigen E, Peper A, Grimbergen CA. Investigation into the origin of the noise of surface electrodes | Medical & Biological Engineering & Computing, 2002, 40(3): 332-338 | https://doi.org/10.1007/BF02344216 | Primary measurement study (journal) | Abstract-level verification (PubMed abstract read): supports that surface-electrode noise mainly originates at the electrolyte–skin interface (1–20 µVrms, varying with skin preparation and inversely proportional to the square root of electrode area), that stabilized metal–electrolyte interface noise is <1 µVrms, and that EMG contribution from resting subjects is negligible. The paper measures the electrode's own noise, unrelated to power-line interference, and cannot be used to support impedance dependence of power-line amplitude. |

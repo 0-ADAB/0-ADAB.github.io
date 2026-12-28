@@ -1,12 +1,11 @@
 ---
 publish: true
-type: axis
-title: Applications and Translation
-axis: Applications and Translation
-description: Home page of the Applications and Translation Axis in The Brain Forest, with a field overview and dynamic knowledge index.
 aliases:
   - Applications and Translation Axis
   - Applications Axis
+title: Applications and Translation
+description: Home page of the Applications and Translation Axis in The Brain Forest, with a field overview and dynamic knowledge index.
+created: 2026-12-19T13:03:23.206Z
 tags:
   - Type/Navigation
   - Layer/Navigation

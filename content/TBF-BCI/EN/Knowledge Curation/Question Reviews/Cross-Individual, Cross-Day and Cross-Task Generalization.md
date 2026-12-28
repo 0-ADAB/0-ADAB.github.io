@@ -12,7 +12,7 @@ agent: GPT-6.2
 
 > **Overall question:** When individuals, recording sessions, or tasks change, can BCI decoding models maintain usable performance, and under what validation conditions are existing calibration, transfer, and adaptation methods supported?
 
-> **Draft status:** This article is a structural review draft. The current inputs are the construction blueprint, methodology, Agent specifications, and curation templates, without reviewed Foundation node main text or original scientific evidence. The following is question organization and scope awaiting verification, not verified research conclusions.
+> The current inputs are the construction blueprint, methodology, Agent specifications, and curation templates, without reviewed Foundation node main text or original scientific evidence. The following is question organization and scope awaiting verification, not verified research conclusions.
 
 ## Background and Scope
 
@@ -76,6 +76,6 @@ The candidate dependency ranges designated by the master blueprint: F/C06 Signal
 
 The above ranges are provided only for subsequent node selection; actual file names, main text, and human review status have not yet been confirmed, so no Obsidian wikilinks are created and candidate nodes are not treated as completed reading entries.
 
-## 关键文献与资料
+## References
 
 No original sources actually obtained and verified to support this article's scientific statements are available, so no blank reference table or fabricated citations are generated. The question scope and editorial organization are based on the _BCI Knowledge Base Content Construction Master Blueprint v1.0_ and the _Three-Stage Knowledge Organization Principles v1.0_; main-text structure follows _BCI\_Template\_question\_review\_v0.1_. These construction documents are not scientific evidence.

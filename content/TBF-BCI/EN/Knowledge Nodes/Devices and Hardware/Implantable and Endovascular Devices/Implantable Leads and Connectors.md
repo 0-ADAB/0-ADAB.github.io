@@ -1,17 +1,15 @@
 ---
 publish: true
-type: hardware
+aliases:
+  - Implantable lead
+  - Implantable lead extension
+  - Implantable neural connector
+  - Implantable electrical connector
+  - Implantable neural lead
+  - Implantable extension lead
 title: Implantable Leads and Connectors
 description: Leads, extensions, and implantable connectors that carry recorded signals, stimulation currents, or other electrical quantities in implanted neural interfaces, covering conductor structure, contact physics, wet-state insulation, mechanical fatigue, and system-level reliability.
-aliases:
-- Implantable lead
-- Implantable lead extension
-- Implantable neural connector
-- Implantable electrical connector
-- Implantable neural lead
-- Implantable extension lead
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-19T06:26:15.260Z
 ---
 
 # Implantable Leads and Connectors
@@ -313,12 +311,12 @@ Long leads may undergo inductive coupling in externally applied time-varying ele
 - [[TBF-BCI/EN/Knowledge Nodes/Devices and Hardware/Implantable and Endovascular Devices/Stretchable and Soft-Tissue-Matched Neural Electrodes|Stretchable and Soft-Tissue-Matched Neural Electrodes]]: Mechanical adaptation to soft tissue and electrical stability under deformation.
 - Other related topics (library filenames to be confirmed): percutaneous connections and fully implantable connection modules, implantable hermetic packaging, neural recording cables and shielding components, implantable pulse generators (IPGs), endovascular stent electrodes (Stentrode devices).
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors / institution, year, and title | Journal / publication information | DOI / stable link | Type of source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | Koch et al., 2019, J. Neural Eng. | Koch J, Schuettler M, Pasluosta C, Stieglitz T. Electrical connectors for neural implants: design, state of the art and future challenges of an underestimated component | J Neural Eng. 16(6):061002 | https://doi.org/10.1088/1741-2552/ab36df | Specialist review | Verified PubMed abstract; supports contact physics, insulation, and engineering boundaries of implanted connectors, not certification of specific products |
-| FDA, 2021, Implanted BCI Guidance | FDA. Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations | Final guidance dated 2021-05-20; includes a note on subsequent software guidance | https://www.fda.gov/media/120362/download | Regulatory guidance | Verified the original device description and Leads and Connectors sections, including screenshots of printed pages 18–19; not mandatory uniform test limits |
+| FDA, 2021, Implanted BCI Guidance | FDA. Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations | Final guidance dated 2021-05-20; includes a note on subsequent software guidance | https://www.fda.gov/media/120362/download | Regulatory guidance | Verified the original device description and Leads and Connectors sections, including screenshots of printed pages 18–19; not mandatory uniform test limits |
 | Medtronic, 2020, 37086 Manual | Medtronic. DBS 37086 Extension Kit for Deep Brain Stimulation (8-4), Implant manual | 2020-01-01, English edition Tables 1–2, printed page 9 | https://trajectoryguide.greydongilmore.com/static/medtronic\_extension\_kit\_implant\_manual\_2019.pdf | Third-party-hosted copy of the manufacturer manual | Original page images checked; model specifications and materials; does not replace the current official regional instructions |
 | Medtronic, accessed 2026, Activa RC | Medtronic. Activa RC Neurostimulator | US healthcare-professional product page, accessed 2026-12-08 | https://www.medtronic.com/en-us/healthcare-professionals/products/neurological/deep-brain-stimulation/electrical-stimulation-systems/activa-rc-neurostimulator.html | Manufacturer product information | Independent page check of 37086 models and lengths; not a human performance test |
 | Medtronic, accessed 2026, Percept RC | Medtronic. Percept RC Neurostimulator | US healthcare-professional product page, accessed 2026-12-08 | https://www.medtronic.com/en-us/healthcare-professionals/products/neurological/deep-brain-stimulation/electrical-stimulation-systems/percept-rc-neurostimulator.html | Manufacturer product information | SenSight extension models and lengths; complete connector performance not verified |

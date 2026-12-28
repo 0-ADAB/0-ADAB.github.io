@@ -1,11 +1,8 @@
 ---
 publish: true
-type: question
-title: "Can Training Effects Transfer to Daily Life?"
-description: "Reviewing within-task learning, cross-task transfer, real-life performance, and long-term retention in brain–computer interface training, and clarifying evidence boundaries with stroke rehabilitation meta-analyses, home assistive communication, and brain–spine interface studies."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: Can Training Effects Transfer to Daily Life?
+description: Reviewing within-task learning, cross-task transfer, real-life performance, and long-term retention in brain–computer interface training, and clarifying evidence boundaries with stroke rehabilitation meta-analyses, home assistive communication, and brain–spine interface studies.
+created: 2026-12-19T06:26:15.688Z
 ---
 
 # Can Training Effects Transfer to Daily Life?
@@ -181,11 +178,11 @@ The following are shortcomings of this round's evidence and do not represent con
 - How can absence of transfer be distinguished from lack of opportunity for actual use?
 - Which real-world measurement approaches can reliably evaluate activities important to patients and long-term change?
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/body, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
-| (Chen & Yun, 2026, J Med Internet Res) | Chen H, Yun G. Efficacy of Brain-Computer Interface Therapy for Upper Limb Rehabilitation in Chronic Stroke: [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Systematic Review\|Systematic Review]] and [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Meta-Analysis\|Meta-Analysis]] of Randomized Controlled Trials | Journal of Medical Internet Research 28, e79132 | https://doi.org/10.2196/79132 | Systematic review and meta-analysis | Formal version abstract and discussion; activity measures, prediction intervals, and follow-up |
+| (Chen & Yun, 2026, J Med Internet Res) | Chen H, Yun G. Efficacy of Brain-Computer Interface Therapy for Upper Limb Rehabilitation in Chronic Stroke: Systematic Review and Meta-Analysis of Randomized Controlled Trials | Journal of Medical Internet Research 28, e79132 | https://doi.org/10.2196/79132 | Systematic review and meta-analysis | Formal version abstract and discussion; activity measures, prediction intervals, and follow-up |
 | (Card et al., 2024, N Engl J Med) | Card NS, Wairagkar M, Iacobacci C, et al. An Accurate and Rapidly Calibrating Speech Neuroprosthesis | New England Journal of Medicine 391, 609–618 | https://doi.org/10.1056/NEJMoa2314132 | Original human case study | Formal abstract; spontaneous conversation and cumulative use, not independent causal effect of training |
 | (Wolpaw et al., 2018, Neurology) | Wolpaw JR, Bedlack RS, Reda DJ, et al. Independent home use of a brain-computer interface by people with amyotrophic lateral sclerosis | Neurology 91(3), e258–e267 | https://doi.org/10.1212/WNL.0000000000005812 | Home longitudinal observation study | PubMed and PMC abstracts; actual use and screening withdrawal |
 | (Lorach et al., 2023, Nature) | Lorach H, Galvez A, Spagnolo V, et al. Walking naturally after spinal cord injury using a brain–spine interface | Nature 618, 126–133 | https://doi.org/10.1038/s41586-023-06094-5 | Human case study | Extended Data Figure 7 caption; home setup and 181-day logs |

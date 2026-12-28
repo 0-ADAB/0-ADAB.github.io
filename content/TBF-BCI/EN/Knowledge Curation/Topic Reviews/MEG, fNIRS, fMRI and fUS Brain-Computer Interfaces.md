@@ -12,7 +12,7 @@ agent: GPT-6.2
 
 > **Topic Guide:** Starting from candidate measurement mechanisms beyond EEG, this topic separately organizes the signal objects, hardware, and task studies of magnetoencephalography (MEG), functional near-infrared spectroscopy (fNIRS), functional magnetic resonance imaging (fMRI), and functional ultrasound imaging (fUS). The reading focus is on distinguishing neural activity, actual physical measurements, analytical representations, and interaction outcomes, rather than treating different technologies as versions of the same signal with different precision.
 
-> **Evidence Boundary:** This document is an in-depth structural review draft. Candidate measurement mechanisms and reading scope are determined according to the Master Blueprint; reviewed Foundation main texts and primary scientific evidence have not yet been obtained. It does not provide verified spatiotemporal resolution, response latency, device performance, clinical suitability, or technology maturity rankings.
+Candidate measurement mechanisms and reading scope are determined according to the Master Blueprint; reviewed Foundation main texts and primary scientific evidence have not yet been obtained. It does not provide verified spatiotemporal resolution, response latency, device performance, clinical suitability, or technology maturity rankings.
 
 ## Scope of the Topic and Reading Objectives
 
@@ -207,8 +207,8 @@ Specific physical mechanisms, signal interpretation, quantitative metrics, onlin
 | F/G05, F/M03, F/M04 (supplementary candidates) | Auxiliary physiological signals, synchronization, and processing methods such as M-047 and M-048 |
 | F/M07, F/M12 (supplementary candidates) | Fusion, models, and validation conditions for actual tasks |
 
-All of the above are Blueprint candidate mappings; formal documents and review status have not yet been verified. Directions for further reading: R-06, R-08, R-09, R-10, R-11, R-13, R-19, R-20, R-29; D-02, D-09; P-01. Candidate navigation entries N/T02 and N/T03.
+All of the above are Blueprint candidate mappings; formal documents and review status have not yet been verified. Directions for further reading: R-06, R-08, R-09, R-10, R-11, R-13, R-19, R-20, R-29; D-02, D-09; P-01. Candidate navigation entries N/T02 and N/T03 will be connected after review.
 
-## 关键文献与资料
+## References
 
 Editorial basis: BCI Knowledge Base Content Development Master Blueprint v1.0, R-18 and corresponding candidate nodes; Three-Stage Knowledge Organization Principles v1.0; Topic Review Template v0.1; Knowledge Curation Agent Prompt v1.0. The above documents do not constitute scientific evidence for physical mechanisms or technical performance. Reviewed Foundation main texts and primary studies have not yet been obtained; no scientific citations or reference list are established for now.

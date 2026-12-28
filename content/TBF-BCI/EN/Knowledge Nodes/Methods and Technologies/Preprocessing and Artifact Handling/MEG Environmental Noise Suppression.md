@@ -498,7 +498,7 @@ Estimated the uniform background field from a whole-head OPM array and drove eac
 5. Projections such as SSP and HFC change effective rank, field patterns, and noise covariance; they must be handled consistently with source-space models and decoding features.
 6. The HFC uniform-field assumption fails at close range or in strong-gradient environments; active field compensation must independently consider feedback stability, hardware operating range, and control noise.
 7. Empty-room noise reduction, sensor validity improvement, evoked-field SNR improvement, source localization, and BCI function are different validation levels.
-8. Some original literature for this node was verified only by abstract and body index; hardware parameters, complete reproduction, full-library deduplication, and TBF evidence admission await further checking; draft status retained.
+8. Some original literature for this node was verified only by abstract and body index; hardware parameters, complete reproduction, full-library deduplication, and TBF evidence admission await further checking
 
 ## Related nodes
 
@@ -508,9 +508,9 @@ Estimated the uniform background field from a whole-head OPM array and drove eac
 
 The above associations are based on provided node titles; actual full-library file names remain to be checked, so plain text is used.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Taulu & Kajola, 2005, J Appl Phys) | Taulu S, Kajola M. 2005. Presentation of electromagnetic multichannel data: The signal space separation method | 97:124905 | [Institutional original entry](https://imaging.mrc-cbu.cam.ac.uk/meg/maxintro?action=AttachFile\&do=get\&target=Taulu_JAP_05.pdf) | original method | bibliography and original index; source-free region, multipole basis |
 | (IFCN, 2018, MEG guidelines) | 2018. IFCN-endorsed practical guidelines for clinical magnetoencephalography (MEG) | Clin Neurophysiol; IFCN guidelines | [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6045462/) | professional guideline | environmental noise categories, SSP/SSS/tSSS, empty room and head position |

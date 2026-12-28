@@ -1,16 +1,14 @@
 ---
 publish: true
-type: signal
+aliases:
+  - EEG
+  - Scalp EEG
+  - Scalp electroencephalographic signal
+  - scalp EEG signal
+  - EEG signal
 title: Scalp Electroencephalography (EEG Signal)
 description: Explains neural currents and volume conduction sources of scalp potentials, references and source estimation, time–frequency and event-related features, and major noninvasive BCI paradigms.
-aliases:
-- EEG
-- Scalp EEG
-- Scalp electroencephalographic signal
-- scalp EEG signal
-- EEG signal
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-18T18:03:05.630Z
 ---
 
 # Scalp Electroencephalography (EEG Signal)
@@ -117,7 +115,7 @@ The international 10–20 system and its extensions define electrode positions b
 | Electrocardiogram, pulse, and respiration | Produce non-brain electrical signals, periodic changes, or probe motion. |
 | Poor electrode contact, sweating, and wire movement | Slow drift, step changes, and broadband artifacts; dry-electrode movement conditions require particular validation. |
 | Power-line and equipment interference | Narrowband and harmonic contributions that may affect a specific stimulation frequency or band. |
-| [[TBF-BS/EN/02_Research Objects and Scales/Whole-Brain States and Physiological Processes/Arousal\|Arousal]], fatigue, medication, and task state | Alter genuine EEG baseline and task-related activity; not necessarily artifacts. |
+| Arousal, fatigue, medication, and task state | Alter genuine EEG baseline and task-related activity; not necessarily artifacts. |
 | Reference, filtering, ICA, and spatial filtering | Change signal rank, temporal responses, and spatial representations; may mistakenly remove true neural components. |
 
 (Kane et al., 2017, Clin Neurophysiol Pract; Peltola et al., 2023, Clin Neurophysiol; Muthukumaraswamy, 2013, Front Hum Neurosci; Pesaran et al., 2018, Nat Neurosci)
@@ -170,9 +168,9 @@ When the research goal is explicitly brain-source control, it must be checked wh
 
 (Buzsáki et al., 2012, Nat Rev Neurosci; Michel & Brunet, 2019, Front Neurol; Muthukumaraswamy, 2013, Front Hum Neurosci; McFarland & Wolpaw, 2017, Curr Opin Biomed Eng)
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | Buzsáki et al., 2012, Nat Rev Neurosci | Buzsáki, Anastassiou, Koch (2012). The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes. | Nat Rev Neurosci 13:407–420 | https://doi.org/10.1038/nrn3241 | Review | Journal-page abstract and main-text excerpts; multiple sources of extracellular currents, volume conduction, and different recording scales. |
 | Pesaran et al., 2018, Nat Neurosci | Pesaran et al. (2018). Investigating large-scale brain dynamics using field potential recordings: analysis and interpretation. | Nat Neurosci 21:903–919 | https://doi.org/10.1038/s41593-018-0171-8 | Methods review | Journal abstract and main-text excerpts; field-potential analysis and inference boundaries. |

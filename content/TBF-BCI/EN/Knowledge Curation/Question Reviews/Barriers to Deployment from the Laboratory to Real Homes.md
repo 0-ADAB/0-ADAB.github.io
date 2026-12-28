@@ -12,7 +12,7 @@ agent: GPT-6.2
 
 > **Overall question:** When BCIs move from controlled experimental settings into real homes, what usage, engineering, and service problems must be solved, and how can it be verified that a system can continuously serve a user's actual life goals?
 >
-> **Draft status:** This is an in-depth structural review draft. Current inputs are the construction master blueprint, methodology, Agent norms, and curation template; they do not include reviewed Foundation node main text or original scientific evidence. What follows is a problem organization, dimensions for extracting research evidence, and scope awaiting verification—not verified research conclusions.
+> Current inputs are the construction master blueprint, methodology, Agent norms, and curation template; they do not include reviewed Foundation node main text or original scientific evidence. What follows is a problem organization, dimensions for extracting research evidence, and scope awaiting verification—not verified research conclusions.
 
 ## Question Background and Scope
 
@@ -138,6 +138,6 @@ Candidate dependency ranges specified by the master blueprint: F/H04 Signal Chai
 
 Specific candidate node IDs are listed in "Sub-Questions and Organizational Framework." Adjacent curation names and IDs serve only to explain editorial division of labor; actual files, main text, and human-review status have not been confirmed. Therefore no Obsidian bidirectional links are established and candidate nodes are not treated as reviewed reading entries.
 
-## 关键文献与资料
+## References
 
 No original materials actually obtained and verified to support this article's scientific statements are available; no empty table is listed and no citations are fabricated. The question scope and candidate dependencies are based on the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; evidence boundaries follow the _Three-Stage Knowledge Organization Principles v1.0_ and the _BCI Knowledge Curation Agent Prompt v1.0_; main-text structure follows _BCI\_Template\_question\_review\_v0.1_. The above construction documents are not scientific evidence.

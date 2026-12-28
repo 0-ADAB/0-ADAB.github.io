@@ -11,8 +11,8 @@ agent: GPT-6.2
 # BCI Clinical Development, Trials and Regulation
 
 > **Topic introduction:** Organized around the evidence chain from research systems to clinical application of brain–computer interfaces (BCIs), this topic covers clinical needs, device intended use, engineering verification, clinical trials, regulatory materials, and long-term use. The focus is on identifying the actual evidence and regulatory status of a study or device system, and the populations, configurations, regions, and times to which the corresponding claims apply.
->
-> **Evidence boundary:** This is a deepened structural review draft. Candidate knowledge is organized according to the master blueprint, topic review template, and curation norms; reviewed Foundation main text, original clinical studies, formal regulatory documents, and evidence-admission rules have not yet been obtained. The following provides no current legal requirements, specific device classifications, approval conclusions, clinical-trial permission judgments, or individual medical advice; all dynamic regulatory information awaits verification against original texts and time points.
+
+Candidate knowledge is organized according to the master blueprint, topic review template, and curation norms; reviewed Foundation main text, original clinical studies, formal regulatory documents, and evidence-admission rules have not yet been obtained. The following provides no current legal requirements, specific device classifications, approval conclusions, clinical-trial permission judgments, or individual medical advice; all dynamic regulatory information awaits verification against original texts and time points.
 
 ## Topic Scope and Reading Objectives
 
@@ -26,7 +26,7 @@ The reading objective is to understand the distinctions among research prototype
 
 Core candidate dependencies are F/C08 Clinical and Rehabilitation Foundations, F/C10 Ethics and Translation Concepts, F/M12 Experiments, Benchmarks and Clinical Evaluation, F/Q06 Clinical and Real-World, and F/Q07 Ethics, Industry and Accessibility.
 
-Priority verification targets are C-092 Assistive and Alternative Communication, C-093 Functional Substitution and Functional Recovery, C-094 Activity and Participation, C-095 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Clinical and Rehabilitation Foundations/Neurorehabilitation and Task-Specific Training|Neurorehabilitation and Task-Specific Training]], and the concepts of informed consent, risk management, lifecycle and regulatory pathways, clinical trials, and post-market surveillance in C-112, C-116, C-117, and C-118.
+Priority verification targets are C-092 Assistive and Alternative Communication, C-093 Functional Substitution and Functional Recovery, C-094 Activity and Participation, C-095 Neurorehabilitation and Task-Specific Training, and the concepts of informed consent, risk management, lifecycle and regulatory pathways, clinical trials, and post-market surveillance in C-112, C-116, C-117, and C-118.
 
 Clinical outcomes, clinical importance, and evidence bias in F/C09, plus engineering safety verification in F/M11, are supplemented. Formal main text must inherit definitions from reviewed nodes and original documents, and must not treat research stage, commercial status, clinical evidence, and regulatory status as the same concept.
 
@@ -100,7 +100,7 @@ Engineering test results cannot replace clinical safety and effectiveness eviden
 
 ### 6. Clinical Study Objectives and Design
 
-M-147 Randomized Controlled Trials and Sham-Stimulation Controls, M-148 Single-Case and Crossover Designs, and M-163 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/Multicenter Clinical Trial Design|Multicenter Clinical Trial Design]] are the main entries.
+M-147 Randomized Controlled Trials and Sham-Stimulation Controls, M-148 Single-Case and Crossover Designs, and M-163 Multicenter Clinical Trial Design are the main entries.
 
 | Study object | Real design to be verified |
 | --- | --- |
@@ -213,7 +213,7 @@ Only candidate foundational knowledge and blueprint scope are currently availabl
 
 This draft establishes a candidate reading framework covering clinical needs, intended use, engineering and clinical evidence, trials, regional regulation, ongoing surveillance, and withdrawal services, incorporating the eleven clinical concepts of F/C08, the eight ethical and translation concepts of F/C10, and related questions of F/Q06 and F/Q07.
 
-Specific clinical effects, regulatory classifications, current approval status, post-market obligations, or clinical-development pathways cannot yet be verified. Formal curation must take real devices and original materials as units, recording version, region, and time point; this structural review draft must not replace a clinical-development plan, legal advice, or compliance conclusion.
+Specific clinical effects, regulatory classifications, current approval status, post-market obligations, or clinical-development pathways cannot yet be verified. Formal curation must take real devices and original materials as units, recording version, region, and time point; this document must not replace a clinical-development plan, legal advice, or compliance conclusion.
 
 ## Foundation Nodes and Further Reading
 
@@ -228,6 +228,6 @@ Specific clinical effects, regulatory classifications, current approval status, 
 
 The above are candidate dependencies pending verification. Further reading directions: R-07, R-14, R-17, R-26, R-32, R-33, R-34, R-36, R-37, R-38; P-09, P-10, P-11, P-12. Candidate navigation entries: N/E05, N/H1.
 
-## 关键文献与资料
+## References
 
 Editorial basis: R-35 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; _BCI Knowledge Curation Construction Agent Prompt v1.0_. The above materials serve only to determine topic scope and editorial conventions and do not constitute clinical or legal-regulatory evidence. Reviewed Foundation main text, original clinical studies, and formal regulatory documents have not been obtained, so no scientific citations or reference table are generated for now.

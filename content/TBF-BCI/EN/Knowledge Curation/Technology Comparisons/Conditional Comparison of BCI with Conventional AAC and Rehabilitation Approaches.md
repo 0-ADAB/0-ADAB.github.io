@@ -2,7 +2,7 @@
 publish: true
 type: technical_comparison
 title: "Conditional Comparison of BCI with Conventional AAC and Rehabilitation Approaches"
-description: "Organizes evidence comparisons between brain–computer interfaces and conventional approaches around shared populations, task goals, real comparators, clinical and functional outcomes, resource burden, and long-term use conditions for augmentative and alternative communication (AAC) and rehabilitation training; currently a structural review draft."
+description: "Organizes evidence comparisons between brain–computer interfaces and conventional approaches around shared populations, task goals, real comparators, clinical and functional outcomes, resource burden, and long-term use conditions for augmentative and alternative communication (AAC) and rehabilitation training."
 aliases: []
 review_status: draft
 agent: GPT-6.2
@@ -12,7 +12,6 @@ agent: GPT-6.2
 
 > **Comparison objective:** With target population, actual functional needs, conventional comparator approaches, and evaluation conditions specified, understand the scope within which brain–computer interfaces are comparable to existing approaches in augmentative communication and rehabilitation, and distinguish evidence for technical feasibility, actual functional benefit, and clinical effectiveness.
 >
-> [!warning] Draft status
 > This draft is organized according to D-19 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_ and the technical comparison template. Actual Foundation node text, human review records, and original scientific evidence have not yet been obtained. The comparison objects, outcomes, and evaluation frameworks below are editorial designs awaiting verification; they do not constitute clinical selection advice, treatment guidelines, efficacy conclusions, or economic judgments.
 
 ## Comparison Scope and Objects
@@ -92,7 +91,7 @@ The actual content and availability of conventional approaches require evidence.
 | Communication autonomy | User's authority to independently initiate, confirm, modify, and stop expression |
 | Actual use | Real environment, usage periods, communication partners, and personnel support |
 | User experience | Fatigue, operating burden, preference, and usability evaluation |
-| [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability\|Reliability]] | Failures, interruptions, recalibration, and tasks that could not be completed |
+| Reliability | Failures, interruptions, recalibration, and tasks that could not be completed |
 
 Word error rate, character error rate, information transfer rate, and selection accuracy should be recorded according to each technology's actual metric definitions. Cross-technology functional comparisons are organized only when a shared communication task and evaluation protocol are confirmed.
 
@@ -257,7 +256,7 @@ Related navigation entries are N/A01, N/A03, N/E05, N/E06; related curation entr
 
 Actual existing nodes on augmentative communication, rehabilitation interventions, clinical trial design, functional outcomes, usage burden, and economic evaluation require further verification. The above are only candidate material scopes; formal files, review status, and sources have not been verified, and no formal Obsidian wikilinks are created.
 
-## 关键文献与资料
+## References
 
 No scientific studies or guidelines supporting the relative effects, clinical outcomes, usage burden, or economics of BCI versus conventional approaches were obtained in this round, so no scientific reference table is listed.
 

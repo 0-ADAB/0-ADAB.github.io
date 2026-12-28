@@ -2,7 +2,7 @@
 publish: true
 type: topic_review
 title: "BCI Field Overview and Development Trajectory"
-description: "Organizes a structural review draft around the field boundaries, directions of information interaction, technological evolution, and representative applications of brain–computer interfaces."
+description: "Organizes a topic review around the field boundaries, directions of information interaction, technological evolution, and representative applications of brain–computer interfaces."
 aliases: []
 review_status: draft
 agent: GPT-6.2
@@ -11,8 +11,8 @@ agent: GPT-6.2
 # BCI Field Overview and Development Trajectory
 
 > **Topic introduction:** Serving as the field entry point to the brain–computer interface (BCI) knowledge base, this topic is intended to help readers understand the definition, technical classification, development trajectory, and different interaction goals of BCIs, and to establish a reading coordinate system for subsequent foundational-science and system topics.
->
-> **Evidence boundary:** This is currently a structural review draft. Discussion scope and organizational logic are determined according to the construction master blueprint; reviewed Foundation main text and original evidence have not yet been obtained. The reading framework below is not a verified scientific conclusion.
+
+Discussion scope and organizational logic are determined according to the construction master blueprint; reviewed Foundation main text and original evidence have not yet been obtained. The reading framework below is not a verified scientific conclusion.
 
 ## Topic Scope and Reading Objectives
 
@@ -83,8 +83,8 @@ The following are candidate dependencies in the blueprint, not files confirmed t
 | F/Y02 Non-Invasive and Software Platforms | Relevant representative systems and platforms |
 | F/Y03 Representative Implementations of Communication, Motor and Closed-Loop Systems | Task-oriented representative studies |
 
-Further reading directions: R-02 [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Generation of Neural Electrical Activity and Multi-Scale Recording|Generation of Neural Electrical Activity and Multi-Scale Recording]]; R-03 Neural Representation Foundations of Movement, Speech, and Sensation; R-15 Closed-Loop Brain–Environment Systems and Real-Time System Integration. These are currently listed only as curation reading directions, not as verified knowledge dependencies.
+Further reading directions: R-02 Generation of Neural Electrical Activity and Multi-Scale Recording; R-03 Neural Representation Foundations of Movement, Speech, and Sensation; R-15 Closed-Loop Brain–Environment Systems and Real-Time System Integration. These are currently listed only as curation reading directions, not as verified knowledge dependencies.
 
-## 关键文献与资料
+## References
 
 Editorial basis for this draft: R-01 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1. The above files serve only to determine scope and structure and are not scientific evidence. No verifiable original scientific sources were obtained in this round, so no scientific reference table is established for now.

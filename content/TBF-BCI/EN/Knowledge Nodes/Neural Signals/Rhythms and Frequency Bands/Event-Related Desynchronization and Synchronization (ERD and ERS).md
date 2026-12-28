@@ -1,18 +1,14 @@
 ---
 publish: true
-type: signal
+aliases:
+  - ERD
+  - ERS
+  - ERD/ERS
+  - Event-related desynchronization
+  - Event-related synchronization
 title: Event-Related Desynchronization and Synchronization (ERD and ERS)
 description: Describes the definition, baseline and sign conventions, spatiotemporal characteristics, and sensorimotor rhythm brain–computer interface evidence of event-related oscillatory power changes.
-aliases:
-- ERD
-- ERS
-- ERD/ERS
-- Event-related desynchronization
-- Event-related synchronization
-- Event-related desynchronization
-- Event-related synchronization
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-18T18:03:21.828Z
 ---
 
 # Event-Related Desynchronization and Synchronization (ERD and ERS)
@@ -40,7 +36,7 @@ In sensorimotor areas, ERD in the μ and β bands is often associated with motor
 | ERD/ERS | Change in power in a specified frequency band relative to reference power | Neuronal firing rate; the sole mechanism of intercellular synchrony |
 | Event-related potential (event-related potential, ERP) / evoked magnetic field | Mean potential/magnetic field time-locked to the event | All non-phase-locked oscillations |
 | Inter-trial phase consistency | Phase distribution across trials at the same time–frequency point | That oscillatory power changes necessarily exist |
-| [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Coherence\|Coherence]] or phase synchronization indices | Frequency or phase relationship between two recorded signals | Direct anatomical connectivity or causal direction |
+| Coherence or phase synchronization indices | Frequency or phase relationship between two recorded signals | Direct anatomical connectivity or causal direction |
 
 ERD/ERS can include non-phase-locked activity; therefore it is usually not valid to average the raw waveform first and then treat its band power as the total event-related power: averaging waveforms across trials may cancel out oscillations at different phases. (Pfurtscheller & Lopes da Silva, 1999, Clin Neurophysiol)
 
@@ -128,9 +124,9 @@ Offline averaged responses aligned to cues are a physiological representation; o
 
 (Pfurtscheller & Lopes da Silva, 1999, Clin Neurophysiol; Neuper et al., 2006, Prog Brain Res; Wolpaw & McFarland, 2004, PNAS)
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/Institutions, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | Pfurtscheller & Lopes da Silva, 1999, Clin Neurophysiol | Pfurtscheller & Lopes da Silva (1999). Event-related EEG/MEG synchronization and desynchronization: basic principles. | Clin Neurophysiol 110:1842–1857 | https://doi.org/10.1016/S1388-2457(99)00141-8 | Review | Definitions, computations, and physiological boundaries; abstract and relevant published content. |
 | Pfurtscheller & Aranibar, 1977, Electroencephalogr Clin Neurophysiol | Pfurtscheller & Aranibar (1977). Event-related cortical desynchronization detected by power measurements of scalp EEG. | Electroencephalogr Clin Neurophysiol 42:817–826 | https://pubmed.ncbi.nlm.nih.gov/67933/ | Original research | Scalp EEG power method; title, bibliographic record, and abstract access point. |

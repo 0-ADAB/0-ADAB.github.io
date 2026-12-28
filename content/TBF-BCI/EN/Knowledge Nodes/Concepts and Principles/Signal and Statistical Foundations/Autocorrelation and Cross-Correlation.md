@@ -1,17 +1,15 @@
 ---
 publish: true
-type: concept
+aliases:
+  - Autocorrelation
+  - Cross-correlation
+  - Autocorrelation function (ACF)
+  - Cross-correlation function (CCF)
+  - Autocorrelation function
+  - Cross-correlation function
 title: Autocorrelation and Cross-Correlation
 description: Second-order similarity and covariance structure for one signal and for pairs of signals as functions of time lag, covering definitional conventions, delay interpretation, spectral relations, finite-sample bias, and applications to neural signals.
-aliases:
-- Autocorrelation
-- Cross-correlation
-- Autocorrelation function (ACF)
-- Cross-correlation function (CCF)
-- Autocorrelation function
-- Cross-correlation function
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-18T17:28:47.729Z
 ---
 
 # Autocorrelation and Cross-Correlation
@@ -34,11 +32,11 @@ An ideal 10 Hz sine wave shifted by 100 ms is in phase with the original signal,
 | Autocovariance/cross-covariance | Expectation of the second-order product after mean removal | Has units; not a dimensionless coefficient. |
 | Pearson correlation | Linear correlation between two sets of paired observations | Aligned times can be viewed as a special case of zero-lag correlation. |
 | Convolution | Integral or sum of the product after shifting and reversing | Different from cross-correlation; complex signals also involve conjugation. |
-| [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Coherence\|Coherence]] | Frequency-specific normalized cross-spectral relationship | Not obtained simply by transforming the cross-correlation coefficient frequency by frequency. |
+| Coherence | Frequency-specific normalized cross-spectral relationship | Not obtained simply by transforming the cross-correlation coefficient frequency by frequency. |
 
 Sources: (Penn State, accessed 2026, STAT 510-1; Penn State, accessed 2026, STAT 510-8; SciPy, accessed 2026, Signal Processing; Bastos & Schoffelen, 2016, Front. Syst. Neurosci.).
 
-Throughout this note, “positive lag of $y$ relative to $x$” is taken as positive: $x(t)^*y(t+\tau)$. Thus, if $y$ is a delayed copy of $x$, the peak may occur at a positive lag. Some statistical software (such as R’s CCF) uses the opposite ordering; the sign convention must be checked against the specific interface definition. The cross-spectrum here consistently uses $X^*Y$, matching the “[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Coherence|Coherence]]” note.
+Throughout this note, “positive lag of $y$ relative to $x$” is taken as positive: $x(t)^*y(t+\tau)$. Thus, if $y$ is a delayed copy of $x$, the peak may occur at a positive lag. Some statistical software (such as R’s CCF) uses the opposite ordering; the sign convention must be checked against the specific interface definition. The cross-spectrum here consistently uses $X^*Y$, matching the “Coherence” note.
 
 ## Core principles and key properties
 
@@ -122,7 +120,7 @@ S_{xy}(f)=T_s\sum_m\gamma_{xy}[m]e^{-i2\pi fmT_s},\qquad
 \gamma_{xy}[m]=\int_{-f_s/2}^{f_s/2}S_{xy}(f)e^{i2\pi fmT_s}df.
 $$
 
-If $x=y$, this is the Wiener–Khinchin relation. For the linear correlation of deterministic finite sequences, its Fourier transform corresponds to $X(f)^*Y(f)$ (with consistent scaling and transforms). The cross-spectrum is generally complex-valued, with the real and imaginary parts carrying different information; the cross-correlation function is the synthesis of the complex cross-spectra across frequencies. For the normalized definition of the cross-spectrum, see “[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Coherence|Coherence]]” in this batch. Sources: (Penn State, accessed 2026, STAT 510-12; SciPy, accessed 2026, Signal Processing).
+If $x=y$, this is the Wiener–Khinchin relation. For the linear correlation of deterministic finite sequences, its Fourier transform corresponds to $X(f)^*Y(f)$ (with consistent scaling and transforms). The cross-spectrum is generally complex-valued, with the real and imaginary parts carrying different information; the cross-correlation function is the synthesis of the complex cross-spectra across frequencies. For the normalized definition of the cross-spectrum, see “Coherence” in this batch. Sources: (Penn State, accessed 2026, STAT 510-12; SciPy, accessed 2026, Signal Processing).
 
 ### Peaks, lags, and delay estimation
 
@@ -150,7 +148,7 @@ Correlation structure can be used both for research interpretation and as a cand
 
 ## Key studies and evidence
 
-Conway et al. (1995, J. Physiol.) simultaneously recorded human MEG and hand EMG during a sustained voluntary contraction task and reported that significant frequency-specific coherence was associated with time-domain synchronization. This human study is an example of the two domains describing physiological coordination; it does not imply that cross-correlation peaks can independently identify the direction of descending conduction, nor does it prove that all motor tasks share the same temporal structure (abstract verified). The frequency range and coherence results of this study are covered in detail in the “[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Coherence|Coherence]]” note.
+Conway et al. (1995, J. Physiol.) simultaneously recorded human MEG and hand EMG during a sustained voluntary contraction task and reported that significant frequency-specific coherence was associated with time-domain synchronization. This human study is an example of the two domains describing physiological coordination; it does not imply that cross-correlation peaks can independently identify the direction of descending conduction, nor does it prove that all motor tasks share the same temporal structure (abstract verified). The frequency range and coherence results of this study are covered in detail in the “Coherence” note.
 
 Bastos & Schoffelen (2016, Front. Syst. Neurosci.) discuss common reference, volume conduction, common input, signal-to-noise ratio, and sample bias through a methods review and simulations. These issues likewise constrain neural interpretations based on multichannel temporal correlation. Their simulations are intended to reveal confounding mechanisms, not to provide clinical validation of the effectiveness of particular BCI-related features.
 
@@ -167,16 +165,16 @@ Sources: (Penn State, accessed 2026, STAT 510-1; Penn State, accessed 2026, STAT
 
 ## Related notes
 
-Related notes in this batch: [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Time-Domain and Frequency-Domain Representations|Time-Domain and Frequency-Domain Representations]]; [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Coherence|Coherence]]; [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Phase and Amplitude|Phase and Amplitude]]. Related topics such as spike correlograms, functional connectivity, and causal inference also exist; their formal node names and existing maintenance sources remain to be verified across the vault.
+Related notes in this batch: Time-Domain and Frequency-Domain Representations; Coherence; Phase and Amplitude. Related topics such as spike correlograms, functional connectivity, and causal inference also exist; their formal node names and existing maintenance sources remain to be verified across the vault.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | Penn State, accessed 2026, STAT 510-1 | Pennsylvania State University. Time Series Basics | STAT 510, Lesson 1 | https://online.stat.psu.edu/stat510/Lesson01 | University course | Weak stationarity, ACF, AR(1); fundamentals of real-valued time series. |
 | Penn State, accessed 2026, STAT 510-8 | Pennsylvania State University. Regression with ARIMA errors, Cross correlation functions, and Relationships between 2 Time Series | STAT 510, Lesson 8 | https://online.stat.psu.edu/stat510/Lesson08 | University course | CCF and lagged regression; uses R’s lag sign convention, while the main text explicitly adopts another convention. |
 | Penn State, accessed 2026, STAT 510-12 | Pennsylvania State University. Spectral Analysis | STAT 510, Lesson 12 | https://online.stat.psu.edu/stat510/Lesson12 | University course | Fourier relationships, integrals, and variance for autocovariance and spectral density; frequency is in cycles/sample, converted to Hz in the main text. |
 | SciPy, accessed 2026, Signal Processing | SciPy. Signal Processing (scipy.signal) | SciPy v1.18.0 Manual (page version at time of access) | https://docs.scipy.org/doc/scipy/tutorial/signal.html | Official technical tutorial | Correlation, Spectral Analysis, and STFT sections; mathematical definitions, windows, spectral scaling, and estimation conditions. |
-| Bastos & Schoffelen, 2016, Front. Syst. Neurosci. | Bastos AM, Schoffelen JM (2016). A Tutorial Review of [[TBF-BS/EN/03_Methods and Models/Data Analysis/Functional Connectivity Analysis\|Functional Connectivity Analysis]] Methods and Their Interpretational Pitfalls | 9:175; published 2016-01-08 | https://doi.org/10.3389/fnsys.2015.00175 | Methods review and simulations | [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Coherence\|Coherence]], phase synchronization, and interpretational pitfalls; does not support inferring causality directly from functional connectivity. |
+| Bastos & Schoffelen, 2016, Front. Syst. Neurosci. | Bastos AM, Schoffelen JM (2016). A Tutorial Review of Functional Connectivity Analysis Methods and Their Interpretational Pitfalls | 9:175; published 2016-01-08 | https://doi.org/10.3389/fnsys.2015.00175 | Methods review and simulations | Coherence, phase synchronization, and interpretational pitfalls; does not support inferring causality directly from functional connectivity. |
 | Halliday et al., 1995, Prog. Biophys. Mol. Biol. | Halliday DM et al. (1995). A framework for the analysis of mixed time series/point process data--theory and application to the study of physiological tremor, single motor unit discharges and electromyograms | 64(2–3):237–278 | https://doi.org/10.1016/S0079-6107(96)00009-0 | Theoretical and applied review (bibliographic information verified) | Scope of mixed continuous time-series and point-process analysis; specific unverified formulas and results are not cited. |
 | Conway et al., 1995, J. Physiol. | Conway BA et al. (1995). Synchronization between motor cortex and spinal motoneuronal pool during the performance of a maintained motor task in man | 489(Pt 3):917–924 | https://doi.org/10.1113/jphysiol.1995.sp021104 | Original human study (abstract verified) | MEG–EMG coherence and time-domain synchronization during a maintained contraction task; not a universal law of movement. |

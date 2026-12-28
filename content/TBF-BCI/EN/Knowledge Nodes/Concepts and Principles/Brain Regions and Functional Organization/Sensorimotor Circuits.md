@@ -1,11 +1,11 @@
 ---
 publish: true
-type: concept
-title: "Sensorimotor Circuits"
-description: "A closed pathway from receptors through the spinal cord, brainstem, cerebellum, basal ganglia, and thalamus back to the cortex, including efference copies and forward models; it is the neural basis of closed-loop brain–computer interfaces and artificial sensory feedback."
-aliases: ["sensorimotor loop", "sensorimotor circuit"]
-review_status: needs_review
-agent: DeepSeek-V4.1-Flash
+aliases:
+  - sensorimotor loop
+  - sensorimotor circuit
+title: Sensorimotor Circuits
+description: A closed pathway from receptors through the spinal cord, brainstem, cerebellum, basal ganglia, and thalamus back to the cortex, including efference copies and forward models; it is the neural basis of closed-loop brain–computer interfaces and artificial sensory feedback.
+created: 2026-12-18T17:58:51.310Z
 ---
 
 # Sensorimotor Circuits
@@ -68,7 +68,7 @@ Sensorimotor rhythms provide a readout of loop state. mu and beta band power dec
 
 ## Key Studies and Evidence
 
-**[[TBF-BS/EN/03_Methods and Models/Causal Interventions/Microstimulation|Microstimulation]] can replace peripheral input.** After electrical pulse trains in area 3b replaced a second flutter stimulus, monkeys could still judge frequency, with nearly identical results for periodic and non-periodic stimulation (Romo et al., 1998, Nature). Limitations: monkeys, a single modality, localized to area 3b.
+**Microstimulation can replace peripheral input.** After electrical pulse trains in area 3b replaced a second flutter stimulus, monkeys could still judge frequency, with nearly identical results for periodic and non-periodic stimulation (Romo et al., 1998, Nature). Limitations: monkeys, a single modality, localized to area 3b.
 
 **Artificial touch can enter the closed loop.** Two monkeys drove a virtual arm with M1 population activity and used ICMS temporal patterns encoding texture to perform a three-alternative discrimination, time-multiplexing recording and stimulation to avoid interference (O'Doherty et al., 2011, Nature). Limitations: few animals, virtual objects.
 
@@ -125,7 +125,7 @@ Classic functional divisions mainly describe the **connection biases** between c
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Physiological Basis of Sensorimotor Rhythms and Movement-Related Modulation|Physiological Basis of Sensorimotor Rhythms and Movement-Related Modulation]] — mu/beta mechanisms.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Prediction Error and Error Monitoring|Prediction Error and Error Monitoring]] — Signal manifestations of prediction error.
 
-## 关键文献与资料
+## References
 
 | Section referred to | Citation in text | Authors/institutions, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

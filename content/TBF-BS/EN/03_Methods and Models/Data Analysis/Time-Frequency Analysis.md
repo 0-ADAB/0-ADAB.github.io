@@ -1,20 +1,15 @@
 ---
 publish: true
-type: method
-title: "Time-Frequency Analysis"
-axis: Methods and Models
-category: "Data Analysis"
-core: false
-description: "Time-frequency analysis describes the power, phase, and temporal changes of different frequency components by performing local spectral decomposition of neurophysiological signals; it is used to study the dynamic activity of sensory, motor, and cognitive processes, but does not directly prove oscillatory sources, circuit mechanisms, or causation."
 aliases:
   - TFA
   - Time-Frequency Analysis
   - Time–Frequency Analysis
+title: Time-Frequency Analysis
+description: Time-frequency analysis describes the power, phase, and temporal changes of different frequency components by performing local spectral decomposition of neurophysiological signals; it is used to study the dynamic activity of sensory, motor, and cognitive processes, but does not directly prove oscillatory sources, circuit mechanisms, or causation.
+created: 2026-11-29T03:33:24.033Z
 tags:
   - Type/Method
   - Layer/Observation
-review_status: needs_review
-agent: "GPT-6"
 ---
 
 # Time-Frequency Analysis
@@ -100,7 +95,7 @@ This separation **is itself a modeled measurement**, not an unambiguous cut betw
 
 - **Neural generators and spatial localization:** A hotspot at a scalp electrode or MEG sensor is not a direct localization of a cortical region; source reconstruction, anatomical information, or invasive recordings are needed for cross-validation. (Gross et al., 2013, NeuroImage)
 - **Causal necessity / sufficiency:** "γ power correlates with accuracy" cannot prove that γ oscillations caused the correct response; only intervention and model testing may support stronger causal claims. (Fries, 2015, Neuron)
-- **Excitatory, inhibitory, or transmitter mechanisms:** For example, increased α power is compatible with attention and inhibitory gating models, but is not equal to directly measuring inhibitory neuron firing or [[TBF-BS/EN/02_Research Objects and Scales/Molecules and Neurotransmitters/GABA|GABA]] concentration. (Jensen & Mazaheri, 2010, Front Hum Neurosci)
+- **Excitatory, inhibitory, or transmitter mechanisms:** For example, increased α power is compatible with attention and inhibitory gating models, but is not equal to directly measuring inhibitory neuron firing or GABA concentration. (Jensen & Mazaheri, 2010, Front Hum Neurosci)
 - **Phase–amplitude coupling corresponding to two independent oscillators:** Sharp waveform peaks, harmonics, and nonstationary transients can all create apparent coupling. (Kramer et al., 2008, J Neurosci Methods; Aru et al., 2015, Curr Opin Neurobiol; Lozano-Soldevilla et al., 2016, Front Comput Neurosci)
 - **A fixed frequency band necessarily containing a rhythm:** If the 1/f background has no significant peak, nonzero narrowband power is not sufficient evidence of rhythm detection. (Donoghue et al., 2022, Eur J Neurosci)
 - **Precise effect onset time:** Time-frequency decomposition has temporal spread, and cluster inference does not independently prove significance at each time point. (Cohen, 2019, NeuroImage; Sassenhagen & Draschkow, 2019, Psychophysiology)
@@ -184,13 +179,13 @@ This separation **is itself a modeled measurement**, not an unambiguous cut betw
 - **Neural oscillations, α rhythm, θ rhythm, γ activity:** Research objects / concepts that need to be tied to the recording source and task.
 - **Local field potential (LFP), electroencephalography (EEG), magnetoencephalography (MEG), intracranial EEG (iEEG):** Different signal sources and spatial scales.
 - **Power spectral density, aperiodic 1/f activity, SPRiNT, IRASA, Morlet wavelet, multitaper method, Hilbert transform, phase–amplitude coupling, burst detection:** Signal-processing sub-methods to be built up step by step.
-- **[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]], statistical inference, artifact control, neural signal decoding, functional connectivity, source reconstruction:** Inference boundaries and technical complementarity.
+- **Reproducibility, statistical inference, artifact control, neural signal decoding, functional connectivity, source reconstruction:** Inference boundaries and technical complementarity.
 
-## 关键文献与资料
+## References
 
 **Key literature and organization notes:** The main text uniformly uses `(Author et al., Year, Journal)`; two authors use `&`, and a single author keeps the single surname. References are listed in ascending order of **the journal's official publication year**, with the same year ordered alphabetically by first author; the 2026 guideline is **online ahead of print / no final volume-pages yet**. Materials are divided into original experiments, simulations and methodological validation, reviews, guidelines, and software papers, to avoid conflating evidence levels. Metadata verification is based mainly on public journal pages, PubMed / PMC bibliographic records, and abstracts; no claim is made of having read all full texts one by one, recomputed all data, or verified independent replication across studies.
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors, year, and paper title | Journal / volume-pages | DOI / permanent entry | Nature of evidence | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Makeig, 1993, Electroencephalogr Clin Neurophysiol) | Makeig S (1993). Auditory event-related dynamics of the EEG spectrum and effects of exposure to tones | Electroencephalogr Clin Neurophysiol 86(4):283–293 | [DOI](https://doi.org/10.1016/0013-4694\(93\)90110-H) | Original EEG experiment / method proposal | Proposed event-related spectral perturbation (ERSP); the specific auditory paradigm cannot represent all sensory tasks |
 | (Tallon-Baudry et al., 1996, J Neurosci) | Tallon-Baudry C; Bertrand O; Delpuech C; Pernier J (1996). Stimulus specificity of phase-locked and non-phase-locked 40 Hz visual responses in human | J Neurosci 16(13):4240–4249 | [DOI](https://doi.org/10.1523/JNEUROSCI.16-13-04240.1996) | Original human EEG experiment | Distinguished stimulus-related phase-locked and non-phase-locked 40 Hz activity; does not prove a universal binding mechanism |

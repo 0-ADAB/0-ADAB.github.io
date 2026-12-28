@@ -1,13 +1,11 @@
 ---
 publish: true
-type: hardware
-title: "Tactile Sensors and Force-Feedback Devices"
-description: "Contact, force, and slip sensing in robotics and brain–computer interfaces, and the structure, calibration, performance, interfaces, and safety boundaries of mechanical tactile and kinesthetic feedback hardware."
 aliases:
-- Tactile sensors and force-feedback devices
-- Tactile sensing and haptic feedback hardware
-review_status: needs_review
-agent: GPT-6.2
+  - Tactile sensors and force-feedback devices
+  - Tactile sensing and haptic feedback hardware
+title: Tactile Sensors and Force-Feedback Devices
+description: Contact, force, and slip sensing in robotics and brain–computer interfaces, and the structure, calibration, performance, interfaces, and safety boundaries of mechanical tactile and kinesthetic feedback hardware.
+created: 2026-12-19T06:26:15.305Z
 ---
 
 # Tactile Sensors and Force-Feedback Devices
@@ -223,13 +221,13 @@ Sources: (Pacchierotti et al., 2017, IEEE Trans. Haptics; Yuan et al., 2017, Sen
 
 Devices used in rehabilitation or medical settings require further verification of applicable populations, control safety, mechanical limits, risk management, and clinical evidence. Complete safety-standard testing or long-term human-use reports for specific medical products were not obtained, so no cross-device maximum safe force, torque, pressure, or feedback-latency limits are provided.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/organization, year, and title | Journal/release information | DOI/stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Dahiya et al., 2010, IEEE Trans. Robot.) | Ravinder S. Dahiya, Giorgio Metta, Maurizio Valle, Giulio Sandini. Tactile Sensing—From Humans to Humanoids | IEEE Transactions on Robotics 26(1), 2010 | [DOI](https://doi.org/10.1109/TRO.2009.2033627) · [Institutional record](https://eprints.gla.ac.uk/85291/) | Engineering review; abstract and bibliographic snippets | Classification and design background of robotic tactile sensing; full text not verified item by item. |
 | (Yuan et al., 2017, Sensors) | Wenzhen Yuan, Siyuan Dong, Edward H. Adelson. GelSight: High-Resolution Robot Tactile Sensors for Estimating Geometry and Force | Sensors 17(12), 2762 | [DOI](https://doi.org/10.3390/s17122762) · [Publisher text](https://www.mdpi.com/1424-8220/17/12/2762) | Original design and technical review; text search snippets | Optical tactile principles, geometric resolution, and force estimation; different prototypes cannot be merged. |
 | (Pacchierotti et al., 2017, IEEE Trans. Haptics) | Claudio Pacchierotti et al. Wearable Haptic Systems for the Fingertip and the Hand: Taxonomy, Review, and Perspectives | IEEE Transactions on Haptics 10(4), 580–600 | [DOI](https://doi.org/10.1109/TOH.2017.2689006) | Professional review; abstract and bibliography verified | Classification and design challenges of wearable tactile devices; not a safety proof for a specific product. |
-| (Fleury et al., 2020, Front. Neurosci.) | Mathis Fleury, Giulia Lioi, Christian Barillot, Anatole Lécuyer. A Survey on the Use of Haptic Feedback for Brain-Computer Interfaces and [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback\|Neurofeedback]] | Frontiers in Neuroscience 14, 528 | [DOI](https://doi.org/10.3389/fnins.2020.00528) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/32655347/) | Professional review; abstract and figure captions verified | BCI tactile feedback, active and reactive loops; does not prove general clinical benefit. |
+| (Fleury et al., 2020, Front. Neurosci.) | Mathis Fleury, Giulia Lioi, Christian Barillot, Anatole Lécuyer. A Survey on the Use of Haptic Feedback for Brain-Computer Interfaces and Neurofeedback | Frontiers in Neuroscience 14, 528 | [DOI](https://doi.org/10.3389/fnins.2020.00528) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/32655347/) | Professional review; abstract and figure captions verified | BCI tactile feedback, active and reactive loops; does not prove general clinical benefit. |
 | (3D Systems, accessed 2026, Touch) | 3D Systems. Touch Haptic Device | Official technical specification webpage, accessed 2026-12-08 | [Official specs](https://www.3dsystems.com/haptics-devices/touch) | Manufacturer material; webpage specification table verified | Workspace, force, degrees of freedom, and interface in the Touch column; not third-party testing. |
 | (Flesher et al., 2021, Science) | Sharlene N. Flesher et al. A brain-computer interface that evokes tactile sensations improves robotic arm control | Science, 2021 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/34016775/) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8715714/) | Original human BCI study; abstract and text search snippets | Single-participant bidirectional BCI, successful-trial times, and artificial touch; not a test of mechanical force-feedback devices. |

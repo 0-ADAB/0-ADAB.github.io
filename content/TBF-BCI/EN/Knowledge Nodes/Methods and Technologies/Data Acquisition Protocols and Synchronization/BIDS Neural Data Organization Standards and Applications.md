@@ -1,18 +1,15 @@
 ---
 publish: true
-type: method
+aliases:
+  - Brain Imaging Data Structure
+  - BIDS
+  - EEG-BIDS
+  - iEEG-BIDS
+  - MEG-BIDS
+  - NIRS-BIDS
 title: BIDS Neural Data Organization Standards and Applications
 description: Explains the rules for organizing neural data under BIDS 1.11.2—directories, naming, metadata, events, and multimodal organization—as well as raw data, derivative data, validation, conversion, and reproducible BCI workflows.
-aliases:
-- Brain Imaging Data Structure
-- BIDS
-- EEG-BIDS
-- iEEG-BIDS
-- MEG-BIDS
-- NIRS-BIDS
-- Brain Imaging Data Structure
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-19T06:26:14.969Z
 ---
 
 # BIDS Neural Data Organization Standards and Applications
@@ -407,9 +404,9 @@ The 2019 software paper by Appelhoff et al. introduced the organization of elect
 - Data organization does not automatically satisfy privacy, ethics, data licensing, or access-control requirements.
 - This round verified only the formal specification web pages, tool documentation, and the public identity/abstracts of papers; no real dataset was available for conversion and independent validation. The complete cross-modal fields, coordinate systems, and uncovered derivative formats should be confirmed item by item against the target version at implementation time.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Nature of source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | Gorgolewski et al., 2016, Sci Data | Gorgolewski KJ et al. The brain imaging data structure, a format for organizing and describing outputs of neuroimaging experiments. | 3:160044 | https://doi.org/10.1038/sdata.2016.44 | Original specification paper | Verified against the formal specification reference list; initial positioning of the standard |
 | Poldrack et al., 2024, Imaging Neurosci | Poldrack RA et al. The past, present, and future of the brain imaging data structure (BIDS). | 2; 2024 | https://pmc.ncbi.nlm.nih.gov/articles/PMC11415029/ | Historical and review | Public full-text historical table; distinction between extension incorporation and paper year |
@@ -421,8 +418,8 @@ The 2019 software paper by Appelhoff et al. introduced the organization of elect
 | BIDS, 1.11.2, Common principles | BIDS Specification. Common principles. | 1.11.2; verified 2026-12-08 | https://bids-specification.readthedocs.io/en/stable/common-principles.html | Formal specification | stable page shows 1.11.2; naming, inheritance, data hierarchy |
 | BIDS, 1.11.2, Dataset description | BIDS Specification. Dataset description. | 1.11.2; verified 2026-12-08 | https://bids-specification.readthedocs.io/en/stable/modality-agnostic-files/dataset-description.html | Formal specification | Name, BIDSVersion, derivative data provenance |
 | BIDS, 1.11.2, Events | BIDS Specification. Events. | 1.11.2; verified 2026-12-08 | https://bids-specification.readthedocs.io/en/stable/modality-agnostic-files/events.html | Formal specification | onset, duration, additional columns, temporal precision |
-| BIDS, 1.11.2, EEG | BIDS Specification. [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography\|Electroencephalography]]. | 1.11.2; verified 2026-12-08 | https://bids-specification.readthedocs.io/en/stable/modality-specific-files/electroencephalography.html | Formal specification | Formats, required JSON fields, channels, electrodes, and coordinates |
-| BIDS, 1.11.2, iEEG | BIDS Specification. Intracranial [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography\|Electroencephalography]]. | 1.11.2; verified 2026-12-08 | https://bids-specification.readthedocs.io/en/stable/modality-specific-files/intracranial-electroencephalography.html | Formal specification | Permitted formats, coordinates, and localization |
+| BIDS, 1.11.2, EEG | BIDS Specification. Electroencephalography. | 1.11.2; verified 2026-12-08 | https://bids-specification.readthedocs.io/en/stable/modality-specific-files/electroencephalography.html | Formal specification | Formats, required JSON fields, channels, electrodes, and coordinates |
+| BIDS, 1.11.2, iEEG | BIDS Specification. Intracranial Electroencephalography. | 1.11.2; verified 2026-12-08 | https://bids-specification.readthedocs.io/en/stable/modality-specific-files/intracranial-electroencephalography.html | Formal specification | Permitted formats, coordinates, and localization |
 | BIDS, 1.11.2, NIRS | BIDS Specification. Near-Infrared Spectroscopy. | 1.11.2; verified 2026-12-08 | https://bids-specification.readthedocs.io/en/stable/modality-specific-files/near-infrared-spectroscopy.html | Formal specification | SNIRF and the single-run constraint |
 | BIDS, 1.11.2, Motion | BIDS Specification. Motion. | 1.11.2; verified 2026-12-08 | https://bids-specification.readthedocs.io/en/stable/modality-specific-files/motion.html | Formal specification | tracksys, channels, reference frames, and synchronization |
 | BIDS, 1.11.2, EMG | BIDS Specification. Electromyography. | 1.11.2; verified 2026-12-08 | https://bids-specification.readthedocs.io/en/stable/modality-specific-files/electromyography.html | Formal specification | Independent EMG modality, placement and synchronization requirements |

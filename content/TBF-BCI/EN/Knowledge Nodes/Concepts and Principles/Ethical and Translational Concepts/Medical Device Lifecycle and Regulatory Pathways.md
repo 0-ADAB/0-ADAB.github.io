@@ -1,11 +1,13 @@
 ---
 publish: true
-type: concept
+aliases:
+  - Medical Device Lifecycle Regulation
+  - Medical Device Registration Pathways
+  - Registration and Filing Procedures
+  - Marketing Authorization Pathways
 title: Medical Device Lifecycle and Regulatory Pathways
 description: The lifecycle regulatory pathway of medical devices from research and development, registration or filing, through post-market surveillance, re-evaluation, and market withdrawal, including market access procedures determined by classification, technical review and quality management system inspection, changes and renewals, obligations of certificate holders, and the boundaries of their application to brain–computer interface products.
-aliases: [Medical Device Lifecycle Regulation, Medical Device Registration Pathways, Registration and Filing Procedures, Marketing Authorization Pathways]
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-18T17:28:47.846Z
 ---
 
 Medical device lifecycle and regulatory pathways refer to the stages of a medical device from design and development, registration (marketing authorization), manufacturing, distribution, and use to post-market surveillance, re-evaluation, and eventual market withdrawal, together with the statutory application procedures, review requirements, and obligations of certificate holders at each stage.
@@ -30,7 +32,7 @@ Medical device lifecycle and regulatory pathways refer to the stages of a medica
 
 **Boundaries and Excluded Content**
 
-- This page addresses "procedures and obligations" and does not elaborate the technical methods of risk control (see "[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Medical Device Risk Management|Medical Device Risk Management]]\_Completed") or the statistical design and ethical review details of clinical trials (see "[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Basic Concepts of Clinical Trials and Post-Market Surveillance|Basic Concepts of Clinical Trials and Post-Market Surveillance]]\_Completed").
+- This page addresses "procedures and obligations" and does not elaborate the technical methods of risk control (see "Medical Device Risk Management\_Completed") or the statistical design and ethical review details of clinical trials (see "Basic Concepts of Clinical Trials and Post-Market Surveillance\_Completed").
 - The focus is primarily on China's National Medical Products Administration (NMPA) system. Other jurisdictions (such as the U.S. FDA's premarket notification and premarket approval, and the European Union medical device regulations' classification and notified body pathways) can be compared on the logic that "risk classification determines review intensity," but their procedures, timelines, and responsible parties differ and cannot be directly converted; this page does not compare cross-jurisdictional details.
 - A registration certificate demonstrates safety, effectiveness, and quality controllability "within the approved scope"; it does not replace clinical use decisions, health insurance payment access, operator training, or institutional qualification requirements.
 - Timelines are statutory procedural milestones or upper limits, not actual project schedules.
@@ -93,9 +95,9 @@ The evidence structure of this page relies mainly on regulatory texts, supplemen
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Total Lifecycle Cost and Payment Accessibility|Total Lifecycle Cost and Payment Accessibility]] — Economic accessibility after market access.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Ethical and Translational Concepts/Equity and Accessibility in Neurotechnology|Equity and Accessibility in Neurotechnology]] — How access pathways affect actual availability to different populations.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| No. | Document title | Author/institution | Year | Source type | Link |
 |---|---|---|---|---|---|
 | S1 | Regulation on the Supervision and Administration of Medical Devices (State Council Order No. 739, amended by State Council Order No. 797, effective 2025-01-20) | State Council | 2021/2025 amendment | Administrative regulation (full text on government website) | https://www.samr.gov.cn/rzjgs/zcfg/art/2021/art\_080c6dd958204f6885410080853e78f1.html |
 | S2 | Provisions for the Administration of Medical Device Registration and Filing (State Administration for Market Regulation Order No. 47) | State Administration for Market Regulation | 2021 | Departmental rule (full text on government website) | https://www.gov.cn/zhengce/2021-08/31/content\_5723519.htm |

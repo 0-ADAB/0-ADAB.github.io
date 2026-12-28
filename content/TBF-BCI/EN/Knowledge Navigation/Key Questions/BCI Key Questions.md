@@ -1,8 +1,8 @@
 ---
 publish: true
-title: BCI Evaluation and Translation
-description: Thematic reading-entry skeleton for BCI evaluation and translation, listing topic entries by scientific validity, technical performance, system validation, human factors, clinical evidence, real-world deployment, ethics and regulation, and industry and products. Professional curation has not yet been completed, and this is not a verified scientific review.
-created: 2026-12-19T06:26:16.141Z
+title: BCI Key Questions
+description: Thematic reading-entry skeleton for BCI key questions, listing topic entries by observability, decodability, long-term stability, individual differences, real-time reliability, neural writing, safety and biocompatibility, clinical gaps, and cost and ethics. Professional curation has not yet been completed, and this is not a verified scientific review.
+created: 2026-12-27T04:11:53.645Z
 ---
 
 # BCI Evaluation and Translation
@@ -24,7 +24,7 @@ How is effectiveness validated and how does a system move toward real-world use?
 
 ## Reviewed Topics and Knowledge Nodes
 
-No formal knowledge content from this package has been connected yet. Reviewed content will be introduced later from [[TBF-BCI/EN/Knowledge Curation/index|BCI Knowledge Curation Overview]] and [[TBF-BCI/EN/Knowledge Nodes/index|BCI Knowledge Nodes Overview]].
+No formal knowledge content from this package has been connected yet. Reviewed content will be introduced later from [[TBF-BCI/EN/Knowledge Curation/Index|BCI Knowledge Curation Overview]] and [[TBF-BCI/EN/Knowledge Nodes/Index|BCI Knowledge Nodes Overview]].
 
 ## Reading Path
 

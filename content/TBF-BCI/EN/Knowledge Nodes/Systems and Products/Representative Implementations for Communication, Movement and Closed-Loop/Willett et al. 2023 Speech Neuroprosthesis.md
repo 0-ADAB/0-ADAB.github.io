@@ -1,14 +1,12 @@
 ---
 publish: true
-type: system
-title: "Willett et al. 2023 Speech Neuroprosthesis"
-description: "A single-participant speech neuroprosthesis reported in Nature in 2023: intracortical microelectrode arrays were implanted in the ventral premotor cortex (area 6v) and Broca's area (area 44) of a person with ALS who has anarthria (online decoding used area 6v); a five-layer GRU/CTC phoneme decoder and a 125,000-word trigram language model convert attempted speech into text in real time; the study reported word error rates of 9.1% for a 50-word vocabulary and 23.8% for a 125,000-word vocabulary and a mean speech rate of 62 words per minute, and the page also explains the single-case evidence and its translational boundaries."
 aliases:
   - Willett 2023 Speech Neuroprosthesis
   - High-Performance Speech Neuroprosthesis (Willett 2023)
   - Speech neuroprosthesis (Willett et al., 2023)
-review_status: needs_review
-agent: GPT-6.2
+title: Willett et al. 2023 Speech Neuroprosthesis
+description: "A single-participant speech neuroprosthesis reported in Nature in 2023: intracortical microelectrode arrays were implanted in the ventral premotor cortex (area 6v) and Broca's area (area 44) of a person with ALS who has anarthria (online decoding used area 6v); a five-layer GRU/CTC phoneme decoder and a 125,000-word trigram language model convert attempted speech into text in real time; the study reported word error rates of 9.1% for a 50-word vocabulary and 23.8% for a 125,000-word vocabulary and a mean speech rate of 62 words per minute, and the page also explains the single-case evidence and its translational boundaries."
+created: 2026-12-19T06:26:15.444Z
 ---
 
 # Willett et al. 2023 Speech Neuroprosthesis
@@ -53,7 +51,7 @@ The paper's design goal was to test whether "large vocabulary, high speed, real-
 
 This page did not verify the amplifier model, electrode impedance, complete surgical records, online end-to-end latency, or system power consumption; this node does not fill in these parameters by inference from similar systems. The channel counts in the table are array specifications and do not mean that all 256 channels were used in every analysis; online decoding used only area 6v recordings and not area 44 (the latter contains little information about speech production) (Willett et al., 2023, Nature, main text).
 
-For the anatomical and functional background of area 6v and area 44, see "[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Speech Production and Language Networks|Speech Production and Language Networks]]" and "[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Premotor Cortex and Supplementary Motor Area|Premotor Cortex and Supplementary Motor Area]]"; for the physiological basis of spiking signals, see "[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Action Potential|Action Potential]]". This page does not repeat the electrophysiological principles in those nodes.
+For the anatomical and functional background of area 6v and area 44, see "Speech Production and Language Networks" and "Premotor Cortex and Supplementary Motor Area"; for the physiological basis of spiking signals, see "Action Potential". This page does not repeat the electrophysiological principles in those nodes.
 
 ## Data and Control Flow
 
@@ -190,9 +188,9 @@ This page checked the abstract, main text, Table 1, figure captions, and data/co
 
 The following topics are directly related to this page, but currently only empty templates exist in the knowledge base or they have not yet been built; they are listed as pending construction: Utah microelectrode arrays, language model–assisted neural speech decoding, intracortical extracellular recording, speech synthesis and vocoders, signal stationarity and nonstationarity, and cross-session and cross-participant decoding.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Willett et al., 2023, Nature) | Willett FR, Kunz EM, Fan C, Avansino DT, Wilson GH, Choi EY, Kamdar F, Glasser MF, Hochberg LR, Druckmann S, Shenoy KV, Henderson JM. A high-performance speech neuroprosthesis. | Nature. 2023;620(7976):1031-1036; published online 2023-08-23; PMID 37612500; PMCID PMC10468393; CC BY 4.0. | https://doi.org/10.1038/s41586-023-06377-x; https://pmc.ncbi.nlm.nih.gov/articles/PMC10468393/ | Original research (single-case clinical study) | Verified the abstract, main text, Table 1, figure captions, and data/code statements of the open-access PMC full text. Supports: system architecture, training and online workflow, online/offline performance, neural representations, and the authors' stated limitations. Limitations: single case, single etiology and language; all details of the supplementary methods were not obtained, and the study was not independently reproduced; adverse events and long-term safety were not fully checked. |
 | (Willett et al., 2023, bioRxiv) | Willett FR, Kunz EM, Fan C, Avansino DT, et al. A high-performance speech neuroprosthesis. | bioRxiv preprint; 2023-01-21; later published formally in Nature 2023. | https://doi.org/10.1101/2023.01.21.524489 | Preprint | Crossref relation and bibliographic record verified. Supports: version evolution and the preprint entry point. Limitations: preprint content may differ from the published version; the performance values on this page follow the Nature/PMC version, and the two versions were not compared paragraph by paragraph. |

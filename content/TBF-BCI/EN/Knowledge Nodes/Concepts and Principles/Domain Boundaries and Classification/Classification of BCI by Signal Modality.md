@@ -1,13 +1,11 @@
 ---
 publish: true
-type: concept
-title: "Classification of Brain-Computer Interfaces by Signal Modality"
-description: "A classification dimension of brain-computer interfaces based on the measured physical quantity (electrical, magnetic, hemodynamic, ultrasonic, and metabolic), covering the definitions, spatiotemporal scales, and paradigm coupling of each modality."
 aliases:
   - BCI Signal Modality Classification
   - Signal Modality Axis
-review_status: needs_review
-agent: ""
+title: Classification of Brain-Computer Interfaces by Signal Modality
+description: A classification dimension of brain-computer interfaces based on the measured physical quantity (electrical, magnetic, hemodynamic, ultrasonic, and metabolic), covering the definitions, spatiotemporal scales, and paradigm coupling of each modality.
+created: 2026-12-18T18:02:18.703Z
 ---
 
 # Classification of Brain-Computer Interfaces by Signal Modality
@@ -86,9 +84,9 @@ Modality is not the determining factor of performance. Differences within a moda
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/Levels of Research Evidence and Bias|Levels of Research Evidence and Bias]]: an assessment framework for differences in the amount of evidence across modalities.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/Calibration Time and Training Burden|Calibration Time and Training Burden]]: the user-side cost of differences between modalities.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/Institution, Year, and Title | Journal/Publication Information | DOI/Permanent Link | Source Type | Main Support and Limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Wolpaw et al., 2002, Clin Neurophysiol) | Wolpaw JR, Birbaumer N, McFarland DJ, Pfurtscheller G, Vaughan TM. 2002. Brain–computer interfaces for communication and control | Clin Neurophysiol, 113(6): 767–791 | https://doi.org/10.1016/S1388-2457(02)00057-3 | Review / definition paper | Supports the definition of BCI and the paradigm dimensions (does not include a modality classification table); bibliographic record verified only |
 | (Lebedev & Nicolelis, 2017, Physiol Rev) | Lebedev MA, Nicolelis MAL. 2017. Brain-Machine Interfaces: From Basic Science to Neuroprostheses and Neurorehabilitation | Physiol Rev, 97(2): 767–837 | https://doi.org/10.1152/physrev.00027.2016 | Peer-reviewed review | Supports organizing the signal taxonomy by recording technology; bibliographic record verified only |
@@ -101,10 +99,10 @@ Modality is not the determining factor of performance. Differences within a moda
 | (Hochberg et al., 2006, Nature) | Hochberg LR, Serruya MD, Friehs GM, et al. 2006. Neuronal ensemble control of prosthetic devices by a human with tetraplegia | Nature, 442(7099): 164–171 | https://doi.org/10.1038/nature04970 | Original research (single case) | Supports that intracortical arrays provide both unit activity and field potentials and can drive external devices; bibliographic record verified only |
 | (Wu et al., 2024, J Neural Eng) | Wu X, Wellington S, Fu Z, Zhang D. 2024. Speech decoding from stereo-electroencephalography (sEEG) signals using advanced deep learning methods | J Neural Eng, 21(3): 036055 | https://doi.org/10.1088/1741-2552/ad593a | Original research | Supports the use of SEEG for speech decoding; bibliographic record verified only, performance data not extracted |
 | (Birbaumer et al., 1999, Nature) | Birbaumer N, Ghanayim N, Hinterberger T, et al. 1999. A spelling device for the paralysed | Nature, 398(6725): 297–298 | https://doi.org/10.1038/18581 | Original research (short communication) | Supports the use of slow cortical potentials for spelling; brief, with limited methodological detail; bibliographic record verified only |
-| (Baillet, 2017, Nat Neurosci) | Baillet S. 2017. [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Magnetoencephalography\|Magnetoencephalography]] for brain electrophysiology and imaging | Nat Neurosci, 20(3): 327–339 | https://doi.org/10.1038/nn.4504 | Peer-reviewed review | Supports millisecond-scale source imaging by MEG and the difficulty of signal interpretation; abstract verified only |
+| (Baillet, 2017, Nat Neurosci) | Baillet S. 2017. Magnetoencephalography for brain electrophysiology and imaging | Nat Neurosci, 20(3): 327–339 | https://doi.org/10.1038/nn.4504 | Peer-reviewed review | Supports millisecond-scale source imaging by MEG and the difficulty of signal interpretation; abstract verified only |
 | (Mellinger et al., 2007, NeuroImage) | Mellinger J, Schalk G, Braun C, et al. 2007. An MEG-based brain–computer interface (BCI) | NeuroImage, 36(3): 581–593 | https://doi.org/10.1016/j.neuroimage.2007.03.019 | Original research (6 subjects) | Supports the feasibility of MEG-BCI, mu/beta amplitude modulation, and control acquired within 32 minutes of training; small sample, requires magnetic shielding |
 | (Logothetis, 2008, Nature) | Logothetis NK. 2008. What we can do and what we cannot do with fMRI | Nature, 453(7197): 869–878 | https://doi.org/10.1038/nature06976 | Peer-reviewed review | Supports the hemodynamic nature of BOLD and constraints on its interpretation; abstract verified only |
-| (Weiskopf et al., 2004, IEEE Trans Biomed Eng) | Weiskopf N, Mathiak K, Bock SW, et al. 2004. Principles of a [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Based on Real-Time [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Brain Signal Acquisition and Localization/Functional Magnetic Resonance Imaging (fMRI)\|Functional Magnetic Resonance Imaging (fMRI)]] | IEEE Trans Biomed Eng, 51(6): 966–970 | https://doi.org/10.1109/TBME.2004.827063 | Original research (methods) | Supports the 1.3 s feedback delay of real-time fMRI-BCI and self-regulation of local brain regions; abstract verified only |
+| (Weiskopf et al., 2004, IEEE Trans Biomed Eng) | Weiskopf N, Mathiak K, Bock SW, et al. 2004. Principles of a Brain-Computer Interface (BCI) Based on Real-Time Functional Magnetic Resonance Imaging (fMRI) | IEEE Trans Biomed Eng, 51(6): 966–970 | https://doi.org/10.1109/TBME.2004.827063 | Original research (methods) | Supports the 1.3 s feedback delay of real-time fMRI-BCI and self-regulation of local brain regions; abstract verified only |
 | (Ruiz et al., 2014, Biol Psychol) | Ruiz S, Buyukturkoglu K, Rana M, Birbaumer N, Sitaram R. 2014. Real-time fMRI brain computer interfaces: self-regulation of single brain regions to networks | Biol Psychol, 95: 4–20 | https://doi.org/10.1016/j.biopsycho.2013.04.010 | Peer-reviewed review | Supports the use of real-time fMRI neurofeedback for self-regulation from single brain regions to networks; this is neurofeedback rather than communication control |
 | (Naseer & Hong, 2015, Front Hum Neurosci) | Naseer N, Hong K-S. 2015. fNIRS-based brain-computer interfaces: a review | Front Hum Neurosci, 9: 3 | https://doi.org/10.3389/fnhum.2015.00003 | Peer-reviewed review | Supports the current state of brain regions, tasks, and classifiers in fNIRS-BCI and seconds-scale hemodynamic responses; an erratum exists (10.3389/fnhum.2015.00172) |
 | (Fazli et al., 2012, NeuroImage) | Fazli S, Mehnert J, Steinbrink J, et al. 2012. Enhanced performance by a hybrid NIRS–EEG brain computer interface | NeuroImage, 59(1): 519–529 | https://doi.org/10.1016/j.neuroimage.2011.07.084 | Original research | Supports complementary information from EEG and NIRS, improvement in more than 90% of participants, and mean improvement of 5% (p<0.01), with hemodynamic delay limiting bit-rate gains; limited sample |

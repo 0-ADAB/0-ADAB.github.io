@@ -38,7 +38,7 @@ This page is a group overview and internal reading index. It is not a new curati
 
 ## Group Content Index
 
-The reading questions below inherit the master blueprint's editorial questions directly; links point only to the same-name structural review drafts readable in this round and do not indicate reviewed or publishable status. Objects still to be built or not re-readable in this round retain their original names, with no fabricated wikilinks.
+The reading questions below inherit the master blueprint's editorial questions directly. Objects still to be built or not re-readable in this round retain their original names, with no fabricated wikilinks.
 
 ### 1. Interfaces, Measurement, and Recording Scales
 
@@ -108,16 +108,16 @@ These paths serve different reading needs; numbers correspond to the index above
 
 ## Relationship to Other Curation Groups
 
-- [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/index|Topical Reviews]]: provides coherent explanations of scientific foundations, system workflows, technologies, and applications.
-- [[TBF-BCI/EN/Knowledge Curation/Question Reviews/index|Question Reviews]]: organizes existing research, evidence disagreements, and limitations around cross-node difficulties.
+- [[TBF-BCI/EN/Knowledge Curation/Topic Reviews/Index|Topical Reviews]]: provides coherent explanations of scientific foundations, system workflows, technologies, and applications.
+- [[TBF-BCI/EN/Knowledge Curation/Question Reviews/Index|Question Reviews]]: organizes existing research, evidence disagreements, and limitations around cross-node difficulties.
 
 For example, when studying differences between EEG and immersive recording, one can first read R-16 and R-17 in Topical Reviews to understand each system, then read the conditional comparisons in D-01, D-04, and D-05; if the question extends to long-term signal stability, turn to P-03 and P-04. This order is only a reading suggestion, not a technology-selection conclusion.
 
 ## Construction Status and Maintenance Notes
 
-As of this index compilation (2026-12-09), the master blueprint lists 20 candidate topics; according to prior generation records, 1 structural review draft exists, of which 0 can be read in the current environment and 1 was previously generated but cannot be re-read in this round, with 19 pending construction. Formal scientific review status has not been verified. The above is an internal construction snapshot, not a real-time statistic or official completion metric.
+As of this index compilation (2026-12-09), the master blueprint lists 20 candidate topics; formal scientific review status has not been verified. The above is an internal construction snapshot, not a real-time statistic or official completion metric.
 
-Maintenance should follow actual files and review records: update corresponding titles and links after nodes are created or renamed; update status only after drafts are reviewed; feed knowledge and evidence gaps back to Foundation; formal navigation should link to content that has reading value and has passed review. File existence, index coverage, or draft completion must not be equated with scientific acceptance.
+Maintenance should follow actual files and review records: update corresponding titles and links after nodes are created or renamed; feed knowledge and evidence gaps back to Foundation; formal navigation should link to content that has reading value and has passed review.
 
 The suggested location for this page is `02_Knowledge Curation/01_Technology Comparisons/`. The existing index name recorded in the blueprint is `index`; if that file already exists in the actual repository, first check its content and references, then integrate or rename it to this page to avoid maintaining two synonymous indexes. The old index was neither read nor modified in this round.
 

@@ -11,8 +11,8 @@ agent: GPT-6.2
 # BCI Performance, Task and User Evaluation Frameworks
 
 > **Topic introduction:** Organized along evaluation objects and metric conventions, this topic extends from algorithmic performance of brain–computer interfaces (BCIs) to interactive tasks, system operation, user experience, functional benefit, and real life. The focus is on clarifying what each metric measures, how it is obtained, under what conditions it is comparable, and which conclusions it cannot support.
->
-> **Evidence boundary:** This is a deepened structural review draft. Candidate metrics, evaluation methods, and questions are organized according to the master blueprint; reviewed Foundation main text, original metric definitions, and actual research materials have not yet been obtained. No unverified formulas, performance numbers, clinical thresholds, or cross-technology rankings are provided.
+
+Candidate metrics, evaluation methods, and questions are organized according to the master blueprint; reviewed Foundation main text, original metric definitions, and actual research materials have not yet been obtained. No unverified formulas, performance numbers, clinical thresholds, or cross-technology rankings are provided.
 
 ## Topic Scope and Reading Objectives
 
@@ -147,7 +147,7 @@ A single successful demonstration does not replace sustained-operation evaluatio
 
 ### 11. Calibration Time, Learning, and User Burden
 
-C-127 [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/Calibration Time and Training Burden|Calibration Time and Training Burden]] is the core, combined with Q-020 and Q-022.
+C-127 Calibration Time and Training Burden is the core, combined with Q-020 and Q-022.
 
 Distinguish device preparation, initial calibration, daily recalibration, user practice, task execution, error recovery, and technical-support time. Specific studies should record task conditions, user and model changes, and actual evaluation.
 
@@ -155,7 +155,7 @@ Model-training computation time alone must not be treated as the user's total pr
 
 ### 12. Usability, User Experience, and Autonomy of Control
 
-C-110, M-152 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/System Usability Scale (SUS) and User Interviews|System Usability Scale (SUS) and User Interviews]], and M-155 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Experiments, Benchmarks and Clinical Evaluation/Medical Device Usability Engineering and Human Factors Validation|Medical Device Usability Engineering and Human Factors Validation]] are the core, supplemented by C-083 and Q-019.
+C-110, M-152 System Usability Scale (SUS) and User Interviews, and M-155 Medical Device Usability Engineering and Human Factors Validation are the core, supplemented by C-083 and Q-019.
 
 | Reading dimension | Actual evidence to be verified |
 | --- | --- |
@@ -238,6 +238,6 @@ Specific formulas, scales, values, clinical thresholds, and cross-study comparab
 
 The above are candidate mappings; formal nodes have not been confirmed. Further reading directions: R-05, R-12, R-13, R-14, R-15, R-22 to R-27, R-32, R-34, R-36; D-20; P-05, P-07, P-09, P-10. Candidate navigation entries: N/E02, N/E04.
 
-## 关键文献与资料
+## References
 
 Editorial basis: R-33 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_; _Three-Stage Knowledge Organization Principles v1.0_; Topic Review Template v0.1; _BCI Knowledge Curation Construction Agent Prompt v1.0_. The above materials serve only scope and organizational conventions, not metric definitions, performance, or clinical evidence. Reviewed Foundation main text and original studies have not been obtained, so no scientific citations or reference table are generated for now.

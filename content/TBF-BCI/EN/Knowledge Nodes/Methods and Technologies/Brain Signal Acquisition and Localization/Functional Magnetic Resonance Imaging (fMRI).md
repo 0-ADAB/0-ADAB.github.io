@@ -1,12 +1,10 @@
 ---
 publish: true
-type: method
-title: "Functional Magnetic Resonance Imaging (fMRI)"
-description: "Offline high-spatial-resolution imaging based on BOLD contrast, used for brain-region localization and decoding feasibility calibration; limited by hemodynamic delay, making it difficult to use in online closed loops."
-aliases: [Functional Magnetic Resonance Imaging]
-review_status: needs_review
-agent: DeepSeek-V4.1-Flash
-source: "Copied from Brain Science Forest: forAccess/03_Methods and Models Axis/Neural Activity Measurement/Functional Magnetic Resonance Imaging.md (2026-12-07, Phase-2 1:1 correspondence replacement, blueprint entry M-008)"
+aliases:
+  - Functional Magnetic Resonance Imaging
+title: Functional Magnetic Resonance Imaging (fMRI)
+description: Offline high-spatial-resolution imaging based on BOLD contrast, used for brain-region localization and decoding feasibility calibration; limited by hemodynamic delay, making it difficult to use in online closed loops.
+created: 2026-12-19T06:26:15.105Z
 ---
 
 # Functional Magnetic Resonance Imaging (fMRI)
@@ -139,7 +137,7 @@ The table below lists, by "problem—effect and identification—checking and ha
 For BCI, reproducibility determines whether decoding conclusions that hold on someone else's data can become deliverable system performance, so four things often conflated must be separated and evaluated individually.
 
 1. **Acquisition/measurement reliability:** Are the same measurements in the same person stable across sessions? For example, the mean test–retest reliability of commonly used individual-difference metrics from task fMRI is not ideal in comprehensive studies; this does not mean that group-average task activation has no reproducibility. (Elliott et al., 2020, Psychol Sci)
-2. **[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]] of statistical results:** Does another team obtain the same results with the same data and code? Multi-team parallel analyses reveal that analytic strategy itself produces substantial heterogeneity. (Botvinik-Nezer et al., 2020, Nature)
+2. **Reproducibility of statistical results:** Does another team obtain the same results with the same data and code? Multi-team parallel analyses reveal that analytic strategy itself produces substantial heterogeneity. (Botvinik-Nezer et al., 2020, Nature)
 3. **Replicability in independent samples:** Can similar effects be robustly found in another sample? Small-sample task studies and whole-brain association studies should assess power and effect size separately. (Turner et al., 2018, Commun Biol; Marek et al., 2022, Nature)
 4. **Transferability across conditions:** Can findings transfer to new devices, age groups, tasks, populations, or clinical environments? Sufficient scan duration can improve the stability of some individual-network and predictive metrics, but it does not automatically resolve out-of-domain generalization. (Gordon et al., 2017, Neuron; Ooi et al., 2025, Nature)
 
@@ -177,7 +175,7 @@ This section is layered by source of evidence, so that BCI designers can judge w
 ### C. Methodological validation and clinical assistance
 
 - **Statistical inference testing:** Large-scale null-model testing found false-positive control problems in some cluster-inference procedures; multi-team analysis also showed that the same data can yield different reasonable results. (Eklund et al., 2016, PNAS; Botvinik-Nezer et al., 2020, Nature)
-- **[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability|Reliability]] and study design:** Task activation, individual repeated measures, whole-brain brain–behavior associations, and prediction impose different reliability constraints; longer scans can help some prediction tasks, but the benefit varies with the research goal. (Elliott et al., 2020, Psychol Sci; Marek et al., 2022, Nature; Ooi et al., 2025, Nature; Sadil & Lindquist, 2026, Imaging Neurosci)
+- **Reliability and study design:** Task activation, individual repeated measures, whole-brain brain–behavior associations, and prediction impose different reliability constraints; longer scans can help some prediction tasks, but the benefit varies with the research goal. (Elliott et al., 2020, Psychol Sci; Marek et al., 2022, Nature; Ooi et al., 2025, Nature; Sadil & Lindquist, 2026, Imaging Neurosci)
 - **Clinical presurgical language mapping:** A 2025 working-group guideline recommends attention to task feasibility, quality control, reporting transparency, and clinical outcome assessment; its nature is a practice recommendation, not proof that fMRI can independently replace intraoperative verification. (Voets et al., 2025, Apert Neuro)
 
 ## Relationship with other methods
@@ -214,11 +212,11 @@ What can be extrapolated is limited to brain-region–task relationships, the cl
 
 > The remaining candidate terms in this section do not yet have pages in this library and are kept as plain text.
 
-## 关键文献与资料
+## References
 
 **Usage note (applies equally to BCI citations):** The main text consistently uses author–year citations in the form "author—year—journal abbreviation"; multiple works are separated by semicolons. The table below prioritizes verified DOIs for formal papers; the DOI for Dale and Buckner (1997) contains special characters, so the PubMed permanent record is used here to avoid Obsidian Markdown link-parsing problems. **"Source type" distinguishes primary research, method development, reviews, and guidelines; guidelines are normative recommendations and cannot be treated as experimental causal evidence.**
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors and paper title | Journal/volume–pages | DOI/permanent link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Ogawa et al., 1990, PNAS) | Ogawa S, Lee TM, Kay AR, Tank DW. Brain magnetic resonance imaging with contrast dependent on blood oxygenation. | PNAS, 87(24):9868–9872 | [DOI](https://doi.org/10.1073/pnas.87.24.9868) | Primary research/animal experiment | Establishes the basis of endogenous deoxyhemoglobin susceptibility contrast; not direct localization of human cognitive activity. |
 | (Kwong et al., 1992, PNAS) | Kwong KK, et al. Dynamic magnetic resonance imaging of human brain activity during primary sensory stimulation. | PNAS, 89(12):5675–5679 | [DOI](https://doi.org/10.1073/pnas.89.12.5675) | Primary research/human task experiment | Pioneer of dynamic functional imaging during sensory stimulation in humans; does not imply direct recording of neural electrical activity. |

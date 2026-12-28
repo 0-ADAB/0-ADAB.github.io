@@ -1,21 +1,15 @@
 ---
 publish: true
-type: method
-title: "Information-Theoretic Analysis"
-axis: Methods and Models
-category: "Data Analysis"
-core: false
-description: "Information-theoretic analysis uses entropy, mutual information, conditional mutual information, transfer entropy, and multivariate information decomposition to quantify the statistical information that neural activity carries about stimuli, behavior, or other neural signals, together with its temporal relationships, while requiring explicit treatment of finite-sample bias, nonstationarity, and the boundaries of causal inference."
 aliases:
   - Information Theory Analysis
   - Neural Information Theory Analysis
   - Information-Theoretic Analysis
-  - Information Theory Analysis
+title: Information-Theoretic Analysis
+description: Information-theoretic analysis uses entropy, mutual information, conditional mutual information, transfer entropy, and multivariate information decomposition to quantify the statistical information that neural activity carries about stimuli, behavior, or other neural signals, together with its temporal relationships, while requiring explicit treatment of finite-sample bias, nonstationarity, and the boundaries of causal inference.
+created: 2026-11-29T03:35:06.058Z
 tags:
   - Type/Method
   - Layer/Observation
-review_status: needs_review
-agent: "GPT-6"
 ---
 
 # Information-Theoretic Analysis
@@ -272,7 +266,7 @@ The XOR system above provides a standard counterexample that can be verified by 
 | Permutation tests and multiple-comparison correction | Provide single-test/family-wise error control that complements MI/TE point estimates | Sparse-sampling bias cannot be solved by adjusting significance thresholds alone |
 | PID/PED/complex network analysis | PID and PED address different higher-order information decomposition problems; network statistics usually concern edges or overall structure | Conflating information decomposition with pairwise correlation networks or IIT's integrated information damages interpretation |
 | Causal intervention/optogenetics/DBS | Information-theoretic measures describe observed dependence; intervention can test whether certain activity components are used in behavior | Mechanistic claims require identifiable manipulations, temporal order, and appropriate controls |
-| [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility\|Reproducibility]] and open science | Public disclosure of binning, estimators, sample size, variables, and conditioning sets determines whether results are verifiable | "MI is significant" is not "the result has been independently replicated" |
+| Reproducibility and open science | Public disclosure of binning, estimators, sample size, variables, and conditioning sets determines whether results are verifiable | "MI is significant" is not "the result has been independently replicated" |
 
 Main sources: (Quian Quiroga & Panzeri, 2009, Nat Rev Neurosci; Barnett et al., 2009, Phys Rev Lett; Panzeri et al., 2017, Neuron; Timme & Lapish, 2018, eNeuro; Luppi et al., 2024, Trends Cogn Sci; Luppi et al., 2026, Nat Hum Behav)
 
@@ -282,15 +276,15 @@ Main sources: (Quian Quiroga & Panzeri, 2009, Nat Rev Neurosci; Barnett et al., 
 - **Population vector analysis:** statistical information between high-dimensional neural activity vectors and stimulus/behavior.
 - **Representational similarity analysis:** relationship between cross-condition representational geometry and information content, though the two are not equivalent measures.
 - **Neural signal decoding, multivariate pattern analysis (MVPA), encoding models:** complementary tests of neural coding and readability.
-- **[[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reproducibility|Reproducibility]]:** sample sufficiency, binning schemes, estimator choice, stimulus priors, and cross-session validation.
+- **Reproducibility:** sample sufficiency, binning schemes, estimator choice, stimulus priors, and cross-session validation.
 - **Place cells, boundary cells, central executive network:** neural objects to which information theory may later be applied under specific hypotheses; there is currently no evidence to claim established information-theoretic conclusions on this basis.
 - **Shannon entropy, mutual information, conditional mutual information, KL divergence, transfer entropy, Granger causality, partial information decomposition (PID), partial entropy decomposition (PED), redundancy, synergy, probabilistic population coding, brain network analysis, functional connectivity, consciousness science:** candidates that may develop into independent term or method nodes.
 
-## 关键文献与资料
+## References
 
 **Editorial note:** In-text citations use `(Author et al., Year, Journal)`; two authors are joined with `&`, and a single author is given by surname. The bibliography includes the in-text citation, complete bibliographic identifying information, volume and pages, DOI/permanent entry, nature of evidence, and support and limitations. Ordering follows **formal publication year from earliest to latest, with alphabetical order by first author within the same year**; early theoretical preprints not formally published in a journal are marked separately; for the same author in the same year in different journals, the journal distinguishes them. Article years follow the formal journal volume and issue (for example, a 2026 paper whose DOI string contains `025` should not be mislabeled as 2025). Key information has been cross-checked against public verification entry points such as publisher, journal, PubMed, author institutional pages, or arXiv; **verifying bibliographic information/abstracts is not the same as reading every full text, auditing code, or recomputing the raw data**.
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors, year, and article title | Journal/volume/pages | DOI/permanent entry | Nature of evidence | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Shannon, 1948, Bell Syst Tech J) | Shannon CE (1948). A mathematical theory of communication | Bell Syst Tech J 27(3):379–423 | [Original entry/permanent entry](https://doi.org/10.1002/j.1538-7305.1948.tb01338.x) | Original foundational theory paper | Defines information entropy and the communication framework; statistical information is not semantic content, conscious content, or a physiological causal mechanism |
 | (Treves & Panzeri, 1995, Neural Comput) | Treves A; Panzeri S (1995). The upward bias in measures of information derived from limited data samples | Neural Comput 7(2):399–407 | [Original entry/permanent entry](https://doi.org/10.1162/neco.1995.7.2.399) | Finite-sample theory/simulation | Analyzes the upward bias of finite-sample information estimates; approximate corrections have conditions of applicability |

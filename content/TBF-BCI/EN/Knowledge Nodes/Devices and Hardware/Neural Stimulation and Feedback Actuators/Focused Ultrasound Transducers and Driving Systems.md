@@ -1,15 +1,13 @@
 ---
 publish: true
-type: hardware
+aliases:
+  - Focused ultrasound transducer and drive system
+  - FUS transducer
+  - tFUS transducer and driver
+  - 经颅聚焦超声换能器
 title: Focused Ultrasound Transducers and Driving Systems
 description: Electroacoustic conversion, focusing structures, drive electronics, acoustic field calibration, closed-loop interfaces, and biophysical safety limits of low-intensity focused ultrasound neuromodulation.
-aliases:
-- Focused ultrasound transducer and drive system
-- FUS transducer
-- tFUS transducer and driver
-- 经颅聚焦超声换能器
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-19T06:26:15.294Z
 ---
 
 # Focused Ultrasound Transducers and Driving Systems
@@ -234,9 +232,9 @@ The ITRUSST 2025 formal biophysical safety consensus discusses the mechanical in
 
 At present, this article has not obtained complete calibration, fault testing, or regulatory labeling for specific models; it cannot be concluded on this basis that the above research devices have obtained a particular therapeutic indication or can be used on humans without supervision.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Martin et al., 2024, Brain Stimul.) | Eleanor Martin et al. ITRUSST consensus on standardised reporting for transcranial ultrasound stimulation | Brain Stimulation 17(3), 607–615 | [DOI](https://doi.org/10.1016/j.brs.2024.04.013) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12436198/) | Expert reporting consensus; main text | Systems, free field, intracranial exposure estimation, and metric definitions; not a safety-threshold guide. |
 | (Murphy et al., 2025, Clin. Neurophysiol.) | Keith R. Murphy et al. A practical guide to transcranial ultrasonic stimulation from the IFCN-endorsed ITRUSST consortium | Clinical Neurophysiology 171, 192–226 | [DOI](https://doi.org/10.1016/j.clinph.2025.01.004) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/39933226/) | Expert practical guide; abstract and Section 2 text excerpts | Acoustics, transducers, drive chain, and combined recording; not certification of specific models. |
@@ -245,4 +243,4 @@ At present, this article has not obtained complete calibration, fault testing, o
 | (Brainbox, consulted 2026, NeuroFUS PRO) | Brainbox. NeuroFUS PRO | Supplier product page, verified 2026-12-08 | [official site](https://brainbox-neuro.com/products/neurofus) | Supplier system function description | Monitoring and axial control descriptions; not an independent trial. |
 | (Legon et al., 2014, Nat. Neurosci.) | Wynn Legon et al. Transcranial focused ultrasound modulates the activity of primary somatosensory cortex in humans | Nature Neuroscience 17(2), 322–329 | [DOI](https://doi.org/10.1038/nn.3620) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/24413698/) | Original human study; abstract | Beam geometry and somatosensory-related findings; complete field map not verified. |
 | (Braun et al., 2020, Brain Stimul.) | Verena Braun et al. Transcranial ultrasound stimulation in humans is associated with an auditory confound that can be effectively masked | Brain Stimulation 13(6), 1527–1534 | [DOI](https://doi.org/10.1016/j.brs.2020.08.014) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7710976/) | Original human and ex vivo study; main text | 18 people, auditory identification, and residual masking effects; specific research conditions. |
-| (Yin & Tu, 2026, BME Front.) | Chuhao Yin, Juan Tu. Ultrasound Brain-Computer Interfaces for Transcranial [[TBF-BS/EN/05_Applications and Translation/Neuroengineering/Closed-Loop Neuromodulation\|Closed-Loop Neuromodulation]] | BME Frontiers 7, 0312 | [DOI](https://doi.org/10.34133/bmef.0312) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42756320/) | Perspective article; abstract | Read/write closed-loop framework, not clinical validation. |
+| (Yin & Tu, 2026, BME Front.) | Chuhao Yin, Juan Tu. Ultrasound Brain-Computer Interfaces for Transcranial Closed-Loop Neuromodulation | BME Frontiers 7, 0312 | [DOI](https://doi.org/10.34133/bmef.0312) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42756320/) | Perspective article; abstract | Read/write closed-loop framework, not clinical validation. |

@@ -1,14 +1,11 @@
 ---
 publish: true
-type: concept
+aliases:
+  - Motor learning
+  - Motor skill learning
 title: Motor Learning
 description: A relatively persistent change in motor ability induced by practice and experience, covering skill acquisition, sensorimotor adaptation, retention and transfer, feedback learning, multi-timescale models, and BCI human–machine co-adaptation.
-aliases:
-- Motor learning
-- Motor skill learning
-- Motor skill learning
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-18T17:58:53.175Z
 ---
 
 # Motor Learning
@@ -33,7 +30,7 @@ Motor learning is concerned with precisely this kind of change in ability. It in
 | Motor memory retention | Ability change still demonstrable some time after practice ends | The test time and conditions must be specified. |
 | Transfer/generalization | Performance of the learned ability under new goals, movements, environments, or device conditions | Depends on task relationships; unconditional cross-domain transfer is not guaranteed. |
 | Rehabilitation/functional recovery | Improvement in motor or daily-living function after injury | May involve learning, natural recovery, compensation, treatment, and other causes. |
-| [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Neuroplasticity\|Neuroplasticity]] | Functional or structural change in the nervous system | Related to learning, but a single neural change does not prove a persistent improvement in ability. |
+| Neuroplasticity | Functional or structural change in the nervous system | Related to learning, but a single neural change does not prove a persistent improvement in ability. |
 
 Sources: (Krakauer et al., 2019, Compr. Physiol.; Kantak & Winstein, 2012, Behav. Brain Res.; Dayan & Cohen, 2011, Neuron).
 
@@ -65,7 +62,7 @@ For BCI, learning new neural activity patterns under a fixed decoder is closer t
 
 ### Error Signals and State Updates
 
-If the target of the $n$th practice trial is $r_n$ and the actual outcome is $y_n$, the task error can be defined as $e_n=r_n-y_n$. Here the sign convention is "target minus actual", used only for the subsequent adaptation-update model; it differs from the "actual minus prediction" convention used in the "[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Prediction Error and Error Monitoring|Prediction Error and Error Monitoring]]" node. Both the reference and the sign must be made explicit. Task error, sensory prediction error, and reward feedback need not be the same.
+If the target of the $n$th practice trial is $r_n$ and the actual outcome is $y_n$, the task error can be defined as $e_n=r_n-y_n$. Here the sign convention is "target minus actual", used only for the subsequent adaptation-update model; it differs from the "actual minus prediction" convention used in the "Prediction Error and Error Monitoring" node. Both the reference and the sign must be made explicit. Task error, sensory prediction error, and reward feedback need not be the same.
 
 A linear state model used to describe trial-by-trial adaptation:
 
@@ -93,7 +90,7 @@ Here $f,s$ denote the fast and slow processes. Typical constraints are $B_f>B_s$
 
 Under an adapt-then-washout protocol, the two states can point in different directions so that the total output is temporarily close to zero. If no error updates are subsequently provided, the fast state decays more quickly and the previously canceled slow state can re-emerge, producing spontaneous recovery. Smith et al. used a reaching task with zero-error clamping to verify this counterintuitive prediction.
 
-The model supports the existence of more than one learning dynamic on short time scales, but does not prove that all motor learning can be described by two fixed exponential processes. Parameter identifiability depends on task manipulations and observed information; fitting only one error-decrement curve may be insufficient to estimate the four coefficients independently. For related principles, see "[[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Signal and Statistical Foundations/Observability and Identifiability|Observability and Identifiability]]".
+The model supports the existence of more than one learning dynamic on short time scales, but does not prove that all motor learning can be described by two fixed exponential processes. Parameter identifiability depends on task manipulations and observed information; fitting only one error-decrement curve may be insufficient to estimate the four coefficients independently. For related principles, see "Observability and Identifiability".
 
 ### Explicit Strategies, Implicit Adaptation, and Reinforcement Feedback
 
@@ -146,7 +143,7 @@ Dayan & Cohen (2011, Neuron) summarize functional and structural changes in moto
 | Neural system | Research link to motor learning | What cannot be inferred directly |
 | --- | --- | --- |
 | Motor and premotor cortex | Changes in neural activity patterns, action selection, and skill-related representations | Stronger activity means more learning. |
-| [[TBF-BS/EN/02_Research Objects and Scales/Brain Regions and Nuclei/Cerebellum\|Cerebellum]]-related networks | Prediction error, movement calibration, and adaptation | All learning is driven by a single sensory prediction error. |
+| Cerebellum-related networks | Prediction error, movement calibration, and adaptation | All learning is driven by a single sensory prediction error. |
 | Basal ganglia–related networks | Learning problems such as action selection, feedback value, and sequences | The effects of reward feedback equate to a single dopamine mechanism. |
 | Sensory and parietal networks | State information, spatial relationships, and task feedback | Changes in sensory responses necessarily reflect retention. |
 
@@ -218,13 +215,13 @@ This study provides evidence that contingent neural feedback combined with a reh
 
 Motor observation: action information and observational training; motor execution: the action ability changed by learning; sensorimotor integration: state estimation and feedback; prediction error and error monitoring: adaptation-related error signals; covariate shift and concept drift: distribution changes in human–machine co-adaptation. Formal independent node paths for motor adaptation, motor imagery, reinforcement learning, and rehabilitation evaluation remain to be verified.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | Krakauer et al., 2019, Compr. Physiol. | Krakauer JW, Hadjiosif AM, Xu J, Wong AL, Haith AM. Motor Learning | 9(2):613–663 | https://doi.org/10.1002/cphy.c170043 | Specialist review; publisher abstract verified | Adaptation, sequence learning, skill acquisition, and new-mapping learning; the publisher platform also displays a migrated DOI 10.1002/j.2040-4603.2019.tb00069.x. |
 | Kantak & Winstein, 2012, Behav. Brain Res. | Kantak SS, Winstein CJ. Learning–performance distinction and memory processes for motor skills: a focused review and perspective | 228(1):219–231 | https://doi.org/10.1016/j.bbr.2011.11.028 | Review; abstract verified | Distinction between practice performance and delayed retention/transfer. |
-| Dayan & Cohen, 2011, Neuron | Dayan E, Cohen LG. [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Neuroplasticity\|Neuroplasticity]] subserving motor skill learning | 72(3):443–454 | https://doi.org/10.1016/j.neuron.2011.10.008 | Review; abstract verified | Multiscale spatiotemporal plasticity in skill acquisition, consolidation, and retention. |
+| Dayan & Cohen, 2011, Neuron | Dayan E, Cohen LG. Neuroplasticity subserving motor skill learning | 72(3):443–454 | https://doi.org/10.1016/j.neuron.2011.10.008 | Review; abstract verified | Multiscale spatiotemporal plasticity in skill acquisition, consolidation, and retention. |
 | Smith et al., 2006, PLoS Biol. | Smith MA, Ghazizadeh A, Shadmehr R. Interacting adaptive processes with different timescales underlie short-term motor learning | 4(6):e179 | https://doi.org/10.1371/journal.pbio.0040179 | Human study and model; abstract verified | Fast and slow adaptation processes and spontaneous recovery after washout. |
 | Galea et al., 2015, Nat. Neurosci. | Galea JM, Mallia E, Rothwell J, Diedrichsen J. The dissociable effects of punishment and reward on motor learning | 18(4):597–602 | https://doi.org/10.1038/nn.3956 | Original human study; abstract verified | Different effects of negative feedback on acquisition and positive feedback on retention; limited to the study conditions. |
 | Ganguly & Carmena, 2009, PLoS Biol. | Ganguly K, Carmena JM. Emergence of a stable cortical map for neuroprosthetic control | 7(7):e1000153 | https://doi.org/10.1371/journal.pbio.1000153 | Animal closed-loop BCI study; abstract verified | Stable population activity under a fixed decoding mapping and learning of a second mapping. |

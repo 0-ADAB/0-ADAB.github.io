@@ -1,14 +1,12 @@
 ---
 publish: true
-type: hardware
-title: "SQUID Magnetoencephalography Sensors"
-description: "Superconducting quantum interference devices for magnetoencephalography measurement and their flux coupling, feedback readout, noise performance, cryogenic interfaces, and brain–computer interface application limits."
 aliases:
   - SQUID-based MEG sensor
   - Superconducting quantum interference device
   - 超导量子干涉器件
-review_status: needs_review
-agent: GPT-6.2
+title: SQUID Magnetoencephalography Sensors
+description: Superconducting quantum interference devices for magnetoencephalography measurement and their flux coupling, feedback readout, noise performance, cryogenic interfaces, and brain–computer interface application limits.
+created: 2026-12-19T06:26:15.326Z
 ---
 
 # SQUID Magnetoencephalography Sensors
@@ -192,14 +190,14 @@ Conventional SQUID-MEG is non-invasive magnetic-field recording and does not req
 
 NIH MEG Core's public safety specification supports attention to training, environmental ventilation, and oxygen monitoring for liquid-helium use. This specification is a facility-specific safety-management document, not a general product-certification standard for all SQUID-MEG equipment. This node did not verify current safety certification, failure rates, or maintenance life of specific commercial models, and therefore provides no general numerical limits or safety guarantees.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Bonavolontà et al., 2025, Sensors) | Carmela Bonavolontà, Antonio Vettoliere, Pierpaolo Sorrentino, Carmine Granata. Superconducting Quantum Magnetometers for Brain Investigations | Sensors, 25(15), 4625 | [DOI](https://doi.org/10.3390/s25154625) | Specialized review; publisher text verified | Sections 2, 4; SQUID principles, feedback, flux transformation, system structure, and limits; not proof of specific product specs. |
-| (Brookes et al., 2022, Trends Neurosci.) | Matthew J. Brookes et al. [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Magnetoencephalography\|Magnetoencephalography]] with optically pumped magnetometers (OPM-MEG): the next generation of functional neuroimaging | Trends in Neurosciences, 45(8), 621–634 | [DOI](https://doi.org/10.1016/j.tins.2022.05.008) · [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC10465236/) | Specialized review; text verified | Introduction and technical-advantage sections; signals, insulation, and motion limits of conventional cryogenic SQUID; OPM development expectations not treated as universally achieved. |
-| (Rombetto et al., 2014, Sensors) | Sara Rombetto, Carmine Granata, Antonio Vettoliere, Maurizio Russo. Multichannel System Based on a High Sensitivity Superconductive Sensor for [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Magnetoencephalography\|Magnetoencephalography]] | Sensors, 14(7), 12114–12126 | [DOI](https://doi.org/10.3390/s140712114) | Original hardware study; publisher text verified | Sections 2–4, Figs. 2–4; cryogenic magnetometer and 163-channel system; unclear wording of single-sensor noise in Sections 2, 3 noted in the text. |
+| (Brookes et al., 2022, Trends Neurosci.) | Matthew J. Brookes et al. Magnetoencephalography with optically pumped magnetometers (OPM-MEG): the next generation of functional neuroimaging | Trends in Neurosciences, 45(8), 621–634 | [DOI](https://doi.org/10.1016/j.tins.2022.05.008) · [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC10465236/) | Specialized review; text verified | Introduction and technical-advantage sections; signals, insulation, and motion limits of conventional cryogenic SQUID; OPM development expectations not treated as universally achieved. |
+| (Rombetto et al., 2014, Sensors) | Sara Rombetto, Carmine Granata, Antonio Vettoliere, Maurizio Russo. Multichannel System Based on a High Sensitivity Superconductive Sensor for Magnetoencephalography | Sensors, 14(7), 12114–12126 | [DOI](https://doi.org/10.3390/s140712114) | Original hardware study; publisher text verified | Sections 2–4, Figs. 2–4; cryogenic magnetometer and 163-channel system; unclear wording of single-sensor noise in Sections 2, 3 noted in the text. |
 | (Pfeiffer et al., 2020, IEEE Trans. Biomed. Eng.) | Christoph Pfeiffer et al. A 7-Channel High-Tc SQUID-Based On-Scalp MEG System | IEEE Transactions on Biomedical Engineering, 67(5), 1483–1489; published online 2019-08-30 | [DOI](https://doi.org/10.1109/TBME.2019.2938688) · [institution record](https://research.chalmers.se/en/publication/517809) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/31484107/) | Original hardware study; abstract and institution bibliography verified | Abstract Methods, Results; measured metrics and human-recording feasibility of 7-channel prototype; full-text test details not verified. |
-| (Lal et al., 2005, ICML) | Thomas N. Lal et al. A Brain Computer Interface with Online Feedback Based on [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Magnetoencephalography\|Magnetoencephalography]] | Proceedings of the 22nd International Conference on Machine Learning, 2005 | [DOI](https://doi.org/10.1145/1102351.1102410) · [institution abstract](https://www.neurotechcenter.org/publications/2005/brain-computer-interface-online-feedback-based-magnetoencephalography) | Original BCI study; abstract verified | Supports motor-imagery online MEG-BCI proof of concept; not specific SQUID model or universal clinical efficacy. |
+| (Lal et al., 2005, ICML) | Thomas N. Lal et al. A Brain Computer Interface with Online Feedback Based on Magnetoencephalography | Proceedings of the 22nd International Conference on Machine Learning, 2005 | [DOI](https://doi.org/10.1145/1102351.1102410) · [institution abstract](https://www.neurotechcenter.org/publications/2005/brain-computer-interface-online-feedback-based-magnetoencephalography) | Original BCI study; abstract verified | Supports motor-imagery online MEG-BCI proof of concept; not specific SQUID model or universal clinical efficacy. |
 | (NIH MEG Core, consulted 2026, Safety) | National Institutes of Health MEG Core. Safety | Official facility safety webpage; consulted 2026-12-08 | [official webpage](https://megcore.nih.gov/index.php/Safety) | Facility safety specification; public material | Liquid-helium use, training, ventilation/oxygen monitoring conditions; not a product safety-certification standard. |
 | (University of Pennsylvania EHRS, consulted 2026, Cryogens and Dry Ice) | University of Pennsylvania Environmental Health & Radiation Safety. SOP: Cryogens and Dry Ice | Lab safety SOP; consulted 2026-12-08 | [official webpage](https://ehrs.upenn.edu/health-safety/lab-safety/chemical-hygiene-plan/standard-operating-procedures/sop-cryogens-and-dry) | Institutional safety specification; public material | Cold injury and oxygen-deficiency risk of liquid helium and nitrogen; no MEG-specific certification conditions. |

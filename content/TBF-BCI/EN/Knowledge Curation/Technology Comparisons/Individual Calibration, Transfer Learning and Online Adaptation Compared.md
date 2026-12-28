@@ -2,7 +2,7 @@
 publish: true
 type: technical_comparison
 title: "Individual Calibration, Transfer Learning and Online Adaptation Compared"
-description: "Organizes a technical comparison around source/target domains, data and label permissions, model updating, cross-subject and cross-day validation, calibration cost, and operational reliability for individual calibration, transfer learning, and online adaptation; currently a structural review draft."
+description: "Organizes a technical comparison around source/target domains, data and label permissions, model updating, cross-subject and cross-day validation, calibration cost, and operational reliability for individual calibration, transfer learning, and online adaptation."
 aliases: []
 review_status: draft
 agent: GPT-6.2
@@ -12,7 +12,6 @@ agent: GPT-6.2
 
 > **Comparison objective:** On the basis of specified brain–computer interface tasks, data sources, target users, model update conditions, and evaluation protocols, understand the actual problems addressed respectively by individual calibration, transfer learning, and online adaptation, as well as the conditional technical trade-offs supported by existing research.
 >
-> [!warning] Draft status
 > This draft is organized according to D-14 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_ and the technical comparison template. Actual Foundation node text, human review records, and original scientific evidence have not yet been obtained. Method names, classification frameworks, and evaluation protocols below are candidate material selection and editorial design; they do not represent verified algorithmic mechanisms, experimental results, or technical recommendations.
 
 ## Comparison Scope and Objects
@@ -229,11 +228,11 @@ Candidate foundational dependencies designated by D-14 of the master blueprint:
 - F/M12: Experiments, benchmarks, and clinical evaluation.
 - F/Q02: Long-term stability and generalization.
 
-One may further verify M-092 [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Calibration, Generalization and Adaptation/Individualized Decoder Calibration|Individualized Decoder Calibration]], M-137 training/validation/test set splitting, and actually existing nodes on transfer learning, online updating, domain adaptation, and cross-condition validation.
+One may further verify M-092 Individualized Decoder Calibration, M-137 training/validation/test set splitting, and actually existing nodes on transfer learning, online updating, domain adaptation, and cross-condition validation.
 
 Related navigation entries are N/S6, N/Q04, and N/T07; related curation entries are D-10, D-11, R-13, R-32, P-04, and P-07. The above are candidate dependencies and reading scopes; actual files and review status are unverified, and no formal Obsidian wikilinks are created.
 
-## 关键文献与资料
+## References
 
 No scientific materials actually supporting method mechanisms, mathematical definitions, calibration costs, generalization performance, or online adaptation results were obtained in this round, so no scientific reference table is listed.
 

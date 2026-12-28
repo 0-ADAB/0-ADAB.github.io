@@ -1,11 +1,8 @@
 ---
 publish: true
-type: question
-title: "How Should Implantation Infection and Surgery-Related Risks Be Evaluated?"
-description: "Organizes infection, perioperative complications, long-term indwelling, and explantation risks of implantable brain–computer interfaces, combining human feasibility studies, evidence from adjacent neural implant devices, and regulatory guidance to explain risk evaluation metrics and inference boundaries."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: How Should Implantation Infection and Surgery-Related Risks Be Evaluated?
+description: Organizes infection, perioperative complications, long-term indwelling, and explantation risks of implantable brain–computer interfaces, combining human feasibility studies, evidence from adjacent neural implant devices, and regulatory guidance to explain risk evaluation metrics and inference boundaries.
+created: 2026-12-19T06:26:15.765Z
 ---
 
 # How Should Implantation Infection and Surgery-Related Risks Be Evaluated?
@@ -62,7 +59,7 @@ A fully implanted configuration has no long-term open percutaneous connection in
 | Hemorrhage and hematoma | Location, imaging findings, presence of clinical symptoms, need for intervention, and residual functional impairment |
 | Neurological complications | New-onset seizures, neurological changes, and recovery; compared with preoperative status |
 | Vascular complications | Thrombosis, vessel occlusion, migration, and related clinical outcomes for endovascular devices |
-| Perioperative systemic complications | [[TBF-BS/EN/02_Research Objects and Scales/Whole-Brain States and Physiological Processes/Anesthesia\|Anesthesia]] and cardiorespiratory events, changes in underlying disease, and postoperative recovery |
+| Perioperative systemic complications | Anesthesia and cardiorespiratory events, changes in underlying disease, and postoperative recovery |
 | Reoperation risk | Reasons for repair, removal, or replacement, procedure-related complications, and follow-up outcomes |
 
 BrainGate reported postoperative seizures; SWITCH listed vascular occlusion and device migration as independent safety endpoints. Risk evaluation for the two cannot rely solely on a single overall surgical complication proportion (Rubin et al., 2023, Neurology; Mitchell et al., 2023, JAMA Neurol).
@@ -232,16 +229,16 @@ The following are questions that the evidence of this round cannot yet adequatel
 - What are the outcomes of infection retention, explantation, and reimplantation for different devices, and how should functional recovery and caregiving burden be evaluated?
 - Which preventive measures have direct, independent, and reproducible clinical validation in BCI-specific populations?
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/organization, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Rubin et al., 2023, Neurology) | Rubin DB, Ajiboye AB, Barefoot L, et al. Interim Safety Profile From the Feasibility Study of the BrainGate Neural Interface System | Neurology 100(11), e1177–e1192 | https://doi.org/10.1212/WNL.0000000000201707 | Original human feasibility study | [Public full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC10074470/), Methods, Results, Discussion; 14 participants, not representative of all BCI |
 | (Mitchell et al., 2023, JAMA Neurol) | Mitchell P, et al. Assessment of Safety of a Fully Implanted Endovascular Brain-Computer Interface for Severe Paralysis in 4 Patients: The Stentrode With Thought-Controlled Digital Switch (SWITCH) Study | JAMA Neurology, 2023; PMID 36622685 | https://jamanetwork.com/journals/jamaneurology/fullarticle/2799839 | Original human feasibility study | Body text and Table 2; 4 implanted participants with 12-month follow-up, no cross-architecture comparison; erratum PMID 36972039 pending recheck |
-| (Spindler et al., 2023, Neuromodulation) | Spindler P, Braun F, Truckenmüller P, et al. Surgical Site Infections Associated With Implanted Pulse Generators for Deep Brain Stimulation: [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Meta-Analysis\|Meta-Analysis]] and [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Systematic Review\|Systematic Review]] | Neuromodulation 26(2), 280–291 | https://doi.org/10.1016/j.neurom.2022.03.014 | Systematic review and meta-analysis | PubMed abstract; DBS infection and pocket location, indirect evidence |
+| (Spindler et al., 2023, Neuromodulation) | Spindler P, Braun F, Truckenmüller P, et al. Surgical Site Infections Associated With Implanted Pulse Generators for Deep Brain Stimulation: Meta-Analysis and Systematic Review | Neuromodulation 26(2), 280–291 | https://doi.org/10.1016/j.neurom.2022.03.014 | Systematic review and meta-analysis | PubMed abstract; DBS infection and pocket location, indirect evidence |
 | (Tabaja et al., 2023, Open Forum Infect Dis) | Tabaja H, et al. Deep Brain Stimulator Device Infection: The Mayo Clinic Rochester Experience | Open Forum Infectious Diseases, 2023; PMID 36632420 | https://pmc.ncbi.nlm.nih.gov/articles/PMC9830487/ | Original retrospective cohort | Abstract and result excerpts; infection classification, timing, and management outcomes, not a randomized treatment comparison |
-| (Tiefenbach et al., 2023, Stereotact Funct Neurosurg) | Tiefenbach J, Favi Bocca L, Hogue O, et al. Intracranial Bleeding in Deep Brain Stimulation Surgery: A [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Systematic Review\|Systematic Review]] and [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Meta-Analysis\|Meta-Analysis]] | Stereotactic and Functional Neurosurgery 101(3), 207–216 | https://doi.org/10.1159/000530398 | Systematic review and meta-analysis | PubMed abstract; DBS hemorrhage denominators and risk factors, cannot be directly extrapolated to BCI |
-| (FDA, 2021, Implanted BCI Guidance) | FDA. Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations | Final guidance, 2021-05-20, FDA-2014-N-1130 | https://www.fda.gov/media/120362/download | Regulatory guidance | III.B, III.F, and IV clinical study section; non-binding recommendations, not product-specific safety certification |
+| (Tiefenbach et al., 2023, Stereotact Funct Neurosurg) | Tiefenbach J, Favi Bocca L, Hogue O, et al. Intracranial Bleeding in Deep Brain Stimulation Surgery: A Systematic Review and Meta-Analysis | Stereotactic and Functional Neurosurgery 101(3), 207–216 | https://doi.org/10.1159/000530398 | Systematic review and meta-analysis | PubMed abstract; DBS hemorrhage denominators and risk factors, cannot be directly extrapolated to BCI |
+| (FDA, 2021, Implanted BCI Guidance) | FDA. Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations | Final guidance, 2021-05-20, FDA-2014-N-1130 | https://www.fda.gov/media/120362/download | Regulatory guidance | III.B, III.F, and IV clinical study section; non-binding recommendations, not product-specific safety certification |
 | (Berríos-Torres et al., 2017, JAMA Surg) | Berríos-Torres SI, et al. Centers for Disease Control and Prevention Guideline for the Prevention of Surgical Site Infection, 2017 | JAMA Surgery, 2017; PMID 28467526 | https://pubmed.ncbi.nlm.nih.gov/28467526/ | Clinical guideline | Abstract; general surgical infection prevention, not a BCI-specific prescription |
 | (WHO, 2018, SSI Guidelines) | World Health Organization. Global guidelines for the prevention of surgical site infection | 2nd edition, 2018-12-01, ISBN 9789241550475 | https://www.who.int/publications/i/item/9789241550475 | Clinical guideline | Official introduction; perioperative prevention framework, full text not verified item by item |
 | (CDC, 2026, NHSN SSI) | CDC. Surgical Site Infection (SSI) Events | NHSN Patient Safety Component, 2026 protocol entry | https://www.cdc.gov/nhsn/psc/ssi/ | Official infection surveillance material | Official webpage; entry to protocols, event forms, and denominator tables; specific surgical categories and surveillance durations not verified |

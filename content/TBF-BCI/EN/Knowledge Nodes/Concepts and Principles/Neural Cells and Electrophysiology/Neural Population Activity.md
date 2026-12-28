@@ -1,11 +1,8 @@
 ---
 publish: true
-type: concept
-title: "Neural Population Activity"
+title: Neural Population Activity
 description: "The joint state of multiple neurons firing within the same time window: statistical descriptions, the debate between rate and temporal coding, the constraints imposed by noise correlations, population vectors and dimensionality-reduction dynamics, and their meaning as input to brain–computer interface decoders."
-aliases: []
-review_status: needs_review
-agent: DeepSeek-V4.1-Flash
+created: 2026-12-18T17:45:24.173Z
 ---
 
 # Neural Population Activity
@@ -119,7 +116,7 @@ The conditions in the table are taken from the specific experiments reported by 
 - [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Traditional Decoding and Continuous Estimation/Population Vector Decoding|Population Vector Decoding]], [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Traditional Decoding and Continuous Estimation/Linear Regression and Wiener Filtering|Linear Regression and Wiener Filtering]], [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Traditional Decoding and Continuous Estimation/Kalman Filter Decoding|Kalman Filter Decoding]], [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/State-Space Model|State-Space Model]]: decoding methods built on this level's statistical structure.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)|Brain-Computer Interface (BCI)]]: the application domain of this node.
 
-## 关键文献与资料
+## References
 
 | Section | In-text citation | Authors/Institutions, Year, and Title | Journal/Publication Information | DOI/Stable Link | Source Type | Main Support and Limitations |
 |---|---|---|---|---|---|---|

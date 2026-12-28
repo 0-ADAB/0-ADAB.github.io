@@ -1,12 +1,10 @@
 ---
 publish: true
-type: question
-title: "How Can Shared Control Preserve User Autonomy?"
-description: "Synthesizes goal-decision authority, allocation of control authority, intention inference, error-correction and withdrawal mechanisms, the sense of agency, and functional performance in brain–computer interface shared control, distinguishing the evidentiary boundaries among direct experiments, assistive robotics studies, and ethical arguments."
 aliases:
-  - "How can shared control preserve user autonomy in BCIs?"
-review_status: needs_review
-agent: GPT-6.2
+  - How can shared control preserve user autonomy in BCIs?
+title: How Can Shared Control Preserve User Autonomy?
+description: Synthesizes goal-decision authority, allocation of control authority, intention inference, error-correction and withdrawal mechanisms, the sense of agency, and functional performance in brain–computer interface shared control, distinguishing the evidentiary boundaries among direct experiments, assistive robotics studies, and ethical arguments.
+created: 2026-12-19T06:26:15.793Z
 ---
 
 # How Can Shared Control Preserve User Autonomy?
@@ -194,14 +192,14 @@ The following are questions that the current evidence in this node cannot yet ad
 
 ## Related Nodes
 
-- _What Are the [[TBF-BCI/EN/Knowledge Nodes/Scientific and Technological Questions/Real-Time Performance and Human–Machine Collaboration/Bottlenecks in Multi-Degree-of-Freedom Continuous Control|Bottlenecks in Multi-Degree-of-Freedom Continuous Control]]?_: Discusses the dimensionality of direct motor control, decoded information, and the impact of shared control on task performance.
+- _What Are the Bottlenecks in Multi-Degree-of-Freedom Continuous Control?_: Discusses the dimensionality of direct motor control, decoded information, and the impact of shared control on task performance.
 - _How Does Closed-Loop Latency Affect Control Performance?_: Discusses feedback correction, system latency, and adaptation of control strategies, helping to understand the temporal constraints on error-correction channels.
 
-The related nodes above have been delivered in earlier construction tasks, so plain-text citations are used for now.
+The related nodes above have been delivered as drafts pending review in earlier construction tasks; the official knowledge-base filenames and backlink targets remain to be verified, so plain-text citations are used for now.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| Main-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Downey et al., 2016, J Neuroeng Rehabil) | Downey JE, Weiss JM, Muelling K, et al. 2016. Blending of brain-machine interface and vision-guided autonomous robotics improves neuroprosthetic arm performance during grasping. | Journal of NeuroEngineering and Rehabilitation, 13:28. | [DOI](https://doi.org/10.1186/s12984-016-0134-9) · [Journal full text](https://link.springer.com/article/10.1186/s12984-016-0134-9) | Original human iBCI study | Verified Methods, Results, Discussion, and related figure/table legends in the journal full text; supports grasping assistance, arbitration, and error-correction examples; did not watch the supplementary videos themselves. |
 | (Douglas et al., 2026, Front Hum Neurosci) | Douglas H, Di Vincenzo M, Dossa RFJ, Nunziante L, Sujit S, Arulkumaran K. 2026. Levels of shared autonomy in brain-robot interfaces: enabling multi-robot multi-human collaboration for activities of daily living. | Frontiers in Human Neuroscience, 19:1718713; published 2026-01-15. | [DOI](https://doi.org/10.3389/fnhum.2025.1718713) · [Journal full text](https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2025.1718713/full) | Original human multimodal BRI study | Verified Sections 3.6, 4–5, Tables 1, 3, A2 in the journal full text; note the paired statistical unit, nonsignificant pairwise comparisons, simulated environment, and multimodal limitations. |

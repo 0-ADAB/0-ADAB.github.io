@@ -1,16 +1,12 @@
 ---
 publish: true
-type: concept
+aliases:
+  - Attention
+  - Selective attention
+  - Attentional selection
 title: Attention and Selective Attention
 description: The cognitive system's functions of prioritizing, maintaining, and controlling information and action, covering alerting, orienting, executive attention, sensory gain, behavioral and neural measures, and BCI attention decoding.
-aliases:
-- Attention
-- Selective attention
-- Attentional selection
-- Selective attention
-- Attentional selection
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-18T17:55:18.774Z
 ---
 
 # Attention and Selective Attention
@@ -34,7 +30,7 @@ Attention is not a fixed single brain region, EEG frequency band, or value that 
 | Orienting | How the position or object with processing priority changes | Can include covert orienting without eye movements. |
 | Alerting | Whether one is ready to respond to an upcoming stimulus | May contain no information about stimulus location. |
 | Executive attention | How goals are maintained, conflict is handled, and responses are regulated | Overlaps with executive function; not a synonym for all attention. |
-| [[TBF-BS/EN/02_Research Objects and Scales/Whole-Brain States and Physiological Processes/Arousal\|Arousal]] | Overall sleep–wake and response-readiness state | Does not directly indicate which target is attended. |
+| Arousal | Overall sleep–wake and response-readiness state | Does not directly indicate which target is attended. |
 
 Basis: (Petersen & Posner, 2012, Annu. Rev. Neurosci.; Corbetta & Shulman, 2002, Nat. Rev. Neurosci.). This node centers on attentional functions and selection mechanisms; arousal and tonic alertness are maintained in independent nodes of the same batch. The implementation of specific attention training, clinical scales, P300, SSVEP, and auditory attention decoding belongs to method or signal nodes.
 
@@ -184,11 +180,11 @@ O'Sullivan et al. (2015, Cereb. Cortex) inferred the attended speaker in a multi
 
 ## Related Nodes
 
-[[TBF-BS/EN/02_Research Objects and Scales/Whole-Brain States and Physiological Processes/Arousal|Arousal]] and alertness: basic readiness and persistence; prediction error and error monitoring: conflict, feedback evaluation, and control adjustment; time-domain and frequency-domain representations: ERP and frequency tagging; phase and amplitude: neural response quantification. The formal independent nodes for P300, SSVEP, auditory attention decoding, and ANT await vault-wide verification.
+Arousal and alertness: basic readiness and persistence; prediction error and error monitoring: conflict, feedback evaluation, and control adjustment; time-domain and frequency-domain representations: ERP and frequency tagging; phase and amplitude: neural response quantification. The formal independent nodes for P300, SSVEP, auditory attention decoding, and ANT await vault-wide verification.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| Citation in text | Authors/institution, year, and title | Journal/publication information | DOI/permanent link | Nature of source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | Petersen & Posner, 2012, Annu. Rev. Neurosci. | Petersen SE, Posner MI. The Attention System of the Human Brain: 20 Years After | 35:73–89 | https://doi.org/10.1146/annurev-neuro-062111-150525 | Review; relevant sections of PMC full text verified | Alerting, orienting, executive control framework and network evolution; not fixed independent anatomical modules. |
 | Corbetta & Shulman, 2002, Nat. Rev. Neurosci. | Corbetta M, Shulman GL. Control of goal-directed and stimulus-driven attention in the brain | 3(3):201–215 | https://doi.org/10.1038/nrn755 | Review; abstract verified | Partially separate networks for goal-directed and stimulus-driven selection. |

@@ -1,16 +1,13 @@
 ---
 publish: true
-type: hardware
+aliases:
+  - Utah electrode array
+  - UEA
+  - Utah microelectrode array
+  - Utah Array
 title: Utah Microelectrode Arrays
 description: The historical structure of three-dimensional penetrating silicon microelectrode arrays, tip interfaces, interconnects and recording performance, human BrainGate studies, chronic reliability, and regulatory boundaries.
-aliases:
-- Utah electrode array
-- UEA
-- Utah microelectrode array
-- Utah Array
-- Utah microelectrode array
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-19T06:26:15.248Z
 ---
 
 # Utah Microelectrode Arrays
@@ -200,9 +197,9 @@ The NIH BRAIN Initiative device catalog lists use of the NeuroPort array shorter
 
 This article has not obtained complete IFUs, independent electrochemical data, or human long-term material failure reports for each commercial variant, and does not provide implantation, modification, or stimulation parameter protocols.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, and title | Journal/release information | DOI/stable link | Nature of source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | Campbell et al., 1991, IEEE TBME | P. K. Campbell et al. A silicon-based, three-dimensional neural interface: manufacturing processes for an intracortical electrode array | IEEE TBME 38(8), 758–768 | [DOI](https://doi.org/10.1109/10.83588) | Original research; abstract | Early structure and materials. |
 | Jones et al., 1992, Ann. Biomed. Eng. | K. E. Jones, P. K. Campbell, R. A. Normann. A glass/silicon composite intracortical electrode array | Ann Biomed Eng 20(4), 423–437 | [DOI](https://doi.org/10.1007/BF02368134) | Original research; abstract | Composite substrate structure. |
@@ -212,4 +209,4 @@ This article has not obtained complete IFUs, independent electrochemical data, o
 | Flesher et al., 2021, Science | Sharlene N. Flesher et al. A brain-computer interface that evokes tactile sensations improves robotic arm control | Science 372, 831–836 | [DOI](https://doi.org/10.1126/science.abd0380) | Human single-case study; abstract | Bidirectional BCI task results. |
 | Rubin et al., 2023 | Daniel B. Rubin et al. Interim Safety Profile From the Feasibility Study of the BrainGate Neural Interface System | Neurology, 2023 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/36639237/) | Human safety study; abstract | Safety observations and event definitions. |
 | NIH, accessed 2026, Devices & Support | NIH BRAIN Initiative. Devices & Support Specific Manufacturers | Official catalog, accessed 2026-12-08 | [Official website](https://www.braininitiative.nih.gov/research/neural-recording-and-modulation/public-private-partnerships-program/devices-support) | Institutional materials | NeuroPort regulatory pathway, not a replacement for full labeling. |
-| FDA, 2021, Implanted BCI Guidance | FDA. Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations | Final guidance, May 2021 | [Official website](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing) | Public guidance scope | Scope of nonclinical and clinical research. |
+| FDA, 2021, Implanted BCI Guidance | FDA. Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations | Final guidance, May 2021 | [Official website](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing) | Public guidance scope | Scope of nonclinical and clinical research. |

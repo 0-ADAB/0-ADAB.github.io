@@ -1,12 +1,8 @@
 ---
 publish: true
-type: concept
-title: "Continuous Decoding Metrics (Correlation Coefficient, R², RMSE)"
-description: "Continuous decoding uses the correlation coefficient, coefficient of determination, and root mean square error to measure how closely a decoded trajectory matches the true trajectory; the three answer different questions and each has its own sensitivity to scale, offset, and outliers."
-aliases: []
-review_status: needs_review
-agent: DeepSeek-V4.1-Flash
-source: "⟲ Topic correspondence to Brain Science Forest (stage-2 verification record, 2026-12-07; for verdicts and candidates, see Help Documentation/Stage-2 ⟲ Overlap Verification Ledger.md; this page was substantiated by DeepSeek-V4.1-Flash and does not replace the main text)"
+title: Continuous Decoding Metrics (Correlation Coefficient, R², RMSE)
+description: Continuous decoding uses the correlation coefficient, coefficient of determination, and root mean square error to measure how closely a decoded trajectory matches the true trajectory; the three answer different questions and each has its own sensitivity to scale, offset, and outliers.
+created: 2026-12-18T18:02:53.162Z
 ---
 
 # Continuous Decoding Metrics (Correlation Coefficient, R², RMSE)
@@ -99,7 +95,7 @@ A reproducible report should at least include: units and dimensions; how outputs
 
 It should also explain whether the error distribution is heavy-tailed, the effective sample size, and whether evaluation is online closed-loop or offline open-loop; in closed loop, errors alter the distribution of subsequent inputs, so the two are not directly comparable. Continuous trajectory decoding is also often converted into downstream discrete metrics—for example, handwriting decoding uses character error rate as its primary metric (Willett et al., 2021, Nature). Within the scope of this search, no unified reporting standard for continuous decoding metrics in the BCI field was found, and direct cross-study comparison of absolute RMSE values generally does not hold.
 
-## 关键文献与资料
+## References
 
 | Section | In-text citation | Authors/institutions, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -125,6 +121,6 @@ It should also explain whether the error distribution is heavy-tailed, the effec
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Imagery|Motor Imagery]]: the most commonly used noninvasive paradigm source for continuous decoding; its signal-to-noise ratio and separability directly determine the upper bound on regression accuracy.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Clinical and Rehabilitation Foundations/C-085 Major Clinical Populations and Functional Impairments for BCI|C-085 Major Clinical Populations and Functional Impairments for BCI]]: different populations retain different signal bandwidths, so typical magnitudes of continuous decoding metrics cannot be extrapolated across populations.
 - M-081 Deep Decoding Model Family (EEGNet, RNN-TCN, Transformer, self-supervised, foundation models) (to be developed)
-- [[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Traditional Decoding and Continuous Estimation/Kalman Filter Decoding|Kalman Filter Decoding]] (to be developed)
+- Kalman Filter Decoding (to be developed)
 - Personalized Decoder Calibration (to be developed)
 - Can Offline Decoding Capability Translate into Online Control? (to be developed)

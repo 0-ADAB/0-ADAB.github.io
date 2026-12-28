@@ -2,7 +2,7 @@
 publish: true
 type: technical_comparison
 title: "BCI Technical Performance Metrics and Clinical Outcome Measures Compared"
-description: "Distinguishes evaluation metrics at each level—algorithm performance, engineering reliability, online task performance, user experience, functional assistance, and clinical outcomes—for brain–computer interfaces, along with measurement conditions, statistical criteria, clinical significance, and real-world evidence; currently a structural review draft awaiting foundational knowledge and evidence."
+description: "Distinguishes evaluation metrics at each level—algorithm performance, engineering reliability, online task performance, user experience, functional assistance, and clinical outcomes—for brain–computer interfaces, along with measurement conditions, statistical criteria, clinical significance, and real-world evidence"
 aliases: []
 review_status: draft
 agent: GPT-6.2
@@ -12,7 +12,6 @@ agent: GPT-6.2
 
 > **Comparison objective:** On the basis of specified research purpose, evaluation objects, measurement conditions, statistical criteria, and evidence scope, understand what questions each level of evaluation metrics for brain–computer interfaces can and cannot answer, and what evidence is required between technical performance, actual function, and clinical outcomes.
 >
-> [!warning] Draft status
 > This draft is constructed according to D-20 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_, the three-stage knowledge organization principles, and the technical comparison template. Actual Foundation node text from Stage 1, human review records, and original scientific evidence have not yet been obtained. The evaluation hierarchy, candidate metrics, comparison matrices, and verification protocols below are editorial organization designs; they are not verified metric definitions, clinical standards, research results, or technical recommendations. The formal version must supplement the corresponding scientific evidence and real knowledge dependencies.
 
 ## Comparison Scope and Objects
@@ -402,7 +401,7 @@ Related navigation topics are N/E02, N/E05, and N/S7. Directly related curation 
 
 Other technical comparisons may, once actually built and reviewed, cite relevant comparison content from this note according to their respective evaluation objects. This round does not modify other curation files, create navigation pages, or establish unverified Obsidian wikilinks.
 
-## 关键文献与资料
+## References
 
 No scientific materials supporting mathematical metric definitions, measurement validity, technical performance, clinical outcomes, clinical significance thresholds, or real-world results were obtained in this round, so no scientific reference table is listed.
 

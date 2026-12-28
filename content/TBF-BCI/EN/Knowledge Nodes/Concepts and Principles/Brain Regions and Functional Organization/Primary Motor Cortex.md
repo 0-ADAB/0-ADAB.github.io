@@ -1,11 +1,11 @@
 ---
 publish: true
-type: concept
-title: "Primary Motor Cortex"
-description: "The primary motor cortex (M1, roughly corresponding to Brodmann area 4) lies on the precentral gyrus and is characterized by layer V Betz giant cells and corticospinal projections; it organizes motor output somatotopically and is the primary recording and microstimulation site for invasive brain–computer interfaces."
-aliases: ["primary motor cortex", "M1"]
-review_status: needs_review
-agent: DeepSeek-V4.1-Flash
+aliases:
+  - primary motor cortex
+  - M1
+title: Primary Motor Cortex
+description: The primary motor cortex (M1, roughly corresponding to Brodmann area 4) lies on the precentral gyrus and is characterized by layer V Betz giant cells and corticospinal projections; it organizes motor output somatotopically and is the primary recording and microstimulation site for invasive brain–computer interfaces.
+created: 2026-12-18T17:53:33.508Z
 ---
 
 # Primary Motor Cortex
@@ -62,7 +62,7 @@ A methodological consequence must be emphasized: what a single neuron "encodes" 
 
 - **Recording site.** M1 is the main implantation target for invasive BCI. After intracortical microelectrode arrays were implanted in M1 of tetraplegic participants, neural population activity could be decoded into control signals for operating prosthetic limbs and external devices (Hochberg et al., 2006, Nature; bibliographic record verified only). The reason for choosing M1 is precisely the three properties above: firing correlates strongly with movement parameters, topography allows localization, and layer V output can be read directly.
 - **Semi-invasive and non-invasive routes.** Electrocorticography (ECoG) placed on the surface of sensorimotor cortex can likewise drive BCI; its advantages are large coverage and relatively good long-term stability, at the cost of limited spatial resolution and high-frequency content (Leuthardt et al., 2004, J Neural Eng; bibliographic record verified only).
-- **Stimulation site.** [[TBF-BS/EN/03_Methods and Models/Causal Interventions/Microstimulation|Microstimulation]] (ICMS) of precentral cortex evokes complex, multi-joint, purposeful movement combinations in anesthetized or awake animals rather than twitches of a single muscle (Graziano et al., 2002, Neuron; bibliographic record verified only). This provides behavioral grounds for "stimulation-type" neural prostheses and intracortical microstimulation feedback, and also suggests that stimulation effects should be interpreted in terms of behavioral repertoire rather than single-muscle mapping.
+- **Stimulation site.** Microstimulation (ICMS) of precentral cortex evokes complex, multi-joint, purposeful movement combinations in anesthetized or awake animals rather than twitches of a single muscle (Graziano et al., 2002, Neuron; bibliographic record verified only). This provides behavioral grounds for "stimulation-type" neural prostheses and intracortical microstimulation feedback, and also suggests that stimulation effects should be interpreted in terms of behavioral repertoire rather than single-muscle mapping.
 - **Consequences of injury.** Infarction of M1 and its descending pathways is the main cause of post-stroke motor impairment; because somatotopy and plasticity coexist, lesion extent, rehabilitation training intensity, and reorganization of residual representations jointly determine recovery (Nudo et al., 1996, Science; abstract verified only). For BCI, stroke both destroys signal sources (neuronal loss, altered local field potentials) and may shift the location of decodable information through reorganization.
 - **Decoding targets.** Quantities decodable from M1 include movement direction, speed, joint angles, muscle activation patterns, and grip force; which is chosen depends on electrode type (single-unit/multi-unit/LFP/ECoG), implantation site, and task constraints, not on any unique property of M1 itself.
 
@@ -73,7 +73,7 @@ A methodological consequence must be emphasized: what a single neuron "encodes" 
 3. **Betz cells are only a small fraction of layer V output neurons.** A review notes that human Betz cells make up a limited share of layer V ETP neurons, and that the early estimate of 25,000–40,000 per hemisphere came from older methods (Nolan et al., 2024, J Comp Neurol; abstract verified only). Limitations: historical counting methods vary and modern stereological re-estimates have not reached a consensus value.
 4. **Regional differences in the direct cortico-motoneuronal pathway.** Transsynaptic viral labeling demonstrates that CM cells exist only in caudal M1, with none in rostral M1 (Rathelot & Strick, 2009, PNAS). Limitations: macaque data; direct anatomical evidence for the human CM pathway comes mainly from autopsy and indirect physiological inference; transsynaptic efficiency of viral labeling may underestimate sparse projections.
 5. **Systematic sampling bias in pyramidal tract conduction velocity.** Comparison of anatomical counts with electrophysiological recordings shows that thin axons are severely undersampled, with those <1 μm possibly entirely absent (Firmin et al., 2014, J Neurophysiol; abstract verified only). Limitations: macaque data; human pyramidal tract diameter distributions may differ and change with age-related demyelination.
-6. **[[TBF-BS/EN/03_Methods and Models/Causal Interventions/Microstimulation|Microstimulation]] evokes complex behavioral combinations.** Long-train ICMS of precentral cortex reliably evokes multi-joint actions such as grasping, defensive, and climbing-like movements, with a topographic relation between stimulation site and action type (Graziano et al., 2002, Neuron; bibliographic record verified only). Limitations: mostly acute or semichronic animal experiments; anesthetic state and stimulation parameters strongly influence results; not equivalent to natural movement generation.
+6. **Microstimulation evokes complex behavioral combinations.** Long-train ICMS of precentral cortex reliably evokes multi-joint actions such as grasping, defensive, and climbing-like movements, with a topographic relation between stimulation site and action type (Graziano et al., 2002, Neuron; bibliographic record verified only). Limitations: mostly acute or semichronic animal experiments; anesthetic state and stimulation parameters strongly influence results; not equivalent to natural movement generation.
 7. **Post-ischemic reorganization depends on training.** After focal infarction motor cortex undergoes large-scale reorganization, and retraining in skilled use prevents loss of the adjacent hand area and promotes representation expansion (Nudo et al., 1996, Science; abstract verified only). Limitations: squirrel monkey unilateral infarct model with tightly controlled training intensity and timing; heterogeneity in clinical stroke populations is far greater.
 8. **Intracranial recordings from human M1 enable real-time control.** Microelectrode array recordings implanted in M1 enabled tetraplegic individuals to operate prosthetic limbs and external devices using population activity (Hochberg et al., 2006, Nature; bibliographic record verified only); ECoG can achieve similar control (Leuthardt et al., 2004, J Neural Eng; bibliographic record verified only). Limitations: single case or very few subjects, long-term signal attenuation of electrode arrays, and feasibility-study design lacking a control group. Specific evidence on M1 population coding and learning appears in the excerpt section below.
 
@@ -108,7 +108,7 @@ When reaching for a cup we simultaneously change arm posture, hand velocity, joi
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Primary Somatosensory Cortex|Primary Somatosensory Cortex]] — Faces M1 across the central sulcus and constitutes the other half of the sensorimotor loop.
 - [[TBF-BCI/EN/Knowledge Nodes/Neural Signals/Recording Scales of Neural Electrical Activity/Electrocorticography (ECoG Signal)|Electrocorticography (ECoG Signal)]] — A semi-invasive recording method covering the surface of M1, an alternative to the intracranial recording route of this node.
 
-## 关键文献与资料
+## References
 
 | Section | In-text citation | Authors/institutions, year, and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- | --- |

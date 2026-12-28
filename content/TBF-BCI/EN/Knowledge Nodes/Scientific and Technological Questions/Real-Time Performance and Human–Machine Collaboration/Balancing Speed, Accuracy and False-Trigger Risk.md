@@ -1,12 +1,10 @@
 ---
 publish: true
-type: question
-title: "How Can Speed, Accuracy, and False-Trigger Risk Be Balanced?"
-description: "Synthesizes evaluation definitions for speed, selection accuracy, idle false triggers, and execution risk in brain–computer interfaces, and explains the research evidence and limitations concerning decision thresholds, dynamic stopping, temporal confirmation, state gating, and user-adjustable parameters."
 aliases:
-  - "How can speed, accuracy and false activation risk be balanced in BCIs?"
-review_status: needs_review
-agent: GPT-6.2
+  - How can speed, accuracy and false activation risk be balanced in BCIs?
+title: How Can Speed, Accuracy, and False-Trigger Risk Be Balanced?
+description: Synthesizes evaluation definitions for speed, selection accuracy, idle false triggers, and execution risk in brain–computer interfaces, and explains the research evidence and limitations concerning decision thresholds, dynamic stopping, temporal confirmation, state gating, and user-adjustable parameters.
+created: 2026-12-19T06:26:15.802Z
 ---
 
 # How Can Speed, Accuracy, and False-Trigger Risk Be Balanced?
@@ -205,21 +203,21 @@ The following questions cannot yet be answered by the evidence verified in this 
 
 - _How Does Closed-Loop Latency Affect Control Performance?_: Feedback and timing constraints.
 - _How Do Decoding Errors Propagate to Actuators?_: The distinction among decoded output, final command, and actual action.
-- _How Can [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Shared Control|Shared Control]] Preserve User Autonomy?_: Control authority, error correction, cancellation, and exit mechanisms.
+- _How Can Shared Control Preserve User Autonomy?_: Control authority, error correction, cancellation, and exit mechanisms.
 - _How Do Cognitive Load and Fatigue Affect Long-Term Use?_: The burden on use from repeated operations and confirmation procedures.
 - _How Do Humans and Decoders Co-Adapt?_: Parameter updates and nonstationarity.
 
-The above nodes have been delivered in earlier tasks and are currently cited as plain text.
+The above nodes have been delivered as drafts pending review in earlier tasks. The official knowledge-base directory and backlink targets have not yet been verified, so plain-text citations are used for now.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| Main-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Thompson et al., 2014, J Neural Eng) | Thompson DE, Quitadamo LR, Mainardi L, et al. 2014. Performance measurement for brain–computer or brain–machine interfaces: a tutorial. | Journal of Neural Engineering, 11(3):035001. | [DOI](https://doi.org/10.1088/1741-2560/11/3/035001) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4185283/) | Expert consensus-style methodological tutorial | Verified publisher and PMC indexed abstracts and paragraphs on utility and idle performance; direct access to PMC was restricted; not a mandatory safety standard. |
-| (Han et al., 2020, Electronics) | Han CH, Müller KR, Hwang HJ. 2020. Brain-Switches for Asynchronous Brain–Computer Interfaces: A [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Systematic Review\|Systematic Review]]. | Electronics, 9(3):422. | [DOI](https://doi.org/10.3390/electronics9030422) · [Full text](https://www.mdpi.com/2079-9292/9/3/422) | Systematic review | Verified relevant content in Introduction and Methods; covers 2000–2019; supports two-stage gating and evaluation definitions. |
+| (Han et al., 2020, Electronics) | Han CH, Müller KR, Hwang HJ. 2020. Brain-Switches for Asynchronous Brain–Computer Interfaces: A Systematic Review. | Electronics, 9(3):422. | [DOI](https://doi.org/10.3390/electronics9030422) · [Full text](https://www.mdpi.com/2079-9292/9/3/422) | Systematic review | Verified relevant content in Introduction and Methods; covers 2000–2019; supports two-stage gating and evaluation definitions. |
 | (Mainsah et al., 2015, J Neural Eng) | Mainsah BO, Collins LM, Colwell KA, Sellers EW, Ryan DB, Caves K, Throckmorton CS. 2015. Increasing BCI communication rates with dynamic stopping towards more practical use: an ALS study. | Journal of Neural Engineering, 12(1):016013. | [DOI](https://doi.org/10.1088/1741-2560/12/1/016013) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4631027/) · [Duke institutional bibliography](https://scholars.duke.edu/publication/1056280) | Original online comparison in humans with EEG | Verified formal abstract and PMC-indexed algorithm and results paragraphs; direct full-text access was restricted; communication rate uses the bit/min definition from the formal abstract. |
 | (Candrea et al., 2024, Commun Med) | Candrea DN, Shah S, Luo S, et al. 2024. A click-based electrocorticographic brain-computer interface enables long-term high-performance switch scan spelling. | Communications Medicine, 4:207. | [DOI](https://doi.org/10.1038/s43856-024-00635-3) · [Full text](https://www.nature.com/articles/s43856-024-00635-3) | Original human ECoG BCI study | Verified Methods, Results, and text corresponding to Fig. 4; supports threshold comparison, user preference, and nonsignificant findings; single-person nonrandomized stage comparison. |
 | (Alcaide-Aguirre & Huggins, 2014, J Neural Eng) | Alcaide-Aguirre RE, Huggins JE. 2014. Novel hold-release functionality in a P300 brain-computer interface. | Journal of Neural Engineering, 11(6):066010. | [DOI](https://doi.org/10.1088/1741-2560/11/6/066010) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4843815/) | Original offline proof of concept | Verified abstract, PMC-indexed limitations, and application discussion; online validation still needed. |
 | (Tang et al., 2018, Biomed Eng Online) | Tang J, Liu Y, Hu D, Zhou Z. 2018. Towards BCI-actuated smart wheelchair system. | BioMedical Engineering OnLine, 17:111. | [DOI](https://doi.org/10.1186/s12938-018-0545-x) · [Full text](https://link.springer.com/article/10.1186/s12938-018-0545-x) | Original human BCI wheelchair study | Verified journal abstract, state machine, and interface-related paragraphs; supports multilevel confirmation and monitoring; not an independent safety-intervention trial. |
 | (Card et al., 2026, Nat Med) | Card NS, Singer-Clark T, Peracha H, et al. 2026. Long-term independent use of an intracortical brain–computer interface for speech and cursor control. | Nature Medicine, 32:2504–2510. | [DOI](https://doi.org/10.1038/s41591-026-04414-6) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42297978/) | Original long-term human iBCI study | Verified publisher-indexed click time window and adjustable-parameter descriptions; direct full-text access was restricted; independent effects of parameters were not verified. |
-| (FDA, 2021, Implanted BCI Guidance) | US Food and Drug Administration. 2021. Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation - Non-clinical Testing and Clinical Considerations. | Guidance for Industry and Food and Drug Administration Staff, May 2021, United States. | [Official guidance page](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing) | Official regulatory guidance document | Verified the scope and the intended use for nonclinical testing and IDE clinical study design on the official page; did not verify the guidance PDF clause by clause and do not claim compliance with specific technical requirements on that basis. |
+| (FDA, 2021, Implanted BCI Guidance) | US Food and Drug Administration. 2021. Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation - Non-clinical Testing and Clinical Considerations. | Guidance for Industry and Food and Drug Administration Staff, May 2021, United States. | [Official guidance page](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing) | Official regulatory guidance document | Verified the scope and the intended use for nonclinical testing and IDE clinical study design on the official page; did not verify the guidance PDF clause by clause and do not claim compliance with specific technical requirements on that basis. |

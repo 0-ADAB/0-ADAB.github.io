@@ -2,7 +2,7 @@
 publish: true
 type: technical_comparison
 title: "Wired, Wireless and Fully Implanted System Architectures Compared"
-description: "Organizes a technical comparison of BCI system architectures around connection modes, implantation extent, data and power paths, real-time performance, packaging, maintenance, and failure boundaries; currently a structural review draft awaiting supporting foundation knowledge and evidence."
+description: "Organizes a technical comparison of BCI system architectures around connection modes, implantation extent, data and power paths, real-time performance, packaging, maintenance, and failure boundaries"
 aliases: []
 review_status: draft
 agent: GPT-6.2
@@ -12,7 +12,6 @@ agent: GPT-6.2
 
 > **Comparison objective:** On the basis of a clear specification of system composition, interface locations, data transmission, power supply, and actual usage conditions, to understand the architectural differences, engineering costs, and validation boundaries of wired, wireless, and fully implantable brain–computer interface systems.
 >
-> [!warning] Draft status
 > This draft is organized according to D-17 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_ and the technical comparison template. Actual Foundation node text, human review records, and original scientific evidence have not yet been obtained. The architectural description dimensions, engineering metrics, and verification plan below are candidate editorial designs; they do not represent validated system performance, safety, or technology-selection conclusions.
 
 ## Comparison Scope and Objects
@@ -72,7 +71,7 @@ This note does not duplicate maintenance of specific electrode structures, commu
 | Real-time performance | Timing boundaries of data acquisition, processing, communication, output, and feedback |
 | Power supply | Power measurement scope, operating mode, power supply method, and operating cycle |
 | Packaging | Packaging object, validation method, test conditions, and observation period |
-| [[TBF-BS/EN/04_Evidence and Reasoning/Evidence Quality/Reliability\|Reliability]] | Interruptions, failures, recovery, continuous operation, and definitions of failure |
+| Reliability | Interruptions, failures, recovery, continuous operation, and definitions of failure |
 | Usage burden | Configuration, connection, charging, cleaning, maintenance, and personnel support |
 | Safety and governance | Actual safety validation, information protection, risk management, and scope of application |
 
@@ -210,7 +209,7 @@ Related navigation topics are N/SX, N/T06, and N/E03; related curation notes inc
 
 A formal version should further verify actually existing signal transmission, power supply, packaging, synchronization, system safety, and named-system nodes. The candidate dependencies above have not been verified against actual files or review status, and no formal Obsidian wikilinks are established.
 
-## 关键文献与资料
+## References
 
 This round did not obtain scientific materials or technical documentation supporting system architecture, communication performance, power consumption, packaging, long-term reliability, or safety, so no table of scientific references is provided for now.
 

@@ -1,11 +1,8 @@
 ---
 publish: true
-type: question
-title: "How Do Wireless Power Transfer and Heating Affect Safety?"
-description: "Organizes tissue electromagnetic absorption, device power dissipation, local temperature rise, thermal dose, and charging fault risks in wireless power transfer for implantable brain–computer interfaces; delimits the applicability of specific absorption rate limits, thermal safety validation, and clinical evidence."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: How Do Wireless Power Transfer and Heating Affect Safety?
+description: Organizes tissue electromagnetic absorption, device power dissipation, local temperature rise, thermal dose, and charging fault risks in wireless power transfer for implantable brain–computer interfaces; delimits the applicability of specific absorption rate limits, thermal safety validation, and clinical evidence.
+created: 2026-12-19T06:26:15.761Z
 ---
 
 # How Do Wireless Power Transfer and Heating Affect Safety?
@@ -196,9 +193,9 @@ The following are questions that the materials of this round cannot yet adequate
 - What is the actual local thermal behavior of multi-component systems under different coupling states and abnormal charging stages, and is functional risk after protection triggering controlled?
 - Which device-specific temperature–time evidence can support charging restrictions and long-term use conditions for specific populations?
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/organization, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Singer & Robinson, 2021, Adv Healthc Mater) | Singer A, Robinson JT. Wireless Power Delivery Techniques for Miniature Implantable Bioelectronics | Advanced Healthcare Materials 10(17), e2100664 | https://doi.org/10.1002/adhm.202100664 | Review | PubMed abstract and searchable excerpts from publisher Section 3; power delivery techniques and safety constraints |
 | (Ibrahim et al., 2007, Ann Biomed Eng) | Ibrahim TS, Abraham D, Rennaker RL. Electromagnetic power absorption and temperature changes due to brain machine interface operation | Annals of Biomedical Engineering 35(5), 825–834 | https://doi.org/10.1007/s10439-007-9264-3 | Original computational study | PubMed abstract; temperature rise from direct radiofrequency absorption and chip dissipation, not human measurement |
@@ -206,6 +203,6 @@ The following are questions that the materials of this round cannot yet adequate
 | (Xu et al., 2026, Commun Eng) | Xu Z, Truong ND, Ahnood A, Nikpour A, Kavehei O. A wireless power transfer system for leadless endovascular electrocorticography | Communications Engineering 5, 73, 2026-03-06 | https://doi.org/10.1038/s44172-026-00617-4 | Original system study | Description related to Figure 8 in public body text; SAR and temperature rise simulations, not long-term human validation |
 | (Yarmolenko et al., 2011, Int J Hyperthermia) | Yarmolenko PS, Moon EJ, Landon C, et al. Thresholds for thermal damage to normal tissues: an update | International Journal of Hyperthermia 27(4), 320–343 | https://doi.org/10.3109/02656736.2010.534527 | Review | Abstract and public full-text entry; thermal exposure records, tissue injury, and long-term evidence limitations |
 | (ICNIRP, 2020, RF Guidelines) | ICNIRP. Guidelines for Limiting Exposure to Electromagnetic Fields (100 kHz to 300 GHz) | Health Physics 118(5), 483–524 | https://doi.org/10.1097/HP.0000000000001210；[Official PDF](https://www.icnirp.org/cms/upload/publications/ICNIRPrfgdl2020.pdf) | Exposure guideline | Scope, Table 2, and related dosimetry conventions; not an implant-device-specific thermal safety standard |
-| (FDA, 2021, Implanted BCI Guidance) | FDA. Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations | Final guidance, 2021-05-20, FDA-2014-N-1130 | https://www.fda.gov/media/120362/download | Regulatory guidance | III.L(3)(d), III.L(7)–(8), printed pp. 21–23; non-binding recommendations |
+| (FDA, 2021, Implanted BCI Guidance) | FDA. Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation – Non-clinical Testing and Clinical Considerations | Final guidance, 2021-05-20, FDA-2014-N-1130 | https://www.fda.gov/media/120362/download | Regulatory guidance | III.L(3)(d), III.L(7)–(8), printed pp. 21–23; non-binding recommendations |
 | (ISO, 2017, ISO 14708-3) | ISO. Implants for surgery — Active implantable medical devices — Part 3: Implantable neurostimulators | ISO 14708-3:2017, 2nd edition | https://www.iso.org/standard/60539.html | International standard | Official scope and introduction; requirements for the neurostimulator category, full text not obtained |
 | (ISO, 2019, ISO 14971) | ISO. Medical devices — Application of risk management to medical devices | ISO 14971:2019, 3rd edition | https://www.iso.org/standard/14971 | International standard | Official scope and version; lifecycle risk management, full text not obtained |

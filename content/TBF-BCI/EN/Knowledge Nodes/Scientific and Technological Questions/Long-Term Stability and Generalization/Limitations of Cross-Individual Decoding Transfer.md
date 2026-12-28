@@ -1,11 +1,8 @@
 ---
 publish: true
-type: question
-title: "What Are the Limits of Cross-Individual Decoding Transfer?"
-description: "Organizes neurophysiological, measurement, and task-distribution differences in cross-individual BCI decoding, distinguishing zero-calibration, unsupervised adaptation, and individual fine-tuning, and discussing negative transfer, independent validation, data leakage, and clinical extrapolation through EEG and intracranial human studies."
-aliases: []
-review_status: needs_review
-agent: GPT-6.2
+title: What Are the Limits of Cross-Individual Decoding Transfer?
+description: Organizes neurophysiological, measurement, and task-distribution differences in cross-individual BCI decoding, distinguishing zero-calibration, unsupervised adaptation, and individual fine-tuning, and discussing negative transfer, independent validation, data leakage, and clinical extrapolation through EEG and intracranial human studies.
+created: 2026-12-19T06:26:15.856Z
 ---
 
 # What Are the Limits of Cross-Individual Decoding Transfer?
@@ -292,14 +289,14 @@ The evidence in this round does not support a unified cross-individual decoding 
 - How can the contributions of shared neural representations, task and language priors, and individual calibration to speech decoding be separated?
 - Can zero-calibration or short-calibration methods sustain safe, reliable functional performance in real closed-loop, cross-day, and home environments?
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/organization, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Saha & Baumert, 2020, Front Comput Neurosci) | Saha S, Baumert M. Intra- and Inter-subject Variability in EEG-Based Sensorimotor Brain Computer Interface: A Review | Frontiers in Computational Neuroscience 13, 87; published 2020-01-21 | https://doi.org/10.3389/fncom.2019.00087 | Small review | Publisher and PMC text; individual differences and covariate shift |
 | (He & Wu, 2020, IEEE TBME) | He H, Wu D. Transfer Learning for Brain-Computer Interfaces: A Euclidean Space Data Alignment Approach | IEEE Transactions on Biomedical Engineering 67(2), 399–410 | https://doi.org/10.1109/TBME.2019.2913914 | Algorithm study | PubMed abstract; MI and ERP, offline and simulated online |
 | (Nagarajan et al., 2024, J Neural Eng) | Nagarajan A, Robinson N, Ang KK, Chua KSG, Chew E, Guan C. Transferring a deep learning model from healthy subjects to stroke patients in a motor imagery brain-computer interface | Journal of Neural Engineering 21(1), 016007 | https://doi.org/10.1088/1741-2552/ad152f | Algorithm study with human clinical data | PubMed abstract; 71 patients with stroke, target-domain adaptation |
-| (Wang et al., 2025, IEEE TBME) | Wang Y, Wang J, Wang W, et al. TFTL: A Task-Free Transfer Learning Strategy for EEG-Based Cross-Subject and Cross-Dataset [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Imagery\|Motor Imagery]] BCI | IEEE Transactions on Biomedical Engineering 72(2), 810–821 | https://doi.org/10.1109/TBME.2024.3474049 | Algorithm study | PubMed and IEEE abstracts; 5 datasets, uses target resting data |
+| (Wang et al., 2025, IEEE TBME) | Wang Y, Wang J, Wang W, et al. TFTL: A Task-Free Transfer Learning Strategy for EEG-Based Cross-Subject and Cross-Dataset Motor Imagery BCI | IEEE Transactions on Biomedical Engineering 72(2), 810–821 | https://doi.org/10.1109/TBME.2024.3474049 | Algorithm study | PubMed and IEEE abstracts; 5 datasets, uses target resting data |
 | (Huang et al., 2023, IEEE TNSRE) | Huang J, Zhang ZQ, Xiong B, et al. Cross-Subject Transfer Method Based on Domain Generalization for Facilitating Calibration of SSVEP-Based BCIs | IEEE Transactions on Neural Systems and Rehabilitation Engineering 31, 3307–3319 | https://doi.org/10.1109/TNSRE.2023.3305202 | Algorithm study | PubMed and institutional-repository abstracts; 3 SSVEP datasets |
 | (Yu et al., 2026, J Neural Eng) | Yu H, Dong C, Chen X, et al. Calibration-free cross-subject SSVEP recognition by fusing template-based transfer learning with Transformer-based deep learning | Journal of Neural Engineering 23(6), 2026-12-07 | https://doi.org/10.1088/1741-2552/aec593 | Algorithm study | Formal PubMed abstract; three datasets and strict leave-one-participant-out evaluation, full text not verified |
 | (Ahmed et al., 2026, Front Syst Neurosci) | Ahmed SG, Ambali Parambil MM, Damseh R, Bouktif S, Alnajjar F, Belkacem AN. Transfer learning for EEG-based BCIs: a comparative evaluation and optimization of data alignment methods | Frontiers in Systems Neuroscience 20, 1840121 | https://doi.org/10.3389/fnsys.2026.1840121 | Comparative method evaluation | Publisher §4.6 and Discussion; 18 participants, target-test tuning limitation |

@@ -2,7 +2,7 @@
 publish: true
 type: technical_comparison
 title: "Traditional Classification, Riemannian Geometry and Deep EEG Decoding Compared"
-description: "Organizes the representation, models, training, generalization, real-time deployment, and fair evaluation of conventional classification, Riemannian geometry, and deep learning decoding approaches under the same EEG tasks, data benchmarks, and validation protocols; currently a structural review draft."
+description: "Organizes the representation, models, training, generalization, real-time deployment, and fair evaluation of conventional classification, Riemannian geometry, and deep learning decoding approaches under the same EEG tasks, data benchmarks, and validation protocols."
 aliases: []
 review_status: draft
 agent: GPT-6.2
@@ -12,14 +12,13 @@ agent: GPT-6.2
 
 > **Comparison objective:** On the basis of specified electroencephalography tasks, input data, feature representations, model training conditions, and validation protocols, understand the actual differences among conventional classification, Riemannian geometry, and deep learning decoding approaches, as well as the scope of comparison supported by existing evidence.
 >
-> [!warning] Draft status
 > This draft is organized according to D-11 of the _BCI Knowledge Base Content Construction Master Blueprint v1.0_ and the technical comparison template. Foundation node text, human review records, and original scientific evidence have not yet been obtained. The method names, comparison matrices, and evaluation protocols below are candidate editorial organization, not verified mechanisms, experimental results, or model-selection conclusions.
 
 ## Comparison Scope and Objects
 
 ### Shared Tasks and Levels of Comparison
 
-This note focuses on decoding methods in scalp [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography|Electroencephalography]] (EEG) brain–computer interfaces. The primary comparison scope is classification tasks with explicit labels and evaluation protocols; continuous estimation, sequence generation, and other output tasks are included only where they bear an actual relationship to the classification approaches, and are not evaluated together directly.
+This note focuses on decoding methods in scalp Electroencephalography (EEG) brain–computer interfaces. The primary comparison scope is classification tasks with explicit labels and evaluation protocols; continuous estimation, sequence generation, and other output tasks are included only where they bear an actual relationship to the classification approaches, and are not evaluated together directly.
 
 The master blueprint designates three candidate directions: conventional classification, Riemannian geometry, and deep EEG decoding. These are not presupposed to be strictly mutually exclusive algorithm categories: the formal version must distinguish feature representation, geometric space, classifier, network architecture, and the complete decoding pipeline, allowing combination methods to be described according to actual implementation.
 
@@ -193,7 +192,7 @@ Priority may be given to verifying M-069 Linear Discriminant Analysis (LDA), M-1
 
 Actual files, text, and review status have not been confirmed, and no formal Obsidian wikilinks are created.
 
-## 关键文献与资料
+## References
 
 No scientific sources supporting mathematical definitions, performance, generalization, or deployment conclusions for these models were obtained in this round, so no scientific reference table is listed.
 

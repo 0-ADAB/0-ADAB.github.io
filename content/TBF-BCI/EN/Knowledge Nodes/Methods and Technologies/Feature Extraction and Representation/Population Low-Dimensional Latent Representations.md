@@ -1,14 +1,12 @@
 ---
 publish: true
-type: method
+aliases:
+  - Low-dimensional neural population representation
+  - Neural latent representation
+  - Neural manifold
 title: Population Low-Dimensional Latent Representations
 description: Estimates shared latent states from multi-neuron activity via dimensionality reduction and probabilistic dynamical models, examining dimensionality, dynamics, behavioral relevance, and transferability in brain-computer interfaces.
-aliases:
-- Low-dimensional neural population representation
-- Neural latent representation
-- Neural manifold
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-19T06:26:15.072Z
 ---
 
 # Population Low-Dimensional Latent Representations
@@ -292,14 +290,14 @@ Current evidence gap: complete GPFA/LFADS implementation versions and hyperparam
 
 Related topics (to be confirmed across the vault): neural firing rate and temporal binning, cross-session feature alignment, few-shot and zero-shot neural decoding adaptation, co-adaptation training.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/institution, year, title | Journal/release info | DOI/stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | Cunningham & Yu, 2014, Nat Neurosci | Cunningham JP; Yu BM (2014). Dimensionality reduction for large-scale neural recordings | Nat Neurosci 17:1500–1509 | https://doi.org/10.1038/nn.3776 | Methods review | Publisher abstract; method selection, interpretation boundaries |
 | Gallego et al., 2017, Neuron | Gallego JA; Perich MG; Miller LE; Solla SA (2017). Neural Manifolds for the Control of Movement | Neuron | https://doi.org/10.1016/j.neuron.2017.05.025 | Review | PubMed abstract and PMC full-text index; motor population manifold |
 | Santhanam et al., 2009, J Neurophysiol | Santhanam G et al. (2009). Factor-Analysis Methods for Higher-Performance Neural Prostheses | J Neurophysiol 102:1315–1330 | https://doi.org/10.1152/jn.00097.2009 | Original study | PMC bibliographic info and index; FA and neuroprostheses |
-| Yu et al., 2009, J Neurophysiol | Yu BM; Cunningham JP; Santhanam G; Ryu SI; Shenoy KV; Sahani M (2009). Gaussian-Process Factor Analysis for Low-Dimensional Single-Trial Analysis of [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Neural Population Activity\|Neural Population Activity]] | J Neurophysiol | https://pmc.ncbi.nlm.nih.gov/articles/PMC2712272/ | Original method | Abstract and open full-text index; GPFA, simulation, single trial |
+| Yu et al., 2009, J Neurophysiol | Yu BM; Cunningham JP; Santhanam G; Ryu SI; Shenoy KV; Sahani M (2009). Gaussian-Process Factor Analysis for Low-Dimensional Single-Trial Analysis of Neural Population Activity | J Neurophysiol | https://pmc.ncbi.nlm.nih.gov/articles/PMC2712272/ | Original method | Abstract and open full-text index; GPFA, simulation, single trial |
 | Wu et al., 2006, Neural Comput | Wu W et al. (2006). Bayesian Population Decoding of Motor Cortical Activity Using a Kalman Filter | Neural Comput 18:80–118 | https://pubmed.ncbi.nlm.nih.gov/16354382/ | Original method | Abstract; linear Gaussian decoding |
 | Pandarinath et al., 2018, Nat Methods | Pandarinath C et al. (2018). Inferring single-trial neural population dynamics using sequential auto-encoders | Nat Methods | https://doi.org/10.1038/s41592-018-0109-9；https://pmc.ncbi.nlm.nih.gov/articles/PMC6380887/ | Original study | Full-text index; LFADS, held-out-neuron experiment |
 | Keshtkaran et al., 2022, Nat Methods | Keshtkaran MR et al. (2022). A large-scale neural network training framework for generalized estimation of single-trial population dynamics | Nat Methods | https://doi.org/10.1038/s41592-022-01675-0 | Original study | Publisher index; AutoLFADS, model validation |

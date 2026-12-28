@@ -1,8 +1,5 @@
 ---
 publish: true
-type: concept
-title: Levels of Research Evidence and Bias
-description: Definitions, grading logic, and quantitative consequences of levels of research evidence (OCEBM, GRADE) and bias (selection, performance, detection, attrition, reporting, confounding), together with specific interpretive issues in BCI research such as small samples, nested designs, offline–online differences, participant screening, and the absence of sham controls.
 aliases:
   - Levels of Evidence
   - Evidence Hierarchy
@@ -10,9 +7,9 @@ aliases:
   - Risk of Bias
   - Evidence Grading
   - Bias Risk
-review_status: needs_review
-agent: DeepSeek-V4.1-Flash
-source: "⟲ Topic corresponds to the Brain Science Forest (2026-12-07 second-stage verification record; judgments and candidates see Help Documentation/Second-Stage ⟲ Overlap Verification Ledger.md; this page has been substantively built by DeepSeek-V4.1-Flash and does not replace the main text)"
+title: Levels of Research Evidence and Bias
+description: Definitions, grading logic, and quantitative consequences of levels of research evidence (OCEBM, GRADE) and bias (selection, performance, detection, attrition, reporting, confounding), together with specific interpretive issues in BCI research such as small samples, nested designs, offline–online differences, participant screening, and the absence of sham controls.
+created: 2026-12-18T17:58:52.258Z
 ---
 
 # Levels of Research Evidence and Bias
@@ -96,7 +93,7 @@ What the two systems share is the recognition that "a high-level design may be p
 | Attrition bias | Dropout, device failure, or missing data related to outcome | Failures dropping out during long-term home use; records of implanted-device failures not included | RoB 2 missing outcome data domain |
 | Reporting bias | Selective reporting of outcomes, time points, subgroups, or whole studies according to the direction of results | Reporting only the best participants, best frequency band, or best classifier; negative results left unpublished | RoB 2 selection of the reported result domain; comparison of funnel plots with registry records |
 | Confounding | In non-randomized comparisons, a third variable affects both exposure and outcome | Training time, motivation, intensity of care, or natural disease recovery mixed with intervention effects | ROBINS-I confounding domain |
-| Analysis bias | Multiple comparisons, flexible analyses, or circular analysis | Selecting features on the same data before testing; repeatedly adjusting preprocessing until significant | [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Preregistration\|Preregistration]], analysis plans, permutation tests |
+| Analysis bias | Multiple comparisons, flexible analyses, or circular analysis | Selecting features on the same data before testing; repeatedly adjusting preprocessing until significant | Preregistration, analysis plans, permutation tests |
 
 Risk of bias in randomized trials is commonly assessed with RoB 2, whose five domains are randomization process, deviations from intended interventions, missing outcome data, measurement of the outcome, and selection of the reported result (Sterne et al., 2019, BMJ). Non-randomized studies of interventions are commonly assessed with ROBINS-I, whose seven domains are confounding, selection of participants, classification of interventions, deviations from intended interventions, missing data, measurement of outcomes, and selection of the reported result (Sterne et al., 2016, BMJ). Both tools require first specifying the target trial or target comparison and then judging domain by domain; the name of the tool itself does not yield a "low risk of bias" conclusion.
 
@@ -112,7 +109,7 @@ When $R = 0.1$ (prior odds of a true to a false relationship of 1:10), power is 
 
 Low statistical power has a second type of consequence: significant results systematically overestimate effect sizes. Button et al. pointed out that neuroscience studies generally have low average power, and that low power not only reduces the chance of detecting true effects but also makes results that reach significance more likely to come from overestimated effects and lowers the probability of replication (Button et al., 2013, Nat Rev Neurosci). This offers one explanation for the phenomenon in small-sample BCI research in which "performance is very high in the first report but subsequent studies struggle to reproduce it."
 
-The third type of consequence comes from analytical flexibility. Through simulations and experiments, Simmons et al. showed that retaining many undisclosed degrees of freedom in data collection, analysis, and reporting can raise the actual false-positive rate far above the nominal 5% (Simmons et al., 2011, Psychol Sci). [[TBF-BS/EN/04_Evidence and Reasoning/Research Design/Preregistration|Preregistration]], by fixing the research question and analysis plan in advance, separates confirmatory from exploratory analysis and is a direct measure against this type of bias (Nosek et al., 2018, PNAS).
+The third type of consequence comes from analytical flexibility. Through simulations and experiments, Simmons et al. showed that retaining many undisclosed degrees of freedom in data collection, analysis, and reporting can raise the actual false-positive rate far above the nominal 5% (Simmons et al., 2011, Psychol Sci). Preregistration, by fixing the research question and analysis plan in advance, separates confirmatory from exploratory analysis and is a direct measure against this type of bias (Nosek et al., 2018, PNAS).
 
 The fourth type of consequence is selective reporting. Chan et al. compared the protocols and published articles of 102 randomized trials and found that, on average, 50% of efficacy outcomes and 65% of harm outcomes per trial were incompletely reported; significant outcomes were more likely to be fully reported, with a pooled odds ratio of 2.4 (95% CI 1.4–4.0) for efficacy outcomes and 4.7 (95% CI 1.8–12.0) for harm outcomes; 62% of trials had at least one primary outcome changed, newly added, or omitted (Chan et al., 2004, JAMA). This means that the published literature as a whole overestimates benefits and underestimates harms.
 
@@ -162,7 +159,7 @@ In the BCI evaluation chain, metrics answer "how much was measured," while level
 | Button et al., 2013, Nat Rev Neurosci | Review and meta-research | Average statistical power in neuroscience is low; low power reduces detection rates, overestimates effect sizes, and lowers reproducibility | Significant results from small-sample studies require independent replication and cannot directly serve as field consensus |
 | Combrisson & Jerbi, 2015, J Neurosci Methods | Simulation study manipulating sample size, number of classes, cross-validation, and classifier | With small samples, binary decoding of pure Gaussian noise can reach about 70% or higher | Theoretical chance levels cannot replace significance tests that account for sample size |
 | Jayaram & Barachant, 2018, J Neural Eng | Benchmark study of 12 public datasets and more than 250 participants | Many methods validated on a single dataset do not generalize to other datasets | Single-dataset performance cannot support claims of general superiority |
-| Schabus et al., 2017, Brain | Randomized double-blind sham-controlled trial in 25 patients with primary insomnia | [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Control and Interaction Foundations/Neurofeedback\|Neurofeedback]] and sham feedback improved subjective sleep equally; objective EEG measures did not change | Uncontrolled pre–post designs cannot distinguish specific effects from nonspecific factors |
+| Schabus et al., 2017, Brain | Randomized double-blind sham-controlled trial in 25 patients with primary insomnia | Neurofeedback and sham feedback improved subjective sleep equally; objective EEG measures did not change | Uncontrolled pre–post designs cannot distinguish specific effects from nonspecific factors |
 
 ## Limitations of Application and Uncertainties
 
@@ -187,9 +184,9 @@ In the BCI evaluation chain, metrics answer "how much was measured," while level
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Evaluation Metrics and Evidence Concepts/C-108 Clinical and User Outcome Metrics (MCID, ADL, Quality of Life)|C-108 Clinical and User Outcome Metrics (MCID, ADL, Quality of Life)]]: that page addresses "whether performance improvement translates into perceptible benefit," while this page addresses "how strong the evidence supporting that benefit judgment is"; together the two pages form the chain from metrics to decisions.
 - [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Clinical and Rehabilitation Foundations/C-085 Major Clinical Populations and Functional Impairments for BCI|C-085 Major Clinical Populations and Functional Impairments for BCI]]: the sections of that page organize known evidence patterns by population; this page provides the grading and bias concepts used to assess that evidence.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Authors/institution, year, and title | Journal/publication information | DOI/stable link | Nature of source | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Sackett, 1979, J Chronic Dis) | Sackett, D. L., 1979, Bias in analytic research | J Chronic Dis 32(1-2): 51-63 | 10.1016/0021-9681(79)90012-2 | Methodological essay | Proposes the definition and classification framework of bias; a conceptual article without quantitative estimates; bibliographic information verified, but the definition is quoted from standard citations and the full text was not checked verbatim |
 | (Guyatt et al., 2008, BMJ) | Guyatt G H, Oxman A D, Vist G E, et al., 2008, GRADE: an emerging consensus on rating quality of evidence and strength of recommendations | BMJ 336(7650): 924-926 | 10.1136/bmj.39489.470347.AD | Methodological consensus article | Supports GRADE as a unified framework for grading evidence and recommendations; brief, without operational detail on each rating-down domain |

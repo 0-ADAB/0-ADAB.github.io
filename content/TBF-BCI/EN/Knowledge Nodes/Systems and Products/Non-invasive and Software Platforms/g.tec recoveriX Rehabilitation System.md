@@ -1,12 +1,10 @@
 ---
 publish: true
-type: system
-title: "g.tec recoveriX Rehabilitation System"
-description: "A non-invasive brain–computer interface rehabilitation system developed by g.tec in Austria, which conducts motor training through motor-imagery EEG decoding, visual feedback, and peripheral functional electrical stimulation."
 aliases:
   - recoveriX
-review_status: needs_review
-agent: GPT-6.2
+title: g.tec recoveriX Rehabilitation System
+description: A non-invasive brain–computer interface rehabilitation system developed by g.tec in Austria, which conducts motor training through motor-imagery EEG decoding, visual feedback, and peripheral functional electrical stimulation.
+created: 2026-12-19T06:26:15.474Z
 ---
 
 # g.tec recoveriX Rehabilitation System
@@ -23,7 +21,7 @@ Movements induced by FES during training and improvement in the patient's volunt
 
 - **Formal name:** recoveriX.
 - **Developer:** g.tec medical engineering GmbH, Austria.
-- **Design goal:** To combine [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Representation and Cognitive Behavior/Motor Imagery|Motor Imagery]] (MI) and sensory feedback to conduct closed-loop sensorimotor training.
+- **Design goal:** To combine Motor Imagery (MI) and sensory feedback to conduct closed-loop sensorimotor training.
 - **Node scope:** The main evidence is the 2016 early prototype, the 2020 upper-limb study, the 2023 gait study, and the 2024 upper-limb randomized controlled pilot trial.
 
 The 2016 paper already explicitly named recoveriX and used Paired Associative Stimulation (PAS) to describe its training method. In this context, the term refers to the pairing of BCI with peripheral FES and must not be conflated with other PAS protocols using transcranial magnetic stimulation. (Cho et al., 2016, Eur J Transl Myol)
@@ -72,7 +70,7 @@ Each trial in the study lasted 8 s; a left/right-hand instruction was given 2 s 
 
 ### Closed-Loop and Mechanism Boundaries
 
-The system provides visual feedback and peripheral sensory input; it does not apply electrical stimulation directly to brain tissue. [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Neural Cells and Electrophysiology/Neuroplasticity|Neuroplasticity]] is its hypothesized design mechanism; improvement in behavioral scales or changes in EEG rhythms cannot by themselves prove that a specific new neural connection has formed, nor that a particular feedback component independently produces the therapeutic effect.
+The system provides visual feedback and peripheral sensory input; it does not apply electrical stimulation directly to brain tissue. Neuroplasticity is its hypothesized design mechanism; improvement in behavioral scales or changes in EEG rhythms cannot by themselves prove that a specific new neural connection has formed, nor that a particular feedback component independently produces the therapeutic effect.
 
 ## Actual Validation and System Performance
 
@@ -120,7 +118,7 @@ Brunner et al. randomized 40 patients with severe post-stroke upper-limb impairm
 
 Source: (Brunner et al., 2024, J Neuroeng Rehabil).
 
-The between-group difference in the primary outcome was not statistically significant (p = 0.382). In the regression analysis, [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Brain Regions and Functional Organization/Corticospinal Tract|Corticospinal Tract]] (CST) integrity was a significant predictor (p = 0.007); the sample was small and estimation uncertainty was substantial. The study reported that changes in electroencephalographic Event-Related Desynchronization (ERD) occurred mainly in the non-affected-limb motor-imagery conditions, not significant changes in all conditions.
+The between-group difference in the primary outcome was not statistically significant (p = 0.382). In the regression analysis, Corticospinal Tract (CST) integrity was a significant predictor (p = 0.007); the sample was small and estimation uncertainty was substantial. The study reported that changes in electroencephalographic Event-Related Desynchronization (ERD) occurred mainly in the non-affected-limb motor-imagery conditions, not significant changes in all conditions.
 
 This pilot trial cannot demonstrate that recoveriX is superior to conventional therapy, nor is it an equivalence trial with a prespecified equivalence margin. The study notes that endurance in subacute severe patients limited the training dose, and the results should not be directly extrapolated to chronic stroke patients or other training schedules.
 
@@ -166,11 +164,11 @@ Reproduction entry points:
 
 Research reproduction should record software and hardware versions, electrode layout, training and calibration protocols, stimulator configuration, feedback conditions, actual completed dose, concurrent rehabilitation programs, blinding, primary outcomes, dropouts, and follow-up. Complete source code and raw patient data were not obtained, and the system was not actually run nor the experiment independently reproduced.
 
-## 关键文献与资料
+## References
 
 Verification date: 2026-12-07. The following distinguishes developer studies, controlled trials, and manufacturer materials; manufacturer promotion is not used in place of clinical comparative evidence.
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Cho et al., 2016, Eur J Transl Myol) | Cho W, Sabathiel N, Ortner R, Lechner A, Irimia DC, Allison BZ, Edlinger G, Guger C. Paired Associative Stimulation Using Brain-Computer Interfaces for Stroke Rehabilitation: A Pilot Study | European Journal of Translational Myology, 26(3), 6132 | [DOI](https://doi.org/10.4081/ejtm.2016.6132) | Developer-team original case; abstract and figure captions | Early system identity, feedback bar, and ten training sessions; not a controlled trial |
 | (Sebastián-Romagosa et al., 2020, Front Neurosci) | Sebastián-Romagosa M, Cho W, Ortner R, Murovec N, Von Oertzen TJ, Kamada K, Allison BZ, Guger C. Brain Computer Interface Treatment for Motor Rehabilitation of Upper Extremity of Stroke Patients—A Feasibility Study | Frontiers in Neuroscience, 2020 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/33192277/) | Original single-group study; formal abstract | FMA-UE, MAS, follow-up, and association with recognition performance; full text not fully re-checked |

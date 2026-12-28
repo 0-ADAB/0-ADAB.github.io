@@ -1,15 +1,13 @@
 ---
 publish: true
-type: method
+aliases:
+  - Electrical stimulation safety testing
+  - Neurostimulation safety assessment
+  - Stimulation safety validation
+  - Neural electrical stimulation safety validation
 title: Electrical Stimulation Safety Testing
 description: For neural electrical stimulation devices and complete closed-loop systems, this method evaluates actual output, interfacial electrochemistry, tissue injury, abnormal neural responses, cumulative exposure, and failure risks in a tiered manner to establish traceable nonclinical and clinical safety evidence.
-aliases:
-- Electrical stimulation safety testing
-- Neurostimulation safety assessment
-- Stimulation safety validation
-- Neural electrical stimulation safety validation
-review_status: needs_review
-agent: GPT-6.2
+created: 2026-12-18T18:06:25.479Z
 ---
 
 # Electrical Stimulation Safety Testing
@@ -26,7 +24,7 @@ This node specifically addresses evaluation methods and the organization of evid
 
 ## Method Objectives and Applicability
 
-This method applies to risk evaluation in research and device development for cortical surface stimulation, intracortical microstimulation (ICMS), DBS, spinal cord and peripheral nerve electrical stimulation, and similar applications; the clinical indications and test standards differ among methods, and stimulation values cannot be applied across routes. This node is distinct from "[[TBF-BCI/EN/Knowledge Nodes/Methods and Technologies/Real-Time Integration and Safety/Electromagnetic Compatibility and Electrical Safety Testing|Electromagnetic Compatibility and Electrical Safety Testing]]": the latter focuses on electric shock, isolation, leakage current, EMC, and basic performance, whereas this node focuses on the effects of intended and abnormal stimulation output on neural interfaces and tissue.
+This method applies to risk evaluation in research and device development for cortical surface stimulation, intracortical microstimulation (ICMS), DBS, spinal cord and peripheral nerve electrical stimulation, and similar applications; the clinical indications and test standards differ among methods, and stimulation values cannot be applied across routes. This node is distinct from "Electromagnetic Compatibility and Electrical Safety Testing": the latter focuses on electric shock, isolation, leakage current, EMC, and basic performance, whereas this node focuses on the effects of intended and abnormal stimulation output on neural interfaces and tissue.
 
 | Level | Main input | Required evidence |
 | --- | --- | --- |
@@ -239,9 +237,9 @@ To be supplemented: formal standard clauses and acceptance requirements for spec
 
 Cortical surface electrical stimulation; intracortical microstimulation (ICMS); closed-loop deep brain stimulation (aDBS); stimulation parameter encoding and sensory calibration; timing coordination between stimulation and recording; electromagnetic compatibility and electrical safety testing; fault detection and degraded control. Filing paths and wikilinks were not verified, so plain text is used for now.
 
-## 关键文献与资料
+## References
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author/organization, year, and title | Journal/publication information | DOI/stable link | Source type | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (Cogan, 2008, Annu Rev Biomed Eng) | Cogan SF. Neural stimulation and recording electrodes | 10:275–309 | <https://pubmed.ncbi.nlm.nih.gov/18429704/> | Electrochemistry review | Official abstract; limitations of interface and reversible-injection criteria |
 | (McCreery et al., 1990, IEEE TBME) | McCreery DB et al. Charge density and charge per phase as cofactors in neural injury induced by electrical stimulation | 37(10):996–1001 | <https://pubmed.ncbi.nlm.nih.gov/2249872/> | Primary nonclinical study | Abstract and IEEE record; joint effect of phase charge and density, complete histological data not checked |
@@ -251,5 +249,5 @@ Cortical surface electrical stimulation; intracortical microstimulation (ICMS); 
 | (ISO, 14708-3:2017) | ISO. Implants for surgery — Active implantable medical devices — Part 3: Implantable neurostimulators | 2017 | <https://www.iso.org/standard/60539.html> | International standard | Official catalogue; applies to implantable neurostimulators, full text not obtained |
 | (IEC, 60601-2-10 Ed.2.2) | IEC. Medical electrical equipment — Part 2-10: Particular requirements for the basic safety and essential performance of nerve and muscle stimulators | 2012+A1:2016+A2:2023 | <https://webstore.iec.ch/en/publication/81814> | International particular standard | Official catalogue; physical-medicine scope includes TENS/EMS, full text not obtained |
 | (ISO, 14971:2019) | ISO. Medical devices — Application of risk management to medical devices | 2019 | <https://www.iso.org/standard/14971> | International standard | Official scope, not specific test limits |
-| (FDA, 2021, Implanted BCI Guidance) | FDA. Implanted [[TBF-BCI/EN/Knowledge Nodes/Concepts and Principles/Domain Boundaries and Classification/Brain-Computer Interface (BCI)\|Brain-Computer Interface (BCI)]] Devices for Patients with Paralysis or Amputation — Non-clinical Testing and Clinical Considerations | 2021-05 | <https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing> | Regulatory guidance | Official release page and scope of application; full text not verified page by page |
+| (FDA, 2021, Implanted BCI Guidance) | FDA. Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation — Non-clinical Testing and Clinical Considerations | 2021-05 | <https://www.fda.gov/regulatory-information/search-fda-guidance-documents/implanted-brain-computer-interface-bci-devices-patients-paralysis-or-amputation-non-clinical-testing> | Regulatory guidance | Official release page and scope of application; full text not verified page by page |
 | (FDA, 2023, Physiologic Closed-Loop Control) | FDA. Technical Considerations for Medical Devices with Physiologic Closed-Loop Control Technology | 2023-09 | <https://www.fda.gov/regulatory-information/search-fda-guidance-documents/technical-considerations-medical-devices-physiologic-closed-loop-control-technology> | Regulatory guidance | Official release page; design, nonclinical, animal, and labeling scope |

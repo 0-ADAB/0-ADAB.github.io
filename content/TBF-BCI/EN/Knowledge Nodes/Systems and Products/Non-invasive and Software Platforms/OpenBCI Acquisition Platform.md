@@ -1,12 +1,10 @@
 ---
 publish: true
-type: system
-title: "OpenBCI Acquisition Platform"
-description: "OpenBCI's modular non-invasive bioelectric signal acquisition platform, centered on the Cyton, Cyton + Daisy, and Ganglion boards and supporting software, supporting EEG recording, data transmission, and BCI research and development."
 aliases:
   - OpenBCI
-review_status: needs_review
-agent: DeepSeek-V4.1-Flash
+title: OpenBCI Acquisition Platform
+description: OpenBCI's modular non-invasive bioelectric signal acquisition platform, centered on the Cyton, Cyton + Daisy, and Ganglion boards and supporting software, supporting EEG recording, data transmission, and BCI research and development.
+created: 2026-12-19T06:26:15.494Z
 ---
 
 # OpenBCI Acquisition Platform
@@ -228,11 +226,11 @@ For reproduction, it is recommended to save the board model and revision, firmwa
 
 This round did not download hardware design projects or raw experimental data, run firmware, or independently reproduce experiments. Public design-file entry points do not mean all circuitry of actual production batches was reviewed.
 
-## 关键文献与资料
+## References
 
 Verification date: 2026-12-07. The verification year of official documents indicates the access year, not the first publication year. Manufacturer materials support product structure and public interfaces; papers support specific experimental results; they do not substitute for one another.
 
-| 正文引用 | 作者、年份与论文题名 | 期刊／卷页 | DOI／永久入口 | 证据性质 | 主要支持及限制 |
+| In-text citation | Author / institution, year, and title | Journal / release information | DOI / stable link | Source nature | Main support and limitations |
 | --- | --- | --- | --- | --- | --- |
 | (OpenBCI, verified 2026, Hardware & Software) | OpenBCI. Hardware & Software | official FAQ, dynamic page | [official documentation](https://docs.openbci.com/FAQ/HardFAQ/) | developer technical note | channels, wireless sampling rates, external-device compatibility of the three boards; not independent measurement |
 | (OpenBCI, verified 2026, Cyton Specs) | OpenBCI. Cyton Specs | official hardware documentation, includes V3 design notes | [official documentation](https://docs.openbci.com/Cyton/CytonSpecs/) | developer hardware specifications | Cyton Board, USB Dongle, Daisy Module; all hardware revisions not confirmed consistent |
@@ -244,6 +242,6 @@ Verification date: 2026-12-07. The verification year of official documents indic
 | (OpenBCI, verified 2026, GUI) | OpenBCI. The OpenBCI GUI | official software documentation, dynamic page | [official documentation](https://docs.openbci.com/Software/OpenBCISoftware/GUIDocs/) | developer technical documentation | BrainFlow Java Library, Access Recorded Data; communication and recording from GUI v5 onward, latest release not verified |
 | (OpenBCI, verified 2026, Liability Policy) | OpenBCI. Liability Policy | official liability policy, dynamic page | [official policy](https://docs.openbci.com/FAQ/Liability/) | manufacturer formal policy | non-medical-diagnostic positioning; not a regulator's approval conclusion |
 | (OpenBCI, verified 2026, Shop Boards) | OpenBCI. OpenBCI Products – Boards | official product catalog, dynamic page | [catalog](https://shop.openbci.com/collections/openbci-products/boards) | manufacturer commercial catalog | product records of the three classic configurations; no guarantee of stock or delivery |
-| (Frey, 2016, PhyCS) | Frey J. Comparison of an Open-hardware [[TBF-BS/EN/03_Methods and Models/Neural Activity Measurement/Electroencephalography\|Electroencephalography]] Amplifier with Medical Grade Device in Brain-computer Interface Applications | Proceedings of the 3rd International Conference on Physiological Computing Systems, pp. 105–114, 2016 | [DOI](https://doi.org/10.5220/0005954501050114); [publication record](https://www.scitepress.org/PublishedPapers/2016/59545/); [author preprint abstract](https://arxiv.org/abs/1606.02438) | original conference study; publication information and abstract verified | early OpenBCI comparison and P300, cognitive-load tasks; full text not comprehensively verified, no precise performance values added |
+| (Frey, 2016, PhyCS) | Frey J. Comparison of an Open-hardware Electroencephalography Amplifier with Medical Grade Device in Brain-computer Interface Applications | Proceedings of the 3rd International Conference on Physiological Computing Systems, pp. 105–114, 2016 | [DOI](https://doi.org/10.5220/0005954501050114); [publication record](https://www.scitepress.org/PublishedPapers/2016/59545/); [author preprint abstract](https://arxiv.org/abs/1606.02438) | original conference study; publication information and abstract verified | early OpenBCI comparison and P300, cognitive-load tasks; full text not comprehensively verified, no precise performance values added |
 | (Knierim et al., 2023, Sensors) | Knierim MT, Bleichner MG, Reali P. A Systematic Comparison of High-End and Low-Cost EEG Amplifiers for Concealed, Around-the-Ear EEG Recordings | Sensors, 23(9), 4559, 2023-05-08 | [DOI](https://doi.org/10.3390/s23094559); [PMC full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC10181552/) | original bench and human comparison study; abstract and method/result sections verified | §3–5, Fig. 7; timing configurations and errors, around-the-ear EEG; not a performance guarantee for all devices and tasks |
 | (D’Amico & de Sa, 2026, Sensors) | D’Amico A, de Sa VR. Comparing Simultaneous Scalp EEG Recordings from the OpenBCI Cyton and Brain Products BrainAmp | Sensors, 26(4), 1153, 2026-02-11 | [DOI](https://doi.org/10.3390/s26041153); [PMC full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC12944456/) | original human simultaneous comparison study; abstract and method/limitation sections verified | §2, §4.1; multi-class ERP signal similarity, synchronization failure, and post-processing limitations; small sample, not a clinical equivalence validation |
